@@ -8,10 +8,12 @@ import { pathToFileURL } from 'node:url'
 import { createInterface } from 'node:readline'
 const gl = process.argv.includes('--webgl')
 const mobile = process.argv.includes('--mobile')
+const startAngle=Number(process.argv.find(a=>a.startsWith('--angle='))?.split('=')[1] || 3)
+if (![1,2,3,4,5,6].includes(startAngle)) throw new Error('invalid initial angle')
 
 const route = process.argv.includes('--route')
 const reverse = process.argv.includes('--back')
-async function smoke(expectLive, mobile, route) {
+async function smoke(expectLive, mobile, route, startAngle) {
   const $ = id => document.getElementById(id)
   const check = (ok,label) => { if (!ok) throw Error(label); console.log('CHECK ok '+label) }
   const frame = () => new Promise(requestAnimationFrame)
@@ -32,29 +34,28 @@ async function smoke(expectLive, mobile, route) {
     check(Math.abs(Number($('trailBar').value)-metre)<0.001 && $('trailPanel').classList.contains('inReverse')===backwards,
       'actual position and direction after return '+$('trailBar').value+' '+(backwards?'backward':'forward'))
   } else {
-    check(location.hash==='#trinity'&&new URLSearchParams(location.search).get('angle')==='3','direct angle 3')
+    check(location.hash==='#trinity'&&new URLSearchParams(location.search).get('angle')===String(startAngle),'direct angle '+startAngle)
     check(fits('vPanel')&&fits('vBody')&&$('vImage').hidden===expectLive,'arrival layout')
     const seen = new Set()
     let labels = 0
     for (let i=0;i<6;i++) {
       if (!expectLive) await $('vImage').decode()
-      const documentary = $('vCounter').textContent.includes('Документальное фото')
-      if (documentary) {
-        check(!$('vImage').hidden && $('vTime').hidden && $('vPair').textContent.includes('Автор'), 'yard is a photograph, not a render')
-        await $('vImage').decode()
-      } else {
+      check(!$('vCounter').textContent.includes('Документальное фото') && !$('vTime').hidden,'model with day/night '+i)
       const day=$('vImage').src
       for (let t=0;t<3 && !location.search.includes('time=night');t++) click('vTime')
       check(location.search.includes('time=night'),'night '+i)
       if (!expectLive) {await $('vImage').decode(); check(day!==$('vImage').src,'unique night frame '+i)}
       click('vTime')
-      }
       const before=$('vTitle').textContent
       seen.add(before)
       labels += $('vSpots').children.length
+      const pairedAngle=Number(new URLSearchParams(location.search).get('angle')||1)
       click('vPair')
       await Promise.all([$('vImage').decode(),$('vReturn').querySelector('img').decode()])
       check($('vCredit').querySelector('a[href*="commons.wikimedia.org"]')&&fits('vBody'),'licensed comparison '+i)
+      const original=$('vCredit').querySelector('a[href*=\"commons.wikimedia.org\"]').href
+      if(pairedAngle===4) check(original.includes('_p28.jpg'),'museum facade p28')
+      if(pairedAngle===6) check(original.includes('1064780944'),'low opposite-bank panorama')
       click('vReturn')
       check($('vTitle').textContent===before,'camera restored '+i)
       click('vNext')
@@ -77,7 +78,7 @@ const html = readFileSync('dist/index.html', 'utf8').replace(
     ')(' +
     gl +
     ',' +
-    mobile + ',' + route +
+    mobile + ',' + route + ',' + startAngle +
     ').catch(e=>console.log("CHECK failure "+e))</script></body>',
 )
 writeFileSync(file, html)
@@ -91,7 +92,7 @@ const proc = spawn(process.env.CHROME || 'chromium', [
   '--window-size=' + (mobile ? '390,844' : '1350,875'),
   ...(gl ? ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] : ['--disable-webgl']),
   pathToFileURL(file).href +
-    (route ? '?walk=old-town&metres=1001.55' + (reverse ? '&back=1' : '') + '#trinity' : '?visit=trinity&angle=3'),
+    (route ? '?walk=old-town&metres=1001.55' + (reverse ? '&back=1' : '') + '#trinity' : '?visit=trinity&angle='+startAngle),
 ])
 const timeout = setTimeout(() => proc.kill(), gl ? 420000 : 180000)
 let ok = false

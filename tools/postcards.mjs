@@ -37,6 +37,11 @@ const views = visit
     : square
       ? shots.map((s) => ({ id: s.id, air: s.air, pose: poseAt(s, Number(process.env.AT ?? 0.5)) }))
       : null
+// Optional close-up from the existing angle-3 street position. No extra public
+// navigation option: this plate is for inspecting the roof/shaft contact.
+if (visit === 'trinity' && process.env.EVIDENCE === 'chimney') {
+  views.push({id:'trinity-chimney-seat',pose:[-130.05,-115.36,1.65,-118.27,-97.43,10.8],lens:3.5})
+}
 const work = mkdtempSync(join(tmpdir(), 'minsk-frames-'))
 const source = await build({
   stdin: {

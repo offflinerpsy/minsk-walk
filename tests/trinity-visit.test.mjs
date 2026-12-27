@@ -32,7 +32,7 @@ test('Троицкое: дом № 2 распознаётся на двух не
   assert.deepEqual(matched.map(p=>p.taken.slice(0,10)),['2019-10-27','2018-08-06'])
   assert.notEqual(matched[0].source, matched[1].source)
   assert.ok(matched.every(p=>p.source.startsWith('https://commons.wikimedia.org/wiki/File:') && p.changes && p.licenseUrl.includes('/by-sa/4.0/')))
-  const street = project(53.908020,27.554992), yard = project(53.908585,27.556790)
+  const street = project(53.908020,27.554992), yard = project(53.908721,27.556908)
   for (const [j,p] of [[2,street],[3,yard]]) {
     assert.ok(Math.hypot(p[0]-v.views[j].pose[0],p[1]-v.views[j].pose[1])<3,
       'модели разрешено небольшое смещение от привязки фотографа')
@@ -63,11 +63,17 @@ test('У дома №2 метка в первом кадре привязана 
 })
 
 test('Двор не выдан за фотографическое совпадение; точный день и глава видео отделены от модели', () => {
-  assert.equal(v.views[3].documentary, true)
-  assert.match(v.views[3].detail, /Это фото, а не модель/)
+  assert.ok(v.views.every(view => !view.documentary))
+  assert.equal(v.views[3].match,'gallery/trinity-yard-p28.jpg')
+  assert.equal(v.views[5].match,'gallery/trinity-bank-low.jpg')
+  assert.ok(v.photos.some(p=>p.photo==='gallery/trinity-yard.jpg'))
+  const [x,z,,tx,tz]=v.views[5].pose
+  const crossing=Array.from({length:100},(_,i)=>wet(x+(tx-x)*i/99,z+(tz-z)*i/99))
+  assert.ok(crossing.filter(Boolean).length>50,'панорама смотрит поперёк реки, а не с того же берега')
+  assert.ok(!pass(4,-191),'наружный фасад не меняет проход сквозь здание')
   assert.match(v.chapters[0].text, /лужами/)
   assert.match(v.chapters[3].text, /3 октября 2010/)
   assert.equal(new URL(v.videos[0].url).searchParams.get('t'), '646')
   assert.ok(v.views[0].lens >= 3)
-  assert.equal(v.views[5].lens, undefined)
+  assert.ok(v.views[5].lens < v.views[0].lens)
 })

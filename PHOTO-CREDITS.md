@@ -114,3 +114,5 @@
 | `trinity-yard.jpg` | Homoatrox, 24.02.2020 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Двор](https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p45.jpg) |
 | `trinity-bridge.jpg` | Nasta Falei, 03.10.2010 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Боковой профиль Горбатого моста](https://commons.wikimedia.org/wiki/File:Минск_Беларусь_Немига.jpg) |
 | `trinity-2-gable.jpg` | Eugene Zelenko, 21.09.2023 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Фронтон дома № 2](https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Old_Wilno_Street_2-1.jpg) |
+| `trinity-yard-p28.jpg` | Homoatrox, 24.02.2020 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Лестница во дворе, p28](<https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p28.jpg>) |
+| `trinity-bank-low.jpg` | Homoatrox, 31.05.2019 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Низкий противоположный берег](<https://commons.wikimedia.org/w/index.php?oldid=1064780944>) |
