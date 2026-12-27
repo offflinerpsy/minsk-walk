@@ -77,7 +77,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       $('trailMarks').append(mark)
     }
   }
-  function start(id, back = false, distance = null, next = oldTown) {
+  function start(id, back = false, distance = null, next = oldTown, resume = false) {
     if (active) leave()
     setTrack(next)
     before()
@@ -91,7 +91,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     map.follow(player)
     if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
     else visit(stops.find((s) => s.id === id) ?? stops[0])
-    if (d === forwardEnd()) dir *= -1
+    if (!resume && d === forwardEnd()) dir *= -1
     refresh(true)
     last = performance.now()
     raf = requestAnimationFrame(tick)

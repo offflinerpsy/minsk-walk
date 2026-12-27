@@ -6,6 +6,7 @@ import { installSquare, pavingShader } from './paving.js'
 import { installAvenueLamps } from './additions/avenue-lamp.js'
 import { streetGlow } from './lighting.js'
 import * as T from 'three'
+import { entranceStone } from './islandStone.js'
 import { buildSpan } from './bridge.js'
 import { railAxis } from './oldTownRails.js'
 import { city, ground, R, rand, samples, islandSpan } from './geo.js'
@@ -234,7 +235,7 @@ export function landscape(scene) {
   }
   installUnderpasses(scene, night)
   const glow = streetGlow(scene, globes)
-  scene.add(deckSpill(buildSpan(), wash))
+  scene.add(deckSpill(buildSpan(), wash), entranceStone())
   for (const [k, width, b, path, , , , wayId] of city.roads) {
     if (!b || k !== 0 || path === islandSpan[3]) continue
     const p = railAxis(path, wayId)

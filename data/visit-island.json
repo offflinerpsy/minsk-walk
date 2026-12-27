@@ -1,0 +1,219 @@
+{
+  "id": "island",
+  "intro": "У Троицкого предместья над Свислочью поднимается пешеходный мост. За его вершиной у дорожки виден валун. Отсюда начинается Остров Мужества и Скорби, мемориал белорусам, погибшим в Афганистане.",
+  "chapters": [
+    {
+      "title": "От набережной к острову",
+      "text": "Сначала на мосту видны прежде всего перила. С вершины уже различимы сход и расходящиеся тропы. Оглянитесь от камня: мост уходит к домам Троицкого предместья. Это тот же переход — не автомобильный мост через Немигу.",
+      "source": 1,
+      "also": [
+        2
+      ]
+    },
+    {
+      "title": "Камень до открытия мемориала",
+      "text": "28 марта 1990 года на острове заложили памятный камень. 12 апреля 1993 года на остров завезли первый грунт для подсыпки. Закладка фундамента памятника состоялась 14 мая 1994 года. Даты относятся к истории комплекса. Входной валун в нашем виде передаёт только приблизительные очертания камня на снимке, без текста и изображений.",
+      "source": 0,
+      "also": [
+        2
+      ]
+    },
+    {
+      "title": "В стороне от входа",
+      "text": "От развилки видна часовня. Её светлые арки поднимаются над тёмным основанием. Мемориал открылся 3 августа 1996 года; в январе 1997-го он стал филиалом Белорусского государственного музея истории Великой Отечественной войны. Ракурсы здесь наружные: реконструкция не подменяет посещение мемориала.",
+      "source": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Белорусский государственный музей истории Великой Отечественной войны · филиал и история мемориала",
+      "url": "https://warmuseum.by/filialy/memorialnyy-kompleks-pamyatnik-voinam-internatsionalistam/"
+    },
+    {
+      "title": "OpenStreetMap · ось пешеходного моста",
+      "url": "https://www.openstreetmap.org/way/258255181"
+    },
+    {
+      "title": "Входной валун и сход · фотография Herbert wie, 2019",
+      "url": "https://commons.wikimedia.org/wiki/File:Bridge_Island_of_Tears_Ulitsa_Storozhovskaya_Minsk.JPG"
+    }
+  ],
+  "videos": [
+    {
+      "title": "От перил к памятному камню · 00:05 вход, 00:25 сход, 00:45 камень",
+      "publisher": "Глобус трэвел",
+      "url": "https://rutube.ru/video/9ad55cf3fa0a1df6e914484d852f9f22/"
+    }
+  ],
+  "photos": [
+    {
+      "id": "bridge-context",
+      "photo": "photos/bridge.jpg",
+      "title": "Мост и остров со стороны реки",
+      "alt": "Светлая опора принимает пролёт моста; на острове стоят камень и часовня.",
+      "caption": "Боковой вид на переход и часовню. Снимок помогает сверить расположение берега и памятника, а не высоту арки. 29.09.2009; уменьшенная версия фотографии.",
+      "credit": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus_3970_-_Island_of_Tears_%284188614863%29.jpg",
+      "year": 2009
+    },
+    {
+      "id": "bridge-night-profile",
+      "photo": "gallery/bridge-night-profile.jpg",
+      "title": "Свет под пролётом",
+      "alt": "Красная полоса света проходит под мостом; вдали освещена башня.",
+      "caption": "Цвет подсветки зафиксирован в день съёмки. Ночной вид модели не пытается повторить это освещение. 2012-10-19; уменьшенная копия без кадрирования.",
+      "credit": "AltynAsyr",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D1%82_%D0%BD%D0%B0_%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2_%D1%81%D0%BB%D1%91%D0%B7.jpg",
+      "year": 2012
+    },
+    {
+      "id": "bridge-low-entry",
+      "photo": "gallery/bridge-low-entry.jpg",
+      "title": "У перил со стороны берега",
+      "alt": "Тёмные перила идут вверх и опускаются на остров; вдали видна часовня.",
+      "caption": "Сверьте изгиб у входа. Фотограф стоял ниже настила и сбоку, а камера прогулки смотрит вдоль моста. 2012-10-13; уменьшенная копия без кадрирования.",
+      "credit": "Dima Sugonyaev",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D1%82_%D0%BD%D0%B0_%D0%B2%D0%BE%D1%81%D1%82%D1%80%D0%B0%D1%9E_%D1%81%D0%BB%D1%91%D0%B7_-_panoramio.jpg",
+      "year": 2012
+    },
+    {
+      "id": "island-waterline",
+      "photo": "gallery/island-waterline.jpg",
+      "title": "Часовня за сходом",
+      "alt": "Слева заканчивается мост. На газоне возвышаются коричневый камень и светлая часовня; в кадр входит дерево.",
+      "caption": "Оба ориентира видны в одном кадре. Фотография снята с берега, а не с середины пролёта. 2019-08-15; уменьшенная копия без кадрирования.",
+      "credit": "Herbert wie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Island_of_tears_Sons_of_the_Fatherland_monument_Minsk.JPG",
+      "year": 2019
+    },
+    {
+      "id": "bridge-mainland-axis",
+      "photo": "gallery/bridge-mainland-axis.jpg",
+      "title": "По оси моста",
+      "alt": "Два парапета сходятся к вершине арки. За ней издалека видна белая часть часовни.",
+      "caption": "2013-12-24; уменьшенная фотография, без кадрирования и обработки.",
+      "credit": "Thomas Depenbusch (Depi)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+      "year": 2013
+    },
+    {
+      "id": "island-landing-axis",
+      "photo": "gallery/island-landing-axis.jpg",
+      "title": "Вниз к развилке",
+      "alt": "Между концами перил открывается площадка: камень справа, над газоном белая башня.",
+      "caption": "2016-06-10; уменьшенная фотография, без кадрирования и обработки.",
+      "credit": "Omri Westmark / Explanders.com",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Belarus_30_%2851924728013%29.jpg",
+      "year": 2016,
+      "authorUrl": "https://explanders.com/europe-arctic-circle/cities-eastern-europe-worth-visiting/"
+    },
+    {
+      "id": "island-landing-shore",
+      "photo": "gallery/island-landing-shore.jpg",
+      "title": "Дорожки за сходом",
+      "alt": "Каменная отсыпка кромки воды слева, справа от конца перил расходятся две дорожки. Снято чуть сбоку, а не с оси.",
+      "caption": "2024-11-23; уменьшенная фотография, без кадрирования и обработки.",
+      "credit": "Ladabohac",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Na_ostrov%C4%9B_Slz_%28%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2_%D1%81%D0%BB%D1%91%D0%B7%29_v_Minsku.jpg",
+      "year": 2024
+    }
+  ],
+  "views": [
+    {
+      "title": "Вход на мост",
+      "detail": "С тротуара Троицкого предместья мост поднимается навстречу. По перилам видно, где заканчивается берег и начинается пролёт.",
+      "match": "gallery/bridge-mainland-axis.jpg",
+      "pose": [
+        -64.0,
+        -294.3,
+        1.72,
+        -103,
+        -307.25,
+        2.6
+      ]
+    },
+    {
+      "title": "Вершина пролёта",
+      "detail": "В этой точке настил выше обоих берегов. Посмотрите вдоль перил: они спускаются к площадке, а за ней видны светлые арки часовни.",
+      "match": "gallery/island-landing-axis.jpg",
+      "pose": [
+        -96.3,
+        -305.05,
+        1.72,
+        -144,
+        -317,
+        3.6
+      ]
+    },
+    {
+      "title": "Сход и развилка",
+      "detail": "С островного конца моста повернитесь к тропам. Камень стоит у края газона возле развилки. На снимке кроме троп видна каменная отсыпка берега.",
+      "match": "gallery/island-landing-shore.jpg",
+      "pose": [
+        -119.65,
+        -312.85,
+        1.72,
+        -131.0,
+        -305.9,
+        0.84
+      ]
+    },
+    {
+      "title": "Часовня у воды",
+      "detail": "Смотрите снаружи: у дорожки тёмное основание, выше открываются белые арки. За ними виден иной берег Свислочи.",
+      "match": "gallery/island-waterline.jpg",
+      "pose": [
+        -129.1,
+        -312.4,
+        1.72,
+        -151.79,
+        -321.57,
+        5.9
+      ]
+    },
+    {
+      "title": "Памятный камень",
+      "detail": "Подойдите по дорожке со стороны острова. У камня широкая нижняя грань и неровное плечо. На снимке видна его оборотная сторона перед мостом; текст и рельеф не воспроизводятся.",
+      "match": "photos/island.jpg",
+      "pose": [
+        -135.6,
+        -305.43,
+        1.68,
+        -131,
+        -305.9,
+        0.84
+      ]
+    },
+    {
+      "title": "Назад к Троицкому",
+      "detail": "Повернитесь от острова к городу. За вершиной того же моста выстроились дома, от которых начался переход.",
+      "match": "photos/island.jpg",
+      "pose": [
+        -133.9,
+        -313.7,
+        1.72,
+        -73,
+        -297.2,
+        3.1
+      ]
+    }
+  ],
+  "coverNote": {
+    "year": 2019,
+    "caption": "С острова на дома Троицкого предместья. Перед сходом на мост, у края газона, виден входной валун. Herbert wie, 15.08.2019. Фотография уменьшена."
+  }
+}

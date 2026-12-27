@@ -1,9 +1,15 @@
 import { PerspectiveCamera, Vector3 } from 'three'
-import { ground } from './geo.js'
+import { surface } from './geo.js'
 
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  island: {
+    1: [{label:'На мост', to:2, at:[-96.3,-305.05,1.0]}],
+    2: [{label:'На берег', to:3, at:[-124,-313.8,0.95]}],
+    3: [{label:'Камень', to:5, at:[-131.0,-305.9,0.84]}],
+    6: [{label:'На мост', to:2, at:[-96.3,-305.05,1.0]}],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },
@@ -45,7 +51,7 @@ export const locations = {
     ],
   },
 }
-const point = ([x, z, h]) => new Vector3(x, ground(x, z) + h, z)
+const point = ([x, z, h]) => new Vector3(x, surface(x, z) + h, z)
 export function stillLens(pose) {
   // Match the postcards rendered by world.js, including the ground height
   // under each end of the sightline.
