@@ -1,0 +1,171 @@
+{
+  "id": "holy-spirit",
+  "intro": "Снизу собор сначала виден как две белые башни над склоном. Поднимитесь взглядом к лестнице, а затем обойдите фасад: за башнями откроется длинная зелёная крыша.",
+  "chapters": [
+    {
+      "title": "От монастыря к собору",
+      "text": "В XVII веке здесь построили храм женского монастыря бернардинок. В 1860 году здание стало православной церковью. В 1870 году главный престол освятили в честь Сошествия Святого Духа.",
+      "source": 0
+    },
+    {
+      "title": "Отличите башни от фронтона",
+      "text": "У лестницы посмотрите на два верхних яруса башен, потом на кривую фронтона между ними. Сбоку заметен перепад между низкой кровлей и более высокой крышей нефа. Ракурсы модели приблизительные, не обмеры.",
+      "source": 1
+    },
+    {
+      "title": "Что видно на снимках",
+      "text": "На снимке 1941 года башни узнаваемы, но застройка перед собором выглядит иначе. Фотография из нефа показывает арки и иконостас. Это документальный вид, не проход в смоделированный интерьер.",
+      "illustration": "gallery/spirit-archive.jpg",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Церковный исторический очерк · история собора",
+      "url": "https://www.sobor.by/patriarch_program.htm"
+    },
+    {
+      "title": "Православная энциклопедия · Свято-Духов монастырь",
+      "url": "https://www.pravenc.ru/text/2563290.html"
+    },
+    {
+      "title": "Bundesarchiv · снимок 1941 года",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1990-013-27,_Wei%C3%9Frussland,_Minsk,_polnische_Kirche.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Великое освящение воды · запись богослужения",
+      "publisher": "Собор.by",
+      "url": "https://sobor.by/videonews/Chin_Velikogo_osvyashcheniya_vodi_v_minskom_Svyato_Duhovom_sobore___PRYaMAYa_TRANSLYaTsIYa"
+    }
+  ],
+  "photos": [
+    {
+      "id": "spirit-front",
+      "photo": "gallery/spirit-front.jpg",
+      "title": "Лестница перед собором",
+      "alt": "Две белые башни обрамляют изогнутый фронтон над лестницей.",
+      "caption": "2018. Две белые башни обрамляют изогнутый фронтон над лестницей.",
+      "credit": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_1686.jpg",
+      "year": 2018
+    },
+    {
+      "id": "spirit-side",
+      "photo": "gallery/spirit-side.jpg",
+      "title": "Сбоку от собора",
+      "alt": "Видны зелёная крыша нефа, слуховые окна и нижняя боковая кровля.",
+      "caption": "2018. Видны зелёная крыша нефа, слуховые окна и нижняя боковая кровля.",
+      "credit": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_3644.jpg",
+      "year": 2018
+    },
+    {
+      "id": "spirit-river",
+      "photo": "gallery/spirit-river.jpg",
+      "title": "С берега Свислочи",
+      "alt": "За водой и деревьями слева от центра видны белые башни собора.",
+      "caption": "2011. За водой и деревьями слева от центра видны белые башни собора.",
+      "credit": "Ihar Mahaniok (Monk)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Svislach_and_upper_town_in_Minsk.jpg",
+      "year": 2011
+    },
+    {
+      "id": "spirit-approach",
+      "photo": "gallery/spirit-approach.jpg",
+      "title": "Нижний подход к собору",
+      "alt": "На дальнем плане две башни собора; лестница поднимается выше дороги.",
+      "caption": "2016. На дальнем плане две башни собора; лестница поднимается выше дороги.",
+      "credit": "Bestalex",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk._View_to_Upper_Town_and_Cathedral_of_Holy_Spirit.jpg",
+      "year": 2016
+    },
+    {
+      "id": "spirit-archive",
+      "photo": "gallery/spirit-archive.jpg",
+      "title": "Архивный снимок 1941 года",
+      "alt": "Белые башни собора видны за исторической застройкой.",
+      "caption": "1941. Белые башни собора видны за исторической застройкой.",
+      "credit": "Bundesarchiv, Bild 146-1990-013-27 / неизвестный фотограф",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1990-013-27,_Wei%C3%9Frussland,_Minsk,_polnische_Kirche.jpg",
+      "year": 1941
+    },
+    {
+      "id": "spirit-interior",
+      "photo": "gallery/spirit-interior.jpg",
+      "title": "Внутри собора · фотография",
+      "alt": "Из нефа видны боковые арки, ограждение и иконостас.",
+      "caption": "2019. Из нефа видны боковые арки, ограждение и иконостас.",
+      "credit": "Rakoon",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:20190526_145801_Cathedral_of_Holy_Spirit_in_Minsk.jpg",
+      "year": 2019
+    }
+  ],
+  "views": [
+    {
+      "title": "Подход от ратуши",
+      "detail": "Посмотрите, как башни стоят над склоном и лестницей. Снимок показывает близкий по высоте, но не совпадающий ракурс.",
+      "match": "gallery/spirit-approach.jpg",
+      "pose": [
+        -103,
+        266,
+        2,
+        -55,
+        219,
+        11
+      ]
+    },
+    {
+      "title": "Со стороны Свислочи",
+      "detail": "Силуэт башен со стороны реки. Историческое фото с набережной показывает более широкий контекст, не точку этой камеры.",
+      "match": "gallery/spirit-river.jpg",
+      "pose": [
+        -49,
+        -4,
+        2.2,
+        -53,
+        220,
+        13
+      ]
+    },
+    {
+      "title": "Перед лестницей",
+      "detail": "Поднимите взгляд по ступеням к изогнутому фронтону и верхним ярусам башен.",
+      "match": "gallery/spirit-front.jpg",
+      "pose": [
+        -109,
+        199,
+        2.5,
+        -65,
+        217,
+        14
+      ]
+    },
+    {
+      "title": "Зелёная кровля и башни",
+      "detail": "Сбоку сравните уровень основной крыши с низкой боковой и найдите слуховые окна.",
+      "match": "gallery/spirit-side.jpg",
+      "pose": [
+        -43,
+        261,
+        3,
+        -54,
+        222,
+        13
+      ]
+    }
+  ]
+}

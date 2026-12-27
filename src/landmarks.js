@@ -862,6 +862,22 @@ function holySpirit(g) {
   }
   for (let i = 0; i < 3; i++)
     box(g, stone, 0, 0.075 + i * 0.15, 16.93 - i * 0.17, 4.31 - i * 0.18, 0.15, 1.53 - i * 0.34)
+  // Open stone balustrade seen right of the portal in Ludvig14's frontal photo.
+  // Approximate decoration, not a measured pedestrian route.
+  const terraceZ = 18.18
+  box(g, stone, 7.11, 0.14, 17.38, 7.24, 0.28, 1.94)
+  box(g, bone, 7.11, 0.34, terraceZ, 7.28, 0.12, 0.39)
+  box(g, bone, 7.11, 1.17, terraceZ, 7.28, 0.12, 0.4)
+  for (const x of [3.62, 7.11, 10.6]) {
+    box(g, chalk, x, 0.77, terraceZ, 0.34, 0.78, 0.34)
+    box(g, bone, x, 1.24, terraceZ, 0.48, 0.16, 0.47)
+  }
+  for (const x of [4.17, 4.77, 5.36, 5.95, 6.55, 7.67, 8.26, 8.86, 9.45, 10.05]) {
+    lathe(g, chalk, x, 0.4, terraceZ, [
+      [0.13, 0], [0.13, 0.08], [0.08, 0.2], [0.15, 0.35],
+      [0.09, 0.51], [0.12, 0.63], [0.12, 0.71],
+    ])
+  }
   light(g, 0, 0.48, 16.41, 2.11, 3.06, 0.39, chalk, oak)
   for (const s of sides) column(g, s * 1.48, 16.78, 0.44, 2.59, 0.17)
   arch(g, bone, 0, 3.01, 16.8, 3.88, 1.12, 1.06, 0.53)

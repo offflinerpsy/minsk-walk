@@ -102,3 +102,16 @@
 | Ворота Минска | [Если встать под карнизом](public/gallery/gates-sculptures.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2.jpg>) |
 | Ворота Минска | [Из зала вокзала](public/gallery/gates-through-glass.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2_%D0%B2%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4_%D0%B7_%D0%B2%D0%B0%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0.jpg>) |
 | Ворота Минска | [Улица перед башнями](public/gallery/gates-square.jpg) | Wowan1978 · 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:Gate_of_Minsk_architectural_ensemble_at_Pryvakzalnaya_Square.jpg>) |
+
+## Свято-Духов собор · виртуальный визит
+
+Копии для галереи уменьшены и перекодированы без кадрирования.
+
+| Файл в `public/gallery/` | Автор и лицензия | Карточка источника |
+| --- | --- | --- |
+| `spirit-front.jpg` | Ludvig14 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Фронтальный вид, 2018](https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_1686.jpg) |
+| `spirit-side.jpg` | Ludvig14 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Боковой вид, 2018](https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_3644.jpg) |
+| `spirit-river.jpg` | Ihar Mahaniok (Monk) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Свислочь и Верхний город, 2011](https://commons.wikimedia.org/wiki/File:Svislach_and_upper_town_in_Minsk.jpg) |
+| `spirit-approach.jpg` | Bestalex · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Вид на собор снизу, 2016](https://commons.wikimedia.org/wiki/File:Minsk._View_to_Upper_Town_and_Cathedral_of_Holy_Spirit.jpg) |
+| `spirit-archive.jpg` | Bundesarchiv, Bild 146-1990-013-27 / o. Ang. · [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) | [Архивный снимок, 1941](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1990-013-27,_Wei%C3%9Frussland,_Minsk,_polnische_Kirche.jpg) |
+| `spirit-interior.jpg` | Rakoon · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [Неф и иконостас, 2019](https://commons.wikimedia.org/wiki/File:20190526_145801_Cathedral_of_Holy_Spirit_in_Minsk.jpg) |

@@ -3,6 +3,7 @@ import hall from '../data/visit-town-hall.json' with { type: 'json' }
 import church from '../data/visit-red-church.json' with { type: 'json' }
 import station from '../data/visit-station.json' with { type: 'json' }
 import gates from '../data/visit-gates.json' with { type: 'json' }
+import spirit from '../data/visit-holy-spirit.json' with { type: 'json' }
 import terminal from '../data/station-gallery.json' with { type: 'json' }
 import square from '../data/independence-gallery.json' with { type: 'json' }
 import street from '../data/street-gallery.json' with { type: 'json' }
@@ -54,7 +55,7 @@ function prepare(raw) {
       p.lon,
   }
 }
-export const visits = [station, gates, church, hall, opera].map(prepare)
+export const visits = [station, gates, church, hall, opera, spirit].map(prepare)
 export const visitFor = (id) => visits.find((v) => v.id === id)
 export function pairedView(v, photo, angle) {
   const file = v.photos[photo].photo
