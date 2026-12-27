@@ -1,24 +1,5 @@
 [
   {
-    "id": "freedom",
-    "title": "Площадь Свободы",
-    "lat": 53.903289,
-    "lon": 27.556542,
-    "address": "Верхний город",
-    "text": "Встаньте так, чтобы видеть ратушу и Гостиный двор. Между ними помещается ещё одна, совсем маленькая площадь. Так был устроен Высокий рынок, где торговали горожане. Позднее площадь называли Соборной.",
-    "sources": [
-      "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=77",
-      "https://hellominsk.by/attraction/upper-town"
-    ],
-    "photo": "photos/freedom.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Minsk_Freedom_square.jpg",
-    "photoCredit": "Maks Karochkin · CC BY 2.0",
-    "photoLicense": "https://creativecommons.org/licenses/by/2.0/",
-    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Svabody_Square,_Minsk",
-    "photoTitle": "Minsk Freedom square.jpg",
-    "photoAlt": "Белые башни Свято-Духова собора и аркады у площади Свободы."
-  },
-  {
     "id": "town-hall",
     "title": "Минская ратуша",
     "lat": 53.90355,
@@ -36,6 +17,25 @@
     "photoCollection": "https://commons.wikimedia.org/wiki/Category:City_Hall,_Minsk",
     "photoTitle": "Miensk - Ratuša.jpg",
     "photoAlt": "Белая ратуша с колоннами и часовой башней, за ней видны две башни костёла."
+  },
+  {
+    "id": "freedom",
+    "title": "Площадь Свободы",
+    "lat": 53.903289,
+    "lon": 27.556542,
+    "address": "Верхний город",
+    "text": "Встаньте так, чтобы видеть ратушу и Гостиный двор. Между ними помещается ещё одна, совсем маленькая площадь. Так был устроен Высокий рынок, где торговали горожане. Позднее площадь называли Соборной.",
+    "sources": [
+      "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=77",
+      "https://hellominsk.by/attraction/upper-town"
+    ],
+    "photo": "photos/freedom.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Minsk_Freedom_square.jpg",
+    "photoCredit": "Maks Karochkin · CC BY 2.0",
+    "photoLicense": "https://creativecommons.org/licenses/by/2.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Svabody_Square,_Minsk",
+    "photoTitle": "Minsk Freedom square.jpg",
+    "photoAlt": "Белые башни Свято-Духова собора и аркады у площади Свободы."
   },
   {
     "id": "mary",

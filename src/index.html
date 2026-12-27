@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Мінск · Прогулка по городу</title>
+<meta name="description" content="Открытый трёхмерный путеводитель по Минску. Пройдите от Ратуши до Свислочи, загляните в Троицкое предместье и сравните город с фотографиями.">
+<meta name="theme-color" content="#183e3d"><link rel="icon" href="data:,">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main>
+<canvas id="world" aria-label="Трёхмерная прогулка по Минску"></canvas>
+<img id="still" alt="" hidden>
+<div id="shade"></div>
+<div id="pins"></div>
+<header>
+<button id="brand" title="К Ратуше" aria-label="Мінск, к Ратуше">
+<svg class="seal" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9" aria-hidden="true">
+<path d="M4 38h42M7 35V24l12-5h12l12 5v11M6 25h8m22 0h8M19 19v-3h12v3M20 16V9h10v7M18 9l7-5 7 5H18ZM25 4V1M11 29v6m28-6v6M14 26l11-6 11 6H14ZM17 29v6m5-6v6m6-6v6m5-6v6M7 42c6-5 13 5 19 0s12 5 18 0M10 46c6-4 11 4 17 0s10 4 14 0"/><circle cx="25" cy="12.6" r="1.6"/>
+</svg><span>Мінск</span></button>
+<div id="searchBox"><div class="glass search"><i data-icon="search"></i><input id="query" type="search" autocomplete="off" placeholder="Найти место или улицу" aria-label="Найти место или улицу"><kbd>/</kbd><button class="circle" id="cancel" aria-label="Закрыть поиск" data-icon="x"></button></div><div id="results" class="glass" hidden></div></div>
+<div class="tools">
+<button id="mobileSearch" class="glass circle" data-icon="search" aria-label="Найти место"></button>
+<button id="time" class="glass" title="Время суток · T"><i data-icon="sun"></i><span>День</span></button>
+<button id="full" class="glass circle" title="На весь экран" aria-label="На весь экран" data-icon="full"></button>
+<button id="help" class="glass circle" title="Помощь и о проекте" aria-label="Помощь и о проекте" data-icon="info"></button>
+</div>
+</header>
+<div id="notice" role="status" hidden></div>
+<section id="place" class="glass" aria-label="Выбранное место">
+<button id="read"><img alt="" id="thumb"><span><small id="district"></small><strong id="name"></strong><span id="more">О месте <i data-icon="book"></i></span></span></button>
+<div class="tourbar"><button id="tour"><i data-icon="route"></i>Экскурсия</button><span id="count"></span><button id="prev" aria-label="Предыдущее место" data-icon="left"></button><button id="next" aria-label="Следующее место" data-icon="right"></button></div>
+</section>
+<nav class="glass" aria-label="Режим прогулки">
+<button id="walk"><i data-icon="walk"></i>Пешком</button><button class="on" id="fly"><i data-icon="fly"></i>Полёт</button><button id="map"><i data-icon="map"></i>Карта</button>
+</nav>
+<div id="stick"><div></div></div>
+<button id="mini" aria-label="Открыть карту Минска" title="Открыть карту · M"><canvas id="compass" width="352" height="352"></canvas><b>С</b><i data-icon="expand"></i></button>
+<div id="zoom" class="glass"><button id="up" aria-label="Подняться" data-icon="plus"></button><button id="down" aria-label="Опуститься" data-icon="minus"></button></div>
+<div id="fallback" hidden>Режим видовых точек · WebGL 2 недоступен</div>
+<a id="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© Участники OpenStreetMap</a>
+<section id="atlas" hidden><canvas id="bigmap"></canvas><div id="labels"></div><div id="atlasTop" class="glass"><b>Карта Минска</b><span>Выберите место</span><button class="circle" id="closeMap" aria-label="Закрыть карту" data-icon="x"></button></div>
+<div id="mapControls" class="glass"><button id="in" aria-label="Приблизить" data-icon="plus"></button><button id="out" aria-label="Отдалить" data-icon="minus"></button><button id="home" aria-label="К моему положению" data-icon="locate"></button></div>
+</section>
+<dialog id="dialog"><button id="close" class="circle glass" aria-label="Закрыть" data-icon="x"></button><article id="article"></article></dialog>
+<div id="loading"><b>Мінск</b><span>Собираем город…</span></div>
+</main>
+<noscript>Для прогулки включите JavaScript.</noscript>
+<script>/*APP*/</script></body></html>

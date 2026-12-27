@@ -1,0 +1,478 @@
+import * as T from 'three'
+import { icon } from './icons.js'
+import { startWorld } from './world.js'
+import { atlas } from './atlas.js'
+import { views } from './views.js'
+import { city, ground, points, clamp } from './geo.js'
+
+const $ = (id) => document.getElementById(id)
+const app = $('world'),
+  dialog = $('dialog'),
+  article = $('article'),
+  query = $('query'),
+  search = $('searchBox'),
+  header = document.querySelector('header')
+let place =
+    points.find((p) => p.id === location.hash.substring(1)) || points.find((p) => p.id === 'town-hall'),
+  world,
+  fly = true,
+  phase = 0,
+  route = null,
+  modeMoved = false,
+  serial = 0,
+  noticeTimer
+const repo = 'https://github.com/offflinerpsy/minsk-walk'
+const esc = (t) => String(t).replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';')
+const dist = (p, x, z) => Math.hypot(p.x - x, p.z - z)
+const link = (url, label) =>
+  '<a target="_blank" rel="noopener noreferrer" href="' + esc(url) + '">' + esc(label) + '</a>'
+const district = (p) =>
+  ['trinity', 'bogdanovich'].includes(p.id)
+    ? 'Троицкое предместье'
+    : p.id === 'island'
+      ? 'Свислочь'
+      : p.id === 'opera'
+        ? 'Театральный сквер'
+        : 'Верхний город'
+function note(message) {
+  clearTimeout(noticeTimer)
+  $('notice').hidden = false
+  $('notice').textContent = message
+  noticeTimer = setTimeout(() => ($('notice').hidden = true), 3000)
+}
+function popup(html, klass = '') {
+  article.innerHTML = html
+  dialog.className = klass
+  article.scrollTop = 0
+  if (!dialog.open) dialog.showModal()
+  world?.reset()
+}
+function close() {
+  if (dialog.open) dialog.close()
+}
+$('close').onclick = close
+dialog.onclick = (e) => {
+  if (e.target === dialog) close()
+}
+function story() {
+  let p = place
+  popup(
+    '<img alt="' +
+      esc(p.photoAlt) +
+      '" src="' +
+      ASSETS[p.photo] +
+      '"><div class="body"><h2>' +
+      esc(p.title) +
+      '</h2><p class="meta">' +
+      esc(p.address) +
+      '</p><p>' +
+      esc(p.text) +
+      '</p><p class="note">Фото · ' +
+      link(p.photoPage, p.photoTitle) +
+      '<br>' +
+      link(p.photoLicense, p.photoCredit) +
+      '</p><p class="note">' +
+      p.sources.map((u, i) => link(u, 'Источник ' + (i + 1))).join(' · ') +
+      ' · ' +
+      link(
+        'https://www.openstreetmap.org/?mlat=' +
+          p.lat +
+          '&mlon=' +
+          p.lon +
+          '#map=18/' +
+          p.lat +
+          '/' +
+          p.lon,
+        'На карте OSM',
+      ) +
+      '</p><button id="there">' +
+      icon(fly ? 'walk' : 'fly') +
+      (fly ? 'Посмотреть с улицы' : 'Подняться над городом') +
+      '</button></div>',
+  )
+  $('there').onclick = () => {
+    close()
+    modeMoved = false
+    switchMode(!fly)
+  }
+}
+function about() {
+  popup(
+    '<div class="body"><h2>Гуляем па Мінску</h2><p>От площади Свободы до Троицкого предместья и Большого театра. Выбирайте место на карте или откройте экскурсию по всем ' +
+      points.length +
+      ' остановкам.</p>' +
+      (world
+        ? '<p>Тяните мышью, чтобы осмотреться. Идите или летите клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. Удерживайте Shift для ускорения. Колесо меняет высоту в полёте. На телефоне используйте круг слева и проводите пальцем по экрану.</p><p><kbd>F</kbd> Сменить режим · <kbd>M</kbd> Карта<br><kbd>T</kbd> Время суток · <kbd>I</kbd> О месте<br><kbd>Q</kbd> Ниже · <kbd>E</kbd> Выше</p>'
+        : '<p>В этом браузере не удалось запустить WebGL 2. Открыты заранее отрисованные виды из 3D-сцены. Выбирайте места, переключайтесь между землёй и высотой, сравнивайте с фотографиями. Для свободного движения нужен WebGL 2.</p>') +
+      '<p class="note">Версия 0.1 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
+      link(repo, 'GitHub') +
+      ' · ' +
+      link(repo + '/blob/main/SOURCES.md', 'Данные и лицензии') +
+      '</p><button id="suggest">Предложить место</button></div>',
+  )
+  $('suggest').onclick = () =>
+    window.open(repo + '/issues/new?template=place.yml', '_blank', 'noopener,noreferrer')
+}
+$('help').onclick = about
+$('read').onclick = story
+const map = atlas((p) => select(p), jump)
+function jump(x, z) {
+  if (!world) {
+    let p = points.reduce((a, b) => (dist(a, x, z) < dist(b, x, z) ? a : b))
+    select(p)
+    note('Ближайшая видовая точка')
+    return
+  }
+  stopTour()
+  modeMoved = true
+  world.jump(x, z)
+  place = points.reduce((a, b) => (dist(a, x, z) < dist(b, x, z) ? a : b))
+  card()
+}
+function card() {
+  let p = place
+  $('name').textContent = p.title
+  $('district').textContent = district(p)
+  $('thumb').src = ASSETS[p.photo]
+  $('count').textContent = points.indexOf(p) + 1 + ' / ' + points.length
+  $('walk').classList.toggle('on', !fly)
+  $('fly').classList.toggle('on', fly)
+  $('walk').setAttribute('aria-pressed', !fly)
+  $('fly').setAttribute('aria-pressed', fly)
+  $('zoom').hidden = !fly || !world
+  if (!world) {
+    const [x, z, h, X, Z, t, u, v] = views[p.id] || [
+      p.x - 35,
+      p.z + 35,
+      40,
+      p.x,
+      p.z,
+      0,
+      p.x - 12,
+      p.z + 12,
+    ]
+    const a = fly ? x : u,
+      b = fly ? z : v
+    $('still').src = ASSETS[(fly ? 'views/' : 'street/') + p.id + '.jpg'] || ASSETS[p.photo]
+    $('still').alt = p.title
+    map.update(a, b, Math.atan2(a - X, b - Z), p, true)
+  }
+}
+function select(p, immediate = false, keep = false) {
+  if (!keep) stopTour()
+  close()
+  endSearch()
+  place = p
+  modeMoved = false
+  card()
+  world?.visit(p, immediate)
+  try {
+    history.replaceState(null, '', '#' + p.id)
+  } catch {}
+}
+function switchMode(next) {
+  if (next === fly) {
+    select(place)
+    return
+  }
+  fly = next
+  world?.mode(fly, modeMoved ? null : place)
+  card()
+}
+function step(n, auto = false) {
+  const i = points.indexOf(place) + n
+  if (auto && i === points.length) {
+    stopTour()
+    note('Экскурсия завершена')
+    return
+  }
+  select(points[(i + points.length) % points.length], false, !!route)
+  if (route) route.next = performance.now() + 11500
+}
+function stopTour() {
+  if (!route) return
+  clearInterval(route.id)
+  route = null
+  $('tour').classList.remove('on')
+  $('tour').innerHTML = icon('route') + 'Экскурсия'
+}
+$('tour').onclick = () => {
+  if (route) {
+    stopTour()
+    return
+  }
+  select(points[0])
+  $('tour').classList.add('on')
+  $('tour').textContent = 'Завершить'
+  route = {
+    next: performance.now() + 11500,
+    id: setInterval(() => {
+      if (document.hidden || dialog.open || !$('atlas').hidden || !$('results').hidden) {
+        route.next = performance.now() + 11000
+        return
+      }
+      if (performance.now() > route.next) step(1, true)
+    }, 300),
+  }
+  note('Откройте карточку, чтобы остановиться и прочитать историю')
+}
+$('prev').onclick = () => step(-1)
+$('next').onclick = () => step(1)
+$('walk').onclick = () => switchMode(false)
+$('fly').onclick = () => switchMode(true)
+$('brand').onclick = () => select(points.find((p) => p.id === 'town-hall'))
+$('time').onclick = () => {
+  if (!world) return
+  phase = (phase + 1) % 3
+  world.light(phase)
+  $('time').innerHTML =
+    icon(['sun', 'dusk', 'night'][phase]) + '<span>' + ['День', 'Закат', 'Ночь'][phase] + '</span>'
+}
+$('full').hidden = !document.fullscreenEnabled
+$('full').onclick = async () => {
+  try {
+    if (document.fullscreenElement) await document.exitFullscreen()
+    else await document.documentElement.requestFullscreen()
+  } catch {
+    note('Полный экран недоступен в этом окне')
+  }
+}
+const norm = (s) => s.toLowerCase().replace(/[ё]/g, 'е').replaceAll('і', 'и').replaceAll('ў', 'у')
+const addresses = city.buildings.filter((b) => b[6] && /[а-яі]/i.test(b[6]))
+function results() {
+  let q = norm(query.value.trim()),
+    list = $('results')
+  list.replaceChildren()
+  list.hidden = false
+  for (let p of points) {
+    if (!norm(p.title + ' ' + p.address + ' ' + district(p)).includes(q)) continue
+    let node = document.createElement('button')
+    node.innerHTML =
+      '<img alt="" src="' +
+      ASSETS[p.photo] +
+      '"><span>' +
+      esc(p.title) +
+      '<small>' +
+      esc(p.address) +
+      '</small></span>'
+    node.onclick = () => select(p)
+    list.append(node)
+  }
+  if (q && world) {
+    let options = new Map()
+    for (let [, w, , p, name] of city.roads)
+      if (name && norm(name).includes(q) && !options.has(name)) options.set(name, [p[0], p[1]])
+    for (let b of addresses) if (norm(b[6]).includes(q)) options.set(b[6], [b.cx, b.cz])
+    for (let [title, [x, z]] of Array.from(options).slice(0, 14)) {
+      if (Math.max(Math.abs(x), Math.abs(z)) > 1459) continue
+      let node = document.createElement('button')
+      node.innerHTML = icon('pin') + esc(title)
+      node.onclick = () => {
+        endSearch()
+        jump(x, z)
+        note(title)
+      }
+      list.append(node)
+    }
+  }
+  if (!list.children.length) list.innerHTML = '<p>Совпадений нет. Попробуйте другое название.</p>'
+}
+function endSearch() {
+  $('results').hidden = true
+  query.blur()
+  query.value = ''
+  header.classList.remove('find')
+}
+query.oninput = query.onfocus = results
+query.onkeydown = (e) => {
+  if (e.code === 'Enter') $('results').querySelector('button')?.click()
+}
+$('mobileSearch').onclick = () => {
+  header.classList.add('find')
+  query.focus()
+}
+$('cancel').onclick = endSearch
+document.addEventListener('pointerdown', (e) => {
+  if (!search.contains(e.target) && !$('mobileSearch').contains(e.target)) endSearch()
+})
+let drag
+app.onpointerdown = (e) => {
+  app.setPointerCapture(e.pointerId)
+  drag = [e.clientX, e.clientY]
+}
+app.onpointermove = (e) => {
+  if (drag) {
+    world.turn(e.clientX - drag[0], e.clientY - drag[1])
+    drag = [e.clientX, e.clientY]
+  }
+}
+app.onlostpointercapture = () => (drag = null)
+app.onwheel = (e) => {
+  e.preventDefault()
+  const q = clamp(e.deltaY, -180, 180)
+  world.translate(0, fly ? -0.03 * q : -0.019 * q, fly ? 0.053 * q : 0)
+}
+for (let [id, delta] of [
+  ['up', 7],
+  ['down', -7],
+])
+  $(id).onclick = () => world.translate(0, 0, delta)
+const stick = $('stick')
+stick.onpointerdown = (e) => {
+  stick.setPointerCapture(e.pointerId)
+  stick.onpointermove(e)
+}
+stick.onpointermove = (e) => {
+  if (!world || !stick.hasPointerCapture(e.pointerId)) return
+  const b = stick.getBoundingClientRect(),
+    x = e.clientX - b.left - b.width / 2,
+    z = b.top + b.height / 2 - e.clientY,
+    l = Math.max(35, Math.hypot(x, z))
+  world.touch.x = x / l
+  world.touch.z = z / l
+  stick.firstElementChild.style.transform = 'translate(' + (x / l) * 31 + 'px,' + (-z / l) * 31 + 'px)'
+}
+stick.onlostpointercapture = () => {
+  world.reset()
+  stick.firstElementChild.style.transform = ''
+}
+addEventListener('keydown', (e) => {
+  if (dialog.open || e.metaKey || e.ctrlKey || e.altKey) return
+  if (e.code === 'Escape') {
+    map.hide()
+    endSearch()
+    stopTour()
+    return
+  }
+  if (document.activeElement === query) return
+  if (e.code === 'KeyM') {
+    map.toggle()
+    return
+  }
+  if (!$('atlas').hidden) return
+  if (e.code === 'Slash') {
+    e.preventDefault()
+    $('mobileSearch').click()
+    return
+  }
+  if (!e.repeat && e.code === 'KeyF') switchMode(!fly)
+  if (!e.repeat && e.code === 'KeyT') $('time').click()
+  if (!e.repeat && e.code === 'KeyI') story()
+  if (e.code === 'Space' && e.target.closest('button')) return
+  if (['ArrowRight', 'ArrowLeft', 'ArrowDown', 'ArrowUp', 'Space'].includes(e.code)) e.preventDefault()
+  if (!world) {
+    if (e.code === 'ArrowLeft') step(-1)
+    if (e.code === 'ArrowRight') step(1)
+    return
+  }
+  world.key(e.code, true)
+})
+addEventListener('keyup', (e) => world?.key(e.code, false))
+addEventListener('blur', () => {
+  drag = null
+  world?.reset()
+})
+addEventListener('hashchange', () => {
+  const p = points.find((p) => p.id === location.hash.substring(1))
+  if (p) select(p)
+})
+const pins = points.map((p) => {
+  let b = document.createElement('button')
+  b.innerHTML = icon('pin') + esc(p.title)
+  b.className = 'pin'
+  b.hidden = true
+  b.onclick = () => select(p)
+  $('pins').append(b)
+  return b
+})
+let lastPin = 0
+function frame(cam, seq, travel) {
+  if (!world) return
+  const { x, z } = cam.position
+  if (seq !== serial) {
+    serial = seq
+    modeMoved = true
+    stopTour()
+    const nearest = points.reduce((a, b) => (dist(a, x, z) < dist(b, x, z) ? a : b))
+    if (place !== nearest && dist(nearest, x, z) < 65 && dist(nearest, x, z) + 14 < dist(place, x, z)) {
+      place = nearest
+      card()
+    }
+  }
+  map.update(x, z, cam.rotation.y, place)
+  if (performance.now() - lastPin < 80) return
+  lastPin = performance.now()
+  let used = []
+  for (let [i, p] of points.entries()) {
+    const node = pins[i]
+    node.hidden = true
+    if (
+      travel ||
+      p === place ||
+      used.length >= 3 ||
+      innerWidth < 670 ||
+      dist(p, x, z) > 320 ||
+      dist(p, x, z) < 30
+    )
+      continue
+    let [, , , a, b, t] = views[p.id] || [0, 0, 0, p.x, p.z, 8]
+    const v = new T.Vector3(a, ground(a, b) + t * 2 + 6, b).project(cam)
+    if (v.z < 0 || v.z >= 1) continue
+    const X = (0.5 + 0.5 * v.x) * innerWidth,
+      Y = (0.5 - 0.5 * v.y) * innerHeight
+    if (
+      X < 143 ||
+      X > innerWidth - 143 ||
+      Y < 157 ||
+      Y > innerHeight - 205 ||
+      Math.abs(X - innerWidth / 2) < 148 ||
+      used.some(([xx, yy]) => Math.abs(X - xx) < 245 && Math.abs(Y - yy) < 65)
+    )
+      continue
+    used.push([X, Y])
+    node.style.left = Math.round(X) + 'px'
+    node.style.top = Math.round(Y) + 'px'
+    node.hidden = false
+  }
+}
+function stillMode() {
+  app.hidden = true
+  $('still').hidden = false
+  $('time').hidden = true
+  $('fallback').hidden = false
+  $('fly').innerHTML = icon('fly') + 'Сверху'
+  $('walk').innerHTML = icon('walk') + 'С улицы'
+  query.placeholder = 'Найти место'
+  world = null
+  document.body.classList.remove('live')
+  $('pins').hidden = true
+  $('loading').hidden = true
+  card()
+}
+function start() {
+  if (!app.getContext('webgl2', { antialias: true, powerPreference: 'high-performance' })) {
+    stillMode()
+    return
+  }
+  try {
+    world = startWorld(app, frame, () => {
+      $('loading').hidden = true
+      document.body.classList.add('live')
+    })
+    select(place, true)
+    app.addEventListener('webglcontextlost', (e) => {
+      e.preventDefault()
+      stillMode()
+    })
+  } catch (err) {
+    console.error(err)
+    stillMode()
+  }
+}
+$('still').onpointerdown = (e) => (drag = [e.clientX, e.clientY])
+$('still').onpointerup = (e) => {
+  if (drag && Math.abs(drag[0] - e.clientX) > 45) step(Math.sign(drag[0] - e.clientX))
+  drag = null
+}
+card()
+requestAnimationFrame(() => requestAnimationFrame(start))

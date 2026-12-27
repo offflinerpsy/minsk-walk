@@ -1,0 +1,50 @@
+import { build } from 'esbuild'
+import { existsSync, readFileSync as read, writeFileSync as write, mkdirSync } from 'node:fs'
+const points = JSON.parse(read('data/places.json', 'utf8'))
+const inline = (p, type) => 'data:' + type + ';base64,' + read(p).toString('base64')
+const ASSETS = {}
+for (let f of [
+  ...points.flatMap((p) => [p.photo, 'views/' + p.id + '.jpg', 'street/' + p.id + '.jpg']),
+  'sky.jpg',
+  'evening.jpg',
+])
+  if (existsSync('public/' + f)) ASSETS[f] = 'public/' + f
+const js = (
+  await build({
+    entryPoints: ['src/main.js'],
+    bundle: true,
+    minify: true,
+    write: false,
+    format: 'iife',
+    target: 'es2022',
+    legalComments: 'inline',
+  })
+).outputFiles[0].text
+let fonts = ['latin', 'cyrillic']
+  .map(
+    (set) =>
+      '@font-face{font-family:Manrope;font-weight:200 800;src:url(' +
+      inline(
+        'node_modules/@fontsource-variable/manrope/files/manrope-' + set + '-wght-normal.woff2',
+        'font/woff2',
+      ) +
+      ') format("woff2");unicode-range:' +
+      (set === 'latin' ? 'U+0000-00FF,U+2000-206F,U+20AC,U+2122' : 'U+0400-04FF,U+2116') +
+      '}',
+  )
+  .join('')
+const credits = ['licenses/three.txt', 'licenses/manrope.txt'].map((p) => read(p, 'utf8')).join('\n')
+const assemble = () =>
+  read('src/index.html', 'utf8')
+    .replace('</head>', () => '<' + '!--\n' + credits.replaceAll('--', '—') + '\n--></head>')
+    .replace('/*STYLE*/', () => fonts + read('src/style.css', 'utf8'))
+    .replace('/*APP*/', () =>
+      ('const ASSETS=' + JSON.stringify(ASSETS) + ';' + js).replace(/<\/script/gi, '<\\/script'),
+    )
+const online = assemble()
+write('index.html', online)
+for (let f of Object.keys(ASSETS)) ASSETS[f] = inline('public/' + f, 'image/jpeg')
+const html = assemble()
+mkdirSync('dist', { recursive: true })
+write('dist/index.html', html)
+console.log('Built offline HTML', Buffer.byteLength(html), 'bytes')

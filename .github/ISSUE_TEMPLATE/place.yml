@@ -1,0 +1,30 @@
+name: Новое место или уточнение
+description: Добавить минское место, поправить историю, фасад или положение на карте
+title: "[Место] "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Что за место?
+      placeholder: Название, улица и номер дома
+    validations:
+      required: true
+  - type: input
+    id: point
+    attributes:
+      label: Координаты или ссылка на карту
+      description: Для ракурса можно отдельно указать, где встать и куда смотреть.
+  - type: textarea
+    id: story
+    attributes:
+      label: Что добавить или исправить?
+      description: Опишите деталь, которую хочется показать, и историю своими словами.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Источник и фотографии
+      description: Укажите ссылки, авторов и лицензии. Не загружайте чужие снимки без разрешения.
+    validations:
+      required: true

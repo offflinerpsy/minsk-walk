@@ -1,0 +1,76 @@
+// Render the same Three.js views to static JPEGs for devices without WebGL2.
+// $CHROME must point to a headless Chromium with SwiftShader available.
+import { build } from 'esbuild'
+import { spawn } from 'node:child_process'
+import { mkdtempSync, writeFileSync, readFileSync, mkdirSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+const work = mkdtempSync(join(tmpdir(), 'minsk-frames-'))
+const source = await build({
+  stdin: {
+    resolveDir: process.cwd(),
+    contents: `
+import {startWorld} from './src/world.js';
+import {points} from './src/geo.js';
+console.log('geometry');const scene=startWorld(document.createElement('canvas'),()=>{},null,true);
+console.log('drawing');await scene.renderFrames(points.filter(p=>chosen.includes(p.id)),street,phase);
+`,
+  },
+  bundle: true,
+  format: 'esm',
+  write: false,
+  minify: true,
+})
+const assets = {}
+for (let f of ['sky.jpg', 'evening.jpg'])
+  assets[f] = 'data:image/jpeg;base64,' + readFileSync('public/' + f).toString('base64')
+const ids = JSON.parse(readFileSync('data/places.json')).map((p) => p.id)
+const chosen = process.argv.length > 2 ? process.argv.slice(2) : ids,
+  street = !!process.env.STREET,
+  phase = Number(process.env.PHASE || 0)
+const out = process.env.FRAMES || 'public/views'
+mkdirSync(out, { recursive: true })
+let page =
+  '<!doctype html><body><script>onerror=function(e){console.error(e)};onunhandledrejection=function(e){console.error(e.reason)};console.log("loading")</script><script type="module">const chosen=' +
+  JSON.stringify(chosen) +
+  ',street=' +
+  street +
+  ',phase=' +
+  phase +
+  ',ASSETS=' +
+  JSON.stringify(assets) +
+  ';' +
+  source.outputFiles[0].text +
+  '</script></body>'
+writeFileSync(join(work, 'frames.html'), page)
+const proc = spawn(process.env.CHROME || 'chromium', [
+  '--headless',
+  '--use-angle=swiftshader',
+  '--enable-unsafe-swiftshader',
+  '--disable-dev-shm-usage',
+  '--disable-background-networking',
+  '--no-first-run',
+  '--user-data-dir=' + join(work, 'profile'),
+  '--enable-logging=stderr',
+  'file://' + join(work, 'frames.html'),
+])
+const timer = setTimeout(() => proc.kill(), 420000)
+const { createInterface } = await import('node:readline')
+let n = 0
+for await (const line of createInterface({ input: proc.stderr })) {
+  let result = line.match(/FRAME ([a-z0-9-]+) data:image\/jpeg;base64,([a-zA-Z0-9+/=]+)/)
+  if (!result) {
+    console.log(line.slice(0, 450))
+    continue
+  }
+  const b = Buffer.from(result[2], 'base64')
+  writeFileSync(join(out, result[1] + '.jpg'), b)
+  console.log(result[1], b.length)
+  if (++n === chosen.length) {
+    proc.kill()
+    break
+  }
+}
+clearTimeout(timer)
+rmSync(work, { recursive: true, force: true, maxRetries: 3 })
+if (n !== chosen.length) throw Error('Incomplete render')
