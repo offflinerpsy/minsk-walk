@@ -1100,7 +1100,29 @@ function saintMary(root) {
   cross(g, 0, 27.51, 16.32, 1.44)
 
   // Entrance stair, balcony, giant order and lantern window.
-  box(g, ivory, 0, 5.44, 19.29, 7.98, 10.86, 4.51)
+  // The oak doors sit behind the street face. The two piers and a spandrel
+  // actually leave a semicircular void; a dark arch painted on a box would
+  // disappear edge-on instead of showing the soffit and side reveals.
+  for (const side of sides)
+    box(g, ivory, side * 2.62, 5.44, 19.29, 2.74, 10.86, 4.51)
+  const crown = [[-1.25, 10.87], [1.25, 10.87]]
+  for (let i = 0; i <= 20; i++) {
+    const a = i * pi / 20
+    crown.push([1.25 * Math.cos(a), 3.49 + 1.25 * Math.sin(a)])
+  }
+  relief(g, ivory, 0, 0, 19.29, crown, 4.51)
+  for (const side of sides)
+    box(g, bone, side * 1.34, 2.23, 21.62, 0.18, 2.53, 0.21)
+  const archivolt = []
+  for (let i = 0; i <= 24; i++) {
+    const a = pi * i / 24
+    archivolt.push([1.43 * Math.cos(a), 3.49 + 1.43 * Math.sin(a)])
+  }
+  for (let i = 24; i >= 0; i--) {
+    const a = pi * i / 24
+    archivolt.push([1.25 * Math.cos(a), 3.49 + 1.25 * Math.sin(a)])
+  }
+  relief(g, bone, 0, 0, 21.62, archivolt, 0.21)
   for (const s of sides) {
     for (const x of [1.63, 4.08]) {
       box(g, stone, s * x, 1.275, 22, 0.97, 2.55, 1.01)
@@ -1113,7 +1135,30 @@ function saintMary(root) {
   }
   for (let j = 0; j < 6; j++)
     box(g, stone, 0, 0.09 + j * 0.18, 22.34 - j * 0.13, 2.87, 0.18, 1.59 - j * 0.26)
-  light(g, 0, 1.06, 21.55, 1.94, 3.42, 0.5, bone, oak)
+  box(g, stone, 0, 0.53, 21.27, 2.5, 1.06, 2.05)
+  // Back face is opaque: no speculative interior behind the door.
+  box(g, shadow, 0, 2.53, 20.29, 2.52, 4.99, 0.22)
+  // The 2022 frontal photograph shows two dark metal leaves, not exposed
+  // brown panels. The crossing grille is deliberately simplified at this scale.
+  arch(g, 0x232827, 0, 1.06, 20.54, 2.24, 3.63, 1.12, 0.13)
+  for (let i = -6; i <= 6; i++) {
+    const x = i / 6.4, h = 2.51 + Math.sqrt(1.12 ** 2 - x ** 2)
+    box(g, iron, x, 1.06 + h / 2, 20.64, i ? 0.028 : 0.07, h, 0.06)
+  }
+  for (let i = 0; i < 18; i++) {
+    const y = 1.13 + i * 0.20, rise = Math.max(0, y - 3.57)
+    box(g, 0x424642, 0, y, 20.64, 2 * Math.sqrt(1.12 ** 2 - rise ** 2), 0.021, 0.05)
+  }
+  for (const side of sides) {
+    const fence = part(g, side * 3.32, 22.72)
+    box(fence, iron, 0, 0.71, 0, 3.36, 0.056, 0.066)
+    box(fence, iron, 0, 2.17, 0, 3.36, 0.052, 0.066)
+    for (let i = -6; i <= 6; i++) {
+      box(fence, iron, 0.26 * i, 1.46, 0, 0.031, 1.83, 0.034)
+      drum(fence, iron, 0.26 * i, 2.42, 0, 0.053, 0.16, 0, 4)
+    }
+    box(fence, stone, -side * 1.73, 1.52, 0, 0.21, 2.31, 0.26)
+  }
   gable(g, bone, 0, 4.82, 21.99, 3.47, 0.67, 1.01)
   light(g, 0, 5.81, 21.55, 2.14, 3.96, 0.36, bone)
   for (const s of sides) {
