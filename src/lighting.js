@@ -8,7 +8,7 @@ export function cameraRayScale(camera) {
   return [2 / m[0], 2 / m[5]]
 }
 export function shadowWidth(height, flying) {
-  return flying ? T.MathUtils.clamp(108 + Math.max(0, height) * 1.18, 115, 254) : 76
+  return flying ? T.MathUtils.clamp(108 + Math.max(0, height) * 1.18, 115, 254) : 54
 }
 export function useDepthPass(width, height, maxSamples, smallDevice) {
   return !smallDevice && width > 0 && height > 0 && maxSamples >= 4 && width * height <= 2150000
@@ -233,4 +233,12 @@ export function qualityWindow(initial = 0) {
     tier = next
     return tier
   }
+}
+
+// Keep the light projection fixed between camera moves. Only re-draw
+// the casters when visible motion justifies the extra pass.
+export function shadowInterval(tier, small, mode, airborne) {
+  if (airborne) return Infinity
+  const day = [140, 240, 520][tier]
+  return Math.max(day, small ? 300 : 0, mode === 2 ? 500 : 0)
 }

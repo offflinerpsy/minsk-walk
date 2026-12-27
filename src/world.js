@@ -1,7 +1,8 @@
+import { stepMotion, strideSpeed } from './steps.js'
 import { installFountain } from './fountain.js'
 import * as T from 'three'
 import { surface as ground, city, edge, walkStep, landing, clamp, houseAt } from './geo.js'
-import { lighting, shadowWidth, qualityWindow } from './lighting.js'
+import { lighting, shadowWidth, shadowInterval, qualityWindow } from './lighting.js'
 import { views } from './views.js'
 import { blocks } from './blocks.js'
 import { landscape } from './landscape.js'
@@ -77,6 +78,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     touch = { x: 0, z: 0 },
     last = 0,
     change = 0
+  let shadowTime = -Infinity
   let shadowPos = new T.Vector3(1e5, 0, 0),
     sun = new T.Vector3()
   function light(mode) {
@@ -101,6 +103,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
     shadowPos.x = 1e5
   }
   light(0)
+  const stride = stepMotion()
+  const still = matchMedia('(prefers-reduced-motion: reduce)')
   const quality = qualityWindow()
   let covered = false
   let tier = 0,
@@ -287,8 +291,10 @@ export function startWorld(canvas, frame, ready, offline = false) {
     let side = axis('KeyD', 'KeyA') + touch.x,
       forward = axis('KeyW', 'KeyS') + touch.z + axis('ArrowUp', 'ArrowDown')
     let up = flying ? axis('KeyE', 'KeyQ') + axis('Space', 'ControlLeft') : 0
-    let s =
-      (dt * (flying ? 29 : 4.7) * (keys.ShiftLeft ? 2.6 : 1)) / Math.max(1, Math.hypot(side, forward))
+    const { x: oldX, z: oldZ } = camera.position
+    const s =
+      (dt * strideSpeed(flying, keys.ShiftLeft || keys.ShiftRight)) /
+      Math.max(1, Math.hypot(side, forward))
     if (side || forward || up) translate(side * s, forward * s, up * s)
     let a = axis('ArrowRight', 'ArrowLeft')
     if (a) turn(dt * a * 440, 0)
@@ -318,9 +324,23 @@ export function startWorld(canvas, frame, ready, offline = false) {
     haze.position.copy(cp)
     move(now / 1000, camera)
     groundLayer.tick(now / 1000, cp, !!trip)
+    if (
+      now - shadowTime >=
+      shadowInterval(tier, innerWidth < 750, solarMode, flying || !!trip || offline)
+    )
+      renderer.shadowMap.needsUpdate = true
+    if (renderer.shadowMap.needsUpdate) shadowTime = now
     time.value = now / 1000
     spray(camera, canvas.height, solarMode)
+    // Apply the step only to the view, never the collision or route position.
+    const lift = stride(
+      Math.hypot(cp.x - oldX, cp.z - oldZ),
+      dt,
+      !flying && !trip && !offline && !still.matches,
+    )
+    cp.y += lift
     optics.draw(scene)
+    cp.y -= lift
     frame(camera, change, !!trip)
     if (ready) {
       ready()

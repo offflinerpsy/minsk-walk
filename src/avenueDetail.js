@@ -147,6 +147,8 @@ const letters = {
   О: '0130414738180701',
   И: '08004840',
   П: '00084840',
+  Я: '40481807051444 2400',
+  Й: '07004740 182738',
 }
 export function lettering(g, text, x, y, z, w, h, c, spacing = 0.76) {
   const step = w / text.length

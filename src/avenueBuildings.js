@@ -1,6 +1,7 @@
 // Only the surveyed street edges get custom elevations. Keep the original
 // footprints, side walls, courtyards, collision data and roof triangles.
 import * as T from 'three'
+import { shopElevation } from './avenueShops.js'
 import { part, line, surface, lettering } from './avenueDetail.js'
 const hotel = 25387608,
   cinema = 25434674
@@ -26,7 +27,7 @@ export function avenueElevation(id, length, u, v, height) {
   const edge = facades
     .get(id)
     ?.find(([w, a]) => Math.abs(length - w) < 0.5 && v * Math.sin(a) - u * Math.cos(a) > 0.999)
-  if (!edge) return null
+  if (!edge) return shopElevation(id, length, u, v, height)
   const g = new T.Group()
   g.name = 'avenue-' + edge[2]
   if (id === hotel) hotelFacade(g, edge[2], length, height)

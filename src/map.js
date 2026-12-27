@@ -1,3 +1,4 @@
+import { paintCurbs } from './curbs.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
 import { views } from './views.js'
@@ -7,7 +8,7 @@ export function canvas(w, h = w) {
   c.height = h
   return c.getContext('2d')
 }
-const roads = city.roads
+export const roads = city.roads
   .map((way) =>
     way[0] === 3 &&
     /^(Зыбицкая улица|улица Кирилла и Мефодия|улица Герцена|Музыкальный переулок)$/.test(way[4])
@@ -183,9 +184,16 @@ export function paint(c, x, z, r, detail, planted) {
     for (const [k, w, , p] of paths) if (k >= 2) stroke(c, p, w + 0.48, '#c8c5bd')
     for (const [k, w, , p] of paths) if (k >= 2) stroke(c, p, w + 0.16, '#47484a')
   }
-  for (const [k, w, , p] of paths)
+  let ribbons = close
+  for (const [k, w, , p] of paths) {
+    if (ribbons && k >= 2) {
+      paintCurbs(c, roads, x, z, r, true)
+      ribbons = false
+    }
     stroke(c, p, w, detail ? ['#cec5b6', '#c8baa6', '#898986', '#707173', '#626569'][k] : '#fffefa')
+  }
   if (close) {
+    paintCurbs(c, roads, x, z, r)
     shadeStreet(c, x, z, r)
     lanes(c, paths, x, z, r + 14)
   }

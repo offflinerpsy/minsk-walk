@@ -88,7 +88,7 @@ function address(view, position, dir) {
     history.replaceState(null, '', url)
   } catch {}
 }
-function catalogue() {
+function catalogue(album = reel?.tour ?? tourFor(place)) {
   if (reel) setPlaying(false)
   showGuide({
     place,
@@ -97,8 +97,9 @@ function catalogue() {
     link,
     esc,
     night: phase === 2,
-    enter: (idx, play) => enterShot(idx, play, tourFor(place)),
-    active: reel?.idx,
+    album,
+    enter: (idx, play) => enterShot(idx, play, album),
+    active: reel?.tour === album ? reel.idx : undefined,
   })
 }
 function presentShot() {
@@ -173,7 +174,7 @@ function enterShot(i, play = false, tour = reel?.tour ?? tourFor(place)) {
     $('beforeShot').onclick = () => enterShot(reel.idx - 1, reel.playing)
     $('afterShot').onclick = () => enterShot(reel.idx + 1, reel.playing)
     $('playShot').onclick = () => (reel.ms >= 10000 ? enterShot(0, true) : setPlaying(!reel.playing))
-    $('shotPhotos').onclick = catalogue
+    $('shotPhotos').onclick = story
     $('leaveShot').onclick = exitShot
   }
   $('leaveShot').innerHTML = icon('x') + (world ? 'Свободно' : 'Выйти')
@@ -233,11 +234,15 @@ function chooseWalk() {
   popup(
     '<section><h2>Маршруты пешком</h2>' +
       cards.join('') +
+      '<button id="showStreet">' +
+      icon('play') +
+      'Минск в деталях · 1 мин</button>' +
       '<button id="showArchitecture">' +
       icon('play') +
       'Проспект за 1 мин 40 с</button></section>',
     'routes',
   )
+  $('showStreet').onclick = () => enterShot(0, !reduceMotion.matches, streetTour)
   $('showArchitecture').onclick = () =>
     enterShot(
       0,
@@ -263,13 +268,17 @@ function openLink() {
       !reduceMotion.matches,
       tours.find((t) => t.key === 'avenue'),
     )
+  else if (launch.get('walk') === 'street') enterShot(0, !reduceMotion.matches, streetTour)
   else if (launch.get('walk') === 'square') enterShot(0, !reduceMotion.matches, tours[0])
   else if (idx !== -1) enterShot(idx, false, tour)
+  else if (launch.get('photos') === 'street' && streetTour.shots.some((s) => s.place === place.id))
+    catalogue(streetTour)
   else if (hasGuide(place) && launch.get('photos') === tourFor(place).key) catalogue()
 }
 function story() {
+  if (reel) setPlaying(false)
   trail.pause()
-  if (hasGuide(place)) return catalogue()
+  if (reel || hasGuide(place)) return catalogue()
   let p = place
   popup(
     '<img alt="' +
@@ -320,7 +329,7 @@ function about() {
       (world
         ? '<p>Тяните мышью, чтобы осмотреться. Идите или летите клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. Удерживайте Shift для ускорения. Колесо меняет высоту в полёте. На телефоне используйте круг слева и проводите пальцем по экрану.</p><p><kbd>F</kbd> Сменить режим · <kbd>M</kbd> Карта<br><kbd>T</kbd> Время суток · <kbd>I</kbd> О месте<br><kbd>Q</kbd> Ниже · <kbd>E</kbd> Выше</p>'
         : '<p>В этом браузере не удалось запустить WebGL 2. Открыты заранее отрисованные виды из 3D-сцены. Выбирайте места, переключайтесь между землёй и высотой, сравнивайте с фотографиями. Для свободного движения нужен WebGL 2.</p>') +
-      '<p class="note">Версия 0.6 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
+      '<p class="note">Версия 0.7 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
       link(repo, 'GitHub') +
       ' · ' +
       link(repo + '/blob/main/SOURCES.md', 'Данные и лицензии') +
@@ -826,8 +835,10 @@ $('still').onpointerup = (e) => {
 card()
 // Show the actual point of arrival during the initial geometry build.
 const initialTrack = tracks.find((t) => t.key === launch.get('walk'))
+const streetTour = tours.find((t) => t.key === 'street')
 const firstShot =
   tours.flatMap((t) => t.shots).find((s) => s.id === launch.get('view')) ??
+  (launch.get('walk') === 'street' ? streetTour.shots[0] : null) ??
   (launch.get('walk') === 'architecture' ? tours.find((t) => t.key === 'avenue').shots[0] : null)
 const poster =
   (firstShot && ASSETS[shotImage(firstShot, phase === 2)]) ||

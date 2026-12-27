@@ -1,3 +1,5 @@
+import streetPhotos from '../data/street-gallery.json' with { type: 'json' }
+import { streetShots } from './streetShots.js'
 import { shots as stationShots } from './square.js'
 import gallery from '../data/station-gallery.json' with { type: 'json' }
 
@@ -19,5 +21,13 @@ export const tours = [
     photos: [...independencePhotos, ...prospectPhotos],
     duration: '1 мин 40 с',
   },
+  {
+    key: 'street',
+    title: 'Минск в деталях',
+    shots: streetShots,
+    photos: [...prospectPhotos.filter((p) => p.id === 'gum-detail'), ...streetPhotos],
+    duration: '1 мин',
+  },
 ]
-export const tourFor = (p) => tours.find((t) => t.shots.some((s) => s.place === p.id))
+export const tourFor = (p) =>
+  tours.find((t) => t.key !== 'street' && t.shots.some((s) => s.place === p.id))

@@ -1,8 +1,11 @@
 import * as T from 'three'
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
-import { rand, ground } from './geo.js'
+import { rand } from './geo.js'
+import { roadHeight } from './curbs.js'
+import { treeFeet } from './treeFoot.js'
 import { forms, specimen } from './treeModels.js'
-import { barkMap, crowns } from './treeTextures.js'
+import { barkRelief } from './bark.js'
+import { crowns } from './treeTextures.js'
 
 // Deform the shadow caster and visible tree identically, including the shared branch anchors.
 function breeze(material, wind, foliage, wash) {
@@ -24,6 +27,12 @@ function breeze(material, wind, foliage, wash) {
       float wave=(.006+.014*gust)*sin(breeze*1.43-phase)+.004*sin(breeze*2.11+phase*1.82);
       float height=max(0.,position.y);
       float flex=wave*height*height;
+      // A shared bend keeps the wood, leaves and shadow attached, even on
+      // neighbouring instances of the same species.
+      float split = .05*sin(phase*12.3);
+      transformed.xz *= 1.+split*sin(9.*height);
+      transformed.x += split*height*height;
+      transformed.z += .025*sin(phase*3.1)*height*height;
       ${
         foliage
           ? `
@@ -124,9 +133,10 @@ export function groves(scene, planted, wash) {
     dummy = new T.Object3D(),
     tint = new T.Color()
   const [detail, silhouette] = crowns()
+  const feet = treeFeet(scene)
   const wind = { value: 0 }
   const bark = breeze(
-    new T.MeshLambertMaterial({ map: barkMap(), vertexColors: true }),
+    new T.MeshLambertMaterial({ ...barkRelief(), vertexColors: true }),
     wind,
     false,
     wash,
@@ -175,7 +185,7 @@ export function groves(scene, planted, wash) {
     const n = q < 0.24 ? 1 : q < 0.52 ? 2 : 0
     tiles
       .get(key)
-      .items.push({ x, z, h, y: ground(x, z), a, w, n, color: forms[n].green[Math.floor(r() * 3)] })
+      .items.push({ x, z, h, y: roadHeight(x, z), a, w, n, color: forms[n].green[Math.floor(r() * 3)] })
   }
   function plant(items, [trunk, crown], near) {
     const trees = [
@@ -221,6 +231,7 @@ export function groves(scene, planted, wash) {
     if (Math.max(Math.abs(x - prevX), Math.abs(z - prevZ)) < 3) return
     prevX = x
     prevZ = z
+    const nearby = []
     const threshold = innerWidth < 750 ? 121 : 144
     for (const district of districts.values()) {
       let dirty = false
@@ -228,6 +239,11 @@ export function groves(scene, planted, wash) {
         const d = (x - tile.x) ** 2 + (z - tile.z) ** 2
         const radius = threshold + (tile.lod === 2 ? 24 : 0)
         const lod = d < radius ** 2 ? 2 : d < (tile.lod ? 958 : 934) ** 2 ? 1 : 0
+        if (d < 101 ** 2)
+          for (const item of tile.items) {
+            const d = (item.x - x) ** 2 + (item.z - z) ** 2
+            if (d < 32 ** 2) nearby.push({ item, d })
+          }
         if (lod === tile.lod) continue
         if (lod === 1 || tile.lod === 1) dirty = true
         release(tile.meshes)
@@ -245,5 +261,6 @@ export function groves(scene, planted, wash) {
         if (items.length) district.meshes = plant(items, [branches, crossed], false)
       }
     }
+    feet(nearby)
   }
 }

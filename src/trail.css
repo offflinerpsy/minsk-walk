@@ -519,6 +519,7 @@ dialog.routes {
   }
 }
 
+#showStreet,
 #showArchitecture {
   border-radius: 15px;
   width: 100%;
@@ -529,6 +530,16 @@ dialog.routes {
   margin-top: 14px;
   font-weight: 750;
 }
+#showStreet:hover,
 #showArchitecture:hover {
   background: #216b5e;
+}
+
+#showArchitecture {
+  background: #f0f5f2;
+  color: #195249;
+  margin-top: 8px;
+}
+#showArchitecture:hover {
+  background: #e2efe8;
 }

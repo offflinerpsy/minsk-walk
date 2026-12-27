@@ -22,6 +22,7 @@ function inspect(T, landscape, blocks, route) {
   const key = (a, b) => a * 2000 + b
   let sampleCount = 0
   for (let i = 1; i < path.length; i++) {
+    if (route.disjoint && i % 2 === 0) continue
     const [x0, z0] = path[i - 1],
       [x1, z1] = path[i]
     const n = Math.ceil(5 * Math.hypot(x1 - x0, z1 - z0))
@@ -121,7 +122,11 @@ import * as T from 'three'
 import { landscape } from './src/landscape.js'
 import { blocks } from './src/blocks.js'
 import { tracks } from './src/trail.js'
-const route=tracks.find(t=>t.key===${JSON.stringify(process.env.TRAIL || 'old-town')})
+import { streetShots } from './src/streetShots.js'
+import { surface } from './src/geo.js'
+const key=${JSON.stringify(process.env.TRAIL || 'old-town')}
+const path=streetShots.flatMap(s=>[s.from,s.to])
+const route=key==='street' ? {disjoint:true,path,marks:path.map(()=>0),floorAt:(_,x,z)=>surface(x,z)}:tracks.find(t=>t.key===key)
 const result = (${inspect.toString()})(T,landscape,blocks,route)
 console.log('WALK_CHECK '+ JSON.stringify(result))
 `,

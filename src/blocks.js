@@ -1,5 +1,6 @@
 import { architecturalLight } from './lighting.js'
 import { independenceLight } from './independenceLight.js'
+import { shopGlassMesh } from './avenueGlass.js'
 import { avenueElevation } from './avenueBuildings.js'
 import { avenueLight, avenueWash } from './avenueDetail.js'
 import { prospect } from './prospect.js'
@@ -194,9 +195,17 @@ function styleFor(b, r) {
             : brick
               ? bay.brick
               : bay.panel
-  const plainRoof = hip ? pick(historic ? slate : steel) : pick([0x888581, 0x918e85, 0x7a7671, 0x827e77])
+  const plainRoof = hip
+    ? pick(historic ? slate : steel)
+    : pick([0x888581, 0x918e85, 0x7a7671, 0x827e77])
   const plainWall = pick(
-    classical ? limestone : historic ? pastels : brick ? [0xc18e74, 0xe2ceae, 0xd9c0ac, 0xc9a287] : ash,
+    classical
+      ? limestone
+      : historic
+        ? pastels
+        : brick
+          ? [0xc18e74, 0xe2ceae, 0xd9c0ac, 0xc9a287]
+          : ash,
   )
   let roof = tint(tags.roof, plainRoof),
     wall = tint(tags.paint, plainWall)
@@ -346,7 +355,9 @@ function block(b, shell, trim, facades) {
       const plinth = Math.min(top - 0.5, base + (s.ornamental ? 0.45 : 0.36))
       const floor = Math.min(base, ground(x, z), ground(X, Z), ground(mx, mz)) - 1.3
       const ceiling =
-        levels > 1 ? plinth + ((top - plinth) / (levels + (shop ? 0.21 : 0))) * (shop ? 1.21 : 1) : top
+        levels > 1
+          ? plinth + ((top - plinth) / (levels + (shop ? 0.21 : 0))) * (shop ? 1.21 : 1)
+          : top
       const upper = wide ? s.panel : bay.stucco
       const lower = shop ? (s.arcade ? bay.arcade : s.ornamental ? bay.shop : bay.retail) : upper
       const foundation = s.ornamental ? 0xa69883 : 0x928b84
@@ -379,7 +390,8 @@ function block(b, shell, trim, facades) {
             if (!s.ornamental) projection(a, width * 0.79, y, 0.14, 0.94, 0xa19d96, true)
             else {
               projection(a, width * 0.72, y, 0.13, 0.32, s.trim, true)
-              for (let d of [-1, 1]) projection(a + width * 0.31 * d, 0.12, sill, y - sill, 0.12, s.trim)
+              for (let d of [-1, 1])
+                projection(a + width * 0.31 * d, 0.12, sill, y - sill, 0.12, s.trim)
             }
           }
         } else bays(0, length, columns)
@@ -551,9 +563,9 @@ function block(b, shell, trim, facades) {
 // Use the same sky for window reflections as for the background. Tag panes at
 // bake time, keeping the architectural models renderable as ordinary meshes.
 const glazing = new Set([
-  0x38474e, 0x334855, 0x434147, 0x504944, 0x48525a, 0x544d48, 0x363e45, 0x45474a, 0x4e5554, 0x405360,
-  0x34424a, 0x465263, 0x566778, 0x617987, 0x71909f, 0x80a1b4, 0x8ab1c8, 0x786252, 0x79594a, 0x90756a,
-  0xae9590, 0xb3b7c8, 0xc6d3d9, 0xa9b5c5, 0x868899,
+  0x38474e, 0x334855, 0x434147, 0x504944, 0x48525a, 0x544d48, 0x363e45, 0x45474a, 0x4e5554,
+  0x405360, 0x34424a, 0x465263, 0x566778, 0x617987, 0x71909f, 0x80a1b4, 0x8ab1c8, 0x786252,
+  0x79594a, 0x90756a, 0xae9590, 0xb3b7c8, 0xc6d3d9, 0xa9b5c5, 0x868899,
 ])
 function landmarkMaterial(sky, phase, clock) {
   const material = new T.MeshLambertMaterial({
@@ -629,7 +641,7 @@ function landmarkMaterial(sky, phase, clock) {
   }
   return material
 }
-function bake(scene, g, stonework) {
+function bake(scene, g, stonework, panes) {
   const finish = []
   g.updateMatrixWorld(true)
   let p = [],
@@ -674,6 +686,11 @@ function bake(scene, g, stonework) {
       let j = geo.index ? geo.index.getX(i) : i
       v.fromBufferAttribute(position, j).applyMatrix4(o.matrixWorld)
       w.fromBufferAttribute(normal, j).applyNormalMatrix(mat)
+      if (panes && o.userData.showcasePane) {
+        panes.positions.push(v.x, v.y, v.z)
+        panes.normals.push(w.x, w.y, w.z)
+        continue
+      }
       p.push(v.x, v.y, v.z)
       n.push(w.x, w.y, w.z)
       c.push(tint.r, tint.g, tint.b)
@@ -742,7 +759,11 @@ export function blocks(scene, skies, clock = { value: 0 }) {
     shell.finish(scene, material)
     trim.finish(scene, material, true)
   }
-  if (studies.children.length) bake(scene, studies, stonework)
+  if (studies.children.length) {
+    const panes = { positions: [], normals: [] }
+    bake(scene, studies, stonework, panes)
+    if (panes.positions.length) scene.add(shopGlassMesh(panes, sky, phase))
+  }
   return (mode) => {
     sky.value = skies[+!!mode]
     phase.value = mode

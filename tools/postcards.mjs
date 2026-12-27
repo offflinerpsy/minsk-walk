@@ -7,7 +7,13 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { shots as stationShots, poseAt } from '../src/square.js'
 import { prospectShots } from '../src/prospectShots.js'
-const shots = process.env.SQUARE === 'avenue' ? prospectShots : stationShots
+import { streetShots } from '../src/streetShots.js'
+const shots =
+  {
+    street: streetShots,
+    avenue: prospectShots,
+    all: [...stationShots, ...prospectShots, ...streetShots],
+  }[process.env.SQUARE] ?? stationShots
 import { tracks, oldTown } from '../src/trail.js'
 const track = tracks.find((t) => t.key === process.env.TRAIL) ?? oldTown
 const trail = !!process.env.TRAIL
@@ -78,6 +84,11 @@ let n = 0
 for await (const line of createInterface({ input: proc.stderr })) {
   let result = line.match(/FRAME ([a-z0-9-]+) data:image\/(?:jpeg|webp);base64,([a-zA-Z0-9+/=]+)/)
   if (!result) {
+    if (line.includes('Uncaught ') || line.includes('THREE.WebGLProgram: Shader Error')) {
+      console.error(line.slice(0, 450))
+      proc.kill()
+      break
+    }
     console.log(line.slice(0, 450))
     continue
   }

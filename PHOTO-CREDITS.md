@@ -55,3 +55,15 @@
 | [Две вывески гостиницы «Минск»](<https://commons.wikimedia.org/wiki/File:Hotel_Minsk_(Minsk,_Belarus).jpg>) | Homoatrox | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) |
 | [Арки кинотеатра «Центральный»](<https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%BF%D0%B0_%D0%BF%D1%80%D0%B0%D1%81%D0%BF%D0%B5%D0%BA%D1%86%D0%B5_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96,_13.jpg>) | IKS | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) |
 | [У витрин ГУМа](<https://commons.wikimedia.org/wiki/File:Minsk,_Belarus_-_panoramio_(504).jpg>) | Svetlov Artem | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0/>) |
+
+## Минск в деталях · 0.7
+
+[Галерея](https://offflinerpsy.github.io/minsk-walk/?photos=street#trinity) использует три фотографии из карточек ГУМа, Ратуши и Троицкого, вид витрин ГУМа из галереи проспекта и пять отдельных работ ниже. Для веб-версии фотографии перекодированы в JPEG с сохранением пропорций и ограничением длинной стороны до 1440 пикселей. Для каждой копии действуют условия соответствующего оригинала.
+
+| Кадр | Автор | Условия | Оригинал |
+| --- | --- | --- | --- |
+| [За прилавком «Центрального»](public/gallery/central-counter.jpg) | Rakoon | [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) | [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:20190526_190159_%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BC_%22%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%22_Minsk_2019.jpg>) |
+| [Портик Ратуши](public/gallery/hall-right.jpg) | DBatura | [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>) | [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:City_Hall,_Minsk2024.jpg>) |
+| [Боковая галерея Ратуши](public/gallery/hall-columns.jpg) | Gruszecki | [Общественное достояние](<https://commons.wikimedia.org/wiki/File:Minsk_Town_Hall1.JPG#Licensing>) | [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Minsk_Town_Hall1.JPG>) |
+| [Излучина Свислочи](public/gallery/trinity-sky.jpg) | Vadim Sazanovich | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>) | [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Minsk._A_view_of_Svislach_river.jpg>) |
+| [Внутри Троицкого предместья](public/gallery/trinity-house.jpg) | Homoatrox | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) | [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_%28Minsk%2C_February_2020%29_p25.jpg>) |

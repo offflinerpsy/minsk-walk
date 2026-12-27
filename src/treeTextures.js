@@ -61,9 +61,31 @@ function twig(c, r, type) {
         '%)'
       c.beginPath()
       c.moveTo(u - dx, v - dy)
-      c.quadraticCurveTo(u + dy * k, v - dx * k, u + dx, v + dy)
+      c.bezierCurveTo(
+        u - 0.75 * dx + dy * k,
+        v - 0.75 * dy - dx * k,
+        u + 0.24 * dx + 0.8 * dy * k,
+        v + 0.24 * dy - 0.8 * dx * k,
+        u + dx,
+        v + dy,
+      )
       c.quadraticCurveTo(u - dy * k * 1.3, v + dx * k * 1.3, u - dx, v - dy)
       c.fill()
+      if (l > 5.1) {
+        // Offset the fold towards the stem. The two halves catch different light.
+        c.beginPath()
+        c.moveTo(u - dx, v - dy)
+        c.quadraticCurveTo(u + 0.12 * dy, v - 0.12 * dx, u + dx, v + dy)
+        c.quadraticCurveTo(u - dy * k * 1.3, v + dx * k * 1.3, u - dx, v - dy)
+        c.fillStyle = '#193b2145'
+        c.fill()
+        c.beginPath()
+        c.moveTo(u - 1.26 * dx, v - 1.26 * dy)
+        c.lineTo(u + 0.64 * dx, v + 0.64 * dy)
+        c.lineWidth = 0.51
+        c.strokeStyle = '#f5ec9c9e'
+        c.stroke()
+      }
     }
   }
 }
@@ -76,8 +98,10 @@ function foliage(c) {
 }
 
 export function crowns() {
-  const c = canvas(640),
+  const side = innerWidth < 750 ? 320 : 512
+  const c = canvas(side * 2),
     r = rand(3207)
+  c.scale(side / 320, side / 320)
   for (let i = 0; i < 4; i++) {
     c.save()
     c.translate((i % 2) * 320, (i >> 1) * 320)
@@ -96,10 +120,10 @@ export function crowns() {
     const size = 83 + r() * 74
     far.drawImage(
       c.canvas,
-      (j % 2) * 320,
-      (j % 4 >> 1) * 320,
-      320,
-      320,
+      (j % 2) * side,
+      (j % 4 >> 1) * side,
+      side,
+      side,
       -size / 2,
       -size / 2,
       size,
@@ -108,37 +132,4 @@ export function crowns() {
     far.restore()
   }
   return [foliage(c), foliage(far)]
-}
-
-// Bark ridges and narrow shadowed fissures. Each stroke wraps across atlas edges.
-export function barkMap() {
-  const c = canvas(256, 512),
-    r = rand(142)
-  c.fillStyle = '#928a7c'
-  c.fillRect(0, 0, 256, 512)
-  for (let k = 0; k < 2700; k++) {
-    const x = r() * 256,
-      y = r() * 512,
-      w = 0.5 + r() * 3.2,
-      h = 5 + r() * 65,
-      dx = r() * 9 - 4.5,
-      bend = r() * 11 - 5.5
-    c.strokeStyle = r() < 0.65 ? '#382d269c' : '#f0ecdb70'
-    c.lineWidth = w
-    c.beginPath()
-    for (const u of [x, x > 128 ? x - 256 : x + 256]) {
-      for (const v of [y, y - 512]) {
-        c.moveTo(u, v)
-        c.bezierCurveTo(u + bend, v + 0.43 * h, u - bend, v + 0.66 * h, u + dx, v + h)
-      }
-    }
-    c.stroke()
-  }
-  for (let i = 0; i < 13500; i++) {
-    c.fillStyle = r() < 0.5 ? '#1b160f6a' : '#e8e3d964'
-    c.fillRect(256 * r(), 512 * r(), 1 + r(), 1 + 3 * r())
-  }
-  const map = texture(c)
-  map.anisotropy = 2
-  return map
 }

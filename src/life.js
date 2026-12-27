@@ -2,6 +2,7 @@ import { pass, blockedSurface, city as map, islandSpan, spanWidth } from './geo.
 import { createBus } from './additions/maz203.js'
 import * as models from './lifeModels.js'
 import { shape } from './lifeModels.js'
+import { gumStreams, gumDistance, gumSignal } from './lifeJunction.js'
 import * as T from 'three'
 
 // Some residential ways in the old town are part of the pedestrian precinct.
@@ -182,21 +183,23 @@ export function addLife(scene, city, ground) {
       specular: 0x737a86,
       shininess: 52,
     })
-  const body = batch(
-    shape((loft) => {
-      loft(
-        0xffffff,
-        [0.19, 0.82, -2.1, 2.08, 0.15],
-        [0.42, 0.91, -2.18, 2.18, 0.13],
-        [0.85, 0.865, -2.13, 2.09, 0.16],
-        [0.91, 0.834, -2.014, 1.99, 0.163],
-      )
-      loft(0xffffff, [1.38, 0.69, -1.15, 0.5, 0.047], [1.46, 0.64, -1.1, 0.46, 0.073])
-    }),
+  const body = batch(shape(models.carBody(false)), maxCars, gloss())
+  const estate = batch(shape(models.carBody(true)), maxCars, gloss())
+  const trim = batch(shape(models.carTrim), maxCars, gloss())
+  const estateTrim = batch(
+    shape((...args) => models.carTrim(...args, true)),
     maxCars,
     gloss(),
   )
-  const trim = batch(shape(models.carTrim), maxCars, gloss())
+  const brakes = batch(
+    shape(models.brakeLights),
+    maxCars,
+    new T.MeshBasicMaterial({ vertexColors: true, side: T.DoubleSide }),
+  )
+  const signalCase = batch(shape(models.signalCase), 4)
+  const signalLight = batch(new T.CircleGeometry(0.105, 16), 4, new T.MeshBasicMaterial())
+  const signalColors = { green: 0x26f29f, amber: 0xffbd28, red: 0xff2f21 }
+  const signalHeights = { green: 2.7, amber: 3.01, red: 3.32 }
   const rims = batch(shape(models.spokes), maxCars * 2)
   const bus = batch(shape(models.busBody), maxCars, gloss())
   const busWindows = batch(shape(models.busTrim), maxCars, gloss())
@@ -254,6 +257,7 @@ export function addLife(scene, city, ground) {
   const head = [0, 1, 2, 3].map((i) => batch(shape(models.portrait(i)), nearPeople))
   const sleeve = batch(shape(models.sleeve), nearPeople * 2)
   const cuff = batch(shape(models.cuff), nearPeople * 2)
+  const phone = batch(shape(models.phone), nearPeople)
   const hand = batch(shape(models.hand), nearPeople * 2)
   const thigh = batch(shape(models.thigh), nearPeople * 2)
   const calf = batch(shape(models.calf), nearPeople * 2)
@@ -297,6 +301,7 @@ export function addLife(scene, city, ground) {
   const pick = (p) => p[Math.floor(rand() * p.length)]
   for (const car of [true, false]) {
     const lines = routes(city.roads, car)
+    const streetLines = lines.length
     if (!car && city === map) {
       // The station forecourt, and paths over open paved areas at Independence Square.
       // Treat these short links separately from the citywide through-routes.
@@ -315,7 +320,7 @@ export function addLife(scene, city, ground) {
         ),
       )
     }
-    for (const route of lines) {
+    for (const [index, route] of lines.entries()) {
       const first = route.edges[0]
       const reversible = !car || (!first.oneway && first.w >= 5.6)
       const speed = car ? (first.kind === 4 ? 8.3 : 5.8) + rand() * 2.7 : 1.09 + rand() * 0.41
@@ -347,12 +352,51 @@ export function addLife(scene, city, ground) {
           })
         }
       }
+      // Preserve the base seed and route speeds. Paired walkers keep their
+      // relative positions but have different proportions and step periods.
+      if (!car && city === map) {
+        // The two wide paved walks along the GUM frontage are drawn
+        // as 2 m OSM centrelines; a second walker fits beside the first.
+        const shops = (first.x === 47.5 && first.z === 758.7) || (first.x === 122.2 && first.z === 745.4)
+        const wide = index >= streetLines || route.edges.every((e) => !e.deck && e.w >= 2.5)
+        for (const a of actors.slice()) {
+          if ((wide && a.phase < 0.38) || (shops && a.phase > 0.55 && a.phase < 0.76)) {
+            a.partner = -1
+            actors.push({
+              ...a,
+              partner: 1,
+              offset: a.offset + 0.18 * a.dir,
+              lane: 0.82,
+              style: (a.style + 1) % 4,
+              scale: 2.07 - a.scale,
+              color: coats[(coats.indexOf(a.color) + 3) % coats.length],
+              pack: 0,
+              phase: (a.phase + 0.5) % 1,
+              trousers: 0x434b58,
+            })
+          } else a.phone = a.phase > 0.77
+        }
+      }
       route.car = car
       route.actors = actors
       paths.push(route)
     }
   }
 
+  const signals = city === map ? gumStreams(paths) : []
+  // Expand the lookup once so each moving walker needs one cell query.
+  const posts = new Map()
+  const cell = (x, z) => Math.floor(x / 12) * 1000 + Math.floor(z / 12)
+  function post(x, z) {
+    for (let i = Math.floor((x - 3) / 12); i <= Math.floor((x + 3) / 12); i++)
+      for (let j = Math.floor((z - 3) / 12); j <= Math.floor((z + 3) / 12); j++) {
+        const id = 1000 * i + j
+        if (!posts.has(id)) posts.set(id, [])
+        posts.get(id).push({ x, z })
+      }
+  }
+  if (city === map) for (const [x, z] of city.lamps) post(x, z)
+  for (const { x, z } of signals) post(x, z)
   let reveal = 1
   function draw(mesh, x, y, z, yaw, pitch = 0, w = 1, h = w, d = w, color = null, roll = 0) {
     dummy.position.set(x, y, z)
@@ -375,6 +419,11 @@ export function addLife(scene, city, ground) {
   ]
   const pose = {}
   body.name = 'Car paint'
+  estate.name = 'Estate paint'
+  brakes.name = 'Brake lights'
+  signalCase.name = 'Signal housings'
+  signalLight.name = 'Signal aspects'
+  phone.name = 'Phones'
   bus.name = 'City bus'
   torso.name = 'Jackets'
   thigh.name = 'Thighs'
@@ -390,11 +439,30 @@ export function addLife(scene, city, ground) {
     camera.updateWorldMatrix(true, false)
     clip.setFromProjectionMatrix(m.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse))
     const { x: cx, y: cy, z: cz } = pos.setFromMatrixPosition(camera.matrixWorld)
-    for (const { car, minX, minZ, maxX, maxZ, edges, len, actors } of paths) {
+    reveal = 1
+    for (const { axis, x, z, yaw } of signals) {
+      if ((x - cx) ** 2 + (z - cz) ** 2 > 165 ** 2) continue
+      const y = ground(x, z),
+        aspect = gumSignal(seconds, axis)
+      draw(signalCase, x, y, z, yaw)
+      draw(
+        signalLight,
+        x + Math.sin(yaw) * 0.11,
+        y + signalHeights[aspect],
+        z + Math.cos(yaw) * 0.11,
+        yaw,
+        0,
+        1,
+        1,
+        1,
+        signalColors[aspect],
+      )
+    }
+    for (const { car, minX, minZ, maxX, maxZ, edges, len, actors, controlled } of paths) {
       const radius = car ? 340 : 190
       if (cx + radius < minX || cx - radius > maxX || cz + radius < minZ || cz - radius > maxZ) continue
       for (const a of actors) {
-        let d = (seconds * a.speed + a.offset) % len
+        let d = controlled ? gumDistance(seconds, a) : (seconds * a.speed + a.offset) % len
         if (d < 0) d += len
         let i = 0
         while (i < edges.length - 1 && edges[i].end < d) i++
@@ -413,15 +481,34 @@ export function addLife(scene, city, ground) {
           u /= norm
           v /= norm
         }
-        const side = car
+        let side = car
           ? laneOffset(e, a.lane, dir)
           : dir *
             (0.343 + a.lane * 0.211) *
             (e.deck
               ? 1 + (spanWidth / 4) * Math.min(1, t / 5, (e.len - t) / 5)
               : Math.min(1, e.w / 1.58))
-        const x = e.x + t * e.u - side * v,
+        if (a.partner) side = dir * (a.partner === 1 ? 1.005 : 0.321)
+        if (controlled && neighbor) {
+          // Smooth lane shifts near the change in carriageway width.
+          const f = Math.max(0, 0.5 - Math.min(t, e.len - t) / 12)
+          if (f) side += f * (laneOffset(neighbor, a.lane, dir) - side)
+        }
+        let x = e.x + t * e.u - side * v,
           z = e.z + t * e.v + side * u
+        if (!car) {
+          const fixtures = posts.get(cell(x, z))
+          if (fixtures)
+            for (const pole of fixtures) {
+              const along = (x - pole.x) * u + (z - pole.z) * v
+              const across = (z - pole.z) * u - (x - pole.x) * v
+              if (Math.abs(along) > 2.6 || Math.abs(across) >= 0.84) continue
+              const weight = 0.5 + 0.5 * Math.cos((Math.PI * along) / 2.6)
+              const step = ((across < 0 ? -0.84 : 0.84) - across) * weight
+              x -= v * step
+              z += u * step
+            }
+        }
         const flat = (x - cx) ** 2 + (z - cz) ** 2
         if (flat > radius * radius) continue
         const y = ground(x, z) + 0.025
@@ -483,8 +570,20 @@ export function addLife(scene, city, ground) {
             draw(bus, x, y, z, angle, pitch, 1.016, 1, busScale, color)
             draw(busWindows, x, y, z, angle, pitch, 1.016, 1, busScale)
           } else {
-            draw(body, x, y, z, angle, pitch, 1, s, s, color)
-            draw(dist < 110 ** 2 ? trim : farTrim, x, y, z, angle, pitch, 1, s, s)
+            const longRoof = dist < 110 ** 2 && actor.style === 2
+            draw(longRoof ? estate : body, x, y, z, angle, pitch, 1, s, s, color)
+            draw(
+              longRoof ? estateTrim : dist < 110 ** 2 ? trim : farTrim,
+              x,
+              y,
+              z,
+              angle,
+              pitch,
+              1,
+              s,
+              s,
+            )
+            if (actor.braking) draw(brakes, x, y, z, angle, pitch, 1, s, s)
             if (dist < 53 ** 2)
               for (const offset of [-1.4, 1.39]) {
                 const f = s * (Math.cos(pitch) * offset + Math.sin(pitch) * 0.33)
@@ -551,17 +650,29 @@ export function addLife(scene, city, ground) {
           }
           continue
         }
-        const twist = swing * 0.09
-        const look = 0.17 * Math.sin(seconds * 0.854 + actor.phase * 13)
-        draw(torso, x, hip, z, angle + twist, 0.042, s, s, s, color)
-        if (actor.pack) draw(pack, x, hip, z, angle + twist, 0.042, s, s, s, actor.pack)
+        const turn = Math.sin(seconds * 0.87 + actor.phase * 10)
+        const talk = actor.partner ? 0.5 + 0.5 * turn : 0
+        const tilt = actor.phone ? 0.4 + 0.09 * turn : talk * 0.025
+        const twist = swing * 0.09 + (actor.partner || 0) * talk * 0.115
+        const look = actor.phone
+          ? -0.26
+          : actor.partner
+            ? actor.partner * (0.08 + talk * 0.62)
+            : 0.19 * turn
+        const lean = actor.phone ? 0.105 : 0.042
+        // Transfer weight over the planted foot; foot placement stays fixed.
+        const sway = 0.023 * s * Math.sin(tau * cycle)
+        const tx = x + v * sway,
+          tz = z - u * sway
+        draw(torso, tx, hip, tz, angle + twist, lean, s, s, s, color)
+        if (actor.pack) draw(pack, tx, hip, tz, angle + twist, lean, s, s, s, actor.pack)
         draw(
           head[actor.style],
-          x + u * 0.022 * s,
+          tx + u * 0.55 * lean * s,
           hip + 0.557 * s,
-          z + v * 0.022 * s,
+          tz + v * 0.55 * lean * s,
           angle + look,
-          0.018 * Math.sin(cycle * tau * 2),
+          tilt + 0.018 * Math.sin(cycle * tau * 2),
           s,
           s,
           s,
@@ -590,29 +701,25 @@ export function addLife(scene, city, ground) {
           )
           draw(shoe, kx + u * leg.z * s, y + leg.h * s, kz + v * leg.z * s, angle, leg.foot, s)
           // Shoulder and elbow counter-swing. The elbow always bends forwards.
-          const upper = 0.121 + sign * 0.355 * swing,
-            lower = upper - 0.34
-          const aX = x + dx * 0.211,
-            aZ = z + dz * 0.211,
+          const reading = actor.phone && sign === -1
+          const gesture = actor.partner === sign ? talk * talk : 0
+          const upper = reading ? -0.41 + 0.028 * swing : 0.121 + sign * 0.355 * swing - 0.31 * gesture
+          const lower = reading ? -2.22 + 0.05 * swing : upper - 0.34 - 1.18 * gesture
+          const aX = tx + dx * 0.211,
+            aZ = tz + dz * 0.211,
             shoulderY = hip + 0.461 * s
-          const shoulderZ = s * (0.019 - 0.211 * twist * sign)
+          const shoulderZ = s * (0.461 * lean - 0.211 * twist * sign)
           const elbowZ = shoulderZ - 0.293 * s * Math.sin(upper),
             elbowY = shoulderY - 0.293 * s * Math.cos(upper)
           const wristZ = elbowZ - 0.241 * s * Math.sin(lower)
+          const wristY = elbowY - 0.241 * s * Math.cos(lower)
+          if (reading) {
+            const f = wristZ + 0.084 * s
+            draw(phone, aX + u * f, wristY + 0.087 * s, aZ + v * f, angle + 0.27, 0.56, s)
+          }
           draw(sleeve, aX + u * shoulderZ, shoulderY, aZ + v * shoulderZ, angle, upper, s, s, s, color)
           draw(cuff, aX + u * elbowZ, elbowY, aZ + v * elbowZ, angle, lower, s, s, s, color)
-          draw(
-            hand,
-            aX + u * wristZ,
-            elbowY - 0.241 * s * Math.cos(lower),
-            aZ + v * wristZ,
-            angle,
-            lower,
-            s,
-            s,
-            s,
-            actor.skin,
-          )
+          draw(hand, aX + u * wristZ, wristY, aZ + v * wristZ, angle, lower, s, s, s, actor.skin)
         }
       }
     }

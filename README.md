@@ -8,6 +8,16 @@
 
 An open-source 3D walk through central Minsk. Built with Three.js, OpenStreetMap and a local catalogue of photographs. No API key, backend, analytics or external tile service. The current guide is in Russian.
 
+## Версия 0.7 · Минск в деталях
+
+[Минутный обзор с уровня глаз](https://offflinerpsy.github.io/minsk-walk/?walk=street#gum) · [Вечер у книжного](https://offflinerpsy.github.io/minsk-walk/?view=book-shop&time=night#gum) · [Девять фотографий](https://offflinerpsy.github.io/minsk-walk/?photos=street#trinity) · [Шесть сравнений с версией 0.6](docs/street.md)
+
+![Центральный книжный вечером](public/square/book-shop-night.webp)
+
+Пройдите мимо витрин домов № 19 и 23, посмотрите на машины у [светофора на Ленина](https://offflinerpsy.github.io/minsk-walk/?view=boulevard#gum) и остановитесь [в тени у Ратуши](https://offflinerpsy.github.io/minsk-walk/?view=linden#town-hall). Для управления нажмите «Свободно» и используйте WASD. Обычная скорость шага составляет 1,62 м/с. Shift ускоряет движение. Клавиша T меняет освещение.
+
+Кнопка «Фото» открывает галерею. Под снимком есть ссылка на место в модели. Четыре кадра Ратуши и Троицкого и фотография из универсама пополнили [коллекцию](PHOTO-CREDITS.md).
+
 ## Версия 0.6 · По проспекту Независимости
 
 [Пешком от Дома правительства до Октябрьской](https://offflinerpsy.github.io/minsk-walk/?walk=avenue#independence) · [Через переход к костёлу](https://offflinerpsy.github.io/minsk-walk/?walk=plaza#independence) · [Вечерний обзор за 1 мин 40 с](https://offflinerpsy.github.io/minsk-walk/?walk=architecture&time=night#independence)

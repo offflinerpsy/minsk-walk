@@ -3,6 +3,12 @@ import { shotImage } from './square.js'
 import { tourFor } from './tours.js'
 const $ = (id) => document.getElementById(id)
 const initial = {
+  'book-shop': 'gum-detail',
+  kerb: 'gum-detail',
+  boulevard: 'gum',
+  'central-market': 'central-counter',
+  linden: 'hall-columns',
+  riverside: 'trinity-sky',
   government: 'government-facade',
   domes: 'square-storks',
   tunnel: 'independence',
@@ -28,10 +34,28 @@ const related = {
   'station-hall': 0,
   'square-winter': 1,
 }
+const streetLinks = {
+  'gum-detail': 'kerb',
+  'hall-right': 'linden',
+  'town-hall': 'linden',
+  'trinity-house': 'riverside',
+  trinity: 'riverside',
+}
 export const hasGuide = (p) => !!tourFor(p)
 
-export function showGuide({ place, points, popup, link, esc, night, enter, active }) {
-  const { shots, photos, title, duration } = tourFor(place)
+export function showGuide({
+  place,
+  points,
+  popup,
+  link,
+  esc,
+  night,
+  enter,
+  active,
+  album = tourFor(place),
+}) {
+  const { shots, photos, title, duration } = album
+  const street = album.key === 'street'
   const list = [
     ...photos,
     ...points
@@ -49,8 +73,24 @@ export function showGuide({ place, points, popup, link, esc, night, enter, activ
       })),
   ]
   const lead =
-    active ?? { gum: 8, 'post-office': 6 }[place.id] ?? shots.findIndex((s) => s.place === place.id)
-  const info = place.sources.map((u, i) => link(u, 'Источник ' + (i + 1))).join(' · ')
+    active ??
+    (street ? undefined : { gum: 8, 'post-office': 6 }[place.id]) ??
+    Math.max(
+      0,
+      shots.findIndex((s) => s.place === place.id),
+    )
+  const sources = street
+    ? {
+        'book-shop': ['https://www.gpsmycity.com/attractions/central-bookstore-34438.html'],
+        'central-market': [
+          'https://nashaniva.com/191089',
+          'https://34travel.me/post/amerikanskoe-izdanie-napisalo-pro-universam-centralnyjj',
+        ],
+      }[shots[lead].id]
+    : null
+  const info = (sources ?? place.sources)
+    .map((u, i) => link(u, (sources ? 'Фото фасада ' : 'Источник ') + (i + 1)))
+    .join(' · ')
   const osm =
     'https://www.openstreetmap.org/?mlat=' +
     place.lat +
@@ -60,6 +100,22 @@ export function showGuide({ place, points, popup, link, esc, night, enter, activ
     place.lat +
     '/' +
     place.lon
+  const site = street
+    ? { 'book-shop': [53.8994555, 27.5562138, 19], 'central-market': [53.9010919, 27.5595168, 23] }[
+        shots[lead].id
+      ]
+    : null
+  const address = site ? 'Проспект Независимости, ' + site[2] : place.address
+  const mapUrl = site
+    ? 'https://www.openstreetmap.org/?mlat=' +
+      site[0] +
+      '&mlon=' +
+      site[1] +
+      '#map=19/' +
+      site[0] +
+      '/' +
+      site[1]
+    : osm
   popup(
     `<div class="tourguide"><div class="album">
     <div class="photoStage">
@@ -76,13 +132,14 @@ export function showGuide({ place, points, popup, link, esc, night, enter, activ
   </div>
   <div class="walklist">
     <small>${esc(title)}</small>
-    <h2>${esc(place.title)}</h2>
-    <div class="address">${esc(place.address)} · ${link(osm, 'Карта')}</div>
-    <p>${esc(place.text)}</p>
+    <h2>${esc(street ? shots[lead].title : place.title)}</h2>
+    <div class="address">${esc(address)} · ${link(mapUrl, 'Карта')}</div>
+    <p>${esc(street ? shots[lead].detail : place.text)}</p>
+    ${sources ? '<div class="refs">' + info + '</div>' : ''}
     <button id="begin">${icon('play')} Смотреть все ракурсы <span>${duration}</span></button>
     <div class="choose">Выбрать ракурс</div>
     <div class="picks">${shots.map((s, i) => `<button data-shot="${i}"><img src="${ASSETS[shotImage(s, night)]}" alt=""><span>${esc(s.title)}<small>${s.air ? 'С высоты' : 'С улицы'}</small></span>${icon('right')}</button>`).join('')}</div>
-    <div class="refs">${info}</div>
+    ${sources ? '' : '<div class="refs">' + info + '</div>'}
   </div></div>`,
     'guide',
   )
@@ -106,7 +163,10 @@ export function showGuide({ place, points, popup, link, esc, night, enter, activ
     thumbs.forEach((b, j) => b.setAttribute('aria-pressed', pos === j))
     const strip = thumbs[pos].parentElement
     strip.scrollLeft = thumbs[pos].offsetLeft - strip.clientWidth / 2 + thumbs[pos].offsetWidth / 2
-    const idx = related[f.id] ?? shots.findIndex((s) => initial[s.id] === f.id)
+    const direct = street ? streetLinks[f.id] : null
+    const idx = direct
+      ? shots.findIndex((s) => s.id === direct)
+      : (related[f.id] ?? shots.findIndex((s) => initial[s.id] === f.id))
     $('compare').innerHTML = icon('locate') + 'В модели · ' + esc(shots[idx].title)
     $('compare').onclick = () => enter(idx, false)
   }
