@@ -94,10 +94,29 @@ async function smoke(expectLive, tour) {
   click('next')
   click('next')
   click('read')
+  check(document.querySelectorAll('[data-shot]').length === 10, 'avenue gallery')
+  const photos = [...document.querySelectorAll('.reel button')]
+  check(photos.length === 12, 'avenue photo count')
+  for (const b of photos) {
+    b.click()
+    await $('picture').decode()
+    check($('compare').textContent.includes('В модели'), 'compare with model')
+  }
+  document.querySelector('[data-shot="4"]').click()
+  check(location.search.includes('view=portal'), 'church portal shot')
+  click('shotPhotos')
+  check($('photoText').textContent.length > 35, 'photo credit')
+  click('close')
+  click('leaveShot')
+  for (let j = 0; j < 4; j++) click('next')
+  click('read')
   check(!!$('there'), 'standard place')
   click('close')
   target('#trailEntry')
   click('trailEntry')
+  check($('dialog').open && fits('article'), 'route chooser')
+  target('#route-avenue')
+  click('route-old-town')
   check($('trailTitle').textContent === 'Минская ратуша' && fits('trailPanel'), 'route opened')
   for (const b of ['trailPhoto', 'trailMap', 'trailExit', 'trailNext']) target('#' + b)
   check($('trailPlay').hidden !== expectLive, 'correct controls for renderer')
@@ -150,6 +169,53 @@ async function smoke(expectLive, tour) {
     $('trailPanel').hidden && !location.search.includes('walk=') && !$('place').hidden,
     'return to free walk',
   )
+  for (const [route, ids, metres] of [
+    ['avenue', ['independence', 'red-church', 'post-office', 'gum', 'october'], 1115],
+    ['plaza', ['independence', 'red-church'], 58],
+  ]) {
+    click('trailEntry')
+    click('route-' + route)
+    check(
+      location.search.includes('walk=' + route) && $('trailMarks').children.length === ids.length,
+      route + ' deep link',
+    )
+    for (const id of ids) {
+      if (id !== ids[0]) click('trailNext')
+      check(fits('trailPanel') && location.hash === '#' + id, route + ' ' + id)
+      if (!expectLive) await $('still').decode()
+    }
+    if (expectLive) {
+      $('trailBar').value = String(metres)
+      $('trailBar').dispatchEvent(new Event('input'))
+      check($('trailHint').textContent.toLowerCase().includes('переход'), route + ' below street')
+      click('trailReverse')
+      click('trailPlay')
+      await frame()
+      await frame()
+      click('trailPlay')
+      check(
+        Number($('trailBar').value) < metres && location.search.includes('back=1'),
+        route + ' reverse in tunnel',
+      )
+    }
+    click('trailMap')
+    check(
+      ![...document.querySelectorAll('#labels button')].find((b) => b.title === 'Площадь Независимости')
+        .hidden,
+      route + ' map',
+    )
+    $('labels').querySelector('button:not([hidden])').click()
+    click('trailExit')
+  }
+  click('trailEntry')
+  click('showArchitecture')
+  check(
+    location.search.includes('view=government') && $('shotNo').textContent.includes('1 / 10'),
+    'architecture preview',
+  )
+  click('beforeShot')
+  check(location.search.includes('view=display'), 'avenue gallery loops independently')
+  click('leaveShot')
   if (expectLive) check(!$('world').getContext('webgl2').isContextLost(), 'context intact')
   console.log('CHECK complete')
 }
@@ -178,10 +244,12 @@ const proc = spawn(process.env.CHROME || 'chromium', [
   ...(gl ? ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] : ['--disable-webgl']),
   pathToFileURL(file).href + '?photos=square#gates',
 ])
-const timeout = setTimeout(() => proc.kill(), 180000)
+const timeout = setTimeout(() => proc.kill(), gl ? 420000 : 180000)
 let ok = false
 try {
   for await (const line of createInterface({ input: proc.stderr })) {
+    if (line.includes('Shader Error') || line.includes('VALIDATE_STATUS false'))
+      throw Error(line.slice(0, 500))
     const msg = line.match(/"CHECK (.*?)", source:/)?.[1]
     if (!msg) continue
     console.log(msg)

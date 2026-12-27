@@ -1,3 +1,5 @@
+import { cutStairs } from './underpassTerrain.js'
+import { installUnderpasses } from './underpassModel.js'
 import { promenade, spill, deckSpill } from './leafLight.js'
 import { installSquare, pavingShader } from './paving.js'
 import { installAvenueLamps } from './additions/avenue-lamp.js'
@@ -16,6 +18,7 @@ function terrain(scene, image, planted, night, wash) {
   const pos = g.attributes.position
   for (let i = 0; i < pos.count; i++) pos.setY(i, ground(pos.getX(i), pos.getZ(i)))
   g.computeVertexNormals()
+  cutStairs(g)
   const patch = canvas(innerWidth < 750 ? 1024 : 2048),
     anchor = new T.Vector2(1e5, 1e5)
   const map = texture(image),
@@ -172,6 +175,7 @@ export function landscape(scene) {
     for (let j of [-0.67, 0.67])
       add(x + j * Math.cos(a), y + 0.22, z - j * Math.sin(a), 0.1, 0.5, 0.44, a, iron)
   }
+  installUnderpasses(scene, night)
   const glow = streetGlow(scene, globes)
   scene.add(deckSpill(buildSpan(), wash))
   for (const [k, width, b, path, , , , wayId] of city.roads) {

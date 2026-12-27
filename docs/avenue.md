@@ -4,21 +4,21 @@
 
 | Идентификатор | Координаты центра в сцене, X и Z | Поворот Y в радианах | Вид с земли, X и Z | Треугольники |
 | --- | --- | --- | --- | --- |
-| `red-church` | −619,6 и 1168,4 | 0,500 | −593 и 1237 | 54 864 |
-| `independence` | −786 и 1219 | 0,516 | −690 и 1358 | 58 504 |
-| `gum` | 43 и 716 | 0,693 | 73 и 781 | 30 036 |
+| `red-church` | −619,6 и 1168,4 | 0,500 | −593 и 1237 | 67 092 |
+| `independence` | −786 и 1219 | 0,516 | −690 и 1358 | 73 284 |
+| `gum` | 43 и 716 | 0,693 | 73 и 781 | 34 566 |
 
 ## Красный костёл
 
 План [костёла Святого Симеона и Святой Елены](https://www.openstreetmap.org/way/100418249) определяет положение трансепта, полукруглой апсиды и низкой галереи слева от главного входа. [Большая колокольня](https://www.openstreetmap.org/way/229708758) достигает 50 м, а две малые башни у алтарной части имеют [высоту](https://www.openstreetmap.org/way/229708757) [36 м](https://www.openstreetmap.org/way/229708759). Высотные отметки сверены с [описанием базилики](https://hellominsk.by/attraction/red-church).
 
-[Фотографии 34travel](https://34travel.me/gotobelarus/post/chyrvony) и [вид со стороны апсиды](https://polesie-ufa.ru/belarus) помогли определить форму кровли и окон. В модели есть три окна-розы, порталы с тремя арками, выступающие пояса кладки и рельефные карнизы. На площадке перед галереей установлены упрощённые силуэты [архангела Михаила](https://www.tripadvisor.com.ph/Attraction_Review-g294448-d10156981-Reviews-Archangel_Mikhail-Minsk_Minsk_Region.html) и [колокола Нагасаки](https://tonkosti.ru/Колокол_Нагасаки). Места взяты по узлам [462268066](https://www.openstreetmap.org/node/462268066) и [462269275](https://www.openstreetmap.org/node/462269275).
+[Фотографии 34travel](https://34travel.me/gotobelarus/post/chyrvony) и [вид со стороны апсиды](https://polesie-ufa.ru/belarus) помогли определить форму кровли и окон. В модели есть три окна-розы, арочный вход с бронзовым порталом, выступающие пояса кладки и рельефные карнизы. На площадке перед галереей установлены упрощённые силуэты [архангела Михаила](https://www.tripadvisor.com.ph/Attraction_Review-g294448-d10156981-Reviews-Archangel_Mikhail-Minsk_Minsk_Region.html) и [колокола Нагасаки](https://tonkosti.ru/Колокол_Нагасаки). Места взяты по узлам [462268066](https://www.openstreetmap.org/node/462268066) и [462269275](https://www.openstreetmap.org/node/462269275).
 
 ## Дом правительства и площадь
 
 Основа композиции — [контур Дома правительства](https://www.openstreetmap.org/way/100041810). Высотный профиль опирается на этажность [двух центральных корпусов](https://www.openstreetmap.org/way/341876580), [крыла](https://www.openstreetmap.org/way/341876590) и [объёма зала](https://www.openstreetmap.org/way/341876583). Оценка высоты типового этажа составляет 3,79 м. По [фронтальному виду](https://culttourism.ru/belarus/minsk/dom_pravitelstva_respubliki_belarus.html) расставлены оконные ряды и две застеклённые лестничные клетки. Перед центральным входом находится [памятник Ленину](https://www.openstreetmap.org/node/281570444).
 
-[Купол](https://www.openstreetmap.org/way/41829513) в центре [чаши фонтана](https://www.openstreetmap.org/relation/4849270) увенчан тремя аистами. Для сравнения доступны [виды фонтана и скульптуры](https://findit.city/belarus/minsk/leisure/tourism/sights/fontan-na-ploshchadi-nezavisimosti/photos). На площади также размещены 17 световых фонарей подземного торгового центра. Фонари и фонтан входят в `independence`, общей точки обзора достаточно для загрузки всей группы. Вода показана неподвижной поверхностью. Декор постаментов и герб условны.
+[Купол](https://www.openstreetmap.org/way/41829513) в центре [чаши фонтана](https://www.openstreetmap.org/relation/4849270) увенчан тремя аистами. Для сравнения доступны [виды фонтана и скульптуры](https://findit.city/belarus/minsk/leisure/tourism/sights/fontan-na-ploshchadi-nezavisimosti/photos). На площади также размещены 17 световых фонарей подземного торгового центра. Фонари и фонтан входят в `independence`, общей точки обзора достаточно для загрузки всей группы. В режиме 3D у борта движутся струи воды, на поверхности меняется отражение. Декор постаментов и герб условны.
 
 ## ГУМ
 

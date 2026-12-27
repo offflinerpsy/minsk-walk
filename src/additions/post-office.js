@@ -8,7 +8,7 @@ export const postOfficeWay = 25387549
 const cx = -371.3,
   cz = 1166.8,
   yaw = Math.atan2(-13.8, -17)
-export const postOfficeView = [-415.67, 1142.28, 19, cx, cz, 11.7, -396.75, 1135.45, 11.15]
+export const postOfficeView = [-409.67, 1149.28, 30, cx, cz, 11.7, -396.75, 1135.45, 11.15]
 
 const cream = 0xf4e5d1,
   white = 0xfff5e5,

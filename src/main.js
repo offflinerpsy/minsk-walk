@@ -1,6 +1,8 @@
+import { tracks } from './trail.js'
 import { walkPanel } from './walkPanel.js'
 import { hasGuide, showGuide } from './guide.js'
-import { shots, shotImage, poseAt } from './square.js'
+import { tourFor, tours } from './tours.js'
+import { shotImage, poseAt } from './square.js'
 import * as T from 'three'
 import { icon } from './icons.js'
 import { startWorld } from './world.js'
@@ -79,7 +81,7 @@ function address(view, position, dir) {
     url.searchParams.delete('metres')
     url.searchParams.delete('back')
     if (trail.active) {
-      url.searchParams.set('walk', 'old-town')
+      url.searchParams.set('walk', trail.track.key)
       if (Number.isFinite(position)) url.searchParams.set('metres', position.toFixed(1))
       if (dir === -1) url.searchParams.set('back', '1')
     }
@@ -88,10 +90,19 @@ function address(view, position, dir) {
 }
 function catalogue() {
   if (reel) setPlaying(false)
-  showGuide({ place, points, popup, link, esc, night: phase === 2, enter: enterShot, active: reel?.idx })
+  showGuide({
+    place,
+    points,
+    popup,
+    link,
+    esc,
+    night: phase === 2,
+    enter: (idx, play) => enterShot(idx, play, tourFor(place)),
+    active: reel?.idx,
+  })
 }
 function presentShot() {
-  const s = shots[reel.idx]
+  const s = reel.tour.shots[reel.idx]
   const position = poseAt(s, world && !reduceMotion.matches ? reel.ms / 10000 : 0.5)
   if (world) world.present(position, s.air, s.id)
   else {
@@ -118,7 +129,7 @@ function tick(now) {
   if (reel.playing && !document.hidden && !dialog.open && $('atlas').hidden && $('results').hidden) {
     reel.ms += Math.min(500, elapsed)
     if (reel.ms >= 10000) {
-      if (reel.idx === shots.length - 1) {
+      if (reel.idx === reel.tour.shots.length - 1) {
         reel.ms = 10000
         setPlaying(false)
         $('shotHint').textContent = 'Прогулка завершена. Выберите другой ракурс или откройте фотографии.'
@@ -132,7 +143,9 @@ function tick(now) {
   }
   reel.frame = requestAnimationFrame(tick)
 }
-function enterShot(i, play = false) {
+function enterShot(i, play = false, tour = reel?.tour ?? tourFor(place)) {
+  trail.leave()
+  const { shots } = tour
   if (reel) cancelAnimationFrame(reel.frame)
   const idx = (i + shots.length) % shots.length,
     s = shots[idx]
@@ -143,7 +156,7 @@ function enterShot(i, play = false) {
   place = points.find((p) => p.id === s.place)
   fly = !!s.air
   modeMoved = true
-  reel = { idx, ms: play ? 0 : 5000 }
+  reel = { idx, tour, ms: play ? 0 : 5000 }
   card()
   address(s.id)
   if (sequence.hidden) {
@@ -165,7 +178,7 @@ function enterShot(i, play = false) {
   }
   $('leaveShot').innerHTML = icon('x') + (world ? 'Свободно' : 'Выйти')
   $('leaveShot').title = world ? 'Управлять камерой самостоятельно' : 'Закрыть прогулку'
-  $('shotNo').textContent = 'Привокзальная площадь · ' + (idx + 1) + ' / ' + shots.length
+  $('shotNo').textContent = tour.title + ' · ' + (idx + 1) + ' / ' + shots.length
   $('shotTitle').textContent = s.title
   $('shotHint').textContent = s.detail
   $('shotProgress').style.transform = 'scaleX(' + reel.ms / 10000 + ')'
@@ -185,17 +198,74 @@ function exitShot() {
   address()
 }
 $('playSquare').onclick = () => enterShot(0, !reduceMotion.matches)
+function chooseWalk() {
+  const summaries = [
+    'Дом правительства, Красный костёл, Главпочтамт, ГУМ и Октябрьская площадь',
+    'С южной стороны проспекта через подземный переход к Красному костёлу',
+    'Через Верхний город и набережную Свислочи к Троицкому предместью',
+  ]
+  const covers = ['gum', 'red-church', 'trinity']
+  const cards = tracks.map((track, i) => {
+    const km =
+      track.length < 1000
+        ? Math.round(track.length) + ' м'
+        : (track.length / 1000).toFixed(2).replace('.', ',') + ' км'
+    const photo = ASSETS[points.find((p) => p.id === covers[i]).photo]
+    return (
+      '<button class="routeCard" id="route-' +
+      track.key +
+      '"><img alt="" src="' +
+      photo +
+      '"><span><small>' +
+      km +
+      ' · ' +
+      track.stops.length +
+      (track.stops.length === 2 ? ' остановки' : ' остановок') +
+      '</small><strong>' +
+      track.name +
+      '</strong><span>' +
+      summaries[i] +
+      '</span></span>' +
+      icon('right') +
+      '</button>'
+    )
+  })
+  popup(
+    '<section><h2>Маршруты пешком</h2>' +
+      cards.join('') +
+      '<button id="showArchitecture">' +
+      icon('play') +
+      'Проспект за 1 мин 40 с</button></section>',
+    'routes',
+  )
+  $('showArchitecture').onclick = () =>
+    enterShot(
+      0,
+      !reduceMotion.matches,
+      tours.find((t) => t.key === 'avenue'),
+    )
+  for (const t of tracks) $('route-' + t.key).onclick = () => trail.start(null, false, null, t)
+}
+$('trailEntry').onclick = chooseWalk
 function openLink() {
-  const idx = shots.findIndex((s) => s.id === launch.get('view'))
-  if (launch.get('walk') === 'old-town')
+  const tour = tours.find((t) => t.shots.some((s) => s.id === launch.get('view')))
+  const idx = tour?.shots.findIndex((s) => s.id === launch.get('view')) ?? -1
+  if (initialTrack)
     trail.start(
       place.id,
       launch.get('back') === '1',
       launch.has('metres') ? Number(launch.get('metres')) : null,
+      initialTrack,
     )
-  else if (launch.get('walk') === 'square') enterShot(0, !reduceMotion.matches)
-  else if (idx !== -1) enterShot(idx)
-  else if (launch.get('photos') === 'square' && hasGuide(place)) catalogue()
+  else if (launch.get('walk') === 'architecture')
+    enterShot(
+      0,
+      !reduceMotion.matches,
+      tours.find((t) => t.key === 'avenue'),
+    )
+  else if (launch.get('walk') === 'square') enterShot(0, !reduceMotion.matches, tours[0])
+  else if (idx !== -1) enterShot(idx, false, tour)
+  else if (hasGuide(place) && launch.get('photos') === tourFor(place).key) catalogue()
 }
 function story() {
   trail.pause()
@@ -246,11 +316,11 @@ function about() {
   popup(
     '<div class="body"><h2>Гуляем па Мінску</h2><p>От вокзала через Ворота Минска к площади Независимости, дальше по проспекту до площади Победы. Во второй части прогулки вас ждут Верхний город, Троицкое предместье и Большой театр. Выбирайте место на карте или откройте экскурсию по всем ' +
       points.length +
-      ' остановкам.</p><p>Маршрут «Ратуша — Остров слёз» проходит вдоль Свислочи. Откройте его кнопкой под логотипом или клавишей R. Выберите остановку на линии или карте. В 3D нажмите «Идти», скорость меняется от 1× до 8×. Чтобы остановиться и осмотреться, потяните за сцену. Пробел продолжит прогулку. Esc возвращает свободное управление.</p>' +
+      ' остановкам.</p><p>Пройдите по проспекту, спуститесь в переход или прогуляйтесь вдоль Свислочи. Откройте маршруты под логотипом или клавишей R. Выберите остановку на линии или карте. В 3D нажмите «Идти», скорость меняется от 1× до 8×. Чтобы остановиться и осмотреться, потяните за сцену. Пробел продолжит прогулку. Esc возвращает свободное управление.</p>' +
       (world
         ? '<p>Тяните мышью, чтобы осмотреться. Идите или летите клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. Удерживайте Shift для ускорения. Колесо меняет высоту в полёте. На телефоне используйте круг слева и проводите пальцем по экрану.</p><p><kbd>F</kbd> Сменить режим · <kbd>M</kbd> Карта<br><kbd>T</kbd> Время суток · <kbd>I</kbd> О месте<br><kbd>Q</kbd> Ниже · <kbd>E</kbd> Выше</p>'
         : '<p>В этом браузере не удалось запустить WebGL 2. Открыты заранее отрисованные виды из 3D-сцены. Выбирайте места, переключайтесь между землёй и высотой, сравнивайте с фотографиями. Для свободного движения нужен WebGL 2.</p>') +
-      '<p class="note">Версия 0.5 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
+      '<p class="note">Версия 0.6 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
       link(repo, 'GitHub') +
       ' · ' +
       link(repo + '/blob/main/SOURCES.md', 'Данные и лицензии') +
@@ -305,9 +375,14 @@ function jump(x, z) {
 }
 function card() {
   let p = place
-  $('playSquare').hidden = !hasGuide(p)
+  const tour = tourFor(p)
+  $('playSquare').hidden = !tour
+  if (tour) {
+    $('playSquare').setAttribute('aria-label', 'Смотреть ракурсы · ' + tour.title)
+    $('playSquare').title = tour.title + ' · ' + tour.duration
+  }
   $('more').innerHTML = hasGuide(p)
-    ? icon('photo') + 'Фото и ' + shots.length + ' ракурсов'
+    ? icon('photo') + 'Фото и ' + tour.shots.length + ' ракурсов'
     : 'О месте ' + icon('book')
   $('more').classList.toggle('special', hasGuide(p))
   $('name').textContent = p.title
@@ -576,7 +651,7 @@ addEventListener('keydown', (e) => {
   if (!$('atlas').hidden) return
   if (e.code === 'KeyR' && !e.repeat) {
     if (trail.active) trail.leave()
-    else trail.start()
+    else chooseWalk()
     return
   }
   if (trail.active) {
@@ -750,9 +825,18 @@ $('still').onpointerup = (e) => {
 }
 card()
 // Show the actual point of arrival during the initial geometry build.
+const initialTrack = tracks.find((t) => t.key === launch.get('walk'))
+const firstShot =
+  tours.flatMap((t) => t.shots).find((s) => s.id === launch.get('view')) ??
+  (launch.get('walk') === 'architecture' ? tours.find((t) => t.key === 'avenue').shots[0] : null)
 const poster =
-  (launch.get('walk') === 'old-town' &&
-    ASSETS['trail/' + place.id + (phase === 2 ? '-night' : '') + '.webp']) ||
+  (firstShot && ASSETS[shotImage(firstShot, phase === 2)]) ||
+  (initialTrack &&
+    ASSETS[
+      initialTrack.frame(initialTrack.stops.find((s) => s.id === place.id) ?? initialTrack.stops[0]) +
+        (phase === 2 ? '-night' : '') +
+        '.webp'
+    ]) ||
   $('still').src
 if (poster) {
   $('loading').style.backgroundImage = 'linear-gradient(#112c3255,#112c3299), url("' + poster + '")'

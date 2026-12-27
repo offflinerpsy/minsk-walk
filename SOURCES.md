@@ -14,3 +14,7 @@
 ## Маршрут Ратуша — Остров слёз
 
 Линия в [данных маршрута](data/old-town-walk.json) получена из выгрузки Минска BBBike. Геоданные © [участники OpenStreetMap](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Пешеходные узлы, способ построения и ограничения указаны в [описании](docs/old-town-walk.md). Кадры в public/trail отрисованы из сцены и основаны на тех же геоданных. [Фотографии фасадов](docs/oldfront.md) служили ориентирами для моделирования. Расстановка [светильников](docs/leaf-light.md) условная.
+
+## Площадь Независимости и проспект
+
+Две [пешеходные линии](data/avenue-walk.json) и [подземные участки](docs/underpass.md) основаны на данных © [участников OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL 1.0, выгрузка BBBike Minsk. Оси и входы подогнаны к геометрии сцены. [Архитектурные исследования площади](docs/independence.md) и [фасадов проспекта](docs/avenue-detail.md) отделены от [каталога фотографий](PHOTO-CREDITS.md). Авторы и лицензии показываются и в самой галерее.

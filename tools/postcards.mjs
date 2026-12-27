@@ -5,12 +5,15 @@ import { spawn } from 'node:child_process'
 import { mkdtempSync, writeFileSync, readFileSync, mkdirSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { shots, poseAt } from '../src/square.js'
-import { stops, focus } from '../src/trail.js'
+import { shots as stationShots, poseAt } from '../src/square.js'
+import { prospectShots } from '../src/prospectShots.js'
+const shots = process.env.SQUARE === 'avenue' ? prospectShots : stationShots
+import { tracks, oldTown } from '../src/trail.js'
+const track = tracks.find((t) => t.key === process.env.TRAIL) ?? oldTown
 const trail = !!process.env.TRAIL
 const square = !!process.env.SQUARE
 const views = trail
-  ? stops.map((s) => ({ id: s.id, pose: focus(s) }))
+  ? track.stops.map((s) => ({ id: track.frame(s).slice(6), pose: track.focus(s) }))
   : square
     ? shots.map((s) => ({ id: s.id, air: s.air, pose: poseAt(s, Number(process.env.AT ?? 0.5)) }))
     : null

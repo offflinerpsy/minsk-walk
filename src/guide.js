@@ -1,9 +1,18 @@
 import { icon } from './icons.js'
-import { shots, shotImage } from './square.js'
-import gallery from '../data/station-gallery.json' with { type: 'json' }
-
+import { shotImage } from './square.js'
+import { tourFor } from './tours.js'
 const $ = (id) => document.getElementById(id)
 const initial = {
+  government: 'government-facade',
+  domes: 'square-storks',
+  tunnel: 'independence',
+  church: 'red-belfry',
+  portal: 'red-portal',
+  hotel: 'hotel-minsk',
+  post: 'post-office',
+  cinema: 'central-cinema',
+  store: 'gum',
+  display: 'gum-detail',
   platform: 'station',
   arrival: 'square-gates',
   skyline: 'gates',
@@ -11,25 +20,36 @@ const initial = {
   kirova: 'kirava-view',
   return: 'station-evening',
 }
-const related = { 'vilenski-station': 0, 'station-hall': 0, 'square-winter': 1 }
-export const hasGuide = (p) => shots.some((s) => s.place === p.id)
+const related = {
+  'red-church': 3,
+  'square-skylights': 1,
+  independence: 1,
+  'vilenski-station': 0,
+  'station-hall': 0,
+  'square-winter': 1,
+}
+export const hasGuide = (p) => !!tourFor(p)
 
 export function showGuide({ place, points, popup, link, esc, night, enter, active }) {
+  const { shots, photos, title, duration } = tourFor(place)
   const list = [
-    ...gallery,
-    ...points.filter(hasGuide).map((p) => ({
-      id: p.id,
-      photo: p.photo,
-      title: p.title,
-      alt: p.photoAlt,
-      caption: p.photoAlt,
-      source: p.photoPage,
-      credit: p.photoCredit.split(' · ')[0],
-      license: p.photoCredit.split(' · ')[1],
-      licenseUrl: p.photoLicense,
-    })),
+    ...photos,
+    ...points
+      .filter((p) => shots.some((s) => s.place === p.id))
+      .map((p) => ({
+        id: p.id,
+        photo: p.photo,
+        title: p.title,
+        alt: p.photoAlt,
+        caption: p.photoAlt,
+        source: p.photoPage,
+        credit: p.photoCredit.split(' · ')[0],
+        license: p.photoCredit.split(' · ')[1],
+        licenseUrl: p.photoLicense,
+      })),
   ]
-  const lead = active ?? shots.findIndex((s) => s.place === place.id)
+  const lead =
+    active ?? { gum: 8, 'post-office': 6 }[place.id] ?? shots.findIndex((s) => s.place === place.id)
   const info = place.sources.map((u, i) => link(u, 'Источник ' + (i + 1))).join(' · ')
   const osm =
     'https://www.openstreetmap.org/?mlat=' +
@@ -55,11 +75,11 @@ export function showGuide({ place, points, popup, link, esc, night, enter, activ
     </div>
   </div>
   <div class="walklist">
-    <small>Привокзальная площадь</small>
+    <small>${esc(title)}</small>
     <h2>${esc(place.title)}</h2>
     <div class="address">${esc(place.address)} · ${link(osm, 'Карта')}</div>
     <p>${esc(place.text)}</p>
-    <button id="begin">${icon('play')} Пройти весь маршрут <span>1 мин</span></button>
+    <button id="begin">${icon('play')} Смотреть все ракурсы <span>${duration}</span></button>
     <div class="choose">Выбрать ракурс</div>
     <div class="picks">${shots.map((s, i) => `<button data-shot="${i}"><img src="${ASSETS[shotImage(s, night)]}" alt=""><span>${esc(s.title)}<small>${s.air ? 'С высоты' : 'С улицы'}</small></span>${icon('right')}</button>`).join('')}</div>
     <div class="refs">${info}</div>
@@ -74,6 +94,10 @@ export function showGuide({ place, points, popup, link, esc, night, enter, activ
   function show(i) {
     pos = (i + list.length) % list.length
     const f = list[pos]
+    $('picture').onload = () => {
+      const img = $('picture')
+      img.classList.toggle('portrait', img.naturalWidth < img.naturalHeight)
+    }
     $('picture').alt = f.alt
     $('picture').src = ASSETS[f.photo]
     $('photoCount').textContent = pos + 1 + ' / ' + list.length

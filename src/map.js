@@ -1,5 +1,5 @@
 import { shadeStreet } from './paving.js'
-import { city, R, rand, clamp, inRiver, islandSpan, spanWidth } from './geo.js'
+import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
 import { views } from './views.js'
 export function canvas(w, h = w) {
   const c = document.createElement('canvas')
@@ -197,6 +197,28 @@ export function paint(c, x, z, r, detail, planted) {
         if (close) area(c, b[1], '#8f877b', '#827c70', 0.96)
       } else area(c, b[1], b[4] ? '#c4b7a7' : '#d1c7b9', '#b9ad9e', 0.85)
     }
+  if (detail) {
+    c.save()
+    c.lineCap = 'butt'
+    for (const p of passages)
+      for (const { edge, sign, run } of p.stairs) {
+        const path = [...p.xy(edge - sign * 2.1), ...p.xy(edge + sign * (run + 0.52))]
+        if (!show(path)) continue
+        stroke(c, path, 5.26, '#bab1a5')
+        stroke(c, [...p.xy(edge), ...p.xy(edge + sign * (run + 0.36))], 5.14, '#89817a')
+      }
+    c.restore()
+  } else {
+    c.save()
+    for (const p of passages) {
+      c.setLineDash([3.2, 3.2])
+      stroke(c, [...p.xy(p.down), ...p.xy(p.length - p.up)], 2.6, '#427489')
+      c.setLineDash([])
+      for (const s of p.stairs)
+        stroke(c, [...p.xy(s.edge), ...p.xy(s.edge + s.sign * s.run)], 4.4, '#316481')
+    }
+    c.restore()
+  }
   if (close) shadows(c, planted, x, z, r)
 }
 function clearView(x, z) {
@@ -222,7 +244,13 @@ export function drawMap(detail = false) {
     occupied = new Set()
   function add(x, z, h) {
     const k = Math.floor(x / 4) * 10000 + Math.floor(z / 4)
-    if (occupied.has(k) || Math.hypot(x - 1188, z + 186) < 55 || !clearView(x, z) || inRiver(x, z))
+    if (
+      occupied.has(k) ||
+      Math.hypot(x - 1188, z + 186) < 55 ||
+      !clearView(x, z) ||
+      inRiver(x, z) ||
+      blockedSurface(x, z)
+    )
       return
     occupied.add(k)
     planted.push([x, z, h])

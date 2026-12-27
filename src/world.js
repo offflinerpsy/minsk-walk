@@ -1,5 +1,6 @@
+import { installFountain } from './fountain.js'
 import * as T from 'three'
-import { surface as ground, city, edge, pass, landing, clamp, houseAt } from './geo.js'
+import { surface as ground, city, edge, walkStep, landing, clamp, houseAt } from './geo.js'
 import { lighting, shadowWidth, qualityWindow } from './lighting.js'
 import { views } from './views.js'
 import { blocks } from './blocks.js'
@@ -64,8 +65,11 @@ export function startWorld(canvas, frame, ready, offline = false) {
   )
   haze.renderOrder = -2
   scene.add(haze)
-  const groundLayer = landscape(scene),
-    sunset = blocks(scene, skies),
+  let solarMode = 0
+  const time = { value: 0 },
+    spray = installFountain(scene, time),
+    groundLayer = landscape(scene),
+    sunset = blocks(scene, skies, time),
     move = addLife(scene, city, ground)
   let flying = true,
     trip = null,
@@ -76,6 +80,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   let shadowPos = new T.Vector3(1e5, 0, 0),
     sun = new T.Vector3()
   function light(mode) {
+    solarMode = mode
     const dusk = mode === 1,
       night = mode === 2
     scene.background = skies[+!!mode]
@@ -185,10 +190,10 @@ export function startWorld(canvas, frame, ready, offline = false) {
     flying = !!air
     go(position(x, z, h), position(a, b, t), true)
   }
-  function walkAt({ x, z, heading, pitch }) {
+  function walkAt({ x, z, heading, pitch, floor }) {
     flying = false
     trip = null
-    camera.position.set(x, ground(x, z) + eye, z)
+    camera.position.set(x, (floor ?? ground(x, z)) + eye, z)
     camera.rotation.set(pitch, heading, 0, 'YXZ')
   }
   function jump(x, z) {
@@ -248,10 +253,15 @@ export function startWorld(canvas, frame, ready, offline = false) {
         let p = camera.position,
           u = p.x + (X - x) / count,
           v = p.z + (Z - z) / count
-        if (pass(u, p.z)) p.x = u
-        if (pass(p.x, v)) p.z = v
+        const floor = walkStep(p.x, p.z, p.y - eye, u, v)
+        if (floor !== null) p.set(u, floor + eye, v)
+        else {
+          const stepX = walkStep(p.x, p.z, p.y - eye, u, p.z)
+          if (stepX !== null) p.set(u, stepX + eye, p.z)
+          const stepZ = walkStep(p.x, p.z, p.y - eye, p.x, v)
+          if (stepZ !== null) p.set(p.x, stepZ + eye, v)
+        }
       }
-      camera.position.y = ground(camera.position.x, camera.position.z) + eye
     }
   }
   const axis = (a, b) => Number(!!keys[a]) - Number(!!keys[b])
@@ -308,6 +318,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
     haze.position.copy(cp)
     move(now / 1000, camera)
     groundLayer.tick(now / 1000, cp, !!trip)
+    time.value = now / 1000
+    spray(camera, canvas.height, solarMode)
     optics.draw(scene)
     frame(camera, change, !!trip)
     if (ready) {

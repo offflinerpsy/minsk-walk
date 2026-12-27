@@ -1,3 +1,4 @@
+import { createUnderpasses } from './underpasses.js'
 import city from '../data/city.json' with { type: 'json' }
 import levels from '../data/heights.json' with { type: 'json' }
 import points from '../data/places.json' with { type: 'json' }
@@ -124,14 +125,18 @@ export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !house
 export function landing(x, z) {
   x = clamp(x, -edge + 1, edge - 1)
   z = clamp(z, -edge + 1, edge - 1)
-  if (pass(x, z)) return [x, z]
+  if (pass(x, z) && !blockedSurface(x, z)) return [x, z]
   for (let r = 1; r < 250; r += 1.5)
     for (let i = 0; i < 32; i++) {
       let a = x + r * Math.cos((i * Math.PI) / 16),
         b = z + r * Math.sin((i * Math.PI) / 16)
-      if (pass(a, b)) return [a, b]
+      if (pass(a, b) && !blockedSurface(a, b)) return [a, b]
     }
   return [-111, 367]
 }
 for (let p of points) [p.x, p.z] = project(p.lat, p.lon)
 export const rand = (seed) => () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296
+export const { passages, underpassFloor, underpassPaths, walkStep, blockedSurface } = createUnderpasses(
+  surface,
+  pass,
+)

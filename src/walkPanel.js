@@ -1,12 +1,14 @@
 import { icon } from './icons.js'
 import { clamp } from './geo.js'
-import { stops, nearest, ahead, length, sample, advance, trailView, upcoming } from './trail.js'
+import { oldTown } from './trail.js'
 
 const $ = (id) => document.getElementById(id)
 const metres = (n) => Math.round(n).toLocaleString('ru-RU') + ' м'
 const rates = [1, 2, 4, 8]
 export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before, after }) {
   const panel = $('trailPanel')
+  let track = oldTown,
+    { stops, nearest, ahead, length, sample, advance, trailView, upcoming } = track
   let active = false,
     d = 0,
     dir = 1,
@@ -26,6 +28,9 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     bar = $('trailBar')
   const forwardEnd = () => (dir === 1 ? length : 0)
   const player = {
+    get track() {
+      return track
+    },
     get active() {
       return active
     },
@@ -42,10 +47,8 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     seePhoto,
     seek,
   }
-  bar.max = String(length)
   bar.step = 'any'
-  $('trailEntry').onclick = () => start()
-  $('trailLength').textContent = (length / 1000).toFixed(2).replace('.', ',') + ' км'
+
   $('trailExit').onclick = leave
   $('trailPhoto').onclick = seePhoto
   $('trailMap').onclick = map.show
@@ -59,16 +62,24 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
   }
   play.onclick = toggle
   bar.oninput = () => seek(Number(bar.value))
-  for (const stop of stops) {
-    const mark = document.createElement('button')
-    mark.style.left = (100 * stop.at) / length + '%'
-    mark.title = stop.point.title
-    mark.setAttribute('aria-label', 'Остановка · ' + stop.point.title)
-    mark.onclick = () => visit(stop)
-    $('trailMarks').append(mark)
+  function setTrack(next) {
+    track = next
+    ;({ stops, nearest, ahead, length, sample, advance, trailView, upcoming } = track)
+    bar.max = String(length)
+    panel.setAttribute('aria-label', track.name)
+    $('trailMarks').replaceChildren()
+    for (const stop of stops) {
+      const mark = document.createElement('button')
+      mark.style.left = (100 * stop.at) / length + '%'
+      mark.title = stop.point.title
+      mark.setAttribute('aria-label', 'Остановка · ' + stop.point.title)
+      mark.onclick = () => visit(stop)
+      $('trailMarks').append(mark)
+    }
   }
-  function start(id = 'town-hall', back = false, distance = null) {
+  function start(id, back = false, distance = null, next = oldTown) {
     if (active) leave()
+    setTrack(next)
     before()
     active = true
     document.body.classList.add('walking')
@@ -109,7 +120,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     atStop = near
     const [x, z] = sample(d)
     const pose = trailView(d, dir, null, 0, near)
-    $('still').src = ASSETS['trail/' + near.id + (night() ? '-night' : '') + '.webp']
+    $('still').src = ASSETS[track.frame(near) + (night() ? '-night' : '') + '.webp']
     $('still').alt = near.point.title
     $('softMat').hidden = false
     $('softMat').src = $('still').src
@@ -175,6 +186,22 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     look.pitch = clamp(look.pitch - dy * 0.004, -1.41, 1.41)
     getWorld().walkAt(look)
   }
+  function tunnelHint(d, dir) {
+    const enter = track.marks[dir === 1 ? track.from : track.to],
+      exit = track.marks[dir === 1 ? track.to : track.from]
+    const turn = upcoming(d, dir)
+    if (turn && turn.metres < 12)
+      return 'Переход · через ' + metres(turn.metres) + (turn.right ? ' направо' : ' налево')
+    return (
+      (Math.abs(d - enter) < 16
+        ? 'Спуск в переход'
+        : Math.abs(d - exit) < 16
+          ? 'Подъём на улицу'
+          : 'Подземный переход') +
+      ' · до выхода ' +
+      metres(Math.abs(exit - d))
+    )
+  }
   function refresh(force = false) {
     const next = atStop ?? ahead(d, dir)
     const meter = Math.round(d)
@@ -205,13 +232,15 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     const turn = upcoming(d, dir)
     $('trailHint').textContent = atStop
       ? topic.hint
-      : turn
-        ? 'Через ' + metres(turn.metres) + (turn.right ? ' поворот направо' : ' поворот налево')
-        : (dir > 0 ? 'К Острову слёз' : 'К Ратуше') + ' · осталось ' + metres(Math.abs(forwardEnd() - d))
+      : track.below(d)
+        ? tunnelHint(d, dir)
+        : turn
+          ? 'Через ' + metres(turn.metres) + (turn.right ? ' поворот направо' : ' поворот налево')
+          : track.ends[dir > 0 ? 1 : 0] + ' · осталось ' + metres(Math.abs(forwardEnd() - d))
     const progress = d / length
     bar.value = String(d)
     $('trailTrack').style.setProperty('--progress', progress * 100 + '%')
-    bar.setAttribute('aria-valuetext', metres(d) + ' от Ратуши')
+    bar.setAttribute('aria-valuetext', metres(d) + ' от начала маршрута')
     $('trailDistance').textContent = atStop
       ? metres(d) + ' из ' + metres(length)
       : 'через ' + metres(Math.abs(next.at - d))

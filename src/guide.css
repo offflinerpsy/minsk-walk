@@ -558,3 +558,7 @@
     height: 65%;
   }
 }
+#picture.portrait {
+  object-fit: contain;
+  background: #16312f;
+}

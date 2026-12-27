@@ -1,4 +1,7 @@
 import { architecturalLight } from './lighting.js'
+import { independenceLight } from './independenceLight.js'
+import { avenueElevation } from './avenueBuildings.js'
+import { avenueLight, avenueWash } from './avenueDetail.js'
 import { prospect } from './prospect.js'
 import * as T from 'three'
 import { city, rand, ground } from './geo.js'
@@ -278,8 +281,10 @@ function block(b, shell, trim, facades) {
         mx = (x + X) / 2,
         mz = (z + Z) / 2
       const study = loop === outline && elevation(id, length, u, v)
-      if (study) {
-        const model = makeElevation(study, length)
+      const model = study
+        ? makeElevation(study, length)
+        : loop === outline && avenueElevation(id, length, u, v, height)
+      if (model) {
         model.position.set(mx, base, mz)
         model.rotation.y = Math.atan2(v, -u)
         facades.add(model)
@@ -550,7 +555,7 @@ const glazing = new Set([
   0x34424a, 0x465263, 0x566778, 0x617987, 0x71909f, 0x80a1b4, 0x8ab1c8, 0x786252, 0x79594a, 0x90756a,
   0xae9590, 0xb3b7c8, 0xc6d3d9, 0xa9b5c5, 0x868899,
 ])
-function landmarkMaterial(sky, phase) {
+function landmarkMaterial(sky, phase, clock) {
   const material = new T.MeshLambertMaterial({
     vertexColors: true,
     side: T.DoubleSide,
@@ -562,6 +567,7 @@ function landmarkMaterial(sky, phase) {
     s.uniforms.gateBase = { value: ground(-360.68, 1672.8) }
     s.uniforms.panorama = sky
     s.uniforms.phase = phase
+    s.uniforms.basinTime = clock
     s.vertexShader =
       'attribute float finishType; varying float surfaceType; varying float liteSeed; varying vec3 metre;\n' +
       s.vertexShader.replace(
@@ -576,7 +582,7 @@ function landmarkMaterial(sky, phase) {
     s.fragmentShader =
       `
   varying float surfaceType; varying float liteSeed;varying vec3 metre;
-  uniform float phase;
+  uniform float phase,basinTime;
   uniform sampler2D panorama; uniform float gateBase,churchBase,postBase;
   float grain(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
   ` +
@@ -589,7 +595,10 @@ function landmarkMaterial(sky, phase) {
   vec2 p=abs(n.y)>.75?metre.xz:wall;
   diffuseColor.rgb*=.988+nearFactor*(grain(floor(p*65.))-.5)*.116;
   ${architecturalLight}
-  if(surfaceType>.5 && surfaceType<1.5){
+  ${avenueWash}
+  ${independenceLight}
+  else ${avenueLight}
+  else if(surfaceType>.5 && surfaceType<1.5){
    vec3 ray=reflect(normalize(metre-cameraPosition),n);
    float a=phase>0.?2.5:1.3;
    ray.xz=mat2(cos(a),sin(a),-sin(a),cos(a))*ray.xz;
@@ -668,7 +677,7 @@ function bake(scene, g, stonework) {
       p.push(v.x, v.y, v.z)
       n.push(w.x, w.y, w.z)
       c.push(tint.r, tint.g, tint.b)
-      finish.push(code)
+      finish.push(o.userData.avenueFinish ?? code)
     }
   })
   let geometry = new T.BufferGeometry()
@@ -683,10 +692,10 @@ function bake(scene, g, stonework) {
   mesh.castShadow = mesh.receiveShadow = true
   scene.add(mesh)
 }
-export function blocks(scene, skies) {
+export function blocks(scene, skies, clock = { value: 0 }) {
   const sky = { value: skies[0] },
     phase = { value: 0 },
-    stonework = landmarkMaterial(sky, phase)
+    stonework = landmarkMaterial(sky, phase, clock)
   const replaced = new Set(prospect.flatMap((m) => m.skip))
   for (const model of prospect) {
     const g = model.make()

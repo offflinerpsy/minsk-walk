@@ -8,6 +8,18 @@
 
 An open-source 3D walk through central Minsk. Built with Three.js, OpenStreetMap and a local catalogue of photographs. No API key, backend, analytics or external tile service. The current guide is in Russian.
 
+## Версия 0.6 · По проспекту Независимости
+
+[Пешком от Дома правительства до Октябрьской](https://offflinerpsy.github.io/minsk-walk/?walk=avenue#independence) · [Через переход к костёлу](https://offflinerpsy.github.io/minsk-walk/?walk=plaza#independence) · [Вечерний обзор за 1 мин 40 с](https://offflinerpsy.github.io/minsk-walk/?walk=architecture&time=night#independence)
+
+![Костёл на площади Независимости вечером](public/square/church-night.webp)
+
+- Длинная прогулка проходит через пять остановок на протяжении 1,44 км. У ГУМа можно спуститься под улицу Ленина. Короткий маршрут длиной 234 м проходит под проспектом и заканчивается у портала Красного костёла.
+- В [фотогалерее проспекта](https://offflinerpsy.github.io/minsk-walk/?photos=avenue#red-church) можно сопоставить 12 снимков города с десятью ракурсами модели. Рассмотрите [фонтан с аистами](https://offflinerpsy.github.io/minsk-walk/?view=domes#independence), [кинотеатр](https://offflinerpsy.github.io/minsk-walk/?view=cinema#gum) и [витрины ГУМа ночью](https://offflinerpsy.github.io/minsk-walk/?view=display&time=night#gum).
+- Нажмите **R** или «Маршруты пешком». Точки на линии открывают остановки. Выход из маршрута в 3D сохраняет текущее положение, в том числе под землёй.
+
+[Пути и проверка](docs/avenue-walk.md) · [Источники для площади](docs/independence.md) · [Фасады проспекта](docs/avenue-detail.md) · [Схема переходов](docs/underpass.md)
+
 ## Версия 0.5 · Пешком от Ратуши до Острова слёз
 
 [Начать у Ратуши](https://offflinerpsy.github.io/minsk-walk/?walk=old-town#town-hall) · [Троицкое вечером](https://offflinerpsy.github.io/minsk-walk/?walk=old-town&time=night#trinity) · [В обратную сторону](https://offflinerpsy.github.io/minsk-walk/?walk=old-town#island)
@@ -62,6 +74,7 @@ An open-source 3D walk through central Minsk. Built with Three.js, OpenStreetMap
 | Осмотреться | Тянуть мышью или пальцем |
 | Переключить ходьбу и полёт | F |
 | Высота | Q и E, колесо в полёте |
+| Выбор прогулки и выход из неё | R, Esc |
 | Карта и поиск | M и / |
 | Карточка места | I |
 | День, закат, ночь | T |
@@ -85,6 +98,8 @@ npm run build
 [Состояние и следующие задачи](docs/ROADMAP.md) · [Архитектура Верхнего города](docs/architecture.md) · [Большой театр и часовня](docs/extra.md) · [Исследование Петербурга](docs/reference.md) · [Источники и лицензии](SOURCES.md)
 
 Чтобы заново получить карту, скачайте [Minsk.osm.pbf](https://download.bbbike.org/osm/bbbike/Minsk/Minsk.osm.pbf) и [N53E027.hgt.gz](https://s3.amazonaws.com/elevation-tiles-prod/skadi/N53/N53E027.hgt.gz). В отдельной среде Python 3.12 установите зависимости из `tools/requirements.txt` и выполните `python3 tools/import_map.py Minsk.osm.pbf N53E027.hgt.gz`. У свежей карты изменятся контуры, поэтому проверьте модели по OSM ID и все точки маршрута. Исходные выгрузки в репозиторий не входят.
+
+Для хостинга с ограничением на размер одного файла используйте `SITE=1 npm run build`. В каталоге dist появятся веб-версия и папка public. Обычная сборка без SITE сохраняет автономный HTML.
 
 Для статичных ракурсов используйте Chromium Headless Shell с поддержкой SwiftShader. Укажите путь в CHROME. Пример обновления всех видов Ратуши из корня проекта под Linux или macOS.
 

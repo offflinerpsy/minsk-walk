@@ -40,3 +40,18 @@
 ## Привокзальная площадь
 
 [Семь дополнительных изображений с авторами и условиями](docs/station-sources.md) · [Метаданные](data/station-gallery.json). В галерее также используются два снимка из основных карточек вокзала и Ворот. Лицензия MIT распространяется на код. Авторство и лицензии фотографий сохраняются отдельно.
+
+## Площадь Независимости и проспект
+
+Четыре фотографии берутся из карточек площади, костёла, Главпочтамта и ГУМа выше. Дополнительные фотографии показаны в исходных миниатюрах Wikimedia Commons. Метаданные хранятся в [каталоге площади](data/independence-gallery.json) и [каталоге проспекта](data/prospect-gallery.json).
+
+| Фотография | Автор | Лицензия |
+| --- | --- | --- |
+| [Белый узор на красном кирпиче](<https://commons.wikimedia.org/wiki/File:2026.10.30_Church_of_Saints_Simon_and_Helena_Minsk_Belarus.jpg>) | Mila Chibireva | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) |
+| [Главный вход в костёл](<https://commons.wikimedia.org/wiki/File:Main_entrance_of_the_Church_of_Saints_Simon_and_Helena,_Minsk.jpg>) | Wowan1978 | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>) |
+| [Купола перед костёлом](<https://commons.wikimedia.org/wiki/File:Church_of_Saints_Simon_and_Helena_on_Independence_Square,_Minsk.jpg>) | Wowan1978 | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>) |
+| [Аисты над фонтаном](<https://commons.wikimedia.org/wiki/File:Fountain_Niezalie%C5%BEnasci_Square_Minsk.JPG>) | Herbert wie | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>) |
+| [Фасад Дома правительства](<https://commons.wikimedia.org/wiki/File:House_of_Government_%28Minsk%29_20190502.jpg>) | Suicasmo | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>) |
+| [Две вывески гостиницы «Минск»](<https://commons.wikimedia.org/wiki/File:Hotel_Minsk_(Minsk,_Belarus).jpg>) | Homoatrox | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) |
+| [Арки кинотеатра «Центральный»](<https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%BF%D0%B0_%D0%BF%D1%80%D0%B0%D1%81%D0%BF%D0%B5%D0%BA%D1%86%D0%B5_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96,_13.jpg>) | IKS | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>) |
+| [У витрин ГУМа](<https://commons.wikimedia.org/wiki/File:Minsk,_Belarus_-_panoramio_(504).jpg>) | Svetlov Artem | [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0/>) |

@@ -1,13 +1,15 @@
 import { build, transform } from 'esbuild'
-import { existsSync, readFileSync as read, writeFileSync as write, mkdirSync } from 'node:fs'
-import { shots, shotImage } from '../src/square.js'
-const trail = JSON.parse(read('data/old-town-walk.json', 'utf8'))
-const gallery = JSON.parse(read('data/station-gallery.json', 'utf8'))
+import { cpSync, existsSync, readFileSync as read, writeFileSync as write, mkdirSync } from 'node:fs'
+import { shotImage } from '../src/square.js'
+import { tracks } from '../src/trail.js'
+import { tours } from '../src/tours.js'
+const gallery = tours.flatMap((t) => t.photos),
+  shots = tours.flatMap((t) => t.shots)
 const points = JSON.parse(read('data/places.json', 'utf8'))
 const inline = (p, type) => 'data:' + type + ';base64,' + read(p).toString('base64')
 const ASSETS = {}
 for (let f of [
-  ...trail.stops.flatMap((s) => ['trail/' + s.id + '.webp', 'trail/' + s.id + '-night.webp']),
+  ...tracks.flatMap((t) => t.stops.flatMap((s) => [t.frame(s) + '.webp', t.frame(s) + '-night.webp'])),
   ...gallery.map((p) => p.photo),
   ...shots.flatMap((s) => [shotImage(s, false), shotImage(s, true)]),
   ...points.flatMap((p) => [p.photo, 'views/' + p.id + '.jpg', 'street/' + p.id + '.jpg']),
@@ -67,5 +69,6 @@ for (let f of Object.keys(ASSETS))
   ASSETS[f] = inline('public/' + f, f.endsWith('.webp') ? 'image/webp' : 'image/jpeg')
 const html = assemble()
 mkdirSync('dist', { recursive: true })
-write('dist/index.html', html)
+if (process.env.SITE === '1') cpSync('public', 'dist/public', { recursive: true })
+write('dist/index.html', process.env.SITE === '1' ? online : html)
 console.log('Built offline HTML', Buffer.byteLength(html), 'bytes')

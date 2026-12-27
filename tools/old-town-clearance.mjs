@@ -8,7 +8,8 @@ import { tmpdir } from 'node:os'
 import { pathToFileURL } from 'node:url'
 import { createInterface } from 'node:readline'
 
-function inspect(T, landscape, blocks, surface, path) {
+function inspect(T, landscape, blocks, route) {
+  const { path, marks, floorAt } = route
   const scene = new T.Scene()
   const layer = landscape(scene)
   blocks(scene, [null, null])
@@ -27,7 +28,7 @@ function inspect(T, landscape, blocks, surface, path) {
     for (let j = 0; j <= n; j++) {
       const x = x0 + ((x1 - x0) * j) / n,
         z = z0 + ((z1 - z0) * j) / n,
-        y = surface(x, z)
+        y = floorAt(marks[i - 1] + ((marks[i] - marks[i - 1]) * j) / n, x, z)
       for (const h of [0.55, 1.12, 1.77]) {
         const p = new T.Vector3(x, y + h, z)
         const k = key(cell(x), cell(z))
@@ -43,6 +44,7 @@ function inspect(T, landscape, blocks, surface, path) {
     box = new T.Box3(),
     M = new T.Matrix4(),
     closest = new T.Vector3()
+  const areas = new Set()
   let minimum = 0.36,
     hit = null,
     faces = 0,
@@ -81,6 +83,7 @@ function inspect(T, landscape, blocks, surface, path) {
                 near++
                 tri.closestPointToPoint(p, closest)
                 const d = p.distanceTo(closest)
+                if (d < 0.36) areas.add(kind + ' ' + Math.round(p.x) + ',' + Math.round(p.z))
                 if (d < minimum) {
                   minimum = d
                   hit = { kind, position: p.toArray(), obstacle: closest.toArray() }
@@ -108,7 +111,7 @@ function inspect(T, landscape, blocks, surface, path) {
     layer.tick(0, last, false)
     scan('trees')
   }
-  return { hit, instances, faces, trees, sampleCount, near }
+  return { areas: [...areas].slice(0, 30), hit, instances, faces, trees, sampleCount, near }
 }
 const result = await build({
   stdin: {
@@ -117,9 +120,9 @@ const result = await build({
 import * as T from 'three'
 import { landscape } from './src/landscape.js'
 import { blocks } from './src/blocks.js'
-import { surface } from './src/geo.js'
-import route from './data/old-town-walk.json'
-const result = (${inspect.toString()})(T,landscape,blocks,surface,route.path)
+import { tracks } from './src/trail.js'
+const route=tracks.find(t=>t.key===${JSON.stringify(process.env.TRAIL || 'old-town')})
+const result = (${inspect.toString()})(T,landscape,blocks,route)
 console.log('WALK_CHECK '+ JSON.stringify(result))
 `,
   },

@@ -1,8 +1,9 @@
-import { path, stops, marks, length } from './trail.js'
+import { oldTown } from './trail.js'
 import { drawMap } from './map.js'
 import { R, points, clamp, edge } from './geo.js'
 const el = (id) => document.getElementById(id)
 export function atlas(select, jump) {
+  let { path, stops, marks, length } = oldTown
   const sheet = drawMap(),
     canvas = el('bigmap'),
     modal = el('atlas'),
@@ -61,6 +62,12 @@ export function atlas(select, jump) {
       c.moveTo(w / 2 + (lx - a) * scale, h / 2 + (lz - b) * scale)
       c.lineTo(w / 2 + (px - a) * scale, h / 2 + (pz - b) * scale)
       c.stroke()
+      if (trail.track.tunnel) {
+        c.save()
+        c.setLineDash([2, 8])
+        line(trail.track.from + 1, trail.track.to - 1, size * 0.56, '#f5f7fa')
+        c.restore()
+      }
       for (const s of stops) {
         const [sx, sz] = path[s.index]
         c.beginPath()
@@ -184,10 +191,22 @@ export function atlas(select, jump) {
     if (trail) {
       el('atlasTop').querySelector('span').textContent = 'Выберите остановку'
       el('atlasTop').querySelector('b').textContent =
-        'Пешком · ' + (length / 1000).toFixed(2).replace('.', ',') + ' км'
-      x = -35
-      z = 14
-      s = clamp(Math.min((innerWidth - 92) / 270, (innerHeight - 194) / 690), 0.12, 2.2)
+        'Пешком · ' +
+        (length < 1000
+          ? Math.round(length) + ' м'
+          : (length / 1000).toFixed(2).replace('.', ',') + ' км')
+      const xs = path.map((p) => p[0]),
+        zs = path.map((p) => p[1])
+      x = (Math.min(...xs) + Math.max(...xs)) / 2
+      z = (Math.min(...zs) + Math.max(...zs)) / 2
+      s = clamp(
+        Math.min(
+          (innerWidth - 100) / (Math.max(...xs) - Math.min(...xs)),
+          (innerHeight - 190) / (Math.max(...zs) - Math.min(...zs)),
+        ),
+        0.12,
+        3.4,
+      )
     } else el('atlasTop').querySelector('b').textContent = 'Карта Минска'
     draw()
   }
@@ -257,6 +276,7 @@ export function atlas(select, jump) {
   })
   function follow(run) {
     trail = run
+    if (run) ({ path, stops, marks, length } = run.track)
     update(px, pz, heading, current, true)
   }
   return { follow, update, show, hide, toggle: () => (modal.hidden ? show() : hide()) }

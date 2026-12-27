@@ -1,4 +1,4 @@
-import { pass, city as map, islandSpan, spanWidth } from './geo.js'
+import { pass, blockedSurface, city as map, islandSpan, spanWidth } from './geo.js'
 import { createBus } from './additions/maz203.js'
 import * as models from './lifeModels.js'
 import { shape } from './lifeModels.js'
@@ -446,7 +446,7 @@ export function addLife(scene, city, ground) {
             (distance - (a.bus ? 4.5 : car ? 2.2 : 0.95)) * 2,
           ),
         )
-        if (!a.reveal || (city === map && !pass(x, z))) continue
+        if (!a.reveal || (city === map && (!pass(x, z) || (!car && blockedSurface(x, z))))) continue
         if (car) cars.push(a)
         else people.push(a)
       }

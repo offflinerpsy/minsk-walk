@@ -433,3 +433,102 @@ main:has(header.find) #trailEntry {
     display: none;
   }
 }
+
+dialog.routes {
+  width: min(550px, 94vw);
+}
+.routes section {
+  padding: 26px 20px 20px;
+}
+.routes h2 {
+  margin: 0 32px 18px 4px;
+  font-size: 24px;
+}
+.routeCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-radius: 17px;
+  width: 100%;
+  background: #fff;
+  padding: 8px 12px 8px 8px;
+  text-align: left;
+  color: #163c38;
+}
+.routeCard + .routeCard {
+  margin-top: 10px;
+}
+.routeCard:hover,
+.routeCard:focus-visible {
+  background: #e6f0eb;
+  box-shadow: 0 0 0 2px #327068 inset;
+}
+.routeCard img {
+  width: 26%;
+  min-height: 112px;
+  align-self: stretch;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.routeCard > span {
+  flex: 1;
+  padding: 5px 0;
+}
+.routeCard small {
+  color: #a04424;
+  font-size: 12px;
+  font-weight: 780;
+}
+.routeCard strong {
+  display: block;
+  font-size: 18px;
+  letter-spacing: -0.45px;
+  margin: 4px 0;
+  line-height: 1.17;
+}
+.routeCard span span {
+  font-size: 13px;
+  line-height: 1.35;
+  display: block;
+  color: #425d58;
+  font-weight: 550;
+}
+@media (max-width: 520px) {
+  .routes section {
+    padding: 20px 10px 12px;
+  }
+  .routes h2 {
+    font-size: 21px;
+    margin-left: 8px;
+  }
+  .routeCard {
+    gap: 10px;
+    padding-right: 8px;
+  }
+  .routeCard strong {
+    font-size: 16px;
+  }
+  .routeCard img {
+    min-height: 92px;
+  }
+  .routeCard > svg {
+    display: none;
+  }
+  .routeCard span span {
+    font-size: 12px;
+  }
+}
+
+#showArchitecture {
+  border-radius: 15px;
+  width: 100%;
+  min-height: 48px;
+  gap: 10px;
+  color: white;
+  background: #195249;
+  margin-top: 14px;
+  font-weight: 750;
+}
+#showArchitecture:hover {
+  background: #216b5e;
+}

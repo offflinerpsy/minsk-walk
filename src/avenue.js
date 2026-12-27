@@ -1,5 +1,7 @@
+import { lettering, surface } from './avenueDetail.js'
 import * as T from 'three'
 import { ground } from './geo.js'
+import { inlay } from './independenceLight.js'
 
 // Each root has a level datum. Detached objects follow the terrain independently.
 const pi = Math.PI,
@@ -110,56 +112,43 @@ function cross(g, x, y, z, w) {
   box(g, brass, x, y + w * 0.81, z, w * 0.8, 0.071, 0.075)
   oval(g, brass, x, y + 0.08, z, 0.16, 0.16, 0.16)
 }
-// Sparse changes in fired-clay colour. The elevations remain texture-free.
-function brickwork(g, x0, y0, z, w, h) {
-  let seed = 137
-  const pick = () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296
-  const indices = [[], [], []]
-  for (let j = 0; j < h / 0.124 - 1; j++)
-    for (let i = 0; i < w / 0.35 - 2; i++) {
-      if (pick() > 0.155) continue
-      const x = x0 + (i + (j % 2) * 0.5) * 0.35,
-        y = y0 + j * 0.124
-      const p = indices[Math.floor(pick() * 3)]
-      p.push(
-        x,
-        y,
-        z,
-        x + 0.333,
-        y,
-        z,
-        x + 0.333,
-        y + 0.105,
-        z,
-        x,
-        y,
-        z,
-        x + 0.333,
-        y + 0.105,
-        z,
-        x,
-        y + 0.105,
-        z,
-      )
-    }
-  indices.forEach((p, i) => {
-    const geo = new T.BufferGeometry()
-    geo.setAttribute('position', new T.Float32BufferAttribute(p, 3))
-    geo.setAttribute(
-      'uv',
-      new T.Float32BufferAttribute(
-        p.filter((_, j) => j % 3 !== 2),
-        2,
-      ),
-    )
-    geo.setIndex(Array.from({ length: p.length / 3 }, (_, j) => j))
-    geo.computeVertexNormals()
-    mesh(g, [0xa6432e, 0xb95137, 0x9f432d][i], geo, 0, 0, 0)
+// White glazed lozenges set into the stepped brickwork of the gables and belfry.
+function lozenges(g, y, z, width, count, size) {
+  row(count, width, (x) => {
+    panel(g, marble, x, y, z, size, size).rotation.z = pi / 4
   })
+}
+function colonette(g, x, y, z, h, r) {
+  drum(g, marble, x, y + h * 0.5, z, r, 0.87 * r, h, 8)
+  for (const s of sides) {
+    const v = y + (s > 0 ? h : 0)
+    drum(g, ivory, x, v - 0.45 * r * s, z, r * (1.28 - 0.35 * s), r * (1.28 + 0.35 * s), 1.08 * r, 8)
+    box(g, marble, x, v + 0.16 * r * s, z, 3.46 * r, 0.67 * r, 3.46 * r)
+  }
+}
+function triplet(g, x, y, z, pitch, height, centreRise = 0) {
+  for (let j = -1; j <= 1; j++) {
+    const h = height + (j ? 0 : centreRise)
+    arch(g, clay, x + j * pitch, y, z + 0.07, pitch + 0.04, h + 0.12)
+    arch(g, inlay.lead, x + j * pitch, y + 0.07, z + 0.147, pitch * 0.85, h - 0.06, 0.052)
+  }
+  box(g, copper, x, y, z + 0.18, pitch * 3.09, 0.098, 0.42)
+  for (const s of sides)
+    colonette(g, x + s * pitch * 0.5, y + 0.08, z + 0.2, height - pitch * 0.47, pitch * 0.147)
+}
+function gableBand(g, w, y, rise, z) {
+  const angle = Math.atan2(2 * rise, w)
+  const len = Math.hypot(w / 2, rise) - 0.85
+  for (const s of sides) {
+    const band = at(g, (w / 4) * s, z, 0, y + rise * 0.5 - 0.25)
+    band.rotation.z = -s * angle
+    lozenges(band, 0, 0, len, Math.round(len / 0.36), 0.23)
+    box(band, clay, 0, -0.24, -0.025, len, 0.077, 0.1)
+  }
 }
 function stained(g, x, y, z, w, h) {
   arch(g, clay, x, y - 0.07, z + 0.043, w + 0.28, h + 0.25)
-  arch(g, shadow, x, y, z + 0.125, w, h, 0.08)
+  arch(g, w < 0.61 ? shadow : inlay.lead, x, y, z + 0.125, w, h, 0.08)
   box(g, trim, x, y - 0.09, z + 0.139, w + 0.39, 0.16, 0.32)
   if (w < 0.6) return
   box(g, frame, x, y + h * 0.43, z + 0.178, 0.05, h * 0.86, 0.05)
@@ -175,7 +164,7 @@ function rose(g, x, y, z, r) {
       yy = y + (i === 8 ? 0 : Math.cos(a) * 0.676 * r)
     const radius = r * (i === 8 ? 0.391 : 0.252)
     roundel(g, ivory, xx, yy, z + 0.282, radius, 14)
-    roundel(g, i % 2 ? 0x598097 : 0x87949c, xx, yy, z + 0.341, radius * 0.82, 14, 0.057)
+    roundel(g, i % 2 ? inlay.rose : inlay.pearl, xx, yy, z + 0.341, radius * 0.82, 14, 0.057)
     for (const s of sides)
       beam(
         g,
@@ -222,31 +211,66 @@ function gable(g, w, y, rise, z, ornaments = true) {
       }
   }
   if (ornaments) {
+    gableBand(g, w, y, rise, z + 0.27)
     for (let i = -1; i <= 1; i++) stained(g, i * 0.93, y + 0.56, z + 0.14, 0.57, i === 0 ? 2.85 : 2.05)
     cross(g, 0, y + rise + 0.18, z, 1.32)
   }
 }
+// Entry seen in the Commons "Main entrance" study. A single dark bronze
+// arch is flanked by two stepped triplets of stained glass.
 function portal(g, x, z) {
   const v = at(g, x, z)
   box(v, brick, 0, 2.82, 0, 11.85, 6.24, 3.91)
-  box(v, trim, 0, 5.7, 0, 12.04, 0.4, 4.02)
+  box(v, trim, 0, 5.7, 0, 12.04, 0.24, 4.02)
   box(v, tile, 0, 6.63, 0, 12.27, 0.25, 4.52).rotation.x = 0.37
-  for (let i = -1; i <= 1; i++) {
-    const u = 3.14 * i
-    arch(v, clay, u, 0.17, 2.02, 3.11, 5.04)
-    arch(v, shadow, u, 0.18, 2.115, 2.73, 4.8)
-    arch(v, oak, u, 0.21, 2.18, 2.4, 4.39, 0.052)
-    for (const s of sides) {
-      box(v, 0x4f2b22, u + s * 0.567, 1.94, 2.24, 1.068, 3.35, 0.065)
-      for (const h of [1.07, 2.56]) box(v, oak, u + s * 0.57, h, 2.29, 0.791, 1.16, 0.057)
-      box(v, brass, u + s * 0.14, 1.81, 2.33, 0.061, 0.59, 0.08)
+  box(v, copper, 0, 5.86, 2.21, 12.22, 0.14, 0.17)
+  for (const s of sides) {
+    triplet(v, 3.65 * s, 1.35, 1.99, 0.79, 2.24, 0.93)
+    lozenges(at(v, 3.95 * s, 2.063), 5.32, 0, 3.64, 8, 0.286)
+    for (const h of [5.05, 5.59]) box(v, clay, 3.95 * s, h, 2, 3.86, 0.075, 0.16)
+    box(v, copper, 5.65 * s, 3.04, 2.12, 0.114, 5.68, 0.115)
+  }
+  // The roof is interrupted by a small relief under a projecting pediment.
+  box(v, brick, 0, 5.39, 1.29, 3.84, 1.67, 1.64)
+  gable(v, 3.86, 6.07, 1.87, 2.079, false)
+  roof(v, tile, 0, 6.16, 0.91, 3.99, 2.44, 1.87)
+  roundel(v, copper, 0, 6.08, 2.269, 0.849, 18)
+  roundel(v, 0x82735e, 0, 6.08, 2.312, 0.733, 18)
+  box(v, copper, 0, 6.04, 2.398, 0.118, 1.22, 0.102)
+  box(v, copper, 0, 6.32, 2.4, 0.86, 0.108, 0.11)
+  for (const [i, c] of [clay, trim, brick, clay, copper, iron].entries())
+    arch(v, c, 0, 0.31, 2.17 + i * 0.075, 3.76 - i * 0.21, 5.07 - i * 0.104, 0.095)
+  arch(v, inlay.lead, 0, 0.66, 2.614, 2.27, 3.93, 0.052)
+  for (const s of sides) {
+    const x = 0.591 * s
+    box(v, copper, x, 1.53, 2.67, 1.15, 1.89, 0.075)
+    panel(v, iron, x, 1.56, 2.72, 1.012, 1.55)
+    for (let i = 0; i < 4; i++)
+      panel(v, 0x82735e, x, 0.99 + i * 0.366, 2.733, 0.248, 0.248).rotation.z = pi / 4
+    box(v, brass, 0.134 * s, 1.81, 2.79, 0.053, 0.59, 0.068)
+    for (let i = 0; i < 4; i++) {
+      box(v, iron, s * 2.12, 1.21 - i * 0.153, 2.72 + i * 0.52, 0.058, 0.993, 0.058)
     }
+    rod(v, iron, 0.052, s * 2.12, 1.71, 2.72, s * 2.12, 1.25, 4.28)
+    for (let j = 0; j < 7; j++)
+      rod(
+        v,
+        iron,
+        0.023,
+        s * 2.12,
+        1.51 - j * 0.079,
+        2.72 + j * 0.22,
+        s * 2.12,
+        0.64 - j * 0.079,
+        2.94 + j * 0.22,
+      )
   }
-  for (const x of [-4.73, -1.57, 1.57, 4.73]) {
-    drum(v, ivory, x, 1.97, 2.1, 0.244, 0.21, 3.5, 12)
-    for (const y of [0.39, 3.54]) box(v, grey, x, y, 2.11, 0.59, 0.28, 0.58)
+  box(v, copper, 0, 2.54, 2.682, 0.074, 4.12, 0.073)
+  for (let i = 0; i < 7; i++) {
+    const y = 0.632 - 0.151 * i
+    box(v, plinth, 0, y, 2.56 + i * 0.327, 4.97 + i * 0.19, 0.166, 0.549)
+    box(v, grey, 0, y + 0.052, 2.813 + i * 0.327, 5 + i * 0.19, 0.056, 0.085)
   }
-  for (let i = 0; i < 4; i++) box(v, plinth, 0, 0.23 - 0.15 * i, 2.12 + 0.386 * i, 11.92, 0.15, 0.46)
 }
 function belfry(g, small) {
   const w = small ? 3.18 : 6.96,
@@ -262,17 +286,26 @@ function belfry(g, small) {
     const f = at(g, 0, 0, (k * pi) / 2),
       r = k % 2 ? w / 2 : d / 2
     for (const s of sides) box(f, trim, s * (r - 0.17), top * 0.64, r + 0.04, 0.31, top * 0.704, 0.21)
-    for (const y of small ? [19.51, 23.89] : [14.23, 22.46]) {
-      row(small ? 2 : 3, small ? 1.75 : 4.33, (u) =>
-        stained(f, u, y, r, small ? 0.55 : 1.015, small ? 2.18 : 3.46),
-      )
+    if (small) {
+      for (const y of [19.51, 23.89]) row(2, 1.75, (u) => stained(f, u, y, r, 0.55, 2.18))
+    } else {
+      for (const y of [14.23, 23.91]) {
+        triplet(f, 0, y, r, 1.22, 3.16)
+        row(13, 5.63, (x) => arch(f, ivory, x, y - 1.29, r + 0.126, 0.282, 0.297))
+      }
+      for (const y of [32.32, 33.47]) box(f, clay, 0, y, r + 0.11, 6.21, 0.132, 0.22)
+      for (const y of [32.68, 33.11]) lozenges(f, y, r + 0.136, 5.98, 13, 0.264)
+      row(9, 5.91, (x) => {
+        arch(f, clay, x, 34.38, r + 0.103, 0.65, 0.98)
+        arch(f, brick, x, 34.41, r + 0.16, 0.417, 0.77)
+      })
     }
     if (!small) {
-      brickwork(f, -w / 2 + 0.41, 13.88, r + 0.024, w - 0.86, 20.28)
       row(5, 5.4, (u) => stained(f, u, 36.55, r, 0.55, 2.26))
       row(11, 6.12, (u) => box(f, trim, u, 34.26, r + 0.08, 0.23, 0.48, 0.18))
       if (k % 2 === 0) {
         gable(f, 6.96, top, 7.08, r, false)
+        gableBand(f, 6.96, top, 7.08, r + 0.21)
         for (let j = -1; j <= 1; j++) stained(f, j * 1.12, 42.07, r + 0.139, 0.53, j ? 1.63 : 3.05)
       }
     } else {
@@ -308,7 +341,6 @@ function redChurch() {
     belfry(at(g, 0.44 + 4.79 * s, -17.4), true)
     const transept = at(g, 0.44 + s * 10.55, -3.97, (s * pi) / 2)
     gable(transept, 11.82, 19.77, 5.06, 0)
-    brickwork(transept, -5.47, 7.2, 0.019, 10.95, 12.47)
     rose(transept, 0, 13.47, 0, 2.83)
     portal(transept, 0, 1.36)
     for (const j of sides) box(transept, trim, j * 5.69, 9.84, 0.098, 0.46, 19.75, 0.35)
@@ -332,20 +364,46 @@ function redChurch() {
   }
   const front = at(g, 0.56, 18.46)
   gable(front, 12.3, 19.83, 5.08, 0.05)
-  brickwork(front, -5.6, 7.32, 0.023, 11.41, 12.4)
-  brickwork(g, -26.58, 0.14, 20.445, 20.92, 5.14)
-  brickwork(g, 6.96, 0.25, 20.595, 6.42, 10.24)
   rose(front, 0, 13.43, 0.05, 3.03)
   portal(front, 0, 2.25)
   for (const s of sides) box(front, trim, s * 5.88, 9.81, 0.14, 0.53, 19.6, 0.49)
   belfry(at(g, 10.18, 10.48), false)
-  box(g, brick, 10.19, 4.85, 17.02, 6.96, 12.33, 7.1)
-  box(g, tile, 10.19, 11.41, 17.02, 7.41, 0.28, 7.55).rotation.x = 0.14
-  for (let i = 0; i < 3; i++) stained(g, 8.23 + 1.93 * i, 2.98, 20.57, 1.05, 3.91)
+  // The narthex turns around the tower. Its curved chapels, copper flashings
+  // and masonry plinths read clearly when approaching from the fountain.
+  box(g, brick, 10.19, 2.03, 17.02, 6.96, 7.06, 7.1)
+  roof(g, tile, 10.19, 5.53, 17.02, 7.28, 7.54, 2.26)
+  gable(at(g, 10.19, 20.55), 7, 5.55, 2.29, 0, false)
+  triplet(g, 10.19, 1.1, 20.61, 0.98, 2.94, 0.65)
+  const sideRose = at(g, 13.66, 10.48, pi / 2)
+  rose(sideRose, 0, 10.47, 0.034, 1.23)
+  for (const [px, pz, yaw, h, r] of [
+    [10.19, 13.8, 0, 9.62, 1.95],
+    [13.65, 17.23, pi / 2, 3.85, 1.47],
+  ]) {
+    const bay = at(g, px, pz, yaw)
+    drum(bay, brick, 0, (h - 1) / 2, 0, r, r, h + 1, 18)
+    drum(bay, clay, 0, h, 0, r + 0.13, r + 0.09, 0.23, 18)
+    drum(bay, tile, 0, h + r * 0.47, 0, r + 0.17, 0.08, r * 0.93, 18)
+    for (const a of [-0.79, 0, 0.79])
+      stained(at(bay, r * Math.sin(a), r * Math.cos(a), a), 0, h - 2.58, 0, 0.53, 1.93)
+  }
   // Low gallery linking the main portal with the rectory.
   box(g, brick, -16.19, 2.06, 18.78, 21.13, 6.87, 3.29)
+  box(g, 0x85766a, -16.19, 0.19, 18.78, 21.48, 1.18, 3.69)
   roof(at(g, -16.19, 18.78, pi / 2), tile, 0, 5.51, 0, 3.44, 21.14, 1.55)
-  for (let i = 0; i < 6; i++) stained(g, -24.78 + 2.8 * i, 0.87, 20.43, 1.89, 3.26)
+  const end = at(g, -26.78, 18.78, -pi / 2)
+  gable(end, 3.48, 5.51, 1.58, 0, false)
+  stained(end, 0, 0.85, 0, 1.69, 3.46)
+  for (const s of sides) {
+    triplet(g, -16.19 + s * 6.48, 0.91, 20.43, 1.42, 3.16)
+    box(g, trim, -16.19 + s * 10.36, 3.19, 20.5, 0.45, 4.83, 0.47)
+  }
+  const centre = at(g, -16.19, 20.79)
+  box(centre, brick, 0, 3.17, -1.79, 5.51, 6.01, 3.58)
+  gable(centre, 5.53, 6.17, 2.43, 0, false)
+  roof(centre, tile, 0, 6.24, -1.78, 5.71, 3.71, 2.4)
+  stained(centre, 0, 0.86, 0, 2.59, 4.45)
+  for (const s of sides) box(centre, trim, 2.51 * s, 3.46, 0.068, 0.42, 5.31, 0.29)
   // Arcaded terracotta friezes, mullions and the small forecourt monuments.
   for (const s of sides) {
     const transept = at(g, 0.44 + s * 10.55, -3.97, (s * pi) / 2)
@@ -366,8 +424,11 @@ function redChurch() {
       row(13, b - a, (u) => arch(side, ivory, -s * (u + (a + b) / 2), 9.45, 0.092, 0.33, 0.32))
     }
   }
-  for (const y of [4.8, 5.15]) box(g, clay, -16.19, y, 20.49, 20.63, 0.139, 0.27)
-  row(28, 20.27, (u) => arch(g, ivory, -16.21 + u, 4.89, 20.55, 0.38, 0.32))
+  for (const s of sides) {
+    const x = -16.19 + 6.54 * s
+    for (const y of [4.67, 5.23]) box(g, clay, x, y, 20.49, 7.64, 0.139, 0.27)
+    row(13, 7.38, (u) => arch(g, ivory, x + u, 4.82, 20.55, 0.38, 0.32))
+  }
   nagasaki(site(g, -640.21, 1218.28, 0.5))
   wingedFigure(site(g, -620.52, 1205.1, 0.5))
   return g
@@ -438,13 +499,15 @@ function officeGrid(g, x, z, angle, len, cols, floors, detail = false) {
   row(cols, len, (u, i) => {
     for (let j = 0; j < floors; j++) {
       const y = 2.48 + j * 3.79
-      const w = Math.min(1.47, (len / cols) * 0.59),
-        h = j === 0 ? 1.93 : 2.38
-      panel(v, grey, u, y, 0.058, w + 0.15, h + 0.16)
+      const w = Math.min(1.56, (len / cols) * 0.545),
+        h = j === 0 ? 2.01 : 2.61
+      panel(v, plinth, u, y, 0.058, w + 0.161, h + 0.195)
       panel(v, (j * 7 + i * 5) % 6 < 2 ? glass : shadow, u, y, 0.087, w, h)
       panel(v, frame, u, y + 0.42, 0.127, w, 0.079)
       if (detail) {
-        panel(v, frame, u, y, 0.132, 0.062, h)
+        for (const s of sides) panel(v, frame, u + s * w * 0.174, y, 0.132, 0.045, h)
+        panel(v, frame, u, y - 0.43, 0.134, w, 0.049)
+        box(v, grey, u, y + h * 0.5 + 0.04, 0.108, w + 0.26, 0.103, 0.271)
         box(v, marble, u, y - h / 2 - 0.064, 0.103, w + 0.2, 0.129, 0.29)
       }
     }
@@ -467,6 +530,8 @@ function government(g) {
     const u = 0.55 + s * 15.72
     stoneBlock(g, u, -1.85, 6.66, 13.63, 37.61)
     panel(g, shadow, u, 17.05, 5.11, 4.48, 32.9)
+    for (const edge of sides) box(g, grey, u + edge * 2.34, 17.05, 5.066, 0.195, 33.2, 0.516)
+    for (let i = 0; i < 10; i++) panel(g, 0x4b5356, u, 2.98 + i * 3.19, 5.162, 4.48, 0.58)
     for (let i = 0; i < 11; i++) panel(g, frame, u, 1.25 + i * 3.19, 5.18, 4.49, 0.105)
     for (const j of [-1.49, 0, 1.49]) panel(g, frame, u + j, 17.06, 5.21, 0.066, 32.89)
     for (const j of [-1, 0, 1]) panel(g, shadow, u + j * 1.09, 35.65, 5.17, 0.78, 0.91)
@@ -536,6 +601,10 @@ function government(g) {
   rod(g, zinc, 0.083, 0.45, 32.59, -3, 0.45, 40.38, -3)
   box(g, 0xa82f32, 1.95, 39.34, -3, 3, 1.32, 0.074)
   box(g, 0x3e6948, 1.95, 38.38, -3, 3, 0.63, 0.072)
+  box(g, marble, 0.659, 39.025, -3, 0.319, 1.919, 0.089)
+  for (let i = 0; i < 8; i++)
+    for (const side of sides)
+      panel(g, 0xa82f32, 0.659, 38.224 + i * 0.231, -3 + side * 0.051, 0.153, 0.153).rotation.z = pi / 4
 }
 function monument(g) {
   const granite = 0x4b4141,
@@ -570,40 +639,127 @@ function monument(g) {
   rod(g, metal, 0.256, 1.15, 11.54, 0.26, 0.46, 11.95, 0.7)
   for (const s of sides) rod(g, 0x555854, 0.12, s * 0.56, 12.97, 0.56, s * 0.12, 11.7, 0.62)
 }
-function skylight(g, r, h, n) {
-  const glassBlue = 0x799dad,
-    rim = 0xc2cdca
-  drum(g, plinth, 0, -0.16, 0, r + 0.34, r + 0.34, 1.32, n)
-  drum(g, ivory, 0, 0.51, 0, r + 0.42, r + 0.42, 0.18, n)
-  const curve = [0, 0.51, 0.85, 1]
-  for (let k = 0; k < 3; k++) {
-    const a = curve[k],
-      b = curve[k + 1],
-      y = 0.62 + h * (1 - (a * a + b * b) / 2)
-    drum(g, k === 2 ? 0x638a9d : glassBlue, 0, y, 0, r * b, r * a, h * (b * b - a * a), n)
-    if (a) drum(g, rim, 0, 0.62 + h * (1 - a * a), 0, r * a + 0.055, r * a + 0.055, 0.068, n)
+// Faceted granite drums, bronze relief and silver ribs sit above the shopping
+// galleries. The two openwork masts stand on the forecourt pair of lanterns.
+function mast(g, y) {
+  drum(g, plinth, 0, y, 0, 1.74, 1.4, 0.52, 12)
+  drum(g, brass, 0, y + 0.38, 0, 0.54, 0.4, 0.59)
+  drum(g, grey, 0, y + 7.42, 0, 0.186, 0.126, 14.35, 10)
+  for (let i = 0; i < 8; i++) {
+    const f = at(g, 0, 0, (i * pi) / 4, y)
+    rod(f, zinc, 0.068, 0, 13.65, 0.04, 0, 14.27, 2.61)
+    rod(f, zinc, 0.065, 0, 14.27, 2.61, 0, 13.71, 2.61)
+    drum(f, zinc, 0, 13.61, 2.61, 0.46, 0.19, 0.29, 9)
+    drum(f, 0xf9c772, 0, 13.38, 2.61, 0.19, 0.42, 0.23, 9)
+    for (const [h, c] of [
+      [7.12, brass],
+      [9.11, 0x438482],
+      [11.14, frame],
+    ]) {
+      const wing = at(f, 0, 0.67, 0, h)
+      wing.rotation.x = 0.68
+      panel(wing, c, 0, 0, 0, 0.39, 1.63)
+    }
+    rod(f, frame, 0.047, 0, 12.17, 0, 0, 14.27, 2.61)
+  }
+  for (const h of [6.5, 8.52, 10.54, 12.53, 14.61]) drum(g, brass, 0, y + h, 0, 0.32, 0.31, 0.206, 10)
+  drum(g, zinc, 0, y + 15.1, 0, 0.32, 0.014, 1.27, 8)
+}
+// Low circular flower beds follow the base of the reliefs. Shared four-sided
+// buds make the colour visible on approach without alpha cards or extra passes.
+const bloom = new T.OctahedronGeometry(1)
+function flowerRing(g, r, n) {
+  drum(g, 0x8a7e73, 0, -0.103, 0, r + 0.76, r + 0.74, 0.64, n)
+  drum(g, 0x494c2d, 0, 0.216, 0, r + 0.63, r + 0.61, 0.035, n)
+  for (let i = 0; i < n * 3; i++) {
+    const angle = (2 * pi * (i + 0.5)) / (n * 3)
+    const radius = r + 0.476 + 0.063 * Math.sin(i * 24.14)
+    const plant = at(g, radius * Math.sin(angle), radius * Math.cos(angle), angle, 0.245)
+    for (const s of sides)
+      panel(plant, i % 2 ? 0x547132 : 0x455726, s * 0.105, 0.075, 0.04, 0.32, 0.132).rotation.z =
+        s * 0.46
+    mesh(
+      plant,
+      [0x9e3152, 0xdb5579, 0xe7d2ce, 0x8a2b41][i % 4],
+      bloom,
+      0,
+      0.162 + 0.044 * Math.cos(i * 7.19),
+      0,
+      0.145,
+      0.098,
+      0.129,
+    )
+  }
+}
+function skylight(g, r, h, n, lamp = false) {
+  const rim = 0xc2cdca
+  const small = r < 3,
+    basin = r > 10
+  const sill = small ? 1.03 : 0.62
+  drum(g, plinth, 0, -0.28, 0, r + 0.52, r + 0.21, 1.16, n)
+  drum(g, 0x645957, 0, sill * 0.57, 0, r + 0.22, r + 0.23, sill * 0.68, n)
+  drum(g, 0x918680, 0, sill - 0.103, 0, r + 0.36, r + 0.33, 0.179, n)
+  drum(g, copper, 0, sill - 0.016, 0, r + 0.14, r + 0.095, 0.048, n)
+  if (small || lamp) flowerRing(g, r, n)
+  if (small) {
+    drum(g, 0x897e75, 0, 0.33, 0, r + 0.3, r + 0.31, 0.116, n)
     for (let i = 0; i < n; i++) {
-      const x = Math.cos((2 * pi * i) / n) * r,
-        z = Math.sin((2 * pi * i) / n) * r
-      rod(
+      const a = ((i + 0.5) * pi * 2) / n
+      const f = at(
         g,
-        rim,
-        r > 0.6 ? 0.041 : 0.026,
-        x * a,
-        0.655 + h * (1 - a * a),
-        z * a,
-        x * b,
-        0.655 + h * (1 - b * b),
-        z * b,
+        Math.sin(a) * (r + 0.24) * Math.cos(pi / n),
+        Math.cos(a) * (r + 0.24) * Math.cos(pi / n),
+        a,
       )
+      for (const s of sides) {
+        beam(f, 0x9e8e7f, s * 0.58, 0.47, 0, 0.776, 0.032, 0.073, 0.075)
+        panel(f, 0xb8a595, s * 0.31, 0.702, 0.058, 0.23, 0.091).rotation.z = s * 0.61
+      }
+      panel(f, brass, 0, 0.54, 0.058, 0.179, 0.179).rotation.z = pi / 4
     }
   }
+  const curve = basin ? [0, 0.28, 0.53, 0.73, 0.89, 1] : [0, 0.48, 0.81, 1]
+  const level = (t) => sill + h * (1 - t * t)
+  for (let k = 1; k < curve.length; k++) {
+    const a = curve[k - 1],
+      b = curve[k]
+    const shell = new T.CylinderGeometry(r * a, r * b, level(a) - level(b), n, 1, true)
+    mesh(g, k === curve.length - 1 ? inlay.skirt : inlay.lens, shell, 0, (level(a) + level(b)) / 2, 0)
+    if (a) {
+      const ring = new T.CylinderGeometry(r * a - 0.04, r * a + 0.04, 0.058, n, 1, true)
+      mesh(g, rim, ring, 0, level(a) + 0.021, 0)
+    }
+    const rise = level(b) - level(a),
+      run = r * (b - a)
+    for (let i = 0; i < n; i++) {
+      const theta = (2 * pi * i) / n
+      const panel = box(
+        g,
+        rim,
+        r * (a + b) * 0.5 * Math.sin(theta),
+        (level(a) + level(b)) * 0.5 + 0.025,
+        r * (a + b) * 0.5 * Math.cos(theta),
+        0.064,
+        0.061,
+        Math.hypot(run, rise) + 0.032,
+      )
+      panel.rotation.set(-Math.atan2(rise, run), theta, 0, 'YXZ')
+    }
+  }
+  drum(g, zinc, 0, level(0) + 0.035, 0, 0.26, 0.14, 0.103, 12)
+  if (lamp) mast(g, level(0))
 }
 function fountain(g) {
   drum(g, plinth, 0, -0.16, 0, 16.35, 16.35, 1.44, 48)
   drum(g, grey, 0, 0.62, 0, 16.54, 16.54, 0.18, 48)
-  drum(g, 0x609eac, 0, 0.728, 0, 15.78, 15.78, 0.067, 48)
+  drum(g, inlay.pool, 0, 0.728, 0, 15.78, 15.78, 0.067, 48)
   skylight(at(g, 0, 0, 0, 0.27), 12.14, 2.54, 32)
+  // Bronze lip and the circular line of small nozzles on the apron.
+  drum(g, copper, 0, 0.722, 0, 16.09, 16.06, 0.052, 48)
+  for (let i = 0; i < 48; i++) {
+    const a = (i * pi) / 24
+    drum(g, brass, 15.42 * Math.sin(a), 0.81, 15.42 * Math.cos(a), 0.091, 0.058, 0.135, 6)
+  }
   drum(g, copper, 0, 4.07, 0, 1.86, 2.19, 1.31, 24)
   drum(g, brass, 0, 4.76, 0, 2.32, 2.34, 0.17, 24)
   for (let i = 0; i < 24; i++) {
@@ -620,13 +776,24 @@ function fountain(g) {
       Math.cos(a) * 2.29,
     )
   }
+  drum(g, 0x594532, 0, 5.043, 0, 1.72, 1.65, 0.51, 18)
+  for (let i = 0; i < 18; i++) {
+    const a = (i * pi) / 9,
+      f = at(g, 1.67 * Math.sin(a), 1.67 * Math.cos(a), a)
+    for (const s of sides)
+      beam(f, 0x897354, -0.38, 5.02 + s * 0.159, 0.38, 5.02 - s * 0.159, 0.019, 0.136, 0.119)
+  }
   // Three long-necked birds, each facing outwards above the glass dome.
   for (let i = 0; i < 3; i++) {
     const f = at(g, 0, 0, (2 * pi * i) / 3)
+    for (const s of sides) {
+      rod(f, brass, 0.056, s * 0.141, 5.25, 0.56, s * 0.19, 5.92, 1.14)
+      rod(f, 0x6c5740, 0.079, s * 0.14, 5.48, 0.93, s * 0.58, 6.05, 1.28)
+    }
     oval(f, copper, 0, 5.9, 1.14, 0.37, 0.43, 1.09).rotation.x = -0.38
     rod(f, copper, 0.121, 0, 6.16, 1.82, 0, 7.37, 2.42)
     oval(f, copper, 0, 7.39, 2.48, 0.161, 0.16, 0.249)
-    rod(f, copper, 0.057, 0, 7.43, 2.68, 0, 7.61, 3.33)
+    rod(f, 0xa8814a, 0.057, 0, 7.43, 2.68, 0, 7.81, 3.39)
     for (const s of sides) {
       rod(f, copper, 0.068, s * 0.19, 5.87, 0.91, s * 0.266, 4.76, 0.42)
       face(
@@ -642,16 +809,16 @@ function fountain(g) {
         1.149,
         0.21,
       )
-      for (let j = 0; j < 5; j++)
+      for (let j = 0; j < 7; j++)
         rod(
           f,
-          copper,
-          0.057,
+          j % 2 ? 0x72604b : copper,
+          0.086,
           s * 1.25,
           6.36 + j * 0.112,
           1.13,
-          s * (1.84 + 0.115 * j),
-          6.69 + 0.21 * j,
+          s * (2.17 + 0.068 * j),
+          6.23 + 0.235 * j,
           1.13,
         )
     }
@@ -682,11 +849,16 @@ function paving(g) {
       p.push(u, slope(u, v) + h, v)
   }
   for (let i = -4; i < 4; i++)
-    for (let j = 1; j < 10; j++) {
+    for (let j = 1; j < 16; j++) {
+      // Leave the two planted islands and the four triangular lawns exposed.
+      if (j >= 11 && j < 15 && (i === -3 || i === 2)) continue
+      if (j >= 15 && (i === -4 || i === 3)) continue
+      if (j >= 2 && j < 5 && (i === -3 || i === -2 || i === 1 || i === 2)) continue
       const x = 1.3 + 10 * i,
         z = j * 10
-      square(x, z, 10, 10, 0xdbcab6, 0.074)
-      square(x + 0.37, z + 0.37, 9.26, 9.26, (i + j) % 2 ? 0xb48172 : 0xb07d70, 0.118)
+      square(x, z, 10, 10, inlay.tile, 0.072)
+      square(x + 0.086, z + 0.086, 9.828, 9.828, inlay.border, 0.099)
+      square(x + 0.37, z + 0.37, 9.26, 9.26, (i + j) % 2 ? inlay.tile : inlay.second, 0.123)
     }
   for (const [color, points] of batches) {
     const geo = new T.BufferGeometry()
@@ -718,7 +890,7 @@ function independence() {
     [-761.6, 1309],
     [-720.1, 1285.7],
   ]) {
-    skylight(site(g, x, z), 5.44, 1.16, 16)
+    skylight(site(g, x, z), 5.44, 1.16, 16, x < -700)
   }
   for (const [x, z] of [
     [-530.2, 1215.6],
@@ -732,40 +904,62 @@ function independence() {
     [-642, 1303.2],
     [-655.7, 1311.3],
   ]) {
-    skylight(site(g, x, z), 2.74, 0.56, 12)
+    skylight(site(g, x, z), 2.74, 0.94, 12)
   }
   return g
 }
 
 // GUM: deep storefronts below the three string courses, paired pilasters,
 // central triple arch and a taller crown on the cross-street elevation.
-const limestone = 0xd9cebd,
-  cornice = 0xeee6d9,
-  inset = 0xad9f8e
-function lintels(g, w) {
+const limestone = 0xd3c9ba,
+  cornice = 0xe7e1d6,
+  inset = 0xa3998f
+function lintels(g, w, main) {
   for (const y of [1.2, 7.73, 13, 18.03, 21.84, 24.46]) {
+    if (main && y === 1.2) {
+      const span = w / 2 - 5.78
+      for (const sign of sides) {
+        const x = sign * (5.78 + span / 2)
+        box(g, inset, x, 1.05, 0.21, span, 0.29, 0.58)
+        box(g, cornice, x, 1.24, 0.37, span, 0.23, 0.85)
+        box(g, zinc, x, 1.43, 0.62, span, 0.067, 0.45)
+      }
+      continue
+    }
     box(g, inset, 0, y - 0.15, 0.21, w + 0.29, 0.29, 0.58)
     box(g, cornice, 0, y + 0.04, 0.37, w + 0.54, 0.23, 0.85)
     box(g, limestone, 0, y + 0.22, 0.22, w + 0.39, 0.15, 0.62)
+    box(g, zinc, 0, y + 0.31, 0.62, w + 0.61, 0.063, 0.45)
   }
-  box(g, zinc, 0, 24.69, 0.25, w + 0.61, 0.09, 0.67)
   row(Math.round(w / 0.57), w, (x) => box(g, cornice, x, 17.59, 0.26, 0.21, 0.26, 0.26))
 }
-function shopGlass(g, x, y, w, h, light = false) {
-  box(g, inset, x, y, 0.076, w + 0.23, h + 0.27, 0.17)
-  panel(g, light ? 0x78909c : 0x344451, x, y, 0.18, w, h)
-  panel(g, light ? 0x93a6ac : 0x526875, x, y + h * 0.29, 0.19, w, h * 0.37)
-  for (const s of sides) box(g, cornice, x + s * (w / 2 + 0.11), y, 0.21, 0.15, h + 0.16, 0.28)
-  const count = w > 3 ? 4 : 2
-  for (let i = 1; i < count; i++)
-    box(g, light ? ivory : iron, x + w * (i / count - 0.5), y, 0.23, 0.066, h, 0.07)
-  box(g, light ? ivory : iron, x, y + 0.1 * h, 0.24, w, 0.101, 0.072)
+function shopGlass(g, x, y, w, h, upper = false) {
+  box(g, 0x605c55, x, y, 0.076, w + 0.23, h + 0.27, 0.17)
+  const curtain = upper && y < 12
+  surface(
+    panel(g, curtain ? 0xb4b9b8 : upper ? 0x52636f : 0x293945, x, y, 0.18, w, h),
+    curtain ? 'curtains' : upper ? 'dark' : 'display',
+  )
+  for (const s of sides) {
+    box(g, cornice, x + s * (w / 2 + 0.11), y, 0.26, 0.15, h + 0.16, 0.38)
+    box(g, upper ? inset : iron, x + s * w * 0.266, y, 0.22, 0.093, h, 0.103)
+  }
+  const transom = y + h * (upper ? 0.15 : 0.242)
+  box(g, upper ? ivory : iron, x, transom, 0.23, w, 0.119, 0.09)
   box(g, cornice, x, y - h / 2 - 0.09, 0.22, w + 0.4, 0.17, 0.38)
-  if (!light) {
+  if (!upper) {
+    // Bronze transom, corner posts, interior shelving and display lighting.
+    surface(panel(g, 0x956e3f, x, transom + 0.64, 0.19, w, 1.15), 'gilt')
+    surface(roundel(g, 0xffdda4, x, transom + 0.64, 0.264, 0.36, 12, 0.04), 'sign')
+    roundel(g, 0x956e3f, x, transom + 0.64, 0.295, 0.247, 12, 0.032)
+    for (const s of sides) {
+      box(g, iron, x + s * w * 0.48, y, 0.262, 0.081, h, 0.084)
+      box(g, brass, x + s * w * 0.465, y - 0.54, 0.257, 0.053, h - 1.2, 0.084)
+    }
+    box(g, 0xf9c772, x, transom - 0.14, 0.24, w - 0.15, 0.057, 0.12)
     const colors = [0xbd916b, 0x889d95, 0xad6f61, 0xa6aba1]
     const display = Math.round(x * 1.26) % 5,
       c = colors[Math.floor(Math.abs(x * 0.56)) % 4]
-    // Recessed display with a plinth, two garments and a backlit sign.
     box(g, 0x786e60, x, y - 1.96, 0.278, w - 0.31, 0.29, 0.11)
     for (const s of sides) {
       const u = x + s * w * 0.138
@@ -773,28 +967,31 @@ function shopGlass(g, x, y, w, h, light = false) {
         for (let j = 0; j < 2; j++) {
           const yy = y - 1.72 + 0.67 * j
           box(g, brass, u, yy, 0.28, 0.94, 0.067, 0.062)
-          box(g, j ? c : oak, u, yy + 0.216, 0.29, 0.564, 0.36, 0.087)
+          surface(box(g, j ? c : oak, u, yy + 0.216, 0.29, 0.564, 0.36, 0.087), 'flowers')
           for (const sign of sides)
             beam(g, brass, u + sign * 0.132, yy + 0.4, u, yy + 0.517, 0.343, 0.034, 0.045)
         }
         continue
       }
-      oval(g, 0xb29b81, u, y - 0.27, 0.292, 0.13, 0.173, 0.067)
-      face(
-        g,
-        s < 0 ? c : 0xe2ccb1,
-        [
-          [u - 0.24, y - 0.48],
-          [u - 0.14, y - 0.43],
-          [u + 0.18, y - 0.43],
-          [u + 0.26, y - 0.57],
-          [u + 0.22, y - 0.92],
-          [u + 0.314, y - 1.56],
-          [u - 0.29, y - 1.56],
-          [u - 0.19, y - 0.91],
-        ],
-        0.287,
-        0.064,
+      surface(oval(g, 0xc9ad91, u, y - 0.27, 0.292, 0.13, 0.173, 0.067), 'flowers')
+      surface(
+        face(
+          g,
+          s < 0 ? c : 0xe2ccb1,
+          [
+            [u - 0.24, y - 0.48],
+            [u - 0.14, y - 0.43],
+            [u + 0.18, y - 0.43],
+            [u + 0.26, y - 0.57],
+            [u + 0.22, y - 0.92],
+            [u + 0.314, y - 1.56],
+            [u - 0.29, y - 1.56],
+            [u - 0.19, y - 0.91],
+          ],
+          0.287,
+          0.064,
+        ),
+        'flowers',
       )
       for (const j of sides) box(g, inset, u + j * 0.11, y - 1.69, 0.284, 0.092, 0.27, 0.065)
     }
@@ -821,28 +1018,38 @@ function gumDoors(g) {
   for (const i of [-1, 0, 1]) {
     const x = i * 3.63
     arch(g, iron, x, 0.68, 0.31, 3.43, 5.69, 0.28)
-    arch(g, glass, x, 0.73, 0.47, 3.13, 5.41, 0.15)
+    surface(arch(g, 0x374049, x, 0.73, 0.47, 3.13, 5.41, 0.15), 'dark')
+    for (let j = 0; j < 14; j++) {
+      const a = (j * pi) / 14,
+        b = ((j + 1) * pi) / 14
+      beam(
+        g,
+        0x50433e,
+        x + 1.54 * Math.cos(a),
+        4.64 + 1.54 * Math.sin(a),
+        x + 1.54 * Math.cos(b),
+        4.64 + 1.54 * Math.sin(b),
+        0.61,
+        0.095,
+        0.13,
+      )
+    }
     for (const s of sides) {
-      box(g, oak, x + s * 0.718, 2.64, 0.57, 1.39, 3.77, 0.14)
-      box(g, 0x31363b, x + s * 0.718, 2.83, 0.661, 1.09, 2.99, 0.052)
-      box(g, brass, x + s * 0.181, 2.31, 0.74, 0.068, 0.75, 0.091)
+      box(g, 0x985638, x + s * 0.718, 2.64, 0.57, 1.39, 3.77, 0.14)
+      surface(box(g, 0x31363b, x + s * 0.718, 2.83, 0.661, 1.09, 2.99, 0.052), 'display')
+      for (const j of [1.56, 1.78, 2]) box(g, brass, x + s * 0.718, j, 0.7, 1.11, 0.03, 0.034)
+      for (const y of [2.12, 2.66]) box(g, brass, x + s * 0.181, y, 0.79, 0.062, 0.061, 0.28)
+      box(g, brass, x + s * 0.181, 2.39, 0.908, 0.073, 0.75, 0.091)
+      box(g, 0x985638, x + s * 0.718, 3.83, 0.715, 1.38, 0.224, 0.132)
+      box(g, brass, x + s * 0.718, 3.73, 0.788, 1.37, 0.037, 0.019)
+      box(g, 0x75412d, x + s * 0.718, 1.58, 0.7, 1.11, 0.414, 0.069)
       box(g, iron, x + s * 1.55, 2.69, 0.49, 0.15, 3.94, 0.3)
       beam(g, iron, x, 4.5, x + s * 1.07, 5.58, 0.581, 0.066, 0.067)
     }
     box(g, iron, x, 4.53, 0.56, 3.02, 0.19, 0.22)
     drum(g, iron, x + 1.771, 2.64, 0.48, 0.122, 0.12, 4.19, 9)
   }
-  // The three gold letters on the central frieze are individual raised strokes.
-  box(g, 0x705545, 0, 6.99, 0.36, 5.73, 0.98, 0.25)
-  const bar = (x, y, u, v) => beam(g, 0xf4d18f, x, y, u, v, 0.53, 0.116, 0.093)
-  bar(-2.05, 6.63, -2.05, 7.34)
-  bar(-2.05, 7.34, -1.16, 7.34)
-  bar(-0.67, 7.34, 0.02, 6.91)
-  bar(0.64, 7.34, -0.5, 6.63)
-  bar(1, 6.63, 1, 7.34)
-  bar(1, 7.34, 1.57, 6.94)
-  bar(1.57, 6.94, 2.16, 7.34)
-  bar(2.16, 7.34, 2.16, 6.63)
+  lettering(g, 'УНІВЕРМАГ', 0, 6.99, 0.49, 11.9, 0.72, 0xe3b373, 0.48)
   for (const s of sides) {
     box(g, ivory, s * 6.52, 3.72, 0.19, 0.72, 5.64, 0.57)
     box(g, cornice, s * 6.52, 6.65, 0.25, 0.95, 0.4, 0.73)
@@ -853,41 +1060,98 @@ function gumDoors(g) {
   for (let i = 0; i < 5; i++)
     box(g, plinth, 0, 0.85 - i * 0.18, 1.03 + i * 0.39, 12.14 + 0.29 * i, 0.18, 0.44)
 }
+const blossom = new T.IcosahedronGeometry(1)
+function gumPier(g, x, aboveDoor) {
+  // A blocky pier up to the first cornice, then twinned, slender orders.
+  box(g, limestone, x, aboveDoor ? 14.82 : 11.55, 0.166, 1.46, aboveDoor ? 13.81 : 20.41, 0.58)
+  if (!aboveDoor) {
+    surface(box(g, limestone, x, 4.31, 0.48, 1.74, 5.8, 0.32), 'dressed')
+    box(g, iron, x, 1.8, 0.83, 2.62, 0.38, 0.73)
+    box(g, inset, x, 1.53, 0.58, 2.54, 0.17, 1.18)
+    box(g, 0x46572e, x, 2.03, 0.87, 2.51, 0.22, 0.52)
+    row(11, 2.43, (u, i) => {
+      surface(
+        mesh(
+          g,
+          [0x912743, 0xbc3a6a, 0xc85285, 0x823246][i % 4],
+          blossom,
+          x + u,
+          2.14 + Math.sin(i * 2.43) * 0.086,
+          1.11,
+          0.215,
+          0.206,
+          0.23,
+        ),
+        'flowers',
+      ).rotation.z = Math.sin(i * 1.42) * 0.33
+    })
+    box(g, iron, x, 4.88, 0.756, 0.057, 2.29, 0.092)
+    box(g, brass, x, 5.21, 0.85, 0.127, 0.124, 0.49)
+    drum(g, 0xf9c772, x, 5.63, 1.06, 0.142, 0.157, 0.76, 8)
+    drum(g, copper, x, 6.08, 1.06, 0.213, 0.04, 0.17, 8)
+  }
+  for (const y of [1.55, 7.25, 8.38, 12.52, 13.66, 17.21, 18.77, 21.42, 22.59, 24.04])
+    if (!aboveDoor || y > 8) box(g, marble, x, y, 0.407, 1.97, 0.231, 0.56)
+  for (const y of [9.41, 10.56, 11.71]) {
+    box(g, inset, x, y, 0.48, 1.7, 0.135, 0.67)
+    box(g, limestone, x, y + 0.09, 0.52, 1.84, 0.078, 0.68)
+  }
+  for (const s of sides) {
+    box(g, cornice, x + s * 1.05, 10.39, 0.49, 0.3, 4.13, 0.28)
+    drum(g, cornice, x + s * 1.21, 15.41, 0.49, 0.249, 0.174, 3.56, 9)
+    box(g, ivory, x + s * 1.04, 20, 0.52, 0.33, 3.83, 0.54)
+    box(g, marble, x + s * 1.04, 21.46, 0.56, 0.52, 0.24, 0.68)
+  }
+  box(g, ivory, x, 23.43, 0.19, 1.4, 2.46, 0.6)
+  box(g, cornice, x, 24.72, 0.24, 1.83, 0.26, 0.76)
+  pediment(g, x, 17.91, 6.37, 0.97)
+  pediment(g, x, 24.71, 1.31, 0.61)
+}
+// Three large windows on each side of the triple doors. Oculi sit on the
+// window axes, with a separate row of triangular pediments over the piers.
 function shoppingFacade(g, w, n, main) {
-  const span = (w - 2.9) / n
-  lintels(g, w)
-  row(n, span * n, (x, i) => {
-    const center = Math.abs(i - (n - 1) / 2) < 1.15
-    if (!(main && center)) shopGlass(g, x, 4.13, span - 1.58, 5.01)
-    shopGlass(g, x, 10.58, span - 1.58, 4.05, true)
-    shopGlass(g, x, 15.61, span - 2.23, 3.68, true)
-    if ((center && !main) || i === 1 || i === n - 2 || (main && i === Math.floor(n / 2)))
-      pediment(g, x, 17.49, span - 0.87, 0.94)
-    shopGlass(g, x, 20.07, Math.max(1.41, span - 3.1), 2.79, true)
+  const span = (w - (main ? 6.1 : 2.9)) / n
+  lintels(g, w, main)
+  row(n, span * n, (x) => {
+    if (!main || Math.abs(x) > span) shopGlass(g, x, 4.13, span - 3.05, 5.01)
+    shopGlass(g, x, 10.58, span - 2.98, 4.05, true)
+    shopGlass(g, x, 15.52, span - 3.36, 3.58, true)
     for (const s of sides) {
-      roundel(g, inset, x + s * (span / 2 - 0.97), 20.06, 0.176, 0.398, 12, 0.12)
-      roundel(g, ivory, x + s * (span / 2 - 0.97), 20.06, 0.25, 0.254, 12, 0.071)
+      const u = x + s * (span / 2 - 2.16)
+      box(g, cornice, u, 15.48, 0.45, 0.23, 3.96, 0.43)
+      if (main) {
+        shopGlass(g, x + s * 2.43, 19.99, 1.19, 2.82, true)
+        box(g, ivory, x + s * 1.53, 20, 0.42, 0.33, 3.49, 0.52)
+      }
     }
-    if (i % 2 === 0) {
-      pediment(g, x, 22.59, 2.26, 0.79)
-      roundel(g, brass, x, 22.89, 0.67, 0.179, 8)
+    if (!main) shopGlass(g, x, 20.07, span - 3.1, 2.79, true)
+    else {
+      roundel(g, inset, x, 20.01, 0.29, 1.37, 20, 0.16)
+      roundel(g, cornice, x, 20.01, 0.404, 1.24, 20, 0.13)
+      surface(roundel(g, 0x637281, x, 20.01, 0.487, 0.99, 20, 0.06), 'cool')
+      for (const s of sides)
+        for (let i = 0; i < 4; i++) {
+          const a = i * 0.525 - 0.85
+          box(
+            g,
+            marble,
+            x + s * 1.31 * Math.cos(a),
+            20.01 + 1.31 * Math.sin(a),
+            0.536,
+            0.185,
+            0.38,
+            0.16,
+          ).rotation.z = s * a
+        }
+    }
+    // Gilt palmettes on the tall plain attic.
+    box(g, inset, x, 22.32, 0.45, 2.02, 0.28, 0.57)
+    for (let i = -2; i <= 2; i++) {
+      const a = i * 0.435
+      beam(g, brass, x, 22.42, x + Math.sin(a), 22.42 + 1.15 * Math.cos(a), 0.53, 0.145, 0.17)
     }
   })
-  row(n + 1, span * (n + 1), (x) => {
-    const aboveDoor = main && Math.abs(x) < 4
-    box(g, limestone, x, aboveDoor ? 14.82 : 11.55, 0.163, 1.06, aboveDoor ? 13.81 : 20.41, 0.58)
-    if (!aboveDoor)
-      for (let j = 0; j < 9; j++)
-        box(g, j % 3 ? limestone : ivory, x, 1.78 + j * 0.66, 0.37, 1.19, 0.59, 0.42)
-    for (const y of [1.55, 7.25, 8.38, 12.52, 13.66, 17.21, 18.77, 21.42, 22.59, 24.04])
-      if (!aboveDoor || y > 8) box(g, marble, x, y, 0.398, 1.37, 0.273, 0.56)
-    for (const s of sides) {
-      box(g, cornice, x + s * 0.44, 10.39, 0.49, 0.21, 4.13, 0.28)
-      drum(g, cornice, x + s * 0.55, 15.41, 0.49, 0.219, 0.172, 3.56, 9)
-    }
-    box(g, ivory, x, 23.43, 0.19, 0.82, 2.46, 0.6)
-    box(g, cornice, x, 24.72, 0.24, 1.17, 0.26, 0.76)
-  })
+  row(n + 1, span * (n + 1), (x) => gumPier(g, x, main && Math.abs(x) < 1))
   if (main) gumDoors(g)
   else {
     box(g, limestone, 0, 25.28, 0.12, 17.2, 1.52, 0.51)
@@ -912,7 +1176,7 @@ function gum() {
   officeGrid(g, 6.34, 7.05, pi, 24.71, 8, 5)
   officeGrid(g, -28.82, 9.13, -pi / 2, 38, 10, 5)
   officeGrid(g, -13.25, 1.19, pi / 2, 21.53, 6, 5)
-  shoppingFacade(at(g, 12.44, 33.22), 82.36, 13, true)
+  shoppingFacade(at(g, 12.44, 33.22), 82.36, 8, true)
   shoppingFacade(at(g, 53.66, 15.73, pi / 2), 35.06, 5, false)
   // Roof lights, ventilation heads and parapets are visible from the avenue.
   for (const s of sides) {
