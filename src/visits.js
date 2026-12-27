@@ -131,6 +131,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     magnify(zoom)
   }
   const photo = () => state?.tab === 'photos'
+  const doc = () => !photo() && state?.v.views[state.angle]?.documentary
   const poster = (i) => ASSETS[visitPoster(state.v.id, i, getPhase() === 2)]
   function selectAngle(i) {
     state.angle = i
@@ -140,7 +141,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     if (!state) return
     const host = $('vSpots')
     if (
-      state.tab !== 'story' ||
+      state.tab !== 'story' || doc() ||
       body.contains('vWide') ||
       pointers.size ||
       (!getWorld() && zoom !== 1)
@@ -258,17 +259,19 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     const current = photo() ? v.photos[index] : v.views[angle]
     const item = photo() ? index : angle
     const image = $('vImage')
-    image.hidden = !photo() && !!w
-    $('vTime').hidden = photo()
+    body.toggle('photoVisit', photo() || !!doc())
+    image.hidden = !photo() && !doc() && !!w
+    $('vTime').hidden = photo() || !!doc()
     $('vTime').innerHTML = icon(['sun', 'dusk', 'night'][getPhase()])
     $('vTime').title = 'Время суток · ' + ['День', 'Закат', 'Ночь'][getPhase()]
     $('vTime').setAttribute('aria-label', $('vTime').title)
     $('vCounter').textContent =
-      (photo() ? 'Фото' : w ? 'Осмотр в 3D' : 'Вид из модели') +
+      (photo() ? 'Фото' : doc() ? 'Документальное фото' : w ? 'Осмотр в 3D' : 'Вид из модели') +
       '  ·  ' +
       count(item, photo() ? v.photos.length : v.views.length)
     $('vTitle').textContent = current.title
     if (current.interior) $('vCounter').textContent = 'Реконструкция · ' + count(angle, v.views.length)
+    if ($('vPair')) $('vPair').innerHTML = icon('camera') + (current.documentary ? 'Автор и оригинал' : 'Сравнить с фото')
     if ($('vHintMobile')) $('vHintMobile').textContent = current.detail
     if ($('vInside'))
       $('vInside').innerHTML = icon('museum') + (current.interior ? 'К фасаду' : 'Войти внутрь')
@@ -285,10 +288,10 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       back.innerHTML =
         view < 0
           ? icon('museum') + 'Вернуться к модели'
-          : `<img src="${poster(view)}" alt=""><span><small>Вид из модели</small>${esc(v.views[view].title)}</span><i>${icon('museum')}Открыть</i>`
+          : `<img src="${poster(view)}" alt=""><span><small>${v.views[view].documentary ? 'Документальное фото' : 'Вид из модели'}</small>${esc(v.views[view].title)}</span><i>${icon('museum')}Открыть</i>`
       back.setAttribute(
         'aria-label',
-        view < 0 ? 'Вернуться к модели' : 'К модели · ' + v.views[view].title,
+        view < 0 ? 'Вернуться к модели' : (v.views[view].documentary ? 'К снимку · ' : 'К модели · ') + v.views[view].title,
       )
       for (const b of shell.querySelectorAll('[data-photo]'))
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
@@ -300,7 +303,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       image.alt = current.alt ?? current.title
       image.src = photo() ? ASSETS[current.photo] : poster(angle)
     } else if (reset) {
-      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit')
+      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit', current.lens)
     }
     if (reset) {
       shiftX = shiftY = 0
@@ -317,7 +320,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
   function magnify(factor) {
     zoom = clamp(factor, 1, 4)
     const w = getWorld()
-    if (!photo() && w) {
+    if (!photo() && !doc() && w) {
       w.camera.zoom = zoom
       w.camera.updateProjectionMatrix()
     } else {
@@ -358,7 +361,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
           d = Math.hypot(a[0] - b[0], a[1] - b[1])
         if (distance > 0) magnify((zoom * d) / distance)
         distance = d
-      } else if (!photo() && getWorld()) {
+      } else if (!photo() && !doc() && getWorld()) {
         getWorld().turn(dx / zoom, dy / zoom)
       } else {
         shiftX += dx
@@ -367,7 +370,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       }
     }
     area.onpointerup = (e) => {
-      if (zoom === 1 && origin !== null && (photo() || !getWorld()) && Math.abs(origin - e.clientX) > 44)
+      if (zoom === 1 && origin !== null && (photo() || doc() || !getWorld()) && Math.abs(origin - e.clientX) > 44)
         step(Math.sign(origin - e.clientX))
     }
     area.onlostpointercapture = (e) => {
@@ -388,7 +391,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     }
     if (e.key === '+' || e.key === '=') magnify(zoom * 1.3)
     if (e.key === '-') magnify(zoom / 1.3)
-    if (e.code === 'KeyT' && !photo() && !e.repeat) $('vTime').click()
+    if (e.code === 'KeyT' && !photo() && !doc() && !e.repeat) $('vTime').click()
     if (e.key === '0') display()
   }
   return {

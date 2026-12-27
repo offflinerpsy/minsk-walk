@@ -86,3 +86,19 @@
 **Видео**
 
 - [Ворота Минска · белорусские башни-близнецы](<https://www.youtube.com/watch?v=IyZkAa9t_qk>) · Андрей Захаренко · 2025
+
+## Троицкое предместье: визит №26
+
+- [Минскпроект · Троицкое предместье, история восстановления, печатные с. 104–105](https://bsa.by/files/Minskproekt.pdf#page=53)
+- [Архив: берег в 1977-м и в 2000-х · датированные виды рядом](https://nashaniva.com/ru/167492)
+- [This is Andy · вид через Свислочь, 27.10.2019](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%BA%D0%BE%D0%B5_%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%81%D1%82%D1%8C%D0%B5_(%D0%A1%D1%82%D0%B0%D1%80%D0%BE%D0%B2%D0%B8%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C_2).jpg)
+- [Ludvig14 · тот же дом с другой стороны, 06.08.2018](https://commons.wikimedia.org/wiki/File:Minsk_Starovilenskaya2_001_3774.jpg)
+- [Homoatrox · двор и положение камеры, 24.02.2020](https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk%2C_February_2020)_p45.jpg)
+- [OpenStreetMap · Старовиленская, 2: контур дома](https://www.openstreetmap.org/way/25387268)
+- [OpenStreetMap · ось пешеходного моста к острову](https://www.openstreetmap.org/way/258255181)
+- [Nasta Falei · боковой профиль моста, 03.10.2010](https://commons.wikimedia.org/wiki/File:Минск_Беларусь_Немига.jpg)
+- [Vadim Sazanovich · изгиб Свислочи и берег, 2015](https://commons.wikimedia.org/wiki/File:Minsk._A_view_of_Svislach_river.jpg)
+- [Eugene Zelenko · фронтон дома № 2, 21.09.2023](https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Old_Wilno_Street_2-1.jpg)
+- [Lucy Tanana, авторская прогулка: глава с 10:46](https://rutube.ru/video/023c4e9b38778e8b20649ffed0416345/?t=646). Видео остаётся у издателя; показывает подход к кварталу, а не доступ во двор.
+
+Снимки в галерее уменьшены и перекодированы; автор, исходник и лицензия указаны в карточке каждого изображения. Архивная пара 1977/2000-х приведена только ссылкой. Положения камер и высоты фасадов приблизительные; двор на снимке 2020 года не сопоставлен с конкретной стеной модели.

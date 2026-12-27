@@ -27,8 +27,10 @@ const views = visit
       views.map((s, i) => ({
         id: id + '-' + (i + 1),
         pose: s.pose,
+        lens: s.lens,
+        documentary: s.documentary,
         air: s.pose[2] > 5 && !s.interior,
-      })),
+      })).filter(s => !s.documentary),
     )
   : trail
     ? track.stops.map((s) => ({ id: track.frame(s).slice(6), pose: track.focus(s) }))

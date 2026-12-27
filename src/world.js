@@ -107,18 +107,20 @@ export function startWorld(canvas, frame, ready, offline = false) {
   const still = matchMedia('(prefers-reduced-motion: reduce)')
   const quality = qualityWindow()
   let covered = false
+  let lensFactor = 1
   let tier = 0,
     shotId = null
   function fitLens() {
     // Preserve both towers when the phone is held vertically.
     const wide = shotId === 'arrival' || shotId === 'skyline' || shotId === 'return'
     const normal = camera.aspect < 1 ? 68 : 55
-    const fov =
+    const baseFov =
       shotId === 'visit'
         ? Math.min(97, Math.max(55, (2 * Math.atan(0.735 / camera.aspect) * 180) / Math.PI))
         : wide
           ? Math.min(102, Math.max(normal, (2 * Math.atan(0.605 / camera.aspect) * 180) / Math.PI))
           : normal
+    const fov = lensFactor === 1 ? baseFov : 2 * Math.atan(Math.tan(baseFov * Math.PI / 360) / lensFactor) * 180 / Math.PI
     if (camera.fov !== fov) {
       camera.fov = fov
       camera.updateProjectionMatrix()
@@ -126,6 +128,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   }
   function finishShot() {
     shotId = null
+    lensFactor = 1
     fitLens()
   }
   function resize() {
@@ -190,9 +193,10 @@ export function startWorld(canvas, frame, ready, offline = false) {
     let [xx, zz] = landing(u, v)
     go(flying ? position(x, z, h) : position(xx, zz, eye), position(a, b, flying ? t : k), immediate)
   }
-  function present([x, z, h, a, b, t], air, id = null) {
-    if (shotId !== id) {
+  function present([x, z, h, a, b, t], air, id = null, lens = 1) {
+    if (shotId !== id || lensFactor !== lens) {
       shotId = id
+      lensFactor = lens
       fitLens()
     }
     flying = !!air
@@ -372,7 +376,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
         flying = !street
 
         for (const p of list) {
-          if (p.pose) present(p.pose, p.air)
+          if (p.pose) present(p.pose, p.air, null, p.lens)
           else visit(p, true)
           update(4200)
           console.log(

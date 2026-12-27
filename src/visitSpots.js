@@ -39,7 +39,7 @@ export const locations = {
     ],
   },
   trinity: {
-    1: [{ label: 'Дом № 2', to: 3, at: [-125, -93, 5.5] }],
+    1: [{ label: 'Дом № 2', to: 3, at: [-125, -93, 1.4] }],
     2: [{ label: 'За угол', to: 3, at: [-125, -93, 4] }],
     3: [{ label: 'Вид с берега', to: 1, at: [-124, -94, 5.5] }],
   },
@@ -51,10 +51,12 @@ export const locations = {
   },
 }
 const point = ([x, z, h]) => new Vector3(x, ground(x, z) + h, z)
-export function stillLens(pose) {
+export function stillLens(pose, lens = 1) {
   // Match the postcards rendered by world.js, including the ground height
   // under each end of the sightline.
   const c = new PerspectiveCamera(55, 1.6, 0.18, 1370)
+  c.zoom = lens
+  c.updateProjectionMatrix()
   c.position.copy(point(pose))
   c.lookAt(point(pose.slice(3)))
   c.updateMatrixWorld()
@@ -68,7 +70,7 @@ export function placeSpots(host, v, index, camera, choose) {
   host.replaceChildren()
   const spots = locations[v.id]?.[index + 1]
   if (!spots) return
-  const lens = camera ?? stillLens(v.views[index].pose)
+  const lens = camera ?? stillLens(v.views[index].pose, v.views[index].lens)
   lens.updateMatrixWorld()
   const width = host.clientWidth,
     height = host.clientHeight

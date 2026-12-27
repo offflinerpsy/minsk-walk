@@ -519,7 +519,7 @@ function block(b, shell, trim, facades) {
       c.y / 4,
     )
   }
-  const slope = [25431428, 25431445].includes(id) ? 0.12 : old ? 0.54 : 0.39
+  const slope = [25431428, 25431445].includes(id) ? 0.12 : id === riverHouseID ? 0.76 : old ? 0.54 : 0.39
   if (hip) for (const face of hip[1]) shell.roof(hip[0], face, top, slope, s.roof, s.roofKind + 0.4)
   if (!anchor || s.utility || fronts.has(id) || height < 5) return
   const edge = outline[longest],
@@ -550,8 +550,8 @@ function block(b, shell, trim, facades) {
     if (id === riverHouseID) {
       // Staravilenskaya 2: pale square chimney with a thin red cap in the
       // Ludvig14 street photo. Keep the mapped roof ridge and footprint.
-      stack(x, z, y - 0.52, 0.82, 0.75, 1.82, 0xf2e6d0, 0xb8aa98)
-      stack(x, z, y + 1.3, 0.98, 0.89, 0.13, 0x963c35, 0x673c36)
+      stack(x + 0.65, z - 1.86, y - 1.35, 0.92, 0.83, 2.85, 0xf2e6d0, 0xb8aa98)
+      stack(x + 0.65, z - 1.86, y + 1.5, 1.07, 0.97, 0.14, 0x963c35, 0x673c36)
       return
     }
     stack(x, z, y - 0.6, 1, 0.62, 1.68, 0xc5b6a3, 0x766e67)

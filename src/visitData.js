@@ -9,8 +9,10 @@ import square from '../data/independence-gallery.json' with { type: 'json' }
 import street from '../data/street-gallery.json' with { type: 'json' }
 import places from '../data/places.json' with { type: 'json' }
 
-export const visitPoster = (id, index, night = false) =>
-  'visits/' + id + '-' + (index + 1) + (night ? '-night' : '') + '.webp'
+export function visitPoster(id, index, night = false) {
+  const v = visitFor(id)?.views[index]
+  return v?.documentary ? v.match : 'visits/' + id + '-' + (index + 1) + (night ? '-night' : '') + '.webp'
+}
 const extras = {
   station: terminal.filter((f) =>
     ['vilenski-station', 'station-hall', 'station-evening'].includes(f.id),

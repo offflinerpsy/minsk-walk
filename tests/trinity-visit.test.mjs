@@ -6,8 +6,8 @@ import { visitFor } from '../src/visitData.js'
 import { locations, projectSpot, stillLens } from '../src/visitSpots.js'
 
 const v = visitFor('trinity')
-test('Троицкое: берег, угол, двор и мост — пять разных наружных поз на суше', () => {
-  assert.equal(v.views.length, 5)
+test('Троицкое: берег, угол, двор и мост — шесть разных наружных поз на суше', () => {
+  assert.equal(v.views.length, 6)
   for (const { pose: [x,z,h], interior } of v.views) {
     assert.ok(pass(x,z) && !wet(x,z), 'камера не должна находиться в реке или внутри дома')
     assert.ok(h >= 1.4 && h <= 2.2, 'вид с уровня глаз')
@@ -16,7 +16,7 @@ test('Троицкое: берег, угол, двор и мост — пять 
   const [[westX,westZ],[eastX,eastZ]] = v.views.slice(0,2).map(s=>s.pose)
   const samples = Array.from({ length: 101 }, (_, i) => wet(westX+(eastX-westX)*i/100,westZ+(eastZ-westZ)*i/100))
   assert.ok(samples.filter(Boolean).length > 25, 'между первыми двумя позами должна быть река')
-  assert.equal(new Set(v.views.map(x=>x.match)).size, 5)
+  assert.equal(new Set(v.views.map(x=>x.match)).size, 6)
   assert.equal(v.photos.find(p=>p.photo===v.views[1].match)?.credit, 'Eugene Zelenko')
 })
 test('Троицкое: дом № 2 распознаётся на двух независимо лицензированных источниках', () => {
@@ -57,7 +57,17 @@ test('Прогулка к мосту остаётся вдоль набереж�
 test('У дома №2 метка в первом кадре привязана именно к его фасаду', () => {
   const spot=locations.trinity[1].find(s=>s.to===3)
   assert.ok(spot)
-  const p=projectSpot(v,spot,stillLens(v.views[0].pose))
+  const p=projectSpot(v,spot,stillLens(v.views[0].pose, v.views[0].lens))
   assert.ok(Math.abs(p.x)<0.92 && Math.abs(p.y)<0.9 && p.z>0 && p.z<1)
   assert.ok(Math.hypot(spot.at[0]+125,spot.at[1]+93)<8)
+})
+
+test('Двор не выдан за фотографическое совпадение; точный день и глава видео отделены от модели', () => {
+  assert.equal(v.views[3].documentary, true)
+  assert.match(v.views[3].detail, /Это фото, а не модель/)
+  assert.match(v.chapters[0].text, /лужами/)
+  assert.match(v.chapters[3].text, /3 октября 2010/)
+  assert.equal(new URL(v.videos[0].url).searchParams.get('t'), '646')
+  assert.ok(v.views[0].lens >= 3)
+  assert.equal(v.views[5].lens, undefined)
 })

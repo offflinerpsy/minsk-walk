@@ -23,22 +23,32 @@ async function smoke(expectLive, mobile, route) {
   check(innerWidth===(mobile?390:1350)&&innerHeight===(mobile?844:875),'viewport')
   if (route) {
     const before=location.search+'|'+location.hash
+    const metre=Number($('trailBar').value), backwards=$('trailPanel').classList.contains('inReverse')
+    check(Math.abs(metre-1001.55)<0.15,'actual slider before visit '+metre)
     click('trailPhoto'); click('openVisit')
     check(location.hash==='#trinity'&&!$('visitShell').hidden,'open from excursion')
     click('vClose')
-    check(before===location.search+'|'+location.hash&&$('visitShell').hidden,'return to same route position')
+    check(before===location.search+'|'+location.hash&&$('visitShell').hidden,'return to same route URL')
+    check(Math.abs(Number($('trailBar').value)-metre)<0.001 && $('trailPanel').classList.contains('inReverse')===backwards,
+      'actual position and direction after return '+$('trailBar').value+' '+(backwards?'backward':'forward'))
   } else {
     check(location.hash==='#trinity'&&new URLSearchParams(location.search).get('angle')==='3','direct angle 3')
     check(fits('vPanel')&&fits('vBody')&&$('vImage').hidden===expectLive,'arrival layout')
     const seen = new Set()
     let labels = 0
-    for (let i=0;i<5;i++) {
+    for (let i=0;i<6;i++) {
       if (!expectLive) await $('vImage').decode()
+      const documentary = $('vCounter').textContent.includes('Документальное фото')
+      if (documentary) {
+        check(!$('vImage').hidden && $('vTime').hidden && $('vPair').textContent.includes('Автор'), 'yard is a photograph, not a render')
+        await $('vImage').decode()
+      } else {
       const day=$('vImage').src
       for (let t=0;t<3 && !location.search.includes('time=night');t++) click('vTime')
       check(location.search.includes('time=night'),'night '+i)
       if (!expectLive) {await $('vImage').decode(); check(day!==$('vImage').src,'unique night frame '+i)}
       click('vTime')
+      }
       const before=$('vTitle').textContent
       seen.add(before)
       labels += $('vSpots').children.length
@@ -49,7 +59,7 @@ async function smoke(expectLive, mobile, route) {
       check($('vTitle').textContent===before,'camera restored '+i)
       click('vNext')
     }
-    check(seen.size===5, 'five distinct angles')
+    check(seen.size===6, 'six distinct angles')
     check(labels>0, 'label overlays')
     click('vClose')
     check($('visitShell').hidden&&!location.search.includes('visit='),'close direct')
