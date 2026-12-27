@@ -5,7 +5,10 @@
     {
       "title": "От монастыря к собору",
       "text": "В XVII веке здесь построили храм женского монастыря бернардинок. В 1860 году здание стало православной церковью. В 1870 году главный престол освятили в честь Сошествия Святого Духа.",
-      "source": 0
+      "source": 0,
+      "also": [
+        3
+      ]
     },
     {
       "title": "Отличите башни от фронтона",
@@ -22,7 +25,7 @@
   "sources": [
     {
       "title": "Церковный исторический очерк · история собора",
-      "url": "https://www.sobor.by/patriarch_program.htm"
+      "url": "https://sobor.by/patriarch_program.htm"
     },
     {
       "title": "Православная энциклопедия · Свято-Духов монастырь",
@@ -31,13 +34,17 @@
     {
       "title": "Bundesarchiv · снимок 1941 года",
       "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1990-013-27,_Wei%C3%9Frussland,_Minsk,_polnische_Kirche.jpg"
+    },
+    {
+      "title": "Свято-Духов кафедральный собор · официальный приходской канал и адрес",
+      "url": "https://t.me/sobor_minsk_official"
     }
   ],
   "videos": [
     {
-      "title": "Великое освящение воды · запись богослужения",
-      "publisher": "Собор.by",
-      "url": "https://sobor.by/videonews/Chin_Velikogo_osvyashcheniya_vodi_v_minskom_Svyato_Duhovom_sobore___PRYaMAYa_TRANSLYaTsIYa"
+      "title": "00:24 · Белые башни, крест и фронтон над входом",
+      "publisher": "Посмотреть Россию из окна авто · 2023",
+      "url": "https://rutube.ru/video/66d8da56676ff56b2433b9dae9f1b2b8/?t=24"
     }
   ],
   "photos": [
@@ -112,59 +119,100 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source": "https://commons.wikimedia.org/wiki/File:20190526_145801_Cathedral_of_Holy_Spirit_in_Minsk.jpg",
       "year": 2019
+    },
+    {
+      "id": "spirit-townhall-2013",
+      "photo": "gallery/spirit-townhall-2013.jpg",
+      "title": "С площади Свободы",
+      "alt": "Слева видны две башни и зелёная крыша собора. Жёлтый храм в центре — другое здание.",
+      "caption": "17 июля 2013. Вид с площади Свободы. Сравнивайте левый край снимка, а не церковь в центре. Полный кадр уменьшен для показа.",
+      "credit": "Alinangelalla",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Holy_Spirit_in_Minsk_Freedom_Square_Kareta_Zhbanov.jpg",
+      "year": 2013
+    },
+    {
+      "id": "spirit-portal-2011",
+      "photo": "gallery/spirit-portal-2011.jpg",
+      "title": "Крыльцо и площадка · 2011",
+      "alt": "Под центральным окном видны двустворчатая дверь и навес, перед входом низкие ступени. Слева от храма зелёная кровля.",
+      "caption": "5 января 2011 года. В центре фасада — дверь под навесом, у неё отдельное крыльцо. Дальний подъём с улицы не совпадает с этими ступенями.",
+      "credit": "Iluvatar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Holy_Spirit_Cathedral_(Minsk).JPG",
+      "year": 2011
     }
   ],
   "views": [
     {
       "title": "Подход от ратуши",
-      "detail": "Посмотрите, как башни стоят над склоном и лестницей. Снимок показывает близкий по высоте, но не совпадающий ракурс.",
-      "match": "gallery/spirit-approach.jpg",
+      "detail": "Ищите собор слева на снимке площади: две белые башни и зелёная крыша правее них. Жёлтый храм в центре снимка — другое здание.",
+      "match": "gallery/spirit-townhall-2013.jpg",
       "pose": [
-        -103,
-        266,
-        2,
+        -47,
+        279,
+        1.8,
         -55,
-        219,
-        11
-      ]
+        220,
+        13
+      ],
+      "lens": 1.35
     },
     {
       "title": "Со стороны Свислочи",
-      "detail": "Силуэт башен со стороны реки. Историческое фото с набережной показывает более широкий контекст, не точку этой камеры.",
+      "detail": "На фотографии 2011 года собор невелик на горизонте. Здесь тот же силуэт приближен с набережной, чтобы разделить две башни. Точка съёмки приблизительна.",
       "match": "gallery/spirit-river.jpg",
       "pose": [
-        -49,
-        -4,
-        2.2,
-        -53,
-        220,
-        13
-      ]
+        -136,
+        -44,
+        1.8,
+        -64,
+        217,
+        14
+      ],
+      "lens": 4.4
     },
     {
       "title": "Перед лестницей",
-      "detail": "Поднимите взгляд по ступеням к изогнутому фронтону и верхним ярусам башен.",
-      "match": "gallery/spirit-front.jpg",
+      "detail": "Общий вид с нижнего подхода: между двумя башнями виден фронтон. Чтобы рассмотреть вход, откройте пятый ракурс.",
+      "match": "gallery/spirit-approach.jpg",
       "pose": [
-        -109,
-        199,
-        2.5,
-        -65,
+        -124,
+        194,
+        1.8,
+        -64,
         217,
-        14
-      ]
+        12
+      ],
+      "lens": 1.65
     },
     {
       "title": "Зелёная кровля и башни",
-      "detail": "Сбоку сравните уровень основной крыши с низкой боковой и найдите слуховые окна.",
+      "detail": "Слева башни, правее — нижний скат и крыша нефа. Сравните два ряда арочных окон и маленькие слуховые окна над ними.",
       "match": "gallery/spirit-side.jpg",
       "pose": [
-        -43,
-        261,
-        3,
-        -54,
-        222,
-        13
+        -29,
+        252,
+        1.8,
+        -52,
+        220,
+        12
+      ],
+      "lens": 1.15
+    },
+    {
+      "title": "У ступеней входа",
+      "detail": "С высоты глаз, немного сбоку: край крыльца, дверь в тени навеса и просветы в балюстраде. На фотографии 2011 года этот вход виден шире. Это не весь подъём с улицы.",
+      "match": "gallery/spirit-portal-2011.jpg",
+      "pose": [
+        -79.4,
+        218.7,
+        1.62,
+        -67.6,
+        215.7,
+        2.1
       ]
     }
   ]

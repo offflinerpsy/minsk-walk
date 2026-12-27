@@ -5,8 +5,10 @@ import { ground } from './geo.js'
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
   'holy-spirit': {
-    1: [{ label: 'Лестница', to: 3 }, { label: 'Кровля', to: 4 }],
-    2: [{ label: 'К лестнице', to: 3 }],
+    1: [
+      { label: 'Лестница', to: 3, at: [-69.46, 215.32, 0.9], side: -1 },
+      { label: 'Кровля', to: 4, at: [-50.4, 226.5, 10.9], side: 1 },
+    ],
   },
   station: {
     1: [
@@ -50,10 +52,12 @@ export const locations = {
   },
 }
 const point = ([x, z, h]) => new Vector3(x, ground(x, z) + h, z)
-export function stillLens(pose) {
+export function stillLens(pose, zoom = 1) {
   // Match the postcards rendered by world.js, including the ground height
   // under each end of the sightline.
   const c = new PerspectiveCamera(55, 1.6, 0.18, 1370)
+  c.zoom = zoom
+  c.updateProjectionMatrix()
   c.position.copy(point(pose))
   c.lookAt(point(pose.slice(3)))
   c.updateMatrixWorld()
@@ -67,7 +71,7 @@ export function placeSpots(host, v, index, camera, choose) {
   host.replaceChildren()
   const spots = locations[v.id]?.[index + 1]
   if (!spots) return
-  const lens = camera ?? stillLens(v.views[index].pose)
+  const lens = camera ?? stillLens(v.views[index].pose, v.views[index].lens ?? 1)
   lens.updateMatrixWorld()
   const width = host.clientWidth,
     height = host.clientHeight
@@ -81,10 +85,17 @@ export function placeSpots(host, v, index, camera, choose) {
     if (pos.z > 1 || pos.z < 0 || x < 28 || x > width - 32 || y < 24 || y > height - 69) continue
     if ((x > width - 84 && Math.abs(y - height * 0.46) < 99) || (y < 68 && (x < 163 || x > width - 175)))
       continue
-    if (used.some((p) => Math.abs(x - p.x) < 72 && Math.abs(y - p.y) < 50)) continue
+    if (!s.side && used.some((p) => Math.abs(x - p.x) < 72 && Math.abs(y - p.y) < 50)) continue
     const b = document.createElement('button')
     b.className = 'vSpot'
-    b.style.left = x + 'px'
+    // Two nearby architectural details keep separate hit areas; their leaders
+    // end at the projected stonework rather than moving the anchor to the sky.
+    if (s.side) {
+      const offset = Math.max(14, Math.min(34, s.side < 0 ? x - 41 : width - x - 45))
+      b.style.setProperty('--leader', offset + 'px')
+      b.dataset.pinSide = s.side < 0 ? 'left' : 'right'
+      b.style.left = (x + s.side * offset) + 'px'
+    } else b.style.left = x + 'px'
     b.style.top = y + 'px'
     b.dataset.spot = s.to
     b.setAttribute('aria-label', s.label + ' · ' + v.views[s.to - 1].title)

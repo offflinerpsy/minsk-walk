@@ -22,14 +22,17 @@ async function smoke(expectLive, mobile, route) {
   check(innerWidth===(mobile?390:1350)&&innerHeight===(mobile?844:875),'viewport')
   if (route) {
     const before=location.search+'|'+location.hash
+    const metres = Number($('trailBar').value)
+    check(Number.isFinite(metres) && Math.abs(metres - 259.798) < 0.3, 'cathedral chainage '+metres)
     click('trailPhoto'); click('openVisit')
     check(location.hash==='#holy-spirit'&&!$('visitShell').hidden,'open from excursion')
     click('vClose')
+    check(Math.abs(Number($('trailBar').value) - metres) < 0.01,'physical chainage restored '+$('trailBar').value)
     check(before===location.search+'|'+location.hash&&$('visitShell').hidden,'return to same route position')
   } else {
     check(location.hash==='#holy-spirit'&&$('vTitle').textContent.includes('Перед лестницей'),'direct angle 3')
     check(fits('vPanel')&&fits('vBody')&&$('vImage').hidden===expectLive,'arrival layout')
-    for (let i=0;i<4;i++) {
+    for (let i=0;i<5;i++) {
       if (!expectLive) await $('vImage').decode()
       const day=$('vImage').src
       for (let t=0;t<3 && !location.search.includes('time=night');t++) click('vTime')
@@ -44,6 +47,31 @@ async function smoke(expectLive, mobile, route) {
       check($('vTitle').textContent===before,'camera restored '+i)
       click('vNext')
     }
+    const first = () => document.querySelector('[data-camera="0"]').click()
+    first()
+    const settle = async () => { await frame(); await frame() }
+    const assertSpots = () => {
+      const bs = Array.from($('vSpots').querySelectorAll('button'))
+      check(bs.map(b=>b.dataset.spot).sort().join(',')==='3,4','both architectural labels')
+      const r=bs.map(b=>b.getBoundingClientRect())
+      check(r[0].right<=r[1].left || r[1].right<=r[0].left || r[0].bottom<=r[1].top || r[1].bottom<=r[0].top,'separate tap targets')
+      for (let i=0;i<bs.length;i++){
+        const hit=document.elementFromPoint(r[i].x+r[i].width/2,r[i].y+r[i].height/2)
+        check(bs[i].contains(hit),'uncovered '+bs[i].textContent)
+      }
+    }
+    await settle(); assertSpots()
+    dispatchEvent(new Event('resize')); await settle(); assertSpots()
+    for(const n of [3,4]){
+      $('vSpots').querySelector('[data-spot="'+n+'"]').click()
+      check(new URLSearchParams(location.search).get('angle')===String(n),'pin navigates '+n)
+      click('vPair'); await $('vImage').decode(); click('vReturn')
+      check(new URLSearchParams(location.search).get('angle')===String(n),'pin photo returns '+n)
+      first(); await settle(); assertSpots()
+    }
+    click('vWide'); await settle()
+    check(!$('vSpots').children.length,'wide mode hides labels')
+    click('vWide'); await settle(); assertSpots()
     click('vClose')
     check($('visitShell').hidden&&!location.search.includes('visit='),'close direct')
   }

@@ -862,6 +862,17 @@ function holySpirit(g) {
   }
   for (let i = 0; i < 3; i++)
     box(g, stone, 0, 0.075 + i * 0.15, 16.93 - i * 0.17, 4.31 - i * 0.18, 0.15, 1.53 - i * 0.34)
+  // Connect the forecourt to the raised landing: the interpolated city
+  // terrain falls away west of the portal. The bottom risers step DOWN
+  // from the local origin instead of leaving the upper flight floating.
+  for (let i = 0; i < 4; i++) {
+    const top = -0.15 * i
+    const z = 17.58 + 0.34 * i
+    box(g, stone, 0, top - 0.58, z, 4.32 + 0.11 * i, 1.16, 0.44)
+    box(g, 0xafa494, 0, top - 0.032, z + 0.04, 4.38 + 0.11 * i, 0.065, 0.46)
+  }
+  // Stone return below the open parapet, not a new walking surface.
+  box(g, 0x9c9585, 7.11, -0.63, 17.38, 7.24, 1.36, 1.92)
   // Open stone balustrade seen right of the portal in Ludvig14's frontal photo.
   // Approximate decoration, not a measured pedestrian route.
   const terraceZ = 18.18

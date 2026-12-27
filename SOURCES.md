@@ -86,3 +86,13 @@
 **Видео**
 
 - [Ворота Минска · белорусские башни-близнецы](<https://www.youtube.com/watch?v=IyZkAa9t_qk>) · Андрей Захаренко · 2025
+
+## Свято-Духов собор · виртуальный визит
+
+- [Исторический очерк собора](https://sobor.by/patriarch_program.htm) и [«Свято-Духов монастырь», Православная энциклопедия](https://www.pravenc.ru/text/2563290.html): история монастыря и посвящение престола.
+- [Галерея и лицензии](PHOTO-CREDITS.md#свято-духов-собор--виртуальный-визит): [Alinangelalla, 17.07.2013](https://commons.wikimedia.org/wiki/File:Cathedral_of_Holy_Spirit_in_Minsk_Freedom_Square_Kareta_Zhbanov.jpg), вид с площади Свободы (собор в левой части); [Ihar Mahaniok (Monk), 2011](https://commons.wikimedia.org/wiki/File:Svislach_and_upper_town_in_Minsk.jpg), Верхний город со стороны Свислочи; [Bestalex, 2016](https://commons.wikimedia.org/wiki/File:Minsk._View_to_Upper_Town_and_Cathedral_of_Holy_Spirit.jpg), подход снизу; Ludvig14, 2018: [лестница и фронтон](https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_1686.jpg), [боковая кровля](https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_3644.jpg).
+- [Bundesarchiv, 1941](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1990-013-27,_Wei%C3%9Frussland,_Minsk,_polnische_Kirche.jpg): документальный вид застройки; [Rakoon, 2019](https://commons.wikimedia.org/wiki/File:20190526_145801_Cathedral_of_Holy_Spirit_in_Minsk.jpg): документальное фото нефа и иконостаса, не 3D-интерьер.
+- Модель и камеры приближённые. Фото подтверждают внешний вид с указанных сторон, но не точные размеры, уровень земли или режим доступа.
+- [Канал прихода собора](https://t.me/sobor_minsk_official) подтверждает название и адрес: ул. Кирилла и Мефодия, 3.
+- [«Свято-Духов кафедральный собор Минска», Посмотреть Россию из окна авто / vatravel.ru](https://rutube.ru/video/66d8da56676ff56b2433b9dae9f1b2b8/?t=24), опубликовано 15.10.2023. На 00:24 видны две башни и фронтон; видео доступно у автора, в проект не скопировано.
+- [Iluvatar, 05.01.2011](https://commons.wikimedia.org/wiki/File:Holy_Spirit_Cathedral_(Minsk).JPG): портал, короткие ступени у двери, навес и примыкающая кровля. Это не длинная лестница со стороны улицы.
