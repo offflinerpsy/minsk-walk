@@ -8,6 +8,20 @@
 
 An open-source 3D walk through central Minsk. Built with Three.js, OpenStreetMap and a local catalogue of photographs. No API key, backend, analytics or external tile service. The current guide is in Russian.
 
+## Версия 0.5 · Пешком от Ратуши до Острова слёз
+
+[Начать у Ратуши](https://offflinerpsy.github.io/minsk-walk/?walk=old-town#town-hall) · [Троицкое вечером](https://offflinerpsy.github.io/minsk-walk/?walk=old-town&time=night#trinity) · [В обратную сторону](https://offflinerpsy.github.io/minsk-walk/?walk=old-town#island)
+
+![Подсветка Минской ратуши в вечернем кадре прогулки](public/trail/town-hall-night.webp)
+
+Нажмите **«Идти»**. От Ратуши маршрут проходит мимо Свято-Духова собора к Зыбицкой, пересекает Свислочь, идёт вдоль Троицкого предместья и по Горбатому мосту выходит к мемориалу. На карте видно пройденную часть и ближайшие повороты. Можно идти в обе стороны, остановиться, повернуть камеру, посмотреть фото и вернуться в ту же точку.
+
+- 1,34 км и шесть остановок. При 1× путь занимает около 15 минут плюс остановки. Чтобы ускориться, нажмите 1×, доступны 2×, 4× и 8×. Прогулка начинается только по команде. Откройте маршрут под логотипом или клавишей R.
+- Поставьте прогулку на паузу, чтобы скопировать ссылку на текущую позицию. Нажмите на значок книги у фотографии для рассказа о месте. Чтобы идти самостоятельно, закройте панель или нажмите W.
+- В режиме без WebGL 2 доступны шесть дневных и шесть ночных видов с мест остановок, фотографии и карта. Положение лестниц, мостов и фонарей приближённое. Для реального пути ориентируйтесь по актуальным городским картам.
+
+[Точки маршрута и проверка](docs/old-town-walk.md) · [Фасады по фотографиям](docs/oldfront.md) · [Листва и вечернее освещение](docs/leaf-light.md)
+
 ## Версия 0.4 · Привокзальная площадь
 
 [Пройти маршрут за минуту](https://offflinerpsy.github.io/minsk-walk/?walk=square#station) · [Девять фотографий](https://offflinerpsy.github.io/minsk-walk/?photos=square#gates) · [Часы ночью](https://offflinerpsy.github.io/minsk-walk/?view=clock&time=night#gates)

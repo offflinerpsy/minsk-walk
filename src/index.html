@@ -26,6 +26,26 @@
 <button id="help" class="glass circle" title="Помощь и о проекте" aria-label="Помощь и о проекте" data-icon="info"></button>
 </div>
 </header>
+<button id="trailEntry" class="glass" aria-label="Пешком от Ратуши до Острова слёз">
+<i data-icon="route"></i><span><strong>Ратуша — Остров слёз</strong><small>Пешком · <b id="trailLength"></b> · 6 остановок</small></span>
+</button>
+<section id="trailPanel" hidden class="glass" aria-label="Пешком по старому Минску">
+<div class="trailRow">
+<button id="trailPhoto" title="О месте"><img id="trailPhotoImg" alt=""><i data-icon="book"></i></button>
+<div class="trailInfo">
+<div class="trailLine"><b id="trailStage"></b><span id="trailDistance"></span></div>
+<strong id="trailTitle" aria-live="polite"></strong><span id="trailHint"></span></div>
+<button id="trailExit" title="Продолжить самостоятельно" aria-label="Выйти из маршрута" data-icon="x"></button>
+</div>
+<div id="trailTrack"><input type="range" id="trailBar" aria-label="Позиция на маршруте" min="0" value="0"><div id="trailMarks"></div></div>
+<div class="trailActions"><button id="trailPrev" data-icon="left" aria-label="Предыдущая остановка"></button>
+<button id="trailPlay"></button>
+<button id="trailNext" data-icon="right" aria-label="Следующая остановка"></button>
+<button id="trailSpeed" title="Изменить скорость">1×</button>
+<button id="trailReverse" data-icon="reverse" title="Развернуться" aria-label="Сменить направление"></button>
+<button id="trailMap" title="Маршрут на карте" aria-label="Маршрут на карте"><i data-icon="map"></i><span>Карта</span></button></div>
+</section>
+
 <div id="notice" role="status" hidden></div>
 <section id="place" class="glass" aria-label="Выбранное место">
 <div class="placeIntro"><button id="read"><img alt="" id="thumb"><span><small id="district"></small><strong id="name"></strong><span id="more">О месте <i data-icon="book"></i></span></span></button>

@@ -185,6 +185,12 @@ export function startWorld(canvas, frame, ready, offline = false) {
     flying = !!air
     go(position(x, z, h), position(a, b, t), true)
   }
+  function walkAt({ x, z, heading, pitch }) {
+    flying = false
+    trip = null
+    camera.position.set(x, ground(x, z) + eye, z)
+    camera.rotation.set(pitch, heading, 0, 'YXZ')
+  }
   function jump(x, z) {
     if (!flying) [x, z] = landing(x, z)
     const to = position(x, z, flying ? Math.max(55, (houseAt(x, z)?.[2] || 0) + 10) : eye)
@@ -345,6 +351,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   return {
     visit,
     present,
+    walkAt,
     finishShot,
     jump,
     light,

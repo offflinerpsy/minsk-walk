@@ -1,3 +1,4 @@
+import { path, stops, marks, length } from './trail.js'
 import { drawMap } from './map.js'
 import { R, points, clamp, edge } from './geo.js'
 const el = (id) => document.getElementById(id)
@@ -15,6 +16,7 @@ export function atlas(select, jump) {
     pz = 0,
     heading = 0,
     current,
+    trail,
     drag,
     last = 0
   const labels = points.map((p, i) => {
@@ -24,7 +26,8 @@ export function atlas(select, jump) {
     b.setAttribute('aria-label', p.title)
     b.onclick = () => {
       hide()
-      select(p)
+      if (trail) trail.visit(stops.find((t) => t.id === p.id))
+      else select(p)
     }
     return b
   })
@@ -32,7 +35,45 @@ export function atlas(select, jump) {
     c.fillStyle = '#dbe4dd'
     c.fillRect(0, 0, w, h)
     c.drawImage(sheet, w / 2 - (R + a) * scale, h / 2 - (R + b) * scale, scale * 2 * R, scale * 2 * R)
-    for (let p of points) {
+    if (trail) {
+      const u = trail.position()
+      c.save()
+      c.lineCap = c.lineJoin = 'round'
+      const line = (from, to, width, color) => {
+        c.beginPath()
+        for (let i = from; i <= to; i++) {
+          const [xx, zz] = path[i]
+          c.lineTo(w / 2 + (xx - a) * scale, h / 2 + (zz - b) * scale)
+        }
+        c.strokeStyle = color
+        c.lineWidth = width
+        c.stroke()
+      }
+      const size = c === small ? 9 : 5
+      line(0, path.length - 1, size + 4, '#fffff5')
+      line(0, path.length - 1, size, '#1a685f')
+      let i = marks.findIndex((m) => m >= u.d)
+      const from = u.dir > 0 ? 0 : i,
+        to = u.dir > 0 ? Math.max(0, i - 1) : path.length - 1
+      line(from, to, size, '#c25732')
+      const [lx, lz] = path[u.dir > 0 ? to : from]
+      c.beginPath()
+      c.moveTo(w / 2 + (lx - a) * scale, h / 2 + (lz - b) * scale)
+      c.lineTo(w / 2 + (px - a) * scale, h / 2 + (pz - b) * scale)
+      c.stroke()
+      for (const s of stops) {
+        const [sx, sz] = path[s.index]
+        c.beginPath()
+        c.arc(w / 2 + (sx - a) * scale, h / 2 + (sz - b) * scale, size + 0.5, 0, 2 * Math.PI)
+        c.fillStyle = '#fff'
+        c.fill()
+        c.lineWidth = 3
+        c.strokeStyle = '#174943'
+        c.stroke()
+      }
+      c.restore()
+    }
+    for (let p of trail ? [] : points) {
       c.beginPath()
       c.arc(w / 2 + (p.x - a) * scale, h / 2 + (p.z - b) * scale, c === small ? 7 : 5, 0, Math.PI * 2)
       c.fillStyle = p === current ? '#ad4129' : '#266259'
@@ -107,8 +148,14 @@ export function atlas(select, jump) {
     for (let i of order) {
       const p = points[i],
         button = labels[i],
-        X = w / 2 + (p.x - x) * s,
-        Y = h / 2 + (p.z - z) * s - 4
+        anchor = stops.find((t) => t.id === p.id)
+      if (trail && !anchor) {
+        button.hidden = true
+        continue
+      }
+      const [ax, az] = trail ? path[anchor.index] : [p.x, p.z]
+      const X = w / 2 + (ax - x) * s,
+        Y = h / 2 + (az - z) * s - 6
       button.hidden = X < 0 || X > w || Y < 0 || Y > h
       button.classList.toggle('active', p === current)
       if (button.hidden) continue
@@ -122,7 +169,7 @@ export function atlas(select, jump) {
         button.hidden = true
         continue
       }
-      button.textContent = String(i + 1) + (full ? '  ' + p.title : '')
+      button.textContent = String((trail ? stops.indexOf(anchor) : i) + 1) + (full ? '  ' + p.title : '')
       taken.push([X, Y, full ? width : 32])
       button.style.left = X + 'px'
       button.style.top = Y + 'px'
@@ -134,6 +181,14 @@ export function atlas(select, jump) {
     s = clamp(Math.min((innerWidth - 48) / 2150, (innerHeight - 148) / 2350), 0.15, 1.1)
     x = 205
     z = 730
+    if (trail) {
+      el('atlasTop').querySelector('span').textContent = 'Выберите остановку'
+      el('atlasTop').querySelector('b').textContent =
+        'Пешком · ' + (length / 1000).toFixed(2).replace('.', ',') + ' км'
+      x = -35
+      z = 14
+      s = clamp(Math.min((innerWidth - 92) / 270, (innerHeight - 194) / 690), 0.12, 2.2)
+    } else el('atlasTop').querySelector('b').textContent = 'Карта Минска'
     draw()
   }
   function hide() {
@@ -174,6 +229,16 @@ export function atlas(select, jump) {
       if (Math.abs(xx) > edge || Math.abs(zz) > edge) {
         el('atlasTop').querySelector('span').textContent = 'За границами прогулки'
       } else {
+        if (trail) {
+          const found = stops.find(
+            (t) => Math.hypot(path[t.index][0] - xx, path[t.index][1] - zz) * s < 18,
+          )
+          if (found) {
+            hide()
+            trail.visit(found)
+          }
+          return
+        }
         const target = points.find((p) => Math.hypot(p.x - xx, p.z - zz) * s < 13)
         hide()
         if (target) select(target)
@@ -190,5 +255,9 @@ export function atlas(select, jump) {
   addEventListener('resize', () => {
     if (!modal.hidden) draw()
   })
-  return { update, show, hide, toggle: () => (modal.hidden ? show() : hide()) }
+  function follow(run) {
+    trail = run
+    update(px, pz, heading, current, true)
+  }
+  return { follow, update, show, hide, toggle: () => (modal.hidden ? show() : hide()) }
 }

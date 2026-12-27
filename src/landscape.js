@@ -1,15 +1,17 @@
+import { promenade, spill, deckSpill } from './leafLight.js'
 import { installSquare, pavingShader } from './paving.js'
 import { installAvenueLamps } from './additions/avenue-lamp.js'
 import { streetGlow } from './lighting.js'
 import * as T from 'three'
 import { buildSpan } from './bridge.js'
+import { railAxis } from './oldTownRails.js'
 import { city, ground, R, rand, samples, islandSpan } from './geo.js'
 import { drawMap, canvas, paint } from './map.js'
 import { texture } from './textures.js'
 import { groves } from './trees.js'
 import { river } from './river.js'
 
-function terrain(scene, image, planted, night) {
+function terrain(scene, image, planted, night, wash) {
   const g = new T.PlaneGeometry(2 * R, 2 * R, samples - 1, samples - 1).rotateX(-Math.PI / 2)
   const pos = g.attributes.position
   for (let i = 0; i < pos.count; i++) pos.setY(i, ground(pos.getX(i), pos.getZ(i)))
@@ -24,6 +26,9 @@ function terrain(scene, image, planted, night) {
   const lamps = canvas(512),
     lightMap = texture(lamps)
   lightMap.wrapS = lightMap.wrapT = T.ClampToEdgeWrapping
+  wash.map = lightMap
+  wash.anchor = anchor
+  const fixtures = [...city.lamps, ...promenade, ...spill]
   material.onBeforeCompile = (s) => {
     s.uniforms.lampMap = { value: lightMap }
     s.uniforms.nightGlow = night
@@ -84,18 +89,21 @@ function terrain(scene, image, planted, night) {
     lamps.fillStyle = '#000'
     lamps.fillRect(0, 0, 512, 512)
     lamps.globalCompositeOperation = 'lighter'
-    for (const [lx, lz] of city.lamps) {
+    for (const [lx, lz, radius = 8.5, strength = 1] of fixtures) {
+      const reach = radius * 2
       let px = (lx - a) * 2 + 256,
         py = (lz - b) * 2 + 256
       if (px < -18 || py < -18 || px > 530 || py > 530) continue
-      const pool = lamps.createRadialGradient(px, py, 0, px, py, 17)
+      lamps.globalAlpha = strength
+      const pool = lamps.createRadialGradient(px, py, 0, px, py, reach)
       pool.addColorStop(0, '#fff')
       pool.addColorStop(0.37, '#aaa')
       pool.addColorStop(0.8, '#404040')
       pool.addColorStop(1, '#000')
       lamps.fillStyle = pool
-      lamps.fillRect(px - 17, py - 17, 34, 34)
+      lamps.fillRect(px - reach, py - reach, reach * 2, reach * 2)
     }
+    lamps.globalAlpha = 1
     lamps.globalCompositeOperation = 'source-over'
     lightMap.needsUpdate = true
     detail.needsUpdate = true
@@ -103,11 +111,12 @@ function terrain(scene, image, planted, night) {
 }
 export function landscape(scene) {
   const night = { value: 0 },
+    wash = { night },
     globes = []
   let { image, planted } = drawMap(true),
-    patch = terrain(scene, image, planted, night),
+    patch = terrain(scene, image, planted, night, wash),
     water = river(scene),
-    trees = groves(scene, planted)
+    trees = groves(scene, planted, wash)
   const r = rand(475),
     dummy = new T.Object3D(),
     tint = new T.Color(),
@@ -145,6 +154,16 @@ export function landscape(scene) {
   const avenue = installAvenueLamps(scene, city, ground, globes)
   const station = installSquare(scene, globes, light)
   for (const p of city.lamps) if (!avenue.skip.has(p) && !station.has(p)) pole(...p)
+  for (const [x, z] of promenade) {
+    pole(x, z)
+    const y = ground(x, z)
+    // Caps and narrow rails around each lantern share the existing street mesh.
+    for (const a of [-1, 1])
+      for (const b of [-1, 1]) add(x + a * 0.157, y + 4, z + b * 0.157, 0.022, 0.57, 0.022, 0, iron)
+    add(x, y + 4.39, z, 0.21, 0.12, 0.21, 0, iron)
+    add(x, y + 4.52, z, 0.075, 0.2, 0.075, 0, iron)
+    add(x, y + 0.85, z, 0.195, 0.075, 0.195, 0, iron)
+  }
   for (let [x, z] of city.benches) {
     const y = ground(x, z),
       a = r() * Math.PI
@@ -154,10 +173,10 @@ export function landscape(scene) {
       add(x + j * Math.cos(a), y + 0.22, z - j * Math.sin(a), 0.1, 0.5, 0.44, a, iron)
   }
   const glow = streetGlow(scene, globes)
-  scene.add(buildSpan())
-  for (let [k, width, b, p] of city.roads) {
-    if (p === islandSpan[3]) continue
-    if (!b || k !== 0) continue
+  scene.add(deckSpill(buildSpan(), wash))
+  for (const [k, width, b, path, , , , wayId] of city.roads) {
+    if (!b || k !== 0 || path === islandSpan[3]) continue
+    const p = railAxis(path, wayId)
     for (let i = 2; i < p.length; i += 2) {
       let X = p[i - 2],
         Z = p[i - 1],

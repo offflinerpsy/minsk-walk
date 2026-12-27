@@ -6,6 +6,7 @@ import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
 import { extra } from './extra.js'
 import { front } from './fronts.js'
+import { elevation, makeElevation, museumID, riverHouseID } from './oldfront.js'
 const fronts = new Map([
   [25387321, [-110.75, 312.75, -1.073]],
   [25327537, [-16.3, 249.23, -1.832]],
@@ -196,6 +197,14 @@ function styleFor(b, r) {
   )
   let roof = tint(tags.roof, plainRoof),
     wall = tint(tags.paint, plainWall)
+  if (id === museumID) {
+    wall = 0xe4d6c3
+    roof = 0x7d4235
+  }
+  if (id === riverHouseID) {
+    wall = 0xf1cea2
+    roof = 0x7b5546
+  }
   if (id === 25327537) {
     roof = 0x874337
     wall = 0xfff9eb
@@ -224,7 +233,7 @@ function styleFor(b, r) {
     historic,
     prospect,
     utility,
-    shops,
+    shops: shops && id !== museumID && id !== riverHouseID,
     roofKind: hip ? (redRoof ? bay.tile : bay.zinc) : bay.gravel,
     trim: historic ? 0xf9f4e7 : classical ? 0xe9dfcb : 0xc6c2b9,
     arcade: prospect && [25387473, 25434675, 35995661, 35995662, 27422412].includes(id),
@@ -233,7 +242,7 @@ function styleFor(b, r) {
   }
 }
 // Local axes run along the façade, up, and out toward the street.
-function block(b, shell, trim) {
+function block(b, shell, trim, facades) {
   let [id, rings, height, levels, old, hip, , tags = {}] = b
   const r = rand(id),
     s = styleFor(b, r)
@@ -241,7 +250,8 @@ function block(b, shell, trim) {
     height = 5.4
     levels = 1
   }
-  const base = ground(b.cx, b.cz),
+  if (id === museumID) height = 9.2
+  const base = ground(b.cx, b.cz) + (id === museumID ? 0.46 : 0),
     top = base + height
   const loops = rings.map((p) => {
     let loop = []
@@ -267,6 +277,14 @@ function block(b, shell, trim) {
         v = (Z - z) / length,
         mx = (x + X) / 2,
         mz = (z + Z) / 2
+      const study = loop === outline && elevation(id, length, u, v)
+      if (study) {
+        const model = makeElevation(study, length)
+        model.position.set(mx, base, mz)
+        model.rotation.y = Math.atan2(v, -u)
+        facades.add(model)
+        continue
+      }
       const p = (a, h, d = 0) => [x + u * a + v * d, h, z + v * a - u * d]
       const panel = (a, b, y, Y, col, style = -1, n = 1, m = 1) => {
         if (b - a < 0.02 || Y - y < 0.01) return
@@ -307,6 +325,8 @@ function block(b, shell, trim) {
       const front = s.prospect && loop === outline && facesAvenue(mx, mz, v, -u)
       const foyer =
         !fronts.has(id) &&
+        id !== museumID &&
+        id !== riverHouseID &&
         length >= 6.8 &&
         !s.utility &&
         (main || (front && length > 17) || (s.historic && length > 17 && r() > 0.58))
@@ -526,9 +546,9 @@ function block(b, shell, trim) {
 // Use the same sky for window reflections as for the background. Tag panes at
 // bake time, keeping the architectural models renderable as ordinary meshes.
 const glazing = new Set([
-  0x434147, 0x504944, 0x48525a, 0x544d48, 0x363e45, 0x45474a, 0x4e5554, 0x405360, 0x34424a, 0x465263,
-  0x566778, 0x617987, 0x71909f, 0x80a1b4, 0x8ab1c8, 0x786252, 0x79594a, 0x90756a, 0xae9590, 0xb3b7c8,
-  0xc6d3d9, 0xa9b5c5, 0x868899,
+  0x38474e, 0x334855, 0x434147, 0x504944, 0x48525a, 0x544d48, 0x363e45, 0x45474a, 0x4e5554, 0x405360,
+  0x34424a, 0x465263, 0x566778, 0x617987, 0x71909f, 0x80a1b4, 0x8ab1c8, 0x786252, 0x79594a, 0x90756a,
+  0xae9590, 0xb3b7c8, 0xc6d3d9, 0xa9b5c5, 0x868899,
 ])
 function landmarkMaterial(sky, phase) {
   const material = new T.MeshLambertMaterial({
@@ -543,18 +563,19 @@ function landmarkMaterial(sky, phase) {
     s.uniforms.panorama = sky
     s.uniforms.phase = phase
     s.vertexShader =
-      'attribute float finishType; varying float surfaceType; varying vec3 metre;\n' +
+      'attribute float finishType; varying float surfaceType; varying float liteSeed; varying vec3 metre;\n' +
       s.vertexShader.replace(
         '#include <begin_vertex>',
         `
     #include <begin_vertex>
-    surfaceType=finishType;
+    surfaceType=finishType>4.5 ? 1. : finishType;
+    liteSeed=finishType;
     metre=position;
   `,
       )
     s.fragmentShader =
       `
-  varying float surfaceType;varying vec3 metre;
+  varying float surfaceType; varying float liteSeed;varying vec3 metre;
   uniform float phase;
   uniform sampler2D panorama; uniform float gateBase,churchBase,postBase;
   float grain(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
@@ -575,9 +596,17 @@ function landmarkMaterial(sky, phase) {
    ray.y=max(.015,ray.y);
    vec3 glow=texture2D(panorama,equirectUv(normalize(ray))).rgb;
    float skyAmount=smoothstep(-.4,.32,dot(normalize(metre-cameraPosition),vec3(0.,1.,0.)));
-   float light=step(.59,grain(floor(p/vec2(2.7,3.4))));
+   // Historic panes use a stable, per-pane light mask, not a world grid
+   // that can cut through an arched window halfway up the frame.
+   float paneRand=fract(liteSeed*.61803);
+   float light=liteSeed>4.5?step(.64,paneRand):step(.59,grain(floor(p/vec2(2.7,3.4))));
+   if(liteSeed>4.5){
+     float grazing=1.-abs(dot(n,normalize(metre-cameraPosition)));
+     totalEmissiveRadiance+=glow*(.036+.245*grazing*grazing)*(phase>1.?.1:1.)*(.67+.56*paneRand);
+   }
    totalEmissiveRadiance+=glow*(.04+.18*skyAmount)*(phase>1.?.14:1.);
    totalEmissiveRadiance+=mix(vec3(.67,.37,.14),vec3(.42,.33,.23),grain(floor(p*.28)))*min(phase,1.)*light;
+  }else if(surfaceType>3.5){totalEmissiveRadiance+=vec3(1.,.55,.17)*min(1.,phase);
   }else if(surfaceType>2.5){totalEmissiveRadiance+=vec3(1.15,.045,.06)*min(1.,phase);
   }else if(surfaceType>1.5){
    vec2 b=p*vec2(3.85,11.8);
@@ -608,13 +637,30 @@ function bake(scene, g, stonework) {
     let tint = o.material.color || new T.Color(0xffffff)
     const paint = tint.getHex(),
       type =
-        paint === 0xbb2630
-          ? 3
-          : glazing.has(paint)
-            ? 1
-            : [0xad4932, 0xc36548, 0x913c27].includes(paint)
-              ? 2
-              : 0
+        paint === 0xf9c772
+          ? 4
+          : paint === 0xbb2630
+            ? 3
+            : glazing.has(paint)
+              ? 1
+              : [0xad4932, 0xc36548, 0x913c27].includes(paint)
+                ? 2
+                : 0
+    const oldPane =
+      type === 1 &&
+      [0x38474e, 0x334855, 0x34424a].includes(paint) &&
+      Math.abs(o.matrixWorld.elements[14]) < 500
+    const code = oldPane
+      ? 5 +
+        (Math.abs(
+          Math.round(
+            701 * o.matrixWorld.elements[12] +
+              137 * o.matrixWorld.elements[13] +
+              199 * o.matrixWorld.elements[14],
+          ),
+        ) %
+          250)
+      : type
     for (let i = 0; i < (geo.index?.count || position.count); i++) {
       let j = geo.index ? geo.index.getX(i) : i
       v.fromBufferAttribute(position, j).applyMatrix4(o.matrixWorld)
@@ -622,7 +668,7 @@ function bake(scene, g, stonework) {
       p.push(v.x, v.y, v.z)
       n.push(w.x, w.y, w.z)
       c.push(tint.r, tint.g, tint.b)
-      finish.push(type)
+      finish.push(code)
     }
   })
   let geometry = new T.BufferGeometry()
@@ -648,7 +694,8 @@ export function blocks(scene, skies) {
     bake(scene, g, stonework)
   }
   const { material, sunset } = facadeMaterial()
-  const sets = new Map()
+  const sets = new Map(),
+    studies = new T.Group()
   for (const b of city.buildings) {
     if (replaced.has(b[0])) continue
     const id = b[0],
@@ -682,10 +729,11 @@ export function blocks(scene, skies) {
   for (const buildings of sets.values()) {
     const shell = new Batch(),
       trim = new Batch()
-    for (const b of buildings) block(b, shell, trim)
+    for (const b of buildings) block(b, shell, trim, studies)
     shell.finish(scene, material)
     trim.finish(scene, material, true)
   }
+  if (studies.children.length) bake(scene, studies, stonework)
   return (mode) => {
     sky.value = skies[+!!mode]
     phase.value = mode

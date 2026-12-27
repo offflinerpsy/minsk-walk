@@ -6,10 +6,14 @@ import { mkdtempSync, writeFileSync, readFileSync, mkdirSync, rmSync } from 'nod
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { shots, poseAt } from '../src/square.js'
+import { stops, focus } from '../src/trail.js'
+const trail = !!process.env.TRAIL
 const square = !!process.env.SQUARE
-const views = square
-  ? shots.map((s) => ({ id: s.id, air: s.air, pose: poseAt(s, Number(process.env.AT ?? 0.5)) }))
-  : null
+const views = trail
+  ? stops.map((s) => ({ id: s.id, pose: focus(s) }))
+  : square
+    ? shots.map((s) => ({ id: s.id, air: s.air, pose: poseAt(s, Number(process.env.AT ?? 0.5)) }))
+    : null
 const work = mkdtempSync(join(tmpdir(), 'minsk-frames-'))
 const source = await build({
   stdin: {
@@ -35,7 +39,11 @@ const chosen = process.argv.length > 2 ? process.argv.slice(2) : ids,
   phase = Number(process.env.PHASE || 0)
 const out =
   process.env.FRAMES ||
-  (square ? 'public/square' : 'public/' + (phase === 2 ? 'night/' : '') + (street ? 'street' : 'views'))
+  (trail
+    ? 'public/trail'
+    : square
+      ? 'public/square'
+      : 'public/' + (phase === 2 ? 'night/' : '') + (street ? 'street' : 'views'))
 mkdirSync(out, { recursive: true })
 let page =
   '<!doctype html><meta charset=utf-8><body><script>onerror=function(e){console.error(e)};onunhandledrejection=function(e){console.error(e.reason)};console.log("loading")</script><script type="module">const chosen=' +
@@ -74,7 +82,8 @@ for await (const line of createInterface({ input: proc.stderr })) {
   writeFileSync(
     join(
       out,
-      result[1] + (square ? (phase === 2 ? '-night.webp' : '.webp') : phase === 2 ? '.webp' : '.jpg'),
+      result[1] +
+        (square || trail ? (phase === 2 ? '-night.webp' : '.webp') : phase === 2 ? '.webp' : '.jpg'),
     ),
     b,
   )

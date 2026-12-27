@@ -1,11 +1,13 @@
 import { build, transform } from 'esbuild'
 import { existsSync, readFileSync as read, writeFileSync as write, mkdirSync } from 'node:fs'
 import { shots, shotImage } from '../src/square.js'
+const trail = JSON.parse(read('data/old-town-walk.json', 'utf8'))
 const gallery = JSON.parse(read('data/station-gallery.json', 'utf8'))
 const points = JSON.parse(read('data/places.json', 'utf8'))
 const inline = (p, type) => 'data:' + type + ';base64,' + read(p).toString('base64')
 const ASSETS = {}
 for (let f of [
+  ...trail.stops.flatMap((s) => ['trail/' + s.id + '.webp', 'trail/' + s.id + '-night.webp']),
   ...gallery.map((p) => p.photo),
   ...shots.flatMap((s) => [shotImage(s, false), shotImage(s, true)]),
   ...points.flatMap((p) => [p.photo, 'views/' + p.id + '.jpg', 'street/' + p.id + '.jpg']),
@@ -40,11 +42,18 @@ let fonts = ['latin', 'cyrillic']
   )
   .join('')
 const credits = ['licenses/three.txt', 'licenses/manrope.txt'].map((p) => read(p, 'utf8')).join('\n')
-const css = await transform(read('src/style.css', 'utf8') + '\n' + read('src/guide.css', 'utf8'), {
-  loader: 'css',
-  minify: true,
-  charset: 'utf8',
-})
+const css = await transform(
+  read('src/style.css', 'utf8') +
+    '\n' +
+    read('src/guide.css', 'utf8') +
+    '\n' +
+    read('src/trail.css', 'utf8'),
+  {
+    loader: 'css',
+    minify: true,
+    charset: 'utf8',
+  },
+)
 const assemble = () =>
   read('src/index.html', 'utf8')
     .replace('</head>', () => '<' + '!--\n' + credits.replaceAll('--', '—') + '\n--></head>')

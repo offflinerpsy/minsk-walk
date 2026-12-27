@@ -1,3 +1,4 @@
+import { walkPanel } from './walkPanel.js'
 import { hasGuide, showGuide } from './guide.js'
 import { shots, shotImage, poseAt } from './square.js'
 import * as T from 'three'
@@ -67,7 +68,7 @@ const launch = new URLSearchParams(location.search)
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)')
 const sequence = $('sequence')
 let reel = null
-function address(view) {
+function address(view, position, dir) {
   try {
     const url = new URL(location.href)
     url.hash = place.id
@@ -75,6 +76,13 @@ function address(view) {
     url.searchParams.delete('view')
     url.searchParams.delete('photos')
     if (view) url.searchParams.set('view', view)
+    url.searchParams.delete('metres')
+    url.searchParams.delete('back')
+    if (trail.active) {
+      url.searchParams.set('walk', 'old-town')
+      if (Number.isFinite(position)) url.searchParams.set('metres', position.toFixed(1))
+      if (dir === -1) url.searchParams.set('back', '1')
+    }
     history.replaceState(null, '', url)
   } catch {}
 }
@@ -179,11 +187,18 @@ function exitShot() {
 $('playSquare').onclick = () => enterShot(0, !reduceMotion.matches)
 function openLink() {
   const idx = shots.findIndex((s) => s.id === launch.get('view'))
-  if (launch.get('walk') === 'square') enterShot(0, !reduceMotion.matches)
+  if (launch.get('walk') === 'old-town')
+    trail.start(
+      place.id,
+      launch.get('back') === '1',
+      launch.has('metres') ? Number(launch.get('metres')) : null,
+    )
+  else if (launch.get('walk') === 'square') enterShot(0, !reduceMotion.matches)
   else if (idx !== -1) enterShot(idx)
   else if (launch.get('photos') === 'square' && hasGuide(place)) catalogue()
 }
 function story() {
+  trail.pause()
   if (hasGuide(place)) return catalogue()
   let p = place
   popup(
@@ -216,12 +231,13 @@ function story() {
         'На карте OSM',
       ) +
       '</p><button id="there">' +
-      icon(fly ? 'walk' : 'fly') +
-      (fly ? 'Посмотреть с улицы' : 'Подняться над городом') +
+      icon(trail.active || fly ? 'walk' : 'fly') +
+      (trail.active ? 'Вернуться на маршрут' : fly ? 'Посмотреть с улицы' : 'Подняться над городом') +
       '</button></div>',
   )
   $('there').onclick = () => {
     close()
+    if (trail.active) return
     modeMoved = false
     switchMode(!fly)
   }
@@ -230,11 +246,11 @@ function about() {
   popup(
     '<div class="body"><h2>Гуляем па Мінску</h2><p>От вокзала через Ворота Минска к площади Независимости, дальше по проспекту до площади Победы. Во второй части прогулки вас ждут Верхний город, Троицкое предместье и Большой театр. Выбирайте место на карте или откройте экскурсию по всем ' +
       points.length +
-      ' остановкам.</p>' +
+      ' остановкам.</p><p>Маршрут «Ратуша — Остров слёз» проходит вдоль Свислочи. Откройте его кнопкой под логотипом или клавишей R. Выберите остановку на линии или карте. В 3D нажмите «Идти», скорость меняется от 1× до 8×. Чтобы остановиться и осмотреться, потяните за сцену. Пробел продолжит прогулку. Esc возвращает свободное управление.</p>' +
       (world
         ? '<p>Тяните мышью, чтобы осмотреться. Идите или летите клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. Удерживайте Shift для ускорения. Колесо меняет высоту в полёте. На телефоне используйте круг слева и проводите пальцем по экрану.</p><p><kbd>F</kbd> Сменить режим · <kbd>M</kbd> Карта<br><kbd>T</kbd> Время суток · <kbd>I</kbd> О месте<br><kbd>Q</kbd> Ниже · <kbd>E</kbd> Выше</p>'
         : '<p>В этом браузере не удалось запустить WebGL 2. Открыты заранее отрисованные виды из 3D-сцены. Выбирайте места, переключайтесь между землёй и высотой, сравнивайте с фотографиями. Для свободного движения нужен WebGL 2.</p>') +
-      '<p class="note">Версия 0.4 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
+      '<p class="note">Версия 0.5 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
       link(repo, 'GitHub') +
       ' · ' +
       link(repo + '/blob/main/SOURCES.md', 'Данные и лицензии') +
@@ -246,7 +262,34 @@ function about() {
 $('help').onclick = about
 $('read').onclick = story
 const map = atlas((p) => select(p), jump)
+const trail = walkPanel({
+  map,
+  getWorld: () => world,
+  night: () => phase === 2,
+  before() {
+    close()
+    endSearch()
+    map.hide()
+    exitShot()
+    stopTour()
+    world?.reset()
+    fly = false
+    modeMoved = true
+  },
+  changePlace(p, d, dir) {
+    place = p
+    address(null, d, dir)
+  },
+  openPhoto: story,
+  after(p) {
+    $('softMat').hidden = true
+    place = p
+    card()
+    address()
+  },
+})
 function jump(x, z) {
+  trail.leave()
   exitShot()
   if (!world) {
     let p = points.reduce((a, b) => (dist(a, x, z) < dist(b, x, z) ? a : b))
@@ -298,6 +341,7 @@ function card() {
   }
 }
 function select(p, immediate = false, keep = false) {
+  trail.leave()
   exitShot()
   if (!keep) stopTour()
   close()
@@ -309,6 +353,7 @@ function select(p, immediate = false, keep = false) {
   address()
 }
 function switchMode(next) {
+  trail.leave()
   exitShot()
   if (next === fly) {
     select(place)
@@ -370,7 +415,8 @@ $('time').onclick = () => {
   phase = world ? (phase + 1) % 3 : phase === 2 ? 0 : 2
   updateLight()
   if (!world) {
-    if (reel) presentShot()
+    if (trail.active) trail.still()
+    else if (reel) presentShot()
     else card()
   }
   try {
@@ -473,7 +519,8 @@ app.onpointerdown = (e) => {
 }
 app.onpointermove = (e) => {
   if (drag) {
-    world.turn(e.clientX - drag[0], e.clientY - drag[1])
+    if (trail.active) trail.panBy(e.clientX - drag[0], e.clientY - drag[1])
+    else world.turn(e.clientX - drag[0], e.clientY - drag[1])
     drag = [e.clientX, e.clientY]
   }
 }
@@ -481,6 +528,7 @@ app.onlostpointercapture = () => (drag = null)
 app.onwheel = (e) => {
   e.preventDefault()
   exitShot()
+  trail.leave()
   const q = clamp(e.deltaY, -180, 180)
   world.translate(0, fly ? -0.03 * q : -0.019 * q, fly ? 0.053 * q : 0)
 }
@@ -511,7 +559,10 @@ stick.onlostpointercapture = () => {
 addEventListener('keydown', (e) => {
   if (dialog.open || e.metaKey || e.ctrlKey || e.altKey) return
   if (e.code === 'Escape') {
-    if ($('atlas').hidden && $('results').hidden) exitShot()
+    if ($('atlas').hidden && $('results').hidden) {
+      trail.leave()
+      exitShot()
+    }
     map.hide()
     endSearch()
     stopTour()
@@ -523,6 +574,29 @@ addEventListener('keydown', (e) => {
     return
   }
   if (!$('atlas').hidden) return
+  if (e.code === 'KeyR' && !e.repeat) {
+    if (trail.active) trail.leave()
+    else trail.start()
+    return
+  }
+  if (trail.active) {
+    if (
+      e.target === $('trailBar') &&
+      ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'End', 'Home'].includes(e.code)
+    )
+      return
+    if (['ArrowLeft', 'ArrowRight'].includes(e.code)) {
+      e.preventDefault()
+      if (!e.repeat) trail.step(e.code === 'ArrowLeft' ? -1 : 1)
+      return
+    }
+    if (e.code === 'Space' && !e.target.closest('button')) {
+      e.preventDefault()
+      if (!e.repeat) trail.toggle()
+      return
+    }
+    if (world && /^(Key[WASD]|ArrowUp|ArrowDown)$/.test(e.code)) trail.leave()
+  }
   if (e.code === 'Slash') {
     e.preventDefault()
     $('mobileSearch').click()
@@ -575,7 +649,7 @@ let lastPin = 0
 function frame(cam, seq, travel) {
   if (!world) return
   const { x, z } = cam.position
-  if (reel) serial = seq
+  if (reel || trail.active) serial = seq
   if (seq !== serial) {
     serial = seq
     modeMoved = true
@@ -587,7 +661,7 @@ function frame(cam, seq, travel) {
     }
   }
   map.update(x, z, cam.rotation.y, place)
-  if (reel || performance.now() - lastPin < 80) return
+  if (trail.active || reel || performance.now() - lastPin < 80) return
   lastPin = performance.now()
   let used = []
   for (let [i, p] of points.entries()) {
@@ -637,6 +711,7 @@ function stillMode() {
   $('pins').hidden = true
   $('loading').hidden = true
   card()
+  if (trail.active) trail.still()
   if (reel) {
     presentShot()
     $('leaveShot').innerHTML = icon('x') + 'Выйти'
@@ -667,12 +742,23 @@ $('still').onpointerdown = (e) => (drag = [e.clientX, e.clientY])
 $('still').onpointerup = (e) => {
   if (drag && Math.abs(drag[0] - e.clientX) > 45) {
     const dir = Math.sign(drag[0] - e.clientX)
-    if (reel) enterShot(reel.idx + dir, reel.playing)
+    if (trail.active) trail.step(dir)
+    else if (reel) enterShot(reel.idx + dir, reel.playing)
     else step(dir)
   }
   drag = null
 }
 card()
+// Show the actual point of arrival during the initial geometry build.
+const poster =
+  (launch.get('walk') === 'old-town' &&
+    ASSETS['trail/' + place.id + (phase === 2 ? '-night' : '') + '.webp']) ||
+  $('still').src
+if (poster) {
+  $('loading').style.backgroundImage = 'linear-gradient(#112c3255,#112c3299), url("' + poster + '")'
+  $('loading').style.backgroundSize = 'cover'
+  $('loading').style.backgroundPosition = 'center'
+}
 requestAnimationFrame(() =>
   requestAnimationFrame(() => {
     start()

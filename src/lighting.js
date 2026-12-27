@@ -1,3 +1,4 @@
+import { oldTownWash } from './leafLight.js'
 import * as T from 'three'
 import { FullScreenQuad } from 'three/addons/postprocessing/Pass.js'
 
@@ -128,6 +129,7 @@ export function lighting(renderer, camera, offline) {
 
 // Warm grazing lights, in the local frame of the two towers.
 export const architecturalLight = `
+  ${oldTownWash}
   if(phase>.5 && surfaceType!=1. && surfaceType<2.5){
     vec2 d=metre.xz+vec2(619.6,-1168.4);
     vec2 mail=metre.xz+vec2(371.3,-1166.8);

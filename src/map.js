@@ -234,7 +234,8 @@ export function drawMap(detail = false) {
     add(-89 + i * 7, 191 - i * 3.7, 7 + r() * 4)
   }
   for (let i = 0; i < 7; i++) add(-31 + i * 3.9, 359 + i * 7.7, 7 + r() * 3)
-  for (let i = 0; i < 6; i++) add(-127 + i * 6, 308 + i * 6, 8.5 + r() * 2.5)
+  for (let i = 0; i < 6; i++)
+    add(i === 4 ? -101.8 : -127 + i * 6, i === 4 ? 331.4 : 308 + i * 6, 8.5 + r() * 2.5)
   for (let i = 0; i < 113000; i++) {
     const x = r() * R * 2 - R,
       z = r() * R * 2 - R

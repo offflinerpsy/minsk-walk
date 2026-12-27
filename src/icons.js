@@ -1,4 +1,5 @@
 const icons = {
+  reverse: 'M4 8h16l-4-4M20 16H4l4 4',
   play: 'M7 4v16l13-8z',
   pause: 'M8 4v16M16 4v16',
   photo: 'M3 5h18v14H3zM3 16l6-6 6 6 3-3 3 3M16 9h.2',

@@ -10,3 +10,7 @@
 - Для [перил моста](docs/bridge.md), [деталей Ворот](docs/gate.md) и [арки Главпочтамта](docs/post-office.md) использована [Sculta](https://github.com/wrong-nebula/sculta/tree/6b63c235f32a2a57ebeb0b914f04cd6b4e669208) (CLI sculta-3d 0.5.1, [GPL-3.0-or-later](https://github.com/wrong-nebula/sculta/blob/6b63c235f32a2a57ebeb0b914f04cd6b4e669208/LICENSE)). В сайт входит геометрия из нашего исходника. Для запуска города и обычной сборки Sculta не требуется.
 
 Геометрия [МАЗа](docs/maz203.md) и [фонарей](docs/avenue-lamp.md) построена для проекта по указанным в документации материалам. Изученные подходы к отрисовке перечислены в [описании освещения](docs/lighting.md).
+
+## Маршрут Ратуша — Остров слёз
+
+Линия в [данных маршрута](data/old-town-walk.json) получена из выгрузки Минска BBBike. Геоданные © [участники OpenStreetMap](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Пешеходные узлы, способ построения и ограничения указаны в [описании](docs/old-town-walk.md). Кадры в public/trail отрисованы из сцены и основаны на тех же геоданных. [Фотографии фасадов](docs/oldfront.md) служили ориентирами для моделирования. Расстановка [светильников](docs/leaf-light.md) условная.

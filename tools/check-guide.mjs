@@ -95,6 +95,61 @@ async function smoke(expectLive, tour) {
   click('next')
   click('read')
   check(!!$('there'), 'standard place')
+  click('close')
+  target('#trailEntry')
+  click('trailEntry')
+  check($('trailTitle').textContent === 'Минская ратуша' && fits('trailPanel'), 'route opened')
+  for (const b of ['trailPhoto', 'trailMap', 'trailExit', 'trailNext']) target('#' + b)
+  check($('trailPlay').hidden !== expectLive, 'correct controls for renderer')
+  if (expectLive) {
+    click('trailPlay')
+    await frame()
+    await frame()
+    click('trailPlay')
+    const d = Number($('trailBar').value)
+    check(d > 0 && d < 3, 'continuous walking from origin')
+    click('trailSpeed')
+    check($('trailSpeed').textContent === '2×', 'speed changes')
+    click('trailPhoto')
+    await frame()
+    check($('dialog').open && Number($('trailBar').value) === d, 'photo holds position')
+    click('there')
+    check(!$('dialog').open && !$('trailPanel').hidden, 'close photo in place')
+    $('trailBar').value = '910'
+    $('trailBar').dispatchEvent(new Event('input'))
+    check($('trailDistance').textContent.includes('92'), 'seek by distance')
+    click('trailReverse')
+    check($('trailTitle').textContent.includes('Зыбицкая'), 'reverse')
+    click('trailReverse')
+    document.querySelector('#trailMarks button').click()
+  }
+  const names = [
+    'Минская ратуша',
+    'Свято-Духов собор',
+    'Зыбицкая улица',
+    'Троицкое предместье',
+    'Горбатый мост',
+    'Остров слёз',
+  ]
+  for (let i = 0; i < names.length; i++) {
+    if (!expectLive) await $('still').decode()
+    else await frame()
+    check($('trailTitle').textContent === names[i] && fits('trailPanel'), 'stop ' + i)
+    if (i < 5) click('trailNext')
+  }
+  if (expectLive) check($('trailPlay').textContent === 'Обратно', 'reverse from island')
+  click('trailMap')
+  const label = [...document.querySelectorAll('#labels button')].find(
+    (b) => b.title === 'Минская ратуша',
+  )
+  check(!label.hidden && !$('atlas').hidden, 'map shows route')
+  label.click()
+  check($('atlas').hidden && location.hash === '#town-hall', 'map returns to town hall')
+  click('trailExit')
+  check(
+    $('trailPanel').hidden && !location.search.includes('walk=') && !$('place').hidden,
+    'return to free walk',
+  )
   if (expectLive) check(!$('world').getContext('webgl2').isContextLost(), 'context intact')
   console.log('CHECK complete')
 }
