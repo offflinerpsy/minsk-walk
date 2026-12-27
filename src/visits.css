@@ -983,6 +983,13 @@ body.vWide {
   white-space: nowrap;
   box-shadow: 0 2px 12px #061c2544;
 }
+.vSpot[data-pin-side]:after {
+  content: ''; position: absolute; height: 2px; top: calc(50% - 1px);
+  width: var(--leader); background: #fff; box-shadow: 0 1px 2px #17292d;
+  pointer-events: none;
+}
+.vSpot[data-pin-side=left]:after { left: calc(50% + 6px); width: calc(var(--leader) - 6px); }
+.vSpot[data-pin-side=right]:after { right: calc(50% + 6px); width: calc(var(--leader) - 6px); }
 .vSpot:hover span,
 .vSpot:focus-visible span {
   background: #a13b28;

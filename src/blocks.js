@@ -9,6 +9,7 @@ import * as T from 'three'
 import { city, rand, ground } from './geo.js'
 import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
+import { spiritPlacement, spiritAnnexID, spiritAnnex } from './spiritSite.js'
 import { extra } from './extra.js'
 import { front } from './fronts.js'
 import { elevation, makeElevation, museumID, riverHouseID } from './oldfront.js'
@@ -20,7 +21,7 @@ const fronts = new Map([
 ])
 const unique = new Map([
   [25387231, ['hall', 38.91, 25.04, -58.54, 382.75, -2.66965]],
-  [538208752, ['spirit', 21.37, 32.77, -52.27, 220.69, -1.87368]],
+  [538208752, spiritPlacement],
   [482601336, ['mary', 30.78, 46.2, -153.85, 431.99, 2.23322]],
   [25327478, ['opera']],
   [56144897, ['island']],
@@ -256,6 +257,7 @@ function styleFor(b, r) {
 }
 // Local axes run along the façade, up, and out toward the street.
 function block(b, shell, trim, facades) {
+  if (b[0] === spiritAnnexID) return spiritAnnex(b, shell)
   let [id, rings, height, levels, old, hip, , tags = {}] = b
   const r = rand(id),
     s = styleFor(b, r)

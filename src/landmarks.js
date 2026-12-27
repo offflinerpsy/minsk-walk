@@ -804,7 +804,9 @@ function holySpirit(g) {
     light(back, 0, 6.74, 4.57, 1.44, 4.65, 0.45)
   }
   box(g, chalk, 0, 4.25, 13, 21.34, 8.5, 6.81)
-  box(g, 0x5e5a56, 0, 0.33, 13, 21.49, 0.66, 6.98)
+  // Slope under the porch: continue the stone skirt into the sampled terrain.
+  // −1.6 is a hidden modelling allowance, not a surveyed foundation depth.
+  box(g, 0x5e5a56, 0, -0.47, 13, 21.49, 2.26, 6.98).name = 'holy-spirit-footing'
   cornice(g, 0, 8.43, 13, 21.36, 6.84, bone)
   box(g, chalk, 0, 10.84, 13, 20.85, 4.9, 6.24)
   cornice(g, 0, 13.28, 13, 20.98, 6.28, chalk, slate)
@@ -862,6 +864,33 @@ function holySpirit(g) {
   }
   for (let i = 0; i < 3; i++)
     box(g, stone, 0, 0.075 + i * 0.15, 16.93 - i * 0.17, 4.31 - i * 0.18, 0.15, 1.53 - i * 0.34)
+  // Connect the forecourt to the raised landing: the interpolated city
+  // terrain falls away west of the portal. The bottom risers step DOWN
+  // from the local origin instead of leaving the upper flight floating.
+  for (let i = 0; i < 4; i++) {
+    const top = -0.15 * i
+    const z = 17.58 + 0.34 * i
+    box(g, stone, 0, top - 0.58, z, 4.32 + 0.11 * i, 1.16, 0.44)
+    box(g, 0xafa494, 0, top - 0.032, z + 0.04, 4.38 + 0.11 * i, 0.065, 0.46)
+  }
+  // Stone return below the open parapet, not a new walking surface.
+  box(g, 0x9c9585, 7.11, -0.63, 17.38, 7.24, 1.36, 1.92)
+  // Open stone balustrade seen right of the portal in Ludvig14's frontal photo.
+  // Approximate decoration, not a measured pedestrian route.
+  const terraceZ = 18.18
+  box(g, stone, 7.11, 0.14, 17.38, 7.24, 0.28, 1.94)
+  box(g, bone, 7.11, 0.34, terraceZ, 7.28, 0.12, 0.39)
+  box(g, bone, 7.11, 1.17, terraceZ, 7.28, 0.12, 0.4)
+  for (const x of [3.62, 7.11, 10.6]) {
+    box(g, chalk, x, 0.77, terraceZ, 0.34, 0.78, 0.34)
+    box(g, bone, x, 1.24, terraceZ, 0.48, 0.16, 0.47)
+  }
+  for (const x of [4.17, 4.77, 5.36, 5.95, 6.55, 7.67, 8.26, 8.86, 9.45, 10.05]) {
+    lathe(g, chalk, x, 0.4, terraceZ, [
+      [0.13, 0], [0.13, 0.08], [0.08, 0.2], [0.15, 0.35],
+      [0.09, 0.51], [0.12, 0.63], [0.12, 0.71],
+    ])
+  }
   light(g, 0, 0.48, 16.41, 2.11, 3.06, 0.39, chalk, oak)
   for (const s of sides) column(g, s * 1.48, 16.78, 0.44, 2.59, 0.17)
   arch(g, bone, 0, 3.01, 16.8, 3.88, 1.12, 1.06, 0.53)

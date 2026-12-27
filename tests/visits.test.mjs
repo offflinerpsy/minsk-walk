@@ -147,3 +147,14 @@ test('Missing and unknown visit IDs do not open the viewer', () => {
   for (const visit of ['', 'missing', '__proto__', 'constructor', '" onclick="'])
     assert.equal(readVisit(new URLSearchParams({ visit })), null)
 })
+
+test('The Holy Spirit visit presents five exterior views and keeps the interior documentary', () => {
+  const v = visitFor('holy-spirit')
+  assert.equal(v.views.length, 5)
+  assert.equal(new Set(v.views.map((view) => view.match)).size, 5)
+  const documentary = ['gallery/spirit-interior.jpg', 'gallery/spirit-archive.jpg']
+  for (const file of documentary) {
+    assert.ok(v.photos.some((p) => p.photo === file))
+    assert.ok(v.views.every((view) => view.match !== file && !view.interior))
+  }
+})
