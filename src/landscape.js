@@ -1,5 +1,6 @@
 import * as T from 'three'
-import { city, ground, R, rand, samples } from './geo.js'
+import { buildSpan } from './bridge.js'
+import { city, ground, R, rand, samples, islandSpan } from './geo.js'
 import { drawMap, canvas, paint } from './map.js'
 import { texture } from './textures.js'
 import { groves } from './trees.js'
@@ -118,7 +119,9 @@ export function landscape(scene) {
     for (let j of [-0.67, 0.67])
       add(x + j * Math.cos(a), y + 0.22, z - j * Math.sin(a), 0.1, 0.5, 0.44, a, iron)
   }
+  scene.add(buildSpan())
   for (let [k, width, b, p] of city.roads) {
+    if (p === islandSpan[3]) continue
     if (!b || k !== 0) continue
     for (let i = 2; i < p.length; i += 2) {
       let X = p[i - 2],

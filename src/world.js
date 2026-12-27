@@ -1,5 +1,5 @@
 import * as T from 'three'
-import { ground, city, edge, pass, landing, clamp, houseAt } from './geo.js'
+import { surface as ground, city, edge, pass, landing, clamp, houseAt } from './geo.js'
 import { views } from './views.js'
 import { blocks } from './blocks.js'
 import { landscape } from './landscape.js'

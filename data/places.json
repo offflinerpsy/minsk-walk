@@ -380,6 +380,30 @@
     "photoAlt": "Вид сверху на черепичные крыши Троицкого предместья и изгиб Свислочи."
   },
   {
+    "id": "bridge",
+    "title": "Горбатый мост",
+    "lat": 53.909741,
+    "lon": 27.555534,
+    "address": "Переход на остров Слёз",
+    "district": "Свислочь",
+    "aliases": [
+      "Гарбаты мост",
+      "Горбатый мостик",
+      "Остров Мужества и Скорби"
+    ],
+    "text": "Пройдите от набережной до середины моста. На подъёме за линией перил постепенно открывается остров, а впереди видна белая башня часовни. На самой высокой точке обернитесь, чтобы увидеть, как на другом берегу стоят в ряд дома Троицкого предместья.",
+    "sources": [
+      "https://www.openstreetmap.org/way/258255181",
+      "https://life-globe.com/ostrov-slez-minsk/"
+    ],
+    "photo": "photos/bridge.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Belarus_3970_-_Island_of_Tears_%284188614863%29.jpg",
+    "photoCredit": "Dennis G. Jarvis · CC BY-SA 2.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "photoTitle": "Belarus 3970 - Island of Tears (4188614863).jpg",
+    "photoAlt": "Арочный пешеходный мост и часовня на острове Слёз со стороны Свислочи."
+  },
+  {
     "id": "island",
     "title": "Остров слёз",
     "lat": 53.909883,

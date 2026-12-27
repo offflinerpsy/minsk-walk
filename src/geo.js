@@ -46,7 +46,43 @@ for (let b of city.buildings) {
     }
 }
 const bridges = city.roads.filter((r) => r[2])
+// The untagged pathway width for way 258255181 is a generic import default.
+// Match its mapped centreline, then use the same curved profile for the
+// camera, pedestrians, collision and geometry. Measurements above water are estimates.
+// Keep the last mapped axis if a new extract renumbers or splits this way.
+// The bridge test alerts contributors when the import needs reconciling.
+export const islandSpan = bridges.find((r) => r[7] === 258255181 && r[3].length === 4) ?? [
+  0,
+  2,
+  1,
+  [-71.2, -296.7, -121.4, -313.4],
+  '',
+  0,
+  0,
+  258255181,
+]
+export const spanWidth = 4.8
+const [ax, az, bx, bz] = islandSpan[3]
+export const lengthOfSpan = Math.hypot(bx - ax, bz - az)
+const dx = (bx - ax) / lengthOfSpan,
+  dz = (bz - az) / lengthOfSpan
+const y0 = ground(ax, az),
+  y1 = ground(bx, bz)
+export const deckAt = (t) => y0 + (y1 - y0) * t + 0.042 + 2.23 * 4 * t * (1 - t)
+export function onSpan(x, z) {
+  const u = x - ax,
+    v = z - az
+  if (Math.abs(u) + Math.abs(v) > 80) return -1
+  if (Math.abs(u * dz - v * dx) > spanWidth / 2 - 0.18) return -1
+  const t = (u * dx + v * dz) / lengthOfSpan
+  return t < 0 || t > 1 ? -1 : t
+}
+export function surface(x, z) {
+  const t = onSpan(x, z)
+  return t < 0 ? ground(x, z) : deckAt(t)
+}
 function bridge(x, z) {
+  if (onSpan(x, z) >= 0) return true
   for (let [, w, , p] of bridges) {
     for (let i = 2; i < p.length; i += 2) {
       const u = p[i] - p[i - 2],

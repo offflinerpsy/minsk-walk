@@ -1,0 +1,10 @@
+# Original Minsk bridge railing study. Metres. X follows the span, Z points up.
+# A single module is fitted 26 times on each side of the deck.
+panel = box(2,0.038,0.828)
+  | cut(box(0.094,0.16,0.768), at=[(-0.9375+i*0.125,0,0) for i in range(16)])
+  | move(0,0,0.462)
+saddles = extrude2d([(-0.049,0),(0.049,0),(0.049,0.161),(0.016,0.161)],-0.024,0.024)
+  | rot(90,0,0) | move(-0.75,0,0.867) | pattern_linear(4,(0.5,0,0))
+handrail = box(2,0.102,0.065) | bevel(vertical,0.009,1) | move(0,0,1.052)
+post = box(0.055,0.069,0.87) | move(-0.972,0,0.435)
+assert size_x(panel) == 2

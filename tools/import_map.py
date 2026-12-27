@@ -55,7 +55,10 @@ class Extract(osm.SimpleHandler):
         br=int(t.get('bridge','no')!='no')
         name=t.get('name:ru',t.get('name','')) if k>=1 else ''
         for l in pieces(LineString(p).intersection(extent),'LineString'):
-            if l.length>0.4:roads.append([k,round(min(25,width if width>=0.3 else types[kind]),1),br,flat(l.simplify(.18)),name,int(lanes),int(t.get('oneway') in ('yes','1','-1'))])
+            if l.length<=0.4:continue
+            path=[k,round(min(25,width if width>=0.3 else types[kind]),1),br,flat(l.simplify(.18)),name,int(lanes),int(t.get('oneway') in ('yes','1','-1'))]
+            if br:path.append(w.id)
+            roads.append(path)
     def area(self,a):
         t=a.tags
         if t.get('location')=='underground' or number(t.get('layer'))<0 or t.get('indoor'):return

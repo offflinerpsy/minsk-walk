@@ -1,4 +1,4 @@
-import { city, R, rand, clamp, inRiver } from './geo.js'
+import { city, R, rand, clamp, inRiver, islandSpan, spanWidth } from './geo.js'
 import { views } from './views.js'
 export function canvas(w, h = w) {
   const c = document.createElement('canvas')
@@ -170,7 +170,9 @@ export function paint(c, x, z, r, detail, planted) {
         c.globalCompositeOperation = 'source-over'
       }
     }
-  const paths = roads.filter((d) => show(d[3])),
+  const paths = roads
+      .filter((d) => show(d[3]) && !(detail && d === islandSpan))
+      .map((d) => (d === islandSpan ? [0, spanWidth, ...d.slice(2)] : d)),
     rails = city.rails.filter(show)
   if (!detail) for (const p of rails) stroke(c, p, 1.8, '#bcb2a6')
   for (const [k, w, b, p] of paths)

@@ -1,4 +1,4 @@
-import { build } from 'esbuild'
+import { build, transform } from 'esbuild'
 import { existsSync, readFileSync as read, writeFileSync as write, mkdirSync } from 'node:fs'
 const points = JSON.parse(read('data/places.json', 'utf8'))
 const inline = (p, type) => 'data:' + type + ';base64,' + read(p).toString('base64')
@@ -17,6 +17,7 @@ const js = (
     write: false,
     format: 'iife',
     target: 'es2022',
+    charset: 'utf8',
     legalComments: 'inline',
   })
 ).outputFiles[0].text
@@ -34,10 +35,11 @@ let fonts = ['latin', 'cyrillic']
   )
   .join('')
 const credits = ['licenses/three.txt', 'licenses/manrope.txt'].map((p) => read(p, 'utf8')).join('\n')
+const css = await transform(read('src/style.css', 'utf8'), { loader: 'css', minify: true, charset: 'utf8' })
 const assemble = () =>
   read('src/index.html', 'utf8')
     .replace('</head>', () => '<' + '!--\n' + credits.replaceAll('--', '—') + '\n--></head>')
-    .replace('/*STYLE*/', () => fonts + read('src/style.css', 'utf8'))
+    .replace('/*STYLE*/', () => fonts + css.code)
     .replace('/*APP*/', () =>
       ('const ASSETS=' + JSON.stringify(ASSETS) + ';' + js).replace(/<\/script/gi, '<\\/script'),
     )
