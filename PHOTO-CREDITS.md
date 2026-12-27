@@ -110,6 +110,7 @@
 | Файл в `public/gallery/` | Автор и лицензия | Карточка источника |
 | --- | --- | --- |
 | `spirit-front.jpg` | Ludvig14 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Фронтальный вид, 2018](https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_1686.jpg) |
+| `spirit-forecourt-2018.jpg` | Ludvig14 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Мощёная площадка и фронтон, 4 августа 2018](https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_1653.jpg). Уменьшенная копия без кадрирования. |
 | `spirit-side.jpg` | Ludvig14 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Боковой вид, 2018](https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_3644.jpg) |
 | `spirit-river.jpg` | Ihar Mahaniok (Monk) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Свислочь и Верхний город, 2011](https://commons.wikimedia.org/wiki/File:Svislach_and_upper_town_in_Minsk.jpg) |
 | `spirit-approach.jpg` | Bestalex · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Вид на собор снизу, 2016](https://commons.wikimedia.org/wiki/File:Minsk._View_to_Upper_Town_and_Cathedral_of_Holy_Spirit.jpg) |

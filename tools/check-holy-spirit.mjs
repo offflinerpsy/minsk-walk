@@ -30,7 +30,7 @@ async function smoke(expectLive, mobile, route) {
     check(Math.abs(Number($('trailBar').value) - metres) < 0.01,'physical chainage restored '+$('trailBar').value)
     check(before===location.search+'|'+location.hash&&$('visitShell').hidden,'return to same route position')
   } else {
-    check(location.hash==='#holy-spirit'&&$('vTitle').textContent.includes('Перед лестницей'),'direct angle 3')
+    check(location.hash==='#holy-spirit'&&$('vTitle').textContent.includes('Фасад с площади'),'direct angle 3')
     check(fits('vPanel')&&fits('vBody')&&$('vImage').hidden===expectLive,'arrival layout')
     for (let i=0;i<5;i++) {
       if (!expectLive) await $('vImage').decode()

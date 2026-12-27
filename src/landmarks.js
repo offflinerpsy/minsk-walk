@@ -804,7 +804,9 @@ function holySpirit(g) {
     light(back, 0, 6.74, 4.57, 1.44, 4.65, 0.45)
   }
   box(g, chalk, 0, 4.25, 13, 21.34, 8.5, 6.81)
-  box(g, 0x5e5a56, 0, 0.33, 13, 21.49, 0.66, 6.98)
+  // Slope under the porch: continue the stone skirt into the sampled terrain.
+  // −1.6 is a hidden modelling allowance, not a surveyed foundation depth.
+  box(g, 0x5e5a56, 0, -0.47, 13, 21.49, 2.26, 6.98).name = 'holy-spirit-footing'
   cornice(g, 0, 8.43, 13, 21.36, 6.84, bone)
   box(g, chalk, 0, 10.84, 13, 20.85, 4.9, 6.24)
   cornice(g, 0, 13.28, 13, 20.98, 6.28, chalk, slate)
