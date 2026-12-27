@@ -8,6 +8,18 @@
 
 An open-source 3D walk through central Minsk. Built with Three.js, OpenStreetMap and a local catalogue of photographs. No API key, backend, analytics or external tile service. The current guide is in Russian.
 
+## Версия 0.9 · Два взгляда на Привокзальную площадь
+
+| [В главном зале вокзала](https://offflinerpsy.github.io/minsk-walk/?visit=station&angle=4) | [Ворота Минска ночью](https://offflinerpsy.github.io/minsk-walk/?visit=gates&time=night) |
+| --- | --- |
+| ![Эскалаторы и световой фонарь](public/visits/station-4.webp) | ![Башни со стороны вокзала](public/visits/gates-1-night.webp) |
+
+Начните [с площади](https://offflinerpsy.github.io/minsk-walk/?walk=square#station). В визите на вокзал нажмите «Главный зал», затем «Сравнить с фото». На снимке 2007 года найдите лестницы под стеклянной крышей. Вернитесь к модели и выберите «Напротив, через площадь». На левой башне можно приблизить [часы](https://offflinerpsy.github.io/minsk-walk/?visit=gates&angle=2), на правой рассмотреть [герб](https://offflinerpsy.github.io/minsk-walk/?visit=gates&angle=4). Закройте визит крестиком, чтобы продолжить экскурсию с прежнего места.
+
+В каталоге пять достопримечательностей, 26 ракурсов и 35 иллюстраций. В каждом визите есть метки на здании, история, фотографии, источники и ссылки на видео. Если WebGL 2 недоступен, те же виды можно открыть в дневных и ночных кадрах.
+
+В [зале вокзала](docs/station09.md) можно оглядеться с одной точки. Маршрута к поездам внутри модели нет. Табло и стрелки [на башне](docs/gates09.md) декоративные. Фигуры и интерьеры реконструированы по фотографиям разных лет.
+
 ## Версия 0.8 · Виртуальные визиты
 
 | [Красный костёл](https://offflinerpsy.github.io/minsk-walk/?visit=red-church&angle=5) | [Минская ратуша](https://offflinerpsy.github.io/minsk-walk/?visit=town-hall&angle=3) | [Большой театр](https://offflinerpsy.github.io/minsk-walk/?visit=opera&angle=3) |

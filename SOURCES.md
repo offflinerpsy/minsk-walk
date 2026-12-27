@@ -50,3 +50,39 @@
 [Сообщение Большого театра об открытии здания](<https://t.me/bolshoibelarus/29136>) · [Анатолий Шабалин, «Улучшить и сохранить…»](<https://ais.by/story/2322>) · [Историческая справка Ассоциации музыкальных театров](<https://amuzteatr.ru/gosudarstvennyj-teatr-opery-i-baleta-respubliki-belarus/>).
 
 [Киностудия «Беларусьфильм» · «Большой театр. Республика Беларусь», 5 мин](<https://www.youtube.com/watch?v=ilWF9ja3xwI>) · [Vladimir Vladimir · экскурсия по театру и в закулисье, 6 мин 53 с](<https://www.youtube.com/watch?v=YIj3twOfkz4>).
+
+## Виртуальные визиты 0.9
+
+Тексты и подписи ссылаются на материалы ниже. [Фотографии и лицензии](PHOTO-CREDITS.md#виртуальные-визиты-09) указаны отдельно. Видеозаписи открываются на страницах публикаторов. Мы не встраиваем плееры и не включаем копии видео в сборку.
+
+### Вокзал Минск-Пассажирский
+
+[Как построена модель](docs/station09.md) · [Сценарий и привязка к снимкам](data/visit-station.json)
+
+- [Белорусская железная дорога · первый поезд в Вильно и история станции](<https://t.me/belrw_official/29689>)
+- [Виленский вокзал · оригинал почтовой открытки на Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Vilenski_vakza%C5%82,_Miensk,_Bie%C5%82aru%C5%9B.jpg>)
+- [Архитектор Владимир Даниленко · проекты и конкурсы 1974 и 1992 годов](<https://ais.by/story/1336>)
+- [Белорусская железная дорога · к 25-летию открытия нового вокзала](<https://t.me/belrw_official/28834>)
+- [БелТА · сообщение от 28 декабря 2000 года в архиве АФН](<https://afn.by/news/i/4879>)
+- [Railwayz.info · история станции Минск-Пассажирский и переходов к метро](<https://railwayz.info/news/2621>)
+
+**Видео**
+
+- [Прогулка по вокзалу и залу ожидания](<https://www.youtube.com/watch?v=BEPOkrM8EpA>) · Kate BY · 2021
+- [От вокзала до Центрального автовокзала](<https://www.youtube.com/watch?v=iMSidG3Yv0A>) · NewMinskCity videowalks · 2024
+- [День рождения вокзала · 29 секунд](<https://t.me/belrw_official/28836>) · СБ. Беларусь сегодня · в канале Белорусской железной дороги
+
+### Ворота Минска
+
+[Как построена модель](docs/gates09.md) · [Сценарий и привязка к снимкам](data/visit-gates.json)
+
+- [Caparol в Беларуси · архитектура и отделка башен на Привокзальной площади](<https://www.caparol.by/obekty/pamjatniki-arkhitektury/quotvorota-gorodaquot-na-privokzalnoi-ploshchadi-g-minsk-2004-g>)
+- [Arzamas · Борис Рубаненко и скульпторы ансамбля](<https://arzamas.academy/mag/1374-minsk>)
+- [«Новый город» · размеры башенных часов и минутной стрелки](<https://k-ng.ru/chasy-na-bashne-vorot-minska/>)
+- [Александр Лычавко, CityDog · фотографии и история восстановления скульптур](<https://citydog.io/post/bystro-ehkskursiya-skulptury/>)
+- [«Спадчына» · историческое изображение проекта площади с фонтаном](<https://t.me/spadczyna/10482>)
+- [CityDog · каким мог быть выход к башням с вокзала](<https://citydog.io/post/zaden-vokzal-proekt/>)
+
+**Видео**
+
+- [Ворота Минска · белорусские башни-близнецы](<https://www.youtube.com/watch?v=IyZkAa9t_qk>) · Андрей Захаренко · 2025

@@ -1,5 +1,6 @@
 import { icon } from './icons.js'
-import { tabs, visits, visitPoster, visitUrl } from './visitData.js'
+import { pairedView, tabs, visits, visitPoster, visitUrl } from './visitData.js'
+import { placeSpots } from './visitSpots.js'
 import { clamp } from './geo.js'
 const $ = (id) => document.getElementById(id)
 const count = (i, n) => String(i + 1).padStart(2, '0') + ' / ' + String(n).padStart(2, '0')
@@ -8,7 +9,7 @@ const circle = (id, symbol, label) =>
 const link = (url, caption) =>
   `<a target="_blank" rel="noopener noreferrer" href="${url}">${caption}${icon('external')}</a>`
 
-export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, popup, esc }) {
+export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, popup, esc, playSquare }) {
   let state = null,
     zoom = 1,
     shiftX = 0,
@@ -25,9 +26,9 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
        ${visits
          .map(
            (v) => `<button data-open="${v.id}">
-         <img alt="" src="${ASSETS[v.photos[0].photo]}"/>
+         <img alt="" src="${ASSETS[v.cover]}"/>
          <span><strong>${esc(v.title)}</strong><small>${esc(v.address)}</small></span>
-         ${icon('right')}</button>`,
+         ${v.views.some((view) => view.interior) ? '<i>' + icon('museum') + ' Внутри</i>' : ''}</button>`,
          )
          .join('')}</div></section>`,
       'visitShelf',
@@ -49,6 +50,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     shell.hidden = false
     shell.innerHTML = `<div id="vStage">
       <div id="vFrame" tabindex="0" aria-label="Осмотр достопримечательности"><img id="vImage" hidden draggable="false" alt=""></div>
+      <div id="vSpots"></div>
       <div class="vTop"><button id="vAll">${icon('grid')}Все места</button>
         <div>${circle('vTime', 'sun', 'Время суток')}${circle('vWide', 'full', 'Развернуть вид')}${circle('vClose', 'x', returnToRoute ? 'Вернуться на маршрут' : 'Вернуться в город')}</div>
       </div>
@@ -130,6 +132,27 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
   }
   const photo = () => state?.tab === 'photos'
   const poster = (i) => ASSETS[visitPoster(state.v.id, i, getPhase() === 2)]
+  function selectAngle(i) {
+    state.angle = i
+    display()
+  }
+  function pin() {
+    if (!state) return
+    const host = $('vSpots')
+    if (
+      state.tab !== 'story' ||
+      body.contains('vWide') ||
+      pointers.size ||
+      (!getWorld() && zoom !== 1)
+    ) {
+      host.replaceChildren()
+      return
+    }
+    placeSpots(host, state.v, state.angle, getWorld()?.camera, selectAngle)
+  }
+  addEventListener('resize', () => {
+    if (state) requestAnimationFrame(pin)
+  })
   function showTab(key, first = false) {
     const { v } = state
     const reset = first || photo() !== (key === 'photos')
@@ -140,6 +163,9 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       b.setAttribute('aria-pressed', b.dataset.page === key)
     if (key === 'story') {
       const inside = v.views.findIndex((s) => s.interior)
+      const opposite = visits.find(
+        (x) => x.id === (v.id === 'station' ? 'gates' : v.id === 'gates' ? 'station' : ''),
+      )
       const chapter = (c) => {
         const refs = [c.source, ...(c.also || [])]
           .map(
@@ -158,13 +184,27 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       <div class="vActions">${inside >= 0 ? '<button id="vInside"></button>' : ''}<button id="vPair">${icon('camera')}Сравнить с фото</button></div>
       <p id="vHintMobile"></p>
       <p class="vIntro">${esc(v.intro)}</p>
+      ${
+        opposite
+          ? `<div class="vSquare">
+        <button id="vCross"><img alt="" src="${ASSETS[opposite.cover]}">
+         <span><small>Напротив, через площадь</small><strong>${esc(opposite.title)}</strong></span>
+        </button>
+        <button id="vRoute">${icon('play')}Экскурсия по площади · 1 мин</button>
+      </div>`
+          : ''
+      }
       ${v.chapters.map(chapter).join('')}
       <button class="vMore" id="vRefs">Все источники ${icon('right')}</button>`
       for (const b of panel.querySelectorAll('[data-camera]'))
-        b.onclick = () => {
-          state.angle = +b.dataset.camera
-          display()
+        b.onclick = () => selectAngle(+b.dataset.camera)
+      if (opposite) {
+        $('vCross').onclick = () => open(opposite)
+        $('vRoute').onclick = () => {
+          exit(true)
+          playSquare()
         }
+      }
       for (const b of panel.querySelectorAll('[data-illustration]'))
         b.onclick = () => {
           state.photo = +b.dataset.illustration
@@ -184,13 +224,17 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       }
       $('vRefs').onclick = () => showTab('sources')
     } else if (photo()) {
-      panel.innerHTML = `<div class="vGallery">${v.photos.map((f, i) => `<button data-photo="${i}" aria-label="${esc(f.title)}"><img alt="" src="${ASSETS[f.photo]}"></button>`).join('')}</div><div id="vCredit"></div><button class="vMore" id="vReturn">${icon('museum')} Вернуться к модели</button>`
+      panel.innerHTML = `<button id="vReturn"></button><div id="vCredit"></div><div class="vGallery">${v.photos.map((f, i) => `<button data-photo="${i}" aria-label="${esc(f.title)}"><img alt="" src="${ASSETS[f.photo]}"></button>`).join('')}</div>`
       for (const b of panel.querySelectorAll('[data-photo]'))
         b.onclick = () => {
           state.photo = +b.dataset.photo
           display()
         }
-      $('vReturn').onclick = () => showTab('story')
+      $('vReturn').onclick = () => {
+        const paired = pairedView(v, state.photo, state.angle)
+        if (paired !== -1) state.angle = paired
+        showTab('story')
+      }
     } else if (key === 'video') {
       panel.innerHTML = `<div class="vVideos">${v.videos
         .map(
@@ -236,10 +280,21 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       b.querySelector('img').src = poster(+b.dataset.camera)
     }
     if (photo()) {
+      const view = pairedView(v, index, angle)
+      const back = $('vReturn')
+      back.innerHTML =
+        view < 0
+          ? icon('museum') + 'Вернуться к модели'
+          : `<img src="${poster(view)}" alt=""><span><small>Вид из модели</small>${esc(v.views[view].title)}</span><i>${icon('museum')}Открыть</i>`
+      back.setAttribute(
+        'aria-label',
+        view < 0 ? 'Вернуться к модели' : 'К модели · ' + v.views[view].title,
+      )
       for (const b of shell.querySelectorAll('[data-photo]'))
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
-      $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3><p>${esc(current.caption)}</p>
-        <div>${link(current.source, esc(current.credit))} · ${link(current.licenseUrl, esc(current.license))}</div>`
+      $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
+        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>`
+      if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {
       image.alt = current.alt ?? current.title
@@ -250,7 +305,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     if (reset) {
       shiftX = shiftY = 0
       magnify(1)
-    }
+    } else pin()
     address()
   }
   function step(direction) {
@@ -275,6 +330,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     }
     $('vMinus').disabled = zoom <= 1
     $('vPlus').disabled = zoom >= 4
+    pin()
   }
   function movement() {
     const area = $('vFrame')
@@ -289,6 +345,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       area.setPointerCapture(e.pointerId)
       pointers.set(e.pointerId, [e.clientX, e.clientY])
       origin = pointers.size === 1 ? e.clientX : null
+      $('vSpots').replaceChildren()
     }
     area.onpointermove = (e) => {
       const p = pointers.get(e.pointerId)
@@ -316,6 +373,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     area.onlostpointercapture = (e) => {
       pointers.delete(e.pointerId)
       distance = origin = null
+      pin()
     }
     area.ondblclick = () => magnify(zoom > 1 ? 1 : 2)
   }

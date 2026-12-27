@@ -1,5 +1,6 @@
 import { architecturalLight } from './lighting.js'
 import { independenceLight } from './independenceLight.js'
+import { stationHallLight } from './stationHall.js'
 import { shopGlassMesh } from './avenueGlass.js'
 import { avenueElevation } from './avenueBuildings.js'
 import { avenueLight, avenueWash } from './avenueDetail.js'
@@ -609,6 +610,7 @@ function landmarkMaterial(sky, phase, clock) {
   ${architecturalLight}
   ${avenueWash}
   ${independenceLight}
+  else ${stationHallLight}
   else ${avenueLight}
   else if(surfaceType>.5 && surfaceType<1.5){
    vec3 ray=reflect(normalize(metre-cameraPosition),n);

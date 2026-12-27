@@ -1,5 +1,5 @@
 // Run after npm run build. Tests an isolated copy of the standalone application.
-// CHROME=/path/to/chromium node tools/check-guide.mjs [--webgl] [--mobile]
+// CHROME=/path/to/chromium node tools/check-guide.mjs [--webgl] [--mobile] [--visit | --terminal]
 import { spawn } from 'node:child_process'
 import { readFileSync, mkdtempSync, writeFileSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
@@ -9,6 +9,7 @@ import { createInterface } from 'node:readline'
 const gl = process.argv.includes('--webgl')
 const mobile = process.argv.includes('--mobile')
 const direct = process.argv.includes('--visit')
+const terminal = process.argv.includes('--terminal')
 async function smoke(expectLive, tour) {
   const $ = (id) => document.getElementById(id)
   const check = (v, msg) => {
@@ -21,6 +22,86 @@ async function smoke(expectLive, tour) {
   while (!$('loading').hidden) await frame()
   await document.fonts.ready
   check(document.body.classList.contains('live') === expectLive, 'render mode')
+  if (new URLSearchParams(location.search).get('visit') === 'station') {
+    const hit = (selector) => {
+      const b = document.querySelector(selector)
+      check(!!b, 'station link ' + selector)
+      b.scrollIntoView({ block: 'nearest' })
+      const r = b.getBoundingClientRect()
+      check(
+        document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)?.closest('button') === b,
+        'pointer ' + selector,
+      )
+      b.click()
+    }
+    check(
+      location.hash === '#station' && $('vCounter').textContent.includes('Реконструкция'),
+      'direct station hall',
+    )
+    check($('vImage').hidden === expectLive && fits('vPanel') && fits('vBody'), 'arrival layout')
+    if (!expectLive) await $('vImage').decode()
+    hit('#vPair')
+    await Promise.all([$('vImage').decode(), $('vReturn').querySelector('img').decode()])
+    check(
+      $('vCredit').textContent.includes('Groutas') &&
+        $('vReturn').textContent.includes('В главном зале'),
+      'hall model plus 2007 photo',
+    )
+    check(fits('vBody') && document.querySelectorAll('[data-photo]').length >= 8, 'hall album fits')
+    hit('#vReturn')
+    click('vInside')
+    hit('[data-spot="4"]')
+    check(location.search.includes('angle=4'), 'hall hotspot')
+    click('vNext')
+    click('vNext')
+    check(location.search.includes('angle=6'), 'board view')
+    click('vPair')
+    click('vReturn')
+    check(location.search.includes('angle=6'), 'shared reference preserves board camera')
+    hit('#vCross')
+    check(location.hash === '#gates' && fits('vBody'), 'across the square')
+    hit('[data-spot="2"]')
+    check($('vTitle').textContent.includes('часов'), 'clock pin opens dial')
+    click('vPair')
+    await $('vImage').decode()
+    check($('vCredit').textContent.includes('Часы'), 'clock original')
+    click('vReturn')
+    click('vPrev')
+    hit('[data-spot="4"]')
+    click('vPair')
+    await $('vImage').decode()
+    check(
+      $('vReturn').textContent.includes('Герб') && document.querySelectorAll('[data-photo]').length >= 9,
+      'emblem comparison',
+    )
+    click('vReturn')
+    hit('#vRoute')
+    click('shotPhotos')
+    click('openVisit')
+    check(location.hash === '#station' && $('sequence').hidden, 'visit from arrival tour')
+    click('vCross')
+    click('vClose')
+    check(
+      location.search.includes('view=platform') && !$('sequence').hidden,
+      'return to starting shot after switching monuments',
+    )
+    click('leaveShot')
+    click('visitEntry')
+    check(document.querySelectorAll('.vLibrary button').length >= 5 && fits('article'), 'new catalogue')
+    hit('[data-open="gates"]')
+    click('vWide')
+    check(!$('vSpots').children.length, 'clear view hides pins')
+    click('vWide')
+    check($('vSpots').children.length >= 2, 'return of labels')
+    click('vGo')
+    check(
+      $('visitShell').hidden && location.hash === '#gates' && $('walk').classList.contains('on'),
+      'leave on foot',
+    )
+    if (expectLive) check(!$('world').getContext('webgl2').isContextLost(), 'context intact')
+    console.log('CHECK complete')
+    return
+  }
   if (new URLSearchParams(location.search).has('visit')) {
     check(
       location.hash === '#red-church' &&
@@ -408,7 +489,12 @@ const proc = spawn(process.env.CHROME || 'chromium', [
   '--enable-logging=stderr',
   '--window-size=' + (mobile ? '390,844' : '1350,875'),
   ...(gl ? ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] : ['--disable-webgl']),
-  pathToFileURL(file).href + (direct ? '?visit=red-church&angle=5' : '?photos=square#gates'),
+  pathToFileURL(file).href +
+    (terminal
+      ? '?visit=station&angle=4'
+      : direct
+        ? '?visit=red-church&angle=5'
+        : '?photos=square#gates'),
 ])
 const timeout = setTimeout(() => proc.kill(), gl ? 420000 : 180000)
 let ok = false
