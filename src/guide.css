@@ -54,7 +54,7 @@
   user-select: none;
   -webkit-user-drag: none;
 }
-.photoStage button:not(#largePhoto),
+.photoStage button:where(:not(#largePhoto)),
 #photoCount {
   position: absolute;
   display: flex;
@@ -69,7 +69,7 @@
   top: 50%;
   translate: 0 -50%;
 }
-.photoStage button:not(#largePhoto):hover {
+.photoStage button:where(:not(#largePhoto)):hover {
   background: #183e3d;
 }
 .photoStage .photoPrev {
@@ -90,7 +90,7 @@
   padding: 0 13px;
   height: 30px;
 }
-.photoStage #expandPhoto {
+.photoStage button#expandPhoto {
   top: auto;
   bottom: 15px;
   right: 14px;

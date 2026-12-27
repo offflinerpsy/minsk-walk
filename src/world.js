@@ -97,6 +97,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   }
   light(0)
   const quality = qualityWindow()
+  let covered = false
   let tier = 0,
     shotId = null
   function fitLens() {
@@ -128,7 +129,10 @@ export function startWorld(canvas, frame, ready, offline = false) {
     optics.resize(tier < 2)
   }
   resize()
-  addEventListener('resize', resize)
+  addEventListener('resize', () => {
+    covered = false
+    resize()
+  })
   function go(to, target, immediate = false) {
     let dir = target.clone().sub(to).normalize()
     const yaw = Math.atan2(-dir.x, -dir.z),
@@ -245,8 +249,17 @@ export function startWorld(canvas, frame, ready, offline = false) {
     }
   }
   const axis = (a, b) => Number(!!keys[a]) - Number(!!keys[b])
+  // Hold the backdrop once the modal covers it. Keep rAF responsive to closing,
+  // a resize or the arrival of a sky texture without drawing the whole city.
+  const modal = document.getElementById('dialog')
   function update(now) {
     if (!offline) {
+      const hold = modal?.open && !trip && !ready && skies.every((t) => t.image)
+      if (hold && covered) {
+        last = now
+        return
+      }
+      covered = hold
       const next = quality(document.hidden ? 0 : now - last)
       if (next !== null) {
         tier = next

@@ -23,7 +23,16 @@ async function smoke(expectLive, tour) {
   check($('dialog').open && document.querySelectorAll('.reel img').length === 9, 'deep link and gallery')
   await Promise.all([...$('article').querySelectorAll('img')].map((im) => im.decode()))
   check(fits('article') && fits('dialog'), 'gallery width')
-  document.querySelector('.photoNext').click()
+  const target = (selector) => {
+    const b = document.querySelector(selector)
+    const box = b.getBoundingClientRect()
+    const hit = document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2)
+    check(hit?.closest('button') === b, 'pointer hits ' + selector)
+    return hit
+  }
+  target('.photoPrev')
+  target('#expandPhoto')
+  target('.photoNext').closest('button').click()
   check(
     $('photoText').textContent.includes('Часы') ||
       $('picture').src === document.querySelectorAll('.reel img')[3].src,
@@ -31,6 +40,8 @@ async function smoke(expectLive, tour) {
   )
   click('expandPhoto')
   check($('dialog').classList.contains('large'), 'full view')
+  target('.photoNext')
+  target('#expandPhoto')
   $('dialog').dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }))
   click('compare')
   await frame()
