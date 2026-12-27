@@ -111,3 +111,15 @@ test('Reach every pedestrian camera from Minsk station on a 2 m grid without cro
     )
   }
 })
+
+test('Every authored view has a daytime JPEG and a nighttime WebP for the fallback', () => {
+  for (const p of points)
+    if (views[p.id])
+      for (const folder of ['views', 'street']) {
+        const jpg = fs.readFileSync('public/' + folder + '/' + p.id + '.jpg')
+        const night = fs.readFileSync('public/night/' + folder + '/' + p.id + '.webp')
+        assert.equal(jpg.readUInt16BE(0), 0xffd8)
+        assert.equal(night.toString('ascii', 8, 12), 'WEBP')
+        assert.equal(night.readUInt32LE(4) + 8, night.length)
+      }
+})

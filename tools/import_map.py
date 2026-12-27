@@ -49,6 +49,7 @@ class Extract(osm.SimpleHandler):
         if kind not in types:return
         p=chain(w.nodes)
         if len(p)<2:return
+        if t.get('oneway')=='-1': p.reverse()
         k=0 if kind in ('footway','path','steps','cycleway') else (1 if kind=='pedestrian' else (2 if kind in ('service','living_street') else (4 if kind in ('primary','trunk','motorway','secondary') else 3)))
         lanes=number(t.get('lanes'))
         width=number(t.get('width'),lanes*3.35+.4 if lanes and k>=3 else types[kind])

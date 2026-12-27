@@ -8,12 +8,20 @@
 
 An open-source 3D walk through central Minsk. Built with Three.js, OpenStreetMap and a local catalogue of photographs. No API key, backend, analytics or external tile service. The current guide is in Russian.
 
-## Версия 0.2.1
+## Версия 0.3
 
-- [Семь новых остановок](docs/prospect.md) от Привокзальной площади до площади Победы. В начале страницы видны Ворота Минска. Кнопка «Экскурсия» начинает показ с вокзала. Вручную перемещайтесь стрелками на карточке, через поиск или карту.
+[Ночная прогулка](https://offflinerpsy.github.io/minsk-walk/?time=night#gates) · [Главпочтамт](https://offflinerpsy.github.io/minsk-walk/#post-office) · [Закат у ГУМа](https://offflinerpsy.github.io/minsk-walk/?time=dusk#gum)
+
+![Подсветка Ворот со стороны площади](public/night/views/gates.webp)
+
+- [Ворота Минска](docs/gate.md) и [Главпочтамт](docs/post-office.md) получили детали, смоделированные в Sculta по фотографиям. Геометрия хранится в репозитории. Для прогулки Sculta не требуется.
+- На улицах появились [анимированные пешеходы и транспорт](docs/life.md), в том числе [МАЗ-203](docs/maz203.md). Расписание, маршруты, внешность прохожих и движение смоделированы условно.
+- Приблизьтесь к [деревьям](docs/trees.md) у Свислочи, посмотрите на [фонари](docs/avenue-lamp.md) у ГУМа. Клавиша T меняет [освещение](docs/lighting.md). Ссылка на страницу сохраняет выбранное время суток.
+
+- [Восемь остановок](docs/prospect.md) от Привокзальной площади до площади Победы. В начале страницы видны Ворота Минска. Кнопка «Экскурсия» начинает показ с вокзала. Вручную перемещайтесь стрелками на карточке, через поиск или карту.
 - По [Горбатому мосту](https://offflinerpsy.github.io/minsk-walk/#bridge) можно пройти на Остров слёз. В [описании модели](docs/bridge.md) есть фотографии для сравнения и инструкция по сборке секции перил в Sculta.
 - В исходном квадрате 4,8 × 4,8 км содержатся 4 639 контуров зданий, 19 066 участков улиц и дорожек, 336 линий железнодорожных и трамвайных путей, 2 423 расчётные скатные крыши. Камера ограничена внутренним квадратом 4,52 × 4,52 км. В него входят вода и здания.
-- Для 21 места есть фотографии, истории и ссылки на источники. В браузере без WebGL 2 остаются карта и 42 вида, заранее отрисованных тем же движком.
+- Для 22 мест есть фотографии, истории и ссылки на источники. В браузере без WebGL 2 остаются карта и 88 видов из того же движка. Доступны виды сверху и с улицы днём и ночью.
 - Обновлены [фасады](docs/facades.md), кроны и ветви деревьев, разметка, текстура мощения и отражения на Свислочи. Город показан снаружи. Высоты и детали зданий приближённые. Пешеходы и транспорт условны. Для реальной навигации используйте актуальную карту.
 
 | [Вокзал](https://offflinerpsy.github.io/minsk-walk/#station) | [Красный костёл](https://offflinerpsy.github.io/minsk-walk/#red-church) | [Свислочь](https://offflinerpsy.github.io/minsk-walk/#island) |
@@ -52,12 +60,14 @@ npm run build
 
 Чтобы заново получить карту, скачайте [Minsk.osm.pbf](https://download.bbbike.org/osm/bbbike/Minsk/Minsk.osm.pbf) и [N53E027.hgt.gz](https://s3.amazonaws.com/elevation-tiles-prod/skadi/N53/N53E027.hgt.gz). В отдельной среде Python 3.12 установите зависимости из `tools/requirements.txt` и выполните `python3 tools/import_map.py Minsk.osm.pbf N53E027.hgt.gz`. У свежей карты изменятся контуры, поэтому проверьте модели по OSM ID и все точки маршрута. Исходные выгрузки в репозиторий не входят.
 
-Для статичных ракурсов используйте Chromium Headless Shell с поддержкой SwiftShader. Укажите путь в CHROME. Пример обновления обоих видов Ратуши из корня проекта под Linux или macOS.
+Для статичных ракурсов используйте Chromium Headless Shell с поддержкой SwiftShader. Укажите путь в CHROME. Пример обновления всех видов Ратуши из корня проекта под Linux или macOS.
 
 ```sh
 export CHROME=/path/to/chrome-headless-shell
 node tools/postcards.mjs town-hall
-STREET=1 FRAMES=public/street node tools/postcards.mjs town-hall
+STREET=1 node tools/postcards.mjs town-hall
+PHASE=2 node tools/postcards.mjs town-hall
+PHASE=2 STREET=1 node tools/postcards.mjs town-hall
 npm test
 npm run build
 ```

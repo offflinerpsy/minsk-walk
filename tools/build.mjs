@@ -5,6 +5,7 @@ const inline = (p, type) => 'data:' + type + ';base64,' + read(p).toString('base
 const ASSETS = {}
 for (let f of [
   ...points.flatMap((p) => [p.photo, 'views/' + p.id + '.jpg', 'street/' + p.id + '.jpg']),
+  ...points.flatMap((p) => ['night/views/' + p.id + '.webp', 'night/street/' + p.id + '.webp']),
   'sky.jpg',
   'evening.jpg',
 ])
@@ -35,7 +36,11 @@ let fonts = ['latin', 'cyrillic']
   )
   .join('')
 const credits = ['licenses/three.txt', 'licenses/manrope.txt'].map((p) => read(p, 'utf8')).join('\n')
-const css = await transform(read('src/style.css', 'utf8'), { loader: 'css', minify: true, charset: 'utf8' })
+const css = await transform(read('src/style.css', 'utf8'), {
+  loader: 'css',
+  minify: true,
+  charset: 'utf8',
+})
 const assemble = () =>
   read('src/index.html', 'utf8')
     .replace('</head>', () => '<' + '!--\n' + credits.replaceAll('--', '—') + '\n--></head>')
@@ -45,7 +50,8 @@ const assemble = () =>
     )
 const online = assemble()
 write('index.html', online)
-for (let f of Object.keys(ASSETS)) ASSETS[f] = inline('public/' + f, 'image/jpeg')
+for (let f of Object.keys(ASSETS))
+  ASSETS[f] = inline('public/' + f, f.endsWith('.webp') ? 'image/webp' : 'image/jpeg')
 const html = assemble()
 mkdirSync('dist', { recursive: true })
 write('dist/index.html', html)

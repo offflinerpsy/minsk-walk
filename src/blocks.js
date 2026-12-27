@@ -1,3 +1,4 @@
+import { architecturalLight } from './lighting.js'
 import { prospect } from './prospect.js'
 import * as T from 'three'
 import { city, rand, ground } from './geo.js'
@@ -536,6 +537,9 @@ function landmarkMaterial(sky, phase) {
     shadowSide: T.DoubleSide,
   })
   material.onBeforeCompile = (s) => {
+    s.uniforms.churchBase = { value: ground(-619.6, 1168.4) }
+    s.uniforms.postBase = { value: ground(-371.3, 1166.8) }
+    s.uniforms.gateBase = { value: ground(-360.68, 1672.8) }
     s.uniforms.panorama = sky
     s.uniforms.phase = phase
     s.vertexShader =
@@ -552,7 +556,7 @@ function landmarkMaterial(sky, phase) {
       `
   varying float surfaceType;varying vec3 metre;
   uniform float phase;
-  uniform sampler2D panorama;
+  uniform sampler2D panorama; uniform float gateBase,churchBase,postBase;
   float grain(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
   ` +
       s.fragmentShader.replace(
@@ -563,6 +567,7 @@ function landmarkMaterial(sky, phase) {
   float nearFactor=1.-smoothstep(25.,135.,length(vViewPosition));
   vec2 p=abs(n.y)>.75?metre.xz:wall;
   diffuseColor.rgb*=.988+nearFactor*(grain(floor(p*65.))-.5)*.116;
+  ${architecturalLight}
   if(surfaceType>.5 && surfaceType<1.5){
    vec3 ray=reflect(normalize(metre-cameraPosition),n);
    float a=phase>0.?2.5:1.3;
@@ -572,7 +577,7 @@ function landmarkMaterial(sky, phase) {
    float skyAmount=smoothstep(-.4,.32,dot(normalize(metre-cameraPosition),vec3(0.,1.,0.)));
    float light=step(.59,grain(floor(p/vec2(2.7,3.4))));
    totalEmissiveRadiance+=glow*(.04+.18*skyAmount)*(phase>1.?.14:1.);
-   totalEmissiveRadiance+=vec3(.58,.34,.13)*min(phase,1.)*light;
+   totalEmissiveRadiance+=mix(vec3(.67,.37,.14),vec3(.42,.33,.23),grain(floor(p*.28)))*min(phase,1.)*light;
   }else if(surfaceType>2.5){totalEmissiveRadiance+=vec3(1.15,.045,.06)*min(1.,phase);
   }else if(surfaceType>1.5){
    vec2 b=p*vec2(3.85,11.8);

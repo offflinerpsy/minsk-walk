@@ -98,6 +98,31 @@
     ]
   },
   {
+    "id": "post-office",
+    "title": "Главпочтамт",
+    "lat": 53.896517,
+    "lon": 27.551349,
+    "address": "проспект Независимости, 10",
+    "district": "Проспект Независимости",
+    "aliases": [
+      "Галоўпаштамт",
+      "почта",
+      "Белпочта",
+      "Главный почтамт"
+    ],
+    "text": "Посмотрите, как глубокая арка выступает из плоскости фасада. По обе стороны от входа идут ряды колонн, а за ними прячется круглый операционный зал. Главное здание почты возвели в 1949–1953 годах, когда заново складывался ансамбль проспекта. Поднимитесь над крышей, чтобы увидеть очертания ротонды со двора.",
+    "sources": [
+      "https://bsa.by/news/BUA/dva-prospekta-vtoraya-chast",
+      "https://www.openstreetmap.org/way/25387549"
+    ],
+    "photo": "photos/post-office.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti10_001_1781.jpg",
+    "photoCredit": "Ludvig14 · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoTitle": "Minsk Nezavisimosti10 001 1781.jpg",
+    "photoAlt": "Главпочтамт со стороны проспекта Независимости. Арка над входом и светлые колонны фасада."
+  },
+  {
     "id": "gum",
     "title": "ГУМ",
     "lat": 53.900531,

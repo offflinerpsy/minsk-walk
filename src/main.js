@@ -18,7 +18,10 @@ let place =
     points[0],
   world,
   fly = true,
-  phase = 0,
+  phase = Math.max(
+    0,
+    ['day', 'dusk', 'night'].indexOf(new URLSearchParams(location.search).get('time')),
+  ),
   route = null,
   modeMoved = false,
   serial = 0,
@@ -107,7 +110,7 @@ function about() {
       (world
         ? '<p>Тяните мышью, чтобы осмотреться. Идите или летите клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. Удерживайте Shift для ускорения. Колесо меняет высоту в полёте. На телефоне используйте круг слева и проводите пальцем по экрану.</p><p><kbd>F</kbd> Сменить режим · <kbd>M</kbd> Карта<br><kbd>T</kbd> Время суток · <kbd>I</kbd> О месте<br><kbd>Q</kbd> Ниже · <kbd>E</kbd> Выше</p>'
         : '<p>В этом браузере не удалось запустить WebGL 2. Открыты заранее отрисованные виды из 3D-сцены. Выбирайте места, переключайтесь между землёй и высотой, сравнивайте с фотографиями. Для свободного движения нужен WebGL 2.</p>') +
-      '<p class="note">Версия 0.2.1 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
+      '<p class="note">Версия 0.3 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
       link(repo, 'GitHub') +
       ' · ' +
       link(repo + '/blob/main/SOURCES.md', 'Данные и лицензии') +
@@ -156,7 +159,10 @@ function card() {
     ]
     const a = fly ? x : u,
       b = fly ? z : v
-    $('still').src = ASSETS[(fly ? 'views/' : 'street/') + p.id + '.jpg'] || ASSETS[p.photo]
+    const base = (fly ? 'views/' : 'street/') + p.id
+    const night = ASSETS['night/' + base + '.webp']
+    $('time').hidden = !night
+    $('still').src = (phase === 2 && night) || ASSETS[base + '.jpg'] || ASSETS[p.photo]
     $('still').alt = p.title
     map.update(a, b, Math.atan2(a - X, b - Z), p, true)
   }
@@ -224,12 +230,22 @@ $('next').onclick = () => step(1)
 $('walk').onclick = () => switchMode(false)
 $('fly').onclick = () => switchMode(true)
 $('brand').onclick = () => select(points.find((p) => p.id === 'gates') || points[0])
-$('time').onclick = () => {
-  if (!world) return
-  phase = (phase + 1) % 3
-  world.light(phase)
+function updateLight() {
+  world?.light(phase)
+  $('time').setAttribute('aria-label', 'Время суток · ' + ['День', 'Закат', 'Ночь'][phase])
   $('time').innerHTML =
     icon(['sun', 'dusk', 'night'][phase]) + '<span>' + ['День', 'Закат', 'Ночь'][phase] + '</span>'
+}
+$('time').onclick = () => {
+  phase = world ? (phase + 1) % 3 : phase === 2 ? 0 : 2
+  updateLight()
+  if (!world) card()
+  try {
+    const url = new URL(location.href)
+    if (phase) url.searchParams.set('time', phase === 2 ? 'night' : 'dusk')
+    else url.searchParams.delete('time')
+    history.replaceState(null, '', url)
+  } catch {}
 }
 $('full').hidden = !document.fullscreenEnabled
 $('full').onclick = async () => {
@@ -465,6 +481,8 @@ function stillMode() {
   $('walk').innerHTML = icon('walk') + 'С улицы'
   query.placeholder = 'Найти место'
   world = null
+  if (phase === 1) phase = 0
+  updateLight()
   document.body.classList.remove('live')
   $('pins').hidden = true
   $('loading').hidden = true
@@ -480,6 +498,7 @@ function start() {
       $('loading').hidden = true
       document.body.classList.add('live')
     })
+    updateLight()
     select(place, true)
     app.addEventListener('webglcontextlost', (e) => {
       e.preventDefault()

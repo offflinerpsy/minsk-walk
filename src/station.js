@@ -1,3 +1,17 @@
+import {
+  casing,
+  reveal,
+  shopfront,
+  vestibule,
+  detail,
+  modillions,
+  festoon,
+  battlements,
+  relief,
+  balustrade,
+  spire,
+  windowRecess,
+} from './gateDetails.js'
 import * as T from 'three'
 
 // Metres. Local +Z faces the square in both models. See docs/station.md.
@@ -501,6 +515,11 @@ function cornice(g, w, d, y, large = false) {
   if (large) {
     g.box(limestone, 0, y + 0.22, 0, w + 1.18, 0.14, d + 1.18)
     g.box(slate, 0, y + 0.32, 0, w + 1.28, 0.07, d + 1.28)
+    if (y > 24) {
+      for (let i = 0; i < 4; i++)
+        modillions(g.child(0, y, 0, (i * pi) / 2).child(0, 0, (i % 2 ? w : d) / 2), i % 2 ? d : w)
+      return
+    }
     for (const s of sides) {
       for (let i = 0; i <= 21; i++)
         g.box(sand, w * (i / 21 - 0.5), y - 0.44, s * (d / 2 + 0.22), 0.31, 0.38, 0.44)
@@ -527,6 +546,7 @@ function windowBay(g, x, y, w, h, round = false, plain = false) {
   if (!plain) g.front(sand, x, y + (h - r) / 2, 0.025, w + 0.32, h - r + 0.26)
   g.front(iron, x, y + (h - r) / 2, 0.047, w, h - r)
   g.front(tone, x, y + (h - r) / 2, 0.072, w - 0.19, h - r - 0.16)
+  if (w > 1.12 && h > 1.98) reveal(g, x, y, w, h - r)
   if (round) {
     const top = y + h - r
     if (!plain) arch(g, sand, x, top, 0.027, w / 2 + 0.16, r + 0.18)
@@ -559,17 +579,6 @@ function rosette(g, x, y, r, z = 0.07) {
   g.disk(limestone, x, y, z + 0.04, r * 0.63)
   g.disk(sand, x, y, z + 0.053, r * 0.26)
 }
-function garland(g, x, y, r, z) {
-  for (let i = 0; i < 8; i++) {
-    const a = ((i - 4) * r) / 4,
-      b = a + r / 4
-    g.bar(sand, x + a, y + (a * a * 0.63) / r, x + b, y + (b * b * 0.63) / r, z, 0.23)
-  }
-  for (const s of sides) {
-    g.disk(sepia, x + s * r, y + r * 0.6, z + 0.02, 0.18)
-    g.disk(sand, x + s * r * 0.72, y + r * 0.12, z + 0.02, 0.13, 0.46)
-  }
-}
 function archShop(g, x) {
   arch(g, 0xcabda9, x, 4.85, 0.041, 3.14, 3.05)
   arch(g, iron, x, 4.85, 0.061, 2.04)
@@ -599,6 +608,7 @@ function towerLower(g, width, front, back) {
   if (front) {
     for (const s of sides) {
       archShop(g, s * 4.08)
+      shopfront(g, s * 4.08)
       g.front(iron, s * 8.6, 1.88, 0.05, 1.16, 3.15)
       g.front(0x62605b, s * 8.6, 1.91, 0.08, 0.91, 2.85)
     }
@@ -608,21 +618,32 @@ function towerLower(g, width, front, back) {
       g.front(0x54423a, s * 0.65, 1.91, 0.17, 1.14, 3.31)
       g.front(0xb39d6e, s * 0.13, 1.72, 0.2, 0.042, 0.48)
     }
+    vestibule(g)
     rosette(g, 0, 5.96, 1.19, 0.135)
     g.disk(iron, 0, 5.96, 0.23, 0.87)
-    garland(g, 0, 10.53, 2.53, 0.12)
+    for (const s of sides) {
+      detail(g, 'swag', sand, s * 1.01, 11.25, 0.12, 0.51, 0.52, 0.93)
+      detail(g, 'pendant', sand, s * 2.02, 11.14, 0.16, 0.74, 1.46, 0.91)
+      detail(g, 'leaf', sand, s * 2.23, 10.95, 0.13, 0.92, 0.6, 0.87)
+      g.bar(sand, s * 0.07, 10.93, s * 1.13, 10.02, 0.224, 0.126, 0.21)
+    }
   } else {
     for (const x of [-7.2, 0, 7.2]) archShop(g, x)
   }
   for (let j = -2; j <= 2; j++) {
     const x = j * width * 0.186
+    if (!back && Math.abs(j) < 2) {
+      for (const y of [14.08, 20.16]) windowRecess(g, x, 2.09, y, y + 3.04)
+      g.box(sand, x, 14.65, 0.26, 2.28, 0.1, 0.17)
+      for (let n = -4; n <= 4; n++) g.box(trim, x + 0.236 * n, 14.23, 0.24, 0.096, 0.64, 0.132)
+    }
     for (let i = 0; i < 6; i++) {
       const bay = i >= 2 && Math.abs(j) < 2
       const y = 8 + i * 3.04
       if (i >= 4 && !bay) {
         if (i === 4) {
-          g.front(0xe3d5c4, x, y + 1.01, 0.041, 1.75, 1.96)
-          arch(g, 0xe3d5c4, x, y + 1.98, 0.041, 0.876)
+          g.front(0xc6b49c, x, y + 0.84, 0.041, 1.75, 1.68)
+          arch(g, 0xc6b49c, x, y + 1.68, 0.041, 0.876)
         }
         continue
       }
@@ -631,18 +652,22 @@ function towerLower(g, width, front, back) {
         x,
         y,
         bay ? 2.09 : j % 2 === 0 ? 1.23 : 1.71,
-        bay ? 2.57 : 2.06,
-        (i === 2 && !bay) || (i === 4 && bay) || (front && i === 0 && j === 0),
+        bay ? (i === 5 ? 1.83 : 2.57) : 2.06,
+        (i === 2 && !bay) || (i === 4 && bay && front) || (front && i === 0 && j === 0),
         !bay && i !== 0,
       )
-      if (bay && !back) {
+      if (bay && !back && i !== 2 && i !== 5) {
         g.front(iron, x, y + 0.43, 0.103, 2.07, 0.054)
         g.front(iron, x, y + 0.07, 0.103, 2.07, 0.074)
         for (let n = -4; n <= 4; n++) g.front(iron, x + n * 0.221, y + 0.24, 0.106, 0.053, 0.44)
       }
     }
     if (!back && j % 2) balcony(g, x, 11.02, 2.4)
-    if (!back && j === 0) balcony(g, x, 8.01, 2.7)
+    if (!back && j === 0) {
+      balcony(g, x, 8.01, 2.7)
+      if (front)
+        for (let i = -1; i <= 1; i++) detail(g, 'corbel', sand, i * 0.73, 7.24, 0.05, 0.97, 0.88, 1.3)
+    }
     if (Math.abs(j) < 2) {
       for (const y of [13.7, 19.75]) g.box(limestone, x, y + 0.03, 0.181, 2.81, 0.18, 0.56)
       g.front(sand, x, 21.97, 0.067, 2.52, 0.38)
@@ -656,9 +681,10 @@ function towerLower(g, width, front, back) {
       g.box(sand, x, 19.91, 0.2, 1.1, 0.24, 0.46)
       g.box(sand, x, 24.69, 0.2, 1.12, 0.24, 0.46)
     }
-    g.front(sand, s * width * 0.384, 23.83, 0.08, 2.67, 2.16)
-    g.front(limestone, s * width * 0.384, 23.83, 0.105, 2.41, 1.93)
-    rosette(g, s * width * 0.384, 23.87, 0.86, 0.127)
+    g.front(sepia, s * width * 0.384, 23.33, 0.08, 2.67, 2.16)
+    g.front(limestone, s * width * 0.384, 23.33, 0.105, 2.41, 1.93)
+    if (front) relief(g, s * width * 0.384, 23.33, 0.138)
+    else rosette(g, s * width * 0.384, 23.33, 0.86, 0.127)
   }
   if (!back) {
     railing(g, 0, 19.44, 11.16, 0.56)
@@ -668,6 +694,18 @@ function towerLower(g, width, front, back) {
 
 function clock(g) {
   g.disk(sepia, 0, 39.67, 0.49, 2.46, 2.46, 40)
+  for (let j = 0; j < 60; j++) {
+    const a = (j * pi) / 30
+    g.bar(
+      gold,
+      1.876 * Math.cos(a),
+      39.67 + 1.876 * Math.sin(a),
+      1.994 * Math.cos(a),
+      39.67 + 1.994 * Math.sin(a),
+      0.59,
+      0.029,
+    )
+  }
   g.disk(gold, 0, 39.67, 0.51, 2.14, 2.14, 40)
   g.disk(0x181d25, 0, 39.67, 0.53, 2.01, 2.01, 40)
   g.disk(0xb39256, 0, 39.67, 0.55, 1.24, 1.24, 36)
@@ -759,32 +797,35 @@ function sculpture(g, coat) {
   g.cylinder(bronze, 0, 29.35, 0.02, 0.26, 0.14, 0.104, 7)
   if (!coat) g.bar(bronze, 0.58, 26.98, 0.46, 29.14, 0.24, 0.085, 0.083)
 }
-function towerTop(g, w, front, left) {
+function towerTop(g, w, front, left, flank) {
   if (front) {
-    g.box(plaster, 0, 40.37, -0.12, 8.44, 4.59, 0.85)
-    g.box(sand, 0, 42.56, 0, 8.97, 0.21, 0.95)
-    for (let i = -3; i <= 3; i++) {
-      g.box(limestone, i * 1.29, 43.03, 0.09, 0.91, 0.89, 0.78)
-      g.box(sepia, i * 1.29, 43.53, 0.1, 1.04, 0.14, 0.93)
-    }
-    for (let i = -1; i <= 1; i++) windowBay(g.child(0, 0, 0.31), i * 1.04, 41.83, 0.36, 0.58, true, true)
+    g.box(plaster, 0, 40.23, -1.47, 8.44, 4.1, 3.55)
+    g.box(0x8d7b68, 0, 42.36, -1.56, 8.71, 0.17, 3.94)
+    battlements(g)
+    for (let i = -1; i <= 1; i++) windowBay(g.child(0, 0, 0.31), i * 1.29, 41.55, 0.45, 0.55, true, true)
     for (const s of sides) {
-      rosette(g, s * 3.22, 41.69, 0.52, 0.31)
-      g.cylinder(trim, s * 5.03, 38.95, 0, 0.42, 0.56, 0.31)
-      g.cylinder(sand, s * 5.03, 39.34, 0, 0.31, 0.31, 0.12)
-      garland(g, s * 2.09, 35.51, 1.88, 0.16)
+      rosette(g, s * 2.99, 41.52, 0.62, 0.31)
+      windowBay(g, s * 4.36, 36.5, 0.47, 1.09, false, true)
     }
-    if (left) clock(g)
-    else emblem(g)
+    windowBay(g, 0, 36.32, 0.47, 0.79, false, true)
+    festoon(g)
+    const badge = g.child(0, -0.61, 0)
+    casing(badge, left ? 2.46 : 2.12)
+    if (left) clock(badge)
+    else emblem(badge)
   } else {
-    for (let i = -2; i <= 2; i++) {
-      windowBay(g, i * 2.58, 36.74, 0.52, 1.1, true, true)
-      g.box(trim, i * 2.58, 38.82, 0.09, 1.44, 0.81, 0.69)
-      g.box(sepia, i * 2.58, 39.29, 0.1, 1.53, 0.13, 0.76)
+    for (let i = -1; i <= 1; i++) {
+      windowBay(g, i * 4.1, 36.74, 0.52, 1.1, false, true)
+      if (flank) {
+        spire(g, i * 4.06)
+        for (const s of sides)
+          detail(g, 'pendant', sand, i * 4.1 + s * 0.72, 37.35, 0.05, 0.66, 0.88, 0.53)
+      }
     }
   }
   for (const x of [-4.3, 0, 4.3]) {
-    for (const y of [26.37, 29.46, 32.49]) windowBay(g, x, y, 1.77, y < 27 ? 2 : 2.7, y > 32, y < 27)
+    for (const y of [26.37, 29.46, 32.49])
+      windowBay(g, x, y, 1.77, y < 27 ? 2 : y > 32 ? 2.43 : 2.7, y > 32, y < 27)
     g.front(iron, x, 29.94, 0.114, 1.69, 0.089)
     g.front(iron, x, 29.56, 0.109, 1.69, 0.098)
     for (let j = -3; j <= 3; j++) g.front(iron, x + j * 0.22, 29.72, 0.119, 0.056, 0.42)
@@ -804,16 +845,12 @@ function towerTop(g, w, front, left) {
   for (const s of sides) {
     const x = s * (w / 2 - 1.27)
     g.box(limestone, x, 33.73, 0.104, 1.63, 9.26, 0.31)
+    g.box(0xc4ab8b, x, 32.91, 0.284, 1.74, 0.11, 0.38)
+    g.box(trim, x, 32.79, 0.285, 1.71, 0.095, 0.34)
+    g.box(sand, x, 38.27, 0.341, 1.79, 0.125, 0.61)
     g.box(trim, x, 33.71, 0.288, 0.41, 9.15, 0.19)
     g.box(sand, x, 37.87, 0.24, 1.83, 0.19, 0.46)
-    g.box(limestone, x, 39.37, 0.11, 1.46, 2.56, 1.45)
-    g.box(sand, x, 39.97, 0.12, 1.53, 0.1, 1.51)
-    g.box(trim, x, 39.02, 0.116, 0.17, 1.36, 1.51)
-    g.disk(sepia, x, 40.27, 0.861, 0.19)
-    g.box(trim, x, 40.65, 0.13, 1.62, 0.23, 1.61)
-    g.cylinder(plaster, x, 41.53, 0.13, 1.01, 1.59, 0.31, 4)
-    g.cylinder(sand, x, 42.52, 0.13, 0.42, 0.36, 0.32, 6)
-    g.cylinder(sepia, x, 42.98, 0.13, 0.32, 0.58, 0.03, 6)
+    if (!flank) spire(g.child(0, 0, -0.68), x + s * 0.54)
   }
 }
 function tower(g, left) {
@@ -835,8 +872,8 @@ function tower(g, left) {
     const lower = wall.child(0, 0, (i % 2 ? w : d) / 2)
     towerLower(lower, i % 2 ? d : w, front, i === 2)
     const width = i % 2 ? d : w
-    railing(lower.child(0, 0, -0.21), 0, 25.69, width - 2, 0.28)
-    towerTop(wall.child(0, 0, (i % 2 ? u : v) / 2), i % 2 ? v : u, front, left)
+    balustrade(lower.child(0, 0, -0.18), width)
+    towerTop(wall.child(0, 0, (i % 2 ? u : v) / 2), i % 2 ? v : u, front, left, i % 2 === 1)
   }
   g.box(slate, 0, 38.43, 0, u - 0.33, 0.11, v - 0.31)
   g.box(0xb7aa98, 0, 39.06, 1.5, 8.38, 1.14, 9.13)

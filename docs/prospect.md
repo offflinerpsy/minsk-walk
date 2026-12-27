@@ -1,6 +1,6 @@
 # От вокзала до площади Победы
 
-В версии 0.2 семь новых мест идут в начале экскурсии. Ссылки открывают сцену с воздуха. Для просмотра с уровня глаз выберите режим «Пешком». В браузере без WebGL 2 вместо свободного движения доступны те же ракурсы через «С улицы».
+Восемь остановок открывают экскурсию по центру Минска. Ссылки открывают сцену с воздуха. Для просмотра с уровня глаз выберите режим «Пешком». В браузере без WebGL 2 вместо свободного движения доступны те же ракурсы через «С улицы».
 
 | Место | Модель и привязка |
 | --- | --- |
@@ -8,6 +8,7 @@
 | [Ворота Минска](https://offflinerpsy.github.io/minsk-walk/#gates) | [Две башни, часы, герб, два жилых крыла](station.md) |
 | [Площадь Независимости](https://offflinerpsy.github.io/minsk-walk/#independence) | [Дом правительства, памятник, фонтан и купола](avenue.md) |
 | [Красный костёл](https://offflinerpsy.github.io/minsk-walk/#red-church) | [Три башни, витражи и галерея](avenue.md) |
+| [Главпочтамт](https://offflinerpsy.github.io/minsk-walk/#post-office) | [Арка портика, колонны, аттик и ротонда](post-office.md) |
 | [ГУМ](https://offflinerpsy.github.io/minsk-walk/#gum) | [Витрины и оба уличных фасада](avenue.md) |
 | [Октябрьская площадь](https://offflinerpsy.github.io/minsk-walk/#october) | [Дворец Республики](https://www.openstreetmap.org/way/25327560), [фотографии строительства](https://blisch.by/minsk-dvorets) |
 | [Площадь Победы](https://offflinerpsy.github.io/minsk-walk/#victory) | [Обелиск и основание](https://www.openstreetmap.org/way/346312699), [описание монумента](https://monumental.by/ru/point/monument_pobedy/), [вид с проспекта](https://commons.wikimedia.org/wiki/File:Victory-square.jpg) |

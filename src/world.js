@@ -1,5 +1,6 @@
 import * as T from 'three'
 import { surface as ground, city, edge, pass, landing, clamp, houseAt } from './geo.js'
+import { lighting, shadowWidth, qualityWindow } from './lighting.js'
 import { views } from './views.js'
 import { blocks } from './blocks.js'
 import { landscape } from './landscape.js'
@@ -16,6 +17,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   const scene = new T.Scene(),
     camera = new T.PerspectiveCamera(55, 1, 0.18, 1370)
   camera.rotation.order = 'YXZ'
+  const optics = lighting(renderer, camera, offline)
   renderer.shadowMap.enabled = true
   renderer.shadowMap.type = T.PCFShadowMap
   renderer.shadowMap.autoUpdate = false
@@ -32,8 +34,10 @@ export function startWorld(canvas, frame, ready, offline = false) {
     far: 680,
   })
   main.shadow.camera.updateProjectionMatrix()
-  main.shadow.normalBias = 0.14
-  main.shadow.bias = -0.00024
+  optics.resize()
+  main.shadow.normalBias = 0.095
+  main.shadow.bias = -0.000105
+  main.shadow.radius = 1.45
   scene.add(sky, main, main.target)
   const loader = new T.TextureLoader()
   const skies = ['sky.jpg', 'evening.jpg'].map((name) => {
@@ -75,29 +79,36 @@ export function startWorld(canvas, frame, ready, offline = false) {
     const dusk = mode === 1,
       night = mode === 2
     scene.background = skies[+!!mode]
-    scene.backgroundIntensity = night ? 0.12 : mode ? 0.94 : 1.36
+    scene.backgroundIntensity = night ? 0.155 : mode ? 0.94 : 1.36
     scene.backgroundRotation.y = mode ? 2.5 : 1.3
-    scene.fog = new T.FogExp2(night ? 0x26354f : dusk ? 0xe8baa1 : 0xbad2e1, mode ? 0.0021 : 0.00172)
+    scene.fog = new T.FogExp2(night ? 0x1d2e49 : dusk ? 0xe9b39b : 0xbcd4e9, mode ? 0.00189 : 0.00142)
     haze.material.uniforms.tint.value.copy(scene.fog.color)
-    sun.set(-231, night ? 210 : dusk ? 75 : 182, 49)
-    main.color.set(night ? 0x94beff : dusk ? 0xffb66f : 0xffefd7)
-    main.intensity = night ? 0.55 : dusk ? 2.55 : 2.67
-    sky.color.set(night ? 0x849fdf : dusk ? 0xd2dbff : 0xe2f2ff)
-    sky.intensity = night ? 0.62 : dusk ? 1.18 : 1.41
+    sun.set(-207, night ? 213 : dusk ? 72 : 200, dusk ? 45 : 113)
+    main.color.set(night ? 0x94beff : dusk ? 0xffae66 : 0xffebd1)
+    main.intensity = night ? 0.48 : dusk ? 2.25 : 2.63
+    sky.color.set(night ? 0x849fdf : dusk ? 0xc7d5ff : 0xd4e7ff)
+    sky.intensity = night ? 0.62 : dusk ? 1.08 : 1.44
     sky.groundColor.set(night ? 0x947f93 : 0xe3d1bc)
     groundLayer.dusk(mode)
     sunset(mode)
+    move.dusk?.(mode)
+    optics.light(mode)
     shadowPos.x = 1e5
   }
   light(0)
+  const quality = qualityWindow()
+  let tier = 0
   function resize() {
     let w = offline ? 1280 : innerWidth,
       h = offline ? 800 : innerHeight
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5, Math.sqrt(2100000 / (w * h))))
+    renderer.setPixelRatio(
+      Math.min(devicePixelRatio, 1.5, Math.sqrt(2100000 / (w * h))) * [1, 0.83, 0.7][tier],
+    )
     renderer.setSize(w, h, false)
     camera.aspect = w / h
     camera.fov = w < h ? 68 : 55
     camera.updateProjectionMatrix()
+    optics.resize(tier < 2)
   }
   resize()
   addEventListener('resize', resize)
@@ -210,6 +221,13 @@ export function startWorld(canvas, frame, ready, offline = false) {
   }
   const axis = (a, b) => Number(!!keys[a]) - Number(!!keys[b])
   function update(now) {
+    if (!offline) {
+      const next = quality(document.hidden ? 0 : now - last)
+      if (next !== null) {
+        tier = next
+        resize()
+      }
+    }
     let dt = clamp((now - last) * 0.001, 0, 0.085)
     last = now
     let side = axis('KeyD', 'KeyA') + touch.x,
@@ -231,7 +249,11 @@ export function startWorld(canvas, frame, ready, offline = false) {
       if (f === 1) trip = null
     }
     let cp = camera.position
-    if (shadowPos.distanceToSquared(cp) > 42 ** 2) {
+    const reach = shadowWidth(cp.y - ground(cp.x, cp.z), flying)
+    const shadow = main.shadow.camera
+    if (shadowPos.distanceToSquared(cp) > (reach * 0.25) ** 2 || Math.abs(reach - shadow.right) > 12) {
+      Object.assign(shadow, { left: -reach, right: reach, bottom: -reach, top: reach })
+      shadow.updateProjectionMatrix()
       shadowPos.copy(cp)
       shadowPos.y = ground(cp.x, cp.z)
       main.position.copy(shadowPos).add(sun)
@@ -242,7 +264,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     haze.position.copy(cp)
     move(now / 1000, camera)
     groundLayer.tick(now / 1000, cp, !!trip)
-    renderer.render(scene, camera)
+    optics.draw(scene)
     frame(camera, change, !!trip)
     if (ready) {
       ready()
@@ -268,7 +290,14 @@ export function startWorld(canvas, frame, ready, offline = false) {
         for (const p of list) {
           visit(p, true)
           update(4200)
-          console.log('FRAME ' + p.id + ' ' + canvas.toDataURL('image/jpeg', 0.81))
+          console.log(
+            'FRAME ' +
+              p.id +
+              ' ' +
+              (phase === 2
+                ? canvas.toDataURL('image/webp', 0.75)
+                : canvas.toDataURL('image/jpeg', 0.81)),
+          )
         }
       },
     }

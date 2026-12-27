@@ -1,3 +1,5 @@
+import { installAvenueLamps } from './additions/avenue-lamp.js'
+import { streetGlow } from './lighting.js'
 import * as T from 'three'
 import { buildSpan } from './bridge.js'
 import { city, ground, R, rand, samples, islandSpan } from './geo.js'
@@ -6,7 +8,7 @@ import { texture } from './textures.js'
 import { groves } from './trees.js'
 import { river } from './river.js'
 
-function terrain(scene, image, planted) {
+function terrain(scene, image, planted, night) {
   const g = new T.PlaneGeometry(2 * R, 2 * R, samples - 1, samples - 1).rotateX(-Math.PI / 2)
   const pos = g.attributes.position
   for (let i = 0; i < pos.count; i++) pos.setY(i, ground(pos.getX(i), pos.getZ(i)))
@@ -18,13 +20,18 @@ function terrain(scene, image, planted) {
   map.wrapS = map.wrapT = detail.wrapS = detail.wrapT = T.ClampToEdgeWrapping
   map.anisotropy = 1
   const material = new T.MeshLambertMaterial({ map, alphaTest: 0.48 })
+  const lamps = canvas(512),
+    lightMap = texture(lamps)
+  lightMap.wrapS = lightMap.wrapT = T.ClampToEdgeWrapping
   material.onBeforeCompile = (s) => {
+    s.uniforms.lampMap = { value: lightMap }
+    s.uniforms.nightGlow = night
     s.uniforms.focus = { value: anchor }
     s.uniforms.nearby = { value: detail }
     s.fragmentShader =
       `
   uniform vec2 focus;
-  uniform sampler2D nearby;
+  uniform sampler2D nearby,lampMap; uniform float nightGlow;
   float grain(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
   float patches(vec2 p){
    vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
@@ -39,6 +46,10 @@ function terrain(scene, image, planted) {
     float rad=max(abs(uv.x),abs(uv.y));
     vec4 texel=mix(texture2D(nearby,uv+.5),texture2D(map,vMapUv),smoothstep(.375,.50,rad));
     diffuseColor*=texel;
+    if(nightGlow>.0 && rad<.5){
+     float beam=texture2D(lampMap,uv+.5).r*(1.-smoothstep(.409,.5,rad));
+     totalEmissiveRadiance+=texel.rgb*vec3(1.,.60,.25)*beam*nightGlow;
+    }
     vec3 col=texel.rgb;
     float dist=length(vViewPosition);
     float nearFactor=1.-smoothstep(20.,135.,dist);
@@ -69,12 +80,31 @@ function terrain(scene, image, planted) {
       b = Math.round(z / 16) * 16
     anchor.set(a, -b)
     paint(patch, a, b, 128, true, planted)
+    lamps.fillStyle = '#000'
+    lamps.fillRect(0, 0, 512, 512)
+    lamps.globalCompositeOperation = 'lighter'
+    for (const [lx, lz] of city.lamps) {
+      let px = (lx - a) * 2 + 256,
+        py = (lz - b) * 2 + 256
+      if (px < -18 || py < -18 || px > 530 || py > 530) continue
+      const pool = lamps.createRadialGradient(px, py, 0, px, py, 17)
+      pool.addColorStop(0, '#fff')
+      pool.addColorStop(0.37, '#aaa')
+      pool.addColorStop(0.8, '#404040')
+      pool.addColorStop(1, '#000')
+      lamps.fillStyle = pool
+      lamps.fillRect(px - 17, py - 17, 34, 34)
+    }
+    lamps.globalCompositeOperation = 'source-over'
+    lightMap.needsUpdate = true
     detail.needsUpdate = true
   }
 }
 export function landscape(scene) {
+  const night = { value: 0 },
+    globes = []
   let { image, planted } = drawMap(true),
-    patch = terrain(scene, image, planted),
+    patch = terrain(scene, image, planted, night),
     water = river(scene),
     trees = groves(scene, planted)
   const r = rand(475),
@@ -107,10 +137,12 @@ export function landscape(scene) {
     add(x, y + 1.81, z, 0.105, 3.85, 0.105, 0, iron)
     add(x, y + 0.39, z, 0.24, 0.86, 0.24, 0, iron)
     add(x, y + 3.7, z, 0.38, 0.1, 0.38, 0, iron)
+    globes.push(x, y + 4, z)
     light(x, y + 4, z, 0.23, 0.32, 0.23, 0, '#fff4d6')
     add(x, y + 4.3, z, 0.36, 0.1, 0.36, 0, iron)
   }
-  for (let [x, z] of city.lamps) pole(x, z)
+  const avenue = installAvenueLamps(scene, city, ground, globes)
+  for (const p of city.lamps) if (!avenue.skip.has(p)) pole(...p)
   for (let [x, z] of city.benches) {
     const y = ground(x, z),
       a = r() * Math.PI
@@ -119,6 +151,7 @@ export function landscape(scene) {
     for (let j of [-0.67, 0.67])
       add(x + j * Math.cos(a), y + 0.22, z - j * Math.sin(a), 0.1, 0.5, 0.44, a, iron)
   }
+  const glow = streetGlow(scene, globes)
   scene.add(buildSpan())
   for (let [k, width, b, p] of city.roads) {
     if (p === islandSpan[3]) continue
@@ -148,6 +181,9 @@ export function landscape(scene) {
       water.tick(t, pos)
     },
     dusk(phase) {
+      night.value = phase === 2 ? 0.83 : phase === 1 ? 0.39 : 0
+      avenue.dusk(phase)
+      glow(phase)
       lamp.emissiveIntensity = phase ? 2 : 0
       water.light(phase)
     },

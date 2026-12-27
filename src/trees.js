@@ -1,157 +1,129 @@
 import * as T from 'three'
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
 import { rand, ground } from './geo.js'
-import { canvas } from './map.js'
-import { texture, leafTexture } from './textures.js'
+import { forms, specimen } from './treeModels.js'
+import { barkMap, crowns } from './treeTextures.js'
 
-// A single textured cluster. Different planes overlap in depth, not at the trunk.
-function sprays() {
-  const c = canvas(384),
-    r = rand(3207)
-  const clusters = []
-  for (let j = 0; j < 82; j++) {
-    const a = r() * 6.283,
-      d = Math.sqrt(r())
-    clusters.push([188 + Math.sin(a) * d * 132, 197 + Math.cos(a) * d * 127, 19 + r() * 38])
-  }
-  clusters.sort((a, b) => b[1] - a[1])
-  for (const [x, y, size] of clusters) {
-    c.beginPath()
-    c.moveTo(192, 282)
-    c.quadraticCurveTo(x, 260, x, y)
-    c.strokeStyle = '#403c26'
-    c.lineWidth = 1.65
-    c.stroke()
-    const shade = 30 + 18 * (1 - y / 384) + r() * 15
-    for (let i = 0; i < 180; i++) {
-      const a = r() * 6.283,
-        d = Math.sqrt(r()),
-        u = Math.sin(a) * d,
-        v = Math.cos(a) * d
-      c.fillStyle = 'hsl(' + (75 + 23 * r()) + ',39%,' + (shade + 21 * r() - 13 * v - 15) + '%)'
-      c.beginPath()
-      c.ellipse(x + u * size, y + v * size, 2.5 + r() * 5, 1.4 + 2 * r(), a, 0, Math.PI * 2)
-      c.fill()
-    }
-  }
-  const map = texture(c)
-  map.wrapS = map.wrapT = T.ClampToEdgeWrapping
-  map.anisotropy = 1
-  return map
-}
-function specimen(seed, narrow) {
-  const r = rand(seed),
-    wood = [],
-    clusters = [],
-    up = new T.Vector3(0, 1, 0)
-  function branch(a, b, width, tip) {
-    const d = b.clone().sub(a)
-    const g = new T.CylinderGeometry(tip, width, d.length(), 6, 1, true)
-    g.applyQuaternion(new T.Quaternion().setFromUnitVectors(up, d.normalize()))
-    const m = a.clone().lerp(b, 0.5)
-    g.translate(m.x, m.y, m.z)
-    wood.push(g)
-  }
-  const base = new T.Vector3(0, -0.045, 0),
-    fork = new T.Vector3(0.014, 0.31, 0.004)
-  branch(base, fork, 0.027, 0.015)
-  branch(fork, new T.Vector3(-0.023, 0.82, 0.013), 0.016, 0.004)
-  const width = narrow ? 0.56 : 0.93
-  for (let i = 0; i < 19; i++) {
-    const h = 0.37 + (0.53 * i) / 18,
-      a = 2.4 * i + r() * 0.28
-    const d = width * (0.17 + r() * 0.13) * Math.sqrt(1 - ((h - 0.58) / 0.37) ** 2)
-    const end = new T.Vector3(d * Math.sin(a), h, d * Math.cos(a))
-    const start = new T.Vector3(0, h * 0.64, 0)
-    const tmp = start.clone().lerp(end, 0.58)
-    tmp.y -= r() * 0.065
-    branch(start, tmp, 0.008, 0.004)
-    branch(tmp, end, 0.0045, 0.0018)
-    const size = 0.31 + r() * 0.19
-    for (let j = 0; j < 3; j++) {
-      const geo = new T.PlaneGeometry(size * width, size * 0.86)
-      geo.rotateX((r() - 0.5) * 1.4 + (j === 2 ? 1.15 : 0))
-      geo.rotateY(a + j * 1.35)
-      geo.translate(end.x, h, end.z)
-      const { position, normal } = geo.attributes
-      for (let k = 0; k < 4; k++) {
-        const v = new T.Vector3().fromBufferAttribute(position, k)
-        v.y = (v.y - 0.39) * 1.15
-        v.normalize()
-        normal.setXYZ(k, v.x, v.y, v.z)
-      }
-      clusters.push(geo)
-    }
-  }
-  return [mergeGeometries(wood), mergeGeometries(clusters)]
-}
-export function groves(scene, planted) {
-  const r = rand(7403),
-    dummy = new T.Object3D(),
-    tint = new T.Color()
-  const bark = new T.MeshLambertMaterial(),
-    wind = { value: 0 }
-  const leaf = new T.MeshLambertMaterial({
-    map: sprays(),
-    side: T.DoubleSide,
-    shadowSide: T.DoubleSide,
-    alphaTest: 0.39,
-  })
-  leaf.onBeforeCompile = (s) => {
+// Deform the shadow caster and visible tree identically, including the shared branch anchors.
+function breeze(material, wind, foliage) {
+  material.customProgramCacheKey = () => (foliage ? 'tree-leaves' : 'tree-trunk')
+  material.onBeforeCompile = (s) => {
     s.uniforms.breeze = wind
     s.vertexShader =
       'uniform float breeze;\n' +
       s.vertexShader.replace(
         '#include <begin_vertex>',
         `
-    #include <begin_vertex>
-    transformed.x+=.005*position.y*sin(1.5*breeze+instanceMatrix[3].x*.26+position.y*4.7);
-    transformed.z+=.0028*sin(2.3*breeze+instanceMatrix[3].z+position.x*6.1);
-  `,
+      #include <begin_vertex>
+      vec2 root=instanceMatrix[3].xz;
+      float phase=dot(root,vec2(.12,.07));
+      float wave=.009*sin(breeze*1.43-phase)+.0035*sin(breeze*2.11+phase*1.82);
+      float flex=wave*pow(max(0.,position.y),2.);
+      ${
+        foliage
+          ? `
+        float flutter=sin(4.7*breeze+phase+dot(position,vec3(19.,8.,15.)));
+        flex+=.0037*flutter;
+        transformed.y+=.0017*flutter;
+      `
+          : ''
+      }
+      vec2 windDir=vec2(.9,.44);
+      transformed.x+=flex*dot(windDir,normalize(instanceMatrix[0].xz));
+      transformed.z+=flex*dot(windDir,normalize(instanceMatrix[2].xz));
+    `,
       )
-    // Treat both sides as lit by the same outward crown normal.
+    if (!foliage || material.isMeshDepthMaterial) return
+    s.fragmentShader = s.fragmentShader
+      .replace(
+        '#include <alphatest_fragment>',
+        `
+        // Thin out edge-on sprays before their texture stretches into a streak.
+        vec3 plane=cross(dFdx(vViewPosition),dFdy(vViewPosition));
+        float viewAngle=abs(dot(normalize(plane),normalize(vViewPosition)));
+        diffuseColor.a*=smoothstep(.14,.56,viewAngle);
+        #include <alphatest_fragment>
+      `,
+      )
+      .replace(
+        '#include <normal_fragment_begin>',
+        `
+        #include <normal_fragment_begin>
+        normal *= faceDirection;
+      `,
+      )
+      .replace(
+        '#include <lights_fragment_end>',
+        `
+        #include <lights_fragment_end>
+        #if NUM_DIR_LIGHTS > 0
+          // Broad backlit glow through the thin outer leaves.
+          float forwardLight=max(0.,dot(-directionalLights[0].direction,normalize(vViewPosition)));
+          reflectedLight.indirectDiffuse+=diffuseColor.rgb*directionalLights[0].color*
+            vec3(.10,.12,.045)*forwardLight*forwardLight;
+        #endif
+      `,
+      )
+  }
+  return material
+}
+
+export function groves(scene, planted) {
+  const r = rand(7403),
+    dummy = new T.Object3D(),
+    tint = new T.Color()
+  const [detail, silhouette] = crowns()
+  const wind = { value: 0 }
+  const bark = breeze(new T.MeshLambertMaterial({ map: barkMap(), vertexColors: true }), wind, false)
+  const cutout = { map: detail, side: T.DoubleSide, shadowSide: T.DoubleSide, alphaTest: 0.39 }
+  const leaf = breeze(new T.MeshLambertMaterial({ ...cutout, vertexColors: true }), wind, true)
+  const shadows = [{}, cutout].map((options, i) =>
+    breeze(new T.MeshDepthMaterial({ depthPacking: T.RGBADepthPacking, ...options }), wind, !!i),
+  )
+  const distant = new T.MeshLambertMaterial({ map: silhouette, side: T.DoubleSide, alphaTest: 0.32 })
+  distant.onBeforeCompile = (s) => {
     s.fragmentShader = s.fragmentShader.replace(
       '#include <normal_fragment_begin>',
-      `
-    #include <normal_fragment_begin>
-    normal *= faceDirection;
-  `,
+      '#include <normal_fragment_begin>\nnormal*=faceDirection;',
     )
   }
-  const distant = new T.MeshLambertMaterial({ map: leafTexture(), side: T.DoubleSide, alphaTest: 0.38 })
-  const branches = new T.CylinderGeometry(0.013, 0.022, 0.5, 5, 1, true).translate(0, 0.21, 0)
-  const far = new T.PlaneGeometry(0.97, 0.98).translate(0, 0.56, 0)
-  for (let i = 0; i < 4; i++) far.attributes.normal.setXYZ(i, 0, 1, 0)
+  const twig = new T.MeshLambertMaterial()
+  const branches = new T.CylinderGeometry(0.011, 0.02, 0.51, 3, 1, true).translate(0, 0.21, 0)
+  const far = new T.PlaneGeometry(0.92, 0.82)
   const crossed = mergeGeometries([
-    far,
+    far.clone(),
     far.clone().rotateY(Math.PI / 2),
-    far.clone().rotateX(Math.PI * 0.39),
-  ])
-  const variants = [specimen(112, false), specimen(845, true)]
-  const tiles = new Map()
+    far.clone().rotateX(Math.PI * 0.45),
+  ]).translate(0, 0.59, 0)
+  const { normal, position } = crossed.attributes
+  for (let i = 0; i < normal.count; i++) {
+    const p = new T.Vector3().fromBufferAttribute(position, i)
+    p.y = p.y * 0.85 - 0.17
+    normal.setXYZ(i, ...p.normalize())
+  }
+  const variants = forms.map((_, i) => specimen(i))
+  const districts = new Map()
+  const cell = 96
   for (const [x, z, h] of planted) {
-    const i = Math.floor(x / 112),
-      j = Math.floor(z / 112),
+    const i = Math.floor(x / cell),
+      j = Math.floor(z / cell)
+    const group = Math.floor(i / 3) * 1000 + Math.floor(j / 3),
       key = i * 1000 + j
-    if (!tiles.has(key)) tiles.set(key, { x: i * 112 + 56, z: j * 112 + 56, items: [] })
+    if (!districts.has(group)) districts.set(group, { tiles: new Map(), meshes: [] })
+    const tiles = districts.get(group).tiles
+    if (!tiles.has(key))
+      tiles.set(key, { x: (i + 0.5) * cell, z: (j + 0.5) * cell, lod: 0, items: [], meshes: [] })
+    const a = r() * Math.PI * 2,
+      w = 0.85 + 0.23 * r(),
+      q = r()
+    const n = q < 0.24 ? 1 : q < 0.52 ? 2 : 0
     tiles
       .get(key)
-      .items.push({
-        x,
-        z,
-        h,
-        y: ground(x, z),
-        a: r() * Math.PI * 2,
-        w: 0.81 + 0.26 * r(),
-        n: r() < 0.24 ? 1 : 0,
-        color: ['#c9d19b', '#bcca9c', '#93af94', '#a3b696', '#dcd593', '#a9c9aa', '#adc284'][
-          Math.floor(r() * 7)
-        ],
-      })
+      .items.push({ x, z, h, y: ground(x, z), a, w, n, color: forms[n].green[Math.floor(r() * 3)] })
   }
   function plant(items, [trunk, crown], near) {
     const trees = [
-      new T.InstancedMesh(trunk, bark, items.length),
+      new T.InstancedMesh(trunk, near ? bark : twig, items.length),
       new T.InstancedMesh(crown, near ? leaf : distant, items.length),
     ]
     for (let i = 0; i < items.length; i++) {
@@ -159,39 +131,63 @@ export function groves(scene, planted) {
       dummy.position.set(x, y, z)
       dummy.rotation.y = a
       for (let m = 0; m < 2; m++) {
-        const d = h * w * (!near && m && n ? 0.56 : 1)
+        const d = h * w * (!near && m ? (n === 1 ? 0.56 : n === 2 ? 1.06 : 0.9) : 1)
         dummy.scale.set(d, h, d)
         dummy.updateMatrix()
         trees[m].setMatrixAt(i, dummy.matrix)
-        trees[m].setColorAt(i, tint.set(m ? color : n ? '#726047' : '#604d3c'))
+        trees[m].setColorAt(
+          i,
+          tint.set(m ? color : near ? (n === 1 ? '#f5eada' : '#d6cdbd') : '#685747'),
+        )
       }
     }
-    for (const tree of trees) {
+    for (const [id, tree] of trees.entries()) {
+      if (near) tree.customDepthMaterial = shadows[id]
       tree.castShadow = near
       tree.receiveShadow = near
       scene.add(tree)
     }
     return trees
   }
-  // Build detail only on approach. Release instance buffers once a tile is far behind.
+  function release(meshes) {
+    for (const mesh of meshes) {
+      scene.remove(mesh)
+      mesh.dispose()
+    }
+    meshes.length = 0
+  }
+  // Only nearby trees need branches. Group distant trees from nine adjacent
+  // tiles in one pair of draws. Rebuild that pair only when membership changes.
+  let prevX = Infinity,
+    prevZ = Infinity
   return (t, { x, z }) => {
     wind.value = t
-    for (const tile of tiles.values()) {
-      const d = (x - tile.x) ** 2 + (z - tile.z) ** 2
-      const lod = d < (tile.lod === 2 ? 215 : 182) ** 2 ? 2 : d < 950 ** 2 ? 1 : 0
-      if (lod === tile.lod) continue
-      for (const mesh of tile.meshes || []) {
-        scene.remove(mesh)
-        mesh.dispose()
+    if (Math.max(Math.abs(x - prevX), Math.abs(z - prevZ)) < 3) return
+    prevX = x
+    prevZ = z
+    const threshold = innerWidth < 750 ? 121 : 144
+    for (const district of districts.values()) {
+      let dirty = false
+      for (const tile of district.tiles.values()) {
+        const d = (x - tile.x) ** 2 + (z - tile.z) ** 2
+        const radius = threshold + (tile.lod === 2 ? 24 : 0)
+        const lod = d < radius ** 2 ? 2 : d < (tile.lod ? 958 : 934) ** 2 ? 1 : 0
+        if (lod === tile.lod) continue
+        if (lod === 1 || tile.lod === 1) dirty = true
+        release(tile.meshes)
+        tile.lod = lod
+        if (lod === 2)
+          for (let n = 0; n < variants.length; n++) {
+            const items = tile.items.filter((v) => v.n === n)
+            if (items.length) tile.meshes.push(...plant(items, variants[n], true))
+          }
       }
-      tile.lod = lod
-      tile.meshes = []
-      if (lod === 1) tile.meshes = plant(tile.items, [branches, crossed], false)
-      if (lod === 2)
-        for (let n = 0; n < 2; n++) {
-          const items = tile.items.filter((v) => v.n === n)
-          if (items.length) tile.meshes.push(...plant(items, variants[n], true))
-        }
+      if (dirty) {
+        release(district.meshes)
+        const items = []
+        for (const tile of district.tiles.values()) if (tile.lod === 1) items.push(...tile.items)
+        if (items.length) district.meshes = plant(items, [branches, crossed], false)
+      }
     }
   }
 }

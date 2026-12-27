@@ -28,7 +28,8 @@ const ids = JSON.parse(readFileSync('data/places.json')).map((p) => p.id)
 const chosen = process.argv.length > 2 ? process.argv.slice(2) : ids,
   street = !!process.env.STREET,
   phase = Number(process.env.PHASE || 0)
-const out = process.env.FRAMES || 'public/views'
+const out =
+  process.env.FRAMES || 'public/' + (phase === 2 ? 'night/' : '') + (street ? 'street' : 'views')
 mkdirSync(out, { recursive: true })
 let page =
   '<!doctype html><meta charset=utf-8><body><script>onerror=function(e){console.error(e)};onunhandledrejection=function(e){console.error(e.reason)};console.log("loading")</script><script type="module">const chosen=' +
@@ -58,13 +59,13 @@ const timer = setTimeout(() => proc.kill(), 900000)
 const { createInterface } = await import('node:readline')
 let n = 0
 for await (const line of createInterface({ input: proc.stderr })) {
-  let result = line.match(/FRAME ([a-z0-9-]+) data:image\/jpeg;base64,([a-zA-Z0-9+/=]+)/)
+  let result = line.match(/FRAME ([a-z0-9-]+) data:image\/(?:jpeg|webp);base64,([a-zA-Z0-9+/=]+)/)
   if (!result) {
     console.log(line.slice(0, 450))
     continue
   }
   const b = Buffer.from(result[2], 'base64')
-  writeFileSync(join(out, result[1] + '.jpg'), b)
+  writeFileSync(join(out, result[1] + (phase === 2 ? '.webp' : '.jpg')), b)
   console.log(result[1], b.length)
   if (++n === chosen.length) {
     proc.kill()
