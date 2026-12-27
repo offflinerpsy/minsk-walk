@@ -1,3 +1,5 @@
+import { visitPanel } from './visits.js'
+import { readVisit, visitFor, visitPoster } from './visitData.js'
 import { tracks } from './trail.js'
 import { walkPanel } from './walkPanel.js'
 import { hasGuide, showGuide } from './guide.js'
@@ -74,6 +76,7 @@ function address(view, position, dir) {
   try {
     const url = new URL(location.href)
     url.hash = place.id
+    for (const key of ['visit', 'angle', 'tab', 'image']) url.searchParams.delete(key)
     url.searchParams.delete('walk')
     url.searchParams.delete('view')
     url.searchParams.delete('photos')
@@ -90,6 +93,7 @@ function address(view, position, dir) {
 }
 function catalogue(album = reel?.tour ?? tourFor(place)) {
   if (reel) setPlaying(false)
+  const monument = visitFor(place.id)
   showGuide({
     place,
     points,
@@ -98,6 +102,7 @@ function catalogue(album = reel?.tour ?? tourFor(place)) {
     esc,
     night: phase === 2,
     album,
+    visit: monument ? () => portal.open(monument) : null,
     enter: (idx, play) => enterShot(idx, play, album),
     active: reel?.tour === album ? reel.idx : undefined,
   })
@@ -255,7 +260,8 @@ $('trailEntry').onclick = chooseWalk
 function openLink() {
   const tour = tours.find((t) => t.shots.some((s) => s.id === launch.get('view')))
   const idx = tour?.shots.findIndex((s) => s.id === launch.get('view')) ?? -1
-  if (initialTrack)
+  if (initialVisit) portal.open(initialVisit.v, initialVisit)
+  else if (initialTrack)
     trail.start(
       place.id,
       launch.get('back') === '1',
@@ -278,6 +284,8 @@ function openLink() {
 function story() {
   if (reel) setPlaying(false)
   trail.pause()
+  const v = visitFor(place.id)
+  if (v && !trail.active && !reel) return portal.open(v)
   if (reel || hasGuide(place)) return catalogue()
   let p = place
   popup(
@@ -309,11 +317,14 @@ function story() {
           p.lon,
         'На карте OSM',
       ) +
-      '</p><button id="there">' +
+      '</p>' +
+      (v ? '<button id="openVisit">' + icon('museum') + ' Виртуальный визит</button>' : '') +
+      '<button id="there">' +
       icon(trail.active || fly ? 'walk' : 'fly') +
       (trail.active ? 'Вернуться на маршрут' : fly ? 'Посмотреть с улицы' : 'Подняться над городом') +
       '</button></div>',
   )
+  if (v) $('openVisit').onclick = () => portal.open(v)
   $('there').onclick = () => {
     close()
     if (trail.active) return
@@ -326,10 +337,11 @@ function about() {
     '<div class="body"><h2>Гуляем па Мінску</h2><p>От вокзала через Ворота Минска к площади Независимости, дальше по проспекту до площади Победы. Во второй части прогулки вас ждут Верхний город, Троицкое предместье и Большой театр. Выбирайте место на карте или откройте экскурсию по всем ' +
       points.length +
       ' остановкам.</p><p>Пройдите по проспекту, спуститесь в переход или прогуляйтесь вдоль Свислочи. Откройте маршруты под логотипом или клавишей R. Выберите остановку на линии или карте. В 3D нажмите «Идти», скорость меняется от 1× до 8×. Чтобы остановиться и осмотреться, потяните за сцену. Пробел продолжит прогулку. Esc возвращает свободное управление.</p>' +
+      '<p>В «Достопримечательностях» выберите Ратушу, Красный костёл или Большой театр. Стрелки переключают точки осмотра, кнопка «Сравнить с фото» показывает снимок выбранной детали. Из прогулки откройте фотографию остановки и нажмите «Виртуальный визит». Крестик вернёт вас на маршрут.</p>' +
       (world
         ? '<p>Тяните мышью, чтобы осмотреться. Идите или летите клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. Удерживайте Shift для ускорения. Колесо меняет высоту в полёте. На телефоне используйте круг слева и проводите пальцем по экрану.</p><p><kbd>F</kbd> Сменить режим · <kbd>M</kbd> Карта<br><kbd>T</kbd> Время суток · <kbd>I</kbd> О месте<br><kbd>Q</kbd> Ниже · <kbd>E</kbd> Выше</p>'
         : '<p>В этом браузере не удалось запустить WebGL 2. Открыты заранее отрисованные виды из 3D-сцены. Выбирайте места, переключайтесь между землёй и высотой, сравнивайте с фотографиями. Для свободного движения нужен WebGL 2.</p>') +
-      '<p class="note">Версия 0.7 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
+      '<p class="note">Версия 0.8 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
       link(repo, 'GitHub') +
       ' · ' +
       link(repo + '/blob/main/SOURCES.md', 'Данные и лицензии') +
@@ -367,6 +379,55 @@ const trail = walkPanel({
     address()
   },
 })
+let resumeVisit = null
+const portal = visitPanel({
+  getWorld: () => world,
+  getPhase: () => phase,
+  changeTime: () => $('time').click(),
+  popup,
+  esc,
+  prepare(id) {
+    if (!portal.active) {
+      if (trail.active) {
+        const { d, dir } = trail.position(),
+          route = trail.track,
+          origin = place.id
+        resumeVisit = () => trail.start(origin, dir === -1, d, route)
+      } else if (reel) {
+        const { idx, tour, ms } = reel
+        resumeVisit = () => {
+          enterShot(idx, false, tour)
+          reel.ms = ms
+          $('shotProgress').style.transform = 'scaleX(' + ms / 10000 + ')'
+          presentShot()
+        }
+      }
+    }
+    close()
+    endSearch()
+    map.hide()
+    trail.leave()
+    exitShot()
+    stopTour()
+    world?.reset()
+    place = points.find((p) => p.id === id)
+    fly = true
+    modeMoved = false
+    card()
+    return !!resumeVisit
+  },
+  leave(street) {
+    const resume = resumeVisit
+    resumeVisit = null
+    if (!street && resume) {
+      resume()
+      return
+    }
+    fly = !street
+    world?.mode(fly, place)
+    select(place, true)
+  },
+})
 function jump(x, z) {
   trail.leave()
   exitShot()
@@ -390,10 +451,12 @@ function card() {
     $('playSquare').setAttribute('aria-label', 'Смотреть ракурсы · ' + tour.title)
     $('playSquare').title = tour.title + ' · ' + tour.duration
   }
-  $('more').innerHTML = hasGuide(p)
-    ? icon('photo') + 'Фото и ' + tour.shots.length + ' ракурсов'
-    : 'О месте ' + icon('book')
-  $('more').classList.toggle('special', hasGuide(p))
+  $('more').innerHTML = visitFor(p.id)
+    ? icon('museum') + 'Посетить · 3D и фото'
+    : hasGuide(p)
+      ? icon('photo') + 'Фото и ' + tour.shots.length + ' ракурсов'
+      : 'О месте ' + icon('book')
+  $('more').classList.toggle('special', hasGuide(p) || !!visitFor(p.id))
   $('name').textContent = p.title
   $('district').textContent = district(p)
   $('thumb').src = ASSETS[p.photo]
@@ -642,6 +705,7 @@ stick.onlostpointercapture = () => {
 }
 addEventListener('keydown', (e) => {
   if (dialog.open || e.metaKey || e.ctrlKey || e.altKey) return
+  if (portal.active) return portal.key(e)
   if (e.code === 'Escape') {
     if ($('atlas').hidden && $('results').hidden) {
       trail.leave()
@@ -718,6 +782,7 @@ addEventListener('blur', () => {
 })
 addEventListener('hashchange', () => {
   const p = points.find((p) => p.id === location.hash.substring(1))
+  if (p && portal.active) portal.exit()
   if (p) select(p)
 })
 const pins = points.map((p) => {
@@ -731,7 +796,7 @@ const pins = points.map((p) => {
 })
 let lastPin = 0
 function frame(cam, seq, travel) {
-  if (!world) return
+  if (!world || portal.active) return
   const { x, z } = cam.position
   if (reel || trail.active) serial = seq
   if (seq !== serial) {
@@ -795,6 +860,7 @@ function stillMode() {
   $('pins').hidden = true
   $('loading').hidden = true
   card()
+  if (portal.active) portal.refresh()
   if (trail.active) trail.still()
   if (reel) {
     presentShot()
@@ -834,6 +900,7 @@ $('still').onpointerup = (e) => {
 }
 card()
 // Show the actual point of arrival during the initial geometry build.
+const initialVisit = readVisit(launch)
 const initialTrack = tracks.find((t) => t.key === launch.get('walk'))
 const streetTour = tours.find((t) => t.key === 'street')
 const firstShot =
@@ -841,6 +908,7 @@ const firstShot =
   (launch.get('walk') === 'street' ? streetTour.shots[0] : null) ??
   (launch.get('walk') === 'architecture' ? tours.find((t) => t.key === 'avenue').shots[0] : null)
 const poster =
+  (initialVisit && ASSETS[visitPoster(initialVisit.v.id, initialVisit.angle, phase === 2)]) ||
   (firstShot && ASSETS[shotImage(firstShot, phase === 2)]) ||
   (initialTrack &&
     ASSETS[

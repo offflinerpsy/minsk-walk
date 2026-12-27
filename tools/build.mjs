@@ -1,3 +1,4 @@
+import { visits, visitPoster } from '../src/visitData.js'
 import { build, transform } from 'esbuild'
 import { cpSync, existsSync, readFileSync as read, writeFileSync as write, mkdirSync } from 'node:fs'
 import { shotImage } from '../src/square.js'
@@ -8,7 +9,15 @@ const gallery = tours.flatMap((t) => t.photos),
 const points = JSON.parse(read('data/places.json', 'utf8'))
 const inline = (p, type) => 'data:' + type + ';base64,' + read(p).toString('base64')
 const ASSETS = {}
+const visitAssets = visits.flatMap((v) => [
+  ...v.photos.map((p) => p.photo),
+  ...v.views.flatMap((s, i) => [visitPoster(v.id, i), visitPoster(v.id, i, true)]),
+])
+for (const asset of visitAssets)
+  if (!existsSync('public/' + asset)) throw Error('Missing visit asset ' + asset)
+
 for (let f of [
+  ...visitAssets,
   ...tracks.flatMap((t) => t.stops.flatMap((s) => [t.frame(s) + '.webp', t.frame(s) + '-night.webp'])),
   ...gallery.map((p) => p.photo),
   ...shots.flatMap((s) => [shotImage(s, false), shotImage(s, true)]),
@@ -49,7 +58,9 @@ const css = await transform(
     '\n' +
     read('src/guide.css', 'utf8') +
     '\n' +
-    read('src/trail.css', 'utf8'),
+    read('src/trail.css', 'utf8') +
+    '\n' +
+    read('src/visits.css', 'utf8'),
   {
     loader: 'css',
     minify: true,

@@ -8,6 +8,7 @@ import { join } from 'node:path'
 import { shots as stationShots, poseAt } from '../src/square.js'
 import { prospectShots } from '../src/prospectShots.js'
 import { streetShots } from '../src/streetShots.js'
+import { visits } from '../src/visitData.js'
 const shots =
   {
     street: streetShots,
@@ -18,11 +19,22 @@ import { tracks, oldTown } from '../src/trail.js'
 const track = tracks.find((t) => t.key === process.env.TRAIL) ?? oldTown
 const trail = !!process.env.TRAIL
 const square = !!process.env.SQUARE
-const views = trail
-  ? track.stops.map((s) => ({ id: track.frame(s).slice(6), pose: track.focus(s) }))
-  : square
-    ? shots.map((s) => ({ id: s.id, air: s.air, pose: poseAt(s, Number(process.env.AT ?? 0.5)) }))
-    : null
+const visit = process.env.VISIT
+const monuments = visits.filter((v) => visit === 'all' || v.id === visit)
+if (visit && !monuments.length) throw Error('Unknown visit')
+const views = visit
+  ? monuments.flatMap(({ id, views }) =>
+      views.map((s, i) => ({
+        id: id + '-' + (i + 1),
+        pose: s.pose,
+        air: s.pose[2] > 5 && !s.interior,
+      })),
+    )
+  : trail
+    ? track.stops.map((s) => ({ id: track.frame(s).slice(6), pose: track.focus(s) }))
+    : square
+      ? shots.map((s) => ({ id: s.id, air: s.air, pose: poseAt(s, Number(process.env.AT ?? 0.5)) }))
+      : null
 const work = mkdtempSync(join(tmpdir(), 'minsk-frames-'))
 const source = await build({
   stdin: {
@@ -48,11 +60,13 @@ const chosen = process.argv.length > 2 ? process.argv.slice(2) : ids,
   phase = Number(process.env.PHASE || 0)
 const out =
   process.env.FRAMES ||
-  (trail
-    ? 'public/trail'
-    : square
-      ? 'public/square'
-      : 'public/' + (phase === 2 ? 'night/' : '') + (street ? 'street' : 'views'))
+  (visit
+    ? 'public/visits'
+    : trail
+      ? 'public/trail'
+      : square
+        ? 'public/square'
+        : 'public/' + (phase === 2 ? 'night/' : '') + (street ? 'street' : 'views'))
 mkdirSync(out, { recursive: true })
 let page =
   '<!doctype html><meta charset=utf-8><body><script>onerror=function(e){console.error(e)};onunhandledrejection=function(e){console.error(e.reason)};console.log("loading")</script><script type="module">const chosen=' +
@@ -97,7 +111,13 @@ for await (const line of createInterface({ input: proc.stderr })) {
     join(
       out,
       result[1] +
-        (square || trail ? (phase === 2 ? '-night.webp' : '.webp') : phase === 2 ? '.webp' : '.jpg'),
+        (square || trail || visit
+          ? phase === 2
+            ? '-night.webp'
+            : '.webp'
+          : phase === 2
+            ? '.webp'
+            : '.jpg'),
     ),
     b,
   )

@@ -1,3 +1,4 @@
+import { naveInterior, portalDetails } from './redDetails.js'
 import { lettering, surface } from './avenueDetail.js'
 import * as T from 'three'
 import { ground } from './geo.js'
@@ -154,17 +155,23 @@ function stained(g, x, y, z, w, h) {
   box(g, frame, x, y + h * 0.43, z + 0.178, 0.05, h * 0.86, 0.05)
   for (const f of [0.29, 0.63]) box(g, frame, x, y + h * f, z + 0.182, w, 0.055, 0.049)
 }
+function roseInset(g, c, x, y, z, r, n, d = 0.1) {
+  // Small insets lie flush on their mounting. Keep the front face only.
+  return r < 0.44
+    ? mesh(g, c, new T.CircleGeometry(r, n), x, y, z + d / 2)
+    : roundel(g, c, x, y, z, r, n, d)
+}
 function rose(g, x, y, z, r) {
-  roundel(g, clay, x, y, z + 0.05, r * 1.17, 40, 0.18)
-  roundel(g, trim, x, y, z + 0.166, r * 1.082, 40)
-  roundel(g, shadow, x, y, z + 0.23, r, 36)
+  roseInset(g, clay, x, y, z + 0.05, r * 1.17, 40, 0.18)
+  roseInset(g, trim, x, y, z + 0.166, r * 1.082, 40)
+  roseInset(g, shadow, x, y, z + 0.23, r, 36)
   for (let i = 0; i < 9; i++) {
     const a = (i * pi) / 4,
       xx = x + (i === 8 ? 0 : Math.sin(a) * 0.676 * r),
       yy = y + (i === 8 ? 0 : Math.cos(a) * 0.676 * r)
     const radius = r * (i === 8 ? 0.391 : 0.252)
-    roundel(g, ivory, xx, yy, z + 0.282, radius, 14)
-    roundel(g, i % 2 ? inlay.rose : inlay.pearl, xx, yy, z + 0.341, radius * 0.82, 14, 0.057)
+    roseInset(g, ivory, xx, yy, z + 0.282, radius, 14)
+    roseInset(g, i % 2 ? inlay.rose : inlay.pearl, xx, yy, z + 0.341, radius * 0.82, 14, 0.057)
     for (const s of sides)
       beam(
         g,
@@ -177,10 +184,10 @@ function rose(g, x, y, z, r) {
         0.046,
         0.047,
       )
-    roundel(g, brass, xx, yy, z + 0.424, radius * 0.13, 8, 0.05)
+    roseInset(g, brass, xx, yy, z + 0.424, radius * 0.13, 8, 0.05)
     for (const s of sides) {
-      roundel(g, 0x82554c, xx + s * radius * 0.51, yy, z + 0.399, radius * 0.18, 8, 0.03)
-      roundel(g, 0x507286, xx, yy + s * radius * 0.51, z + 0.399, radius * 0.18, 8, 0.03)
+      roseInset(g, 0x82554c, xx + s * radius * 0.51, yy, z + 0.399, radius * 0.18, 8, 0.03)
+      roseInset(g, 0x507286, xx, yy + s * radius * 0.51, z + 0.399, radius * 0.18, 8, 0.03)
     }
   }
 }
@@ -218,8 +225,9 @@ function gable(g, w, y, rise, z, ornaments = true) {
 }
 // Entry seen in the Commons "Main entrance" study. A single dark bronze
 // arch is flanked by two stepped triplets of stained glass.
-function portal(g, x, z) {
+function portal(g, x, z, main = false) {
   const v = at(g, x, z)
+  if (main) portalDetails(v)
   box(v, brick, 0, 2.82, 0, 11.85, 6.24, 3.91)
   box(v, trim, 0, 5.7, 0, 12.04, 0.24, 4.02)
   box(v, tile, 0, 6.63, 0, 12.27, 0.25, 4.52).rotation.x = 0.37
@@ -326,10 +334,12 @@ function redChurch() {
   // Basilica, projecting transepts and semicircular rear apse.
   box(g, brick, 0.56, 9.06, 0.72, 12.26, 21.74, 35.49)
   roof(g, tile, 0.56, 19.83, 0.72, 12.71, 35.98, 5.06)
-  box(g, brick, 0.44, 9.01, -3.97, 21.1, 21.74, 11.77)
+  // Keep the exterior transept dimensions, leave the centre nave open.
+  for (const sign of sides) box(g, brick, 0.44 + sign * 8.23, 9.01, -3.97, 4.64, 21.74, 11.77)
+  naveInterior(at(g, 0.56, 0))
   roof(at(g, 0.44, -3.97, pi / 2), tile, 0, 19.82, 0, 12.16, 21.47, 5.04)
-  box(g, brick, 0.45, 4.75, -0.26, 18.82, 12.95, 37.49)
-  box(g, clay, 0.45, 0.11, -0.26, 19.14, 1.55, 37.83)
+  for (const sign of sides) box(g, brick, 0.45 + sign * 7.635, 4.75, -0.26, 3.55, 12.95, 37.49)
+  for (const sign of sides) box(g, clay, 0.45 + sign * 7.69, 0.11, -0.26, 3.76, 1.55, 37.83)
   for (const s of sides) {
     box(g, tile, 0.45 + s * 7.91, 12.06, -0.26, 4.26, 0.22, 37.73).rotation.z = -s * 0.49
     const side = at(g, 0.45 + s * 9.41, -0.27, (s * pi) / 2)
@@ -365,7 +375,7 @@ function redChurch() {
   const front = at(g, 0.56, 18.46)
   gable(front, 12.3, 19.83, 5.08, 0.05)
   rose(front, 0, 13.43, 0.05, 3.03)
-  portal(front, 0, 2.25)
+  portal(front, 0, 2.25, true)
   for (const s of sides) box(front, trim, s * 5.88, 9.81, 0.14, 0.53, 19.6, 0.49)
   belfry(at(g, 10.18, 10.48), false)
   // The narthex turns around the tower. Its curved chapels, copper flashings

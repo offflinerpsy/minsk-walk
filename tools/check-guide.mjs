@@ -8,6 +8,7 @@ import { pathToFileURL } from 'node:url'
 import { createInterface } from 'node:readline'
 const gl = process.argv.includes('--webgl')
 const mobile = process.argv.includes('--mobile')
+const direct = process.argv.includes('--visit')
 async function smoke(expectLive, tour) {
   const $ = (id) => document.getElementById(id)
   const check = (v, msg) => {
@@ -20,6 +21,27 @@ async function smoke(expectLive, tour) {
   while (!$('loading').hidden) await frame()
   await document.fonts.ready
   check(document.body.classList.contains('live') === expectLive, 'render mode')
+  if (new URLSearchParams(location.search).has('visit')) {
+    check(
+      location.hash === '#red-church' &&
+        $('vTitle').textContent.includes('Внутри') &&
+        $('vCounter').textContent.includes('Реконструкция'),
+      'direct nave URL',
+    )
+    check($('vImage').hidden === expectLive, 'live camera or static plate')
+    if (!expectLive) await $('vImage').decode()
+    click('vPair')
+    await $('vImage').decode()
+    check($('vCredit').textContent.includes('Роза изнутри'), 'interior photograph')
+    click('vReturn')
+    click('vNext')
+    await frame()
+    check($('vTitle').textContent.includes('алтарю'), 'turn from window to altar')
+    click('vClose')
+    check(!location.search.includes('visit=') && location.hash === '#red-church', 'leave direct visit')
+    console.log('CHECK complete')
+    return
+  }
   check($('dialog').open && document.querySelectorAll('.reel img').length === 9, 'deep link and gallery')
   await Promise.all([...$('article').querySelectorAll('img')].map((im) => im.decode()))
   check(fits('article') && fits('dialog'), 'gallery width')
@@ -164,6 +186,19 @@ async function smoke(expectLive, tour) {
   check(!label.hidden && !$('atlas').hidden, 'map shows route')
   label.click()
   check($('atlas').hidden && location.hash === '#town-hall', 'map returns to town hall')
+  click('trailPhoto')
+  click('openVisit')
+  check(location.search.includes('visit=town-hall'), 'visit from walking route')
+  document.querySelector('[data-illustration]').click()
+  await $('vImage').decode()
+  check(location.search.includes('image=2'), 'Kramer drawing from history')
+  click('vClose')
+  check(
+    !$('trailPanel').hidden &&
+      location.hash === '#town-hall' &&
+      location.search.includes('walk=old-town'),
+    'return to original walk',
+  )
   click('trailExit')
   check(
     $('trailPanel').hidden && !location.search.includes('walk=') && !$('place').hidden,
@@ -241,9 +276,112 @@ async function smoke(expectLive, tour) {
   for (const name of ['book-shop', 'kerb', 'boulevard', 'central-market', 'linden', 'riverside']) {
     click('afterShot')
     check(location.search.includes('view=' + name) && fits('sequence'), 'street ' + name)
+    if (name === 'linden') {
+      click('shotPhotos')
+      click('openVisit')
+      click('vClose')
+      check(location.search.includes('view=linden') && !$('sequence').hidden, 'tour resumes at linden')
+    }
     if (!expectLive) await $('still').decode()
   }
   click('leaveShot')
+  target('#visitEntry')
+  click('visitEntry')
+  const chooseVisit = (id) => document.querySelector('[data-open="' + id + '"]').click()
+  check(
+    $('dialog').open && fits('article') && document.querySelectorAll('[data-open]').length >= 3,
+    'landmark shelf',
+  )
+  target('[data-open="red-church"]')
+  chooseVisit('red-church')
+  const tab = (key) => document.querySelector('[data-page="' + key + '"]').click()
+  check(fits('vPanel') && fits('vBody') && fits('vStage') && $('vPanel').clientWidth > 0, 'visit layout')
+  target('#vNext')
+  target('#vClose')
+  target('#vInside')
+  click('vInside')
+  check(
+    location.search.includes('angle=5') && $('vCounter').textContent.includes('Реконструкция'),
+    'inside the nave',
+  )
+  click('vPlus')
+  check(!$('vMinus').disabled, 'zoom control')
+  click('vCenter')
+  check($('vMinus').disabled, 'recenter')
+  click('vTime')
+  if (!expectLive) await $('vImage').decode()
+  else
+    check(
+      $('world').clientWidth === $('vStage').clientWidth &&
+        $('world').clientHeight === $('vStage').clientHeight,
+      'camera aspect',
+    )
+  click('vNext')
+  check(location.search.includes('angle=6'), 'sanctuary')
+  click('vWide')
+  check(
+    $('vStage').clientWidth === innerWidth && $('vStage').clientHeight === innerHeight,
+    'expanded view',
+  )
+  click('vWide')
+  target('#vPair')
+  click('vPair')
+  await $('vImage').decode()
+  check(
+    $('vCredit').textContent.includes('Adam Jones') &&
+      location.search.includes('image=3') &&
+      fits('vBody'),
+    'paired photo',
+  )
+  click('vReturn')
+  check(
+    location.search.includes('angle=6') && !location.search.includes('image='),
+    'same camera on return',
+  )
+  tab('video')
+  check(
+    document.querySelector('.vVideos a').target === '_blank' && fits('vBody'),
+    'video opens separately',
+  )
+  tab('sources')
+  check(
+    document.querySelectorAll('.vLinks li').length >= 10 && fits('vBody'),
+    'photo and chapter sources',
+  )
+  click('vOther')
+  check(location.search.includes('visit=town-hall') && fits('vBody'), 'next landmark')
+  click('vNext')
+  click('vNext')
+  click('vPair')
+  await $('vImage').decode()
+  check(location.search.includes('image=4'), 'clock details')
+  click('vAll')
+  chooseVisit('opera')
+  check(location.search.includes('visit=opera') && fits('vPanel'), 'theatre arrival')
+  for (const p of ['photos', 'sources', 'video', 'story']) {
+    tab(p)
+    check(fits('vBody') && fits('vPanel'), 'theatre ' + p)
+    if (p === 'photos') {
+      const photos = document.querySelectorAll('[data-photo]')
+      for (const b of photos) {
+        b.click()
+        await $('vImage').decode()
+      }
+      check($('vCredit').textContent.includes('люстр'), 'chandelier')
+    }
+  }
+  target('#vGo')
+  click('vGo')
+  check(
+    $('visitShell').hidden &&
+      $('walk').classList.contains('on') &&
+      location.hash === '#opera' &&
+      !location.search.includes('visit='),
+    'return to street',
+  )
+  click('read')
+  click('vClose')
+  check($('visitShell').hidden && $('fly').classList.contains('on'), 'leave to aerial view')
   if (expectLive) check(!$('world').getContext('webgl2').isContextLost(), 'context intact')
   console.log('CHECK complete')
 }
@@ -270,7 +408,7 @@ const proc = spawn(process.env.CHROME || 'chromium', [
   '--enable-logging=stderr',
   '--window-size=' + (mobile ? '390,844' : '1350,875'),
   ...(gl ? ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] : ['--disable-webgl']),
-  pathToFileURL(file).href + '?photos=square#gates',
+  pathToFileURL(file).href + (direct ? '?visit=red-church&angle=5' : '?photos=square#gates'),
 ])
 const timeout = setTimeout(() => proc.kill(), gl ? 420000 : 180000)
 let ok = false

@@ -113,9 +113,12 @@ export function startWorld(canvas, frame, ready, offline = false) {
     // Preserve both towers when the phone is held vertically.
     const wide = shotId === 'arrival' || shotId === 'skyline' || shotId === 'return'
     const normal = camera.aspect < 1 ? 68 : 55
-    const fov = wide
-      ? Math.min(102, Math.max(normal, (2 * Math.atan(0.605 / camera.aspect) * 180) / Math.PI))
-      : normal
+    const fov =
+      shotId === 'visit'
+        ? Math.min(97, Math.max(55, (2 * Math.atan(0.735 / camera.aspect) * 180) / Math.PI))
+        : wide
+          ? Math.min(102, Math.max(normal, (2 * Math.atan(0.605 / camera.aspect) * 180) / Math.PI))
+          : normal
     if (camera.fov !== fov) {
       camera.fov = fov
       camera.updateProjectionMatrix()
@@ -126,8 +129,9 @@ export function startWorld(canvas, frame, ready, offline = false) {
     fitLens()
   }
   function resize() {
-    let w = offline ? 1280 : innerWidth,
-      h = offline ? 800 : innerHeight
+    const exhibit = !offline && document.body.classList.contains('visiting')
+    let w = offline ? 1280 : exhibit ? Math.max(1, canvas.clientWidth) : innerWidth,
+      h = offline ? 800 : exhibit ? Math.max(1, canvas.clientHeight) : innerHeight
     renderer.setPixelRatio(
       Math.min(devicePixelRatio, 1.5, Math.sqrt(2100000 / (w * h))) * [1, 0.83, 0.7][tier],
     )
@@ -274,7 +278,11 @@ export function startWorld(canvas, frame, ready, offline = false) {
   const modal = document.getElementById('dialog')
   function update(now) {
     if (!offline) {
-      const hold = modal?.open && !trip && !ready && skies.every((t) => t.image)
+      const hold =
+        (modal?.open || document.body.classList.contains('photoVisit')) &&
+        !trip &&
+        !ready &&
+        skies.every((t) => t.image)
       if (hold && covered) {
         last = now
         return
@@ -382,6 +390,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   canvas.addEventListener('webglcontextlost', () => renderer.setAnimationLoop(null))
   return {
     visit,
+    resize,
     present,
     walkAt,
     finishShot,

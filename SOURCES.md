@@ -22,3 +22,31 @@
 ## Улица и фотографии в версии 0.7
 
 Источники сгруппированы по задаче. [Книжный и универсам](docs/shops.md) сверены по уличным снимкам и трём точкам входов. [Тротуары](docs/curbs.md) опираются на фотографии проспекта и места остановок. [Перекрёсток](docs/people07.md) использует четыре узла светофоров из выгрузки OpenStreetMap. Длительность сигналов и траектории условны. Фотографии с указанием лицензий перечислены в [PHOTO-CREDITS.md](PHOTO-CREDITS.md). Остальные изображения из внешних источников использовались для визуальной сверки. [Контрольные кадры](docs/street.md) отрисованы в Three.js.
+
+## Виртуальные визиты 0.8
+
+Авторские тексты трёх карточек распространяются под [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Фотографии и архивный чертёж](PHOTO-CREDITS.md#виртуальные-визиты-08) сохраняют условия оригиналов. Кадры в `public/visits` отрисованы в Three.js по моделям проекта на карте © [участники OpenStreetMap](https://www.openstreetmap.org/copyright). Видео открываются на каналах издателей в YouTube. В репозитории хранятся только ссылки на них.
+
+### Красный костёл
+
+[Карточка](data/visit-red-church.json) · [Модель и её ограничения](docs/red08.md)
+
+[Владимир Денисов, история костёла, 1996, с. 6](<https://knihi-online.com/kasciel-sv-symona-i-sv-alieny.html>) · [Снимок освящения в Tygodnik Wileński, 1911, № 2](<https://commons.wikimedia.org/wiki/File:Kosciol_Sw_Szymona_i_Sw_Heleny_Minsk_1910_1.jpg>) · [Monumental.by о витражах Гавриила Ващенко](<https://monumental.by/ru/point/kostyel-svyatykh-simona-i-eleny/>) · [Роза со стороны нефа, Wowan1978, 2022](<https://commons.wikimedia.org/wiki/File:Interior_of_the_Church_of_Saints_Simon_and_Helena_in_Minsk_with_a_rose_window_and_stained_glass.jpg>).
+
+[msj. by · история костёла в рассказе ксендза Юрия Санько, 25 мин 51 с](<https://www.youtube.com/watch?v=O6TkBZrCvZ8>).
+
+### Минская ратуша
+
+[Карточка](data/visit-town-hall.json) · [Модель и её ограничения](docs/hall08.md)
+
+[Музей истории города Минска, фотографии залов и экспонатов](<https://minskmuseum.by/minskaya-gorodskaya-ratusha#exposition>) · [Тэадор Крамэр, чертёж 1800 года, РГВИА](<https://commons.wikimedia.org/wiki/File:Mienskaja_ratu%C5%A1a._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D1%82%D1%83%D1%88%D0%B0_%28T._Kramer,_1800%29_%284%29.jpg>) · [Музейный снимок ключа от города](<https://minskmuseum.by/images/ratusha_pic/picture-2.jpg>) · [Caparol о фасадах и восстановлении ратуши](<https://www.caparol.by/obekty/istoricheskie-i-religiozno-kultovye-sooruzhenija/minskaja-gorodskaja-ratusha-g-minsk-2010-g-i-2017-g>).
+
+[Беларусь 1 · «Маршрут построен», глава о ратуше с 06:11](<https://www.youtube.com/watch?v=G1a2Ztpiub0&t=371s>).
+
+### Большой театр Беларуси
+
+[Карточка](data/visit-opera.json) · [Модель и её ограничения](docs/opera08.md)
+
+[Сообщение Большого театра об открытии здания](<https://t.me/bolshoibelarus/29136>) · [Анатолий Шабалин, «Улучшить и сохранить…»](<https://ais.by/story/2322>) · [Историческая справка Ассоциации музыкальных театров](<https://amuzteatr.ru/gosudarstvennyj-teatr-opery-i-baleta-respubliki-belarus/>).
+
+[Киностудия «Беларусьфильм» · «Большой театр. Республика Беларусь», 5 мин](<https://www.youtube.com/watch?v=ilWF9ja3xwI>) · [Vladimir Vladimir · экскурсия по театру и в закулисье, 6 мин 53 с](<https://www.youtube.com/watch?v=YIj3twOfkz4>).

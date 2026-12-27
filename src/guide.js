@@ -51,6 +51,7 @@ export function showGuide({
   esc,
   night,
   enter,
+  visit,
   active,
   album = tourFor(place),
 }) {
@@ -135,6 +136,7 @@ export function showGuide({
     <h2>${esc(street ? shots[lead].title : place.title)}</h2>
     <div class="address">${esc(address)} · ${link(mapUrl, 'Карта')}</div>
     <p>${esc(street ? shots[lead].detail : place.text)}</p>
+    ${visit ? '<button id="openVisit">' + icon('museum') + ' Виртуальный визит</button>' : ''}
     ${sources ? '<div class="refs">' + info + '</div>' : ''}
     <button id="begin">${icon('play')} Смотреть все ракурсы <span>${duration}</span></button>
     <div class="choose">Выбрать ракурс</div>
@@ -147,6 +149,7 @@ export function showGuide({
     prev = dialog.querySelector('.photoPrev'),
     next = dialog.querySelector('.photoNext')
   const thumbs = [...dialog.querySelectorAll('.reel button')]
+  if (visit) $('openVisit').onclick = visit
   let pos = list.findIndex((f) => f.id === initial[shots[lead].id])
   function show(i) {
     pos = (i + list.length) % list.length

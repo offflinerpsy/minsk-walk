@@ -1,4 +1,11 @@
 const icons = {
+  museum: 'M2 8l10-5 10 5H2ZM4 18h16M2 21h20M5 11v4m5-4v4m4-4v4m5-4v4',
+  external: 'M10 5H4v15h15v-6M14 4h6v6M20 4 9 15',
+  grid: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+  collapse: 'M3 9h6V3M21 15h-6v6M3 15h6v6M21 9h-6V3',
+  camera: 'M21 19H3V7h4l2-3h6l2 3h4zM16 13a4 4 0 1 1-8 0 4 4 0 0 1 8 0',
+  video: 'M3 6h12v12H3zM15 10l6-3v10l-6-3z',
+  share: 'M9 15l6-6M8 10l-3 3a4 4 0 0 0 6 6l3-3m-4-8 3-3a4 4 0 0 1 6 6l-3 3',
   reverse: 'M4 8h16l-4-4M20 16H4l4 4',
   play: 'M7 4v16l13-8z',
   pause: 'M8 4v16M16 4v16',

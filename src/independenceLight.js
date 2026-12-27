@@ -26,7 +26,26 @@ export const independenceLight = `
   bool chapelSite = dot(churchOffset,churchOffset)<1156.;
   bool houseSite = abs(court.x)<101. && court.y<103. && court.y> -69.;
   float night = min(1.,phase)*(.55+.45*step(1.5,phase));
-  if(chapelSite && surfaceType>1.5 && surfaceType<2.5){
+  if(chapelSite && liteSeed>240.5 && liteSeed<244.5){
+    // Light from the rose and paired windows, fixed to the church, not to the viewer.
+    vec2 q=mat2(.87758,.47943,-.47943,.87758)*churchOffset-vec2(.56,0.);
+    float y=metre.y-churchBase;
+    float lamps=pow(.5+.5*cos((q.y+11.53)*.9619),3.);
+    float upper=smoothstep(.6,9.,y);
+    float glow=.36+.22*upper+.12*lamps+.21*smoothstep(12.,18.,q.y);
+    if(liteSeed>241.5 && liteSeed<242.5)glow=1.47-.65*night;
+    if(liteSeed>242.5 && liteSeed<243.5){
+      float a=atan(q.x,y-11.8);
+      float rib=abs(sin(23.*a+.6*sin(q.y*4.9)));
+      diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.73,.51,.22),.55*(1.-smoothstep(.045,.15,rib)));
+    }
+    if(liteSeed>243.5 && y<.8){
+      vec2 tile=abs(fract(q*1.78)-.5);
+      diffuseColor.rgb*=mix(.74,1.,1.-smoothstep(.48,.50,max(tile.x,tile.y)));
+      glow+=.32*exp(-1.45*abs(q.x))*(.56+.44*lamps);
+    }
+    totalEmissiveRadiance=diffuseColor.rgb*glow*mix(vec3(1.,.97,.91),vec3(.96,.72,.52),night);
+  }else if(chapelSite && surfaceType>1.5 && surfaceType<2.5){
     // Bond in metres. Fade individual joints before they shrink below a pixel.
     vec2 uv = vec2(p.x,metre.y-churchBase);
     vec2 cells = uv/vec2(.269,.084);

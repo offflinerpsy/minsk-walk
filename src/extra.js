@@ -11,7 +11,7 @@ const zinc = 0x545e60,
   sill = 0x85807a,
   iron = 0x272d30,
   bronze = 0x554637
-const glass = 0x48606b,
+const glass = 0x38474e,
   frame = 0x8a9998,
   brass = 0xb99760
 const materials = new Map(),
@@ -75,8 +75,11 @@ function windowBay(g, x, y, z, w, h, large = false) {
   for (let j = 1; j <= bars; j++)
     block(g, frame, x, y + h * (j / (bars + 1) - 0.5), z + 0.19, w, 0.065, 0.07)
   block(g, white, x, y - h * 0.5 - 0.08, z + 0.18, w + 0.43, 0.16, 0.41)
-  if (large)
+  if (large) {
     for (const s of sides) block(g, white, x + s * (w / 2 + 0.18), y, z + 0.18, 0.19, h + 0.4, 0.38)
+    block(g, white, x, y + h / 2 + 0.14, z + 0.18, w + 0.56, 0.22, 0.38)
+    block(g, plaster, x, y + h / 2 + 0.31, z + 0.11, w + 0.71, 0.12, 0.38)
+  }
 }
 function door(g, x, z) {
   block(g, iron, x, 2.68, z, 2.31, 4.83, 0.26)
@@ -91,6 +94,7 @@ function door(g, x, z) {
 
 // The portico inscription uses an original, narrow monoline alphabet.
 const glyph = {
+  С: '20000424',
   Н: '0004 0222 2024',
   А: '041024 0222',
   Ц: '00042420 2435',
@@ -113,7 +117,7 @@ const glyph = {
   Б: '200004242202',
 }
 // Paths are stored as pairs (x,y) on a four-unit grid.
-function inscription(g, line, base) {
+function inscription(g, line, base, z = 56.28) {
   const spacing = 0.395
   for (let i = 0; i < line.length; i++) {
     if (!glyph[line[i]]) continue
@@ -124,44 +128,217 @@ function inscription(g, line, base) {
           y1 = base - path[p - 1] * 0.087
         const dx = ox + path[p] * 0.105 - x1,
           dy = base - path[p + 1] * 0.087 - y1
-        const bar = block(
-          g,
-          iron,
-          x1 + dx / 2,
-          y1 + dy / 2,
-          56.28,
-          Math.hypot(dx, dy) + 0.022,
-          0.045,
-          0.056,
-        )
+        const bar = block(g, iron, x1 + dx / 2, y1 + dy / 2, z, Math.hypot(dx, dy) + 0.022, 0.045, 0.056)
         bar.rotation.z = Math.atan2(dy, dx)
       }
     }
   }
 }
 
-// Bronze silhouettes above the portico. Each figure has its own stance.
+// Sections are [height, half width, half depth, x offset, z offset]. The
+// ridges rotate with height so the folds follow the movement of the dress.
+function casting(g, c, rings, pleats = 0) {
+  const segments = pleats ? pleats * 2 : 10
+  const vertices = [],
+    faces = []
+  rings.forEach(([y, w, d, x = 0, z = 0], j) => {
+    for (let i = 0; i < segments; i++) {
+      const a = (i * 2 * pi) / segments + (pleats ? j * 0.12 : 0)
+      const r = pleats && i % 2 ? 0.72 : 1
+      vertices.push(x + r * w * Math.sin(a), y, z + r * d * Math.cos(a))
+      if (j === 0) continue
+      const b = (j - 1) * segments + i,
+        e = (j - 1) * segments + ((i + 1) % segments)
+      faces.push(b, e, b + segments, b + segments, e, e + segments)
+    }
+  })
+  const top = (rings.length - 1) * segments
+  for (let i = 1; i < segments - 1; i++) faces.push(0, i + 1, i, top, top + i, top + i + 1)
+  const geo = new T.BufferGeometry()
+  geo.setAttribute('position', new T.Float32BufferAttribute(vertices, 3))
+  geo.setIndex(faces)
+  geo.computeVertexNormals()
+  mesh(g, c, geo, 0, 0, 0)
+}
+const castPatina = 0x3d443f,
+  gilding = 0x766144
 function figure(g, x, y, z, pose, side, scale) {
   const f = frameAt(g, x, z, 0, y)
+  f.name = 'opera-' + pose
   f.scale.setScalar(scale)
-  f.rotation.z = pose === 'muse' ? -0.32 * side : -0.035 * side
-  const cloak = pose === 'muse' ? 0.85 : 0.61
-  cylinder(f, bronze, 0, 1.13, 0, cloak, 0.35, 2.26, 11).scale.z = 0.74
-  oval(f, bronze, 0, 2.47, 0, 0.47, 0.76, 0.33)
-  oval(f, bronze, 0, 3.42, 0.02, 0.29, 0.39, 0.3)
-  oval(f, iron, 0, 3.62, -0.025, 0.314, 0.25, 0.318)
-  for (let k = -2; k <= 2; k++) rod(f, bronze, 0.075, k * cloak * 0.4, 0.06, 0.27, k * 0.1, 2.96, 0.23)
-  for (const s of sides) {
-    const raised = pose === 'apollo' || (s === side && pose === 'muse')
-    const hx = s * (raised ? 1.68 : 0.81),
-      hy = raised ? 3.7 : 2.1
-    rod(f, bronze, 0.155, s * 0.22, 2.87, 0, s * 0.94, raised ? 3.1 : 2.45, 0.1)
-    rod(f, bronze, 0.123, s * 0.94, raised ? 3.1 : 2.45, 0.1, hx, hy, 0.27)
-    if (pose === 'apollo') mesh(f, bronze, new T.TorusGeometry(0.29, 0.065, 5, 16), hx, hy + 0.27, 0.27)
-    if (pose === 'muse' && raised) {
-      rod(f, bronze, 0.046, hx - s * 0.8, hy - 0.5, 0.27, hx + s * 1.65, hy + 1.9, 0.27)
-      rod(f, bronze, 0.1, hx + s * 1.45, hy + 1.67, 0.27, hx + s * 1.82, hy + 2.19, 0.27)
+  const apollo = pose === 'apollo',
+    herald = pose === 'herald'
+  const lean = herald ? 0.83 * side : 0
+  if (apollo) {
+    // Cloak behind the legs, tied at the waist.
+    casting(
+      f,
+      castPatina,
+      [
+        [0, 0.59, 0.26, -0.09, -0.31],
+        [0.59, 0.85, 0.32, 0.03, -0.32],
+        [1.45, 0.72, 0.29, -0.12, -0.3],
+        [2.06, 0.92, 0.25, 0, -0.32],
+        [2.94, 0.49, 0.26, 0, -0.2],
+      ],
+      10,
+    )
+    for (const s of sides) {
+      const dz = s * 0.13
+      casting(f, bronze, [
+        [0.08, 0.1, 0.13, s * 0.19, dz],
+        [0.65, 0.155, 0.16, s * 0.195, dz],
+        [1, 0.155, 0.19, s * 0.2, dz + 0.05],
+        [1.62, 0.235, 0.25, s * 0.235, dz],
+        [2.04, 0.205, 0.24, s * 0.2, 0],
+      ])
+      oval(f, castPatina, s * 0.19, 0.09, dz + 0.1, 0.14, 0.1, 0.28)
     }
+  } else {
+    casting(
+      f,
+      castPatina,
+      [
+        [0, 0.87, 0.49, -lean * 0.67],
+        [0.47, 0.73, 0.49, -lean * 0.18],
+        [1.17, 0.54, 0.39, lean * 0.39, 0.07],
+        [1.69, 0.5, 0.39, lean * 0.75, 0.07],
+        [2.23, 0.37, 0.32, lean * 0.92],
+      ],
+      13,
+    )
+  }
+  casting(
+    f,
+    bronze,
+    [
+      [1.89, 0.37, 0.31, lean * 0.8],
+      [2.26, 0.34, 0.27, lean * 0.92],
+      [2.76, 0.48, 0.34, lean],
+      [2.94, 0.51, 0.25, lean],
+      [3.12, 0.15, 0.16, lean],
+      [3.28, 0.13, 0.17, lean],
+    ],
+    apollo ? 0 : 10,
+  )
+  for (const h of [1.92, 2.05]) {
+    const belt = mesh(f, castPatina, new T.TorusGeometry(0.39, 0.07, 5, 13), lean * 0.83, h, 0.03)
+    belt.rotation.set(pi / 2, 0.32 * side, 0)
+    belt.scale.y = 0.84
+  }
+  const head = frameAt(f, lean, 0.02, side * (apollo ? 0.08 : 0.44), 3.39)
+  head.rotation.x = -0.14
+  oval(head, bronze, 0, 0, 0, 0.223, 0.31, 0.242)
+  oval(head, castPatina, 0, 0.135, -0.08, 0.252, 0.237, 0.253)
+  if (!apollo) oval(head, castPatina, 0, 0.03, -0.31, 0.168, 0.185, 0.153)
+  for (const s of sides) {
+    rod(head, castPatina, 0.026, s * 0.014, 0.058, 0.23, s * 0.154, 0.06, 0.174)
+    oval(head, castPatina, s * 0.18, 0.11, 0.07, 0.084, 0.154, 0.083)
+  }
+  rod(head, gilding, 0.04, 0, 0.064, 0.205, 0, -0.078, 0.276)
+  rod(head, castPatina, 0.016, -0.059, -0.13, 0.211, 0.059, -0.13, 0.211)
+  for (const s of sides) {
+    const dancer = pose === 'dancer',
+      high = s === side,
+      lift = apollo || high
+    const ex = lean + s * (apollo ? 0.99 : lift ? 0.94 : 0.56),
+      ey = apollo ? 3.04 : dancer && high ? 3.59 : lift ? 3.21 : 2.32
+    const hx = lean + s * (apollo ? 1.49 : dancer ? 0.37 : lift ? 1.18 : 1.08),
+      hy = apollo ? 3.56 : lift ? 4.09 : 2.39
+    rod(f, bronze, 0.135, lean + s * 0.35, 2.89, 0, ex, ey, 0.09)
+    rod(f, bronze, 0.096, ex, ey, 0.09, hx, hy, 0.32)
+    oval(f, castPatina, hx, hy, 0.32, 0.128, 0.118, 0.119)
+    if (apollo) {
+      mesh(f, castPatina, new T.TorusGeometry(0.256, 0.057, 6, 16), hx + s * 0.134, hy + 0.178, 0.32)
+    } else if (herald && high) {
+      const t = frameAt(f, hx, 0.32, 0, hy)
+      t.rotation.z = -s * 0.81
+      for (const q of sides) {
+        const shaft = frameAt(t, 0, 0)
+        shaft.rotation.z = q * 0.051
+        rod(shaft, bronze, 0.025, 0, -0.91, 0, 0, 1.16, 0)
+        cylinder(shaft, gilding, 0, 1.32, 0, 0.03, 0.064, 0.36, 10)
+        cylinder(shaft, iron, 0, 1.501, 0, 0.05, 0.05, 0.014, 10)
+      }
+    } else if (pose === 'muse' && high) {
+      if (side < 0) {
+        oval(f, bronze, hx, hy + 0.25, 0.31, 0.25, 0.36, 0.16)
+        for (const q of sides) oval(f, iron, hx + q * 0.091, hy + 0.29, 0.456, 0.051, 0.036, 0.025)
+      } else {
+        for (const q of sides) rod(f, bronze, 0.05, hx, hy, 0.33, hx + q * 0.31, hy + 0.66, 0.33)
+        rod(f, gilding, 0.045, hx - 0.28, hy + 0.56, 0.33, hx + 0.28, hy + 0.56, 0.33)
+        for (const q of [-0.16, 0, 0.16])
+          rod(f, brass, 0.013, hx + q * 0.55, hy + 0.13, 0.33, hx + q, hy + 0.56, 0.33)
+      }
+    }
+  }
+}
+function score(g, s) {
+  const scroll = frameAt(g, s * 4.68, 55.17, 0, 9.93)
+  scroll.name = 'opera-score'
+  for (let i = -1; i <= 1; i++) {
+    const page = frameAt(scroll, i * 0.93, -Math.abs(i) * 0.11, i * 0.23, 0.12 - Math.abs(i) * 0.09)
+    block(page, castPatina, 0, 0.38, 0, 0.966, 0.78, 0.24)
+    for (let j = 0; j < 5; j++) block(page, gilding, 0, 0.19 + 0.091 * j, 0.127, 0.963, 0.017, 0.013)
+    for (let j = 0; j < 3; j++) {
+      const x = (j - 1) * 0.32,
+        y = 0.19 + ((i + 2 + j * 2) % 4) * 0.091
+      block(page, brass, x, y, 0.152, 0.096, 0.061, 0.034).rotation.z = 0.28
+      block(page, brass, x + 0.039, y + 0.109, 0.152, 0.018, 0.22, 0.034)
+    }
+  }
+}
+function tickets(g, s) {
+  const b = frameAt(g, 5.84 * s, 42.98)
+  b.name = 'opera-box-office'
+  block(b, cream, 0, 2.71, 0, 2.27, 4.6, 0.29)
+  block(b, shade, 0, 4.37, 0.19, 2.32, 0.11, 0.14)
+  inscription(b, 'КАСА', 4.87, 0.19)
+  windowBay(b, 0, 3.39, 0.15, 1.22, 1.19)
+  block(b, bronze, 0, 1.59, 0.23, 1.67, 2.04, 0.18)
+  block(b, glass, 0, 1.84, 0.35, 1.43, 1.29, 0.075)
+  block(b, brass, 0, 1.22, 0.43, 1.68, 0.06, 0.48)
+  block(b, bronze, 0, 1.18, 0.42, 1.72, 0.05, 0.51)
+}
+function lantern(g, x) {
+  const light = frameAt(g, x, 56.03, 0, 4.1)
+  light.name = 'opera-lantern'
+  block(light, iron, 0, 0, 0, 0.26, 0.57, 0.09)
+  const core = cylinder(light, 0xf9c772, 0, 0, 0.125, 0.096, 0.186, 0.56, 6)
+  core.scale.z = 0.7
+  for (const h of [-1, 1]) {
+    const r = 0.17 + h * 0.061
+    cylinder(light, iron, 0, h * 0.29, 0.125, r, r, 0.066, 6).scale.z = 0.77
+  }
+  for (const s of [-1, 0, 1]) {
+    const bar = block(light, iron, s * 0.125, 0, 0.252 - 0.035 * Math.abs(s), 0.038, 0.59, 0.042)
+    bar.rotation.z = -s * 0.157
+  }
+}
+function lobby(g) {
+  for (let i = -1; i <= 1; i++) {
+    const entry = frameAt(g, i * 3, 42.98)
+    entry.name = 'opera-main-door'
+    door(entry, 0, 0)
+    block(entry, bronze, 0, 3.66, 0.192, 2.18, 0.16, 0.144)
+    for (const s of sides) {
+      const x = s * 0.544
+      block(entry, bronze, x, 1.05, 0.195, 0.94, 0.91, 0.09)
+      block(entry, iron, x, 1.04, 0.242, 0.75, 0.66, 0.041)
+      block(entry, brass, x, 0.738, 0.269, 0.754, 0.031, 0.024)
+      for (const h of [1.58, 2.85, 4.31]) block(entry, bronze, x, h, 0.193, 0.94, 0.074, 0.057)
+      block(entry, bronze, x, 4.31, 0.195, 0.042, 1.13, 0.07)
+      block(entry, bronze, x, 3.19, 0.195, 0.042, 0.65, 0.07)
+    }
+  }
+  for (const s of sides) {
+    tickets(g, s)
+    lantern(g, s * 4.515)
+  }
+  // The deep portico has a dark recessed ceiling above each opening.
+  for (let i = -2; i <= 2; i++) {
+    block(g, sill, i * 3.01, 7.167, 48.74, 2.24, 0.075, 11.7)
+    for (const s of sides) block(g, plaster, i * 3.01 + s * 1.18, 7.086, 48.74, 0.144, 0.22, 11.7)
   }
 }
 function portico(g) {
@@ -174,14 +351,22 @@ function portico(g) {
       0,
       0.07 + 0.14 * i,
       49.5 + reach * 0.5,
-      19.2 - 0.67 * Math.max(0, i) + reach * 0.42,
+      26.2 - 0.67 * Math.max(0, i) + reach * 0.42,
       0.14,
       17.6 - 0.92 * Math.max(0, i) + reach,
     )
   }
-  block(g, sill, 0, -1.84, 51.59, 20.95, 0.6, 21.77)
+  block(g, sill, 0, -1.84, 51.59, 27.95, 0.6, 21.77)
+  // Sloped stone cheeks flank the central run of steps.
+  for (const s of sides) {
+    const cheek = frameAt(g, 10.31 * s, 59.54, 0, -0.32)
+    cheek.rotation.x = 0.35
+    block(cheek, plaster, 0, -0.14, 0, 1.68, 0.94, 6.07)
+    block(cheek, cream, 0, 0.365, 0, 1.77, 0.086, 6.13)
+    for (const i of [-2, -1, 0, 1, 2]) block(cheek, shade, 0, 0.409, i * 1.07, 1.77, 0.01, 0.022)
+  }
   block(g, plaster, 0, 3.93, 42.43, 16.72, 7, 0.98)
-  for (let j = -2; j <= 2; j++) door(g, j * 3, 42.98)
+  lobby(g)
   for (const s of sides) {
     block(g, cream, s * 7.61, 3.91, 47.83, 1.21, 6.99, 12.3)
     for (let k = 0; k < 3; k++) {
@@ -192,6 +377,8 @@ function portico(g) {
   for (let i = 0; i < 6; i++) {
     const x = (i - 2.5) * 3.01
     block(g, cream, x, 3.85, 55.28, 1.33, 6.89, 1.46)
+    for (let j = 1; j < 11; j++) block(g, shade, x, 0.689 + j * 0.566, 55.28, 1.346, 0.014, 1.477)
+    block(g, plaster, x, 0.742, 55.28, 1.39, 0.113, 1.51)
     block(g, shade, x, 0.55, 55.28, 1.43, 0.27, 1.55)
     block(g, white, x, 7.1, 55.28, 1.52, 0.36, 1.71)
   }
@@ -204,7 +391,10 @@ function portico(g) {
   inscription(g, 'ВЯЛІКІ ТЭАТР ОПЕРЫ І БАЛЕТА', 8.53)
   block(g, bronze, 0, 10.09, 54.76, 9.75, 0.4, 1.93)
   figure(g, 0, 10.26, 54.9, 'apollo', 1, 1.33)
-  for (const s of sides) figure(g, s * 2.64, 10.25, 54.76, 'muse', s, 1.04)
+  for (const s of sides) {
+    figure(g, s * 2.64, 10.25, 54.76, 'herald', s, 1.04)
+    score(g, s)
+  }
 }
 
 function opera(g) {
@@ -257,7 +447,7 @@ function opera(g) {
       block(bay, cream, 0, 13.88, 40.48, 4.46, 10.04, 2.44)
       block(bay, white, 0, 18.95, 40.54, 4.8, 0.5, 2.72)
       block(bay, white, 0, 9.21, 43.39, 3.95, 0.68, 3.42)
-      figure(bay, 0, 9.54, 43.61, 'standing', s, 1.48)
+      figure(bay, 0, 9.54, 43.61, deg === 22 ? 'muse' : 'dancer', s, 1.48)
     }
   // Orthogonal workshop wings and stage tower follow OSM building:part heights.
   function mass(x, z, w, d, base, top) {

@@ -183,6 +183,266 @@ function faceRing(g, x, z, fn) {
 }
 
 function cityHall(g) {
+  // Draw the fine metalwork in the same vertex-colour batch as the masonry.
+  // One-sided strokes have no hidden geometry on the back of the clock.
+  const stroke = new T.PlaneGeometry()
+  const circle = new T.CircleGeometry(1, 24)
+  const mark = (group, c, x, y, z, w, h, a = 0) => {
+    mesh(group, stroke, c, x, y, z, w, h).rotation.z = a
+  }
+  const dot = (group, c, x, y, z, r) => mesh(group, circle, c, x, y, z, r, r)
+  function clockFace(face) {
+    const dial = part(face, 0, 3.22)
+    dial.name = 'hall-clock'
+    dial.position.y = 24.26
+    disc(dial, shadow, 0, 0, 0, 1.06)
+    disc(dial, slate, 0, 0, 0.04, 0.99)
+    disc(dial, chalk, 0, 0, 0.08, 0.94)
+    mesh(dial, new T.RingGeometry(0.601, 0.62, 48), slate, 0, 0, 0.12)
+    // Radial numerals, with 60 separate minute marks on the inner chapter ring.
+    const labels = ['XII', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI']
+    for (let i = 0; i < 60; i++) {
+      const a = (-i * pi) / 30
+      mark(
+        dial,
+        iron,
+        -0.565 * Math.sin(a),
+        0.565 * Math.cos(a),
+        0.121,
+        i % 5 ? 0.012 : 0.026,
+        i % 5 ? 0.036 : 0.064,
+        a,
+      )
+      if (i % 5) continue
+      const group = part(dial)
+      group.rotation.z = a
+      const word = labels[i / 5]
+      let x = -[...word].reduce((n, c) => n + (c === 'I' ? 0.064 : 0.135), 0) / 2
+      for (const c of word) {
+        const width = c === 'I' ? 0.064 : 0.135
+        x += width / 2
+        if (c === 'I') mark(group, iron, x, 0.78, 0.124, 0.036, 0.224)
+        else
+          for (const s of sides)
+            mark(
+              group,
+              iron,
+              x + (c === 'V' ? s * 0.026 : 0),
+              0.78,
+              0.124,
+              s > 0 ? 0.022 : 0.037,
+              0.236,
+              -s * 0.24,
+            )
+        x += width / 2
+      }
+      for (const y of [0.669, 0.891]) mark(group, slate, 0, y, 0.126, x * 2, 0.018)
+    }
+    beam(dial, iron, -0.38, 0.32, 0.1, -0.084, 0.164, 0.068, 0.048)
+    beam(dial, iron, -0.14, -0.086, 0.58, 0.35, 0.218, 0.043, 0.04)
+    dot(dial, gold, 0, 0, 0.25, 0.079)
+    dot(dial, iron, 0, 0, 0.26, 0.035)
+  }
+
+  // Small heraldic relief, simplified from the photograph of the front elevation.
+  function cityShield(face) {
+    const crest = part(face, 0, 3.235)
+    crest.position.y = 20.31
+    crest.name = 'hall-crest'
+    const shield = [
+      [-0.71, 0.52],
+      [-0.57, 0.73],
+      [0, 0.8],
+      [0.57, 0.73],
+      [0.71, 0.52],
+      [0.65, 0.29],
+      [0.71, 0.14],
+      [0.58, -0.45],
+      [0.36, -0.68],
+      [0, -0.81],
+      [-0.36, -0.68],
+      [-0.58, -0.45],
+      [-0.71, 0.14],
+      [-0.65, 0.29],
+    ]
+    relief(crest, gold, 0, 0, 0.048, shield, 0.1)
+    relief(
+      crest,
+      0x46769c,
+      0,
+      0,
+      0.11,
+      shield.map(([x, y]) => [x * 0.925, y * 0.925]),
+      0.04,
+    )
+    dot(crest, gold, 0, 0.35, 0.14, 0.153)
+    dot(crest, 0xf0c096, 0, 0.34, 0.151, 0.086)
+    relief(
+      crest,
+      0x263a74,
+      0,
+      0,
+      0.171,
+      [
+        [-0.17, -0.49],
+        [0.17, -0.49],
+        [0.1, 0.21],
+        [-0.1, 0.21],
+      ],
+      0.042,
+    )
+    relief(
+      crest,
+      0x963443,
+      0,
+      0,
+      0.21,
+      [
+        [-0.2, -0.12],
+        [-0.125, 0.21],
+        [0, 0.26],
+        [0.125, 0.21],
+        [0.2, -0.12],
+        [0, 0.065],
+      ],
+      0.025,
+    )
+    for (const s of sides) {
+      dot(crest, gold, s * 0.37, 0.42, 0.14, 0.083)
+      for (const u of sides) mark(crest, ivory, s * 0.37 + u * 0.098, 0.45, 0.16, 0.066, 0.19, -u * 0.94)
+      dot(crest, gold, s * 0.398, 0.105, 0.15, 0.094)
+      dot(crest, 0xf0c096, s * 0.398, 0.105, 0.16, 0.06)
+      relief(
+        crest,
+        ivory,
+        s * 0.398,
+        0,
+        0.166,
+        [
+          [0, 0.056],
+          [s * 0.18, 0.23],
+          [s * 0.13, -0.02],
+          [0, -0.17],
+          [s * 0.025, -0.28],
+          [-s * 0.15, -0.36],
+          [-s * 0.066, -0.14],
+        ],
+        0.026,
+      )
+    }
+  }
+
+  // Paired scrolls (volutes) at the heads of the Ionic columns.
+  function ionic(group, x, z, y, h, r) {
+    column(group, x, z, y, h, r)
+    const cap = part(group, x, z + 1.36 * r)
+    cap.name = 'ionic-capital'
+    cap.position.y = y + h - 0.237
+    for (const s of sides) {
+      const mid = s * r
+      disc(cap, shadow, mid, 0, 0, 0.179)
+      disc(cap, chalk, mid, 0, 0.046, 0.156)
+      let px = mid,
+        py = 0
+      for (let k = 1; k <= 25; k++) {
+        const a = (k * pi) / 7.5,
+          dist = (0.14 * k) / 25
+        const qx = mid + s * dist * Math.sin(a),
+          qy = dist * Math.cos(a)
+        mark(
+          cap,
+          stone,
+          (px + qx) / 2,
+          (py + qy) / 2,
+          0.086,
+          Math.hypot(px - qx, py - qy) + 0.007,
+          0.016,
+          Math.atan2(qy - py, qx - px),
+        )
+        px = qx
+        py = qy
+      }
+    }
+  }
+
+  function balustrade(group, w, z, y, h, piers = false) {
+    box(group, chalk, 0, y + h, z, w, 0.12, 0.22)
+    box(group, stone, 0, y + h + 0.075, z, w, 0.036, 0.235)
+    box(group, bone, 0, y, z, w, 0.12, 0.2)
+    const profile = [
+      [0.064, 0],
+      [0.064, 0.13],
+      [0.106, 0.26],
+      [0.037, 0.74],
+      [0.09, 0.87],
+      [0.081, 0.98],
+    ]
+    const turned = new T.LatheGeometry(
+      profile.map(([r, v]) => new T.Vector2(r, v * h)),
+      5,
+    )
+    const n = 32
+    for (let i = 0; i <= n; i++) {
+      const x = w * (i / n - 0.5)
+      if (piers && i % 8 === 0) {
+        box(group, bone, x, y + h / 2, z, 0.46, h + 0.12, 0.44)
+        box(group, chalk, x, y + h, z, 0.55, 0.16, 0.54)
+        box(group, stone, x, y + h + 0.1, z, 0.56, 0.05, 0.56)
+      } else mesh(group, turned, chalk, x, y, z)
+    }
+  }
+
+  // Poster graphics are original, inspired by the paired displays in October 2026.
+  function museumPoster(x) {
+    const frame = part(g, x, 9.11)
+    frame.name = 'hall-poster'
+    arch(frame, shadow, 0, 0.18, 0, 1.66, 3.87, 0.82)
+    arch(frame, iron, 0, 0.18, 0.08, 1.49, 3.72, 0.75)
+    for (let i = 0; i <= 8; i++) {
+      const a = (pi * i) / 8
+      beam(frame, 0x414953, 0, 3.15, 0.73 * Math.cos(a), 3.15 + 0.73 * Math.sin(a), 0.145, 0.03, 0.036)
+    }
+    mesh(frame, new T.RingGeometry(0.333, 0.36, 16, 1, 0, pi), stone, 0, 3.15, 0.173)
+    box(frame, 0xe7dbbd, 0, 1.72, 0.172, 1.34, 2.72, 0.049)
+    for (const s of sides) box(frame, slate, 0.694 * s, 1.73, 0.197, 0.042, 2.83, 0.054)
+    for (const y of [0.325, 3.13]) box(frame, slate, 0, y, 0.2, 1.44, 0.065, 0.06)
+    for (let i = 0; i < 4; i++)
+      mark(frame, oak, 0, 2.847 - i * 0.11, 0.203, [0.99, 0.74, 0.38, 0.88][i], i ? 0.019 : 0.058)
+    if (x < 0) {
+      for (const s of sides)
+        for (let i = 0; i < 3; i++) {
+          const y = 0.78 + i * 0.597
+          const c = [0x566787, 0xa25737, 0x923642][i]
+          relief(
+            frame,
+            c,
+            s * 0.319,
+            y,
+            0.213,
+            [
+              [-0.132, 0.143],
+              [0.132, 0.143],
+              [0.118, -0.08],
+              [0, -0.16],
+              [-0.118, -0.08],
+            ],
+            0.015,
+          )
+          dot(frame, gold, s * 0.319, y, 0.231, 0.08)
+          mark(frame, slate, s * 0.319, y - 0.204, 0.205, 0.29, 0.02)
+        }
+    } else {
+      dot(frame, oak, -0.228, 1.345, 0.212, 0.383)
+      dot(frame, 0xc48a50, -0.228, 1.345, 0.22, 0.33)
+      mesh(frame, new T.RingGeometry(0.195, 0.215, 24), oak, -0.228, 1.345, 0.23, 0.75, 1.69)
+      mark(frame, oak, -0.228, 1.345, 0.239, 0.85, 0.045, -0.22)
+      for (const s of sides) {
+        mark(frame, oak, 0.378 + s * 0.1, 1.235, 0.232, 0.037, 1.44, 0.134 * s)
+        mark(frame, oak, -0.228 + s * 0.16, 0.788, 0.229, 0.053, 0.44)
+      }
+      mark(frame, iron, 0.378, 1.977, 0.24, 0.49, 0.079, -0.27)
+    }
+  }
   // The rear arcade and projecting stair are off the axis of the clock.
   box(g, bone, 0, 5.43, -0.34, 32, 10.86, 10.35)
   box(g, stone, 0, 0.2, -0.34, 32.3, 0.4, 10.57)
@@ -196,11 +456,19 @@ function cityHall(g) {
       pts.setZ(i, pts.getZ(i) * 0.009)
     }
   roof.computeVertexNormals()
-  mesh(g, roof, slate, 0, 12.76, -0.34)
+  mesh(g, roof, 0x525c60, 0, 12.76, -0.34)
+  // Standing seams follow the actual slope between eaves and ridge.
+  for (const s of sides) {
+    for (let i = -15; i <= 15; i++) {
+      if (s > 0 && Math.abs(i) < 5) continue
+      box(g, 0x353d44, i * 0.9, 12.78, -0.34 + s * 2.803, 0.044, 0.059, 6.498).rotation.x =
+        s * Math.atan2(3.47, 5.52)
+    }
+  }
   box(g, slate, 0, 14.52, -0.34, 28.6, 0.14, 0.23)
   for (const s of sides) {
     const end = part(g, 16 * s, -0.34, (s * pi) / 2)
-    for (const x of [-4.48, -1.65, 1.65, 4.48]) column(end, x, 2.68, 0, 9.84, 0.454)
+    for (const x of [-4.48, -1.65, 1.65, 4.48]) ionic(end, x, 2.68, 0, 9.84, 0.454)
     for (const x of [-2.9, 0, 2.9]) {
       light(end, x, 0.62, 0, 1.36, 2.08, 0)
       light(end, x, 5.36, 0, 1.34, 2.66, 0)
@@ -208,8 +476,12 @@ function cityHall(g) {
     box(end, bone, 0, 10.32, 1.8, 10.36, 1.04, 3.46)
     cornice(end, 0, 10.92, 1.9, 10.43, 3.26)
     box(end, chalk, 0, 4.49, 1.45, 9.17, 0.32, 2.89)
-    rail(end, 8.87, 2.72, 4.64, 0.97)
-    for (const x of [6.92, 9.4, 11.88, 14.35]) {
+    balustrade(end, 8.87, 2.72, 4.64, 0.97)
+    for (const x of [7.28, 11.69]) {
+      drum(g, 0xaea999, s * x, 5.31, 5.01, 0.085, 10.27, 0.085, 8)
+      for (const y of [0.7, 3.5, 7.4, 10.31]) box(g, stone, s * x, y, 5.015, 0.216, 0.068, 0.213)
+    }
+    for (const x of [8.15, 10.55, 12.95]) {
       light(g, s * x, 0.88, 4.84, 1.22, 1.88, 0)
       light(g, s * x, 5.81, 4.84, 1.22, 2.47, 0)
     }
@@ -242,33 +514,73 @@ function cityHall(g) {
     const flank = part(g, s * 6.33, 6.88, (s * pi) / 2)
     light(flank, 0, 0.95, 0, 1.29, 1.94, 0)
     light(flank, 0, 5.67, 0, 1.29, 2.56, 0)
-    for (const x of [2.65, 5.54]) column(g, s * x, 11.65, 0.15, 9.73, 0.47)
-    arch(g, shadow, s * 4.08, 0.14, 9.09, 1.97, 3.77, 0.97)
-    arch(g, iron, s * 4.08, 0.2, 9.17, 1.7, 3.53, 0.85)
-    box(g, shadow, s * 4.08, 1.51, 9.27, 1.48, 2.58, 0.08)
-    for (const y of [0.93, 2.11]) {
-      disc(g, slate, s * 4.08, y, 9.36, 0.32)
-      disc(g, 0xaf8160, s * 4.08, y, 9.42, 0.24)
+    for (const x of [2.65, 5.54]) ionic(g, s * x, 11.65, 0.15, 9.73, 0.47)
+    museumPoster(s * 4.08)
+    for (const x of [3.65, 7.66]) {
+      const z = x === 3.65 ? 12.12 : 6.14
+      const pot = part(g, s * x, z)
+      pot.position.y = x === 3.65 ? 0.2 : 0
+      drum(pot, 0x3a302c, 0, 0.24, 0, 0.18, 0.46, 0.352, 10)
+      drum(pot, iron, 0, 0.46, 0, 0.383, 0.083, 0.383, 10)
+      drum(pot, 0x455533, 0, 0.558, 0, 0.36, 0.14, 0.28, 10)
+      const bloom = new T.IcosahedronGeometry(0.082, 0)
+      for (let j = 0; j < 14; j++) {
+        const r = Math.sqrt(j / 13) * 0.305
+        mesh(
+          pot,
+          bloom,
+          j % 3 ? 0xf5be2e : 0xc78513,
+          r * Math.sin(j * 2.4),
+          0.747 - r * 0.463,
+          r * Math.cos(j * 2.4),
+        )
+      }
     }
     box(g, slate, s * 1.49, 2.68, 9.12, 0.76, 0.67, 0.17)
     for (let j = 0; j < 4; j++)
       box(g, gold, s * 1.49, 2.52 + 0.094 * j, 9.214, 0.44 - j * 0.043, 0.023, 0.029)
     box(g, bone, s * 2.66, 7.76, 9.13, 0.61, 4.98, 0.31)
     box(g, chalk, s * 2.66, 9.95, 9.16, 0.78, 0.35, 0.51)
-    light(g, s * 4.03, 5.67, 9, 1.24, 2.57, 0)
+    arch(g, shadow, s * 4.03, 5.24, 9.04, 0.96, 3.37, 0.48)
+    arch(g, 0xded9ce, s * 4.03, 5.24, 9.08, 0.87, 3.22, 0.43)
+    box(g, chalk, s * 0.91, 1.77, 9.131, 0.18, 3.11, 0.24)
   }
   box(g, stone, 0, 0.1, 10.56, 12.91, 0.2, 3.89)
-  light(g, 0, 0.24, 9, 1.58, 2.94, 0, chalk, oak)
+  box(g, 0x776e64, 0, 0.236, 9.729, 3.65, 0.133, 1.21)
+  box(g, 0xb6a99a, 0, 0.323, 9.655, 3.43, 0.053, 0.907)
+  light(g, 0, 0.358, 9, 1.58, 2.81, 0, chalk, oak)
+  box(g, chalk, 0, 3.29, 9.145, 2.04, 0.21, 0.274)
   arch(g, bone, 0, 5.12, 9.035, 2.58, 5.37, 1.29, 0.09)
   arch(g, chalk, 0, 5.13, 9.113, 2.21, 5.17, 1.11, 0.08)
   light(g, 0, 5.16, 9.16, 1.52, 2.92, 0)
   box(g, bone, 0, 4.85, 10.23, 11.05, 0.36, 2.54)
-  rail(g, 10.69, 11.29, 5.01, 1.01)
-  box(g, bone, 0, 10.36, 10.57, 12.78, 1.18, 3.4)
-  cornice(g, 0, 10.98, 10.6, 12.83, 3.29)
-  gable(g, bone, 0, 11.04, 10.48, 13.05, 3.46, 3.71)
-  arch(g, shadow, 0, 10.03, 12.43, 4.12, 2.88, 2.07)
-  arch(g, 0xd9d1c1, 0, 10.02, 12.51, 3.84, 2.69, 1.9)
+  balustrade(g, 10.69, 11.29, 5.01, 1.01)
+  // An actual cut-out casts shadow into a deep niche in the pediment.
+  const archEdge = Array.from({ length: 19 }, (_, i) => [
+    -2.06 * Math.cos((i * pi) / 18),
+    10.83 + 2.06 * Math.sin((i * pi) / 18),
+  ])
+  relief(
+    g,
+    bone,
+    0,
+    0,
+    10.54,
+    [
+      [-6.44, 9.77],
+      [-2.06, 9.77],
+      ...archEdge,
+      [2.06, 9.77],
+      [6.44, 9.77],
+      [6.44, 11.04],
+      [0, 14.47],
+      [-6.44, 11.04],
+    ],
+    3.46,
+  )
+  arch(g, 0xddd8cb, 0, 9.77, 11.46, 4.28, 3.23, 2.15, 0.15)
+  box(g, chalk, 0, 9.93, 12.19, 12.94, 0.21, 0.31)
+  for (const s of sides) cornice(g, s * 4.317, 10.98, 10.6, 4.153, 3.29)
   for (const s of sides) {
     beam(g, chalk, 0, 14.47, s * 6.59, 11.04, 12.42, 0.32, 0.42)
     beam(g, slate, 0, 14.7, s * 6.73, 11.16, 10.64, 0.15, 4.09)
@@ -283,49 +595,57 @@ function cityHall(g) {
   box(tower, bone, 0, 24.26, 0, 6.43, 3.54, 6.43)
   cornice(tower, 0, 26.01, 0, 6.04, 6.04)
   faceRing(tower, 0, 0, (f, i) => {
-    rail(f, 9.61, 4.79, 15.86, 1.04, chalk)
+    balustrade(f, 9.61, 4.79, 15.86, 1.04, true)
+    arch(f, stone, 0, 25.33, 3.231, 0.76, 0.42, 0.38)
+    arch(f, iron, 0, 25.34, 3.294, 0.57, 0.314, 0.285)
+    for (const s of sides) {
+      const corbel = part(f, s * 2.62, 4.11, pi / 2)
+      relief(
+        corbel,
+        chalk,
+        0,
+        14.01,
+        0,
+        [
+          [0, 0],
+          [-0.27, 0.23],
+          [-0.4, 0.803],
+          [-0.735, 1.089],
+          [-0.735, 1.45],
+          [0.09, 1.45],
+          [0.09, 0],
+        ],
+        0.345,
+      )
+      box(f, chalk, s * 2.62, 15.254, 4.495, 0.5, 0.157, 0.962)
+    }
     for (const s of sides) {
       box(f, chalk, s * 2.98, 19.1, 3.28, 0.59, 5.83, 0.43)
       box(f, chalk, s * 2.98, 21.83, 3.32, 0.78, 0.49, 0.62)
     }
     light(f, 0, 16.53, 3.23, 1.23, 2.12, 0.5)
     if (i % 2) light(f, 0, 19.67, 3.23, 1.04, 1.21, 0.5)
-    else {
-      disc(f, chalk, 0, 20.31, 3.24, 0.87)
-      disc(f, stone, 0, 20.31, 3.31, 0.74)
-      disc(f, 0x435263, 0, 20.31, 3.37, 0.57)
-      for (const s of sides) {
-        beam(f, shadow, 0, 20.15, s * 0.35, 20.55, 3.41, 0.11, 0.08)
-        beam(f, shadow, 0, 20.25, s * 0.39, 20.23, 3.41, 0.11, 0.08)
-      }
-      disc(f, gold, 0, 20.54, 3.48, 0.1)
-      box(f, gold, 0, 20.16, 3.48, 0.17, 0.52, 0.08)
-    }
-    disc(f, slate, 0, 24.26, 3.25, 1.04)
-    disc(f, chalk, 0, 24.26, 3.31, 0.94)
-    for (let i = 0; i < 12; i++) {
-      const a = (i * pi) / 6
-      box(
-        f,
-        iron,
-        Math.sin(a) * 0.77,
-        24.26 + Math.cos(a) * 0.77,
-        3.36,
-        0.074,
-        0.188,
-        0.066,
-      ).rotation.z = -a
-    }
-    beam(f, iron, 0, 24.26, -0.41, 24.59, 3.39, 0.09, 0.09)
-    beam(f, iron, 0, 24.26, 0.58, 24.66, 3.39, 0.068, 0.09)
-    disc(f, gold, 0, 24.26, 3.45, 0.111)
+    else cityShield(f)
+    clockFace(f)
   })
-  for (const [y, r, b, h] of [
-    [26.46, 4.65, 4.24, 0.78],
-    [27.11, 4.24, 3.41, 0.56],
-    [27.63, 3.41, 1.03, 0.54],
-  ]) {
-    drum(tower, slate, 0, y, 0, r, h, b, 4).rotation.y = pi / 4
+  // The square roof curves inward up to the base of the spire.
+  const roofRadius = (a) => 4.66 - 1.58 * (1 - Math.cos(a))
+  for (let i = 0; i < 6; i++) {
+    const a = (i * pi) / 12,
+      b = ((i + 1) * pi) / 12
+    const bottom = 26.07 + 1.85 * Math.sin(a),
+      top = 26.07 + 1.85 * Math.sin(b)
+    drum(
+      tower,
+      slate,
+      0,
+      (top + bottom) / 2,
+      0,
+      roofRadius(a),
+      top - bottom,
+      roofRadius(b),
+      4,
+    ).rotation.y = pi / 4
   }
   drum(tower, iron, 0, 29.82, 0, 0.21, 4.35, 0.06)
   box(tower, iron, 0, 31.42, 0, 2.14, 0.09, 0.09)
