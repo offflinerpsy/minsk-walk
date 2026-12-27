@@ -28,7 +28,11 @@ test('Approach and porch have distinct pairs; the short entrance steps are not a
   assert.match(v.views[4].match,/portal/)
   assert.ok(v.views[4].pose[2] < 1.9)
   assert.ok(Math.hypot(v.views[4].pose[0]+68,v.views[4].pose[1]-216) < 17)
-  assert.deepEqual(locations[v.id][1].map(s=>s.to),[3,4])
+  const [stair,roof] = locations[v.id][1]
+  assert.equal(stair.label,'Лестница')
+  assert.deepEqual(stair.at,[-69.46,215.32,0.9])
+  assert.equal(v.views[stair.to - 1].title,'У ступеней входа')
+  assert.equal(roof.to,4)
   assert.ok(v.views.every(view=>!view.interior))
 })
 

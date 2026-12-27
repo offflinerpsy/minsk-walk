@@ -6,7 +6,7 @@ import { ground } from './geo.js'
 export const locations = {
   'holy-spirit': {
     1: [
-      { label: 'Лестница', to: 3, at: [-69.46, 215.32, 0.9], side: -1 },
+      { label: 'Лестница', to: 5, at: [-69.46, 215.32, 0.9], side: -1 },
       { label: 'Кровля', to: 4, at: [-50.4, 226.5, 10.9], side: 1 },
     ],
   },

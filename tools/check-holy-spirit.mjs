@@ -52,7 +52,7 @@ async function smoke(expectLive, mobile, route) {
     const settle = async () => { await frame(); await frame() }
     const assertSpots = () => {
       const bs = Array.from($('vSpots').querySelectorAll('button'))
-      check(bs.map(b=>b.dataset.spot).sort().join(',')==='3,4','both architectural labels')
+      check(bs.map(b=>b.dataset.spot).sort().join(',')==='4,5','both architectural labels')
       const r=bs.map(b=>b.getBoundingClientRect())
       check(r[0].right<=r[1].left || r[1].right<=r[0].left || r[0].bottom<=r[1].top || r[1].bottom<=r[0].top,'separate tap targets')
       for (let i=0;i<bs.length;i++){
@@ -62,9 +62,10 @@ async function smoke(expectLive, mobile, route) {
     }
     await settle(); assertSpots()
     dispatchEvent(new Event('resize')); await settle(); assertSpots()
-    for(const n of [3,4]){
+    for(const n of [5,4]){
       $('vSpots').querySelector('[data-spot="'+n+'"]').click()
       check(new URLSearchParams(location.search).get('angle')===String(n),'pin navigates '+n)
+      if (n===5) check($('vTitle').textContent.includes('У ступеней входа'),'stair leads to entrance close-up')
       click('vPair'); await $('vImage').decode(); click('vReturn')
       check(new URLSearchParams(location.search).get('angle')===String(n),'pin photo returns '+n)
       first(); await settle(); assertSpots()
