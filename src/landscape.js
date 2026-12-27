@@ -1,3 +1,4 @@
+import { installSquare, pavingShader } from './paving.js'
 import { installAvenueLamps } from './additions/avenue-lamp.js'
 import { streetGlow } from './lighting.js'
 import * as T from 'three'
@@ -56,7 +57,7 @@ function terrain(scene, image, planted, night) {
     float grit=grain(floor(m*85.))-.5;
     float speck=patches(m*2.)-.5,wear=patches(m*.26)-.5;
     diffuseColor.rgb*=1.+.095*wear+.05*speck+nearFactor*.15*grit;
-    if(col.g>col.r*1.15 && col.g>col.b*1.32){
+    ${pavingShader}if(col.g>col.r*1.15 && col.g>col.b*1.32){
       float blades=grain(floor(m*vec2(72.,31.)))-.5;
       diffuseColor.rgb*=vec3(.84,.94,1.08)*(1.+.36*wear+.17*speck+nearFactor*.51*blades);
     }else if(col.r>.29&&col.r>col.b*1.14){
@@ -142,7 +143,8 @@ export function landscape(scene) {
     add(x, y + 4.3, z, 0.36, 0.1, 0.36, 0, iron)
   }
   const avenue = installAvenueLamps(scene, city, ground, globes)
-  for (const p of city.lamps) if (!avenue.skip.has(p)) pole(...p)
+  const station = installSquare(scene, globes, light)
+  for (const p of city.lamps) if (!avenue.skip.has(p) && !station.has(p)) pole(...p)
   for (let [x, z] of city.benches) {
     const y = ground(x, z),
       a = r() * Math.PI

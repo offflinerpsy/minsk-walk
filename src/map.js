@@ -1,3 +1,4 @@
+import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, islandSpan, spanWidth } from './geo.js'
 import { views } from './views.js'
 export function canvas(w, h = w) {
@@ -184,7 +185,10 @@ export function paint(c, x, z, r, detail, planted) {
   }
   for (const [k, w, , p] of paths)
     stroke(c, p, w, detail ? ['#cec5b6', '#c8baa6', '#898986', '#707173', '#626569'][k] : '#fffefa')
-  if (close) lanes(c, paths, x, z, r + 14)
+  if (close) {
+    shadeStreet(c, x, z, r)
+    lanes(c, paths, x, z, r + 14)
+  }
   if (detail) tracks(c, rails, close)
   for (const b of city.buildings)
     if (show(b[1][0])) {

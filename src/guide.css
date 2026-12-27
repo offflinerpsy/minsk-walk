@@ -1,0 +1,560 @@
+#more.special {
+  display: flex;
+  color: #14534a;
+  font-weight: 800;
+  letter-spacing: -0.15px;
+  gap: 6px;
+  font-size: 13px;
+}
+#read:hover #more.special {
+  color: var(--accent);
+}
+.guide {
+  width: min(1050px, 95vw);
+  max-height: 94dvh;
+}
+.guide article {
+  max-height: 94dvh;
+}
+.tourguide {
+  display: grid;
+  grid-template-columns: 1.41fr 1fr;
+  align-items: start;
+}
+.guide :where(article) button {
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  color: inherit;
+  background: none;
+}
+.album {
+  position: sticky;
+  top: 0;
+  min-width: 0;
+}
+.photoStage {
+  height: clamp(255px, 49dvh, 470px);
+  position: relative;
+  background: #142827;
+  overflow: hidden;
+}
+#largePhoto {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: zoom-in;
+  touch-action: pan-y;
+}
+#picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.photoStage button:not(#largePhoto),
+#photoCount {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background: #0f201fab;
+  backdrop-filter: blur(6px);
+  height: 39px;
+  width: 39px;
+  border-radius: 50%;
+  top: 50%;
+  translate: 0 -50%;
+}
+.photoStage button:not(#largePhoto):hover {
+  background: #183e3d;
+}
+.photoStage .photoPrev {
+  left: 14px;
+}
+.photoStage .photoNext {
+  right: 14px;
+}
+#photoCount {
+  top: 16px;
+  left: 18px;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.8px;
+  width: auto;
+  translate: none;
+  border-radius: 20px;
+  padding: 0 13px;
+  height: 30px;
+}
+.photoStage #expandPhoto {
+  top: auto;
+  bottom: 15px;
+  right: 14px;
+  translate: none;
+}
+.reel {
+  position: relative;
+  display: flex;
+  gap: 5px;
+  overflow-x: auto;
+  padding: 12px 16px 0;
+  scrollbar-width: thin;
+  scrollbar-color: #c4cfc9 transparent;
+}
+.reel button {
+  flex: 1 0 43px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 2px;
+}
+.reel button[aria-pressed='true'] {
+  border-color: var(--accent);
+}
+.reel button:hover {
+  background: #ecdccc;
+}
+.reel img {
+  border-radius: 6px;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 43px;
+  object-fit: cover;
+  pointer-events: none;
+}
+.legend {
+  padding: 14px 21px 19px;
+}
+#photoText b {
+  font-size: 17px;
+  letter-spacing: -0.3px;
+}
+#photoText p {
+  margin: 5px 0 8px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #435957;
+}
+#photoText div,
+.refs,
+.address {
+  font-size: 12px;
+  color: #576764;
+}
+.guide a {
+  color: #526761;
+  text-underline-offset: 3px;
+}
+.guide a:hover {
+  color: #a3422e;
+}
+.guide #compare {
+  margin-top: 13px;
+  font-size: 13px;
+  width: auto;
+  border-radius: 9px;
+  padding: 9px 11px;
+  font-weight: 800;
+  background: #e4f0e9;
+  color: #144d43;
+}
+.guide #compare:hover {
+  background: #d5e3dc;
+}
+#compare svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.walklist {
+  padding: 29px 26px 16px;
+  border-left: 1px solid #162e291a;
+  max-height: 91dvh;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #b1c2b9 transparent;
+}
+.walklist > small,
+#shotNo,
+.choose {
+  display: block;
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: 1.45px;
+  text-transform: uppercase;
+}
+.walklist h2 {
+  font-size: clamp(23px, 2.3vw, 30px);
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -1px;
+  margin: 7px 26px 8px 0;
+}
+.walklist p {
+  margin: 14px 0 17px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.guide #begin {
+  background: #174943;
+  color: white;
+  border-radius: 15px;
+  min-height: 49px;
+  font-weight: 750;
+  padding: 10px 15px;
+  gap: 9px;
+  text-align: left;
+}
+.guide #begin:hover {
+  background: #26695e;
+}
+#begin span {
+  margin-left: auto;
+  display: block;
+  color: #d8e7e3;
+  font-size: 13px;
+  font-weight: 550;
+  white-space: nowrap;
+}
+.choose {
+  margin: 21px 0 6px;
+  color: #576764;
+}
+.picks button {
+  border-radius: 12px;
+  justify-content: flex-start;
+  padding: 6px;
+  gap: 12px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 800;
+}
+.picks button:hover {
+  background: #eee9dc;
+  color: var(--accent);
+}
+.picks button img {
+  width: 73px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+.picks button small {
+  display: block;
+  font-size: 12px;
+  color: #647573;
+  font-weight: 550;
+  margin-top: 2px;
+}
+.picks button svg {
+  margin-left: auto;
+}
+.refs {
+  margin: 15px 5px 1px;
+}
+.guide.large {
+  max-width: 98vw;
+  width: 1220px;
+}
+.guide.large .tourguide {
+  display: block;
+}
+.large .photoStage {
+  height: 74dvh;
+}
+.large #picture {
+  object-fit: contain;
+}
+.large #largePhoto {
+  cursor: zoom-out;
+}
+.large .walklist,
+.large .reel,
+.large #compare {
+  display: none;
+}
+.large .legend {
+  padding: 12px 22px 15px;
+}
+.large .album {
+  position: static;
+}
+.guided #place,
+.guided #mini,
+.guided nav,
+.guided #pins,
+.guided #zoom,
+.guided.live #stick {
+  display: none;
+}
+.guided #fallback {
+  bottom: auto;
+  left: 50%;
+  right: auto;
+  translate: -50% 0;
+  top: 86px;
+}
+#sequence {
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+  bottom: calc(27px + env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  border-radius: 22px;
+  overflow: hidden;
+  padding: 17px 20px 19px 24px;
+  gap: 24px;
+  width: min(846px, 95vw);
+}
+#shotInfo {
+  display: grid;
+  gap: 3px;
+}
+#shotInfo strong {
+  font-size: 22px;
+  letter-spacing: -0.5px;
+  line-height: 1.25;
+  font-weight: 800;
+}
+#shotHint {
+  color: #4d6461;
+  font-size: 13px;
+  line-height: 1.36;
+}
+.controls {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  flex: none;
+  margin-left: auto;
+}
+.controls button {
+  border-radius: 22px;
+  font-size: 14px;
+  height: 42px;
+  padding: 0 11px;
+  gap: 5px;
+}
+.controls button:hover {
+  background: #f3e5d7;
+}
+#playShot,
+#beforeShot,
+#afterShot {
+  width: 42px;
+}
+#playShot {
+  background: #164a42;
+  color: white;
+}
+#playShot:hover {
+  background: #22665b;
+}
+#leaveShot {
+  color: #425654;
+}
+#shotPhotos {
+  background: #e3ebe6;
+}
+.duration {
+  position: absolute;
+  inset: auto 17px 0;
+  height: 4px;
+  background: #1323211a;
+}
+#shotProgress {
+  background: var(--accent);
+  transform-origin: left;
+  height: 100%;
+}
+@media (max-width: 840px) {
+  .tourguide {
+    display: block;
+  }
+  .guide {
+    width: min(580px, 96vw);
+  }
+  .walklist {
+    max-height: none;
+    overflow: visible;
+    padding: 20px;
+    border-left: 0;
+    border-top: 1px solid #173b341c;
+  }
+  .album {
+    position: static;
+  }
+  .photoStage {
+    height: clamp(190px, 34dvh, 350px);
+  }
+  .legend {
+    padding: 10px 17px 15px;
+  }
+  .reel {
+    padding: 8px 12px 0;
+  }
+  .reel img {
+    height: 36px;
+  }
+  #sequence {
+    display: block;
+    max-width: 420px;
+    padding: 15px 14px;
+    border-radius: 19px;
+  }
+  #shotInfo {
+    text-align: center;
+  }
+  #shotInfo strong {
+    font-size: 19px;
+  }
+  .controls {
+    justify-content: center;
+    margin-top: 11px;
+    gap: 2px;
+  }
+  .controls button {
+    font-size: 13px;
+    padding: 0 8px;
+    height: 39px;
+  }
+  #playShot,
+  #beforeShot,
+  #afterShot {
+    width: 37px;
+  }
+  .guided #fallback {
+    top: calc(69px + env(safe-area-inset-top));
+  }
+}
+@media (max-width: 445px) {
+  #more.special {
+    font-size: 12px;
+  }
+  .guide #begin {
+    font-size: 14px;
+  }
+  .walklist h2 {
+    margin-right: 2px;
+  }
+  .controls button {
+    padding: 0 6px;
+  }
+  .large .photoStage {
+    height: 62dvh;
+  }
+  .guide #compare {
+    text-align: left;
+  }
+  .picks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+  .picks button {
+    display: block;
+    font-size: 13px;
+    padding: 3px;
+  }
+  .picks button img {
+    width: 100%;
+    height: 78px;
+  }
+  .picks button svg {
+    display: none;
+  }
+}
+@media (max-height: 560px) {
+  #shotHint {
+    display: none;
+  }
+  #sequence {
+    padding: 9px 11px 11px;
+    bottom: 19px;
+  }
+  #more.special {
+    font-size: 11px;
+  }
+  .controls {
+    margin-top: 5px;
+  }
+  .guide .album {
+    position: static;
+  }
+  .guide .walklist {
+    max-height: none;
+  }
+}
+.placeIntro {
+  position: relative;
+  --shot-thumb: 88px;
+}
+#playSquare {
+  position: absolute;
+  left: calc(var(--shot-thumb) / 2);
+  top: calc(50% - 7px);
+  translate: -50% -50%;
+  color: white;
+  background: #102926af;
+  width: 40px;
+  height: 40px;
+  border: 1.5px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 1px 4px #172e3055;
+  backdrop-filter: blur(2px);
+}
+#playSquare svg {
+  fill: currentColor;
+  width: 17px;
+  height: 17px;
+}
+#playSquare:hover {
+  background: #164a42;
+  transform: scale(1.08);
+}
+#softMat {
+  display: none;
+}
+@media (max-width: 1080px) {
+  .placeIntro {
+    --shot-thumb: 73px;
+  }
+}
+@media (max-width: 670px) {
+  .placeIntro {
+    --shot-thumb: 62px;
+  }
+  #playSquare {
+    top: calc(50% - 4px);
+    width: 35px;
+    height: 35px;
+  }
+}
+@media (max-height: 600px) {
+  .placeIntro {
+    --shot-thumb: 55px;
+  }
+}
+@media (max-aspect-ratio: 1/1) {
+  body.guided #softMat {
+    display: block;
+    position: absolute;
+    inset: -5%;
+    width: 110%;
+    height: 110%;
+    object-fit: cover;
+    filter: blur(22px) brightness(0.58);
+  }
+  body.guided #still {
+    object-fit: contain;
+    top: 42%;
+    transform: translateY(-50%);
+    height: 65%;
+  }
+}

@@ -10,7 +10,7 @@
 <body>
 <main>
 <canvas id="world" aria-label="Трёхмерная прогулка по Минску"></canvas>
-<img id="still" alt="" hidden>
+<img hidden alt="" id="softMat"><img id="still" alt="" hidden>
 <div id="shade"></div>
 <div id="pins"></div>
 <header>
@@ -28,9 +28,11 @@
 </header>
 <div id="notice" role="status" hidden></div>
 <section id="place" class="glass" aria-label="Выбранное место">
-<button id="read"><img alt="" id="thumb"><span><small id="district"></small><strong id="name"></strong><span id="more">О месте <i data-icon="book"></i></span></span></button>
+<div class="placeIntro"><button id="read"><img alt="" id="thumb"><span><small id="district"></small><strong id="name"></strong><span id="more">О месте <i data-icon="book"></i></span></span></button>
+<button id="playSquare" hidden aria-label="Начать прогулку по Привокзальной площади" title="Прогулка по площади · 1 мин" data-icon="play"></button></div>
 <div class="tourbar"><button id="tour"><i data-icon="route"></i>Экскурсия</button><span id="count"></span><button id="prev" aria-label="Предыдущее место" data-icon="left"></button><button id="next" aria-label="Следующее место" data-icon="right"></button></div>
 </section>
+<section id="sequence" class="glass" aria-label="Прогулка по площади" hidden></section>
 <nav class="glass" aria-label="Режим прогулки">
 <button id="walk"><i data-icon="walk"></i>Пешком</button><button class="on" id="fly"><i data-icon="fly"></i>Полёт</button><button id="map"><i data-icon="map"></i>Карта</button>
 </nav>

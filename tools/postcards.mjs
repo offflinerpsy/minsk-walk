@@ -5,6 +5,11 @@ import { spawn } from 'node:child_process'
 import { mkdtempSync, writeFileSync, readFileSync, mkdirSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import { shots, poseAt } from '../src/square.js'
+const square = !!process.env.SQUARE
+const views = square
+  ? shots.map((s) => ({ id: s.id, air: s.air, pose: poseAt(s, Number(process.env.AT ?? 0.5)) }))
+  : null
 const work = mkdtempSync(join(tmpdir(), 'minsk-frames-'))
 const source = await build({
   stdin: {
@@ -13,7 +18,7 @@ const source = await build({
 import {startWorld} from './src/world.js';
 import {points} from './src/geo.js';
 console.log('geometry');const scene=startWorld(document.createElement('canvas'),()=>{},null,true);
-console.log('drawing');await scene.renderFrames(points.filter(p=>chosen.includes(p.id)),street,phase);
+console.log('drawing');await scene.renderFrames((${JSON.stringify(views)} || points).filter(p=>chosen.includes(p.id)),street,phase);
 `,
   },
   bundle: true,
@@ -24,12 +29,13 @@ console.log('drawing');await scene.renderFrames(points.filter(p=>chosen.includes
 const assets = {}
 for (let f of ['sky.jpg', 'evening.jpg'])
   assets[f] = 'data:image/jpeg;base64,' + readFileSync('public/' + f).toString('base64')
-const ids = JSON.parse(readFileSync('data/places.json')).map((p) => p.id)
+const ids = (views || JSON.parse(readFileSync('data/places.json'))).map((p) => p.id)
 const chosen = process.argv.length > 2 ? process.argv.slice(2) : ids,
   street = !!process.env.STREET,
   phase = Number(process.env.PHASE || 0)
 const out =
-  process.env.FRAMES || 'public/' + (phase === 2 ? 'night/' : '') + (street ? 'street' : 'views')
+  process.env.FRAMES ||
+  (square ? 'public/square' : 'public/' + (phase === 2 ? 'night/' : '') + (street ? 'street' : 'views'))
 mkdirSync(out, { recursive: true })
 let page =
   '<!doctype html><meta charset=utf-8><body><script>onerror=function(e){console.error(e)};onunhandledrejection=function(e){console.error(e.reason)};console.log("loading")</script><script type="module">const chosen=' +
@@ -65,7 +71,13 @@ for await (const line of createInterface({ input: proc.stderr })) {
     continue
   }
   const b = Buffer.from(result[2], 'base64')
-  writeFileSync(join(out, result[1] + (phase === 2 ? '.webp' : '.jpg')), b)
+  writeFileSync(
+    join(
+      out,
+      result[1] + (square ? (phase === 2 ? '-night.webp' : '.webp') : phase === 2 ? '.webp' : '.jpg'),
+    ),
+    b,
+  )
   console.log(result[1], b.length)
   if (++n === chosen.length) {
     proc.kill()

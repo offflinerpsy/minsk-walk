@@ -8,6 +8,18 @@
 
 An open-source 3D walk through central Minsk. Built with Three.js, OpenStreetMap and a local catalogue of photographs. No API key, backend, analytics or external tile service. The current guide is in Russian.
 
+## Версия 0.4 · Привокзальная площадь
+
+[Пройти маршрут за минуту](https://offflinerpsy.github.io/minsk-walk/?walk=square#station) · [Девять фотографий](https://offflinerpsy.github.io/minsk-walk/?photos=square#gates) · [Часы ночью](https://offflinerpsy.github.io/minsk-walk/?view=clock&time=night#gates)
+
+![Улица Кирова со стороны вокзала](public/square/arrival.webp)
+
+На карточке вокзала или Ворот нажмите ▶ для прогулки или «Фото и 6 ракурсов» для галереи. Сравните старую открытку со стеклянным зданием сегодня. От фотографии перейдите к ближайшему по теме виду модели. Точки съёмки и годы различаются. Интерьер и старый вокзал можно увидеть на фотографиях.
+
+Три коротких прохода по тротуарам и три вида с высоты соединены сменой планов. Слева и справа от паузы можно выбрать другой ракурс. В 3D потяните за сцену, чтобы осмотреться самостоятельно. На устройстве без WebGL доступны дневные и ночные кадры, карта и фотографии. При системном ограничении анимаций запуск с карточки и по ссылке останавливает камеру.
+
+[Авторы фотографий](docs/station-sources.md) · [Мощение и свет](docs/visual-study.md) · [Как готовить маршрут](docs/guide.md) · [Исследование пешеходных связей и аналогов](docs/walk-plan.md)
+
 ## Версия 0.3
 
 [Ночная прогулка](https://offflinerpsy.github.io/minsk-walk/?time=night#gates) · [Главпочтамт](https://offflinerpsy.github.io/minsk-walk/#post-office) · [Закат у ГУМа](https://offflinerpsy.github.io/minsk-walk/?time=dusk#gum)

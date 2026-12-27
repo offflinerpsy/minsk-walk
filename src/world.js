@@ -97,7 +97,24 @@ export function startWorld(canvas, frame, ready, offline = false) {
   }
   light(0)
   const quality = qualityWindow()
-  let tier = 0
+  let tier = 0,
+    shotId = null
+  function fitLens() {
+    // Preserve both towers when the phone is held vertically.
+    const wide = shotId === 'arrival' || shotId === 'skyline' || shotId === 'return'
+    const normal = camera.aspect < 1 ? 68 : 55
+    const fov = wide
+      ? Math.min(102, Math.max(normal, (2 * Math.atan(0.605 / camera.aspect) * 180) / Math.PI))
+      : normal
+    if (camera.fov !== fov) {
+      camera.fov = fov
+      camera.updateProjectionMatrix()
+    }
+  }
+  function finishShot() {
+    shotId = null
+    fitLens()
+  }
   function resize() {
     let w = offline ? 1280 : innerWidth,
       h = offline ? 800 : innerHeight
@@ -106,7 +123,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     )
     renderer.setSize(w, h, false)
     camera.aspect = w / h
-    camera.fov = w < h ? 68 : 55
+    fitLens()
     camera.updateProjectionMatrix()
     optics.resize(tier < 2)
   }
@@ -155,6 +172,14 @@ export function startWorld(canvas, frame, ready, offline = false) {
     }
     let [xx, zz] = landing(u, v)
     go(flying ? position(x, z, h) : position(xx, zz, eye), position(a, b, flying ? t : k), immediate)
+  }
+  function present([x, z, h, a, b, t], air, id = null) {
+    if (shotId !== id) {
+      shotId = id
+      fitLens()
+    }
+    flying = !!air
+    go(position(x, z, h), position(a, b, t), true)
   }
   function jump(x, z) {
     if (!flying) [x, z] = landing(x, z)
@@ -288,13 +313,14 @@ export function startWorld(canvas, frame, ready, offline = false) {
         flying = !street
 
         for (const p of list) {
-          visit(p, true)
+          if (p.pose) present(p.pose, p.air)
+          else visit(p, true)
           update(4200)
           console.log(
             'FRAME ' +
               p.id +
               ' ' +
-              (phase === 2
+              (phase === 2 || p.pose
                 ? canvas.toDataURL('image/webp', 0.75)
                 : canvas.toDataURL('image/jpeg', 0.81)),
           )
@@ -305,6 +331,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
   canvas.addEventListener('webglcontextlost', () => renderer.setAnimationLoop(null))
   return {
     visit,
+    present,
+    finishShot,
     jump,
     light,
     mode,

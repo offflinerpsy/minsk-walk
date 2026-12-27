@@ -1,3 +1,5 @@
+import { hasGuide, showGuide } from './guide.js'
+import { shots, shotImage, poseAt } from './square.js'
 import * as T from 'three'
 import { icon } from './icons.js'
 import { startWorld } from './world.js'
@@ -47,6 +49,7 @@ function note(message) {
   noticeTimer = setTimeout(() => ($('notice').hidden = true), 3000)
 }
 function popup(html, klass = '') {
+  dialog.onkeydown = null
   article.innerHTML = html
   dialog.className = klass
   article.scrollTop = 0
@@ -60,7 +63,128 @@ $('close').onclick = close
 dialog.onclick = (e) => {
   if (e.target === dialog) close()
 }
+const launch = new URLSearchParams(location.search)
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)')
+const sequence = $('sequence')
+let reel = null
+function address(view) {
+  try {
+    const url = new URL(location.href)
+    url.hash = place.id
+    url.searchParams.delete('walk')
+    url.searchParams.delete('view')
+    url.searchParams.delete('photos')
+    if (view) url.searchParams.set('view', view)
+    history.replaceState(null, '', url)
+  } catch {}
+}
+function catalogue() {
+  if (reel) setPlaying(false)
+  showGuide({ place, points, popup, link, esc, night: phase === 2, enter: enterShot, active: reel?.idx })
+}
+function presentShot() {
+  const s = shots[reel.idx]
+  const position = poseAt(s, world && !reduceMotion.matches ? reel.ms / 10000 : 0.5)
+  if (world) world.present(position, s.air, s.id)
+  else {
+    const [x, z, , a, b] = position
+    $('still').src = ASSETS[shotImage(s, phase === 2)]
+    $('softMat').hidden = false
+    $('softMat').src = $('still').src
+    $('still').alt = s.title
+    map.update(x, z, Math.atan2(x - a, z - b), place, true)
+  }
+}
+function setPlaying(on) {
+  reel.playing = on
+  reel.last = performance.now()
+  const label = on ? 'Пауза' : reel.ms >= 10000 ? 'Посмотреть заново' : 'Продолжить'
+  $('playShot').setAttribute('aria-label', label)
+  $('playShot').title = label
+  $('playShot').innerHTML = icon(on ? 'pause' : 'play')
+}
+function tick(now) {
+  if (!reel) return
+  const elapsed = Math.max(0, now - reel.last)
+  reel.last = now
+  if (reel.playing && !document.hidden && !dialog.open && $('atlas').hidden && $('results').hidden) {
+    reel.ms += Math.min(500, elapsed)
+    if (reel.ms >= 10000) {
+      if (reel.idx === shots.length - 1) {
+        reel.ms = 10000
+        setPlaying(false)
+        $('shotHint').textContent = 'Прогулка завершена. Выберите другой ракурс или откройте фотографии.'
+      } else {
+        enterShot(reel.idx + 1, true)
+        return
+      }
+    }
+    if (world && !reduceMotion.matches) presentShot()
+    $('shotProgress').style.transform = 'scaleX(' + reel.ms / 10000 + ')'
+  }
+  reel.frame = requestAnimationFrame(tick)
+}
+function enterShot(i, play = false) {
+  if (reel) cancelAnimationFrame(reel.frame)
+  const idx = (i + shots.length) % shots.length,
+    s = shots[idx]
+  stopTour()
+  endSearch()
+  close()
+  world?.reset()
+  place = points.find((p) => p.id === s.place)
+  fly = !!s.air
+  modeMoved = true
+  reel = { idx, ms: play ? 0 : 5000 }
+  card()
+  address(s.id)
+  if (sequence.hidden) {
+    document.body.classList.add('guided')
+    sequence.hidden = false
+    sequence.innerHTML = `<div id="shotInfo" aria-live="polite"><small id="shotNo"></small><strong id="shotTitle"></strong><span id="shotHint"></span></div>
+      <div class="controls">
+        <button id="beforeShot" aria-label="Предыдущий ракурс">${icon('left')}</button>
+        <button id="playShot"></button>
+        <button id="afterShot" aria-label="Следующий ракурс">${icon('right')}</button>
+        <button id="shotPhotos">${icon('photo')} Фото</button>
+        <button id="leaveShot"></button>
+      </div><div class="duration"><div id="shotProgress"></div></div>`
+    $('beforeShot').onclick = () => enterShot(reel.idx - 1, reel.playing)
+    $('afterShot').onclick = () => enterShot(reel.idx + 1, reel.playing)
+    $('playShot').onclick = () => (reel.ms >= 10000 ? enterShot(0, true) : setPlaying(!reel.playing))
+    $('shotPhotos').onclick = catalogue
+    $('leaveShot').onclick = exitShot
+  }
+  $('leaveShot').innerHTML = icon('x') + (world ? 'Свободно' : 'Выйти')
+  $('leaveShot').title = world ? 'Управлять камерой самостоятельно' : 'Закрыть прогулку'
+  $('shotNo').textContent = 'Привокзальная площадь · ' + (idx + 1) + ' / ' + shots.length
+  $('shotTitle').textContent = s.title
+  $('shotHint').textContent = s.detail
+  $('shotProgress').style.transform = 'scaleX(' + reel.ms / 10000 + ')'
+  setPlaying(play)
+  presentShot()
+  reel.frame = requestAnimationFrame(tick)
+}
+function exitShot() {
+  if (!reel) return
+  cancelAnimationFrame(reel.frame)
+  reel = null
+  sequence.hidden = true
+  world?.finishShot()
+  $('softMat').hidden = true
+  document.body.classList.remove('guided')
+  card()
+  address()
+}
+$('playSquare').onclick = () => enterShot(0, !reduceMotion.matches)
+function openLink() {
+  const idx = shots.findIndex((s) => s.id === launch.get('view'))
+  if (launch.get('walk') === 'square') enterShot(0, !reduceMotion.matches)
+  else if (idx !== -1) enterShot(idx)
+  else if (launch.get('photos') === 'square' && hasGuide(place)) catalogue()
+}
 function story() {
+  if (hasGuide(place)) return catalogue()
   let p = place
   popup(
     '<img alt="' +
@@ -110,7 +234,7 @@ function about() {
       (world
         ? '<p>Тяните мышью, чтобы осмотреться. Идите или летите клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. Удерживайте Shift для ускорения. Колесо меняет высоту в полёте. На телефоне используйте круг слева и проводите пальцем по экрану.</p><p><kbd>F</kbd> Сменить режим · <kbd>M</kbd> Карта<br><kbd>T</kbd> Время суток · <kbd>I</kbd> О месте<br><kbd>Q</kbd> Ниже · <kbd>E</kbd> Выше</p>'
         : '<p>В этом браузере не удалось запустить WebGL 2. Открыты заранее отрисованные виды из 3D-сцены. Выбирайте места, переключайтесь между землёй и высотой, сравнивайте с фотографиями. Для свободного движения нужен WebGL 2.</p>') +
-      '<p class="note">Версия 0.3 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
+      '<p class="note">Версия 0.4 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
       link(repo, 'GitHub') +
       ' · ' +
       link(repo + '/blob/main/SOURCES.md', 'Данные и лицензии') +
@@ -123,6 +247,7 @@ $('help').onclick = about
 $('read').onclick = story
 const map = atlas((p) => select(p), jump)
 function jump(x, z) {
+  exitShot()
   if (!world) {
     let p = points.reduce((a, b) => (dist(a, x, z) < dist(b, x, z) ? a : b))
     select(p)
@@ -137,6 +262,11 @@ function jump(x, z) {
 }
 function card() {
   let p = place
+  $('playSquare').hidden = !hasGuide(p)
+  $('more').innerHTML = hasGuide(p)
+    ? icon('photo') + 'Фото и ' + shots.length + ' ракурсов'
+    : 'О месте ' + icon('book')
+  $('more').classList.toggle('special', hasGuide(p))
   $('name').textContent = p.title
   $('district').textContent = district(p)
   $('thumb').src = ASSETS[p.photo]
@@ -168,6 +298,7 @@ function card() {
   }
 }
 function select(p, immediate = false, keep = false) {
+  exitShot()
   if (!keep) stopTour()
   close()
   endSearch()
@@ -175,11 +306,10 @@ function select(p, immediate = false, keep = false) {
   modeMoved = false
   card()
   world?.visit(p, immediate)
-  try {
-    history.replaceState(null, '', '#' + p.id)
-  } catch {}
+  address()
 }
 function switchMode(next) {
+  exitShot()
   if (next === fly) {
     select(place)
     return
@@ -239,7 +369,10 @@ function updateLight() {
 $('time').onclick = () => {
   phase = world ? (phase + 1) % 3 : phase === 2 ? 0 : 2
   updateLight()
-  if (!world) card()
+  if (!world) {
+    if (reel) presentShot()
+    else card()
+  }
   try {
     const url = new URL(location.href)
     if (phase) url.searchParams.set('time', phase === 2 ? 'night' : 'dusk')
@@ -334,6 +467,7 @@ document.addEventListener('pointerdown', (e) => {
 })
 let drag
 app.onpointerdown = (e) => {
+  exitShot()
   app.setPointerCapture(e.pointerId)
   drag = [e.clientX, e.clientY]
 }
@@ -346,6 +480,7 @@ app.onpointermove = (e) => {
 app.onlostpointercapture = () => (drag = null)
 app.onwheel = (e) => {
   e.preventDefault()
+  exitShot()
   const q = clamp(e.deltaY, -180, 180)
   world.translate(0, fly ? -0.03 * q : -0.019 * q, fly ? 0.053 * q : 0)
 }
@@ -376,6 +511,7 @@ stick.onlostpointercapture = () => {
 addEventListener('keydown', (e) => {
   if (dialog.open || e.metaKey || e.ctrlKey || e.altKey) return
   if (e.code === 'Escape') {
+    if ($('atlas').hidden && $('results').hidden) exitShot()
     map.hide()
     endSearch()
     stopTour()
@@ -391,6 +527,19 @@ addEventListener('keydown', (e) => {
     e.preventDefault()
     $('mobileSearch').click()
     return
+  }
+  if (reel) {
+    if (['ArrowLeft', 'ArrowRight'].includes(e.code)) {
+      e.preventDefault()
+      if (!e.repeat) enterShot(reel.idx + (e.code === 'ArrowLeft' ? -1 : 1), reel.playing)
+      return
+    }
+    if (e.code === 'Space' && !e.target.closest('button')) {
+      e.preventDefault()
+      if (!e.repeat) $('playShot').click()
+      return
+    }
+    if (world && /^(Key[WASDEQ]|ArrowUp|ArrowDown)$/.test(e.code)) exitShot()
   }
   if (!e.repeat && e.code === 'KeyF') switchMode(!fly)
   if (!e.repeat && e.code === 'KeyT') $('time').click()
@@ -426,6 +575,7 @@ let lastPin = 0
 function frame(cam, seq, travel) {
   if (!world) return
   const { x, z } = cam.position
+  if (reel) serial = seq
   if (seq !== serial) {
     serial = seq
     modeMoved = true
@@ -437,7 +587,7 @@ function frame(cam, seq, travel) {
     }
   }
   map.update(x, z, cam.rotation.y, place)
-  if (performance.now() - lastPin < 80) return
+  if (reel || performance.now() - lastPin < 80) return
   lastPin = performance.now()
   let used = []
   for (let [i, p] of points.entries()) {
@@ -487,6 +637,10 @@ function stillMode() {
   $('pins').hidden = true
   $('loading').hidden = true
   card()
+  if (reel) {
+    presentShot()
+    $('leaveShot').innerHTML = icon('x') + 'Выйти'
+  }
 }
 function start() {
   if (!app.getContext('webgl2', { antialias: true, powerPreference: 'high-performance' })) {
@@ -511,8 +665,17 @@ function start() {
 }
 $('still').onpointerdown = (e) => (drag = [e.clientX, e.clientY])
 $('still').onpointerup = (e) => {
-  if (drag && Math.abs(drag[0] - e.clientX) > 45) step(Math.sign(drag[0] - e.clientX))
+  if (drag && Math.abs(drag[0] - e.clientX) > 45) {
+    const dir = Math.sign(drag[0] - e.clientX)
+    if (reel) enterShot(reel.idx + dir, reel.playing)
+    else step(dir)
+  }
   drag = null
 }
 card()
-requestAnimationFrame(() => requestAnimationFrame(start))
+requestAnimationFrame(() =>
+  requestAnimationFrame(() => {
+    start()
+    openLink()
+  }),
+)
