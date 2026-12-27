@@ -18,6 +18,7 @@ export const studies = new Map([
     [
       { facing: -1.915, length: 18.69, kind: 'river' },
       { facing: -0.339, length: 9.01, kind: 'gable' },
+      { facing: 2.7468, length: 12.96, kind: 'street-return' },
     ],
   ],
 ])
@@ -36,7 +37,7 @@ export function makeElevation(kind, width) {
   const wall = museum ? 0xe4d6c3 : 0xf1cea2,
     shade = 0xa99b86
   const darkRoof = 0x5c3931
-  const size = kind === 'zybitskaya' ? 86.1 : museum ? 18.79 : kind === 'river' ? 18.69 : 9.01
+  const size = kind === 'zybitskaya' ? 86.1 : museum ? 18.79 : kind === 'river' ? 18.69 : kind === 'street-return' ? 12.96 : 9.01
   g.scale.x = width / size
   function box(c, x, y, z, w, h, d, shape = cube) {
     if (!materials.has(c)) materials.set(c, new T.MeshLambertMaterial({ color: c }))
@@ -142,6 +143,19 @@ export function makeElevation(kind, width) {
     }
     box(white, 0, y, 0.19, w + 0.22, 0.18, 0.48)
     box(shade, 0, y - 0.14, 0.145, w + 0.11, 0.09, 0.34)
+  }
+  // 2018 Ludvig14, looking at the hip below the chimney: four narrow upper
+  // openings and lower, shorter basement lights. Keep OSM footprint; outlines
+  // approximate the photograph, not measured openings or current shop fittings.
+  if (kind === 'street-return') {
+    box(wall, 0, 2.7, -0.05, size, 7.4, 0.17)
+    box(0xb18e75, 0, 0.3, 0.035, size, 1.57, 0.10)
+    for (const [x,y,w,h] of [[-4.78,4.49,.78,1.48],[-2.78,4.56,.73,1.42],[.19,4.66,.71,1.52],[3.51,4.81,.86,1.64],[-4.87,.91,.72,1.06],[-2.88,.97,.75,1.11],[.35,1.02,.91,1.08],[2.77,1.12,.79,1.16],[4.13,1.16,.83,1.19]]) {
+      sash(x,y,w,h)
+    }
+    box(putty,0,6.22,.12,size,.16,.29)
+    box(white,0,6.33,.11,size+.12,.09,.37)
+    return g
   }
   if (kind === 'zybitskaya') {
     // Mercure frontage (2019). Three varying street volumes on the 86m
@@ -328,9 +342,10 @@ export function makeElevation(kind, width) {
       }
       for (let j = 0; j < 3; j++) {
         const x = -1.6 + j * 2.41
-        box(darkRoof, x, 7.47, -2.41, 1.18, 1.14, 1.54)
-        box(metal, x, 7.49, -1.59, 0.84, 0.82, 0.15)
-        box(0x97392f, x, 8.08, -2.37, 1.48, 0.13, 2.61).rotation.x = 0.105
+        box(0xcf9882, x, 7.88, -2.0, 1.18, 1.42, 1.64)
+        box(putty, x, 7.93, -1.16, 0.94, 0.86, 0.14)
+        box(glass, x, 7.94, -1.07, 0.77, 0.71, 0.09)
+        box(0xb24c3f, x, 8.61, -2.06, 1.48, 0.14, 2.64).rotation.x = 0.105
       }
     } else {
       pediment(6.4, 9, 3.23)

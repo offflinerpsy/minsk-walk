@@ -82,6 +82,11 @@ for (const v of visits) {
       assert.ok(view.pose.every(Number.isFinite))
       assert.notDeepEqual(view.pose.slice(0, 3), view.pose.slice(3))
       poses.add(view.pose.join(','))
+      if (view.documentary) {
+        assert.equal(visitPoster(v.id, i), view.match)
+        assert.equal(visitPoster(v.id, i, true), view.match, 'do not fabricate a night version of a photograph')
+        continue
+      }
       const [day, night] = [false, true].map((dark) => {
         const path = visitPoster(v.id, i, dark)
         assert.equal(path, 'visits/' + v.id + '-' + (i + 1) + (dark ? '-night' : '') + '.webp')

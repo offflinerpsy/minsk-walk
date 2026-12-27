@@ -37,7 +37,7 @@ export function buildSpan() {
     L = lengthOfSpan
   g.position.set(x, 0, z)
   g.rotation.y = -Math.atan2(z1 - z, x1 - x)
-  const panels = new T.InstancedMesh(railing(), new T.MeshLambertMaterial({ color: 0x697783 }), n * 2)
+  const panels = new T.InstancedMesh(railing(), new T.MeshLambertMaterial({ color: 0x82949c, emissive: 0x0d1218 }), n * 2)
   const border = spanWidth / 2 - 0.07
   for (let i = 0; i < n; i++) {
     const a = deckAt(i / n),

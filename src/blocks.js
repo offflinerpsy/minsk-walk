@@ -11,6 +11,7 @@ import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
 import { extra } from './extra.js'
 import { front } from './fronts.js'
+import { makeYard, yardBuilding } from './trinityCourt.js'
 import { elevation, makeElevation, museumID, riverHouseID } from './oldfront.js'
 const fronts = new Map([
   [25387321, [-110.75, 312.75, -1.073]],
@@ -259,6 +260,8 @@ function block(b, shell, trim, facades) {
   let [id, rings, height, levels, old, hip, , tags = {}] = b
   const r = rand(id),
     s = styleFor(b, r)
+  // Pink courtyard return beside the blue-grey elevation (p28/p45).
+  if (id === 25327492) s.wall = 0xdab5ab
   if (id === 25327517) {
     height = 5.4
     levels = 1
@@ -280,6 +283,7 @@ function block(b, shell, trim, facades) {
       outline[longest].distanceTo(outline[(longest + 1) % outline.length])
     )
       longest = i
+  if (id === yardBuilding) facades.add(makeYard(base))
   for (const loop of loops) {
     for (let i = 0; i < loop.length; i++) {
       const { x, y: z } = loop[i],
@@ -290,6 +294,7 @@ function block(b, shell, trim, facades) {
         v = (Z - z) / length,
         mx = (x + X) / 2,
         mz = (z + Z) / 2
+      if (id === yardBuilding && loop === outline && i < 5) continue // composite courtyard elevation
       const study = loop === outline && elevation(id, length, u, v)
       const model = study
         ? makeElevation(study, length)
@@ -519,7 +524,7 @@ function block(b, shell, trim, facades) {
       c.y / 4,
     )
   }
-  const slope = [25431428, 25431445].includes(id) ? 0.12 : old ? 0.54 : 0.39
+  const slope = [25431428, 25431445].includes(id) ? 0.12 : id === riverHouseID ? 0.76 : old ? 0.54 : 0.39
   if (hip) for (const face of hip[1]) shell.roof(hip[0], face, top, slope, s.roof, s.roofKind + 0.4)
   if (!anchor || s.utility || fronts.has(id) || height < 5) return
   const edge = outline[longest],
@@ -547,6 +552,14 @@ function block(b, shell, trim, facades) {
     const [x, z, h] = hip[0].reduce((a, b) => (a[2] > b[2] ? a : b))
     if (h < 1.4) return
     let y = top + slope * h
+    if (id === riverHouseID) {
+      // Staravilenskaya 2: pale square chimney with a thin red cap in the
+      // Ludvig14 street photo. Keep the mapped roof ridge and footprint.
+      // Shaft starts 0.78 m lower; its cap and exposed silhouette stay put.
+      stack(x + 0.65, z - 1.86, y - 2.13, 0.92, 0.83, 3.63, 0xf2e6d0, 0xb8aa98)
+      stack(x + 0.65, z - 1.86, y + 1.5, 1.07, 0.97, 0.14, 0x963c35, 0x673c36)
+      return
+    }
     stack(x, z, y - 0.6, 1, 0.62, 1.68, 0xc5b6a3, 0x766e67)
     stack(x, z, y + 1.06, 1.17, 0.76, 0.15, 0x8f857b, 0x605954)
   } else if (area > 120 && levels >= 3) {
@@ -710,6 +723,14 @@ function bake(scene, g, stonework, panes) {
   const mesh = new T.Mesh(geometry, stonework)
   mesh.castShadow = mesh.receiveShadow = true
   scene.add(mesh)
+}
+
+// Expose the exact batch triangles used by the renderer for single-footprint
+// geometric QA, without instantiating textures, a WebGL context or a whole city.
+export function buildingBatches(b) {
+  const shell=new Batch(), trim=new Batch(), facades=new T.Group()
+  block(b,shell,trim,facades)
+  return {shell,trim,facades}
 }
 export function blocks(scene, skies, clock = { value: 0 }) {
   const sky = { value: skies[0] },

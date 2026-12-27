@@ -102,3 +102,17 @@
 | Ворота Минска | [Если встать под карнизом](public/gallery/gates-sculptures.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2.jpg>) |
 | Ворота Минска | [Из зала вокзала](public/gallery/gates-through-glass.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2_%D0%B2%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4_%D0%B7_%D0%B2%D0%B0%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0.jpg>) |
 | Ворота Минска | [Улица перед башнями](public/gallery/gates-square.jpg) | Wowan1978 · 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:Gate_of_Minsk_architectural_ensemble_at_Pryvakzalnaya_Square.jpg>) |
+
+## Троицкое предместье · виртуальный визит
+
+Копии уменьшены и перекодированы без кадрирования. Снимки используются для сравнения, не для подтверждения текущего доступа.
+
+| Файл в `public/gallery/` | Автор, дата и лицензия | Карточка источника |
+| --- | --- | --- |
+| `trinity-2-river.jpg` | This is Andy, 27.10.2019 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Старовиленская, 2, со стороны воды](https://commons.wikimedia.org/wiki/File:Минск,_Троицкое_предместье_(Старовиленская_улица,_2).jpg) |
+| `trinity-2-street.jpg` | Ludvig14, 06.08.2018 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Старовиленская, 2, из квартала](https://commons.wikimedia.org/wiki/File:Minsk_Starovilenskaya2_001_3774.jpg) |
+| `trinity-yard.jpg` | Homoatrox, 24.02.2020 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Двор](https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p45.jpg) |
+| `trinity-bridge.jpg` | Nasta Falei, 03.10.2010 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Боковой профиль Горбатого моста](https://commons.wikimedia.org/wiki/File:Минск_Беларусь_Немига.jpg) |
+| `trinity-2-gable.jpg` | Eugene Zelenko, 21.09.2023 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Фронтон дома № 2](https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Old_Wilno_Street_2-1.jpg) |
+| `trinity-yard-p28.jpg` | Homoatrox, 24.02.2020 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Лестница во дворе, p28](<https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p28.jpg>) |
+| `trinity-bank-low.jpg` | Homoatrox, 31.05.2019 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Низкий противоположный берег](<https://commons.wikimedia.org/w/index.php?oldid=1064780944>) |
