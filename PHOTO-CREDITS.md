@@ -1,0 +1,29 @@
+# Минск. Источники фотографий и координат
+
+У каждой фотографии собственная лицензия. Лицензия программного кода на снимки не распространяется. В проект включены уменьшенные копии из Wikimedia Commons шириной 960 пикселей. Они показывают город на момент съёмки. Дата и доступные разрешения приведены на странице каждого снимка.
+
+Для повторного использования укажите автора, название, ссылку на источник и лицензию. Если вы меняли фотографию, опишите изменения. Для работ с пометкой BY-SA сохраняйте условия ShareAlike.
+
+| Место | Фотография на Wikimedia Commons | Автор | Лицензия | Координаты |
+| --- | --- | --- | --- | --- |
+| Площадь Свободы | [Minsk Freedom square.jpg](<https://commons.wikimedia.org/wiki/File:Minsk_Freedom_square.jpg>) | Maks Karochkin | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [53.903289, 27.556542](<https://commons.wikimedia.org/wiki/Category:Svabody_Square,_Minsk>) |
+| Минская ратуша | [Miensk - Ratuša.jpg](<https://commons.wikimedia.org/wiki/File:Miensk_-_Ratu%C5%A1a.jpg>) | Zedlik | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [53.90355, 27.556119](<https://commons.wikimedia.org/wiki/Category:City_Hall,_Minsk>) |
+| Костёл Девы Марии | [Archcathedral of Name of the Blessed Virgin Mary in Minsk.jpg](<https://commons.wikimedia.org/wiki/File:Archcathedral_of_Name_of_the_Blessed_Virgin_Mary_in_Minsk.jpg>) | DBatura | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [53.903131, 27.554611](<https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Archcathedral_of_Name_of_the_Blessed_Virgin_Mary_in_Minsk>) |
+| Гостиный двор | [Minsk SvobodySquare4 001 1603.jpg](<https://commons.wikimedia.org/wiki/File:Minsk_SvobodySquare4_001_1603.jpg>) | Ludvig14 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [53.904175, 27.555672](<https://commons.wikimedia.org/wiki/Category:Hasciny_dvor_(Minsk)>) |
+| Свято-Духов собор | [Holy Spirit Cathedral in Minsk.jpg](<https://commons.wikimedia.org/wiki/File:Holy_Spirit_Cathedral_in_Minsk.jpg>) | Insider | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [53.905, 27.556111](<https://commons.wikimedia.org/wiki/Category:Cathedral_of_Holy_Spirit_in_Minsk>) |
+| Костёл Святого Иосифа | [Minsk SaintJosephChurch 001 1642.jpg](<https://commons.wikimedia.org/wiki/File:Minsk_SaintJosephChurch_001_1642.jpg>) | Ludvig14 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [53.9048, 27.556833](<https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Joseph,_Minsk>) |
+| Дом Ваньковичей | [Belarus-Minsk-Manor of Vankovich Family in Upper Town-1.jpg](<https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Manor_of_Vankovich_Family_in_Upper_Town-1.jpg>) | Hanna Zelenko | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [53.905075, 27.559981](<https://commons.wikimedia.org/wiki/Category:House_of_Wa%C5%84kowicz_family_in_Minsk>) |
+| Музыкальный переулок | [Masons house (Minsk) p02.jpg](<https://commons.wikimedia.org/wiki/File:Masons_house_(Minsk)_p02.jpg>) | Homoatrox | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [53.905219, 27.559469](<https://commons.wikimedia.org/wiki/Category:Mason's_House>) |
+| Зыбицкая улица | [Zybickaja street (Minsk) October 2019.jpg](<https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_October_2019.jpg>) | Homoatrox | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [53.905844, 27.558753](<https://commons.wikimedia.org/wiki/Category:Zybickaja_Street>) |
+| Музей Максима Богдановича | [Trajeckaje pradmiescie (Minsk, February 2020) p36.jpg](<https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p36.jpg>) | Homoatrox | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [53.9081, 27.556](<https://commons.wikimedia.org/wiki/Category:Maksim_Bahdanovich_Museum,_Minsk>) |
+| Троицкое предместье | [Траецкае прадмесце з вышыні.jpg](<https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%B0%D0%B5%D1%86%D0%BA%D0%B0%D0%B5_%D0%BF%D1%80%D0%B0%D0%B4%D0%BC%D0%B5%D1%81%D1%86%D0%B5_%D0%B7_%D0%B2%D1%8B%D1%88%D1%8B%D0%BD%D1%96.jpg>) | Vadim Sazanovich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [53.908533, 27.555983](<https://commons.wikimedia.org/wiki/Category:Trajeckaje_pradmiescie>) |
+| Остров слёз | [Bridge Island of Tears Ulitsa Storozhovskaya Minsk.JPG](<https://commons.wikimedia.org/wiki/File:Bridge_Island_of_Tears_Ulitsa_Storozhovskaya_Minsk.JPG>) | Herbert wie | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [53.909883, 27.554589](<https://commons.wikimedia.org/wiki/Category:Island_of_Tears,_Minsk>) |
+| Большой театр Беларуси | [Minsk ParizhskoyKommuny1 001 4213.jpg](<https://commons.wikimedia.org/wiki/File:Minsk_ParizhskoyKommuny1_001_4213.jpg>) | Ludvig14 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [53.910278, 27.561389](<https://commons.wikimedia.org/wiki/Category:Opera_and_Ballet_Theatre,_Minsk>) |
+
+Координаты в WGS 84 взяты из карточек Wikidata на страницах категорий Wikimedia Commons и округлены до шести десятичных знаков. Значки отмечают здания, ансамбли и участки улиц. Для навигации к входу сверяйтесь с актуальной городской картой.
+
+# Прогулка и история города
+
+Описание каждого места написано для проекта. Материалы о реставрации Верхнего города и Троицкого предместья сверены по научно-реставрационному отчёту Сергея Багласова [«Возрождение исторического центра Минска. 1980–2016 гг.»](https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf). Остальные источники указаны в поле `sources` каждой карточки.
+
+Состояние подборки на 27 декабря 2026 года.

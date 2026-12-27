@@ -1,2 +1,5 @@
-# minsk-walk
-An open-source 3D walk through Minsk · Прогулка по Минску на Three.js и OpenStreetMap
+# Мінск · Minsk Walk
+
+Открытая браузерная 3D-прогулка по центру Минска. Three.js, OpenStreetMap, фотографии и короткие истории. Первый район охватывает Верхний город, Троицкое предместье и Свислочь.
+
+[Источники и лицензии](SOURCES.md) · [Архитектура](docs/architecture.md) · [Большой театр и остров Слёз](docs/extra.md)
