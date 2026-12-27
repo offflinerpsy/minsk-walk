@@ -547,6 +547,13 @@ function block(b, shell, trim, facades) {
     const [x, z, h] = hip[0].reduce((a, b) => (a[2] > b[2] ? a : b))
     if (h < 1.4) return
     let y = top + slope * h
+    if (id === riverHouseID) {
+      // Staravilenskaya 2: pale square chimney with a thin red cap in the
+      // Ludvig14 street photo. Keep the mapped roof ridge and footprint.
+      stack(x, z, y - 0.52, 0.82, 0.75, 1.82, 0xf2e6d0, 0xb8aa98)
+      stack(x, z, y + 1.3, 0.98, 0.89, 0.13, 0x963c35, 0x673c36)
+      return
+    }
     stack(x, z, y - 0.6, 1, 0.62, 1.68, 0xc5b6a3, 0x766e67)
     stack(x, z, y + 1.06, 1.17, 0.76, 0.15, 0x8f857b, 0x605954)
   } else if (area > 120 && levels >= 3) {
