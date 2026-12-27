@@ -1,3 +1,4 @@
+import { stairBlocks } from './trinityFootprint.js'
 import { createUnderpasses } from './underpasses.js'
 import city from '../data/city.json' with { type: 'json' }
 import levels from '../data/heights.json' with { type: 'json' }
@@ -121,7 +122,7 @@ export function inRiver(x, z) {
   return c
 }
 export const wet = (x, z) => inRiver(x, z) && !bridge(x, z)
-export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z)
+export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !stairBlocks(x, z) && !houseAt(x, z) && !wet(x, z)
 export function landing(x, z) {
   x = clamp(x, -edge + 1, edge - 1)
   z = clamp(z, -edge + 1, edge - 1)

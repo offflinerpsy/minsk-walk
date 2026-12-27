@@ -1,11 +1,12 @@
 // Courtyard-facing study. Local +X points to the right in Homoatrox's p28;
 // +Z points out into the yard. Dimensions are estimates, not a cadastral survey.
 import * as T from 'three'
+import { roadHeight } from './curbs.js'
+import { cx, cz, yaw, width as w, lowerStair, yardWorld } from './trinityFootprint.js'
 export const yardBuilding = 25327485
-const south = [.1,-186.6], north = [6.1,-198.7]
 export function makeYard(base) {
   const g = new T.Group(), cube = new T.BoxGeometry(), materials = new Map()
-  const dx=north[0]-south[0], dz=north[1]-south[1], w=Math.hypot(dx,dz), a=-w/2, b=w/2
+  const a=-w/2, b=w/2
   const wall=0xb1b8be, white=0xece7dd, band=0x914928, frame=0x593d2d, iron=0x252d34
   function mesh(col,geometry) {
     if(!materials.has(col)) materials.set(col,new T.MeshLambertMaterial({color:col}))
@@ -16,7 +17,7 @@ export function makeYard(base) {
   }
   function rail(x0,y0,x1,y1,z,thick=.055) {
     const o=box(iron,(x0+x1)/2,(y0+y1)/2,z,Math.hypot(y1-y0,x1-x0),thick,thick)
-    o.rotation.z=Math.atan2(y1-y0,x1-x0)
+    o.rotation.z=Math.atan2(y1-y0,x1-x0); return o
   }
   function window(x,y,w,h,wood=frame) {
     box(wood,x,y,.125,w+.08,h+.08,.095); box(0x34424a,x,y,.182,w-.05,h-.07,.035)
@@ -62,20 +63,32 @@ export function makeYard(base) {
     const m=mesh(white,new T.ExtrudeGeometry(brace,{depth:.15,bevelEnabled:false,curveSegments:12}))
     m.position.set(x0,level-.36,1.39)
   }
-  function flight(x0,y0,x1,y1,front) {
+  function flight(x0,y0,x1,y1,front,grounded=false) {
     const n=12
     for(const z of [front-.87,front]) {
-      rail(x0,y0-.05,x1,y1-.05,z,.075);rail(x0,y0+.7,x1,y1+.7,z,.054)
+      const stringer=rail(x0,y0-.05,x1,y1-.05,z,.075)
+      if(grounded)stringer.name='lower-stringer'
+      rail(x0,y0+.7,x1,y1+.7,z,.054)
       for(let i=0;i<=n;i+=3){const t=i/n;box(iron,x0+(x1-x0)*t,y0+(y1-y0)*t+.32,z,.042,.74,.042)}
     }
-    for(let i=1;i<=n;i++)box(iron,x0+(x1-x0)*(i-.5)/n,y0+(y1-y0)*i/n,front-.435,Math.abs(x1-x0)/n+.04,.052,.92)
+    for(let i=1;i<=n;i++) {
+      const x=x0+(x1-x0)*(i-.5)/n, y=y0+(y1-y0)*i/n
+      if(grounded && i===1) {
+        // The first riser has a full bearing on the sloped terrain; do not
+        // drop the balcony or leave a floating plate above the stringer ends.
+        const bottom=y0-.06, top=y+.026
+        box(iron,x,(top+bottom)/2,front-.435,Math.abs(x1-x0)/n+.04,top-bottom,.92).name='lower-first-step'
+      } else box(iron,x,y,front-.435,Math.abs(x1-x0)/n+.04,.052,.92)
+    }
   }
-  flight(a+3.28,-.19,a+1.44,level,2.52)
+  const {toe,top,front,depth}=lowerStair
+  const low=Math.min(...[front,front-depth].map(z=>roadHeight(...yardWorld(toe,z))))-base-.018
+  flight(toe,low,top,level,front,true)
   box(iron,a+1,level,1.89,1.55,.12,1.46)
   flight(a+3.64,level,a+1.78,attic,z1)
   box(white,a+1.67,5.87,.1,.86,1.29,.20);box(frame,a+1.67,5.86,.24,.68,1.17,.05)
   // Flush with the southern and northern OSM vertices; jogs in the middle are
   // represented by the continuous upper frontage, not added walkable ground.
-  g.position.set((south[0]+north[0])/2,base,(south[1]+north[1])/2)
-  g.rotation.y=Math.atan2(dz/w,-dx/w);return g
+  g.position.set(cx,base,cz)
+  g.rotation.y=yaw;return g
 }

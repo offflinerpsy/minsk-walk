@@ -42,6 +42,10 @@ const views = visit
 if (visit === 'trinity' && process.env.EVIDENCE === 'chimney') {
   views.push({id:'trinity-chimney-seat',pose:[-130.05,-115.36,1.65,-118.27,-97.43,10.8],lens:3.5})
 }
+// Low inspection camera, aimed at the foot of the lower stair (not a visitor stop).
+if (visit === 'trinity' && process.env.EVIDENCE === 'stairs') {
+  views.push({id:'trinity-stair-seat',pose:[-1.1444,-195.8407,.58,2.886,-196.9117,.25],lens:1.6})
+}
 const work = mkdtempSync(join(tmpdir(), 'minsk-frames-'))
 const source = await build({
   stdin: {
