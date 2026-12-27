@@ -31,7 +31,7 @@ const chosen = process.argv.length > 2 ? process.argv.slice(2) : ids,
 const out = process.env.FRAMES || 'public/views'
 mkdirSync(out, { recursive: true })
 let page =
-  '<!doctype html><body><script>onerror=function(e){console.error(e)};onunhandledrejection=function(e){console.error(e.reason)};console.log("loading")</script><script type="module">const chosen=' +
+  '<!doctype html><meta charset=utf-8><body><script>onerror=function(e){console.error(e)};onunhandledrejection=function(e){console.error(e.reason)};console.log("loading")</script><script type="module">const chosen=' +
   JSON.stringify(chosen) +
   ',street=' +
   street +
@@ -54,7 +54,7 @@ const proc = spawn(process.env.CHROME || 'chromium', [
   '--enable-logging=stderr',
   'file://' + join(work, 'frames.html'),
 ])
-const timer = setTimeout(() => proc.kill(), 420000)
+const timer = setTimeout(() => proc.kill(), 900000)
 const { createInterface } = await import('node:readline')
 let n = 0
 for await (const line of createInterface({ input: proc.stderr })) {

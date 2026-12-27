@@ -1,105 +1,241 @@
-import { city, R, rand } from './geo.js'
+import { city, R, rand, clamp, inRiver } from './geo.js'
+import { views } from './views.js'
 export function canvas(w, h = w) {
-  let c = document.createElement('canvas')
+  const c = document.createElement('canvas')
   c.width = w
   c.height = h
   return c.getContext('2d')
 }
-const roads = [...city.roads].sort((a, b) => a[0] - b[0])
-function line(ctx, p) {
-  ctx.moveTo(p[0], p[1])
-  for (let i = 2; i < p.length; i += 2) ctx.lineTo(p[i], p[i + 1])
+const roads = city.roads
+  .map((way) =>
+    way[0] === 3 &&
+    /^(Зыбицкая улица|улица Кирилла и Мефодия|улица Герцена|Музыкальный переулок)$/.test(way[4])
+      ? [1, ...way.slice(1)]
+      : way,
+  )
+  .sort((a, b) => a[2] - b[2] || a[0] - b[0])
+const bounds = new WeakMap()
+function visible(p, x, z, r) {
+  let b = bounds.get(p)
+  if (!b) {
+    b = [Infinity, Infinity, -Infinity, -Infinity]
+    for (let i = 0; i < p.length; i += 2) {
+      b[0] = Math.min(b[0], p[i])
+      b[2] = Math.max(b[2], p[i])
+      b[1] = Math.min(b[1], p[i + 1])
+      b[3] = Math.max(b[3], p[i + 1])
+    }
+    bounds.set(p, b)
+  }
+  return b[0] < x + r && b[1] < z + r && b[2] > x - r && b[3] > z - r
 }
-function area(ctx, rings, color, border, width) {
-  ctx.beginPath()
-  for (let p of rings) {
-    line(ctx, p)
-    ctx.closePath()
+function line(c, p) {
+  c.moveTo(p[0], p[1])
+  for (let i = 2; i < p.length; i += 2) c.lineTo(p[i], p[i + 1])
+}
+function area(c, rings, color, border, width) {
+  c.beginPath()
+  for (const p of rings) {
+    line(c, p)
+    c.closePath()
   }
   if (border) {
-    ctx.strokeStyle = border
-    ctx.lineWidth = width
-    ctx.stroke()
+    c.strokeStyle = border
+    c.lineWidth = width
+    c.stroke()
   }
-  ctx.fillStyle = color
-  ctx.fill('evenodd')
+  c.fillStyle = color
+  c.fill('evenodd')
 }
-// A common vector base keeps the compass, large map and ground in register.
-export function drawMap(detail = false) {
-  const scale = detail ? 1.28 : 0.96,
-    C = canvas(2 * R * scale),
-    r = rand(756)
-  C.scale(scale, scale)
-  C.translate(R, R)
-  C.fillStyle = detail ? '#c6bdb0' : '#f1ecdf'
-  C.fillRect(-R, -R, R * 2, R * 2)
-  C.lineJoin = 'round'
-  C.lineCap = 'round'
-  for (let p of city.grass) area(C, p, detail ? '#849951' : '#b3cda0')
-  for (let p of city.paved) area(C, p, detail ? '#c0b9ad' : '#fcfaf6')
-  for (let p of city.pools) area(C, p, detail ? '#6d9ca2' : '#8cc5cf', '#ded6c4', 1)
-  for (let p of city.water)
-    area(C, p, detail ? '#477f8a' : '#87c7d5', detail ? '#8f8679' : '#a6babe', 2.8)
-  for (let layer = 0; layer < 2; layer++)
-    for (let [k, w, b, p] of roads) {
-      if (!layer && k < 2 && !b) continue
-      C.beginPath()
-      line(C, p)
-      C.lineWidth = w + (layer ? 0 : b ? 1.6 : k === 4 ? 5 : 2.2)
-      C.strokeStyle = !layer
-        ? detail
-          ? '#b6b1a8'
-          : '#d8d1c3'
-        : detail
-          ? ['#d4cabc', '#cdbdaa', '#98958e', '#77787b', '#696a6e'][k]
-          : '#fffefa'
-      C.stroke()
+function stroke(c, p, w, color) {
+  c.beginPath()
+  line(c, p)
+  c.lineWidth = w
+  c.strokeStyle = color
+  c.stroke()
+}
+// Horizontal offset at each vertex, with a bounded join for tight curves.
+function offset(p, d) {
+  const out = []
+  for (let i = 0; i < p.length; i += 2) {
+    const a = Math.max(0, i - 2),
+      b = Math.min(p.length - 2, i + 2)
+    const dx = p[b] - p[a],
+      dz = p[b + 1] - p[a + 1],
+      t = d / (Math.hypot(dx, dz) || 1)
+    out.push(p[i] - dz * t, p[i + 1] + dx * t)
+  }
+  return out
+}
+function lanes(c, roads, x, z, r) {
+  c.lineCap = 'butt'
+  const drives = roads.filter(([k, w]) => k >= 3 && w >= 5)
+  for (const [, w, , p, , lanes, oneway] of drives) {
+    const count = clamp(lanes || Math.round(w / 3.45), 1, 8)
+    if (p.length === 4 && Math.hypot(p[0] - p[2], p[1] - p[3]) < 5) continue
+    for (let i = 1; i < count; i++) {
+      const center = !oneway && i * 2 === count && count > 2
+      c.setLineDash(center ? [] : [3, 6])
+      stroke(c, offset(p, w * (i / count - 0.5)), 0.155, '#eee9da')
+      if (center) stroke(c, offset(p, 0.31), 0.135, '#eee9da')
     }
-  if (detail) {
-    C.setLineDash([3.6, 6])
-    C.strokeStyle = '#d3cfc1'
-    C.lineWidth = 0.43
-    for (let [k, w, , p] of roads)
-      if (k >= 3 && w > 5) {
-        C.beginPath()
-        line(C, p)
-        C.stroke()
+    c.setLineDash([])
+    if (w >= 8)
+      for (const side of [-1, 1]) stroke(c, offset(p, side * (w * 0.5 - 0.37)), 0.132, '#d5d3c9')
+  }
+  for (const [a, b] of city.crossings) {
+    if (Math.abs(a - x) > r || Math.abs(b - z) > r) continue
+    let best = 1.6,
+      heading,
+      width
+    for (const [, w, , p] of drives)
+      for (let i = 2; i < p.length; i += 2) {
+        const dx = p[i] - p[i - 2],
+          dz = p[i + 1] - p[i - 1],
+          ax = a - p[i - 2],
+          az = b - p[i - 1]
+        const f = clamp((ax * dx + az * dz) / (dx * dx + dz * dz || 1), 0, 1)
+        const d = (ax - f * dx) ** 2 + (az - f * dz) ** 2
+        if (d < best) {
+          heading = Math.atan2(dz, dx)
+          width = w
+          best = d
+        }
       }
-    C.setLineDash([])
-  }
-  for (let b of city.buildings) {
-    if (detail) area(C, b[1], '#928879', '#a89e91', 2.8)
-    else area(C, b[1], b[4] ? '#c4b7a7' : '#d1c7b9', '#b9ad9e', 0.85)
-  }
-  if (detail) {
-    const meta = C.getImageData(0, 0, C.canvas.width, C.canvas.height)
-    const planted = city.trees.map((p) => [...p, 6 + 5 * r()])
-    // Sparse OSM planting in the square. Add plausible avenues outside the portico.
-    for (let i = 0; i < 9; i++) {
-      planted.push(
-        [-67 + i * 5.8, 414 - i * 2.9, 8 + r() * 3],
-        [-61 + i * 5.8, 427 - i * 2.9, 9 + r() * 4],
-      )
+    if (!width) continue
+    c.save()
+    c.translate(a, b)
+    c.rotate(heading)
+    c.fillStyle = '#626569'
+    c.fillRect(-2.25, -width / 2, 4.5, width)
+    for (let j = 0.35; j < width - 0.55; j += 1.04) {
+      c.fillStyle = '#e4e2d7'
+      c.fillRect(-1.85, j - width / 2, 3.7, 0.52)
     }
-    for (let i = 0; i < 7; i++) planted.push([-31 + i * 3.9, 359 + i * 7.7, 7 + r() * 3])
-    for (let i = 0; i < 6; i++) planted.push([-127 + i * 6, 308 + i * 6, 8.5 + r() * 2.5])
-    for (let i = 0; i < 9; i++) planted.push([-89 + i * 7, 191 - i * 3.7, 7 + r() * 4])
-    for (let i = 0; i < 62500; i++) {
-      const x = r() * R * 2 - R,
-        z = r() * R * 2 - R
-      const m = 4 * (Math.floor((z + R) * scale) * C.canvas.width + Math.floor((x + R) * scale))
-      if (meta.data[m + 1] === 153 && meta.data[m] === 132 && Math.hypot(x + 58, z - 383) > 26)
-        planted.push([x, z, 5 + r() * 9])
-    }
-    for (let [x, z, h] of planted) {
-      let rad = h * 0.6,
-        gr = C.createRadialGradient(x, z, 0, x, z, rad)
-      gr.addColorStop(0, '#14230889')
-      gr.addColorStop(1, '#1a231500')
-      C.fillStyle = gr
-      C.fillRect(x - rad, z - rad, 2 * rad, 2 * rad)
-    }
-    return { image: C.canvas, planted }
+    c.restore()
   }
-  return C.canvas
+  c.lineCap = 'round'
+}
+function tracks(c, items, close) {
+  for (const p of items) stroke(c, p, 3.45, '#878078')
+  if (close) {
+    c.lineCap = 'butt'
+    c.setLineDash([0.24, 0.39])
+    for (const p of items) stroke(c, p, 2.65, '#50443e')
+    c.setLineDash([])
+  }
+  for (const p of items)
+    for (const side of [-0.76, 0.76]) {
+      const rail = offset(p, side)
+      stroke(c, rail, close ? 0.218 : 0.4, '#4b443f')
+      if (close) stroke(c, rail, 0.105, '#c3bfb6')
+    }
+  c.lineCap = 'round'
+}
+let shade
+function shadows(c, planted, x, z, r) {
+  if (!shade) {
+    shade = canvas(96)
+    const gr = shade.createRadialGradient(48, 48, 0, 48, 48, 48)
+    gr.addColorStop(0, '#14230891')
+    gr.addColorStop(0.36, '#1c271646')
+    gr.addColorStop(1, '#1a231500')
+    shade.fillStyle = gr
+    shade.fillRect(0, 0, 96, 96)
+  }
+  for (const [a, b, h] of planted) {
+    if (Math.abs(a - x) > r + 10 || Math.abs(b - z) > r + 10) continue
+    const rad = h * 0.55
+    c.drawImage(shade.canvas, a - rad, b - rad, rad * 2, rad * 2)
+  }
+}
+// One geographic drawing for the atlas, distant ground and a high-resolution moving patch.
+export function paint(c, x, z, r, detail, planted) {
+  const close = !!planted,
+    scale = c.canvas.width / (2 * r)
+  const show = (p) => !close || visible(p, x, z, r + 25)
+  c.setTransform(scale, 0, 0, scale, (r - x) * scale, (r - z) * scale)
+  c.fillStyle = detail ? '#bcb5a9' : '#f1ecdf'
+  c.fillRect(x - r, z - r, r * 2, r * 2)
+  c.lineJoin = c.lineCap = 'round'
+  for (const p of city.grass) if (show(p[0])) area(c, p, detail ? '#849951' : '#b3cda0')
+  for (const p of city.paved) if (show(p[0])) area(c, p, detail ? '#beb6aa' : '#fcfaf6')
+  for (const p of city.pools) if (show(p[0])) area(c, p, detail ? '#548892' : '#8cc5cf', '#ded6c4', 1)
+  for (const p of city.water)
+    if (show(p[0])) {
+      area(c, p, detail ? '#477f8a' : '#87c7d5', detail ? '#928b7d' : '#a6babe', 2.6)
+      if (detail) {
+        c.globalCompositeOperation = 'destination-out'
+        c.fill('evenodd')
+        c.globalCompositeOperation = 'source-over'
+      }
+    }
+  const paths = roads.filter((d) => show(d[3])),
+    rails = city.rails.filter(show)
+  if (!detail) for (const p of rails) stroke(c, p, 1.8, '#bcb2a6')
+  for (const [k, w, b, p] of paths)
+    if (k >= 2 || b) stroke(c, p, w + (b ? 1.6 : k === 4 ? 5 : 2.2), detail ? '#b1aba1' : '#d8d1c3')
+  if (close) {
+    for (const [k, w, , p] of paths) if (k >= 2) stroke(c, p, w + 0.74, '#8b8981')
+    for (const [k, w, , p] of paths) if (k >= 2) stroke(c, p, w + 0.48, '#c8c5bd')
+    for (const [k, w, , p] of paths) if (k >= 2) stroke(c, p, w + 0.16, '#47484a')
+  }
+  for (const [k, w, , p] of paths)
+    stroke(c, p, w, detail ? ['#cec5b6', '#c8baa6', '#898986', '#707173', '#626569'][k] : '#fffefa')
+  if (close) lanes(c, paths, x, z, r + 14)
+  if (detail) tracks(c, rails, close)
+  for (const b of city.buildings)
+    if (show(b[1][0])) {
+      if (detail) {
+        area(c, b[1], '#938578', '#a39a8d', 3.8)
+        if (close) area(c, b[1], '#8f877b', '#827c70', 0.96)
+      } else area(c, b[1], b[4] ? '#c4b7a7' : '#d1c7b9', '#b9ad9e', 0.85)
+    }
+  if (close) shadows(c, planted, x, z, r)
+}
+function clearView(x, z) {
+  for (const [, , , a, b, , u, v] of Object.values(views)) {
+    if (Math.abs(u - x) + Math.abs(v - z) > 50) continue
+    const len = Math.hypot(a - u, b - v) || 1,
+      dx = (a - u) / len,
+      dz = (b - v) / len
+    const along = (x - u) * dx + (z - v) * dz
+    if (along >= -3 && along < Math.min(len, 32) && Math.abs((x - u) * dz - (z - v) * dx) < 3.1)
+      return false
+  }
+  return true
+}
+export function drawMap(detail = false) {
+  const c = canvas(detail ? 4096 : 3072)
+  paint(c, 0, 0, R, detail)
+  if (!detail) return c.canvas
+  const scale = c.canvas.width / (2 * R),
+    r = rand(756)
+  const meta = c.getImageData(0, 0, c.canvas.width, c.canvas.height).data
+  const planted = [],
+    occupied = new Set()
+  function add(x, z, h) {
+    const k = Math.floor(x / 4) * 10000 + Math.floor(z / 4)
+    if (occupied.has(k) || Math.hypot(x - 1188, z + 186) < 55 || !clearView(x, z) || inRiver(x, z))
+      return
+    occupied.add(k)
+    planted.push([x, z, h])
+  }
+  for (const [x, z] of city.trees) add(x, z, 5.5 + r() * 6.5)
+  for (let i = 0; i < 9; i++) {
+    add(-67 + i * 5.8, 414 - i * 2.9, 8 + r() * 3)
+    add(-61 + i * 5.8, 427 - i * 2.9, 9 + r() * 4)
+    add(-89 + i * 7, 191 - i * 3.7, 7 + r() * 4)
+  }
+  for (let i = 0; i < 7; i++) add(-31 + i * 3.9, 359 + i * 7.7, 7 + r() * 3)
+  for (let i = 0; i < 6; i++) add(-127 + i * 6, 308 + i * 6, 8.5 + r() * 2.5)
+  for (let i = 0; i < 113000; i++) {
+    const x = r() * R * 2 - R,
+      z = r() * R * 2 - R
+    const m = 4 * (Math.floor((z + R) * scale) * c.canvas.width + Math.floor((x + R) * scale))
+    if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26)
+      add(x, z, 5 + r() * 10)
+  }
+  shadows(c, planted, 0, 0, R)
+  return { image: c.canvas, planted }
 }

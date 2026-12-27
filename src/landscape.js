@@ -1,55 +1,81 @@
 import * as T from 'three'
-import { city, ground, R, rand } from './geo.js'
-import { drawMap } from './map.js'
-import { leafTexture, texture } from './textures.js'
-const noise = `
-float grain(vec2 p) {vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
-`
-function terrain(scene, image) {
-  let g = new T.PlaneGeometry(2 * R, 2 * R, 256, 256).rotateX(-Math.PI / 2)
-  let pos = g.attributes.position
+import { city, ground, R, rand, samples } from './geo.js'
+import { drawMap, canvas, paint } from './map.js'
+import { texture } from './textures.js'
+import { groves } from './trees.js'
+import { river } from './river.js'
+
+function terrain(scene, image, planted) {
+  const g = new T.PlaneGeometry(2 * R, 2 * R, samples - 1, samples - 1).rotateX(-Math.PI / 2)
+  const pos = g.attributes.position
   for (let i = 0; i < pos.count; i++) pos.setY(i, ground(pos.getX(i), pos.getZ(i)))
   g.computeVertexNormals()
-  let material = new T.MeshLambertMaterial({ map: texture(image) })
-  material.map.magFilter = T.LinearFilter
-  material.map.anisotropy = 1
-  let clock = { value: 0 }
+  const patch = canvas(innerWidth < 750 ? 1024 : 2048),
+    anchor = new T.Vector2(1e5, 1e5)
+  const map = texture(image),
+    detail = texture(patch)
+  map.wrapS = map.wrapT = detail.wrapS = detail.wrapT = T.ClampToEdgeWrapping
+  map.anisotropy = 1
+  const material = new T.MeshLambertMaterial({ map, alphaTest: 0.48 })
   material.onBeforeCompile = (s) => {
-    s.uniforms.clock = clock
+    s.uniforms.focus = { value: anchor }
+    s.uniforms.nearby = { value: detail }
     s.fragmentShader =
-      'uniform float clock;\n' +
-      noise +
+      `
+  uniform vec2 focus;
+  uniform sampler2D nearby;
+  float grain(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+  float patches(vec2 p){
+   vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+   return mix(mix(grain(i),grain(i+vec2(1,0)),f.x),mix(grain(i+vec2(0,1)),grain(i+1.),f.x),f.y);
+  }
+  ` +
       s.fragmentShader.replace(
         '#include <map_fragment>',
         `
-    #include <map_fragment>
-    vec2 m=vMapUv*3200.;
-    vec3 col=diffuseColor.rgb;
-    diffuseColor.rgb*=.95+.1*grain(floor(m*.75));
-    float grit=grain(floor(m*65.));
-    if(col.g>col.r*1.35&&col.b>col.r*1.4){
-      float waves=sin(m.x*.25+m.y*2.3-clock+sin(m.x*.4)*3.+grit*1.4)+sin(m.x*.7+m.y*5.5+clock*.75+sin(.82*m.x)*2.5+grit*2.);
-      float glints=smoothstep(1.31,2.,waves)*(.25+grit);
-      diffuseColor.rgb+=.075*waves*col+glints*vec3(.07,.11,.12);
-    }else if(col.r>.28&&col.r>col.b){
-      vec2 tile=m*vec2(2.6,4.8);
+    vec2 m=(vMapUv-.5)*${2 * R}.;
+    vec2 uv=(m-focus)/256.;
+    float rad=max(abs(uv.x),abs(uv.y));
+    vec4 texel=mix(texture2D(nearby,uv+.5),texture2D(map,vMapUv),smoothstep(.375,.50,rad));
+    diffuseColor*=texel;
+    vec3 col=texel.rgb;
+    float dist=length(vViewPosition);
+    float nearFactor=1.-smoothstep(20.,135.,dist);
+    float grit=grain(floor(m*85.))-.5;
+    float speck=patches(m*2.)-.5,wear=patches(m*.26)-.5;
+    diffuseColor.rgb*=1.+.095*wear+.05*speck+nearFactor*.15*grit;
+    if(col.g>col.r*1.15 && col.g>col.b*1.32){
+      float blades=grain(floor(m*vec2(72.,31.)))-.5;
+      diffuseColor.rgb*=vec3(.84,.94,1.08)*(1.+.36*wear+.17*speck+nearFactor*.51*blades);
+    }else if(col.r>.29&&col.r>col.b*1.14){
+      vec2 tile=m*vec2(1.85,3.7);
       tile.x+=mod(floor(tile.y),2.)*.5;
       vec2 edge=min(fract(tile),1.-fract(tile));
-      float seam=smoothstep(.012,.052,min(edge.x,edge.y));
-      float falloff=1.-smoothstep(22.,100.,length(vViewPosition));
-      diffuseColor.rgb*=1.+falloff*(.12*(grain(floor(tile))-.5)-.26*(1.-seam)+.09*(grit-.5));
-    }else diffuseColor.rgb*=.905+.19*grit;
-    `,
+      float seam=smoothstep(.008,.026,min(edge.x,edge.y));
+      diffuseColor.rgb*=1.+nearFactor*(.135*(grain(floor(tile))-.5)-.38*(1.-seam));
+    }else if(col.r<.295){
+      diffuseColor.rgb*=.94+.12*wear+nearFactor*(.19*grit+.08*speck);
+    }
+  `,
       )
   }
   const land = new T.Mesh(g, material)
   land.receiveShadow = true
   scene.add(land)
-  return (t) => (clock.value = t)
+  return ({ x, z }, moving) => {
+    if (moving || Math.max(Math.abs(anchor.x - x), Math.abs(anchor.y + z)) < 68) return
+    const a = Math.round(x / 16) * 16,
+      b = Math.round(z / 16) * 16
+    anchor.set(a, -b)
+    paint(patch, a, b, 128, true, planted)
+    detail.needsUpdate = true
+  }
 }
 export function landscape(scene) {
   let { image, planted } = drawMap(true),
-    tick = terrain(scene, image)
+    patch = terrain(scene, image, planted),
+    water = river(scene),
+    trees = groves(scene, planted)
   const r = rand(475),
     dummy = new T.Object3D(),
     tint = new T.Color(),
@@ -68,34 +94,6 @@ export function landscape(scene) {
       dummy.updateMatrix()
       mesh.setMatrixAt(mesh.count, dummy.matrix)
       mesh.setColorAt(mesh.count++, tint.set(color))
-    }
-  }
-  const canopy = leafTexture()
-  const leaves = new T.MeshLambertMaterial({
-    map: canopy,
-    alphaTest: 0.42,
-    side: T.DoubleSide,
-    shadowSide: T.DoubleSide,
-  })
-  const plane = new T.PlaneGeometry(1, 1)
-  let normals = plane.attributes.normal
-  for (let i = 0; i < 4; i++) normals.setXYZ(i, 0, 1, 0)
-  const groups = new Map()
-  for (let p of planted) {
-    const key = Math.floor(p[0] / 400) * 10 + Math.floor(p[1] / 400)
-    if (!groups.has(key)) groups.set(key, [])
-    groups.get(key).push(p)
-  }
-  for (let plants of groups.values()) {
-    const leaf = instances(plane, leaves, plants.length * 3),
-      trunk = instances(cube, lit, plants.length)
-    for (let [x, z, h] of plants) {
-      let y = ground(x, z),
-        a = r() * 3,
-        w = h * (0.68 + r() * 0.32),
-        c = ['#c6ce97', '#bbca96', '#a0b799', '#aac6a4', '#d9ce91'][Math.floor(r() * 5)]
-      trunk(x, y + h * 0.21 - 0.08, z, h * 0.034, h * 0.48, h * 0.034, 0, '#6a5846')
-      for (let j = 0; j < 3; j++) leaf(x, y + h * 0.55, z, w, h * 0.93, 1, a + (j * Math.PI) / 3, c)
     }
   }
   const add = instances(cube, lit, 26000),
@@ -140,5 +138,15 @@ export function landscape(scene) {
       }
     }
   }
-  return { tick, dusk: (enabled) => (lamp.emissiveIntensity = enabled ? 2 : 0) }
+  return {
+    tick(t, pos, moving) {
+      patch(pos, moving)
+      trees(t, pos)
+      water.tick(t, pos)
+    },
+    dusk(phase) {
+      lamp.emissiveIntensity = phase ? 2 : 0
+      water.light(phase)
+    },
+  }
 }

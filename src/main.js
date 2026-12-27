@@ -3,7 +3,7 @@ import { icon } from './icons.js'
 import { startWorld } from './world.js'
 import { atlas } from './atlas.js'
 import { views } from './views.js'
-import { city, ground, points, clamp } from './geo.js'
+import { city, ground, points, clamp, edge } from './geo.js'
 
 const $ = (id) => document.getElementById(id)
 const app = $('world'),
@@ -13,7 +13,9 @@ const app = $('world'),
   search = $('searchBox'),
   header = document.querySelector('header')
 let place =
-    points.find((p) => p.id === location.hash.substring(1)) || points.find((p) => p.id === 'town-hall'),
+    points.find((p) => p.id === location.hash.substring(1)) ||
+    points.find((p) => p.id === 'gates') ||
+    points[0],
   world,
   fly = true,
   phase = 0,
@@ -27,13 +29,14 @@ const dist = (p, x, z) => Math.hypot(p.x - x, p.z - z)
 const link = (url, label) =>
   '<a target="_blank" rel="noopener noreferrer" href="' + esc(url) + '">' + esc(label) + '</a>'
 const district = (p) =>
-  ['trinity', 'bogdanovich'].includes(p.id)
+  p.district ||
+  (['trinity', 'bogdanovich'].includes(p.id)
     ? 'Троицкое предместье'
     : p.id === 'island'
       ? 'Свислочь'
       : p.id === 'opera'
         ? 'Театральный сквер'
-        : 'Верхний город'
+        : 'Верхний город')
 function note(message) {
   clearTimeout(noticeTimer)
   $('notice').hidden = false
@@ -98,13 +101,13 @@ function story() {
 }
 function about() {
   popup(
-    '<div class="body"><h2>Гуляем па Мінску</h2><p>От площади Свободы до Троицкого предместья и Большого театра. Выбирайте место на карте или откройте экскурсию по всем ' +
+    '<div class="body"><h2>Гуляем па Мінску</h2><p>От вокзала через Ворота Минска к площади Независимости, дальше по проспекту до площади Победы. Во второй части прогулки вас ждут Верхний город, Троицкое предместье и Большой театр. Выбирайте место на карте или откройте экскурсию по всем ' +
       points.length +
       ' остановкам.</p>' +
       (world
         ? '<p>Тяните мышью, чтобы осмотреться. Идите или летите клавишами <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>. Удерживайте Shift для ускорения. Колесо меняет высоту в полёте. На телефоне используйте круг слева и проводите пальцем по экрану.</p><p><kbd>F</kbd> Сменить режим · <kbd>M</kbd> Карта<br><kbd>T</kbd> Время суток · <kbd>I</kbd> О месте<br><kbd>Q</kbd> Ниже · <kbd>E</kbd> Выше</p>'
         : '<p>В этом браузере не удалось запустить WebGL 2. Открыты заранее отрисованные виды из 3D-сцены. Выбирайте места, переключайтесь между землёй и высотой, сравнивайте с фотографиями. Для свободного движения нужен WebGL 2.</p>') +
-      '<p class="note">Версия 0.1 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
+      '<p class="note">Версия 0.2 · Планировка взята из OpenStreetMap. Высоты, фасады и движение приближённые. Фотографии показывают город в разные годы. Для реальной навигации используйте актуальные карты.</p><p>' +
       link(repo, 'GitHub') +
       ' · ' +
       link(repo + '/blob/main/SOURCES.md', 'Данные и лицензии') +
@@ -220,7 +223,7 @@ $('prev').onclick = () => step(-1)
 $('next').onclick = () => step(1)
 $('walk').onclick = () => switchMode(false)
 $('fly').onclick = () => switchMode(true)
-$('brand').onclick = () => select(points.find((p) => p.id === 'town-hall'))
+$('brand').onclick = () => select(points.find((p) => p.id === 'gates') || points[0])
 $('time').onclick = () => {
   if (!world) return
   phase = (phase + 1) % 3
@@ -245,7 +248,12 @@ function results() {
   list.replaceChildren()
   list.hidden = false
   for (let p of points) {
-    if (!norm(p.title + ' ' + p.address + ' ' + district(p)).includes(q)) continue
+    if (
+      !norm(p.title + ' ' + p.address + ' ' + district(p) + ' ' + (p.aliases || []).join(' ')).includes(
+        q,
+      )
+    )
+      continue
     let node = document.createElement('button')
     node.innerHTML =
       '<img alt="" src="' +
@@ -261,10 +269,23 @@ function results() {
   if (q && world) {
     let options = new Map()
     for (let [, w, , p, name] of city.roads)
-      if (name && norm(name).includes(q) && !options.has(name)) options.set(name, [p[0], p[1]])
+      if (name && norm(name).includes(q)) {
+        // Return the segment nearest to the current position, inside the playable square.
+        const { x: cx, z: cz } = world.camera.position
+        let best = options.get(name),
+          limit = best ? Math.hypot(best[0] - cx, best[1] - cz) : Infinity
+        for (let j = 0; j < p.length; j += 2) {
+          if (Math.max(Math.abs(p[j]), Math.abs(p[j + 1])) >= edge) continue
+          const d = Math.hypot(p[j] - cx, p[j + 1] - cz)
+          if (d < limit) {
+            limit = d
+            options.set(name, [p[j], p[j + 1]])
+          }
+        }
+      }
     for (let b of addresses) if (norm(b[6]).includes(q)) options.set(b[6], [b.cx, b.cz])
     for (let [title, [x, z]] of Array.from(options).slice(0, 14)) {
-      if (Math.max(Math.abs(x), Math.abs(z)) > 1459) continue
+      if (Math.max(Math.abs(x), Math.abs(z)) >= edge) continue
       let node = document.createElement('button')
       node.innerHTML = icon('pin') + esc(title)
       node.onclick = () => {

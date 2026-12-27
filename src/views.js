@@ -1,5 +1,7 @@
+import { prospect } from './prospect.js'
 // [aerial x,z and height, target x,z and height, pedestrian x,z and gaze height]
 export const views = {
+  ...Object.fromEntries(prospect.map((m) => [m.id, m.view])),
   'town-hall': [-108, 342, 35, -58, 383, 13, -98, 365, 11],
   freedom: [-74, 464, 75, -46, 352, 10, -9, 363, 8],
   mary: [-92, 385, 40, -154, 432, 14, -104, 395, 15],

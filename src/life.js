@@ -13,7 +13,12 @@ function routes(roads, car) {
   const ways = [],
     start = new Map()
   for (const [kind, w, b, f, name] of roads) {
-    if (car ? kind !== 4 : !(kind <= 1 || (kind === 3 && pedestrian.test(name)))) continue
+    if (
+      car
+        ? kind !== 4 && !(kind === 3 && w >= 6 && !pedestrian.test(name))
+        : !(kind <= 1 || (kind === 3 && pedestrian.test(name)))
+    )
+      continue
     let way
     for (let i = 2; i < f.length; i += 2) {
       const x = f[i - 2],
@@ -68,7 +73,7 @@ function routes(roads, car) {
         maxX = Math.max(maxX, e.x, x)
         maxZ = Math.max(maxZ, e.z, z)
       }
-    if (len > (car ? 245 : 105)) result.push({ edges, len, minX, minZ, maxX, maxZ })
+    if (len > (car ? 120 : 64)) result.push({ edges, len, minX, minZ, maxX, maxZ })
   }
   return result
 }
@@ -355,7 +360,7 @@ export function addLife(scene, city, ground) {
   for (const car of [true, false])
     for (const route of routes(city.roads, car)) {
       const palette = car ? paint : coats
-      const n = Math.ceil(route.len / (car ? 85 : 125)),
+      const n = Math.ceil(route.len / (car ? 56 : 74)),
         speed = car ? 8 + rand() * 3 : 1.15 + rand() * 0.32
       route.car = car
       route.actors = Array.from({ length: n }, (_, i) => ({

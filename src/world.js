@@ -14,7 +14,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     powerPreference: 'high-performance',
   })
   const scene = new T.Scene(),
-    camera = new T.PerspectiveCamera(55, 1, 0.18, 1950)
+    camera = new T.PerspectiveCamera(55, 1, 0.18, 1370)
   camera.rotation.order = 'YXZ'
   renderer.shadowMap.enabled = true
   renderer.shadowMap.type = T.PCFShadowMap
@@ -42,8 +42,26 @@ export function startWorld(canvas, frame, ready, offline = false) {
     t.colorSpace = T.SRGBColorSpace
     return t
   })
+  // Feather the far skyline into atmospheric haze, also in the reflected view.
+  const haze = new T.Mesh(
+    new T.SphereGeometry(1250, 36, 20),
+    new T.ShaderMaterial({
+      side: T.BackSide,
+      transparent: true,
+      depthWrite: false,
+      uniforms: { tint: { value: new T.Color() } },
+      vertexShader:
+        'varying float altitude;void main(){altitude=position.y/1250.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+      fragmentShader: `uniform vec3 tint;varying float altitude;
+    void main(){gl_FragColor=vec4(tint,1.-smoothstep(.002,.175,altitude));
+      #include <colorspace_fragment>
+    }`,
+    }),
+  )
+  haze.renderOrder = -2
+  scene.add(haze)
   const groundLayer = landscape(scene),
-    sunset = blocks(scene),
+    sunset = blocks(scene, skies),
     move = addLife(scene, city, ground)
   let flying = true,
     trip = null,
@@ -60,20 +78,21 @@ export function startWorld(canvas, frame, ready, offline = false) {
     scene.backgroundIntensity = night ? 0.12 : mode ? 0.94 : 1.36
     scene.backgroundRotation.y = mode ? 2.5 : 1.3
     scene.fog = new T.FogExp2(night ? 0x26354f : dusk ? 0xe8baa1 : 0xbad2e1, mode ? 0.0021 : 0.00172)
+    haze.material.uniforms.tint.value.copy(scene.fog.color)
     sun.set(-231, night ? 210 : dusk ? 75 : 182, 49)
     main.color.set(night ? 0x94beff : dusk ? 0xffb66f : 0xffefd7)
     main.intensity = night ? 0.55 : dusk ? 2.55 : 2.67
     sky.color.set(night ? 0x849fdf : dusk ? 0xd2dbff : 0xe2f2ff)
     sky.intensity = night ? 0.62 : dusk ? 1.18 : 1.41
     sky.groundColor.set(night ? 0x947f93 : 0xe3d1bc)
-    groundLayer.dusk(!!mode)
-    sunset(!!mode)
+    groundLayer.dusk(mode)
+    sunset(mode)
     shadowPos.x = 1e5
   }
   light(0)
   function resize() {
-    let w = offline ? 1360 : innerWidth,
-      h = offline ? 850 : innerHeight
+    let w = offline ? 1280 : innerWidth,
+      h = offline ? 800 : innerHeight
     renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5, Math.sqrt(2100000 / (w * h))))
     renderer.setSize(w, h, false)
     camera.aspect = w / h
@@ -220,8 +239,9 @@ export function startWorld(canvas, frame, ready, offline = false) {
       renderer.shadowMap.needsUpdate = true
       shadowPos.y = cp.y
     }
+    haze.position.copy(cp)
     move(now / 1000, camera)
-    groundLayer.tick(now / 1000)
+    groundLayer.tick(now / 1000, cp, !!trip)
     renderer.render(scene, camera)
     frame(camera, change, !!trip)
     if (ready) {
@@ -248,7 +268,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
         for (const p of list) {
           visit(p, true)
           update(4200)
-          console.log('FRAME ' + p.id + ' ' + canvas.toDataURL('image/jpeg', 0.85))
+          console.log('FRAME ' + p.id + ' ' + canvas.toDataURL('image/jpeg', 0.81))
         }
       },
     }

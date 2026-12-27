@@ -61,39 +61,52 @@ test('Static models have finite bounds and real geometry', () => {
     assert.ok(dims.x > 5 && dims.y > 4 && dims.z > 0.4 && dims.x < 140 && dims.z < 140 && dims.y < 50)
   }
 })
-test('Reach every pedestrian view from the town hall on a 2 m walkability grid', () => {
-  const key = (x, z) => (x + 800) * 2000 + z + 800
-  let q = [[-98, 364]],
-    seen = new Set()
-  for (let i = 0; i < q.length; i++) {
-    let [x, z] = q[i]
-    for (let [u, v] of [
-      [0, 2],
-      [0, -2],
-      [2, 0],
-      [-2, 0],
-    ]) {
-      let a = x + u,
-        b = z + v,
-        k = key(a, b)
-      if (
-        a < -275 ||
-        a > 380 ||
-        b < -440 ||
-        b > 490 ||
-        seen.has(k) ||
-        !pass(a, b) ||
-        !pass(x + u / 2, z + v / 2)
-      )
+test('Reach every pedestrian camera from Minsk station on a 2 m grid without crossing walls or the river', () => {
+  const targets = Object.entries(views).map(([id, v]) => [id, v[6], v[7]])
+  const xs = targets.map((t) => t[1]),
+    zs = targets.map((t) => t[2])
+  const left = Math.floor(Math.min(...xs) / 2) * 2 - 145,
+    top = Math.floor(Math.min(...zs) / 2) * 2 - 130
+  const w = Math.ceil((Math.max(...xs) - left + 145) / 2),
+    h = Math.ceil((Math.max(...zs) - top + 130) / 2)
+  const key = (x, z) => Math.round((z - top) / 2) * w + Math.round((x - left) / 2)
+  const visited = new Uint8Array(w * h),
+    queue = new Int32Array(w * h)
+  const [, sx, sz] = targets.find((a) => a[0] === 'station')
+  const start = key(sx, sz)
+  assert.ok(pass(left + 2 * (start % w), top + 2 * Math.floor(start / w)))
+  queue[0] = start
+  visited[start] = 1
+  let end = 1
+  const steps = [
+    [2, 0, 1],
+    [-2, 0, -1],
+    [0, 2, w],
+    [0, -2, -w],
+  ]
+  for (let i = 0; i < end; i++) {
+    const current = queue[i],
+      col = current % w,
+      row = Math.floor(current / w)
+    if (!col || !row || col === w - 1 || row === h - 1) continue
+    const x = left + 2 * col,
+      z = top + 2 * row
+    for (const [dx, dz, offset] of steps) {
+      const k = current + offset
+      if (visited[k]) continue
+      if (!pass(x + dx, z + dz)) {
+        visited[k] = 2
         continue
-      seen.add(k)
-      q.push([a, b])
+      }
+      if (!pass(x + dx / 2, z + dz / 2)) continue
+      visited[k] = 1
+      queue[end++] = k
     }
   }
-  for (let [id, view] of Object.entries(views)) {
-    const [x, z] = view.slice(6)
+  for (const [id, x, z] of targets) {
+    const k = key(x, z)
     assert.ok(
-      q.some(([a, b]) => Math.hypot(a - x, b - z) < 3.5),
+      [0, 1, -1, w, -w].some((d) => visited[k + d] === 1),
       id,
     )
   }

@@ -88,8 +88,11 @@ export function atlas(select, jump) {
       ['Немига', -355, 259],
       ['пл. Октябрьская', 232, 543],
       ['парк Горького', 1204, 411],
-      ['пл. Победы', 1136, -274],
+      ['Привокзальная пл.', -425, 1950],
+      ['пл. Независимости', -890, 1080],
+      ['просп. Независимости', 740, 179],
     ]) {
+      if (s < 0.48) continue
       let X = w / 2 + (u - x) * s,
         Z = h / 2 + (v - z) * s
       ctx.strokeStyle = '#fffefaab'
@@ -128,16 +131,16 @@ export function atlas(select, jump) {
   function show() {
     el('atlasTop').querySelector('span').textContent = 'Выберите место'
     modal.hidden = false
-    s = clamp(innerHeight / 1090, 0.45, 1.1)
-    x = 25
-    z = 20
+    s = clamp(Math.min((innerWidth - 48) / 2150, (innerHeight - 148) / 2350), 0.15, 1.1)
+    x = 205
+    z = 730
     draw()
   }
   function hide() {
     modal.hidden = true
   }
   function zoom(q, X = innerWidth / 2, Y = innerHeight / 2) {
-    let next = clamp(s * q, 0.22, 6)
+    let next = clamp(s * q, 0.13, 6)
     x += (X - innerWidth / 2) * (1 / s - 1 / next)
     z += (Y - innerHeight / 2) * (1 / s - 1 / next)
     s = next
