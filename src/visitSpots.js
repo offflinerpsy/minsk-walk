@@ -1,14 +1,15 @@
 import { PerspectiveCamera, Vector3 } from 'three'
 import { ground } from './geo.js'
+import { clearPin, screenExhibits } from './gostinyPinLayout.js'
 
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
   'gostiny-dvor': {
     1: [{ label: 'К портику', to: 2, at: [-55,327,5.2], beside: true }],
-    2: [{ label: 'Обойти угол', to: 3, at: [-65.1, 300.4, 6.25], beside: true, extraShift: 26 }],
+    2: [{ label: 'Обойти угол', to: 3, at: [-65.1, 300.4, 6.25], beside: true, protect: 'columns' }],
     3: [{ label: 'Весь фасад', to: 4, at: [-95.0, 343, 6.6], beside: true }],
-    4: [{ label: 'К витринам', to: 5, at: [-110.75, 312.75, 9.0], beside: true, narrowShift: 72, shiftBelow: 475 }],
+    4: [{ label: 'К витринам', to: 5, at: [-110.75, 312.75, 9.0], beside: true, protect: 'domes' }],
     5: [{ label: 'Отойти', to: 4, beside: true }],
   },
   station: {
@@ -83,17 +84,16 @@ export function placeSpots(host, v, index, camera, choose) {
     // as the button; scale with the rendered view (letterboxed in fallback).
     const offset = s.beside ? Math.min(178, Math.max(88, w * 0.17)) : 0
     const anchorX = Math.round((width + pos.x * w) / 2 - offset)
-    // Clear the projected outer column / dome as well as their centres. Keep
-    // the adjacent label on screen without pulling an offscreen anchor into view.
-    // The shopfront label sits on opposite sides of the dome near this breakpoint;
-    // sliding between the two positions would cover it.
-    const shift = s.extraShift ?? (width < s.shiftBelow ? s.narrowShift : 0)
-    const x = shift && anchorX >= 28 ? Math.max(Math.min(48, anchorX), anchorX - shift) : anchorX,
-      y = Math.round((height - pos.y * h) / 2)
-    if (pos.z > 1 || pos.z < 0 || x < 28 || x > width - 32 || y < 24 || y > height - 69) continue
-    if ((x > width - 84 && Math.abs(y - height * 0.46) < 99) || (y < 68 && (x < 163 || x > width - 175)))
-      continue
-    if (used.some((p) => Math.abs(x - p.x) < 72 && Math.abs(y - p.y) < 50)) continue
+    let x = anchorX, y = Math.round((height - pos.y * h) / 2)
+    if (pos.z > 1 || pos.z < 0) continue
+    if (s.protect) {
+      const ax = (width + pos.x*w)/2
+      if (ax < 0 || ax > width || y < 0 || y > height) continue
+    } else {
+      if (x < 28 || x > width - 32 || y < 24 || y > height - 69) continue
+      if ((x > width - 84 && Math.abs(y - height * 0.46) < 99) || (y < 68 && (x < 163 || x > width - 175))) continue
+      if (used.some((p) => Math.abs(x - p.x) < 72 && Math.abs(y - p.y) < 50)) continue
+    }
     const b = document.createElement('button')
     b.className = 'vSpot'
     b.style.left = x + 'px'
@@ -105,6 +105,34 @@ export function placeSpots(host, v, index, camera, choose) {
     b.append(label)
     b.onclick = () => choose(s.to - 1)
     host.append(b)
+    if (s.protect) {
+      const origin = host.getBoundingClientRect(), r=b.getBoundingClientRect(), l=label.getBoundingClientRect()
+      const dx=(r.left+r.right)/2, dy=(r.top+r.bottom)/2
+      const footprint={left:Math.min(r.left,l.left)-dx, right:Math.max(r.right,l.right)-dx,
+        top:Math.min(r.top,l.top)-dy,bottom:Math.max(r.bottom,l.bottom)-dy}
+      const obstacles=screenExhibits(s.protect,lens,width,height,w,h)
+      const controls=host.closest('#vStage').querySelectorAll('.vTop button,.vTools button,.vCaption button,#vTitle,#vCounter,#vHint')
+      for(const el of controls) {
+        const r=el.getBoundingClientRect()
+        if(r.width && r.height) obstacles.push({left:r.left-origin.left,right:r.right-origin.left,top:r.top-origin.top,bottom:r.bottom-origin.top})
+      }
+      const result=clearPin(x,y,width,height,footprint,obstacles)
+      if (!result) {
+        // If the user zooms until there is no free canvas, keep the same named
+        // action available alongside 'Compare with photo', outside the exhibit.
+        const dock = host.closest('#visitShell')?.querySelector('#vBody .vActions')
+        if (dock) {
+          b.className = 'vSpotDocked'
+          b.style.removeProperty('left'); b.style.removeProperty('top')
+          dock.prepend(b)
+        } else b.remove()
+        continue
+      }
+      x=result.x; y=result.y
+      // Keep the button within the same part of the scene even in the
+      // interval between a CSS breakpoint and the stage observer delivery.
+      b.style.left=(100*x/width)+'%'; b.style.top=(100*y/height)+'%'
+    }
     used.push({ x, y })
   }
 }
