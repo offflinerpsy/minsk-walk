@@ -1,0 +1,178 @@
+{
+  "method": "Runtime walkAt puts feet on centreline; 42 outward translate calls apply continued pressure at a rail. Forward view faces the crest. Standalone diagnostic canvas uses the unchanged source renderer and camera. Not a full-page screenshot.",
+  "engine": "159.0.8154.112",
+  "viewport": [
+    768,
+    500
+  ],
+  "frames": [
+    {
+      "end": "mainland",
+      "sign": -1,
+      "phase": 0,
+      "step": 0.08,
+      "steps": 42,
+      "startS": 5,
+      "last": {
+        "s": 5.119808641159219,
+        "w": -2.1998566595089186,
+        "foot": 1.3271791476548458,
+        "x": -76.75245201008245,
+        "z": -296.2287394349134
+      },
+      "maxFootToDeckDelta": 2.220446049250313e-16,
+      "netLongitudinalSlide": 0.11980864115921896,
+      "drawFrames": 2,
+      "file": "mainland-minus-day.jpg",
+      "bytes": 77401,
+      "sha256": "0f8ae02df96e1d85b1e4eb029116156eb5bd1f9a14a165dbf8877e61b013f235"
+    },
+    {
+      "end": "mainland",
+      "sign": -1,
+      "phase": 2,
+      "step": 0.08,
+      "steps": 42,
+      "startS": 5,
+      "last": {
+        "s": 5.119808641159219,
+        "w": -2.1998566595089186,
+        "foot": 1.3271791476548458,
+        "x": -76.75245201008245,
+        "z": -296.2287394349134
+      },
+      "maxFootToDeckDelta": 2.220446049250313e-16,
+      "netLongitudinalSlide": 0.11980864115921896,
+      "drawFrames": 2,
+      "file": "mainland-minus-night.jpg",
+      "bytes": 50912,
+      "sha256": "d1d5bfd575908ec44d268cb82d60fd0c52a2886895bdfcc66a472c3b07c55cc9"
+    },
+    {
+      "end": "mainland",
+      "sign": 1,
+      "phase": 0,
+      "step": 0.08,
+      "steps": 42,
+      "startS": 5,
+      "last": {
+        "s": 4.880191358840784,
+        "w": 2.199856659508903,
+        "foot": 1.296592824511717,
+        "x": -75.13626945925724,
+        "z": -300.3278671096677
+      },
+      "maxFootToDeckDelta": 2.220446049250313e-16,
+      "netLongitudinalSlide": -0.1198086411592163,
+      "drawFrames": 2,
+      "file": "mainland-plus-day.jpg",
+      "bytes": 78826,
+      "sha256": "dc617374734c3951e808e351a82ab4a63841896af5a41f0b8b6ff0b51f3c159e"
+    },
+    {
+      "end": "mainland",
+      "sign": 1,
+      "phase": 2,
+      "step": 0.08,
+      "steps": 42,
+      "startS": 5,
+      "last": {
+        "s": 4.880191358840784,
+        "w": 2.199856659508903,
+        "foot": 1.296592824511717,
+        "x": -75.13626945925724,
+        "z": -300.3278671096677
+      },
+      "maxFootToDeckDelta": 2.220446049250313e-16,
+      "netLongitudinalSlide": -0.1198086411592163,
+      "drawFrames": 2,
+      "file": "mainland-plus-night.jpg",
+      "bytes": 50589,
+      "sha256": "7dbe795391e40821ae8bcdef39a0f6a397cab220643482feba64197e3dc1217a"
+    },
+    {
+      "end": "island",
+      "sign": -1,
+      "phase": 0,
+      "step": 0.08,
+      "steps": 42,
+      "startS": 47.90491470553563,
+      "last": {
+        "s": 48.02472334669484,
+        "w": -2.1998566595089013,
+        "foot": 0.9044743305070644,
+        "x": -117.46373054074277,
+        "z": -309.7721328903323
+      },
+      "maxFootToDeckDelta": 2.220446049250313e-16,
+      "netLongitudinalSlide": 0.11980864115921008,
+      "drawFrames": 2,
+      "file": "island-minus-day.jpg",
+      "bytes": 98840,
+      "sha256": "5f823fb0f94b19e9401a1b3524e806c4b8f1a2d66867a2b0daeb27fb4d5e7eef"
+    },
+    {
+      "end": "island",
+      "sign": -1,
+      "phase": 2,
+      "step": 0.08,
+      "steps": 42,
+      "startS": 47.90491470553563,
+      "last": {
+        "s": 48.02472334669484,
+        "w": -2.1998566595089013,
+        "foot": 0.9044743305070644,
+        "x": -117.46373054074277,
+        "z": -309.7721328903323
+      },
+      "maxFootToDeckDelta": 2.220446049250313e-16,
+      "netLongitudinalSlide": 0.11980864115921008,
+      "drawFrames": 2,
+      "file": "island-minus-night.jpg",
+      "bytes": 59942,
+      "sha256": "6df70f52eb1f4ffa9d24dfff8a448ebe8b45bc213c6e6895870d3b5a9e107897"
+    },
+    {
+      "end": "island",
+      "sign": 1,
+      "phase": 0,
+      "step": 0.08,
+      "steps": 42,
+      "startS": 47.90491470553563,
+      "last": {
+        "s": 47.78510606437641,
+        "w": 2.199856659508919,
+        "foot": 0.9394161704932835,
+        "x": -115.84754798991756,
+        "z": -313.8712605650866
+      },
+      "maxFootToDeckDelta": 2.220446049250313e-16,
+      "netLongitudinalSlide": -0.1198086411592243,
+      "drawFrames": 2,
+      "file": "island-plus-day.jpg",
+      "bytes": 104881,
+      "sha256": "8d88e2d10ac155e1de76a7772fa60e041f9c75dccf1c04f0147fab173ab91485"
+    },
+    {
+      "end": "island",
+      "sign": 1,
+      "phase": 2,
+      "step": 0.08,
+      "steps": 42,
+      "startS": 47.90491470553563,
+      "last": {
+        "s": 47.78510606437641,
+        "w": 2.199856659508919,
+        "foot": 0.9394161704932835,
+        "x": -115.84754798991756,
+        "z": -313.8712605650866
+      },
+      "maxFootToDeckDelta": 2.220446049250313e-16,
+      "netLongitudinalSlide": -0.1198086411592243,
+      "drawFrames": 2,
+      "file": "island-plus-night.jpg",
+      "bytes": 64302,
+      "sha256": "30a56a7a164e4ae51de69933b99e1781ce3e23db3322391137a71efbdae02d80"
+    }
+  ]
+}
