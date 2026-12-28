@@ -1,0 +1,26 @@
+{
+  "webgl-390": {
+    "build": "c9fda1b5d8cd0896aa1968f0f7b9a45144b8bef7818c803ecb436305c086299d",
+    "screens": 12,
+    "photoComparisons": 16,
+    "routeExact": true
+  },
+  "webgl-1350": {
+    "build": "c9fda1b5d8cd0896aa1968f0f7b9a45144b8bef7818c803ecb436305c086299d",
+    "screens": 12,
+    "photoComparisons": 8,
+    "routeExact": true
+  },
+  "fallback-390": {
+    "build": "c9fda1b5d8cd0896aa1968f0f7b9a45144b8bef7818c803ecb436305c086299d",
+    "screens": 24,
+    "photoComparisons": 16,
+    "routeExact": true
+  },
+  "fallback-1350": {
+    "build": "c9fda1b5d8cd0896aa1968f0f7b9a45144b8bef7818c803ecb436305c086299d",
+    "screens": 24,
+    "photoComparisons": 16,
+    "routeExact": true
+  }
+}
