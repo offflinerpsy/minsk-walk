@@ -1,3 +1,4 @@
+import { victorySkyline } from './victorySkyline.js'
 import { architecturalLight } from './lighting.js'
 import { independenceLight } from './independenceLight.js'
 import { stationHallLight } from './stationHall.js'
@@ -695,7 +696,9 @@ function bake(scene, g, stonework, panes) {
       }
       p.push(v.x, v.y, v.z)
       n.push(w.x, w.y, w.z)
-      c.push(tint.r, tint.g, tint.b)
+      const paintAttr = o.userData.castPatina && geo.attributes.color
+      if (paintAttr) c.push(paintAttr.getX(j),paintAttr.getY(j),paintAttr.getZ(j))
+      else c.push(tint.r, tint.g, tint.b)
       finish.push(o.userData.avenueFinish ?? code)
     }
   })
@@ -729,6 +732,12 @@ export function blocks(scene, skies, clock = { value: 0 }) {
     const id = b[0],
       cx = b.cx,
       cz = b.cz
+    if (id === 1158101395) {
+      const mast = victorySkyline(b)
+      mast.position.set(cx, ground(cx, cz), cz)
+      bake(scene, mast, stonework)
+      continue
+    }
     if (unique.has(id)) {
       const [type, w, d, x, z, a] = unique.get(id)
       let g

@@ -209,8 +209,9 @@ function chooseWalk() {
     'Дом правительства, Красный костёл, Главпочтамт, ГУМ и Октябрьская площадь',
     'С южной стороны проспекта через подземный переход к Красному костёлу',
     'Через Верхний город и набережную Свислочи к Троицкому предместью',
+    'Только по тротуару вдоль кольца; монумент осматриваем отдельной камерой',
   ]
-  const covers = ['gum', 'red-church', 'trinity']
+  const covers = ['gum', 'red-church', 'trinity', 'victory']
   const cards = tracks.map((track, i) => {
     const km =
       track.length < 1000
@@ -265,7 +266,7 @@ function openLink() {
     trail.start(
       place.id,
       launch.get('back') === '1',
-      launch.has('metres') ? Number(launch.get('metres')) : null,
+      launch.has('metres') ? (initialTrack.key === 'victory-rim' ? Math.min(initialTrack.length, Number(launch.get('metres'))) : Number(launch.get('metres'))) : null,
       initialTrack,
     )
   else if (launch.get('walk') === 'architecture')
@@ -392,8 +393,9 @@ const portal = visitPanel({
       if (trail.active) {
         const { d, dir } = trail.position(),
           route = trail.track,
-          origin = place.id
-        resumeVisit = () => trail.start(origin, dir === -1, d, route)
+          origin = place.id,
+          view = trail.viewState()
+        resumeVisit = () => trail.start(origin, dir === -1, d, route, view)
       } else if (reel) {
         const { idx, tour, ms } = reel
         resumeVisit = () => {

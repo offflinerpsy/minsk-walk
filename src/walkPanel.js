@@ -35,6 +35,9 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       return active
     },
     position: () => ({ d, dir }),
+    // A monument visit is a temporary detour, not a new walking direction.
+    // Preserve the visitor's manual look as well as the route coordinate.
+    viewState: () => (getWorld() && look ? { ...look } : null),
     start,
     leave,
     visit,
@@ -71,13 +74,13 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     for (const stop of stops) {
       const mark = document.createElement('button')
       mark.style.left = (100 * stop.at) / length + '%'
-      mark.title = stop.point.title
-      mark.setAttribute('aria-label', 'Остановка · ' + stop.point.title)
+      mark.title = stop.label ?? stop.point.title
+      mark.setAttribute('aria-label', 'Остановка · ' + mark.title)
       mark.onclick = () => visit(stop)
       $('trailMarks').append(mark)
     }
   }
-  function start(id, back = false, distance = null, next = oldTown) {
+  function start(id, back = false, distance = null, next = oldTown, restoreView = null) {
     if (active) leave()
     setTrack(next)
     before()
@@ -89,9 +92,15 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     speed.setAttribute('aria-label', 'Скорость · 1×')
     panel.hidden = false
     map.follow(player)
-    if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
+    if ((getWorld() || next.key === 'victory-rim') && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
     else visit(stops.find((s) => s.id === id) ?? stops[0])
     if (d === forwardEnd()) dir *= -1
+    if (getWorld() && restoreView) {
+      look = { ...restoreView }
+      pan = true
+      getWorld().walkAt(look)
+      map.update(look.x, look.z, look.heading, topic.point, true)
+    }
     refresh(true)
     last = performance.now()
     raf = requestAnimationFrame(tick)
@@ -210,8 +219,8 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     if (topic !== next || force) {
       topic = next
       const p = topic.point
-      changePlace(p, atStop ? null : d, dir)
-      $('trailTitle').textContent = p.title
+      changePlace(p, atStop && track.key !== 'victory-rim' ? null : d, dir)
+      $('trailTitle').textContent = topic.label ?? p.title
       $('trailPhotoImg').src = ASSETS[p.photo]
       $('trailPhoto').setAttribute('aria-label', 'Фото и история · ' + p.title)
 

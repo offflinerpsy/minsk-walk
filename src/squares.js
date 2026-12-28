@@ -155,11 +155,36 @@ function victory() {
     g.add(f)
     box(f, bronze, 0, 4.45, 3.06, 5.1, 3.58, 0.22)
     box(f, 0x42382f, 0, 4.45, 3.19, 4.82, 3.28, 0.1)
-    for (let i = -5; i <= 5; i++) {
-      const h = 1.14 + 0.64 * Math.cos(j + 1.35 * i)
-      box(f, bronze, i * 0.411, 3.26 + h / 2, 3.29, 0.39, h, 0.18).rotation.z = Math.sin(i) * 0.15
-      add(f, 0x74624a, i * 0.411, 3.37 + h, 3.29, new T.SphereGeometry(0.19, 6, 4))
+    // Raised bronze above stepped dark stone. An abstract cast surface rather
+    // than a copy of an artist's figures or an invented face/inscription.
+    const field = new T.PlaneGeometry(4.75, 3.17, 68, 40)
+    const pts = field.attributes.position, colors = []
+    const lobes = [[-.76,.02,.33,.85],[-.51,.08,.28,.74],[-.23,.08,.28,.65],
+      [.04,.14,.28,.84],[.29,.01,.20,.70],[.49,.12,.23,.79],[.72,.0,.28,.77]]
+    for (let k=0;k<pts.count;k++) {
+      const u=pts.getX(k)/2.375, v=pts.getY(k)/1.585
+      const p=u*(j%2?-1:1), baseline=-.61+.09*Math.sin(5*p+j)
+      let lift=0
+      for(const [cx,cy,w,h] of lobes) {
+        const d=((p-cx-.13*v)/w)**2+((v-cy-.07*Math.sin(j+cx*3))/h)**2
+        if(v>baseline) lift=Math.max(lift,.29*Math.max(0,1-d)**.61)
+      }
+      const edge=Math.min(1,8*(1-Math.abs(u)),8*(1-Math.abs(v)))
+      const swale=.035*Math.cos(18*p+6*v+j)*Math.cos(11*v-5*p)
+      const dz=Math.max(0,lift+swale)*Math.max(0,edge)
+      pts.setZ(k,dz)
+      const c=new T.Color(0x5a4837).lerp(new T.Color(0xa38760),Math.min(.9,dz*2.2))
+      colors.push(c.r,c.g,c.b)
     }
+    field.setAttribute('color',new T.Float32BufferAttribute(colors,3))
+    field.computeVertexNormals()
+    const cast = new T.Mesh(field, new T.MeshLambertMaterial({vertexColors:true}))
+    cast.name='victory-cast-'+j
+    cast.userData.castPatina=true
+    cast.position.set(0,4.45,3.25)
+    f.add(cast)
+    box(f,0x5e5044,0,2.68,3.20,5.25,.16,.28)
+    box(f,0x7a6c5e,0,6.25,3.20,5.26,.14,.30)
     for (const side of [-1, 1]) box(f, 0x736b60, side * 2.67, 4.43, 3.095, 0.19, 3.9, 0.29)
     for (let i = 1; i < 19; i++)
       box(f, granite, 0, 7.52 + 1.39 * i, 2.493 - 0.0636 * i, 4.96 - 0.127 * i, 0.028, 0.025)
@@ -197,7 +222,13 @@ function victory() {
     ])
       add(f, c, 0, 35.83, z, new T.CircleGeometry(r, 24))
   }
-  add(g, bronze, 0, 0.33, 10.9, new T.CylinderGeometry(1.24, 0.77, 0.52, 16))
+  // Recess in a polished red stone surround appears square, not a raised bowl.
+  box(g,0x543a35,0,.20,10.9,3.30,.24,3.30)
+  box(g,0x272528,0,.33,10.9,2.65,.025,2.65)
+  for (const sign of [-1,1]) {
+    box(g,0x89695f,sign*1.49,.35,10.9,.33,.12,3.30)
+    box(g,0x866258,0,.35,10.9+sign*1.49,2.68,.12,.33)
+  }
   for (let k = 0; k < 6; k++)
     add(
       g,
