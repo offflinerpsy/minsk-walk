@@ -1,3 +1,4 @@
+import gum from '../data/visit-gum.json' with { type: 'json' }
 import opera from '../data/visit-opera.json' with { type: 'json' }
 import hall from '../data/visit-town-hall.json' with { type: 'json' }
 import church from '../data/visit-red-church.json' with { type: 'json' }
@@ -32,6 +33,7 @@ function prepare(raw) {
     licenseUrl: p.photoLicense,
     license,
     credit,
+    ...(raw.heroDetails || {}),
   }
   const photos = [hero, ...raw.photos, ...(extras[raw.id] ?? [])]
   return {
@@ -54,7 +56,7 @@ function prepare(raw) {
       p.lon,
   }
 }
-export const visits = [station, gates, church, hall, opera].map(prepare)
+export const visits = [station, gates, church, hall, opera, gum].map(prepare)
 export const visitFor = (id) => visits.find((v) => v.id === id)
 export function pairedView(v, photo, angle) {
   const file = v.photos[photo].photo

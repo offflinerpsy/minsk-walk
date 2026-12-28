@@ -1,5 +1,5 @@
 import * as T from 'three'
-import { city, ground, R, samples, clamp, pass, passages, rand } from './geo.js'
+import { city, ground, clamp, pass, passages, rand } from './geo.js'
 import { tracks } from './trail.js'
 
 // highway=bus_stop, from the same Minsk extract, in local metres. Keep the
@@ -18,15 +18,8 @@ export const boarding = [
 
 // The south-east half of each terrain cell belongs to a different
 // triangle. Sample its plane so the ironwork follows the actual road surface.
-export function roadHeight(x, z) {
-  const h = (2 * R) / (samples - 1),
-    a = Math.floor(x / h) * h,
-    b = Math.floor(z / h) * h
-  const u = (x - a) / h,
-    v = (z - b) / h
-  if (u + v <= 1) return ground(a, b) * (1 - u - v) + ground(a + h, b) * u + ground(a, b + h) * v
-  return ground(a + h, b + h) * (u + v - 1) + ground(a + h, b) * (1 - v) + ground(a, b + h) * (1 - u)
-}
+export { roadHeight } from './geo.js'
+import { roadHeight } from './geo.js'
 
 const avenue = 'проспект Независимости'
 const target = (k, b, n, x, z) =>
