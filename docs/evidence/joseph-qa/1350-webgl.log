@@ -1,0 +1,71 @@
+OPEN ?visit=joseph&angle=1#joseph
+CAPTURE angle-1-day
+CAPTURE angle-1-night
+GPU matrix 1 eyeXYZ 66.100,5.922,158.600; above surface 1.720 m
+resize + labels 1: {"middle":{"width":950,"height":650},"mid":[],"before":[],"after":[]}
+segment from 1 to 7: Дальше: за поворот, к торговым рядам
+ACTUAL photo/derivative 1: gallery/joseph-herzen.jpg 1152x864
+CAPTURE photo-1
+PASS direct link 1, day/night, paired Подъём по Герцена 1152,864 + source + licence + return; source/video tabs restore angle.
+OPEN ?visit=joseph&angle=2#joseph
+CAPTURE angle-2-day
+CAPTURE angle-2-night
+GPU matrix 2 eyeXYZ -54.270,9.318,234.640; above surface 1.720 m
+resize + labels 2: {"middle":{"width":950,"height":650},"mid":[{"to":"3","hit":true}],"before":["3"],"after":["3"]}
+ACTUAL photo/derivative 2: photos/joseph.jpg 960x964
+CAPTURE photo-2
+PASS direct link 2, day/night, paired Костёл Святого Иосифа 960,964 + source + licence + return; source/video tabs restore angle.
+projected pin is visible, hit-tested and follows 2 -> 3
+OPEN ?visit=joseph&angle=3#joseph
+CAPTURE angle-3-day
+CAPTURE angle-3-night
+GPU matrix 3 eyeXYZ -46.300,9.802,241.660; above surface 1.720 m
+resize + labels 3: {"middle":{"width":950,"height":650},"mid":[{"to":"5","hit":true}],"before":["5"],"after":["5"]}
+ACTUAL photo/derivative 3: gallery/joseph-facade2021.jpg 1141x1600
+CAPTURE photo-3
+PASS direct link 3, day/night, paired Главный фасад до ремонта 1141,1600 + source + licence + return; source/video tabs restore angle.
+projected pin is visible, hit-tested and follows 3 -> 5
+OPEN ?visit=joseph&angle=4#joseph
+CAPTURE angle-4-day
+CAPTURE angle-4-night
+GPU matrix 4 eyeXYZ -42.800,11.582,280.100; above surface 1.720 m
+resize + labels 4: {"middle":{"width":950,"height":650},"mid":[{"to":"3","hit":true}],"before":["3"],"after":["3"]}
+ACTUAL photo/derivative 4: gallery/joseph-oblique.jpg 1600x1032
+CAPTURE photo-4
+PASS direct link 4, day/night, paired Боковая стена за торговыми рядами 1600,1032 + source + licence + return; source/video tabs restore angle.
+projected pin is visible, hit-tested and follows 4 -> 3
+OPEN ?visit=joseph&angle=5#joseph
+CAPTURE angle-5-day
+CAPTURE angle-5-day-31800
+CAPTURE angle-5-day-139500
+CAPTURE angle-5-night
+CAPTURE angle-5-night-31800
+CAPTURE angle-5-night-139500
+GPU matrix 5 eyeXYZ -28.900,10.251,246.140; above surface 1.720 m
+resize + labels 5: {"middle":{"width":950,"height":650},"mid":[],"before":[],"after":[]}
+ACTUAL photo/derivative 5: gallery/joseph-portal.jpg 873x1440
+CAPTURE photo-5
+PASS direct link 5, day/night, paired Костёл Святого Иосифа 873,1440 + source + licence + return; source/video tabs restore angle.
+OPEN ?visit=joseph&angle=6#joseph
+CAPTURE angle-6-day
+CAPTURE angle-6-night
+GPU matrix 6 eyeXYZ -41.130,9.692,238.100; above surface 1.720 m
+resize + labels 6: {"middle":{"width":950,"height":650},"mid":[{"to":"3","hit":true}],"before":["3"],"after":["3"]}
+ACTUAL photo/derivative 6: gallery/joseph-monastery.jpg 1600x1051
+CAPTURE photo-6
+PASS direct link 6, day/night, paired Монастырский корпус и костёл 1600,1051 + source + licence + return; source/video tabs restore angle.
+projected pin is visible, hit-tested and follows 6 -> 3
+OPEN ?visit=joseph&angle=7#joseph
+CAPTURE angle-7-day
+CAPTURE angle-7-night
+GPU matrix 7 eyeXYZ 1.200,12.311,299.600; above surface 1.720 m
+resize + labels 7: {"middle":{"width":950,"height":650},"mid":[],"before":[],"after":[]}
+segment from 7 to 2: Дальше: на Кирилла и Мефодия
+ACTUAL photo/derivative 7: gallery/joseph-rows.jpg 1600x1200
+CAPTURE photo-7
+PASS direct link 7, day/night, paired Торговые ряды под зелёной крышей 1600,1200 + source + licence + return; source/video tabs restore angle.
+OPEN ?walk=old-town&metres=247.6#holy-spirit
+RETURN {"reverse":false,"old":{"url":"?walk=old-town&metres=247.6#holy-spirit","d":"247.6","title":"Свято-Духов собор","stage":"Впереди 2 из 6","dir":false,"fallback":null},"exactGPUViewMatrix":[0.7396602034568787,-0.04617449641227722,0.6713945865631104,0,6.938893903907228e-18,0.9976434111595154,0.06861193478107452,0,-0.672980546951294,-0.0507495179772377,0.7379171252250671,0,219.40509033203125,-1.278548240661621,-94.13909149169922,1],"staticStop":false}
+OPEN ?walk=old-town&metres=247.6&back=1#holy-spirit
+RETURN {"reverse":true,"old":{"url":"?walk=old-town&metres=247.6&back=1#town-hall","d":"247.6","title":"Минская ратуша","stage":"Впереди 1 из 6","dir":true,"fallback":null},"exactGPUViewMatrix":[-0.6894649863243103,0.012276915833353996,-0.7242149710655212,0,0,0.9998563528060913,0.016949597746133804,0,0.7243189811706543,0.011686154641211033,-0.6893659234046936,0,-225.5721435546875,-9.052924156188965,77.70232391357422,1],"staticStop":false}
+PASS 1350x875 WebGL2 (SwiftShader)

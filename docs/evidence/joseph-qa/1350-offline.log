@@ -1,0 +1,49 @@
+OPEN ?visit=joseph&angle=1#joseph
+resize + labels 1: {"middle":{"width":950,"height":650},"mid":[],"before":[],"after":[]}
+segment from 1 to 7: Дальше: за поворот, к торговым рядам
+ACTUAL photo/derivative 1: gallery/joseph-herzen.jpg 1152x864
+PASS direct link 1, day/night, paired Подъём по Герцена 1152,864 + source + licence + return; source/video tabs restore angle.
+OPEN ?visit=joseph&angle=2#joseph
+resize + labels 2: {"middle":{"width":950,"height":650},"mid":[{"to":"3","hit":true}],"before":["3"],"after":["3"]}
+ACTUAL photo/derivative 2: photos/joseph.jpg 960x964
+PASS direct link 2, day/night, paired Костёл Святого Иосифа 960,964 + source + licence + return; source/video tabs restore angle.
+projected pin is visible, hit-tested and follows 2 -> 3
+OPEN ?visit=joseph&angle=3#joseph
+resize + labels 3: {"middle":{"width":950,"height":650},"mid":[{"to":"5","hit":true}],"before":["5"],"after":["5"]}
+ACTUAL photo/derivative 3: gallery/joseph-facade2021.jpg 1141x1600
+PASS direct link 3, day/night, paired Главный фасад до ремонта 1141,1600 + source + licence + return; source/video tabs restore angle.
+projected pin is visible, hit-tested and follows 3 -> 5
+OPEN ?visit=joseph&angle=4#joseph
+resize + labels 4: {"middle":{"width":950,"height":650},"mid":[{"to":"3","hit":true}],"before":["3"],"after":["3"]}
+ACTUAL photo/derivative 4: gallery/joseph-oblique.jpg 1600x1032
+PASS direct link 4, day/night, paired Боковая стена за торговыми рядами 1600,1032 + source + licence + return; source/video tabs restore angle.
+projected pin is visible, hit-tested and follows 4 -> 3
+OPEN ?visit=joseph&angle=5#joseph
+resize + labels 5: {"middle":{"width":950,"height":650},"mid":[],"before":[],"after":[]}
+ACTUAL photo/derivative 5: gallery/joseph-portal.jpg 873x1440
+PASS direct link 5, day/night, paired Костёл Святого Иосифа 873,1440 + source + licence + return; source/video tabs restore angle.
+OPEN ?visit=joseph&angle=6#joseph
+resize + labels 6: {"middle":{"width":950,"height":650},"mid":[{"to":"3","hit":true}],"before":["3"],"after":["3"]}
+ACTUAL photo/derivative 6: gallery/joseph-monastery.jpg 1600x1051
+PASS direct link 6, day/night, paired Монастырский корпус и костёл 1600,1051 + source + licence + return; source/video tabs restore angle.
+projected pin is visible, hit-tested and follows 6 -> 3
+OPEN ?visit=joseph&angle=7#joseph
+resize + labels 7: {"middle":{"width":950,"height":650},"mid":[],"before":[],"after":[]}
+segment from 7 to 2: Дальше: на Кирилла и Мефодия
+ACTUAL photo/derivative 7: gallery/joseph-rows.jpg 1600x1200
+PASS direct link 7, day/night, paired Торговые ряды под зелёной крышей 1600,1200 + source + licence + return; source/video tabs restore angle.
+OPEN ?walk=old-town#holy-spirit
+RETURN {"reverse":false,"old":{"url":"?walk=old-town#holy-spirit","d":"259.798049623846","title":"Свято-Духов собор","stage":"Остановка 2 из 6","dir":false,"fallback":"X0aGQoKHRttfwtqBUWCXZv1RGundQRbMLUGQmoUjsbjDce062yxZY2QAAA=="},"exactGPUViewMatrix":null,"staticStop":true}
+OPEN ?walk=old-town&back=1#holy-spirit
+RETURN {"reverse":true,"old":{"url":"?walk=old-town&back=1#holy-spirit","d":"259.798049623846","title":"Свято-Духов собор","stage":"Остановка 2 из 6","dir":true,"fallback":"X0aGQoKHRttfwtqBUWCXZv1RGundQRbMLUGQmoUjsbjDce062yxZY2QAAA=="},"exactGPUViewMatrix":null,"staticStop":true}
+OPEN ?visit=station&angle=6#station
+legacy URL and final-angle image OK: station 6
+OPEN ?visit=gates&angle=6#gates
+legacy URL and final-angle image OK: gates 6
+OPEN ?visit=red-church&angle=6#red-church
+legacy URL and final-angle image OK: red-church 6
+OPEN ?visit=town-hall&angle=4#town-hall
+legacy URL and final-angle image OK: town-hall 4
+OPEN ?visit=opera&angle=4#opera
+legacy URL and final-angle image OK: opera 4
+PASS 1350x875 WebGL disabled

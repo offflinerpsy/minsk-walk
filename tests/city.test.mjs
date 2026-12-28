@@ -5,6 +5,7 @@ import { city, points, pass, landing, ground, houseAt, wet, edge } from '../src/
 import { views } from '../src/views.js'
 import { landmark } from '../src/landmarks.js'
 import { extra } from '../src/extra.js'
+import { makeJoseph } from '../src/additions/joseph.js'
 import { front } from '../src/fronts.js'
 import * as T from 'three'
 test('Map data has local buildings, roads, water, terrain and pitched roofs', () => {
@@ -55,7 +56,8 @@ test('Static models have finite bounds and real geometry', () => {
     landmark('mary', 30.78, 46.2),
     extra('opera'),
     extra('island'),
-    ...[25387321, 25327537, 25327517, 25327511].map(front),
+    makeJoseph(),
+    ...[25387321, 25327517, 25327511].map(front),
   ]) {
     const dims = new T.Box3().setFromObject(g).getSize(new T.Vector3())
     assert.ok(dims.x > 5 && dims.y > 4 && dims.z > 0.4 && dims.x < 140 && dims.z < 140 && dims.y < 50)

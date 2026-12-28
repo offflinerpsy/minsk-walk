@@ -102,3 +102,18 @@
 | Ворота Минска | [Если встать под карнизом](public/gallery/gates-sculptures.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2.jpg>) |
 | Ворота Минска | [Из зала вокзала](public/gallery/gates-through-glass.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2_%D0%B2%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4_%D0%B7_%D0%B2%D0%B0%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0.jpg>) |
 | Ворота Минска | [Улица перед башнями](public/gallery/gates-square.jpg) | Wowan1978 · 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:Gate_of_Minsk_architectural_ensemble_at_Pryvakzalnaya_Square.jpg>) |
+
+## Костёл Святого Иосифа
+
+Галерея использует существующую обложку из таблицы выше и пять дополнительных веб-копий. Оригинальные пропорции сохранены, длинная сторона не более 1600 px, метаданные удалены, кадрирования нет. Источник, размеры и контрольные суммы: [паспорт фотографий](docs/joseph-photo-sources.md).
+
+| Фотография | Автор и дата съёмки | Лицензия | Оригинальная карточка |
+| --- | --- | --- | --- |
+| [Герцена: вид в подъём](public/gallery/joseph-herzen.jpg) | Чаховіч Уладзіслаў · 2017-07-23 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Мінск. Вуліца Герцэна (2017) 3.jpg](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%92%D1%83%D0%BB%D1%96%D1%86%D0%B0_%D0%93%D0%B5%D1%80%D1%86%D1%8D%D0%BD%D0%B0_%282017%29_3.jpg>) |
+| [Костёл с фасада и сбоку](public/gallery/joseph-oblique.jpg) | Ludvig14 · 2018-08-06 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Minsk SaintJosephChurch 001 3663.jpg](<https://commons.wikimedia.org/wiki/File:Minsk_SaintJosephChurch_001_3663.jpg>) |
+| [Монастырский корпус рядом с костёлом](public/gallery/joseph-monastery.jpg) | Ludvig14 · 2018-08-06 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Minsk KirillaMefodiya6 001 3691.jpg](<https://commons.wikimedia.org/wiki/File:Minsk_KirillaMefodiya6_001_3691.jpg>) |
+| [Низкие торговые ряды](public/gallery/joseph-rows.jpg) | Kotjara kamenskaja · 2007-08-21 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Мінск, ву.Герцэна, 1.jpg](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA%2C_%D0%B2%D1%83.%D0%93%D0%B5%D1%80%D1%86%D1%8D%D0%BD%D0%B0%2C_1.jpg>) |
+| [Фронтон и портал до ремонта](public/gallery/joseph-facade2021.jpg) | R.zabiela · 2021-06-29 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Менск. Касцёл Язэпа. Miensk. St. Joseph Church-1.jpg](<https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D1%81%D1%86%D1%91%D0%BB_%D0%AF%D0%B7%D1%8D%D0%BF%D0%B0._Miensk._St._Joseph_Church-1.jpg>) |
+| [Портал — кроп существующей обложки](public/gallery/joseph-portal.jpg) | Ludvig14 · 2018-08-04 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Minsk SaintJosephChurch 001 1642.jpg](https://commons.wikimedia.org/wiki/File:Minsk_SaintJosephChurch_001_1642.jpg) |
+
+Фрагмент портала кадрирован и уменьшен до 873 × 1440; это обработанная деталь существующей обложки, не второй снимок.
