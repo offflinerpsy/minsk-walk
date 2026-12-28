@@ -1,9 +1,19 @@
 import { PerspectiveCamera, Vector3 } from 'three'
-import { ground } from './geo.js'
+import { surface as ground } from './geo.js'
 
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  bridge: {
+    1: [{ label: 'К подходу', to: 2, guide: true, at: [-97, -305, 0] }],
+    2: [{ label: 'На подъём', to: 3, guide: true, at: [-88, -302.4, 1.16] }],
+    3: [{ label: 'К настилу', to: 4, guide: true, at: [-100.7, -306.4, 1.18] }],
+    4: [{ label: 'Вдоль перил', to: 5, guide: true, at: [-91.9, -301.45, 0.21] }],
+    5: [{ label: 'На гребень', to: 6, guide: true, at: [-92.12, -306.03, 0.82] }],
+    6: [{ label: 'К сходу', to: 7, guide: true, at: [-151.79, -321.57, 5] }],
+    7: [{ label: 'Обернуться', to: 8, guide: true, at: [-124.5, -314.1, 0.29] }],
+    8: [{ label: 'К профилю', to: 1, guide: true, at: [-76.4, -298.35, 1.88] }],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },
@@ -71,6 +81,24 @@ export function placeSpots(host, v, index, camera, choose) {
   const h = camera ? height : w / 1.6
   const used = []
   for (const s of spots) {
+    // These are links to another view, not pins claiming an architectural
+    // feature at one exact pixel. Keep them in the guide, outside the scene.
+    if (s.guide) {
+      const dock = host.querySelector('.vSpotDock') || host.appendChild(document.createElement('div'))
+      dock.className = 'vSpotDock'
+      const b = document.createElement('button')
+      b.className = 'vSpotLink'
+      b.dataset.spot = s.to
+      b.setAttribute('aria-label', s.label + ' · ' + v.views[s.to - 1].title)
+      b.textContent = s.label + ' →'
+      b.onclick = () => {
+        const keyboard = document.activeElement === b && b.matches(':focus-visible')
+        choose(s.to - 1)
+        if (keyboard) (host.querySelector('button') || document.getElementById('vFrame')).focus({ preventScroll: true })
+      }
+      dock.append(b)
+      continue
+    }
     const pos = projectSpot(v, s, lens)
     const x = Math.round((width + pos.x * w) / 2),
       y = Math.round((height - pos.y * h) / 2)

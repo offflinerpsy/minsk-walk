@@ -170,7 +170,10 @@ export function groves(scene, planted, wash) {
   const variants = forms.map((_, i) => specimen(i))
   const districts = new Map()
   const cell = 96
-  for (const [x, z, h] of planted) {
+  for (const [x, z, h, omitted] of planted) {
+    // Consume its four draws, so an omitted speculative tree does not change
+    // the shape, colour or orientation of any other tree in the city.
+    if (omitted) { for (let i=0; i<4; i++) r(); continue }
     const i = Math.floor(x / cell),
       j = Math.floor(z / cell)
     const group = Math.floor(i / 3) * 1000 + Math.floor(j / 3),

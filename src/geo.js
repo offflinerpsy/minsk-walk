@@ -78,9 +78,32 @@ export function onSpan(x, z) {
   const t = (u * dx + v * dz) / lengthOfSpan
   return t < 0 || t > 1 ? -1 : t
 }
+// Terrain is triangles, not a bilinear patch: match PlaneGeometry's b–d diagonal.
+export const terrainStep = 2 * R / (samples - 1)
+export function groundTriangle(x,z) {
+  const u=clamp((x+R)/terrainStep,0,samples-1.000001), v=clamp((z+R)/terrainStep,0,samples-1.000001)
+  const i=Math.floor(u)+Math.floor(v)*samples, a=u%1, b=v%1
+  return .1 * (a+b <= 1
+    ? (1-a-b)*levels[i] + a*levels[i+1] + b*levels[i+samples]
+    : (a+b-1)*levels[i+samples+1] + (1-a)*levels[i+samples] + (1-b)*levels[i+1])
+}
+// Modelled short transition between the level kerb end and the sloping shore.
+export const apronLength = 2.6
+export function spanPoint(s, side = 0) {
+  return [ax + s * dx - side * dz, az + s * dz + side * dx]
+}
+export function approachY(s, side) {
+  const end = s < lengthOfSpan/2 ? 0 : lengthOfSpan, u = Math.min(1, Math.abs(s-end) / apronLength)
+  const [x,z] = spanPoint(s, side)
+  return deckAt(end ? 1 : 0) * (1-u) + groundTriangle(x,z) * u
+}
 export function surface(x, z) {
   const t = onSpan(x, z)
-  return t < 0 ? ground(x, z) : deckAt(t)
+  if (t >= 0) return deckAt(t)
+  const s = (x-ax)*dx + (z-az)*dz, side = -(x-ax)*dz + (z-az)*dx
+  if (Math.abs(side) <= 2.24 && ((s >= -apronLength && s <= 0) || (s >= lengthOfSpan && s <= lengthOfSpan+apronLength)))
+    return approachY(s, side)
+  return ground(x,z)
 }
 function bridge(x, z) {
   if (onSpan(x, z) >= 0) return true
