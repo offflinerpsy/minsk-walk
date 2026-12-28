@@ -1,0 +1,61 @@
+{
+  "buildSHA256": "c859d009337bd5197df6d5a4e900a6d068b62feda3f185ae672d014d31edbc86",
+  "checks": [
+    {
+      "size": [
+        390,
+        844
+      ],
+      "mode": "static",
+      "photos": 14,
+      "keys": 7,
+      "screen": 8,
+      "routeDistance": 1001.54965897592,
+      "matrixDelta": null,
+      "fallbackHash": "a7fb51a61a210a90ebe8ac6951e9cb54dc2d16336f3e307de41be052096fb61d",
+      "receipt": "bogdanovich-static-390.json"
+    },
+    {
+      "size": [
+        1350,
+        875
+      ],
+      "mode": "static",
+      "photos": 14,
+      "keys": 7,
+      "screen": 8,
+      "routeDistance": 1001.54965897592,
+      "matrixDelta": null,
+      "fallbackHash": "a7fb51a61a210a90ebe8ac6951e9cb54dc2d16336f3e307de41be052096fb61d",
+      "receipt": "bogdanovich-static-1350.json"
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "mode": "webgl",
+      "photos": 14,
+      "keys": 7,
+      "screen": 8,
+      "routeDistance": 1009.7,
+      "matrixDelta": 0.0,
+      "fallbackHash": null,
+      "receipt": "bogdanovich-webgl-390.json"
+    },
+    {
+      "size": [
+        1350,
+        875
+      ],
+      "mode": "webgl",
+      "photos": 14,
+      "keys": 7,
+      "screen": 8,
+      "routeDistance": 1009.7,
+      "matrixDelta": 0.0,
+      "fallbackHash": null,
+      "receipt": "bogdanovich-webgl-1350.json"
+    }
+  ]
+}

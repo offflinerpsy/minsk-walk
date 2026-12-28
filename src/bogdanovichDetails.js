@@ -76,11 +76,76 @@ export function museumScrolls(g) {
     mesh.userData.anchor=[post,row,z]
   }
 }
+// Replace only the hip triangle over 9A's photographed short street end.
+// Extend the existing inner ridge to the midpoint of that eave, keeping the
+// adjoining slopes, ridge height, footprint and all other roof faces intact.
+const is9AEnd=(u,v,w)=>u<-.37 && u>-.51 && v>.85 && w>14
+export function neighbourRoofFaces(id,hip) {
+  if(id!==25327515) return hip
+  const [verts,faces]=hip, out=verts.slice(), result=[]
+  for(const face of faces) {
+    const a=verts[face[0]], b=verts[face[1]], width=Math.hypot(b[0]-a[0],b[1]-a[1])
+    if(face.length!==3 || !is9AEnd((b[0]-a[0])/width,(b[1]-a[1])/width,width)) {result.push(face);continue}
+    const mid=out.push([(a[0]+b[0])/2,(a[1]+b[1])/2,verts[face[2]][2]])-1
+    result.push([face[0],mid,face[2]],[mid,face[1],face[2]])
+  }
+  return [out,result]
+}
+// P34 and P38 agree on a shallow triangular gable, projecting open iron
+// balcony and a recessed rectangular opening. P34 also shows the smaller
+// vent and blind round-headed niche; none give evidence for an interior.
+function neighbourGable(g,width) {
+  const eave=8, rise=4.0284, half=width/2, depth=.26, front=.09
+  const shape=new T.Shape()
+  shape.moveTo(-half,0);shape.lineTo(half,0);shape.lineTo(0,rise);shape.closePath()
+  const rect=(x,y,w,h)=>{
+    const p=new T.Path();p.moveTo(x,y);p.lineTo(x,y+h);p.lineTo(x+w,y+h);p.lineTo(x+w,y);p.closePath();return p
+  }
+  const portal={x:-.99,y:.065,w:1.32,h:2.36}, vent={x:.57,y:2.62,w:.42,h:.63}
+  shape.holes.push(rect(portal.x,portal.y,portal.w,portal.h),rect(vent.x,vent.y,vent.w,vent.h))
+  const ax=.99, aw=.96, ay=.065, ah=.81, p=new T.Path()
+  p.moveTo(ax,ay);p.lineTo(ax,ay+ah);p.absarc(ax+aw/2,ay+ah,aw/2,Math.PI,0,true)
+  p.lineTo(ax+aw,ay);p.closePath();shape.holes.push(p)
+  const wall=new T.ExtrudeGeometry(shape,{depth,bevelEnabled:false,curveSegments:12})
+  const m=box(g,ochre,0,eave,front-depth,1,1,1,wall);m.name='9a-perforated-gable'
+  const b=(name,c,x,y,z,w,h,d)=>{const m=box(g,c,x,y,z,w,h,d);m.name=name;return m}
+  // A stopped, matte back plane; the visibly deep jambs are actual hole walls.
+  b('9a-opening-back',0x695143,portal.x+portal.w/2,eave+portal.y+portal.h/2,front-depth-.018,portal.w+.02,portal.h+.02,.032)
+  // At an oblique viewpoint most of a real recess is plaster reveal rather
+  // than the back plane. Model its shaded returns, not a black decal.
+  for (const side of [-1,1]) b('9a-opening-jamb',side<0?0xaf905f:0xa9895b,
+    portal.x+(side<0?.008:portal.w-.008),eave+portal.y+portal.h/2,front-depth/2-.004,.016,portal.h,depth-.018)
+  b('9a-opening-soffit',0x927b59,portal.x+portal.w/2,eave+portal.y+portal.h-.008,front-depth/2-.004,portal.w,.016,depth-.018)
+  b('9a-vent-back',0x80694c,vent.x+vent.w/2,eave+vent.y+vent.h/2,front-depth-.018,vent.w+.02,vent.h+.02,.032)
+  b('9a-niche-back',0xb99a63,ax+aw/2,eave+ay+(ah+aw/2)/2,front-depth-.018,aw+.02,ah+aw/2+.02,.032)
+  for(const side of [-1,1]){
+    const angle=-side*Math.atan2(rise,half),span=Math.hypot(half,rise)
+    b('9a-raking-cornice',cream,side*half/2,eave+rise/2+.015,front,span+.13,.161,.28).rotation.z=angle
+    b('9a-dark-verge',0x5e4a47,side*half/2,eave+rise/2+.14,front-.01,span+.22,.103,.36).rotation.z=angle
+  }
+  const cx=-.18, hw=1.10, zf=1.26, zr=.18, floor=eave+.015, top=floor+1.03
+  for(const dz of [zr,zf]){
+    b('9a-balcony-rim',iron,cx,floor-.042,dz,2*hw+.06,.10,.054)
+    if(dz===zf)b('9a-rail-front',iron,cx,top,dz,2*hw+.065,.058,.052)
+  }
+  for(const sign of [-1,1]) {
+    const x=cx+sign*hw
+    b('9a-rim-return',iron,x,floor-.042,(zf+zr)/2,.052,.099,zf-zr)
+    b('9a-rail-return',iron,x,top,(zf+zr)/2,.052,.058,zf-zr)
+    for(let i=0;i<=3;i++) b('9a-side-baluster',iron,x,(top+floor)/2,zr+i*(zf-zr)/3,.039,top-floor,.039)
+  }
+  for(let i=1;i<8;i++) b('9a-front-baluster',iron,cx-hw+i*hw/4,(top+floor)/2,zf,.036,top-floor,.036)
+  for(let i=0;i<=8;i++) b('9a-deck-open-iron',iron,cx-hw+i*hw/4,floor-.005,(zr+zf)/2,.046,.047,zf-zr)
+  // Fixed ladder on the outside of the wall, seen on both photos.
+  const lx=cx+.66, low=2.68
+  for(const dx of [-.20,.20]) b('9a-ladder-rail',iron,lx+dx,(floor+low)/2,.35,.040,floor-low,.045)
+  for(let y=low+.20;y<floor;y+=.37) b('9a-rung',iron,lx,y,.35,.40,.034,.039)
+}
 // Three observed faces of the neighbouring yellow house, not the museum facade.
 export function neighbourElevation(id,width,u,v) {
   if(id!==25327515) return null
   const longNorth=u>.86&&v>.35&&width>20, longSouth=u<-.87&&v<-.32&&width>20
-  const shortEnd=u<-.37&&u>-.51&&v>.85&&width>14
+  const shortEnd=is9AEnd(u,v,width)
   if(!longNorth&&!longSouth&&!shortEnd) return null
   const g=new T.Group(),z=.10; const b=(c,x,y,Z,w,h,d)=>box(g,c,x,y,Z,w,h,d)
   const win=(x,y,w,h)=>{
@@ -104,9 +169,7 @@ export function neighbourElevation(id,width,u,v) {
     b(0x3b3731,width/2-.78,2.73,.20,.43,.49,.10)
     lettering(g,'9А',width/2-.78,2.64,.263,.028,cream)
     for(const x of [-3.85,0,3.85]) win(x,4.67,1.35,2.65)
-    b(cream,0,7.12,.365,2.23,.13,.82)
-    for(let i=-5;i<=5;i++) b(iron,i*.177,7.57,.77,.032,.86,.035)
-    b(iron,0,8.02,.77,2.07,.055,.062)
+    neighbourGable(g,width)
   }
   function winDormer(x){b(0x352c29,x,8.67,.07,1.27,1.04,.09);b(glass,x,8.68,.123,1.08,.89,.065);b(0x53483c,x,8.68,.164,.067,.9,.025)}
   if(longSouth){

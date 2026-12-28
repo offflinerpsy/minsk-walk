@@ -39,12 +39,14 @@ X восток, Z юг; высоты от локального рельефа. �
 
 |Вид и прямая ссылка|Камера X/Z/h → цель X/Z/h; азимут|Фото|День|Ночь|
 |---|---|---|---|---|
-|[1. С верхней улицы](../index.html?visit=bogdanovich&angle=1#bogdanovich)|-17.8/-149.2/1.68 → -38.8/-142.1/4.22; 251.3°|[Снимок](../public/gallery/bogdanovich-approach.jpg)|[Кадр](../public/visits/bogdanovich-1.webp)|[Кадр](../public/visits/bogdanovich-1-night.webp)|
+|[1. С верхней улицы](../index.html?visit=bogdanovich&angle=1#bogdanovich)|-15.56/-148.1/1.68 → -38.8/-142.1/4.22; 255.5°|[Снимок](../public/gallery/bogdanovich-approach.jpg)|[Кадр](../public/visits/bogdanovich-1.webp)|[Кадр](../public/visits/bogdanovich-1-night.webp)|
 |[2. Поворот во двор](../index.html?visit=bogdanovich&angle=2#bogdanovich)|-32.7/-121.8/1.68 → -47.6/-124.4/4; 279.9°|[Снимок](../public/photos/bogdanovich.jpg)|[Кадр](../public/visits/bogdanovich-2.webp)|[Кадр](../public/visits/bogdanovich-2-night.webp)|
 |[3. Оба балкона](../index.html?visit=bogdanovich&angle=3#bogdanovich)|-36.1/-111.35/1.67 → -52.8/-119.1/5.35; 294.9°|[Снимок](../public/photos/bogdanovich.jpg)|[Кадр](../public/visits/bogdanovich-3.webp)|[Кадр](../public/visits/bogdanovich-3-night.webp)|
 |[4. Вдоль фасада](../index.html?visit=bogdanovich&angle=4#bogdanovich)|-42.1/-123.8/1.67 → -53.0/-119.15/5.1; 246.9°|[Снимок](../public/gallery/bogdanovich-oblique.jpg)|[Кадр](../public/visits/bogdanovich-4.webp)|[Кадр](../public/visits/bogdanovich-4-night.webp)|
 |[5. У ступеней](../index.html?visit=bogdanovich&angle=5#bogdanovich)|-44.25/-113.72/1.67 → -49.55/-117.55/1.6; 305.9°|[Снимок](../public/photos/bogdanovich.jpg)|[Кадр](../public/visits/bogdanovich-5.webp)|[Кадр](../public/visits/bogdanovich-5-night.webp)|
 |[6. Вывеска и дверь](../index.html?visit=bogdanovich&angle=6#bogdanovich)|-47.965/-116.823/1.67 → -52.65/-119.03/4.36; 295.2°|[Снимок](../public/gallery/bogdanovich-sign.jpg)|[Кадр](../public/visits/bogdanovich-6.webp)|[Кадр](../public/visits/bogdanovich-6-night.webp)|
-|[7. Обратно к дому 9А](../index.html?visit=bogdanovich&angle=7#bogdanovich)|-36/-114.86/1.67 → -41.4/-134.4/4.08; 344.6°|[Снимок](../public/gallery/bogdanovich-return.jpg)|[Кадр](../public/visits/bogdanovich-7.webp)|[Кадр](../public/visits/bogdanovich-7-night.webp)|
+|[7. Обратно к дому 9А](../index.html?visit=bogdanovich&angle=7#bogdanovich)|-34.21/-113.98/1.67 → -41.4/-134.4/4.08; 340.6°|[Снимок](../public/gallery/bogdanovich-return.jpg)|[Кадр](../public/visits/bogdanovich-7.webp)|[Кадр](../public/visits/bogdanovich-7-night.webp)|
 
 Оригиналы, авторы, полные даты и обработка каждого локального изображения: [PHOTO-CREDITS](../PHOTO-CREDITS.md#музей-богдановича--наружный-визит). Из закрытых по умолчанию материалов не включены кадры видео и изображения с музейного сайта: вместо них дверную группу показывает открытый снимок Kotjara kamenskaja, а двор и фронтон — Homoatrox. Видео приводится только ссылками, без встраивания и копирования.
+
+**Повторная проверка R3:** [материал вывески в готовой геометрии и исправленный торец 9А](qa-43/r3/README.md).

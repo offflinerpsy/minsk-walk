@@ -11,7 +11,7 @@ import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
 import { extra } from './extra.js'
 import { front } from './fronts.js'
-import { neighbourElevation } from './bogdanovichDetails.js'
+import { neighbourElevation, neighbourRoofFaces } from './bogdanovichDetails.js'
 import { elevation, makeElevation, museumID, riverHouseID } from './oldfront.js'
 const fronts = new Map([
   [25387321, [-110.75, 312.75, -1.073]],
@@ -522,7 +522,10 @@ function block(b, shell, trim, facades) {
     )
   }
   const slope = [25431428, 25431445].includes(id) ? 0.12 : old ? 0.54 : 0.39
-  if (hip) for (const face of hip[1]) shell.roof(hip[0], face, top, slope, s.roof, s.roofKind + 0.4)
+  if (hip) {
+    const [vertices, faces] = neighbourRoofFaces(id, hip)
+    for (const face of faces) shell.roof(vertices, face, top, slope, s.roof, s.roofKind + 0.4)
+  }
   if (!anchor || s.utility || fronts.has(id) || height < 5) return
   const edge = outline[longest],
     next = outline[(longest + 1) % outline.length]
@@ -570,13 +573,18 @@ const glazing = new Set([
   0x405360, 0x34424a, 0x465263, 0x566778, 0x617987, 0x71909f, 0x80a1b4, 0x8ab1c8, 0x786252,
   0x79594a, 0x90756a, 0xae9590, 0xb3b7c8, 0xc6d3d9, 0xa9b5c5, 0x868899,
 ])
-function landmarkMaterial(sky, phase, clock) {
+// 0–255 already belong to wall, glazing (5…254) and Avenue details (246…255).
+// Only a batch containing this panel needs a wider integer attribute.
+export const museumMatteFinish = 256
+export function landmarkMaterial(sky, phase, clock) {
   const material = new T.MeshLambertMaterial({
     vertexColors: true,
     side: T.DoubleSide,
     shadowSide: T.DoubleSide,
   })
+  material.userData.museumLamps = [new T.Vector3(), new T.Vector3()]
   material.onBeforeCompile = (s) => {
+    s.uniforms.museumLamps = { value:material.userData.museumLamps }
     s.uniforms.churchBase = { value: ground(-619.6, 1168.4) }
     s.uniforms.postBase = { value: ground(-371.3, 1166.8) }
     s.uniforms.gateBase = { value: ground(-360.68, 1672.8) }
@@ -589,7 +597,7 @@ function landmarkMaterial(sky, phase, clock) {
         '#include <begin_vertex>',
         `
     #include <begin_vertex>
-    surfaceType=finishType>4.5 ? 1. : finishType;
+    surfaceType=finishType>${museumMatteFinish-.5} ? 0. : (finishType>4.5 ? 1. : finishType);
     liteSeed=finishType;
     metre=position;
   `,
@@ -597,7 +605,7 @@ function landmarkMaterial(sky, phase, clock) {
     s.fragmentShader =
       `
   varying float surfaceType; varying float liteSeed;varying vec3 metre;
-  uniform float phase,basinTime;
+  uniform float phase,basinTime; uniform vec3 museumLamps[2];
   uniform sampler2D panorama; uniform float gateBase,churchBase,postBase;
   float grain(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
   ` +
@@ -609,9 +617,20 @@ function landmarkMaterial(sky, phase, clock) {
   float nearFactor=1.-smoothstep(25.,135.,length(vViewPosition));
   vec2 p=abs(n.y)>.75?metre.xz:wall;
   diffuseColor.rgb*=.988+nearFactor*(grain(floor(p*65.))-.5)*.116;
-  // Restrained warm lantern wash; only the small 7A sign panel carries finish -2.
-  if(liteSeed< -1.5){totalEmissiveRadiance+=vec3(.20,.145,.080)*smoothstep(.35,1.6,phase);}
-  else ${architecturalLight}
+  // Painted metal under the two actual portal lamps: ordinary diffuse pigment,
+  // never an emitting pane. Distance and incidence vary over the sign face.
+  // Tolerance matters: a constant perspective-interpolated 256 can land at
+  // 255.99998 even though all three stored vertex values are exactly 256.
+  if(liteSeed>${museumMatteFinish-.5}) {
+    float wash=0.;
+    for(int i=0;i<2;i++){
+      vec3 d=museumLamps[i]-metre;
+      wash+=max(dot(n,normalize(d)),0.)/(.45+dot(d,d));
+    }
+    reflectedLight.directDiffuse+=diffuseColor.rgb*vec3(1.0,.79,.50)*wash*2.8*smoothstep(.35,1.6,phase);
+  }
+  else {
+  ${architecturalLight}
   ${avenueWash}
   ${independenceLight}
   else ${stationHallLight}
@@ -642,13 +661,15 @@ function landmarkMaterial(sky, phase, clock) {
    float seam=1.-smoothstep(.025,.115,edge);
    diffuseColor.rgb*=.92+nearFactor*(.21*(grain(floor(b))-.5)+.38*seam);
   }
+  }
   `,
       )
   }
   return material
 }
-function bake(scene, g, stonework, panes) {
+export function bakeLandmark(scene, g, stonework, panes) {
   const finish = []
+  let hasMuseumSign = false
   g.updateMatrixWorld(true)
   let p = [],
     n = [],
@@ -673,6 +694,9 @@ function bake(scene, g, stonework, panes) {
               : [0xad4932, 0xc36548, 0x913c27].includes(paint)
                 ? 2
                 : 0
+    if (o.userData.museumSignWash) hasMuseumSign = true
+    if (o.userData.museumLantern && paint === 0xf9c772)
+      stonework.userData.museumLamps[o.userData.museumLantern<0?0:1].setFromMatrixPosition(o.matrixWorld)
     const oldPane =
       type === 1 &&
       [0x38474e, 0x334855, 0x34424a].includes(paint) &&
@@ -700,7 +724,7 @@ function bake(scene, g, stonework, panes) {
       p.push(v.x, v.y, v.z)
       n.push(w.x, w.y, w.z)
       c.push(tint.r, tint.g, tint.b)
-      finish.push(o.userData.museumSignWash ? -2 : (o.userData.avenueFinish ?? code))
+      finish.push(o.userData.museumSignWash ? museumMatteFinish : (o.userData.avenueFinish ?? code))
     }
   })
   let geometry = new T.BufferGeometry()
@@ -710,7 +734,8 @@ function bake(scene, g, stonework, panes) {
     ['color', c],
   ])
     geometry.setAttribute(k, new T.Float32BufferAttribute(v, 3))
-  geometry.setAttribute('finishType', new T.Uint8BufferAttribute(finish, 1))
+  const FinishAttribute = hasMuseumSign ? T.Uint16BufferAttribute : T.Uint8BufferAttribute
+  geometry.setAttribute('finishType', new FinishAttribute(finish, 1))
   const mesh = new T.Mesh(geometry, stonework)
   mesh.castShadow = mesh.receiveShadow = true
   scene.add(mesh)
@@ -723,7 +748,7 @@ export function blocks(scene, skies, clock = { value: 0 }) {
   for (const model of prospect) {
     const g = model.make()
     g.position.y = ground(g.position.x, g.position.z)
-    bake(scene, g, stonework)
+    bakeLandmark(scene, g, stonework)
   }
   const { material, sunset } = facadeMaterial()
   const sets = new Map(),
@@ -744,7 +769,7 @@ export function blocks(scene, skies, clock = { value: 0 }) {
         g = extra(type)
         g.position.y = ground(g.position.x, g.position.z)
       }
-      bake(scene, g, stonework)
+      bakeLandmark(scene, g, stonework)
       continue
     }
     if (fronts.has(id)) {
@@ -752,7 +777,7 @@ export function blocks(scene, skies, clock = { value: 0 }) {
         model = front(id)
       model.position.set(x, ground(cx, cz), z)
       model.rotation.y = a
-      bake(scene, model, stonework)
+      bakeLandmark(scene, model, stonework)
     }
     const tile = Math.floor(cx / 480) * 100 + Math.floor(cz / 480)
     if (!sets.has(tile)) sets.set(tile, [])
@@ -767,7 +792,7 @@ export function blocks(scene, skies, clock = { value: 0 }) {
   }
   if (studies.children.length) {
     const panes = { positions: [], normals: [] }
-    bake(scene, studies, stonework, panes)
+    bakeLandmark(scene, studies, stonework, panes)
     if (panes.positions.length) scene.add(shopGlassMesh(panes, sky, phase))
   }
   return (mode) => {

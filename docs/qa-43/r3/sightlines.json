@@ -1,0 +1,126 @@
+[
+  {
+    "view": 1,
+    "visibleRays": 311,
+    "sampledRays": 900,
+    "visiblePercentage": 34.556,
+    "frames": [
+      {
+        "area": [
+          390,
+          362.90625
+        ],
+        "balconyXYWH": [
+          32.341,
+          103.775,
+          30.368,
+          26.273
+        ],
+        "visibleRecessBackXYWH": [
+          55.94,
+          95.994,
+          4.422,
+          27.667
+        ]
+      },
+      {
+        "area": [
+          918,
+          875
+        ],
+        "balconyXYWH": [
+          76.126,
+          254.658,
+          71.482,
+          61.844
+        ],
+        "visibleRecessBackXYWH": [
+          131.674,
+          236.342,
+          10.41,
+          65.124
+        ]
+      },
+      {
+        "area": [
+          1280,
+          800
+        ],
+        "balconyXYWH": [
+          168.899,
+          175.025,
+          87.953,
+          76.094
+        ],
+        "visibleRecessBackXYWH": [
+          237.247,
+          152.489,
+          12.808,
+          80.13
+        ]
+      }
+    ]
+  },
+  {
+    "view": 7,
+    "visibleRays": 261,
+    "sampledRays": 900,
+    "visiblePercentage": 29,
+    "frames": [
+      {
+        "area": [
+          390,
+          362.90625
+        ],
+        "balconyXYWH": [
+          323.719,
+          92.608,
+          30.437,
+          30.336
+        ],
+        "visibleRecessBackXYWH": [
+          323.729,
+          86.253,
+          3.928,
+          26.351
+        ]
+      },
+      {
+        "area": [
+          918,
+          875
+        ],
+        "balconyXYWH": [
+          761.984,
+          228.372,
+          71.644,
+          71.406
+        ],
+        "visibleRecessBackXYWH": [
+          762.009,
+          213.413,
+          9.246,
+          62.027
+        ]
+      },
+      {
+        "area": [
+          1280,
+          800
+        ],
+        "balconyXYWH": [
+          1012.802,
+          142.683,
+          88.153,
+          87.861
+        ],
+        "visibleRecessBackXYWH": [
+          1012.832,
+          124.276,
+          11.376,
+          76.319
+        ]
+      }
+    ]
+  }
+]
