@@ -1,0 +1,188 @@
+{
+  "id": "mary",
+  "intro": "С площади Свободы хорошо видно, как две башни словно зажимают между собой фигурный фронтон. Но стоит подойти ближе, и в центре внимания оказывается уже не силуэт, а глубокая тень в дверном проёме.",
+  "chapters": [
+    {
+      "title": "От иезуитского костёла до кафедры",
+      "text": "Строительство началось в 1700 году. Костёл принадлежал иезуитам. В 1798 году, когда появилась Минская епархия, он стал кафедральным собором. Слово «кафедральный» здесь говорит о роли храма, а не о появлении нового здания.",
+      "source": 0
+    },
+    {
+      "title": "Что исчезло с фасада",
+      "text": "На дореволюционной открытке из Национального исторического музея узнаются обе башни. В 1951 году костёл закрыли. После перестройки под спортивный зал «Спартака» этих завершений уже не было. Современные снимки отражают восстановленный облик, а не тот, что увидел бы здесь посетитель спортзала.",
+      "source": 1,
+      "also": [
+        0,
+        3
+      ],
+      "illustration": "gallery/mary-archive.jpg"
+    },
+    {
+      "title": "Как читать сегодняшний вид",
+      "text": "В 1990-е восстановили фасад; в 1997 году состоялось повторное освящение. На площади ищите невысокие тёмные купола над двумя ярусами арочных проёмов. Ниже, между башнями, видна ниша; ещё ниже из фасада выступает балкон. Здесь показан современный экстерьер. Внутрь модель не ведёт.",
+      "source": 0,
+      "also": [
+        1
+      ],
+      "illustration": "gallery/mary-tower.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Иоанн Павел II · послание к повторному освящению, 15 октября 1997",
+      "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1997/october/documents/hf_jp-ii_spe_19971015_minsk.html"
+    },
+    {
+      "title": "Белорусский союз архитекторов · возрождение исторического центра, с. 79–81",
+      "url": "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=80"
+    },
+    {
+      "title": "Сауко · архикафедральный собор Имени Пресвятой Девы Марии",
+      "url": "https://sauko.by/attr/minsk/185"
+    },
+    {
+      "title": "Национальный исторический музей Республики Беларусь · вид до советской перестройки, 1900–1917",
+      "url": "https://dkmf.by/catalog/pashtoka-souvenir-de-minsk-eglise-catholique-s-te-marie"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Костёл через ограду · 00:45 угол колонны и карниз, 00:50 обе башни и фронтон",
+      "publisher": "Юрий путешествует · авторский фильм",
+      "url": "https://rutube.ru/video/4028aceb2a8c29cfffc8d5e0efacce1a/?t=45"
+    }
+  ],
+  "photos": [
+    {
+      "id": "mary-square",
+      "photo": "gallery/mary-square.jpg",
+      "title": "Ратуша и костёл",
+      "alt": "Слева ратуша, за ней справа две башни; соседний корпус задаёт линию застройки площади.",
+      "caption": "Две разные высотные доминанты площади Свободы, снимок 6 июня 2006 года.",
+      "credit": "Monk",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus_Minsk_Archcathedral_Virgin_Mary.jpg",
+      "year": 2006,
+      "date": "2006-06-06"
+    },
+    {
+      "id": "mary-door",
+      "photo": "gallery/mary-door.jpg",
+      "title": "Вход под балконом",
+      "alt": "За оградой и ступенями видны две тёмные металлические створки в арочном обрамлении и колонны по бокам.",
+      "caption": "20 мая 2022 года. Фрагмент нижней части снимка: в воротах видны две тёмные створки и светлое обрамление.",
+      "credit": "Wowan1978",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Archcathedral_Name_of_the_Blessed_Virgin_Mary_in_Minsk.jpg",
+      "year": 2022,
+      "date": "2022-05-20"
+    },
+    {
+      "id": "mary-tower",
+      "photo": "gallery/mary-tower.jpg",
+      "title": "Вверх между башнями",
+      "alt": "Над фигурным фронтоном с нишей высятся тёмные открытые проёмы и небольшие купола.",
+      "caption": "25 мая 2026 года. Вид снизу: проёмы башен читаются отдельно от ниши центрального фронтона.",
+      "credit": "Eugene Zelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Archcathedral_of_Name_of_Virgin_Mary-Front-2.jpg",
+      "year": 2026,
+      "date": "2026-05-25"
+    },
+    {
+      "id": "mary-front",
+      "photo": "gallery/mary-front.jpg",
+      "title": "Ближний угол колокольного яруса",
+      "alt": "На углу башни хорошо видны выдающиеся вперёд карнизы и арочные проёмы двух ярусов.",
+      "caption": "25 мая 2026 года. Косой ракурс показывает вынос карнизов: под светлыми горизонталями лежит тень.",
+      "credit": "Eugene Zelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Archcathedral_of_Name_of_Virgin_Mary-Front-1.jpg",
+      "year": 2026,
+      "date": "2026-05-25"
+    },
+    {
+      "id": "mary-archive",
+      "photo": "gallery/mary-archive.jpg",
+      "title": "До перестройки: открытка 1900–1917",
+      "alt": "Чёрно-белая открытка со старым видом костёла; две башни поднимаются над площадью.",
+      "caption": "Издатель С. Рубинштейн, автор снимка не указан. Музей датирует открытку 1900–1917 годами; точный год съёмки неизвестен. Архив не сопоставляется с современной моделью как равный ракурс.",
+      "credit": "Издатель С. Рубинштейн · Национальный исторический музей Беларуси",
+      "license": "Общественное достояние (по карточке Commons)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Minsk_Cathedral_of_Saint_Virgin_Mary_pre-1917_postcard_(S._Rubinshtein_pub.)_-_National_Historical_Museum_of_Belarus.jpg#Licensing",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Cathedral_of_Saint_Virgin_Mary_pre-1917_postcard_(S._Rubinshtein_pub.)_-_National_Historical_Museum_of_Belarus.jpg",
+      "date": "1900–1917"
+    }
+  ],
+  "views": [
+    {
+      "title": "У ратуши",
+      "detail": "Ратуша слева, башни костёла в глубине справа. Сравните две доминанты и непрерывный фронт соседней застройки.",
+      "match": "gallery/mary-square.jpg",
+      "pose": [
+        -52,
+        337,
+        2,
+        -74,
+        386,
+        12.3
+      ]
+    },
+    {
+      "title": "Через площадь",
+      "detail": "При подходе к костёлу дома обрамляют башни; в центре вырастает фронтон с нишей.",
+      "match": "photos/mary.jpg",
+      "pose": [
+        -105.933,
+        399.117,
+        1.697,
+        -140.107,
+        421.968,
+        15.719
+      ]
+    },
+    {
+      "title": "У дверей",
+      "detail": "Три плана: край ступеней, светлый архивольт и тёмные металлические створки за ним. Дальше маршрут не идёт.",
+      "match": "gallery/mary-door.jpg",
+      "pose": [
+        -129.108,
+        416.559,
+        1.7,
+        -136.874,
+        419.447,
+        2.777
+      ]
+    },
+    {
+      "title": "Под двумя башнями",
+      "detail": "Поднимите взгляд с уровня мостовой. Башни расходятся по краям, фигурный фронтон и ниша остаются между ними.",
+      "match": "gallery/mary-tower.jpg",
+      "pose": [
+        -127.061,
+        412.68,
+        1.7,
+        -140.423,
+        422.214,
+        25.524
+      ]
+    },
+    {
+      "title": "Карниз вблизи",
+      "detail": "Смотрите на угол одной башни: выступающий край над арочным проёмом отбрасывает тень на стену. Это приподнятая камера, не пешеходный балкон.",
+      "match": "gallery/mary-front.jpg",
+      "pose": [
+        -131.435,
+        420.404,
+        19.734,
+        -134.926,
+        428.935,
+        25.693
+      ]
+    }
+  ]
+}
