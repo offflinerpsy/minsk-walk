@@ -1,0 +1,831 @@
+{
+  "buildSHA256": "f0cf4bfa9da685809744baf6193f8083c4daca4c43774718b227f80285b43ea8",
+  "slug": "zybitskaya",
+  "width": 1350,
+  "height": 875,
+  "renderer": "fallback",
+  "runs": [
+    {
+      "url": "?visit=zybitskaya#zybitskaya",
+      "angle": "1",
+      "title": "Выход из Музыкального",
+      "hint": "Спуститесь до развилки. За поперечной улицей поднимается светлый дом с более тёмным верхом.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Вдоль улицы →",
+          "to": "2",
+          "pos": [
+            955.6875,
+            90.953125,
+            127,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "740e6ac658f6e28bc8e179679187128e7b921a53921fb19dbcf97062f06e6f90",
+      "screen": {
+        "file": "zybitskaya-1-day-fallback-1350x875.jpg",
+        "bytes": 188713,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "ab1d7a148c6290c2475871cb01ad1a3b1518b2391b5196a2ba338011826e5273"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg",
+        "credit": "Вниз мимо дома №3\nHomoatrox · 2019 · CC BY-SA 3.0\n\nТот же спуск к реке, снятый выше по переулку. Это направление подхода, а не точка выхода на улицу. · Оригинал",
+        "title": "Вниз мимо дома №3",
+        "asset": "gallery/zyb-music.jpg",
+        "sha256": "7797350dd73dcd3cf3cad8972443ec26585af66b9cbbae4a41b05ee4527b75b3",
+        "screen": {
+          "file": "zybitskaya-1-photo-fallback-1350x875.jpg",
+          "bytes": 182440,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "d609b9b9060a3498acc912ba8e2624608ec971537bbfc738fc50b9b9efd3f367"
+        }
+      },
+      "pointerAndKeyboardTo": "2",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=zybitskaya&angle=2#zybitskaya",
+      "angle": "2",
+      "title": "От запада к востоку",
+      "hint": "За поворотом линия карнизов уходит вправо. Напротив высоких домов у мостовой остаётся низкий ряд.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Развернуться →",
+          "to": "3",
+          "pos": [
+            955.6875,
+            90.953125,
+            133,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "44a04568cccb364b3399004e8d92dd850f0d9470032b53f5d276f4e093b0b9d4",
+      "screen": {
+        "file": "zybitskaya-2-day-fallback-1350x875.jpg",
+        "bytes": 177838,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "230a00fafca4fcd3324c638886fe7c1deebd51b14dca5d094075529515b6a2a0"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_October_2019.jpg",
+        "credit": "Зыбицкая улица\nHomoatrox · 2019 · CC BY-SA 3.0\n\n16 октября 2019 года. Смотреть с запада на восток: справа перспектива заворачивает вместе с улицей. Уменьшенная копия; автор Homoatrox. · Оригинал",
+        "title": "Зыбицкая улица",
+        "asset": "photos/zybitskaya.jpg",
+        "sha256": "7d0f4149800cd5e2fffc42ce53f5812e18bc62fd6379d65fb93cb021e029a302",
+        "screen": {
+          "file": "zybitskaya-2-photo-fallback-1350x875.jpg",
+          "bytes": 194229,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "77def35b50587745c5ec58c5a9f8bd734bb2cec0afaf5421d55c7a27f421b7a4"
+        }
+      },
+      "pointerAndKeyboardTo": "3",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=zybitskaya&angle=3#zybitskaya",
+      "angle": "3",
+      "title": "С востока обратно",
+      "hint": "Слева от вас низкие крыши; высокий ряд теперь справа. Два направления не являются зеркальными копиями.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К фасаду →",
+          "to": "4",
+          "pos": [
+            1163.6875,
+            68.953125,
+            101,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "887a88c6002c502101f8dd283dc17396b6cc0aa98910b3c85570bae26b9351f4",
+      "screen": {
+        "file": "zybitskaya-3-day-fallback-1350x875.jpg",
+        "bytes": 174556,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "f4565ecedfa7e483f78e6fb2a4ab11adeeed308d39d481cd84f97dfd7a506f45"
+      },
+      "photo": {
+        "width": 1280,
+        "height": 853,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk,_February_2020)_p1.jpg",
+        "credit": "Зимний взгляд с востока\nHomoatrox · 2020 · CC BY-SA 3.0\n\n24 февраля 2020. С этого конца хорошо видно, насколько низкая южная сторона. · Оригинал",
+        "title": "Зимний взгляд с востока",
+        "asset": "gallery/zyb-f1.jpg",
+        "sha256": "6a1f1df3ce7f4d81bf53663233ad28d9838c724748de74d7a68d9e5e0c692c26",
+        "screen": {
+          "file": "zybitskaya-3-photo-fallback-1350x875.jpg",
+          "bytes": 185090,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "2245a6c2aa572c054cfe1722725ce47743fcd87bede0c702ba4e0d4013d2b086"
+        }
+      },
+      "pointerAndKeyboardTo": "4",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=zybitskaya&angle=4#zybitskaya",
+      "angle": "4",
+      "title": "Светлый фасад прямо",
+      "hint": "Найдите светлую вертикальную вставку с фронтоном. По обе стороны от неё окна врезаны прямо в крутой металлический скат.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Под углом →",
+          "to": "5",
+          "pos": [
+            955.6875,
+            90.953125,
+            110,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "9439d3ad1365a9cd2eeffc2a9dc061088f7cccaf22a41548047307ad8d97d39c",
+      "screen": {
+        "file": "zybitskaya-4-day-fallback-1350x875.jpg",
+        "bytes": 167293,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "f652626b0bc5cb8a4e3481c1265fc11e79a499c8493ce2c3a131437f997a3901"
+      },
+      "photo": {
+        "width": 1280,
+        "height": 853,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p08.jpg",
+        "credit": "Фронт северного ряда\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12 августа 2019. Снимок сверху; за навесами нельзя надёжно определить все размеры и материалы порога. · Оригинал",
+        "title": "Фронт северного ряда",
+        "asset": "gallery/zyb-s08.jpg",
+        "sha256": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6",
+        "screen": {
+          "file": "zybitskaya-4-photo-fallback-1350x875.jpg",
+          "bytes": 200625,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "484e7b33c2c63d230c3d12e5045e1e7e9d1598d243867e86f1bc5546e4ba19f0"
+        }
+      },
+      "pointerAndKeyboardTo": "5",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=zybitskaya&angle=5#zybitskaya",
+      "angle": "5",
+      "title": "Ряд под углом",
+      "hint": "В косом виде заметны выступ галереи, два разных навеса и глубина тёмных оконных проёмов.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К витрине →",
+          "to": "6",
+          "pos": [
+            955.6875,
+            90.953125,
+            109,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "b185cb1c0aee84b60bf7a00d105bb9ebfd620c95249220300152d1c813e5beaf",
+      "screen": {
+        "file": "zybitskaya-5-day-fallback-1350x875.jpg",
+        "bytes": 170688,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "e3e0cb7b1a2ce16594cf68f7f1e5b1c085a2f352c27e3c17c20d001eef46b332"
+      },
+      "photo": {
+        "width": 1280,
+        "height": 853,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p05.jpg",
+        "credit": "Мансарды в перспективе\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12 августа 2019. Снимок с восточной части улицы. Тёмные и светлые навесы отмечают линию тротуара. · Оригинал",
+        "title": "Мансарды в перспективе",
+        "asset": "gallery/zyb-s05.jpg",
+        "sha256": "decc1920b6f04a00d84fb374b1fb37c72ca16d6555d9efad1c87f57903f09698",
+        "screen": {
+          "file": "zybitskaya-5-photo-fallback-1350x875.jpg",
+          "bytes": 200463,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "185b9d80fdfeed44679e1db943bdd15d7f28ec651aa11331619c6bf480ac2470"
+        }
+      },
+      "pointerAndKeyboardTo": "6",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=zybitskaya&angle=6#zybitskaya",
+      "angle": "6",
+      "title": "К витрине",
+      "hint": "Подойдите к витрине рядом с проходом между навесами. Стойка рамы находится глубже светлого края стены.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К порогу →",
+          "to": "7",
+          "pos": [
+            1163.6875,
+            68.953125,
+            100,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "050e17a5e66b512a52cdf4832dec3092a3d39b5bd176081fb21caa17dae4e027",
+      "screen": {
+        "file": "zybitskaya-6-day-fallback-1350x875.jpg",
+        "bytes": 171364,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "4202879db0c99fe42cbba8df08f578bdbdb671bc9fcb6b033df0498dcc59070e"
+      },
+      "photo": {
+        "width": 957,
+        "height": 860,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p08.jpg",
+        "credit": "Фронт северного ряда\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12 августа 2019. Снимок сверху; за навесами нельзя надёжно определить все размеры и материалы порога. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "Фронт северного ряда",
+        "asset": "gallery/zyb-shop-detail.jpg",
+        "sha256": "8f829e107ed3e563a7b72439fa1c88aaa1fde7abf27b94a920e24ecd848397b0",
+        "screen": {
+          "file": "zybitskaya-6-photo-fallback-1350x875.jpg",
+          "bytes": 200274,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "a9e045465168d84953a9ae0f28ddb8cea24521a2de207f0fd7e13e656229a847"
+        }
+      },
+      "pointerAndKeyboardTo": "7",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=zybitskaya&angle=7#zybitskaya",
+      "angle": "7",
+      "title": "Дверь между навесами",
+      "hint": "Взгляд с мощения, до самого порога. Проход заканчивается у стекла: интерьер по этим снимкам не восстанавливался.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К переулку →",
+          "to": "1",
+          "pos": [
+            955.6875,
+            90.953125,
+            116,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "c21d9270f2c8389d453f698d217e5448fb78dd176d2f7109918765035923faf8",
+      "screen": {
+        "file": "zybitskaya-7-day-fallback-1350x875.jpg",
+        "bytes": 172735,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "a9dd8171f0bc70509a55b9a6f633fe6a32fe3485025c5a1298fb0cbe0c830fc4"
+      },
+      "photo": {
+        "width": 527,
+        "height": 860,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p08.jpg",
+        "credit": "Фронт северного ряда\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12 августа 2019. Снимок сверху; за навесами нельзя надёжно определить все размеры и материалы порога. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "Фронт северного ряда",
+        "asset": "gallery/zyb-door-detail.jpg",
+        "sha256": "8e36ae7129d2e88623847c2f3ac99c2431e3195fc88f5844b80433360d6de8e7",
+        "screen": {
+          "file": "zybitskaya-7-photo-fallback-1350x875.jpg",
+          "bytes": 165089,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "831ca6aafa2ed6502a4efa7db90d335e98b76c6324bb4c03c6473949eade7cad"
+        }
+      },
+      "pointerAndKeyboardTo": "1",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=zybitskaya&time=night#zybitskaya",
+      "angle": "1",
+      "title": "Выход из Музыкального",
+      "hint": "Спуститесь до развилки. За поперечной улицей поднимается светлый дом с более тёмным верхом.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Вдоль улицы →",
+          "to": "2",
+          "pos": [
+            955.6875,
+            90.953125,
+            127,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "8bce46822a719aaa97355952cc3bb20696a90fcb377a93b1a5667f91ee399f57",
+      "screen": {
+        "file": "zybitskaya-1-night-fallback-1350x875.jpg",
+        "bytes": 145256,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "efe4748dc71de36c0880d7cd4c876228abfcd17d27f3a52bb1f7eac4d746cf54"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg",
+        "credit": "Вниз мимо дома №3\nHomoatrox · 2019 · CC BY-SA 3.0\n\nТот же спуск к реке, снятый выше по переулку. Это направление подхода, а не точка выхода на улицу. · Оригинал",
+        "title": "Вниз мимо дома №3",
+        "asset": "gallery/zyb-music.jpg",
+        "sha256": "7797350dd73dcd3cf3cad8972443ec26585af66b9cbbae4a41b05ee4527b75b3"
+      }
+    },
+    {
+      "url": "?visit=zybitskaya&time=night&angle=2#zybitskaya",
+      "angle": "2",
+      "title": "От запада к востоку",
+      "hint": "За поворотом линия карнизов уходит вправо. Напротив высоких домов у мостовой остаётся низкий ряд.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Развернуться →",
+          "to": "3",
+          "pos": [
+            955.6875,
+            90.953125,
+            133,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "2aba4bcc3f4082331e7bb6cda6155a16a8a7837a6ed65eb3443f459853109736",
+      "screen": {
+        "file": "zybitskaya-2-night-fallback-1350x875.jpg",
+        "bytes": 143067,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "5828ba500c50a1e58a99d959cced9d3f5f54c5307dc68ad5523367b07cae35b1"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_October_2019.jpg",
+        "credit": "Зыбицкая улица\nHomoatrox · 2019 · CC BY-SA 3.0\n\n16 октября 2019 года. Смотреть с запада на восток: справа перспектива заворачивает вместе с улицей. Уменьшенная копия; автор Homoatrox. · Оригинал",
+        "title": "Зыбицкая улица",
+        "asset": "photos/zybitskaya.jpg",
+        "sha256": "7d0f4149800cd5e2fffc42ce53f5812e18bc62fd6379d65fb93cb021e029a302"
+      }
+    },
+    {
+      "url": "?visit=zybitskaya&time=night&angle=3#zybitskaya",
+      "angle": "3",
+      "title": "С востока обратно",
+      "hint": "Слева от вас низкие крыши; высокий ряд теперь справа. Два направления не являются зеркальными копиями.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К фасаду →",
+          "to": "4",
+          "pos": [
+            1163.6875,
+            68.953125,
+            101,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "1c9af5425bd2a0214e956ef84e7a65ba67da732692534db6882a7a86e10e6890",
+      "screen": {
+        "file": "zybitskaya-3-night-fallback-1350x875.jpg",
+        "bytes": 145605,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "065cbb9892557d92e6f23d1027ad2920ef740315dd37bf972bb113d6e5c97d7e"
+      },
+      "photo": {
+        "width": 1280,
+        "height": 853,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk,_February_2020)_p1.jpg",
+        "credit": "Зимний взгляд с востока\nHomoatrox · 2020 · CC BY-SA 3.0\n\n24 февраля 2020. С этого конца хорошо видно, насколько низкая южная сторона. · Оригинал",
+        "title": "Зимний взгляд с востока",
+        "asset": "gallery/zyb-f1.jpg",
+        "sha256": "6a1f1df3ce7f4d81bf53663233ad28d9838c724748de74d7a68d9e5e0c692c26"
+      }
+    },
+    {
+      "url": "?visit=zybitskaya&time=night&angle=4#zybitskaya",
+      "angle": "4",
+      "title": "Светлый фасад прямо",
+      "hint": "Найдите светлую вертикальную вставку с фронтоном. По обе стороны от неё окна врезаны прямо в крутой металлический скат.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Под углом →",
+          "to": "5",
+          "pos": [
+            955.6875,
+            90.953125,
+            110,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "4adc436abb521822057fb46c6889a0215ac3f6083f6a6614f3f979757d12f992",
+      "screen": {
+        "file": "zybitskaya-4-night-fallback-1350x875.jpg",
+        "bytes": 141189,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "eef2cd4aa9556008988a1823f6d1f947cd19f30de78126155895f340d8e450ac"
+      },
+      "photo": {
+        "width": 1280,
+        "height": 853,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p08.jpg",
+        "credit": "Фронт северного ряда\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12 августа 2019. Снимок сверху; за навесами нельзя надёжно определить все размеры и материалы порога. · Оригинал",
+        "title": "Фронт северного ряда",
+        "asset": "gallery/zyb-s08.jpg",
+        "sha256": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6"
+      }
+    },
+    {
+      "url": "?visit=zybitskaya&time=night&angle=5#zybitskaya",
+      "angle": "5",
+      "title": "Ряд под углом",
+      "hint": "В косом виде заметны выступ галереи, два разных навеса и глубина тёмных оконных проёмов.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К витрине →",
+          "to": "6",
+          "pos": [
+            955.6875,
+            90.953125,
+            109,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "46c4b03e4ea76f32d855088c4c96fbd8fedddc8f44693f8ace9dae04740c1a8a",
+      "screen": {
+        "file": "zybitskaya-5-night-fallback-1350x875.jpg",
+        "bytes": 144618,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "fcffc9f5d9c69e4d4938301ce51f598cec30d147cd362745c6159acdb6d5cc5c"
+      },
+      "photo": {
+        "width": 1280,
+        "height": 853,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p05.jpg",
+        "credit": "Мансарды в перспективе\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12 августа 2019. Снимок с восточной части улицы. Тёмные и светлые навесы отмечают линию тротуара. · Оригинал",
+        "title": "Мансарды в перспективе",
+        "asset": "gallery/zyb-s05.jpg",
+        "sha256": "decc1920b6f04a00d84fb374b1fb37c72ca16d6555d9efad1c87f57903f09698"
+      }
+    },
+    {
+      "url": "?visit=zybitskaya&time=night&angle=6#zybitskaya",
+      "angle": "6",
+      "title": "К витрине",
+      "hint": "Подойдите к витрине рядом с проходом между навесами. Стойка рамы находится глубже светлого края стены.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К порогу →",
+          "to": "7",
+          "pos": [
+            1163.6875,
+            68.953125,
+            100,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "ad647f7c4472be16c0f173c167a12fedfb46adefe36decf138cc371cfd8e635b",
+      "screen": {
+        "file": "zybitskaya-6-night-fallback-1350x875.jpg",
+        "bytes": 140659,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "a3d30e1176fd1c164194e053709a5a26ef4166afc0826b397689e90e81005dfd"
+      },
+      "photo": {
+        "width": 957,
+        "height": 860,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p08.jpg",
+        "credit": "Фронт северного ряда\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12 августа 2019. Снимок сверху; за навесами нельзя надёжно определить все размеры и материалы порога. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "Фронт северного ряда",
+        "asset": "gallery/zyb-shop-detail.jpg",
+        "sha256": "8f829e107ed3e563a7b72439fa1c88aaa1fde7abf27b94a920e24ecd848397b0"
+      }
+    },
+    {
+      "url": "?visit=zybitskaya&time=night&angle=7#zybitskaya",
+      "angle": "7",
+      "title": "Дверь между навесами",
+      "hint": "Взгляд с мощения, до самого порога. Проход заканчивается у стекла: интерьер по этим снимкам не восстанавливался.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К переулку →",
+          "to": "1",
+          "pos": [
+            955.6875,
+            90.953125,
+            116,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "400e5403f1dd6428a0c332724b13f5f0e6135b58b1bc248eb7588a6c38181ed7",
+      "screen": {
+        "file": "zybitskaya-7-night-fallback-1350x875.jpg",
+        "bytes": 141059,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "1245ea0e3f221a293973d27f944082b034cc1f7622d89a624e41296199139b7a"
+      },
+      "photo": {
+        "width": 527,
+        "height": 860,
+        "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p08.jpg",
+        "credit": "Фронт северного ряда\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12 августа 2019. Снимок сверху; за навесами нельзя надёжно определить все размеры и материалы порога. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "Фронт северного ряда",
+        "asset": "gallery/zyb-door-detail.jpg",
+        "sha256": "8e36ae7129d2e88623847c2f3ac99c2431e3195fc88f5844b80433360d6de8e7"
+      }
+    }
+  ],
+  "consoleExceptions": [],
+  "captureRequested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "engine": "159.0.8154.112",
+  "browserDiagnostics": [],
+  "firstDrawWaitSeconds": 0.21,
+  "manualDragVerified": false,
+  "routeBefore": {
+    "url": "?walk=old-town#zybitskaya",
+    "d": 562.185718489657,
+    "title": "Зыбицкая улица",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "20546e1b30e92d452e278fc631ddb76a6912b6152a773da850a9aa8a691ba752"
+  },
+  "routeAfter": {
+    "url": "?walk=old-town#zybitskaya",
+    "d": 562.185718489657,
+    "title": "Зыбицкая улица",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "20546e1b30e92d452e278fc631ddb76a6912b6152a773da850a9aa8a691ba752"
+  },
+  "success": true
+}
