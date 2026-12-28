@@ -204,7 +204,8 @@
       "match": "gallery/victory-front.jpg",
       "originalDetail": {
         "url": "https://www.nemiga.info/karta-minska/victory-square/bembel.htm",
-        "label": "Открыть крупное фото этой грани",
+        "label": "Крупное фото у источника (нужен интернет)",
+        "locator": { "size": [960, 720], "rect": [528, 434, 67, 40], "description": "Юго-западная грань: прямо под венком, над ступенями, на передней стороне постамента." },
         "credit": "Студия «Лувр» · Минск, 2009 · только внешний просмотр"
       }
     },

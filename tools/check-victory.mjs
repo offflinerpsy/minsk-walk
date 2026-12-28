@@ -1,5 +1,7 @@
 // Browser acceptance; run after npm run build. Requires Node >=22, Chromium and
 // playwright-core installed separately for QA. No requests to the public site.
+import { checkWideDetail } from './check-victory-detail.mjs'
+import { pathToFileURL } from 'node:url'
 import { createRequire } from 'node:module'
 import { mkdirSync, readFileSync, writeFileSync, existsSync, createReadStream } from 'node:fs'
 import { resolve, dirname, extname, sep } from 'node:path'
@@ -24,7 +26,7 @@ const server=createServer((req,res)=>{
 })
 await new Promise(r=>server.listen(0,'127.0.0.1',r))
 const origin='http://127.0.0.1:'+server.address().port+'/'
-const browser=await chromium.launch({executablePath:process.env.CHROME, headless:true, args:gl ? ['--use-angle=swiftshader','--enable-unsafe-swiftshader']:['--disable-webgl']})
+const browser=await chromium.launch({executablePath:process.env.CHROME, headless:true, args:gl ? ['--disable-dev-shm-usage','--disable-features=BackForwardCache','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']:['--disable-webgl']})
 const page=await browser.newPage({viewport:vp,reducedMotion:'reduce',deviceScaleFactor:1})
 page.setDefaultTimeout(120000)
 // Observe the matrix sent to WebGL, without adding any test hook to the app.
@@ -60,7 +62,7 @@ const $=s=>page.locator(s), click=async s=>$(s).evaluate(e=>e.click())
 const cdp=await page.context().newCDPSession(page)
 const tick=()=>gl?page.evaluate(()=>window.__victoryRender()):page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))
 async function go(query) {
-  await page.goto(origin+query,{waitUntil:'networkidle',timeout:240000})
+  await page.goto((process.argv.includes('--detail-only') ? pathToFileURL(entry).href : origin)+query,{waitUntil:'networkidle',timeout:240000})
   if(gl) for(let i=0;i<12;i++){
     if(await page.evaluate(()=>document.getElementById('loading')?.hidden)) break
     await tick()
@@ -105,6 +107,9 @@ async function pin(n,to){
  await assertAngle(to); log('projected pin is visible, hit-tested and follows '+n+' -> '+to)
 }
 try {
+  if (process.argv.includes('--detail-only')) {
+    await checkWideDetail({page, vp, gl, out, go, tick, click, assertAngle, errs, cdp, log, records})
+  } else {
   await go('?walk=victory-rim&metres=37.4&back=1#victory')
   const trailState=()=>page.evaluate(()=>({url:location.search+location.hash,d:document.getElementById('trailBar').value}))
   let eye
@@ -180,4 +185,5 @@ try {
   if(gl){assert(await $('#world').evaluate(e=>!e.getContext('webgl2').isContextLost()));log('HTTP same-origin: day and evening sky textures uploaded to WebGL before screenshots')}
   assert.deepEqual(errs,[]);log('PASS '+vp.width+'x'+vp.height+' '+(gl?'WebGL2 (SwiftShader)':'WebGL disabled'))
   writeFileSync(out+'/checks.json',JSON.stringify({viewport:vp,webgl:gl,checks:records,errors:errs},null,2))
+  }
 } finally {await browser.close();server.close()}

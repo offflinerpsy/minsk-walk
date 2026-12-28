@@ -78,3 +78,13 @@ test('Relief has four independent depth profiles and a raised central arm on the
  assert(z(0,-.25,.91)<.01) // daylight notch between the head and the raised arm
  assert(z(0,-.08,.69)>.22)
 })
+
+test('only view 4 marks its original wide photo; detail is an explicit online link, not an embedded crop', () => {
+  const marked = v.views.filter(s => s.originalDetail?.locator)
+  assert.equal(marked.length, 1)
+  const view = v.views[3];assert.equal(marked[0],view)
+  assert.equal(view.match,'gallery/victory-front.jpg')
+  assert.deepEqual(view.originalDetail.locator,{size:[960,720],rect:[528,434,67,40],description:'Юго-западная грань: прямо под венком, над ступенями, на передней стороне постамента.'})
+  assert.match(view.originalDetail.label,/нужен интернет/)
+  assert.equal(view.originalDetail.url,'https://www.nemiga.info/karta-minska/victory-square/bembel.htm')
+})
