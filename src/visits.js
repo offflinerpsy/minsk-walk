@@ -280,7 +280,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     if (ref) {
       ref.hidden = !current.comparisonSource
       ref.innerHTML = current.comparisonSource
-        ? 'Встроенное фото показывает окружение. Точная фотосверка: ' + link(current.comparisonSource,esc(current.comparisonLabel)) : ''
+        ? esc(current.comparisonNote || 'Встроенное фото показывает окружение. Снимок для сравнения:') + ' ' + link(current.comparisonSource,esc(current.comparisonLabel)) : ''
     }
     if ($('vHintMobile')) $('vHintMobile').textContent = current.detail
     if ($('vInside'))
@@ -307,7 +307,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
       $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
         <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}${crop ? ' Фрагмент оригинала, не другая точка съёмки.' : ''}${current.original ? ' · ' + link(current.original, 'Оригинал') : ''}</p>
-        ${v.views[angle].comparisonSource && v.views[angle].match===current.photo ? '<p>Здесь показано окружение. Точная фотосверка: '+link(v.views[angle].comparisonSource, esc(v.views[angle].comparisonLabel))+'.</p>' : ''}`
+        ${v.views[angle].comparisonSource && v.views[angle].match===current.photo ? '<p>'+esc(v.views[angle].comparisonNote || 'Здесь показано окружение. Снимок для сравнения:')+' '+link(v.views[angle].comparisonSource, esc(v.views[angle].comparisonLabel))+'.</p>' : ''}`
       if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {

@@ -42,13 +42,30 @@ export function addForecourt(g,terrain){
   // Bronze directional pavement at the foot of the pyramid sits flush with
   // local terrain. Stone thickness extends down to meet the sloping ground.
   const soil=(a,b)=>terrain(...siteXY(u+a,v+b))-y0-marker.position.y
-  for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++){
-    const x=a*.72,z=b*.72,m=solid(marker,'october-apron',x,soil(x,z)-.075,z,.7,.21,.7,(a+b)%2===0?0x6e6c69:0x74716b)
-    const dx=(soil(x+.25,z)-soil(x-.25,z))/.5,dz=(soil(x,z+.25)-soil(x,z-.25))/.5
-    m.rotation.z=Math.atan(dx);m.rotation.x=-Math.atan(dz)
+  // This small patch of the forecourt has a single local paving slope.
+  // Make the slab tops, the mortar in the 20-mm seams and the lowest ring
+  // from one plane; a tilted Box rotates its edges and leaves open joints.
+  const du=(soil(.25,0)-soil(-.25,0))/.50,dv=(soil(0,.25)-soil(0,-.25))/.50
+  const plane=(x,z)=>.028+du*x+dv*z // mortar top in marker space
+  function pave(name,x,z,size,top,colour){
+    const geo=new T.BoxGeometry(size,.21,size),pos=geo.getAttribute('position')
+    for(let i=0;i<pos.count;i++)
+      pos.setY(i,pos.getY(i)-.105+plane(pos.getX(i)+x,pos.getZ(i)+z)+top)
+    geo.computeVertexNormals()
+    mesh(marker,name,geo,colour).position.set(x,0,z)
   }
+  pave('october-joint-bed',0,0,3.58,0,0x595852)
+  for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)
+    pave('october-apron',a*.72,b*.72,.70,.002,(a+b)%2===0?0x6e6c69:0x74716b)
   for(const [level,radius,height,colour] of [[.057,1.37,.10,0x63584b],[.125,1.17,.075,0x82725b],[.18,.98,.07,0x554737]]){
-    mesh(marker,'october-octagonal-foot',new T.CylinderGeometry(radius,radius,height,8,1,false,Math.PI/8),colour).position.y=level
+    const geo=new T.CylinderGeometry(radius,radius,height,8,1,false,Math.PI/8)
+    if(radius===1.37){
+      const pos=geo.getAttribute('position')
+      for(let i=0;i<pos.count;i++)if(pos.getY(i)<0)
+        pos.setY(i,plane(pos.getX(i),pos.getZ(i))-level-.00005)
+      geo.computeVertexNormals()
+    }
+    mesh(marker,'october-octagonal-foot',geo,colour).position.y=level
   }
   for(const a of [-1.37,1.37])for(const b of [-1.37,1.37]){
     const y=soil(a,b)

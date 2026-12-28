@@ -4,10 +4,13 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
-  october: Object.fromEntries(
-    ['Посмотреть сбоку', 'К знаку дорог', 'Осмотреть основание', 'К парадной лестнице', 'К дверям', 'Обернуться к проспекту', 'К началу площади']
+  october: { ...Object.fromEntries(
+    ['Посмотреть сбоку', 'К знаку дорог', 'Осмотреть основание', 'К парадной лестнице', 'На 13-ю ступень', 'Обернуться к проспекту', 'К началу площади']
       .map((label, i) => [i + 1, [{label, to: (i + 1) % 7 + 1, guide: true}]]),
   ),
+    6: [{label:'Сместиться на 5 м вдоль опор',to:8,guide:true},{label:'Обернуться к проспекту',to:7,guide:true}],
+    8: [{label:'К исходной точке на лестнице',to:6,guide:true},{label:'Обернуться к проспекту',to:7,guide:true}]
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },

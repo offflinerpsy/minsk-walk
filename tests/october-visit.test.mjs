@@ -8,9 +8,9 @@ import {squares} from '../src/squares.js'
 import {tracks} from '../src/trail.js'
 const v=visitFor('october'), model=squares.find(s=>s.id==='october').make()
 model.position.y=ground(palaceFrame.x,palaceFrame.z);model.updateMatrixWorld(true)
-test('october: stop identity, unchanged avenue and independently selectable seven views',()=>{
+test('october: stop identity, unchanged avenue and independently selectable eight views',()=>{
  assert.equal(tracks.find(t=>t.key==='avenue').stops.filter(s=>s.id==='october').length,1)
- assert.equal(v.views.length,7)
+ assert.equal(v.views.length,8)
  assert.ok(v.views.every(x=>x.pose[2]>=1.60&&x.pose[2]<=1.8&&pass(...x.pose.slice(0,2))))
  const s=tracks.find(t=>t.key==='avenue').stops.find(s=>s.id==='october')
  assert.ok(s && !v.views.some(x=>x.interior))
@@ -55,4 +55,26 @@ test('october: no duplicate 3.7m generic house at the monument; all mesh vertice
   for(const k of ['position','normal']){const a=mesh.geometry.getAttribute(k);assert.ok(a);assert.ok(a.array.every(Number.isFinite),mesh.name+': '+k)}
   count++
  });assert.ok(count>300)
+})
+
+import {bearingAudit} from '../tools/october-bearing-audit.mjs'
+test('lower octagon bears on slabs and on mortar at every edge and corner',()=>{
+ const q=bearingAudit()
+ assert.equal(q.counts.rays,6427); assert.equal(q.counts.unsupported,0); assert.equal(q.counts.open,0)
+ assert.ok(q.counts.onJoint>100 && q.counts.onTile>5000)
+ assert.ok(q.maxGapMM<=0 && q.minGapMM>=-2.10)
+ assert.equal(q.clearWalk,360)
+ assert.ok(q.profileTopY.every(y=>Math.abs(y-17.375296940745066)<.00001))
+ assert.ok(q.reviewWorld.every(p=>p.gapMM<=0));console.log('Perimeter contacts:',q.counts,'signed separation mm:',q.minGapMM,q.maxGapMM)
+})
+test('entrance view identifies step 13 outside roof and references the front elevation',()=>{
+ const q=v.views[5],[,station]=siteUV(q.pose[0],q.pose[1]);assert.equal(Math.floor((outsideV-station)/(stairs.run/stairs.count))+1,13)
+ assert.ok(station>70.52 && Math.abs(station-70.6)<.001);assert.match(q.title,/13-й ступени/)
+ assert.match(q.comparisonSource,/Minsk_98/);assert.match(q.comparisonNote,/1370…2640/);assert.equal(q.match,'photos/october.jpg')
+})
+
+test('camera 8 moves exactly five metres on same exterior stair, looking at the same entrance',()=>{
+ const a=v.views[5].pose,b=v.views[7].pose;assert.deepEqual(a.slice(2),b.slice(2))
+ const [u,v0]=siteUV(...a.slice(0,2)),[u2,v2]=siteUV(...b.slice(0,2));assert.ok(Math.abs(v2-v0)<.0001 && Math.abs(u-u2-5)<.0001)
+ for(let j=0;j<=250;j++){const p=siteXY(u+(u2-u)*j/250,v0);assert.ok(pass(...p))}
 })

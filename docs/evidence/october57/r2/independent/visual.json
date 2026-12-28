@@ -1,0 +1,18 @@
+{
+  "day": {
+    "size": [
+      1280,
+      800
+    ],
+    "changed_px_above_8": 571091,
+    "pixels": 1024000
+  },
+  "night": {
+    "size": [
+      1280,
+      800
+    ],
+    "changed_px_above_8": 330781,
+    "pixels": 1024000
+  }
+}

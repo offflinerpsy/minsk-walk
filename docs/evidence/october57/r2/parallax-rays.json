@@ -1,0 +1,665 @@
+{
+  "views": {
+    "6": {
+      "eyeXYZ": [
+        274.908,
+        18.977352434071605,
+        461.3251
+      ],
+      "targetXYZ": [
+        263.388,
+        19.039984000000008,
+        456.1772
+      ],
+      "hfov": 89,
+      "bands": {
+        "0": [
+          {
+            "from": 0,
+            "to": 99,
+            "label": "near masonry"
+          },
+          {
+            "from": 100,
+            "to": 114,
+            "label": "doors"
+          },
+          {
+            "from": 115,
+            "to": 115,
+            "label": "frames/other"
+          },
+          {
+            "from": 116,
+            "to": 133,
+            "label": "doors"
+          },
+          {
+            "from": 134,
+            "to": 134,
+            "label": "frames/other"
+          },
+          {
+            "from": 135,
+            "to": 155,
+            "label": "doors"
+          },
+          {
+            "from": 156,
+            "to": 157,
+            "label": "frames/other"
+          },
+          {
+            "from": 158,
+            "to": 169,
+            "label": "doors"
+          },
+          {
+            "from": 170,
+            "to": 170,
+            "label": "glass"
+          },
+          {
+            "from": 171,
+            "to": 182,
+            "label": "doors"
+          },
+          {
+            "from": 183,
+            "to": 184,
+            "label": "frames/other"
+          },
+          {
+            "from": 185,
+            "to": 198,
+            "label": "doors"
+          },
+          {
+            "from": 199,
+            "to": 199,
+            "label": "glass"
+          },
+          {
+            "from": 200,
+            "to": 210,
+            "label": "doors"
+          },
+          {
+            "from": 211,
+            "to": 256,
+            "label": "near masonry"
+          }
+        ],
+        "-0.32": [
+          {
+            "from": 0,
+            "to": 256,
+            "label": "near masonry"
+          }
+        ],
+        "-0.16": [
+          {
+            "from": 0,
+            "to": 100,
+            "label": "near masonry"
+          },
+          {
+            "from": 101,
+            "to": 114,
+            "label": "doors"
+          },
+          {
+            "from": 115,
+            "to": 115,
+            "label": "frames/other"
+          },
+          {
+            "from": 116,
+            "to": 133,
+            "label": "doors"
+          },
+          {
+            "from": 134,
+            "to": 134,
+            "label": "frames/other"
+          },
+          {
+            "from": 135,
+            "to": 155,
+            "label": "doors"
+          },
+          {
+            "from": 156,
+            "to": 157,
+            "label": "frames/other"
+          },
+          {
+            "from": 158,
+            "to": 169,
+            "label": "doors"
+          },
+          {
+            "from": 170,
+            "to": 170,
+            "label": "glass"
+          },
+          {
+            "from": 171,
+            "to": 182,
+            "label": "doors"
+          },
+          {
+            "from": 183,
+            "to": 184,
+            "label": "frames/other"
+          },
+          {
+            "from": 185,
+            "to": 198,
+            "label": "doors"
+          },
+          {
+            "from": 199,
+            "to": 199,
+            "label": "glass"
+          },
+          {
+            "from": 200,
+            "to": 209,
+            "label": "doors"
+          },
+          {
+            "from": 210,
+            "to": 256,
+            "label": "near masonry"
+          }
+        ],
+        "0.16": [
+          {
+            "from": 0,
+            "to": 99,
+            "label": "near masonry"
+          },
+          {
+            "from": 100,
+            "to": 114,
+            "label": "doors"
+          },
+          {
+            "from": 115,
+            "to": 115,
+            "label": "frames/other"
+          },
+          {
+            "from": 116,
+            "to": 133,
+            "label": "doors"
+          },
+          {
+            "from": 134,
+            "to": 134,
+            "label": "frames/other"
+          },
+          {
+            "from": 135,
+            "to": 155,
+            "label": "doors"
+          },
+          {
+            "from": 156,
+            "to": 157,
+            "label": "frames/other"
+          },
+          {
+            "from": 158,
+            "to": 182,
+            "label": "doors"
+          },
+          {
+            "from": 183,
+            "to": 184,
+            "label": "frames/other"
+          },
+          {
+            "from": 185,
+            "to": 198,
+            "label": "doors"
+          },
+          {
+            "from": 199,
+            "to": 199,
+            "label": "glass"
+          },
+          {
+            "from": 200,
+            "to": 210,
+            "label": "doors"
+          },
+          {
+            "from": 211,
+            "to": 256,
+            "label": "near masonry"
+          }
+        ],
+        "0.32": [
+          {
+            "from": 0,
+            "to": 99,
+            "label": "near masonry"
+          },
+          {
+            "from": 100,
+            "to": 105,
+            "label": "glass"
+          },
+          {
+            "from": 106,
+            "to": 106,
+            "label": "frames/other"
+          },
+          {
+            "from": 107,
+            "to": 113,
+            "label": "glass"
+          },
+          {
+            "from": 114,
+            "to": 124,
+            "label": "frames/other"
+          },
+          {
+            "from": 125,
+            "to": 132,
+            "label": "glass"
+          },
+          {
+            "from": 133,
+            "to": 134,
+            "label": "frames/other"
+          },
+          {
+            "from": 135,
+            "to": 149,
+            "label": "glass"
+          },
+          {
+            "from": 150,
+            "to": 150,
+            "label": "frames/other"
+          },
+          {
+            "from": 151,
+            "to": 168,
+            "label": "glass"
+          },
+          {
+            "from": 169,
+            "to": 169,
+            "label": "frames/other"
+          },
+          {
+            "from": 170,
+            "to": 182,
+            "label": "glass"
+          },
+          {
+            "from": 183,
+            "to": 184,
+            "label": "frames/other"
+          },
+          {
+            "from": 185,
+            "to": 198,
+            "label": "doors"
+          },
+          {
+            "from": 199,
+            "to": 199,
+            "label": "glass"
+          },
+          {
+            "from": 200,
+            "to": 210,
+            "label": "doors"
+          },
+          {
+            "from": 211,
+            "to": 256,
+            "label": "near masonry"
+          }
+        ]
+      }
+    },
+    "8": {
+      "eyeXYZ": [
+        270.9427,
+        18.988320670259416,
+        464.3709
+      ],
+      "targetXYZ": [
+        263.388,
+        19.039984000000008,
+        456.1772
+      ],
+      "hfov": 89,
+      "bands": {
+        "0": [
+          {
+            "from": 0,
+            "to": 123,
+            "label": "near masonry"
+          },
+          {
+            "from": 124,
+            "to": 139,
+            "label": "doors"
+          },
+          {
+            "from": 140,
+            "to": 140,
+            "label": "frames/other"
+          },
+          {
+            "from": 141,
+            "to": 165,
+            "label": "doors"
+          },
+          {
+            "from": 166,
+            "to": 166,
+            "label": "frames/other"
+          },
+          {
+            "from": 167,
+            "to": 191,
+            "label": "doors"
+          },
+          {
+            "from": 192,
+            "to": 193,
+            "label": "frames/other"
+          },
+          {
+            "from": 194,
+            "to": 219,
+            "label": "doors"
+          },
+          {
+            "from": 220,
+            "to": 221,
+            "label": "frames/other"
+          },
+          {
+            "from": 222,
+            "to": 247,
+            "label": "doors"
+          },
+          {
+            "from": 248,
+            "to": 250,
+            "label": "frames/other"
+          },
+          {
+            "from": 251,
+            "to": 254,
+            "label": "doors"
+          },
+          {
+            "from": 255,
+            "to": 256,
+            "label": "near masonry"
+          }
+        ],
+        "-0.32": [
+          {
+            "from": 0,
+            "to": 225,
+            "label": "near masonry"
+          },
+          {
+            "from": 226,
+            "to": 251,
+            "label": "frames/other"
+          },
+          {
+            "from": 252,
+            "to": 256,
+            "label": "near masonry"
+          }
+        ],
+        "-0.16": [
+          {
+            "from": 0,
+            "to": 124,
+            "label": "near masonry"
+          },
+          {
+            "from": 125,
+            "to": 139,
+            "label": "doors"
+          },
+          {
+            "from": 140,
+            "to": 140,
+            "label": "frames/other"
+          },
+          {
+            "from": 141,
+            "to": 165,
+            "label": "doors"
+          },
+          {
+            "from": 166,
+            "to": 166,
+            "label": "frames/other"
+          },
+          {
+            "from": 167,
+            "to": 191,
+            "label": "doors"
+          },
+          {
+            "from": 192,
+            "to": 193,
+            "label": "frames/other"
+          },
+          {
+            "from": 194,
+            "to": 219,
+            "label": "doors"
+          },
+          {
+            "from": 220,
+            "to": 221,
+            "label": "frames/other"
+          },
+          {
+            "from": 222,
+            "to": 247,
+            "label": "doors"
+          },
+          {
+            "from": 248,
+            "to": 250,
+            "label": "frames/other"
+          },
+          {
+            "from": 251,
+            "to": 251,
+            "label": "doors"
+          },
+          {
+            "from": 252,
+            "to": 256,
+            "label": "near masonry"
+          }
+        ],
+        "0.16": [
+          {
+            "from": 0,
+            "to": 123,
+            "label": "near masonry"
+          },
+          {
+            "from": 124,
+            "to": 139,
+            "label": "doors"
+          },
+          {
+            "from": 140,
+            "to": 140,
+            "label": "frames/other"
+          },
+          {
+            "from": 141,
+            "to": 165,
+            "label": "doors"
+          },
+          {
+            "from": 166,
+            "to": 166,
+            "label": "frames/other"
+          },
+          {
+            "from": 167,
+            "to": 191,
+            "label": "doors"
+          },
+          {
+            "from": 192,
+            "to": 193,
+            "label": "frames/other"
+          },
+          {
+            "from": 194,
+            "to": 219,
+            "label": "doors"
+          },
+          {
+            "from": 220,
+            "to": 221,
+            "label": "frames/other"
+          },
+          {
+            "from": 222,
+            "to": 247,
+            "label": "doors"
+          },
+          {
+            "from": 248,
+            "to": 250,
+            "label": "frames/other"
+          },
+          {
+            "from": 251,
+            "to": 254,
+            "label": "doors"
+          },
+          {
+            "from": 255,
+            "to": 256,
+            "label": "near masonry"
+          }
+        ],
+        "0.32": [
+          {
+            "from": 0,
+            "to": 123,
+            "label": "near masonry"
+          },
+          {
+            "from": 124,
+            "to": 134,
+            "label": "glass"
+          },
+          {
+            "from": 135,
+            "to": 135,
+            "label": "frames/other"
+          },
+          {
+            "from": 136,
+            "to": 154,
+            "label": "glass"
+          },
+          {
+            "from": 155,
+            "to": 155,
+            "label": "frames/other"
+          },
+          {
+            "from": 156,
+            "to": 174,
+            "label": "glass"
+          },
+          {
+            "from": 175,
+            "to": 175,
+            "label": "frames/other"
+          },
+          {
+            "from": 176,
+            "to": 194,
+            "label": "glass"
+          },
+          {
+            "from": 195,
+            "to": 196,
+            "label": "frames/other"
+          },
+          {
+            "from": 197,
+            "to": 215,
+            "label": "glass"
+          },
+          {
+            "from": 216,
+            "to": 217,
+            "label": "frames/other"
+          },
+          {
+            "from": 218,
+            "to": 237,
+            "label": "glass"
+          },
+          {
+            "from": 238,
+            "to": 239,
+            "label": "frames/other"
+          },
+          {
+            "from": 240,
+            "to": 248,
+            "label": "glass"
+          },
+          {
+            "from": 249,
+            "to": 250,
+            "label": "frames/other"
+          },
+          {
+            "from": 251,
+            "to": 254,
+            "label": "glass"
+          },
+          {
+            "from": 255,
+            "to": 256,
+            "label": "near masonry"
+          }
+        ]
+      }
+    }
+  },
+  "totals": {
+    "samplesPerEye": 1285,
+    "doorRayHits": [
+      333,
+      362
+    ],
+    "nearMasonryRayHits": [
+      843,
+      739
+    ]
+  }
+}
