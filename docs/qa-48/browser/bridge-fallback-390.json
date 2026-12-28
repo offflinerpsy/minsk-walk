@@ -1,0 +1,943 @@
+{
+  "buildSHA256": "81bd82e72c58c5ffc7e2eb3d78d7c4560058db1e156569bf7e15a931db4830b9",
+  "slug": "bridge",
+  "width": 390,
+  "height": 844,
+  "renderer": "fallback",
+  "runs": [
+    {
+      "url": "?visit=bridge#bridge",
+      "angle": "1",
+      "title": "Дуга над водой",
+      "hint": "Смотрите на нижнюю тёмную полосу: на её фоне светлый подкос отделяется от берега и встречается с пролётом.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К подходу →",
+          "to": "2",
+          "pos": [
+            186,
+            403.53125,
+            109,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "d58ee85fccb95639e084ff55926829272f4ee822f731ec1c550c7f87dad623b1",
+      "screen": {
+        "file": "bridge-1-day-fallback-390x844.jpg",
+        "bytes": 68168,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "599a2184c053c2c3be08c87c3a4b068024ccec466d33d2f29296ba594367e55f"
+      },
+      "photo": {
+        "width": 960,
+        "height": 643,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C_%D0%9D%D0%B5%D0%BC%D0%B8%D0%B3%D0%B0.jpg",
+        "credit": "Низкий профиль с берега\nNasta Falei · 2010 · CC BY-SA 4.0\n\n03.10.2010. Превью Commons 960 × 643 без обрезки. Вертикальный ряд ограды читается над светлой кромкой, у острова раскрыт наклонный подкос. · Оригинал",
+        "title": "Низкий профиль с берега",
+        "asset": "gallery/bridge-bank-profile.jpg",
+        "sha256": "b5305ca11c520d4cb0f9bc22874c3d3c7edb53f727c9ad1e1372a771d727aa3c",
+        "screen": {
+          "file": "bridge-1-photo-fallback-390x844.jpg",
+          "bytes": 74918,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "04da0beb369dbd1e0c2b1772183dbf70885485270c0ad2e3a14d2a0011c8a2d4"
+        }
+      },
+      "pointerAndKeyboardTo": "2",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=2#bridge",
+      "angle": "2",
+      "title": "Со Сторожовской",
+      "hint": "Стык с дорожкой перед двумя рядами перил ведёт на мост. Верхние кромки ещё заслоняют часть часовни.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "На подъём →",
+          "to": "3",
+          "pos": [
+            186,
+            403.53125,
+            112,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "7b59a261c8f811de3de2022f4117b2f375767bc252924209f81febef686bf2c4",
+      "screen": {
+        "file": "bridge-2-day-fallback-390x844.jpg",
+        "bytes": 63756,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "b79a6d09f1a8e95a00fa206d55f8768afe5cde8ab4620487b415b73e6c02760b"
+      },
+      "photo": {
+        "width": 960,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-mainland-axis.jpg",
+        "sha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+        "screen": {
+          "file": "bridge-2-photo-fallback-390x844.jpg",
+          "bytes": 53103,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "43bf6952bcdd9c032172ff3f19771acfd6e92b7f652b0bf8da7b692d6d9983cf"
+        }
+      },
+      "pointerAndKeyboardTo": "3",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=3#bridge",
+      "angle": "3",
+      "title": "Начало подъёма",
+      "hint": "Первые стойки остаются вертикальными, а поручень поднимается над ними вместе с настилом.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К настилу →",
+          "to": "4",
+          "pos": [
+            186,
+            403.53125,
+            107,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "76847c8f549cc8cd2b75bfc0d5783cb9136383a0b79522a8ead15c5aa2407361",
+      "screen": {
+        "file": "bridge-3-day-fallback-390x844.jpg",
+        "bytes": 61944,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "aec8406a355380722e4239666e93fab7f820502ab5b9b244082273e13be5a3ad"
+      },
+      "photo": {
+        "width": 960,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-mainland-axis.jpg",
+        "sha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+        "screen": {
+          "file": "bridge-3-photo-fallback-390x844.jpg",
+          "bytes": 52788,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "c34f377da08f7ba51d757929ba9c54077cf0ebff7fbbe46acb65bf2ead824672"
+        }
+      },
+      "pointerAndKeyboardTo": "4",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=4#bridge",
+      "angle": "4",
+      "title": "У крепления ограды",
+      "hint": "У края видно, где опорная стойка входит в светлое основание. Крупный план позволяет сравнить с покрытием; тип скрытого крепежа неизвестен.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Вдоль перил →",
+          "to": "5",
+          "pos": [
+            186,
+            403.53125,
+            126,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "a63a951ec120e2922d9a10b306968e7780c7a1c621798e735640e62dd7e1fce4",
+      "screen": {
+        "file": "bridge-4-day-fallback-390x844.jpg",
+        "bytes": 67091,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "6162363681f1152180e8ed5cfcd4a53998ae103df8509e42f29bd4bab6ff923b"
+      },
+      "photo": {
+        "width": 343,
+        "height": 261,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-rail-foot-detail.jpg",
+        "sha256": "86f6b4fe2e1c634aec14ccf1467eacd028d3be8c97a9c6f93a199a0b25c2a176",
+        "screen": {
+          "file": "bridge-4-photo-fallback-390x844.jpg",
+          "bytes": 63013,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "7d876fb96ad134a3795a997d8f7463603a900b8bec8f8df0b78ae214aff17722"
+        }
+      },
+      "pointerAndKeyboardTo": "5",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=5#bridge",
+      "angle": "5",
+      "title": "По касательной к перилам",
+      "hint": "Отойдите от оси к северной кромке берега. Через просвет под светлой обвязкой видна тёмная балка; у ограды легко различить редкие стойки и частые вертикали.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "На гребень →",
+          "to": "6",
+          "pos": [
+            186,
+            403.53125,
+            116,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "64b12338c72b05fb921320d2e67748ddae9ade4ac60ebe2a650533c57461127b",
+      "screen": {
+        "file": "bridge-5-day-fallback-390x844.jpg",
+        "bytes": 68110,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "0942ee706e164c729bd683ecf819a36b2f74aea7b79dda6e074d72c7470e8425"
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D1%82_%D0%BD%D0%B0_%D0%B2%D0%BE%D1%81%D1%82%D1%80%D0%B0%D1%9E_%D1%81%D0%BB%D1%91%D0%B7_-_panoramio.jpg",
+        "credit": "У перил со стороны берега\nDima Sugonyaev · 2012 · CC BY-SA 3.0\n\nСверьте изгиб у входа. Фотограф стоял ниже настила и сбоку, а камера прогулки смотрит вдоль моста. 2012-10-13; уменьшенная копия без кадрирования. · Оригинал",
+        "title": "У перил со стороны берега",
+        "asset": "gallery/bridge-low-entry.jpg",
+        "sha256": "609d61a2d15bf60b19638eefede75b7eaae2c11e361a237997279532f4158373",
+        "screen": {
+          "file": "bridge-5-photo-fallback-390x844.jpg",
+          "bytes": 60309,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "12b9a54a3dc0f2f5020774c2b224dc9d04eaa568c7d04d55dd66e0a769bca565"
+        }
+      },
+      "pointerAndKeyboardTo": "6",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=6#bridge",
+      "angle": "6",
+      "title": "С вершины на часовню",
+      "hint": "Взгляд проходит между двумя рядами перил. За концом спуска видна белая башня; осматриваем мост, не заходим в мемориал.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К сходу →",
+          "to": "7",
+          "pos": [
+            186,
+            403.53125,
+            92,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "88741d3fef8aa5650ca61f65b9150cfcc528059f3946a85af9b7a9b6572de1a2",
+      "screen": {
+        "file": "bridge-6-day-fallback-390x844.jpg",
+        "bytes": 65495,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "80a01e557f056b7c41239401e338feb2e2f380bb2a54043ff06bc4ecf5aa26d5"
+      },
+      "photo": {
+        "width": 960,
+        "height": 540,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Belarus_30_%2851924728013%29.jpg",
+        "credit": "Вниз к развилке\nOmri Westmark / Explanders.com · Сайт автора · 2016 · CC BY 2.0\n\n2016-06-10; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "Вниз к развилке",
+        "asset": "gallery/island-landing-axis.jpg",
+        "sha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+        "screen": {
+          "file": "bridge-6-photo-fallback-390x844.jpg",
+          "bytes": 58236,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "1acc54545f0e1be98cbe36f52cf53f8f576244f1d8717c65a0e967362c130f94"
+        }
+      },
+      "pointerAndKeyboardTo": "7",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=7#bridge",
+      "angle": "7",
+      "title": "Спуск к острову",
+      "hint": "У конца перил меняется рисунок покрытия. Вперёд выходит дорожка; у другого края пролёта она уже скрывалась за вершиной.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Обернуться →",
+          "to": "8",
+          "pos": [
+            186,
+            403.53125,
+            122,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "f24cc4f5db1f44be275c052d7b39e256022f71f905dfa9cf5a5f82f239d393a2",
+      "screen": {
+        "file": "bridge-7-day-fallback-390x844.jpg",
+        "bytes": 67262,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "b8c1642a97d7ae7bdec38cb564c06c88055f224f25c62f26a9092e3d4f5aa988"
+      },
+      "photo": {
+        "width": 960,
+        "height": 540,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Belarus_30_%2851924728013%29.jpg",
+        "credit": "Вниз к развилке\nOmri Westmark / Explanders.com · Сайт автора · 2016 · CC BY 2.0\n\n2016-06-10; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "Вниз к развилке",
+        "asset": "gallery/island-landing-axis.jpg",
+        "sha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+        "screen": {
+          "file": "bridge-7-photo-fallback-390x844.jpg",
+          "bytes": 58601,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "b3fb5a8ade3c545a3969de9121b4b63095a730ceb132943870b0b2fbf3d0a108"
+        }
+      },
+      "pointerAndKeyboardTo": "8",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=8#bridge",
+      "angle": "8",
+      "title": "В обратную сторону",
+      "hint": "С островной дорожки хорошо виден весь подъём: за гребнем появляются крыши Троицкого. Вернитесь взглядом к началу того же моста.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К профилю →",
+          "to": "1",
+          "pos": [
+            186,
+            403.53125,
+            116,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "4709e26f8f53621538ac7abf92c50faae568ecee8adf5adfa7d6de1e77b23694",
+      "screen": {
+        "file": "bridge-8-day-fallback-390x844.jpg",
+        "bytes": 70713,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "65c5b3f813124d91f097989139a3f1915c25e953d43bd448e1195702f8bd0952"
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:Bridge_Island_of_Tears_Ulitsa_Storozhovskaya_Minsk.JPG",
+        "credit": "От острова к Троицкому\nHerbert wie · 2019 · CC BY-SA 4.0\n\n15.08.2019. Уже используемая в городе уменьшенная копия, без новой обрезки. Видны дорожки острова, дуга перил и ряд домов за пролётом. · Оригинал",
+        "title": "От острова к Троицкому",
+        "asset": "photos/island.jpg",
+        "sha256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+        "screen": {
+          "file": "bridge-8-photo-fallback-390x844.jpg",
+          "bytes": 70792,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "bd3db75c63e3d7263197f403eea2b1ebabe1e46e17df52d776641144297f8912"
+        }
+      },
+      "pointerAndKeyboardTo": "1",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&time=night#bridge",
+      "angle": "1",
+      "title": "Дуга над водой",
+      "hint": "Смотрите на нижнюю тёмную полосу: на её фоне светлый подкос отделяется от берега и встречается с пролётом.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К подходу →",
+          "to": "2",
+          "pos": [
+            186,
+            403.53125,
+            109,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "5aec846d2e529bc6c47840987f1976a881d011529edac69062aa7ca59089d3f9",
+      "screen": {
+        "file": "bridge-1-night-fallback-390x844.jpg",
+        "bytes": 59251,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "964483f5d98a3b111b6e17545c805d2f68fdd2fa018dda3cd2133e439032d1f3"
+      },
+      "photo": {
+        "width": 960,
+        "height": 643,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C_%D0%9D%D0%B5%D0%BC%D0%B8%D0%B3%D0%B0.jpg",
+        "credit": "Низкий профиль с берега\nNasta Falei · 2010 · CC BY-SA 4.0\n\n03.10.2010. Превью Commons 960 × 643 без обрезки. Вертикальный ряд ограды читается над светлой кромкой, у острова раскрыт наклонный подкос. · Оригинал",
+        "title": "Низкий профиль с берега",
+        "asset": "gallery/bridge-bank-profile.jpg",
+        "sha256": "b5305ca11c520d4cb0f9bc22874c3d3c7edb53f727c9ad1e1372a771d727aa3c"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=2#bridge",
+      "angle": "2",
+      "title": "Со Сторожовской",
+      "hint": "Стык с дорожкой перед двумя рядами перил ведёт на мост. Верхние кромки ещё заслоняют часть часовни.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "На подъём →",
+          "to": "3",
+          "pos": [
+            186,
+            403.53125,
+            112,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "b140025db37de0e105bcc847773109d955c80558ea90727d545a7387a9229147",
+      "screen": {
+        "file": "bridge-2-night-fallback-390x844.jpg",
+        "bytes": 57276,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "dd945a2d3b5a4ec7670e60cc914a1c3d1f5e94e692703f4635d2768fd8870c17"
+      },
+      "photo": {
+        "width": 960,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-mainland-axis.jpg",
+        "sha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=3#bridge",
+      "angle": "3",
+      "title": "Начало подъёма",
+      "hint": "Первые стойки остаются вертикальными, а поручень поднимается над ними вместе с настилом.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К настилу →",
+          "to": "4",
+          "pos": [
+            186,
+            403.53125,
+            107,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "60ad3401cd071b156dfcde90aff8bb8e03385ae93f594854e1b35bfabb82e465",
+      "screen": {
+        "file": "bridge-3-night-fallback-390x844.jpg",
+        "bytes": 55617,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "5b05674a1e89bd4ed07811a3249ddae9d92742d3218907b59383203a79b88e6f"
+      },
+      "photo": {
+        "width": 960,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-mainland-axis.jpg",
+        "sha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=4#bridge",
+      "angle": "4",
+      "title": "У крепления ограды",
+      "hint": "У края видно, где опорная стойка входит в светлое основание. Крупный план позволяет сравнить с покрытием; тип скрытого крепежа неизвестен.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Вдоль перил →",
+          "to": "5",
+          "pos": [
+            186,
+            403.53125,
+            126,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "25025fbd04c82b10195b15e5ba366a9a24c0804e502b0201f649cbb41d32f821",
+      "screen": {
+        "file": "bridge-4-night-fallback-390x844.jpg",
+        "bytes": 60186,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "7b920ad318ea065a450036787ae4f4292c8aa00899d8b24b412f9f54e5286fdc"
+      },
+      "photo": {
+        "width": 343,
+        "height": 261,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-rail-foot-detail.jpg",
+        "sha256": "86f6b4fe2e1c634aec14ccf1467eacd028d3be8c97a9c6f93a199a0b25c2a176"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=5#bridge",
+      "angle": "5",
+      "title": "По касательной к перилам",
+      "hint": "Отойдите от оси к северной кромке берега. Через просвет под светлой обвязкой видна тёмная балка; у ограды легко различить редкие стойки и частые вертикали.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "На гребень →",
+          "to": "6",
+          "pos": [
+            186,
+            403.53125,
+            116,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "08cdae4b34e6de15f6a691d0fb0a56d1a151266ae277aa7684dee56a34336877",
+      "screen": {
+        "file": "bridge-5-night-fallback-390x844.jpg",
+        "bytes": 59966,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "932c39e417d7501a9ffdee8ddce40287681464e41b12fa41469aaf44f0a9acbc"
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D1%82_%D0%BD%D0%B0_%D0%B2%D0%BE%D1%81%D1%82%D1%80%D0%B0%D1%9E_%D1%81%D0%BB%D1%91%D0%B7_-_panoramio.jpg",
+        "credit": "У перил со стороны берега\nDima Sugonyaev · 2012 · CC BY-SA 3.0\n\nСверьте изгиб у входа. Фотограф стоял ниже настила и сбоку, а камера прогулки смотрит вдоль моста. 2012-10-13; уменьшенная копия без кадрирования. · Оригинал",
+        "title": "У перил со стороны берега",
+        "asset": "gallery/bridge-low-entry.jpg",
+        "sha256": "609d61a2d15bf60b19638eefede75b7eaae2c11e361a237997279532f4158373"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=6#bridge",
+      "angle": "6",
+      "title": "С вершины на часовню",
+      "hint": "Взгляд проходит между двумя рядами перил. За концом спуска видна белая башня; осматриваем мост, не заходим в мемориал.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К сходу →",
+          "to": "7",
+          "pos": [
+            186,
+            403.53125,
+            92,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "85d8f71056968328ce1edf1d2971207da2e15ea553960a9cab340366876b3732",
+      "screen": {
+        "file": "bridge-6-night-fallback-390x844.jpg",
+        "bytes": 58945,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "66ea1c0b1902a008535a95018d026df6f7d011d3ae8dbd86f939658b527068a0"
+      },
+      "photo": {
+        "width": 960,
+        "height": 540,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Belarus_30_%2851924728013%29.jpg",
+        "credit": "Вниз к развилке\nOmri Westmark / Explanders.com · Сайт автора · 2016 · CC BY 2.0\n\n2016-06-10; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "Вниз к развилке",
+        "asset": "gallery/island-landing-axis.jpg",
+        "sha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=7#bridge",
+      "angle": "7",
+      "title": "Спуск к острову",
+      "hint": "У конца перил меняется рисунок покрытия. Вперёд выходит дорожка; у другого края пролёта она уже скрывалась за вершиной.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Обернуться →",
+          "to": "8",
+          "pos": [
+            186,
+            403.53125,
+            122,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "a4f2968ea01a0a54098a20d76a15b8f861720ac2940007cd4f9794f92355548d",
+      "screen": {
+        "file": "bridge-7-night-fallback-390x844.jpg",
+        "bytes": 59835,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "82e066f9387392dc106ab75548f691e41a773d8da1fe19a3c93e4a6feeaabe9e"
+      },
+      "photo": {
+        "width": 960,
+        "height": 540,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Belarus_30_%2851924728013%29.jpg",
+        "credit": "Вниз к развилке\nOmri Westmark / Explanders.com · Сайт автора · 2016 · CC BY 2.0\n\n2016-06-10; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "Вниз к развилке",
+        "asset": "gallery/island-landing-axis.jpg",
+        "sha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=8#bridge",
+      "angle": "8",
+      "title": "В обратную сторону",
+      "hint": "С островной дорожки хорошо виден весь подъём: за гребнем появляются крыши Троицкого. Вернитесь взглядом к началу того же моста.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К профилю →",
+          "to": "1",
+          "pos": [
+            186,
+            403.53125,
+            116,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "d7ca402315cf88cb7b15a098592fa5f16b7c161571821557b3f08f6a9a91e167",
+      "screen": {
+        "file": "bridge-8-night-fallback-390x844.jpg",
+        "bytes": 61588,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "15fdc81795e7d385f0d728aa0436918cff433feebe4e08b87c41495dde7ddb5e"
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:Bridge_Island_of_Tears_Ulitsa_Storozhovskaya_Minsk.JPG",
+        "credit": "От острова к Троицкому\nHerbert wie · 2019 · CC BY-SA 4.0\n\n15.08.2019. Уже используемая в городе уменьшенная копия, без новой обрезки. Видны дорожки острова, дуга перил и ряд домов за пролётом. · Оригинал",
+        "title": "От острова к Троицкому",
+        "asset": "photos/island.jpg",
+        "sha256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b"
+      }
+    }
+  ],
+  "consoleExceptions": [],
+  "captureRequested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "engine": "159.0.8154.112",
+  "manualDragVerified": false,
+  "routeBefore": {
+    "url": "?walk=old-town#bridge",
+    "d": 1264.08242919739,
+    "title": "Горбатый мост",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "2cff4086065f8b8e45091f206bd06c9569f7ed86a52404f043491c1b6e7553bc"
+  },
+  "routeAfter": {
+    "url": "?walk=old-town#bridge",
+    "d": 1264.08242919739,
+    "title": "Горбатый мост",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "2cff4086065f8b8e45091f206bd06c9569f7ed86a52404f043491c1b6e7553bc"
+  },
+  "success": true
+}

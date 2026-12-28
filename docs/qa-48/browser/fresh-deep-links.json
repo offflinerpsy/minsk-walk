@@ -1,0 +1,212 @@
+{
+  "release": "81bd82e72c58c5ffc7e2eb3d78d7c4560058db1e156569bf7e15a931db4830b9",
+  "profiles": [
+    {
+      "width": 390,
+      "height": 844,
+      "rows": [
+        {
+          "requested": "?visit=bridge&angle=1#bridge",
+          "posterSHA256": "d58ee85fccb95639e084ff55926829272f4ee822f731ec1c550c7f87dad623b1",
+          "angle": 1,
+          "title": "Дуга над водой",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К подходу →"
+          ],
+          "url": "?visit=bridge#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=2#bridge",
+          "posterSHA256": "7b59a261c8f811de3de2022f4117b2f375767bc252924209f81febef686bf2c4",
+          "angle": 2,
+          "title": "Со Сторожовской",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "На подъём →"
+          ],
+          "url": "?visit=bridge&angle=2#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=3#bridge",
+          "posterSHA256": "76847c8f549cc8cd2b75bfc0d5783cb9136383a0b79522a8ead15c5aa2407361",
+          "angle": 3,
+          "title": "Начало подъёма",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К настилу →"
+          ],
+          "url": "?visit=bridge&angle=3#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=4#bridge",
+          "posterSHA256": "a63a951ec120e2922d9a10b306968e7780c7a1c621798e735640e62dd7e1fce4",
+          "angle": 4,
+          "title": "У крепления ограды",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Вдоль перил →"
+          ],
+          "url": "?visit=bridge&angle=4#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=5#bridge",
+          "posterSHA256": "64b12338c72b05fb921320d2e67748ddae9ade4ac60ebe2a650533c57461127b",
+          "angle": 5,
+          "title": "По касательной к перилам",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "На гребень →"
+          ],
+          "url": "?visit=bridge&angle=5#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=6#bridge",
+          "posterSHA256": "88741d3fef8aa5650ca61f65b9150cfcc528059f3946a85af9b7a9b6572de1a2",
+          "angle": 6,
+          "title": "С вершины на часовню",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К сходу →"
+          ],
+          "url": "?visit=bridge&angle=6#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=7#bridge",
+          "posterSHA256": "f24cc4f5db1f44be275c052d7b39e256022f71f905dfa9cf5a5f82f239d393a2",
+          "angle": 7,
+          "title": "Спуск к острову",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Обернуться →"
+          ],
+          "url": "?visit=bridge&angle=7#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=8#bridge",
+          "posterSHA256": "4709e26f8f53621538ac7abf92c50faae568ecee8adf5adfa7d6de1e77b23694",
+          "angle": 8,
+          "title": "В обратную сторону",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К профилю →"
+          ],
+          "url": "?visit=bridge&angle=8#bridge"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "rows": [
+        {
+          "requested": "?visit=bridge&angle=1#bridge",
+          "posterSHA256": "d58ee85fccb95639e084ff55926829272f4ee822f731ec1c550c7f87dad623b1",
+          "angle": 1,
+          "title": "Дуга над водой",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К подходу →"
+          ],
+          "url": "?visit=bridge#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=2#bridge",
+          "posterSHA256": "7b59a261c8f811de3de2022f4117b2f375767bc252924209f81febef686bf2c4",
+          "angle": 2,
+          "title": "Со Сторожовской",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "На подъём →"
+          ],
+          "url": "?visit=bridge&angle=2#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=3#bridge",
+          "posterSHA256": "76847c8f549cc8cd2b75bfc0d5783cb9136383a0b79522a8ead15c5aa2407361",
+          "angle": 3,
+          "title": "Начало подъёма",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К настилу →"
+          ],
+          "url": "?visit=bridge&angle=3#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=4#bridge",
+          "posterSHA256": "a63a951ec120e2922d9a10b306968e7780c7a1c621798e735640e62dd7e1fce4",
+          "angle": 4,
+          "title": "У крепления ограды",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Вдоль перил →"
+          ],
+          "url": "?visit=bridge&angle=4#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=5#bridge",
+          "posterSHA256": "64b12338c72b05fb921320d2e67748ddae9ade4ac60ebe2a650533c57461127b",
+          "angle": 5,
+          "title": "По касательной к перилам",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "На гребень →"
+          ],
+          "url": "?visit=bridge&angle=5#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=6#bridge",
+          "posterSHA256": "88741d3fef8aa5650ca61f65b9150cfcc528059f3946a85af9b7a9b6572de1a2",
+          "angle": 6,
+          "title": "С вершины на часовню",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К сходу →"
+          ],
+          "url": "?visit=bridge&angle=6#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=7#bridge",
+          "posterSHA256": "f24cc4f5db1f44be275c052d7b39e256022f71f905dfa9cf5a5f82f239d393a2",
+          "angle": 7,
+          "title": "Спуск к острову",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Обернуться →"
+          ],
+          "url": "?visit=bridge&angle=7#bridge"
+        },
+        {
+          "requested": "?visit=bridge&angle=8#bridge",
+          "posterSHA256": "4709e26f8f53621538ac7abf92c50faae568ecee8adf5adfa7d6de1e77b23694",
+          "angle": 8,
+          "title": "В обратную сторону",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К профилю →"
+          ],
+          "url": "?visit=bridge&angle=8#bridge"
+        }
+      ],
+      "exceptions": []
+    }
+  ],
+  "browser": "159.0.8154.112"
+}
