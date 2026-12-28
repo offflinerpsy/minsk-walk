@@ -57,15 +57,15 @@ test('Music: photo references, details, licensed media and links in every outdoo
   for (const p of v.photos) {
     assert.ok(p.credit && p.year && p.license && new URL(p.original).protocol === 'https:')
   }
-  assert.equal(v.photos.length, 6)
+  assert.equal(v.photos.length, 8)
   assert.equal(v.videos.length, 1)
 })
 
 import { measured } from '../tools/music44-contact.mjs'
 test('Every foot at both #3 entrance railings contacts a real tread or low masonry support at all corners', () => {
-  assert.equal(measured.railPosts,16)
-  assert.equal(measured.contacts.length,17)
-  assert.equal(measured.footprintSamples,85)
+  assert.equal(measured.railPosts,20)
+  assert.equal(measured.contacts.length,21)
+  assert.equal(measured.footprintSamples,105)
   for(const row of measured.contacts) for(const s of row.samples){
     assert.ok(s.signedGapMm<=0.01 && s.signedGapMm > -8, row.name+': '+s.signedGapMm+' mm')
   }
@@ -83,4 +83,24 @@ test('The four revised cameras frame the named objects within the usable scene, 
     const low=box.height*(box.mode==='poster'?.01:.12),high=box.height*(box.mode==='poster'?.87:.78)
     assert.ok(box.x[0]>box.width*.03 && box.x[1]<box.width*.91 && box.y[0]>low && box.y[1]<high,JSON.stringify(box))
   }
+})
+
+test('Both #3 approaches touch the full threshold width, including the former 116 mm gap',()=>{
+  assert.equal(measured.joints.length,2)
+  for(const j of measured.joints){
+    assert.equal(j.blockWidthM,1.13)
+    assert.ok(Math.abs(j.rearOfScan-.344)<1e-7 && j.frontOfScan>=.47)
+    assert.equal(j.probes,2673)
+    assert.ok(j.gapMm.every(x=>Math.abs(x)<.01),JSON.stringify(j.gapMm))
+    for(const d of [.344,.4,.47])assert.equal(j.controlPlanes.filter(p=>p.d===d).length,81)
+  }
+})
+test('Uphill door is reached on continuous paving; only the downhill door has side steps',()=>{
+  const [upper,lower]=measured.joints
+  assert.ok(upper.maxUpperApproachChangePer12_5mm<2)
+  assert.equal(lower.lateralNosingProbes,260)
+  assert.equal(lower.toeDepthSamples,65)
+  assert.ok(lower.toeSolidBelowPavingMm.every(mm=>mm>0))
+  assert.ok(lower.toeToPavingMm.every(mm=>mm>50 && mm<195))
+  assert.ok(lower.riserMm.every(mm=>mm>115 && mm<161))
 })

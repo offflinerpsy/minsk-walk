@@ -1,0 +1,186 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "angle": 3,
+    "phase": "Время суток · День",
+    "minX": 181.74,
+    "maxX": 199.21,
+    "minY": 216.36,
+    "maxY": 228.23,
+    "distanceAboveCaptionInCSSPixels": 16.49,
+    "viewport": [
+      0,
+      0,
+      390,
+      362.90625
+    ],
+    "caption": [
+      0,
+      244.71875,
+      390,
+      118.1875
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "angle": 8,
+    "phase": "Время суток · День",
+    "minX": 175.82,
+    "maxX": 199.44,
+    "minY": 194.19,
+    "maxY": 203.22,
+    "distanceAboveCaptionInCSSPixels": 41.5,
+    "viewport": [
+      0,
+      0,
+      390,
+      362.90625
+    ],
+    "caption": [
+      0,
+      244.71875,
+      390,
+      118.1875
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "angle": 3,
+    "phase": "Время суток · Ночь",
+    "minX": 181.74,
+    "maxX": 199.21,
+    "minY": 216.36,
+    "maxY": 228.23,
+    "distanceAboveCaptionInCSSPixels": 16.49,
+    "viewport": [
+      0,
+      0,
+      390,
+      362.90625
+    ],
+    "caption": [
+      0,
+      244.71875,
+      390,
+      118.1875
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "angle": 8,
+    "phase": "Время суток · Ночь",
+    "minX": 175.82,
+    "maxX": 199.44,
+    "minY": 194.19,
+    "maxY": 203.22,
+    "distanceAboveCaptionInCSSPixels": 41.5,
+    "viewport": [
+      0,
+      0,
+      390,
+      362.90625
+    ],
+    "caption": [
+      0,
+      244.71875,
+      390,
+      118.1875
+    ]
+  },
+  {
+    "width": 1350,
+    "height": 875,
+    "angle": 3,
+    "phase": "Время суток · День",
+    "minX": 427.8,
+    "maxX": 468.91,
+    "minY": 519.68,
+    "maxY": 547.63,
+    "distanceAboveCaptionInCSSPixels": 81.92,
+    "viewport": [
+      0,
+      0,
+      918,
+      875
+    ],
+    "caption": [
+      0,
+      629.546875,
+      918,
+      245.453125
+    ]
+  },
+  {
+    "width": 1350,
+    "height": 875,
+    "angle": 8,
+    "phase": "Время суток · День",
+    "minX": 413.84,
+    "maxX": 469.46,
+    "minY": 467.49,
+    "maxY": 488.75,
+    "distanceAboveCaptionInCSSPixels": 140.8,
+    "viewport": [
+      0,
+      0,
+      918,
+      875
+    ],
+    "caption": [
+      0,
+      629.546875,
+      918,
+      245.453125
+    ]
+  },
+  {
+    "width": 1350,
+    "height": 875,
+    "angle": 3,
+    "phase": "Время суток · Ночь",
+    "minX": 427.8,
+    "maxX": 468.91,
+    "minY": 519.68,
+    "maxY": 547.63,
+    "distanceAboveCaptionInCSSPixels": 81.92,
+    "viewport": [
+      0,
+      0,
+      918,
+      875
+    ],
+    "caption": [
+      0,
+      629.546875,
+      918,
+      245.453125
+    ]
+  },
+  {
+    "width": 1350,
+    "height": 875,
+    "angle": 8,
+    "phase": "Время суток · Ночь",
+    "minX": 413.84,
+    "maxX": 469.46,
+    "minY": 467.49,
+    "maxY": 488.75,
+    "distanceAboveCaptionInCSSPixels": 140.8,
+    "viewport": [
+      0,
+      0,
+      918,
+      875
+    ],
+    "caption": [
+      0,
+      629.546875,
+      918,
+      245.453125
+    ]
+  }
+]

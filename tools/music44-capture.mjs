@@ -12,10 +12,18 @@ const work = mkdtempSync(join(tmpdir(), 'minsk-music-')),
 // Optional QA-only near view: the original corner remains
 // available in its street context at angle 1. This second camera stays on
 // the same pavement and enlarges the jamb-to-paving joint without digital zoom.
-const near = process.argv.includes('--sill')
-const v = near ? [{id:'music-1-sill',pose:[58.9,267.97,1.65,61.49,266.13,0.65],minFov:62,quiet:true,air:false}] : visit.views.map((p, i) => ({ id: 'music-' + (i + 1), pose: p.pose, minFov: p.minFov || 0, quiet: true, air: false }))
+const doors = process.argv.includes('--door-joints')
+const near = process.argv.includes('--sill') || doors
+// Outside-only secondary proof: look UP the lane from certified dry-land
+// cameras. At #3 these reveal the descending treads hidden behind the rail
+// in public angle 8; they are not alternate historical photographs.
+const joints = [
+  { id:'upper-approach',pose:[137.9627,242.0137,1.67,134.2257,242.5380,.97],minFov:65,quiet:true,air:false },
+  { id:'lower-approach',pose:[153.6408,229.6451,1.67,149.3156,230.4018,1.0],minFov:65,quiet:true,air:false },
+]
+const v = doors ? joints : near ? [{id:'music-1-sill',pose:[58.9,267.97,1.65,61.49,266.13,0.65],minFov:62,quiet:true,air:false}] : visit.views.map((p, i) => ({ id: 'music-' + (i + 1), pose: p.pose, minFov: p.minFov || 0, quiet: true, air: false }))
 for (const phase of [0, 2]) {
-  for (const p of v) files.push([(near ? 'docs/evidence/music44/' : 'public/visits/') + p.id + (phase ? '-night' : '') + '.webp', p.id, 'webp'])
+  for (const p of v) files.push([(doors ? 'docs/evidence/music44/r3/' : near ? 'docs/evidence/music44/' : 'public/visits/') + p.id + (phase ? '-night' : '') + '.webp', p.id, 'webp'])
   if (!near) for (const prefix of ['views', 'street'])
     files.push([
       'public/' + (phase ? 'night/' : '') + prefix + '/music.' + (phase ? 'webp' : 'jpg'),

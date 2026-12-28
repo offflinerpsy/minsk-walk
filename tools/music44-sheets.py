@@ -54,3 +54,19 @@ if near.exists() and near.with_name('music-1-sill-night.webp').exists():
             sheet.paste(img,(x+(380-img.width)//2,83+(235-img.height)//2))
     d.text((16,336),'Фотография: IKS / Wikimedia Commons, CC BY-SA 4.0. Источник и границы кадрирования — в R2.md.',font=font(15),fill='#c6d6d7')
     sheet.save(out/'01-sill.jpg', quality=88, optimize=True)
+
+# Optional counter-views looking UP the lane, never used as substitutes for
+# the real in-app links and viewport captures. No photo crop or retouch.
+for slug,number,ru in [('upper-approach','03','Верхний вход'),('lower-approach','04','Нижний вход')]:
+    day=out.parent/'r3'/f'{slug}.webp'
+    night=day.with_name(slug+'-night.webp')
+    if not(day.exists() and night.exists()):continue
+    sheet=Image.new('RGB',(1512,447),'#172025');draw=ImageDraw.Draw(sheet)
+    draw.text((16,12),ru+' · дополнительный взгляд снизу переулка',font=font(22,True),fill='white')
+    for i,(label,pic) in enumerate([('Оригинальный кадр · 19.06.2018',ROOT/'public/gallery'/f'music-house3-{number}.jpg'),('Модель · день',day),('Модель · ночь',night)]):
+        x=16+500*i;draw.text((x,52),label,font=font(16),fill='#d9e1df')
+        with Image.open(pic) as im:
+            im=ImageOps.exif_transpose(im).convert('RGB');im.thumbnail((482,312),Image.Resampling.LANCZOS)
+            sheet.paste(im,(x+(482-im.width)//2,82+(312-im.height)//2))
+    draw.text((16,411),'Фотография: Čachovič Uladzislaŭ / Wikimedia Commons, CC BY-SA 3.0. Уменьшено без кадрирования. Полные ссылки в README.md.',font=font(16),fill='#d9e1df')
+    sheet.save(day.with_suffix('.jpg'),quality=90,optimize=True)

@@ -1,0 +1,49 @@
+{
+  "method": "113 columns × 61 depths per door. Vertical rays against built mesh and triangles of rendered terrain; surface relative to lower edge of metal door. Dimensions in model metres when not marked mm.",
+  "report": [
+    {
+      "entry": "uphill",
+      "x": -12.240390536818147,
+      "frameWidth": 1.13,
+      "doorFront": 0.34400000000000003,
+      "modelThresholdY": 0.683377770504038,
+      "rays": 6893,
+      "firstZ": 0.3442,
+      "lastZ": 0.5042,
+      "xFrom": -12.805384886818146,
+      "xTo": -11.675396186818148,
+      "seamSignedMm": [
+        0,
+        0
+      ],
+      "completeApproachDropMm": [
+        0,
+        0
+      ],
+      "largestAbruptStepMm": 0,
+      "centreAtZ0_4002_DepthBelowBottomMm": 0
+    },
+    {
+      "entry": "downhill",
+      "x": 6.1201952684090735,
+      "frameWidth": 1.13,
+      "doorFront": 0.34400000000000003,
+      "modelThresholdY": 0.6867640024688502,
+      "rays": 6893,
+      "firstZ": 0.3442,
+      "lastZ": 0.5042,
+      "xFrom": 5.555200918409073,
+      "xTo": 6.6851896184090736,
+      "seamSignedMm": [
+        0,
+        0
+      ],
+      "completeApproachDropMm": [
+        0,
+        0
+      ],
+      "largestAbruptStepMm": 0,
+      "centreAtZ0_4002_DepthBelowBottomMm": 0
+    }
+  ]
+}

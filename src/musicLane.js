@@ -113,10 +113,15 @@ export function musicLaneElevation(id, x, z, X, Z, base) {
         beam(a - w / 2, y + dir * h * 0.4, a + w / 2, y - dir * h * 0.4, d + 0.33, 0.03, 0.033, iron)
     }
   }
-  function door(a, bottom, d, w, h, flush = false) {
+  function door(a, bottom, d, w, h, flush = false, style = 'panel') {
     box(a, bottom + h * 0.5, d, w + 0.36, h + 0.3, 0.22, chalk)
     box(a, bottom + h * 0.5, d + 0.128, w, h, 0.092, iron)
-    box(a, bottom + h * 0.5, d + 0.152, w - 0.13, flush ? h : h - 0.11, 0.06, oak)
+    box(a, bottom + h * 0.5, d + 0.152, w - 0.13, flush ? h : h - 0.11, 0.06, style === 'plain' ? 0x575a57 : oak)
+    if(style==='plain'){
+      box(a+w*.34,bottom+h*.47,d+.20,.12,.04,.05,iron)
+      return
+    }
+    if(style==='double')box(a,bottom+h*.50,d+.187,.027,h,.032,iron)
     for (const i of [-1, 1])
       for (const k of [0.27, 0.72])
         box(a + i * w * 0.22, bottom + h * k, d + 0.2, w * 0.32, h * 0.33, 0.038, 0x433128)
@@ -233,8 +238,14 @@ export function musicLaneElevation(id, x, z, X, Z, base) {
         const a = -W / 2 + ((i + 0.5) * W) / 9
         const isDoor = i === 0 || i === 6
         if (isDoor) {
-          const y = Math.max(paving(a - 0.91, 1.32), paving(a + 0.91, 1.32)) + 0.26
-          door(a, y, 0.17, 1.13, 2.29)
+          // 2018 (This is Andy) and 2019 (Homoatrox): nearest/uphill door
+          // opens directly onto paving. A raised landing is visible further
+          // downhill. Do not stamp a copy of the same front stoop on both.
+          const upper = i === 0
+          const y = upper
+            ? Math.max(paving(a-.60,.51),paving(a+.60,.51)) + .007
+            : paving(-4*W/9,.344) + .035
+          door(a, y, 0.17, 1.13, 2.29, true, upper ? 'plain' : 'double')
           const top = y + 2.95
           for (const dir of [-1, 1]) {
             const tile = box(a + dir * 0.58, top, 0.74, 1.39, 0.085, 1.63, 0x484844)
@@ -242,31 +253,74 @@ export function musicLaneElevation(id, x, z, X, Z, base) {
           }
           triangle(a, top - 0.34, 1.29, 2.32, 0.64, 0.11, 0x4e4741)
           for (const s of [-1, 1]) beam(a + s * 1.02, top - 0.31, a, top + 0.31, 1.37, 0.06, 0.1, iron)
-          for (let j = 0; j < 3; j++) bed(a, y - j * 0.092, 0.63 + j * 0.26, 1.82, 0.34, 0x917867)
-          // The two side rails are fixed THROUGH the middle tread, not in
-          // air outside its 0.91 m half-width. Their outer ends stay on the street side.
-          for (const side of [-1, 1]) {
-            const F = a + side * 0.79, bottom = y - 0.092
-            slab(F, bottom, y + 0.98, 0.87, 0.045, 0.05, iron)
-            box(F, y + 0.95, 0.93, 0.055, 0.059, 1.2, iron)
+          // Both approach surfaces extend UNDER the closed door, including
+          // both jambs. Decorative panels hang on the leaf, not over a void.
+          if (upper) {
+            // Crown of the paving at the reveal. Taper continuously into the
+            // real sloped mesh at all three exposed edges: no raised front step.
+            const xs = [-1.03,-.61,.61,1.03], ds = [.11,.52,1.02,1.54]
+            const pos=[], idx=[]
+            for(let j=0;j<ds.length;j++) for(let k=0;k<xs.length;k++){
+              const A=a+xs[k], D=ds[j], through=k===1 || k===2
+              const mix=through ? [1,1,.50,0][j] : 0
+              const land=paving(A,D)-.004
+              pos.push(A,land+(y-land)*mix,D)
+              const n=j*xs.length+k
+              if(j && k) idx.push(n-5,n-1,n-4,n-4,n-1,n)
+            }
+            const apron=new T.BufferGeometry()
+            apron.setAttribute('position',new T.Float32BufferAttribute(pos,3))
+            apron.setIndex(idx);apron.computeVertexNormals()
+            add(apron,0x987868,0,0,0,1,1,1).name='upper-paved-apron'
+            // Street-side fence, not two side-rails pointing out of the door.
+            const kerb=cube.clone(), pts=kerb.attributes.position, dc=1.39
+            for (let k=0; k<pts.count; k++) {
+              const A=a+2.61+pts.getX(k)*3.56,D=dc+pts.getZ(k)*.19
+              pts.setXYZ(k,A,paving(A,D)+(pts.getY(k)>0?.11:-.020),D)
+            }
+            pts.needsUpdate=true;kerb.computeVertexNormals()
+            add(kerb,0x947665,0,0,0,1,1,1)
+            const railY=A=>paving(A,dc)+.98
+            for(let j=0;j<8;j++){
+              const A=a+.94+j*.46
+              slab(A,paving(A,dc)+.104,railY(A),dc,.029,.034,iron)
+            }
+            for(const h of [0,-.58])beam(a+.94,railY(a+.94)+h,a+4.16,railY(a+4.16)+h,dc,.055,.061,iron)
+          } else {
+            // Landing and short run parallel to the facade, not three steps
+            // projecting into the street. Photos do not supply surveyed sizes.
+            const depth=1.48, run=.43, half=1.06, count=4
+            // Approximate common ground-floor datum; the downstream pavement
+            // is lower. The width of the final riser meets that tilted terrain.
+            const rise=(y-paving(a+half+count*run,.90))/(count+1)
+            bed(a,y-.032,.90,2*half,depth,0xca9479)
+            box(a,y-.016,.90,2*half+.002,.032,depth+.002,0x83776b).name='lower-landing'
+            for(let j=0;j<count;j++){
+              const A=a+half+(j+.5)*run,H=y-(j+1)*rise
+              bed(A,H-.032,.90,run,depth,0xca9479)
+              box(A,H-.016,.90,run+.001,.032,depth+.002,0x83776b).name='lower-tread-'+(j+1)
+            }
+            // Sloping rendered cheek under the street-side rail, visible on
+            // the 2018 photograph. Keep the walking strip of the steps open.
+            const rim=cube.clone(),pos=rim.attributes.position
+            const last=a+half+count*run
+            for(let k=0;k<pos.count;k++){
+              const t=pos.getX(k)+.5,A=a+half+t*count*run,D=1.59+pos.getZ(k)*.115
+              pos.setXYZ(k,A,pos.getY(k)>0 ? y-t*count*rise : paving(A,D)-.025,D)
+            }
+            pos.needsUpdate=true;rim.computeVertexNormals()
+            add(rim,0xca9479,0,0,0,1,1,1)
+            for(let j=0;j<8;j++)slab(a-.945+j*.27,y-.004,y+.97,1.51,.029,.034,iron)
+            for(const h of [.33,.95]){
+              box(a,y+h,1.51,1.96,.057,.065,iron)
+              box(a-.945,y+h,1.26,.055,.057,.54,iron)
+              beam(a+.945,y+h,last-.10,y+h-count*rise,1.51,.055,.065,iron)
+            }
+            for(let j=0;j<count;j++){
+              const A=a+half+(j+.6)*run,B=y-(j+1)*rise
+              slab(A,B-.004,y+.95-(A-a-.945)*count*rise/(last-.10-a-.945),1.51,.029,.034,iron)
+            }
           }
-          // The lateral rail in the reference stands on a low masonry curb.
-          // Deform a local solid at its four feet so it follows the actual slope
-          // instead of interpolating the centreline or adding a level plinth.
-          const kerb = cube.clone(), pts = kerb.attributes.position
-          for (let k=0; k<pts.count; k++) {
-            const A = a+2.13+pts.getX(k)*1.74, D = 1.11+pts.getZ(k)*0.19
-            pts.setXYZ(k, A, paving(A,D)+(pts.getY(k)>0 ? 0.11 : -0.018), D)
-          }
-          pts.needsUpdate=true
-          kerb.computeVertexNormals()
-          add(kerb,0x947665,0,0,0,1,1,1)
-          for (let j = 0; j < 6; j++) {
-            const A = a+1.38+j*0.3
-            // 5 mm insertion accommodates the sloping corners of the post and curb.
-            slab(A, paving(A,1.11)+0.105, y+0.87, 1.11, 0.029, 0.034, iron)
-          }
-          box(a + 2.13, y + 0.87, 1.11, 1.64, 0.063, 0.066, iron)
         } else {
           win(a, 2.96, 1.35, 1.94)
           box(a, 4.22, 0.14, 1.84, 0.16, 0.31, chalk)
