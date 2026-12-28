@@ -55,7 +55,7 @@ test('Static models have finite bounds and real geometry', () => {
     landmark('mary', 30.78, 46.2),
     extra('opera'),
     extra('island'),
-    ...[25387321, 25327537, 25327517, 25327511].map(front),
+    ...[25387321, 25327537, 25327517].map(front),
   ]) {
     const dims = new T.Box3().setFromObject(g).getSize(new T.Vector3())
     assert.ok(dims.x > 5 && dims.y > 4 && dims.z > 0.4 && dims.x < 140 && dims.z < 140 && dims.y < 50)

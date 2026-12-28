@@ -1,0 +1,265 @@
+{
+  "id": "music",
+  "intro": "На Герцена поверните у белого дома с крошечным балконом. По дороге встретятся три очень разных фасада: начните с №1, а музей ищите под №5, ниже по склону.",
+  "chapters": [
+    {
+      "title": "Поворот у балкона",
+      "text": "У широкого арочного проёма тёмная глубина, но маршрут не проходит во двор. Идите вдоль стены. На снимке IKS видно, как фасад смягчает поворот: маленький балкон с решёткой висит прямо над угловой дверью.",
+      "source": 6,
+      "also": [
+        2,
+        3
+      ],
+      "illustration": "gallery/music-corner.jpg"
+    },
+    {
+      "title": "№3: крыша шагает вниз",
+      "text": "За белым углом начинается другой дом. У него охристые стены и зелёная крыша. Посмотрите на две двери: у каждой свой козырёк и своя высота относительно мощения. Внизу улицы будет отдельная лестница; не путайте её со ступенями этого дома.",
+      "source": 7,
+      "also": [
+        4,
+        5
+      ],
+      "illustration": "gallery/music-house3.jpg"
+    },
+    {
+      "title": "Почему «Дом масонов»?",
+      "text": "Сначала найдите два треугольных фронтона: один на стене с порталом, второй над боковыми окнами. Это дом Траяна Ключинского. Городские исследователи предположительно датируют утверждение проекта 1810 годом; Михаила Чаховского называют вероятным архитектором. Семейная связь с ложей не доказывает, что она заседала здесь. Подземный ход на этих снимках тоже не появится.",
+      "source": 1,
+      "also": [
+        2,
+        8
+      ],
+      "illustration": "photos/music.jpg"
+    },
+    {
+      "title": "У музейной двери",
+      "text": "Над дверью два фонаря, выше арочное окно с боковыми опорами. Здесь находится Музей истории театральной и музыкальной культуры, филиал Национального исторического музея с 2014 года. Повернитесь спиной к лестнице: фасады уходят в подъём на Герцена. Виртуальный визит остаётся на улице.",
+      "source": 0,
+      "also": [
+        8,
+        9
+      ],
+      "illustration": "gallery/music-uphill.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Национальный исторический музей · адрес и профиль филиала",
+      "url": "https://histmuseum.by/muzej-istorii-teatralnoj-i-muzykalnoj-kultury-respubliki-belarus/"
+    },
+    {
+      "title": "Минская спадчина · архивная история дома Ключинского",
+      "url": "https://spadchina.by/dom-masona%D1%9E.html"
+    },
+    {
+      "title": "Минская спадчина · квартал Герцена и Музыкального, исторические планы",
+      "url": "https://spadchina.by/zabudova-kvartala-vul%D1%96czyi-gerczena-%D1%96-muzyichnaga-zavulka.html"
+    },
+    {
+      "title": "OpenStreetMap · именная ось переулка",
+      "url": "https://www.openstreetmap.org/way/25228908"
+    },
+    {
+      "title": "OpenStreetMap · отдельный лестничный спуск",
+      "url": "https://www.openstreetmap.org/way/104199363"
+    },
+    {
+      "title": "Чаховіч Уладзіслаў · вид лестницы 25.05.2019 (внешняя фотография)",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9C%D1%83%D0%B7%D1%8B%D1%87%D0%BD%D1%8B_%D0%B7%D0%B0%D0%B2%D1%83%D0%BB%D0%B0%D0%BA_%D1%83_%D0%BC%D0%B0%D1%96_2019_%2805%29.jpg"
+    },
+    {
+      "title": "IKS · угловой дом №1",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%97%D0%B0%D0%B2%D1%83%D0%BB%D0%B0%D0%BA_%D0%9C%D1%83%D0%B7%D1%8B%D1%87%D0%BD%D1%8B%2C_1.jpg"
+    },
+    {
+      "title": "This is Andy · фасад №3",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_3.jpg"
+    },
+    {
+      "title": "Homoatrox · две грани дома №5",
+      "url": "https://commons.wikimedia.org/wiki/File:Masons_house_%28Minsk%29_p02.jpg"
+    },
+    {
+      "title": "Homoatrox · вид вверх по переулку",
+      "url": "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p01.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "publisher": "Бытовая космическая операция · RUTUBE",
+      "title": "Герцена 13:11 → Музыкальный 14:19; назад на Герцена 16:48, Зыбицкая 18:33",
+      "url": "https://rutube.ru/video/4be80f1ec3bec7184246660bbffe3280/?t=859"
+    }
+  ],
+  "photos": [
+    {
+      "id": "music-corner",
+      "photo": "gallery/music-corner.jpg",
+      "title": "Дом №1 у поворота",
+      "alt": "Закруглённый белый угол, дверь и балкон справа, широкая арка левее.",
+      "caption": "29.07.2016. Угол на пересечении с Герцена: балкон над дверью, слева широкая арка.",
+      "credit": "IKS",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%97%D0%B0%D0%B2%D1%83%D0%BB%D0%B0%D0%BA_%D0%9C%D1%83%D0%B7%D1%8B%D1%87%D0%BD%D1%8B%2C_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%97%D0%B0%D0%B2%D1%83%D0%BB%D0%B0%D0%BA_%D0%9C%D1%83%D0%B7%D1%8B%D1%87%D0%BD%D1%8B%2C_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "year": 2016
+    },
+    {
+      "id": "music-house3",
+      "photo": "gallery/music-house3.jpg",
+      "title": "Охристый фасад №3",
+      "alt": "Дом на склоне с охристой стеной, белыми наличниками, отдельными козырьками и зелёными слуховыми окнами.",
+      "caption": "04.01.2018. Входы и ступени дома №3, не лестница переулка.",
+      "credit": "This is Andy",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_3.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "year": 2018
+    },
+    {
+      "id": "music-uphill",
+      "photo": "gallery/music-uphill.jpg",
+      "title": "Переулок вверх от музея",
+      "alt": "Вид от №5 вверх: фонари справа, узкая полоса мощения и противоположный ряд слева.",
+      "caption": "12.08.2019. От №5 назад в сторону Герцена.",
+      "credit": "Homoatrox",
+      "source": "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p01.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Muzy%C4%8Dny_lane_%28Minsk%29_p01.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "year": 2019
+    },
+    {
+      "id": "music-downhill",
+      "photo": "gallery/music-downhill.jpg",
+      "title": "Вниз мимо дома №3",
+      "alt": "Угловая стена охристого дома слева и козырьки дальше по переулку, мощение идёт вниз.",
+      "caption": "12 августа 2019 года. Точка автора ближе к дому №3, чем начало переулка.",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg",
+      "year": 2019
+    }
+  ],
+  "views": [
+    {
+      "title": "С Герцена: дом №1",
+      "detail": "Над тёмной угловой дверью висит небольшой балкон. Левее на фасаде видна широкая арка. Это другой дом, не музей.",
+      "match": "gallery/music-corner.jpg",
+      "pose": [
+        45.5,
+        267.5,
+        1.72,
+        61.3,
+        259.3,
+        3.65
+      ]
+    },
+    {
+      "title": "Вниз по Музыкальному",
+      "detail": "Поворот у №1 остался за спиной. Линия мощения ведёт под уклон мимо охристой стены к музею.",
+      "match": "gallery/music-downhill.jpg",
+      "pose": [
+        123.42,
+        252.84,
+        1.72,
+        145.86,
+        234.82,
+        2.61
+      ]
+    },
+    {
+      "title": "№3: верхний вход",
+      "detail": "Вдоль охристого фасада виден козырёк верхнего входа. Ниже по склону есть вторая дверь: откройте её отдельным ракурсом и сравните обе с фотографией дома.",
+      "match": "gallery/music-house3.jpg",
+      "pose": [
+        131.02,
+        247.15,
+        1.7,
+        143.7,
+        234.06,
+        3.05
+      ]
+    },
+    {
+      "title": "№5: угол и ограда",
+      "detail": "На двух фасадах отдельные треугольные фронтоны. Над входом арка, на боковой стене над окнами небольшие фронтончики. Белая ограда спускается по склону.",
+      "match": "photos/music.jpg",
+      "pose": [
+        188.5,
+        199.7,
+        1.72,
+        169,
+        201.6,
+        5.69
+      ]
+    },
+    {
+      "title": "Прямо перед музеем",
+      "detail": "Из узкого переулка видны дверь, фонари и высокое окно над ними. Вверх ведёт взгляд, а не невидимый проход.",
+      "match": "photos/music.jpg",
+      "pose": [
+        173.9,
+        211.65,
+        1.72,
+        168.55,
+        207.25,
+        4.98
+      ],
+      "compareCrop": "gallery/music-portal-crop.jpg",
+      "compareAlt": "Фрагмент снимка Homoatrox: арочное окно с колоннами и дверь под ним."
+    },
+    {
+      "title": "К двери на склоне",
+      "detail": "Достаньте взглядом до порога. Слева уровень мощения выше, справа ниже. Небольшой перепад у двери не превращается в лестницу вниз по переулку.",
+      "match": "photos/music.jpg",
+      "pose": [
+        172.55,
+        211.13,
+        1.69,
+        168.88,
+        207.54,
+        1.72
+      ],
+      "compareCrop": "gallery/music-door-crop.jpg",
+      "compareAlt": "Фрагмент снимка Homoatrox: два фонаря, порог и мощение у двери под уклоном."
+    },
+    {
+      "title": "Обратно, к Герцена",
+      "detail": "От музея взгляд идёт вверх, а не к лестнице. Вход с фонарями справа; слева, напротив него, стоит корпус по Интернациональной.",
+      "match": "gallery/music-uphill.jpg",
+      "pose": [
+        179.7,
+        199.9,
+        1.72,
+        157.3,
+        224.2,
+        2.19
+      ]
+    },
+    {
+      "title": "№3: второй вход",
+      "detail": "На нижнем конце фасада у второй двери собственный козырёк. Сравните её ступени с более высоким входом на третьем виде: это две двери одного дома, не соседний музей.",
+      "match": "gallery/music-house3.jpg",
+      "pose": [
+        149.55,
+        233.28,
+        1.7,
+        148.23,
+        230.08,
+        2.37
+      ]
+    }
+  ],
+  "heroCredit": {
+    "year": 2019,
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Masons_house_%28Minsk%29_p02.jpg",
+    "caption": "12.08.2019, 18:03. Дом Ключинского, два фасада и ограда. Виды перед дверью сравнивают детали этой же фотографии: точка автора была правее."
+  },
+  "quiet": true
+}

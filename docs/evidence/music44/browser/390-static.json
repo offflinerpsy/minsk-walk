@@ -1,0 +1,351 @@
+{
+  "buildSHA256": "6fbfc77fbf1c4bbdb7c792297917a5bd28d03bd225519ce41dc51209cb9e11fc",
+  "buildBytes": 46082203,
+  "mode": "static",
+  "viewport": [
+    390,
+    844
+  ],
+  "id": "music",
+  "views": [
+    {
+      "number": 1,
+      "title": "С Герцена: дом №1",
+      "url": "?visit=music#music",
+      "viewMatrix": null,
+      "pins": [
+        {
+          "to": "2",
+          "text": "Повернуть →",
+          "aria": "Повернуть · Вниз по Музыкальному",
+          "offStage": true
+        }
+      ],
+      "matchedPhoto": "gallery/music-corner.jpg",
+      "displayedFile": "gallery/music-corner.jpg",
+      "photoSHA256": "0aa9154a0e9d0ac2467c80c3a892351833cf2bd1d2bf86f947015de2666e836b",
+      "photoPixels": [
+        960,
+        720
+      ],
+      "credit": "Дом №1 у поворота\nIKS · 2016 · CC BY-SA 4.0\n\n29.07.2016. Угол на пересечении с Герцена: балкон над дверью, слева широкая арка. · Оригинал",
+      "links": [
+        "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%97%D0%B0%D0%B2%D1%83%D0%BB%D0%B0%D0%BA_%D0%9C%D1%83%D0%B7%D1%8B%D1%87%D0%BD%D1%8B%2C_1.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://upload.wikimedia.org/wikipedia/commons/d/d9/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%97%D0%B0%D0%B2%D1%83%D0%BB%D0%B0%D0%BA_%D0%9C%D1%83%D0%B7%D1%8B%D1%87%D0%BD%D1%8B%2C_1.jpg"
+      ],
+      "sceneMeanDayNightPixelDifference": 61.095,
+      "keyboardEnterTo": "2",
+      "focusKeptAfterEnter": true,
+      "keyboardSpaceTo": "3"
+    },
+    {
+      "number": 2,
+      "title": "Вниз по Музыкальному",
+      "url": "?visit=music&angle=2#music",
+      "viewMatrix": null,
+      "pins": [
+        {
+          "to": "3",
+          "text": "К дому №3 →",
+          "aria": "К дому №3 · №3: верхний вход",
+          "offStage": true
+        }
+      ],
+      "matchedPhoto": "gallery/music-downhill.jpg",
+      "displayedFile": "gallery/music-downhill.jpg",
+      "photoSHA256": "7797350dd73dcd3cf3cad8972443ec26585af66b9cbbae4a41b05ee4527b75b3",
+      "photoPixels": [
+        960,
+        640
+      ],
+      "credit": "Вниз мимо дома №3\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12 августа 2019 года. Точка автора ближе к дому №3, чем начало переулка. · Оригинал",
+      "links": [
+        "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://upload.wikimedia.org/wikipedia/commons/9/90/Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg"
+      ],
+      "sceneMeanDayNightPixelDifference": 50.322,
+      "keyboardEnterTo": "3",
+      "focusKeptAfterEnter": true,
+      "keyboardSpaceTo": "8"
+    },
+    {
+      "number": 3,
+      "title": "№3: верхний вход",
+      "url": "?visit=music&angle=3#music",
+      "viewMatrix": null,
+      "pins": [
+        {
+          "to": "8",
+          "text": "Ко второй двери →",
+          "aria": "Ко второй двери · №3: второй вход",
+          "offStage": true
+        }
+      ],
+      "matchedPhoto": "gallery/music-house3.jpg",
+      "displayedFile": "gallery/music-house3.jpg",
+      "photoSHA256": "c11b7af3b9f25212acee4f2647b064e137de689961ed51a9a7ba81c6f22771b8",
+      "photoPixels": [
+        960,
+        720
+      ],
+      "credit": "Охристый фасад №3\nThis is Andy · 2018 · CC BY-SA 4.0\n\n04.01.2018. Входы и ступени дома №3, не лестница переулка. · Оригинал",
+      "links": [
+        "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_3.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://upload.wikimedia.org/wikipedia/commons/c/c8/%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_3.jpg"
+      ],
+      "sceneMeanDayNightPixelDifference": 43.937,
+      "keyboardEnterTo": "8",
+      "focusKeptAfterEnter": true,
+      "keyboardSpaceTo": "4"
+    },
+    {
+      "number": 4,
+      "title": "№5: угол и ограда",
+      "url": "?visit=music&angle=4#music",
+      "viewMatrix": null,
+      "pins": [
+        {
+          "to": "5",
+          "text": "К фасаду →",
+          "aria": "К фасаду · Прямо перед музеем",
+          "offStage": true
+        }
+      ],
+      "matchedPhoto": "photos/music.jpg",
+      "displayedFile": "photos/music.jpg",
+      "photoSHA256": "ccbfb6db75addfc630361c2195ec69fe60e536f4a4724d6c260b3611cadd117b",
+      "photoPixels": [
+        960,
+        644
+      ],
+      "credit": "Музыкальный переулок\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12.08.2019, 18:03. Дом Ключинского, два фасада и ограда. Виды перед дверью сравнивают детали этой же фотографии: точка автора была правее. · Оригинал",
+      "links": [
+        "https://commons.wikimedia.org/wiki/File:Masons_house_(Minsk)_p02.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://upload.wikimedia.org/wikipedia/commons/2/25/Masons_house_%28Minsk%29_p02.jpg"
+      ],
+      "sceneMeanDayNightPixelDifference": 38.149,
+      "keyboardEnterTo": "5",
+      "focusKeptAfterEnter": true,
+      "keyboardSpaceTo": "6"
+    },
+    {
+      "number": 5,
+      "title": "Прямо перед музеем",
+      "url": "?visit=music&angle=5#music",
+      "viewMatrix": null,
+      "pins": [
+        {
+          "to": "6",
+          "text": "К порогу →",
+          "aria": "К порогу · К двери на склоне",
+          "offStage": true
+        }
+      ],
+      "matchedPhoto": "photos/music.jpg",
+      "displayedFile": "gallery/music-portal-crop.jpg",
+      "photoSHA256": "32f3f65347dc7c54af54d43b72e7ad5e8a8d341ba903135183095b996f0e1452",
+      "photoPixels": [
+        449,
+        740
+      ],
+      "credit": "Музыкальный переулок\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12.08.2019, 18:03. Дом Ключинского, два фасада и ограда. Виды перед дверью сравнивают детали этой же фотографии: точка автора была правее. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+      "links": [
+        "https://commons.wikimedia.org/wiki/File:Masons_house_(Minsk)_p02.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://upload.wikimedia.org/wikipedia/commons/2/25/Masons_house_%28Minsk%29_p02.jpg"
+      ],
+      "sceneMeanDayNightPixelDifference": 37.817,
+      "keyboardEnterTo": "6",
+      "focusKeptAfterEnter": true,
+      "keyboardSpaceTo": "7"
+    },
+    {
+      "number": 6,
+      "title": "К двери на склоне",
+      "url": "?visit=music&angle=6#music",
+      "viewMatrix": null,
+      "pins": [
+        {
+          "to": "7",
+          "text": "Осмотреть улицу →",
+          "aria": "Осмотреть улицу · Обратно, к Герцена",
+          "offStage": true
+        }
+      ],
+      "matchedPhoto": "photos/music.jpg",
+      "displayedFile": "gallery/music-door-crop.jpg",
+      "photoSHA256": "20333b2030e1a6a23f6c43b4bb437a843703e7a3727a623bf80d468821b6d701",
+      "photoPixels": [
+        577,
+        740
+      ],
+      "credit": "Музыкальный переулок\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12.08.2019, 18:03. Дом Ключинского, два фасада и ограда. Виды перед дверью сравнивают детали этой же фотографии: точка автора была правее. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+      "links": [
+        "https://commons.wikimedia.org/wiki/File:Masons_house_(Minsk)_p02.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://upload.wikimedia.org/wikipedia/commons/2/25/Masons_house_%28Minsk%29_p02.jpg"
+      ],
+      "sceneMeanDayNightPixelDifference": 35.359,
+      "keyboardEnterTo": "7",
+      "focusKeptAfterEnter": true,
+      "keyboardSpaceTo": "1"
+    },
+    {
+      "number": 7,
+      "title": "Обратно, к Герцена",
+      "url": "?visit=music&angle=7#music",
+      "viewMatrix": null,
+      "pins": [
+        {
+          "to": "1",
+          "text": "К началу →",
+          "aria": "К началу · С Герцена: дом №1",
+          "offStage": true
+        }
+      ],
+      "matchedPhoto": "gallery/music-uphill.jpg",
+      "displayedFile": "gallery/music-uphill.jpg",
+      "photoSHA256": "47a9e773be8d1dd79cbeb36b13bd2dc6a11d7eacc03349ca7cf317fb89675415",
+      "photoPixels": [
+        960,
+        640
+      ],
+      "credit": "Переулок вверх от музея\nHomoatrox · 2019 · CC BY-SA 3.0\n\n12.08.2019. От №5 назад в сторону Герцена. · Оригинал",
+      "links": [
+        "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p01.jpg",
+        "https://creativecommons.org/licenses/by-sa/3.0/",
+        "https://upload.wikimedia.org/wikipedia/commons/0/09/Muzy%C4%8Dny_lane_%28Minsk%29_p01.jpg"
+      ],
+      "sceneMeanDayNightPixelDifference": 35.248,
+      "keyboardEnterTo": "1",
+      "focusKeptAfterEnter": true,
+      "keyboardSpaceTo": "2"
+    },
+    {
+      "number": 8,
+      "title": "№3: второй вход",
+      "url": "?visit=music&angle=8#music",
+      "viewMatrix": null,
+      "pins": [
+        {
+          "to": "4",
+          "text": "К музею →",
+          "aria": "К музею · №5: угол и ограда",
+          "offStage": true
+        }
+      ],
+      "matchedPhoto": "gallery/music-house3.jpg",
+      "displayedFile": "gallery/music-house3.jpg",
+      "photoSHA256": "c11b7af3b9f25212acee4f2647b064e137de689961ed51a9a7ba81c6f22771b8",
+      "photoPixels": [
+        960,
+        720
+      ],
+      "credit": "Охристый фасад №3\nThis is Andy · 2018 · CC BY-SA 4.0\n\n04.01.2018. Входы и ступени дома №3, не лестница переулка. · Оригинал",
+      "links": [
+        "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_3.jpg",
+        "https://creativecommons.org/licenses/by-sa/4.0/",
+        "https://upload.wikimedia.org/wikipedia/commons/c/c8/%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_3.jpg"
+      ],
+      "sceneMeanDayNightPixelDifference": 28.568,
+      "keyboardEnterTo": "4",
+      "focusKeptAfterEnter": true,
+      "keyboardSpaceTo": "5"
+    }
+  ],
+  "notes": [],
+  "browserErrors": [],
+  "success": true,
+  "browserVersion": "159.0.8154.112",
+  "controlledCompositor": false,
+  "deepLinkLast": "?visit=music&angle=8#music",
+  "engine": "ВИД ИЗ МОДЕЛИ · 08 / 08",
+  "GL2": null,
+  "directLinks": [
+    {
+      "number": 1,
+      "query": "?visit=music&angle=1",
+      "title": "С Герцена: дом №1",
+      "posterSHA256": "0402a0815f8b47e06ca31162ec152f2b88cd7738ec8f6165f8df887c5eb364a7"
+    },
+    {
+      "number": 2,
+      "query": "?visit=music&angle=2",
+      "title": "Вниз по Музыкальному",
+      "posterSHA256": "d4b0ffd843b54d280e1c79e692fe3c27f4cd90e343300c9da083a07843d94f2b"
+    },
+    {
+      "number": 3,
+      "query": "?visit=music&angle=3",
+      "title": "№3: верхний вход",
+      "posterSHA256": "5a279e37d8217873c49695d5a935dc9c71c35e9b24fb28e25c973b2a5eab758f"
+    },
+    {
+      "number": 4,
+      "query": "?visit=music&angle=4",
+      "title": "№5: угол и ограда",
+      "posterSHA256": "16de819c7d6f567392b7cddbb4ff7d7a77605260b30634ec0648bc6e07535ad1"
+    },
+    {
+      "number": 5,
+      "query": "?visit=music&angle=5",
+      "title": "Прямо перед музеем",
+      "posterSHA256": "b9cc460e1c8dbe21057baf8f01e3d7151d59e3485fd2184560041087b12f2a65"
+    },
+    {
+      "number": 6,
+      "query": "?visit=music&angle=6",
+      "title": "К двери на склоне",
+      "posterSHA256": "616f3df909214b543aa522776de46fb44dca8df1eb847a08d4a6366df49d0926"
+    },
+    {
+      "number": 7,
+      "query": "?visit=music&angle=7",
+      "title": "Обратно, к Герцена",
+      "posterSHA256": "70e31c4f119eef1e72a8a07eb9a0e9ac50d272d87940de77db7bd471bbe33d82"
+    },
+    {
+      "number": 8,
+      "query": "?visit=music&angle=8",
+      "title": "№3: второй вход",
+      "posterSHA256": "64e2e48a0bbc96e7d340978ae92027f7936fd74298625e574a4f8ca489b2746e"
+    }
+  ],
+  "publisherLinks": [
+    {
+      "url": "https://rutube.ru/video/4be80f1ec3bec7184246660bbffe3280/?t=859",
+      "text": "Герцена 13:11 → Музыкальный 14:19; назад на Герцена 16:48, Зыбицкая 18:33\nБытовая космическая операция · RUTUBE"
+    }
+  ],
+  "sourceLinks": 20,
+  "route": {
+    "prePan": {
+      "url": "?walk=old-town#zybitskaya",
+      "metres": "562.185718489657",
+      "reverse": false,
+      "stop": "Зыбицкая улица",
+      "heading": null,
+      "staticSHA256": "d97396d69a16df09cf942c93af800009bcf10b83623f49bbfdbd7a49fc5ade27"
+    },
+    "before": {
+      "url": "?walk=old-town#zybitskaya",
+      "metres": "562.185718489657",
+      "reverse": false,
+      "stop": "Зыбицкая улица",
+      "heading": null,
+      "staticSHA256": "d97396d69a16df09cf942c93af800009bcf10b83623f49bbfdbd7a49fc5ade27"
+    },
+    "after": {
+      "url": "?walk=old-town#zybitskaya",
+      "metres": "562.185718489657",
+      "reverse": false,
+      "stop": "Зыбицкая улица",
+      "heading": null,
+      "staticSHA256": "d97396d69a16df09cf942c93af800009bcf10b83623f49bbfdbd7a49fc5ade27"
+    }
+  }
+}

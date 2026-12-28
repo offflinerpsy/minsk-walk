@@ -4,6 +4,16 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  music: {
+    1: [{label:'Повернуть',to:2,guide:true,at:[61.3,259.3,3.65]}],
+    2: [{label:'К дому №3',to:3,guide:true,at:[145.86,234.82,2.61]}],
+    3: [{label:'Ко второй двери',to:8,guide:true,at:[143.7,234.06,3.05]}],
+    4: [{label:'К фасаду',to:5,guide:true,at:[169,201.6,5.69]}],
+    5: [{label:'К порогу',to:6,guide:true,at:[168.55,207.25,4.98]}],
+    6: [{label:'Осмотреть улицу',to:7,guide:true,at:[168.88,207.54,1.72]}],
+    7: [{label:'К началу',to:1,guide:true,at:[157.3,224.2,2.19]}],
+    8: [{label:'К музею',to:4,guide:true,at:[148.23,230.08,2.37]}],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },
@@ -71,6 +81,24 @@ export function placeSpots(host, v, index, camera, choose) {
   const h = camera ? height : w / 1.6
   const used = []
   for (const s of spots) {
+    // These are links to another view, not pins claiming an architectural
+    // feature at one exact pixel. Keep them in the guide, outside the scene.
+    if (s.guide) {
+      const dock = host.querySelector('.vSpotDock') || host.appendChild(document.createElement('div'))
+      dock.className = 'vSpotDock'
+      const b = document.createElement('button')
+      b.className = 'vSpotLink'
+      b.dataset.spot = s.to
+      b.setAttribute('aria-label', s.label + ' · ' + v.views[s.to - 1].title)
+      b.textContent = s.label + ' →'
+      b.onclick = () => {
+        const keyboard = document.activeElement === b && b.matches(':focus-visible')
+        choose(s.to - 1)
+        if (keyboard) (host.querySelector('button') || document.getElementById('vFrame')).focus({ preventScroll: true })
+      }
+      dock.append(b)
+      continue
+    }
     const pos = projectSpot(v, s, lens)
     const x = Math.round((width + pos.x * w) / 2),
       y = Math.round((height - pos.y * h) / 2)

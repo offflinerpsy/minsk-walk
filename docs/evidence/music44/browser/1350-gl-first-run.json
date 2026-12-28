@@ -1,0 +1,14 @@
+{
+  "buildSHA256": "6fbfc77fbf1c4bbdb7c792297917a5bd28d03bd225519ce41dc51209cb9e11fc",
+  "browserVersion": "159.0.8154.112",
+  "viewport": [
+    1350,
+    875
+  ],
+  "mode": "gl",
+  "success": false,
+  "failure": "Mouse.click: Target crashed ",
+  "browserErrors": [],
+  "verifiedViews": 8,
+  "context": "Все восемь видов, день/ночь и фотосравнение уже пройдены. При следующем отдельном входе в маршрут после поворота камеры Chromium остановился; этот прогон не доказывает возврат."
+}

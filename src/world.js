@@ -125,6 +125,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     }
   }
   function finishShot() {
+    move.setVisible(true)
     shotId = null
     fitLens()
   }
@@ -190,7 +191,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
     let [xx, zz] = landing(u, v)
     go(flying ? position(x, z, h) : position(xx, zz, eye), position(a, b, flying ? t : k), immediate)
   }
-  function present([x, z, h, a, b, t], air, id = null) {
+  function present([x, z, h, a, b, t], air, id = null, quiet = false) {
+    move.setVisible(!quiet)
     if (shotId !== id) {
       shotId = id
       fitLens()
@@ -357,6 +359,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   }
   if (offline)
     return {
+      resetInspection: () => move.setVisible(true),
       async renderFrames(list, street, phase) {
         await Promise.all(
           skies.map(
@@ -372,7 +375,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
         flying = !street
 
         for (const p of list) {
-          if (p.pose) present(p.pose, p.air)
+          if (p.pose) present(p.pose, p.air, null, !!p.quiet)
           else visit(p, true)
           update(4200)
           console.log(

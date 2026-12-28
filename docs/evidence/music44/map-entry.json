@@ -1,0 +1,36 @@
+{
+  "build": "6fbfc77fbf1c4bbdb7c792297917a5bd28d03bd225519ce41dc51209cb9e11fc",
+  "cards": {
+    "day / aerial": "a2d14562e8c13a3e8533bb53fdfbff6b74a95e5e5c469a3c66e1ab4423a613ed",
+    "day / pedestrian": "ff68a2de14e618e46b55b5e3791080372be39fbfc0e0763e8f68e6e864fa63f5",
+    "night / pedestrian": "2de5606edc16773dfe31041a1679f757c69219ae56e9126c67ac9707ddcb4669",
+    "night / aerial": "4e27f089b4ecc8efad0c12c8ec888211945097cf199bad9c84c1bab4f0769a9d"
+  },
+  "query": "Дом Ключинского → Музыкальный переулок",
+  "guideContrast": {
+    "rest": {
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(18, 60, 54)",
+      "ratio": 12.171574182535924
+    },
+    "hover": {
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(32, 83, 74)",
+      "ratio": 8.758757629221298
+    },
+    "active": {
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(11, 48, 44)",
+      "ratio": 14.252939746093872
+    },
+    "focus": {
+      "fg": "rgb(255, 255, 255)",
+      "bg": "rgb(12, 49, 45)",
+      "ratio": 14.0670535864321
+    }
+  },
+  "keyboard": "Tab → Enter → Space: виды 1 → 2 → 3; после Enter фокус остался на кнопке",
+  "map": "focus + Enter on place",
+  "neighborOutAndBack": "Зыбицкая улица",
+  "cardVisitClosedTo": "Музыкальный переулок"
+}

@@ -330,14 +330,15 @@
   },
   {
     "id": "music",
+    "aliases": ["Музычны завулак", "Дом масонов", "Дом Ключинского", "Музей театра и музыки", "Музыкальный, 5"],
     "title": "Музыкальный переулок",
     "lat": 53.905219,
     "lon": 27.559469,
     "address": "Музыкальный пер., 5",
-    "text": "У дома № 5 найдите двойной фонарь над дверью и высокое арочное окно. Внутри — музей театра и музыки. Посмотрите, как устроена батлейка, маленький кукольный театр в деревянном ящике.",
+    "text": "От белого углового дома №1 идите мимо охристого №3 к музею в доме №5. На стене с дверью найдите два фонаря и высокое арочное окно, на второй грани — треугольные сандрики.",
     "sources": [
-      "https://www.websmi.by/2024/03/muzej-istorii-muzykalnoj-i-teatralnoj-kultury/",
-      "https://minsk.kudago.com/place/muzej-istorii-teatralnoj-i-muzykalnoj-kultury/"
+      "https://histmuseum.by/muzej-istorii-teatralnoj-i-muzykalnoj-kultury-respubliki-belarus/",
+      "https://spadchina.by/dom-masona%D1%9E.html"
     ],
     "photo": "photos/music.jpg",
     "photoPage": "https://commons.wikimedia.org/wiki/File:Masons_house_(Minsk)_p02.jpg",
