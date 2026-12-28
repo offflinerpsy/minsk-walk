@@ -9,7 +9,7 @@ export const locations = {
     1: [{ label: 'К портику', to: 2, at: [-55,327,5.2], beside: true }],
     2: [{ label: 'Обойти угол', to: 3, at: [-65.1, 300.4, 6.25], beside: true, protect: 'columns' }],
     3: [{ label: 'Весь фасад', to: 4, at: [-95.0, 343, 6.6], beside: true }],
-    4: [{ label: 'К витринам', to: 5, at: [-110.75, 312.75, 9.0], beside: true, protect: 'domes' }],
+    4: [{ label: 'К витринам', to: 5, at: [-147, 333, .1], protect: 'shopfront' }],
     5: [{ label: 'Отойти', to: 4, beside: true }],
   },
   station: {

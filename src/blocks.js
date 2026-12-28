@@ -594,7 +594,7 @@ function landmarkMaterial(sky, phase, clock) {
         '#include <begin_vertex>',
         `
     #include <begin_vertex>
-    surfaceType=finishType>4.5 ? 1. : finishType;
+    surfaceType=finishType>254.5 ? 0. : (finishType>4.5 ? 1. : finishType);
     liteSeed=finishType;
     metre=position;
   `,
@@ -614,6 +614,9 @@ function landmarkMaterial(sky, phase, clock) {
   float nearFactor=1.-smoothstep(25.,135.,length(vViewPosition));
   vec2 p=abs(n.y)>.75?metre.xz:wall;
   diffuseColor.rgb*=.988+nearFactor*(grain(floor(p*65.))-.5)*.116;
+  // Stub-free local night wash on portico limestone: brighter on outward
+  // faces, not on the rear wall or other landmarks.
+  if(liteSeed>254.5)totalEmissiveRadiance+=min(phase,1.)*vec3(.115,.095,.069)*(.42+.58*max(0.,dot(n,normalize(vec3(.75,.25,-.30)))));
   ${architecturalLight}
   ${avenueWash}
   ${independenceLight}
@@ -703,7 +706,7 @@ function bake(scene, g, stonework, panes) {
       p.push(v.x, v.y, v.z)
       n.push(w.x, w.y, w.z)
       c.push(tint.r, tint.g, tint.b)
-      finish.push(o.userData.avenueFinish ?? code)
+      finish.push(o.userData.porticoLimestone ? 255 : (o.userData.avenueFinish ?? code))
     }
   })
   let geometry = new T.BufferGeometry()

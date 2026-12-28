@@ -5,11 +5,11 @@ import {Vector3} from 'three'
 import {clearPin,screenExhibits} from '../src/gostinyPinLayout.js'
 import {city,ground} from '../src/geo.js'
 import {front} from '../src/fronts.js'
-import {stillLens} from '../src/visitSpots.js'
+import {stillLens,projectSpot,locations} from '../src/visitSpots.js'
 import {visitFor} from '../src/visitData.js'
 
 const v=visitFor('gostiny-dvor'), gap=8
-const cases=[[2,25387237,'columns','gostiny-portico-column',4],[4,25387321,'domes','gostiny-end-dome',2]]
+const cases=[[2,25387237,'columns','gostiny-portico-column',4],[4,25387321,'shopfront','gostiny-end-dome',2],[4,25387321,'shopfront','gostiny-upper-balcony',4],[4,25387321,'shopfront','gostiny-lower-balcony',3]]
 const blocks=readFileSync(new URL('../src/blocks.js',import.meta.url),'utf8')
 for(const [n,id,key,name,count] of cases) {
   test('Pin protection contains every vertex in the real '+key+' of Gostiny Dvor',()=>{
@@ -32,6 +32,7 @@ for(const [n,id,key,name,count] of cases) {
       }
     }
   })
+  if(name.includes('balcony')) continue
   test('Both visit lenses reserve the whole label at every width 320–1440: '+key,()=>{
     const lens=stillLens(v.views[n-1].pose),f={left:-46,right:46,top:-21,bottom:36}
     for(let width=320;width<=1440;width++){
@@ -42,7 +43,8 @@ for(const [n,id,key,name,count] of cases) {
         const cw=live?w:Math.min(w,h*1.6),ch=live?h:cw/1.6
         lens.aspect=live?w/h:1.6;lens.fov=live?Math.min(97,Math.max(55,2*Math.atan(.735/lens.aspect)*180/Math.PI)):55;lens.updateProjectionMatrix()
         const obstacles=screenExhibits(key,lens,w,h,cw,ch)
-        const pin=clearPin(w*.4,h*.42,w,h,f,obstacles)
+        const spot=locations[v.id][n][0],projected=projectSpot(v,spot,lens)
+        const pin=clearPin((w+projected.x*cw)/2-(spot.beside?Math.min(178,Math.max(88,cw*.17)):0),(h-projected.y*ch)/2,w,h,f,obstacles)
         assert.ok(pin,'no candidate: '+width)
         for(const b of obstacles){
           const dx=Math.max(0,b.left-pin.x-f.right,pin.x+f.left-b.right),dy=Math.max(0,b.top-pin.y-f.bottom,pin.y+f.top-b.bottom)

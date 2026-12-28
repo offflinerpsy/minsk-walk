@@ -1,0 +1,552 @@
+{
+  "offlineHtmlSHA256": "165d02509cf9d4edc980362a4716d7322134e7b4615738c84f4e12d09524edbc",
+  "chromium": "Chrome for Testing Headless Shell 159.0.8154.112; software WebGL2/SwiftShader or --disable-webgl",
+  "runner": "Changed views using real camera buttons in the same running instance; URL/angle, detail links and paired images checked separately. Cold entry into #1 and route/shot checked in all modes. No claims of four cold launches for every angle.",
+  "nightColumnContrastMethod": "Project each modelled shaft at local x=[−4.87,−2.22,2.22,4.87]m, y=5.85,6.12,6.45m and z=4.74m using the recorded view and projection matrices. Sample median 3×3 8-bit luma centred on shaft and ±0.83m horizontally; combine the 3 rows by median. Last figure is the smaller absolute difference to either flank. Local diagnostic, not WCAG or photometric measurement.",
+  "modes": [
+    {
+      "mode": "390-webgl",
+      "namedMouseClicks": 5,
+      "nightColumnContrast": [
+        {
+          "shaftLocalX": -4.87,
+          "shaftLuma": 108.0,
+          "adjacentLeft": 61.0,
+          "adjacentRight": 36.0,
+          "smallerEdgeContrast": 47.0
+        },
+        {
+          "shaftLocalX": -2.22,
+          "shaftLuma": 108.0,
+          "adjacentLeft": 50.0,
+          "adjacentRight": 35.0,
+          "smallerEdgeContrast": 58.0
+        },
+        {
+          "shaftLocalX": 2.22,
+          "shaftLuma": 107.0,
+          "adjacentLeft": 36.0,
+          "adjacentRight": 35.0,
+          "smallerEdgeContrast": 71.0
+        },
+        {
+          "shaftLocalX": 4.87,
+          "shaftLuma": 108.0,
+          "adjacentLeft": 35.0,
+          "adjacentRight": 36.0,
+          "smallerEdgeContrast": 72.0
+        }
+      ],
+      "balconyClearance": {
+        "pinEnvelope": [
+          160.25,
+          83.421875,
+          237.75,
+          137.421875
+        ],
+        "minimumClearancePx": 33.64,
+        "balconies": [
+          [
+            "upper",
+            -8,
+            [
+              93.89534555868165,
+              171.18669298185836,
+              109.60605093303771,
+              177.5004883269911
+            ],
+            60.87
+          ],
+          [
+            "upper",
+            -4,
+            [
+              141.1414946659068,
+              171.14619067146663,
+              155.38272517555157,
+              177.46762322561162
+            ],
+            34.07
+          ],
+          [
+            "upper",
+            4,
+            [
+              234.68192161097477,
+              171.06492790461948,
+              248.8847306286621,
+              177.4016894170746
+            ],
+            33.64
+          ],
+          [
+            "upper",
+            8,
+            [
+              280.7163893969544,
+              171.02416689913974,
+              296.4608155602125,
+              177.36862028902308
+            ],
+            54.55
+          ],
+          [
+            "lower",
+            -6,
+            [
+              116.93368846873537,
+              189.64613849944328,
+              132.03562356454623,
+              195.48933726159714
+            ],
+            59.36
+          ],
+          [
+            "lower",
+            0,
+            [
+              182.7765041658794,
+              189.61196185424612,
+              207.12543123391808,
+              195.4693830503078
+            ],
+            52.19
+          ],
+          [
+            "lower",
+            6,
+            [
+              258.13677450228613,
+              189.58270106065484,
+              273.2355387661454,
+              195.44592865875325
+            ],
+            56.0
+          ]
+        ]
+      },
+      "returns": [
+        "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+        "exact WebGL view matrix restored after manual yaw and pitch"
+      ],
+      "errors": [],
+      "externalRequests": []
+    },
+    {
+      "mode": "1350-webgl",
+      "namedMouseClicks": 5,
+      "nightColumnContrast": [
+        {
+          "shaftLocalX": -4.87,
+          "shaftLuma": 104.0,
+          "adjacentLeft": 33.0,
+          "adjacentRight": 35.0,
+          "smallerEdgeContrast": 69.0
+        },
+        {
+          "shaftLocalX": -2.22,
+          "shaftLuma": 104.0,
+          "adjacentLeft": 37.0,
+          "adjacentRight": 34.0,
+          "smallerEdgeContrast": 67.0
+        },
+        {
+          "shaftLocalX": 2.22,
+          "shaftLuma": 105.0,
+          "adjacentLeft": 31.0,
+          "adjacentRight": 31.0,
+          "smallerEdgeContrast": 74.0
+        },
+        {
+          "shaftLocalX": 4.87,
+          "shaftLuma": 104.0,
+          "adjacentLeft": 35.0,
+          "adjacentRight": 36.0,
+          "smallerEdgeContrast": 68.0
+        }
+      ],
+      "balconyClearance": {
+        "pinEnvelope": [
+          423.75,
+          537.59375,
+          512.25,
+          595.59375
+        ],
+        "minimumClearancePx": 67.09,
+        "balconies": [
+          [
+            "upper",
+            -8,
+            [
+              221.01519800735835,
+              413.32815532668343,
+              257.9957814269965,
+              428.1936977188185
+            ],
+            198.6
+          ],
+          [
+            "upper",
+            -4,
+            [
+              332.2253643674421,
+              413.2327944891531,
+              365.747030028606,
+              428.116318340636
+            ],
+            123.89
+          ],
+          [
+            "upper",
+            4,
+            [
+              552.4051385612175,
+              413.0414650209909,
+              585.8363659413124,
+              427.9610802037778
+            ],
+            116.76
+          ],
+          [
+            "upper",
+            8,
+            [
+              660.7631935036004,
+              412.9454950977067,
+              697.8231504725002,
+              427.8832204541266
+            ],
+            184.64
+          ],
+          [
+            "lower",
+            -6,
+            [
+              275.24391285717707,
+              456.7900755944202,
+              310.7915446980857,
+              470.5476198536637
+            ],
+            131.36
+          ],
+          [
+            "lower",
+            0,
+            [
+              430.2277713443008,
+              456.70960824629947,
+              487.5413996736841,
+              470.5006385757463
+            ],
+            67.09
+          ],
+          [
+            "lower",
+            6,
+            [
+              607.6142538284581,
+              456.6407150459689,
+              643.154422018773,
+              470.4454162834677
+            ],
+            116.63
+          ]
+        ]
+      },
+      "returns": [
+        "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+        "exact WebGL view matrix restored after manual yaw and pitch"
+      ],
+      "errors": [],
+      "externalRequests": []
+    },
+    {
+      "mode": "390-fallback",
+      "namedMouseClicks": 5,
+      "nightColumnContrast": [
+        {
+          "shaftLocalX": -4.87,
+          "shaftLuma": 104.0,
+          "adjacentLeft": 40.0,
+          "adjacentRight": 36.0,
+          "smallerEdgeContrast": 64.0
+        },
+        {
+          "shaftLocalX": -2.22,
+          "shaftLuma": 103.0,
+          "adjacentLeft": 40.0,
+          "adjacentRight": 35.0,
+          "smallerEdgeContrast": 63.0
+        },
+        {
+          "shaftLocalX": 2.22,
+          "shaftLuma": 102.0,
+          "adjacentLeft": 33.0,
+          "adjacentRight": 31.0,
+          "smallerEdgeContrast": 69.0
+        },
+        {
+          "shaftLocalX": 4.87,
+          "shaftLuma": 103.0,
+          "adjacentLeft": 35.0,
+          "adjacentRight": 36.0,
+          "smallerEdgeContrast": 67.0
+        }
+      ],
+      "balconyClearance": {
+        "pinEnvelope": [
+          159.25,
+          87.65625,
+          236.75,
+          141.65625
+        ],
+        "minimumClearancePx": 30.63,
+        "balconies": [
+          [
+            "upper",
+            -8,
+            [
+              105.78006365244724,
+              172.39116890390653,
+              119.64399291095786,
+              177.96422341375586
+            ],
+            50.13
+          ],
+          [
+            "upper",
+            -4,
+            [
+              147.4724781911384,
+              172.3554182747581,
+              160.03966795613186,
+              177.93521398746395
+            ],
+            30.7
+          ],
+          [
+            "upper",
+            4,
+            [
+              230.01732837157275,
+              172.28368915591585,
+              242.5506111782461,
+              177.87701541587822
+            ],
+            30.63
+          ],
+          [
+            "upper",
+            8,
+            [
+              270.64049346576417,
+              172.24771018160914,
+              284.5341777573177,
+              177.8478258990694
+            ],
+            45.66
+          ],
+          [
+            "lower",
+            -6,
+            [
+              126.11027373838465,
+              188.68493426782652,
+              139.4369930933056,
+              193.84260310160127
+            ],
+            51.03
+          ],
+          [
+            "lower",
+            0,
+            [
+              184.2133363837806,
+              188.65476709698902,
+              205.70007290999644,
+              193.8249897978694
+            ],
+            47.0
+          ],
+          [
+            "lower",
+            6,
+            [
+              250.71508804146234,
+              188.62893906874683,
+              264.0390073743118,
+              193.80428693392142
+            ],
+            49.0
+          ]
+        ]
+      },
+      "returns": [
+        "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}"
+      ],
+      "errors": [],
+      "externalRequests": []
+    },
+    {
+      "mode": "1350-fallback",
+      "namedMouseClicks": 5,
+      "nightColumnContrast": [
+        {
+          "shaftLocalX": -4.87,
+          "shaftLuma": 105.0,
+          "adjacentLeft": 41.0,
+          "adjacentRight": 35.0,
+          "smallerEdgeContrast": 64.0
+        },
+        {
+          "shaftLocalX": -2.22,
+          "shaftLuma": 103.0,
+          "adjacentLeft": 38.0,
+          "adjacentRight": 35.0,
+          "smallerEdgeContrast": 65.0
+        },
+        {
+          "shaftLocalX": 2.22,
+          "shaftLuma": 102.0,
+          "adjacentLeft": 34.0,
+          "adjacentRight": 32.0,
+          "smallerEdgeContrast": 68.0
+        },
+        {
+          "shaftLocalX": 4.87,
+          "shaftLuma": 103.0,
+          "adjacentLeft": 35.0,
+          "adjacentRight": 38.0,
+          "smallerEdgeContrast": 65.0
+        }
+      ],
+      "balconyClearance": {
+        "pinEnvelope": [
+          422.75,
+          526.765625,
+          511.25,
+          584.765625
+        ],
+        "minimumClearancePx": 60.14,
+        "balconies": [
+          [
+            "upper",
+            -8,
+            [
+              248.98999598191426,
+              416.16954949688767,
+              281.62355254425466,
+              429.28766242007146
+            ],
+            171.52
+          ],
+          [
+            "upper",
+            -4,
+            [
+              347.1275255883719,
+              416.0853980159691,
+              376.7087568813566,
+              429.219378693569
+            ],
+            107.87
+          ],
+          [
+            "upper",
+            4,
+            [
+              541.4254037053943,
+              415.91655870546344,
+              570.9268232349485,
+              429.08238820968256
+            ],
+            102.24
+          ],
+          [
+            "upper",
+            8,
+            [
+              637.0460846194142,
+              415.83186973517223,
+              669.7496799518401,
+              429.01368057780945
+            ],
+            159.31
+          ],
+          [
+            "lower",
+            -6,
+            [
+              296.8441827995823,
+              454.52256643042244,
+              328.2132298965501,
+              466.66292537761524
+            ],
+            112.02
+          ],
+          [
+            "lower",
+            0,
+            [
+              433.6098533341297,
+              454.4515575513741,
+              484.18632546506853,
+              466.6214663703695
+            ],
+            60.14
+          ],
+          [
+            "lower",
+            6,
+            [
+              590.1447456975959,
+              454.3907623464348,
+              621.50720197338,
+              466.57273501369195
+            ],
+            99.23
+          ]
+        ]
+      },
+      "returns": [
+        "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}"
+      ],
+      "errors": [],
+      "externalRequests": []
+    }
+  ],
+  "nightColumnContrastBefore1350": [
+    {
+      "shaftLocalX": -4.87,
+      "shaftLuma": 64.0,
+      "adjacentLeft": 15.0,
+      "adjacentRight": 60.0,
+      "smallerEdgeContrast": 4.0
+    },
+    {
+      "shaftLocalX": -2.22,
+      "shaftLuma": 64.0,
+      "adjacentLeft": 50.0,
+      "adjacentRight": 59.0,
+      "smallerEdgeContrast": 5.0
+    },
+    {
+      "shaftLocalX": 2.22,
+      "shaftLuma": 64.0,
+      "adjacentLeft": 54.0,
+      "adjacentRight": 53.0,
+      "smallerEdgeContrast": 10.0
+    },
+    {
+      "shaftLocalX": 4.87,
+      "shaftLuma": 64.0,
+      "adjacentLeft": 60.0,
+      "adjacentRight": 14.0,
+      "smallerEdgeContrast": 4.0
+    }
+  ]
+}

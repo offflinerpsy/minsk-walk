@@ -15,9 +15,14 @@ function envelopes(id, originX, originZ, angle, centres, z, halfX, halfZ, bottom
     return corners
   })
 }
+const gallery = [25387321,-110.75,312.75,-1.073]
+const domes = envelopes(...gallery,[-25.8,25.8],-.22,2.21,2.12,12.84,18.02)
 export const exhibits = {
   columns: envelopes(25387237,-66.70,301.13,2.079,[-4.87,-2.22,2.22,4.87],4.38,.61,.58,.26,8.34),
-  domes: envelopes(25387321,-110.75,312.75,-1.073,[-25.8,25.8],-.22,2.21,2.12,12.84,18.02),
+  domes,
+  // The overview's button belongs beneath the building. Its dot and the
+  // entire text pill must avoid both roof silhouettes and both balcony tiers.
+  shopfront: [...domes, ...envelopes(...gallery,[0],0,28.15,2.45,-.8,15.2)],
 }
 export function screenExhibits(key,camera,width,height,w,h) {
   return exhibits[key].flatMap(corners => {

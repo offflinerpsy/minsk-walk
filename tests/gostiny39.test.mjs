@@ -71,3 +71,30 @@ test('Oblique south turn screens part of the far dome behind the near bay; the f
   assert.ok(turn.farCapVerticesBehindNearEnd>0 && turn.farCapVerticesBehindNearEnd<turn.capVertexCount)
   assert.equal(overview.farCapVerticesBehindNearEnd,0)
 })
+
+test('Paired photos resolve four single upper balconies, alternating lower flanks and the wider central balcony',()=>{
+  const facade=front(25387321)
+  for(const [tier,axes] of [['upper',[-8,-4,4,8]],['lower',[-6,0,6]]]){
+    const slabs=facade.children.filter(o=>o.name==='gostiny-'+tier+'-balcony')
+    assert.deepEqual(slabs.map(o=>o.position.x),axes.map(i=>i*2.55))
+    for(const slab of slabs){
+      assert.ok(slab.position.y===(tier==='upper'?8.69:4.69))
+      assert.ok(slab.scale.z>1.7)
+      const rails=facade.children.filter(o=>Math.abs(o.position.y-slab.position.y-.98)<.001&&o.scale.z>1.4&&Math.abs(o.position.x-slab.position.x)<slab.scale.x/2)
+      assert.equal(rails.length,2)
+    }
+  }
+})
+test('Approach sees a single outward-facing bevel for the balcony, door and arched attic, and portico ranks have separate finishes',()=>{
+  const f=front(25387237),corner=f.getObjectByName('gostiny-bevel-door-window-balcony')
+  assert.ok(corner&&corner.children.some(o=>o.geometry.type==='CylinderGeometry'))
+  f.position.set(-66.7,0,301.13);f.rotation.y=2.079;f.updateMatrixWorld(true)
+  const eye=v.views[0].pose
+  const orig=corner.getWorldPosition(new T.Vector3()),direction=corner.getWorldDirection(new T.Vector3())
+  assert.ok(new T.Vector3(eye[0]-orig.x,0,eye[1]-orig.z).normalize().dot(direction)>.90)
+  const shafts=f.children.filter(o=>o.name==='gostiny-portico-column')
+  assert.equal(shafts.filter(o=>o.userData.porticoLimestone).length,4)
+  assert.ok(f.children.some(o=>o.userData.porticoLimestone&&o.geometry.type==='LatheGeometry'))
+  const wall=f.children.find(o=>o.scale.x===10.9)
+  assert.ok(wall.material.color.r<shafts[0].material.color.r*.6)
+})

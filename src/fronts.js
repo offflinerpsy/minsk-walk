@@ -107,19 +107,64 @@ export function front(id) {
     const side=new T.Group()
     for(const part of g.children.slice(mark)) side.add(part)
     side.position.set(-35.78,0,-8.32);side.rotation.y=-Math.PI/2;g.add(side)
-    box(-33.0,10.32,-1.22,5.4,2.05,3.46,cream)
-    box(-33.0,11.36,-1.22,5.6,0.2,3.65,0x796057)
-    window(-33,10.23,0.78,1.28,0.56)
-    round(-33,10.87,0.76,0.38,glass)
-    box(-33,4.44,1.0,4.18,0.23,1.50,ivory)
-    box(-33,5.36,1.69,4.19,0.15,0.22,ivory)
-    for(let i=-6;i<=6;i++)box(-33+i*0.30,4.9,1.69,0.11,0.88,0.14,ivory)
+    // The clipped corner is one continuous five-sided envelope, rather
+    // than a window painted on the east wall. Front-on, the door, balcony
+    // and arched attic light share the normal of the diagonal (Chervonets).
+    const outline = [[-37.5,-6],[-37.5,-.7],[-34.3,2.5],[-29,2.5],[-29,-6]]
+    function pavilion(y,height,color,lip=1) {
+      const shape=new T.Shape()
+      outline.forEach(([x,z],i)=>shape[i?'lineTo':'moveTo']((x+33)*lip,-(z+1.5)*lip))
+      shape.closePath()
+      const part=add(new T.ExtrudeGeometry(shape,{depth:height,bevelEnabled:false}),-33,y,-1.5,color)
+      part.rotation.x=-Math.PI/2
+    }
+    pavilion(-1.2,13.12,cream)
+    pavilion(4.35,.23,ivory,1.02);pavilion(9.04,.28,ivory,1.025)
+    pavilion(11.91,.19,ivory,1.045);pavilion(12.10,.15,roof,1.055)
+    function cornerFace(x,z,angle,features) {
+      const start=g.children.length
+      features()
+      const group=new T.Group()
+      for(const child of g.children.slice(start))group.add(child)
+      group.position.set(x,0,z);group.rotation.y=angle;g.add(group)
+      return group
+    }
+    function atticWindow() {
+      window(0,10.34,1.02,1.27,.05)
+      round(0,10.95,.18,.52,milk);round(0,10.95,.28,.45,glass)
+      box(0,10.94,.38,.91,.07,.06,milk);box(0,11.06,.38,.065,.68,.06,milk)
+    }
+    const corner=cornerFace(-35.9,.9,-Math.PI/4,()=>{
+      atticWindow();window(0,6.64,1.35,2.3,.05)
+      box(0,1.67,.04,1.64,3.34,.22,wood)
+      box(0,1.63,.18,1.34,3.17,.08,0x36312d)
+      // Darker setback behind pale pierced rails, and a shaded slab edge:
+      // keep the shallow balcony legible at the initial mobile distance.
+      box(0,4.94,.045,4.06,.86,.11,0xb1a38a)
+      box(0,4.24,.78,4.10,.15,1.60,0x9c8c76)
+      for(const x of [-1.48,1.48]) box(x,3.96,.48,.23,.48,.86,0xb9aa93)
+      box(0,4.39,.78,4.12,.16,1.61,ivory)
+      box(0,5.39,1.48,4.11,.14,.21,ivory)
+      for(let k=-6;k<=6;k++){
+        box(k*.30,4.92,1.48,.13,.88,.16,ivory)
+        box(k*.30,4.87,1.48,.20,.34,.18,ivory)
+      }
+      for(const side of [-1,1]){
+        box(side*2,5.39,.80,.14,.14,1.53,ivory)
+        for(let k=0;k<5;k++)box(side*2,4.92,.20+k*.26,.13,.88,.13,ivory)
+      }
+    })
+    corner.name='gostiny-bevel-door-window-balcony'
+    // Windows on both returns explain the silhouette at the street turn.
+    cornerFace(-31.64,2.51,0,()=>{atticWindow();window(0,6.64,1.0,1.95,.07);window(0,2.35,1.07,1.88,.07)})
+    cornerFace(-37.51,-3.38,-Math.PI/2,()=>{atticWindow();window(0,6.64,1.0,1.95,.07);window(0,2.35,1.07,1.88,.07)})
     // Closed deep-set entrance visible through the free-standing front rank.
-    box(0.38,4.0,1.54,10.9,10.48,0.31,cream)
+    box(0.38,4.0,1.54,10.9,10.48,0.31,0xa29683)
     for(const x of [-2.62,0,2.62]) window(x,6.39,1.13,2.13,1.78)
     box(0, 2.12, 1.80, 3.55, 3.8, 0.22, wood)
     box(0, 2.12, 1.96, 2.93, 3.4, 0.11, 0x4e5860)
     for (const x of [-1.08, 0, 1.08]) box(x,2.12,2.06,0.13,3.42,0.1,0x766c60)
+    const litTrim=g.children.length
     box(0, 4.34, 2.25, 7.08, 0.29, 1.37, ivory)
     box(0, 5.38, 2.85, 7.16, 0.14, 0.25, ivory)
     for (let x=-3.38;x<=3.4;x+=0.32)
@@ -132,6 +177,7 @@ export function front(id) {
         add(new T.CylinderGeometry(r,r,h,20),x,y,4.38,ivory)
       box(x,8.22,4.38,1.18,0.2,1.1,ivory)
     }
+    for(const part of g.children.slice(litTrim)) part.userData.porticoLimestone=true
     box(0,8.61,2.73,11.36,0.63,4.23,ivory)
     box(0,8.99,2.73,11.72,0.16,4.46,cream)
     pediment(11.65,2.23,9.08,4.37,cream)
@@ -190,18 +236,27 @@ export function front(id) {
       window(x, 13.29 + high, 0.75, 1.22, 0.81)
       round(x, 13.9 + high, 0.99, 0.39, glass)
     }
-    for (let [x, y] of [
-      [-15, 8],
-      [15, 8],
-      [0, 4],
-    ]) {
-      box(x, y, 1, 4.6, 0.18, 1.7, iron)
-      box(x, y + 0.88, 1.78, 4.6, 0.09, 0.12, iron)
+    // The wide 1603 photograph establishes the outer balconies, while
+    // 1601 resolves the centre hidden near the tree. Count window axes
+    // from the middle: two pairs of singles above, three below.
+    const balconyBays = [[-8,-4,4,8],[-6,0,6]]
+    for(const [tier, bays] of balconyBays.entries()) for(const bay of bays) {
+      const x=bay*2.55,y=tier?4.69:8.69,w=bay===0?5.2:2.78,lip=1.78
+      const slab=box(x,y,.99,w,.24,1.76,0x897e6f)
+      slab.name=tier?'gostiny-lower-balcony':'gostiny-upper-balcony'
+      box(x,y+.98,lip,w,.12,.16,iron)
+      box(x,y+.22,lip,w,.09,.13,iron)
       for(const side of [-1,1]) {
-        box(x+side*2.24,y+0.88,1.08,0.09,0.09,1.48,iron)
-        for(let z=0.50;z<1.77;z+=0.24) box(x+side*2.24,y+0.42,z,0.053,0.86,0.053,iron)
+        const edge=x+side*(w/2-.06)
+        box(edge,y+.98,1.08,.09,.12,1.48,iron)
+        for(let z=.5;z<1.78;z+=.25)box(edge,y+.54,z,.075,.88,.08,iron)
       }
-      for (let j = -2.25; j <= 2.25; j += 0.24) box(x + j, y + 0.41, 1.78, 0.047, 0.9, 0.05, iron)
+      const count=Math.round(w/.28)
+      for(let j=0;j<=count;j++){
+        const cx=x+(w-.14)*(j/count-.5)
+        box(cx,y+.54,lip,.085,.90,.08,iron)
+        box(cx,y+.61,lip,.145,.19,.09,iron).rotation.z=Math.PI/4
+      }
     }
     box(0, 3.47, 1.36, 10.3, 0.2, 2.65, 0x337677).rotation.x = 0.19
   } else if (id === 25327517) {
