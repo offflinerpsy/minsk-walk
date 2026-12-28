@@ -1,0 +1,45 @@
+{
+  "sha256": "98627b9d4a36f0c5a9c27c429d97e661b7e2afc114adb856f6f1fc0df8e75619",
+  "browserProfiles": {
+    "webgl-390": {
+      "views": 8,
+      "captures": 24,
+      "comparisons": 16,
+      "mouseKeyboard": 8,
+      "returnBefore": 0,
+      "returnAfter": 0,
+      "matrixMaxDelta": 0.0,
+      "fallbackRasterEqual": false
+    },
+    "webgl-1350": {
+      "views": 8,
+      "captures": 12,
+      "comparisons": 16,
+      "mouseKeyboard": 8,
+      "returnBefore": 0,
+      "returnAfter": 0,
+      "matrixMaxDelta": 0.0,
+      "fallbackRasterEqual": false
+    },
+    "fallback-390": {
+      "views": 8,
+      "captures": 24,
+      "comparisons": 16,
+      "mouseKeyboard": 8,
+      "returnBefore": 0,
+      "returnAfter": 0,
+      "matrixMaxDelta": null,
+      "fallbackRasterEqual": true
+    },
+    "fallback-1350": {
+      "views": 8,
+      "captures": 24,
+      "comparisons": 16,
+      "mouseKeyboard": 8,
+      "returnBefore": 0,
+      "returnAfter": 0,
+      "matrixMaxDelta": null,
+      "fallbackRasterEqual": true
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "id": "independence",
+  "heroDetails": {
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Miensk_-_Plac_Niezale%C5%BEna%C5%9Bci.jpg",
+    "date": "12.09.2009",
+    "year": 2009,
+    "caption": "Панорама Zedlik, 12.09.2009: слева Дом правительства и Красный костёл, справа проспект. Сборка панорамы автором; здесь миниатюра шириной 960 px, без дополнительного кадрирования."
+  },
+  "intro": "Почему среди клумб выступают окна? Под сквером находятся торговые галереи. Пройдите от проспекта к Дому правительства, вернитесь вдоль световых куполов и обойдите фонтан с аистами.",
+  "chapters": [
+    {
+      "title": "Сначала площадь, потом сквер",
+      "text": "С проспекта видно, как пониженные крылья обрамляют высокую середину Дома правительства. В 1930-е этот дом архитектора Иосифа Лангбарда уже задавал ось площади. Ни нынешних световых фонарей, ни подземной «Столицы» тогда не было. Красный костёл в этой прогулке отмечает другую сторону ансамбля.",
+      "source": 0,
+      "also": [
+        3
+      ],
+      "illustration": "gallery/government-facade.jpg"
+    },
+    {
+      "title": "Почему под дорожками светло",
+      "text": "Если идти от Красного костёла, невысокие остеклённые купола похожи на отдельные павильоны. На самом деле через них свет попадает в подземный комплекс. Проект утвердили в 2001 году, работы на площади начались в 2002-м. Снимок 2009 года позволяет сопоставить уже устроенные дорожки с границами клумб; проектный рисунок сам по себе не доказывает, что каждую деталь построили.",
+      "source": 0,
+      "also": [
+        1,
+        2
+      ],
+      "illustration": "gallery/independence-garden.jpg"
+    },
+    {
+      "title": "Как читать купол снизу",
+      "text": "На близком подходе особенно заметно, что рёбра расходятся из центра, а окружности связывают их в переплёт. У фонарей возле костёла каменный пояс заметно выше дорожки. Это можно сверить по собственному снимку Wowan1978 от 20 мая 2022 года. Внутреннее помещение торгового центра здесь не реконструировано.",
+      "source": 4,
+      "illustration": "gallery/square-skylights.jpg"
+    },
+    {
+      "title": "Три птицы и линия воды",
+      "text": "Обходя фонтан, следите, когда силуэты аистов перекрывают друг друга. Летний снимок Herbert wie от 16 августа 2019 года показывает бронзовую группу и схождение рёбер; другой фотограф снял подсвеченное стекло вечером. Эти кадры не определяют зимний режим, расписание струй или точные оттенки подсветки.",
+      "source": 5,
+      "also": [
+        6
+      ],
+      "illustration": "gallery/square-storks.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Михаил Гаухфельд, архитектор · Как менялся ансамбль, 2007",
+      "url": "https://ais.by/story/1145"
+    },
+    {
+      "title": "Институт «Минскпроект» · Этапы реконструкции, с. 62",
+      "url": "https://bsa.by/files/Minskproekt.pdf#page=62"
+    },
+    {
+      "title": "Схема 2009 года в объективе Zedlik",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A1%D0%BA%D0%B2%D0%B5%D1%80_%D0%BF%D0%B0_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D1%8B_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96.jpg"
+    },
+    {
+      "title": "Лестничные клетки и ступенчатые крылья · фотография Suicasmo",
+      "url": "https://commons.wikimedia.org/wiki/File:House_of_Government_%28Minsk%29_20190502.jpg"
+    },
+    {
+      "title": "Малые купола и косой план костёла · Wowan1978",
+      "url": "https://commons.wikimedia.org/wiki/File:Church_of_Saints_Simon_and_Helena_on_Independence_Square,_Minsk.jpg"
+    },
+    {
+      "title": "Фонтан днём · Herbert wie",
+      "url": "https://commons.wikimedia.org/wiki/File:Fountain_Niezalie%C5%BEnasci_Square_Minsk.JPG"
+    },
+    {
+      "title": "Фонтан вечером · MNSK Forever",
+      "url": "https://commons.wikimedia.org/wiki/File:Belorussia_19.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Маршрут издателя: Дом правительства, затем Красный костёл",
+      "publisher": "Moscow and Beyond – 4K Walks · 24.07.2022 · глава 00:02; Красный костёл 05:05",
+      "url": "https://www.youtube.com/watch?v=0uct93h_Igs&t=2s"
+    }
+  ],
+  "photos": [
+    {
+      "id": "square-skylights",
+      "photo": "gallery/square-skylights.jpg",
+      "title": "Купола перед костёлом",
+      "alt": "Ряд низких стеклянных куполов на фигурных каменных основаниях. За ними поднимается башня Красного костёла.",
+      "caption": "Над площадью видны только стеклянные купола и их резные основания. Через эти окна дневной свет попадает в подземные галереи «Столицы». Съёмка: 20.05.2022. Уменьшение до 960 px по ширине, без кадрирования.",
+      "credit": "Wowan1978",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saints_Simon_and_Helena_on_Independence_Square,_Minsk.jpg",
+      "year": 2022,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Church_of_Saints_Simon_and_Helena_on_Independence_Square%2C_Minsk.jpg",
+      "date": "20.05.2022",
+      "processing": "Уменьшение до 960 px по ширине, без кадрирования."
+    },
+    {
+      "id": "square-storks",
+      "photo": "gallery/square-storks.jpg",
+      "title": "Аисты над фонтаном",
+      "alt": "Скульптура аистов с раскрытыми крыльями венчает широкий стеклянный купол фонтана.",
+      "caption": "Проследите, как от края чаши к центру сходятся металлические рёбра. Над их пересечением взлетают аисты. Съёмка: 16.08.2019. Уменьшение до 960 px по ширине, без кадрирования.",
+      "credit": "Herbert wie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Fountain_Niezalie%C5%BEnasci_Square_Minsk.JPG",
+      "year": 2019,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Fountain_Niezalie%C5%BEnasci_Square_Minsk.JPG",
+      "date": "16.08.2019",
+      "processing": "Уменьшение до 960 px по ширине, без кадрирования."
+    },
+    {
+      "id": "government-facade",
+      "photo": "gallery/government-facade.jpg",
+      "title": "Фасад Дома правительства",
+      "alt": "Вид с площади на Дом правительства и памятник Ленину. Две вертикальные полосы остекления выделяют центральную часть фасада.",
+      "caption": "От входа до крыши тянутся две тёмные полосы окон лестничных клеток. По краям корпуса становятся ниже и выступают в сторону площади. Съёмка: 02.05.2019. Уменьшение до 960 px по ширине, без кадрирования.",
+      "credit": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:House_of_Government_%28Minsk%29_20190502.jpg",
+      "year": 2019,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/House_of_Government_%28Minsk%29_20190502.jpg",
+      "date": "02.05.2019",
+      "processing": "Уменьшение до 960 px по ширине, без кадрирования."
+    },
+    {
+      "id": "independence-garden",
+      "photo": "gallery/independence-garden.jpg",
+      "title": "Две дорожки над галереями",
+      "alt": "С дорожек по обеим сторонам сквера видны клумбы, фонтан и многочисленные круглые световые купола.",
+      "caption": "Вид сверху, сентябрь 2009. Сравнивайте план дорожек, а не высоту горизонта. Съёмка: сентябрь 2009; в карточке 12.09, в EXIF 11.09. Уменьшение до 960 px по ширине, без кадрирования.",
+      "credit": "Zedlik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A1%D0%BA%D0%B2%D0%B5%D1%80_%D0%BF%D0%B0_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D1%8B_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96.jpg",
+      "year": 2009,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A1%D0%BA%D0%B2%D0%B5%D1%80_%D0%BF%D0%B0_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D1%8B_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96.jpg",
+      "date": "сентябрь 2009; в карточке 12.09, в EXIF 11.09",
+      "processing": "Уменьшение до 960 px по ширине, без кадрирования."
+    },
+    {
+      "id": "independence-evening",
+      "photo": "gallery/independence-evening.jpg",
+      "title": "Линия воды вечером",
+      "alt": "Вечерние блики по краю бассейна, радиальное мощение и нижняя часть освещённого купола.",
+      "caption": "Фрагмент нижней части вечернего кадра: оставлены стекло, линия воды и площадь; на полном кадре выше видны фигуры. Дата автора: 2022–2024, точнее не указана. Обрезано по высоте до участка y=1700–3375 px, затем уменьшено до 960 px; цвет не менялся.",
+      "credit": "MNSK Forever",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Belorussia_19.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/28/Belorussia_19.jpg",
+      "date": "2022–2024 (интервал автора), точная дата не указана",
+      "processing": "Нижний фрагмент x=0..5983, y=1700..3375; 960 px, JPEG, без изменения цвета."
+    }
+  ],
+  "views": [
+    {
+      "title": "Со стороны проспекта",
+      "detail": "Найдите длинный Дом правительства и кирпичную башню справа от него. Снимок сделан выше: сравнивайте порядок зданий, а не линию горизонта.",
+      "match": "photos/independence.jpg",
+      "pose": [
+        -722,
+        1394,
+        1.77,
+        -689,
+        1235,
+        13
+      ]
+    },
+    {
+      "title": "Между двумя крыльями",
+      "detail": "Две полосы остекления поднимаются выше боковых крыльев. От симметричной оси центрального входа отсчитайте ряды окон.",
+      "match": "gallery/government-facade.jpg",
+      "pose": [
+        -718,
+        1342,
+        1.77,
+        -785,
+        1221,
+        14
+      ]
+    },
+    {
+      "title": "Со стороны Красного костёла",
+      "detail": "Костёл остаётся за плечом. Найдите чашу по сходящимся дорожкам. На вечерней фотографии сравните её край и отражение; полный кадр доступен у автора.",
+      "match": "gallery/independence-evening.jpg",
+      "pose": [
+        -612,
+        1210,
+        1.77,
+        -588,
+        1264,
+        3.6
+      ]
+    },
+    {
+      "title": "Обратно через сквер",
+      "detail": "Дорожки и световые фонари уходят к проспекту. Фотография снята с высоты: границы клумб видны на ней иначе.",
+      "match": "gallery/independence-garden.jpg",
+      "pose": [
+        -724,
+        1352,
+        1.77,
+        -589,
+        1264,
+        3.5
+      ]
+    },
+    {
+      "title": "К фонтану по дорожке",
+      "detail": "Подойдите с юго-запада. Внизу виден каменный борт, над ним стекло, а три силуэта птиц отделяются от неба.",
+      "match": "gallery/square-storks.jpg",
+      "pose": [
+        -610.8,
+        1275.0,
+        1.77,
+        -587.83,
+        1264.32,
+        3.9
+      ]
+    },
+    {
+      "title": "На изгибе чаши",
+      "detail": "Посмотрите вдоль ближнего края. Струи находятся внутри борта, а поперечные пояса делят стекло на секции. Ночью сравните отблеск с отдельным вечерним фото.",
+      "match": "gallery/independence-evening.jpg",
+      "pose": [
+        -593.2,
+        1243.2,
+        1.77,
+        -587.83,
+        1264.32,
+        2.35
+      ]
+    },
+    {
+      "title": "Фонари в перспективе",
+      "detail": "Ряд малых куполов идёт перед башнями костёла. В отличие от центрального фонтана, эти фонари стоят ниже и не окружены открытой водой.",
+      "match": "gallery/square-skylights.jpg",
+      "pose": [
+        -529,
+        1225,
+        1.77,
+        -602,
+        1178,
+        10
+      ]
+    },
+    {
+      "title": "Переплёт и край клумбы",
+      "detail": "С дорожки видны радиальные переплёты, каменная полоса и гравий у основания. Фото показывает тот же тип светового фонаря, а не обмер отдельного переплёта.",
+      "match": "gallery/square-skylights.jpg",
+      "pose": [
+        -529,
+        1221.2,
+        1.65,
+        -530.2,
+        1215.6,
+        1.0
+      ]
+    }
+  ]
+}

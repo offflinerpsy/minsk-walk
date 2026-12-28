@@ -1,0 +1,945 @@
+{
+  "buildSHA256": "98627b9d4a36f0c5a9c27c429d97e661b7e2afc114adb856f6f1fc0df8e75619",
+  "slug": "independence",
+  "width": 390,
+  "height": 844,
+  "renderer": "fallback",
+  "runs": [
+    {
+      "url": "?visit=independence#independence",
+      "angle": "1",
+      "title": "Со стороны проспекта",
+      "hint": "Найдите длинный Дом правительства и кирпичную башню справа от него. Снимок сделан выше: сравнивайте порядок зданий, а не линию горизонта.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К фасаду →",
+          "to": "2",
+          "pos": [
+            157,
+            403.53125,
+            101,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "d593538a3f0dcdc3cd9211185a498fcc2bea2a75efb53a6b34f22a6c4ee83b06",
+      "screen": {
+        "file": "independence-1-day-fallback-390x844.jpg",
+        "bytes": 68274,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "2c7185b9f4edcdbc5d2854b941ca4a1c0b5e758f60c6640e150111eb015aa976"
+      },
+      "photo": {
+        "width": 960,
+        "height": 540,
+        "source": "https://commons.wikimedia.org/wiki/File:Miensk_-_Plac_Niezale%C5%BEna%C5%9Bci.jpg",
+        "credit": "Площадь Независимости\nZedlik · 2009 · CC BY-SA 3.0\n\nПанорама Zedlik, 12.09.2009: слева Дом правительства и Красный костёл, справа проспект. Сборка панорамы автором; здесь миниатюра шириной 960 px, без дополнительного кадрирования. · Оригинал",
+        "title": "Площадь Независимости",
+        "asset": "photos/independence.jpg",
+        "sha256": "1879184068153843184637af18f76268c1d7586ccec99e9e2be5ef39163ea417",
+        "screen": {
+          "file": "independence-1-photo-fallback-390x844.jpg",
+          "bytes": 65249,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "47efc4353f82c626ce05c840e24f9e1ca7cbaee536ceb94643c6b980975f4c95"
+        }
+      },
+      "pointerAndKeyboardTo": "2",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=independence&angle=2#independence",
+      "angle": "2",
+      "title": "Между двумя крыльями",
+      "hint": "Две полосы остекления поднимаются выше боковых крыльев. От симметричной оси центрального входа отсчитайте ряды окон.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Со стороны костёла →",
+          "to": "3",
+          "pos": [
+            24,
+            425.53125,
+            176,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "ff2593849acff29fdc451d62dad6c9c07b2b7205d55fec1322bd63bdf297b58e",
+      "screen": {
+        "file": "independence-2-day-fallback-390x844.jpg",
+        "bytes": 68136,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "d53d94c1c13b02875a16f1b92df5856a1fc3032b824423d3b5a9bf204d43f374"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:House_of_Government_%28Minsk%29_20190502.jpg",
+        "credit": "Фасад Дома правительства\nSuicasmo · 2019 · CC BY-SA 4.0\n\nОт входа до крыши тянутся две тёмные полосы окон лестничных клеток. По краям корпуса становятся ниже и выступают в сторону площади. Съёмка: 02.05.2019. Уменьшение до 960 px по ширине, без кадрирования. · Оригинал",
+        "title": "Фасад Дома правительства",
+        "asset": "gallery/government-facade.jpg",
+        "sha256": "f5a03ffdf2e03c03262d69a741d74c9dec57c7f14daf48b56c9de1af8911167f",
+        "screen": {
+          "file": "independence-2-photo-fallback-390x844.jpg",
+          "bytes": 63242,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "d619c63a61206b444b672b7982aa8202d808641b10f20e8bf6bf263d062c9724"
+        }
+      },
+      "pointerAndKeyboardTo": "3",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=independence&angle=3#independence",
+      "angle": "3",
+      "title": "Со стороны Красного костёла",
+      "hint": "Костёл остаётся за плечом. Найдите чашу по сходящимся дорожкам. На вечерней фотографии сравните её край и отражение; полный кадр доступен у автора.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        221.53125,
+        390,
+        141.375
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Через сквер →",
+          "to": "4",
+          "pos": [
+            157,
+            403.53125,
+            124,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "ed91112b135ef383817915a14be4577417fdfb2013e4361ede987f34f9e3a17c",
+      "screen": {
+        "file": "independence-3-day-fallback-390x844.jpg",
+        "bytes": 67775,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "b8a3efc06f86a02eaedc06fee164dd0b742117761cff3c5322582e8b0e9130c3"
+      },
+      "photo": {
+        "width": 960,
+        "height": 269,
+        "source": "https://commons.wikimedia.org/wiki/File:Belorussia_19.jpg",
+        "credit": "Линия воды вечером\nMNSK Forever · CC BY-SA 4.0\n\nФрагмент нижней части вечернего кадра: оставлены стекло, линия воды и площадь; на полном кадре выше видны фигуры. Дата автора: 2022–2024, точнее не указана. Обрезано по высоте до участка y=1700–3375 px, затем уменьшено до 960 px; цвет не менялся. · Оригинал",
+        "title": "Линия воды вечером",
+        "asset": "gallery/independence-evening.jpg",
+        "sha256": "80fd03e5819bc1c44c3b2a4e4eee37b3e4b81cfe43421bbec70cc6bc362a4251",
+        "screen": {
+          "file": "independence-3-photo-fallback-390x844.jpg",
+          "bytes": 53359,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "cc7336c845099e60975446def4eacfe6e84b7f3fd43624698ea6e9d479f60b3f"
+        }
+      },
+      "pointerAndKeyboardTo": "4",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=independence&angle=4#independence",
+      "angle": "4",
+      "title": "Обратно через сквер",
+      "hint": "Дорожки и световые фонари уходят к проспекту. Фотография снята с высоты: границы клумб видны на ней иначе.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К фонтану →",
+          "to": "5",
+          "pos": [
+            157,
+            403.53125,
+            110,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "59aa92ec8dd432720e7a9ef8ac3a2c2f71590bbb5d68dfcff331411037733222",
+      "screen": {
+        "file": "independence-4-day-fallback-390x844.jpg",
+        "bytes": 67632,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "8a3c22f520c33330526bac84312afc36c94ea3221bc9fbb03c9efb3fcb4dffa8"
+      },
+      "photo": {
+        "width": 960,
+        "height": 604,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A1%D0%BA%D0%B2%D0%B5%D1%80_%D0%BF%D0%B0_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D1%8B_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96.jpg",
+        "credit": "Две дорожки над галереями\nZedlik · 2009 · CC BY-SA 3.0\n\nВид сверху, сентябрь 2009. Сравнивайте план дорожек, а не высоту горизонта. Съёмка: сентябрь 2009; в карточке 12.09, в EXIF 11.09. Уменьшение до 960 px по ширине, без кадрирования. · Оригинал",
+        "title": "Две дорожки над галереями",
+        "asset": "gallery/independence-garden.jpg",
+        "sha256": "034c7e95d2994d07cc2791bbd33eff9303695110df622388adfcec4111846647",
+        "screen": {
+          "file": "independence-4-photo-fallback-390x844.jpg",
+          "bytes": 72636,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "521e836df5f1ec599a488d486cf29af5bfea3ee419e66ef83e39520d8696100e"
+        }
+      },
+      "pointerAndKeyboardTo": "5",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=independence&angle=5#independence",
+      "angle": "5",
+      "title": "К фонтану по дорожке",
+      "hint": "Подойдите с юго-запада. Внизу виден каменный борт, над ним стекло, а три силуэта птиц отделяются от неба.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К борту →",
+          "to": "6",
+          "pos": [
+            157,
+            403.53125,
+            93,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "fd4d2ae7388ca9858c1dbbe049f8c367ab9b395f66d0f5d4e193eeba09c3c15a",
+      "screen": {
+        "file": "independence-5-day-fallback-390x844.jpg",
+        "bytes": 65467,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "faa224345e69e2d115c5413b643114faf6d8a1f4c91116c86556077430ff0047"
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:Fountain_Niezalie%C5%BEnasci_Square_Minsk.JPG",
+        "credit": "Аисты над фонтаном\nHerbert wie · 2019 · CC BY-SA 4.0\n\nПроследите, как от края чаши к центру сходятся металлические рёбра. Над их пересечением взлетают аисты. Съёмка: 16.08.2019. Уменьшение до 960 px по ширине, без кадрирования. · Оригинал",
+        "title": "Аисты над фонтаном",
+        "asset": "gallery/square-storks.jpg",
+        "sha256": "5b73cfbf3227ddc35da252f9c960c959dda72703c51a7e640455f0bf5d3082f9",
+        "screen": {
+          "file": "independence-5-photo-fallback-390x844.jpg",
+          "bytes": 67232,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "d64459f55db4661440df4f6fb6db1d75d05a9f4c01733e9678ca8bbfbf8d5c10"
+        }
+      },
+      "pointerAndKeyboardTo": "6",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=independence&angle=6#independence",
+      "angle": "6",
+      "title": "На изгибе чаши",
+      "hint": "Посмотрите вдоль ближнего края. Струи находятся внутри борта, а поперечные пояса делят стекло на секции. Ночью сравните отблеск с отдельным вечерним фото.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К малым куполам →",
+          "to": "7",
+          "pos": [
+            157,
+            403.53125,
+            155,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "e684599eec4b666485623d479c36183f9f5b6dac2e6e8a8fe9a7b9c306337223",
+      "screen": {
+        "file": "independence-6-day-fallback-390x844.jpg",
+        "bytes": 69477,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "46e9a066627040ef32560990f6abd73fe190968fc13f380d3bbe964be7cfbfe9"
+      },
+      "photo": {
+        "width": 960,
+        "height": 269,
+        "source": "https://commons.wikimedia.org/wiki/File:Belorussia_19.jpg",
+        "credit": "Линия воды вечером\nMNSK Forever · CC BY-SA 4.0\n\nФрагмент нижней части вечернего кадра: оставлены стекло, линия воды и площадь; на полном кадре выше видны фигуры. Дата автора: 2022–2024, точнее не указана. Обрезано по высоте до участка y=1700–3375 px, затем уменьшено до 960 px; цвет не менялся. · Оригинал",
+        "title": "Линия воды вечером",
+        "asset": "gallery/independence-evening.jpg",
+        "sha256": "80fd03e5819bc1c44c3b2a4e4eee37b3e4b81cfe43421bbec70cc6bc362a4251",
+        "screen": {
+          "file": "independence-6-photo-fallback-390x844.jpg",
+          "bytes": 53242,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "4331a92e86144ee025e1fbecaaafce62114ea59c5c64bf194502ff272a81fcb0"
+        }
+      },
+      "pointerAndKeyboardTo": "7",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=independence&angle=7#independence",
+      "angle": "7",
+      "title": "Фонари в перспективе",
+      "hint": "Ряд малых куполов идёт перед башнями костёла. В отличие от центрального фонтана, эти фонари стоят ниже и не окружены открытой водой.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К переплёту →",
+          "to": "8",
+          "pos": [
+            157,
+            403.53125,
+            125,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "4ef6cc52d12bafcb01cb3e707dd229f7cc1c5fa06ddd550e2e4dd27040916552",
+      "screen": {
+        "file": "independence-7-day-fallback-390x844.jpg",
+        "bytes": 69035,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "10e60f237c179372f1a2963b7a20b1824d12c30c6c65d262a0043eedf2e9af2a"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saints_Simon_and_Helena_on_Independence_Square,_Minsk.jpg",
+        "credit": "Купола перед костёлом\nWowan1978 · 2022 · CC BY-SA 4.0\n\nНад площадью видны только стеклянные купола и их резные основания. Через эти окна дневной свет попадает в подземные галереи «Столицы». Съёмка: 20.05.2022. Уменьшение до 960 px по ширине, без кадрирования. · Оригинал",
+        "title": "Купола перед костёлом",
+        "asset": "gallery/square-skylights.jpg",
+        "sha256": "7886e4d9cc3915fe9d12296c14c9acbbf4ef4646134a0055c15dcba716f8c603",
+        "screen": {
+          "file": "independence-7-photo-fallback-390x844.jpg",
+          "bytes": 71577,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "cf33611a0f19ea45d5610761d1acd15cb84323afc1544d1d791bdd60155417c2"
+        }
+      },
+      "pointerAndKeyboardTo": "8",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=independence&angle=8#independence",
+      "angle": "8",
+      "title": "Переплёт и край клумбы",
+      "hint": "С дорожки видны радиальные переплёты, каменная полоса и гравий у основания. Фото показывает тот же тип светового фонаря, а не обмер отдельного переплёта.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К проспекту →",
+          "to": "1",
+          "pos": [
+            157,
+            403.53125,
+            123,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "1feb929b30d0189baa5d87250bd0318b41f89815474e952bfd565c0a97c3e5a7",
+      "screen": {
+        "file": "independence-8-day-fallback-390x844.jpg",
+        "bytes": 68600,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "ebf205c665b099c7f2b3a88d77f53b9e91ead16bf87a866ff358bc98a72224af"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saints_Simon_and_Helena_on_Independence_Square,_Minsk.jpg",
+        "credit": "Купола перед костёлом\nWowan1978 · 2022 · CC BY-SA 4.0\n\nНад площадью видны только стеклянные купола и их резные основания. Через эти окна дневной свет попадает в подземные галереи «Столицы». Съёмка: 20.05.2022. Уменьшение до 960 px по ширине, без кадрирования. · Оригинал",
+        "title": "Купола перед костёлом",
+        "asset": "gallery/square-skylights.jpg",
+        "sha256": "7886e4d9cc3915fe9d12296c14c9acbbf4ef4646134a0055c15dcba716f8c603",
+        "screen": {
+          "file": "independence-8-photo-fallback-390x844.jpg",
+          "bytes": 71916,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "a6ead922772cee9055d9f524a97d38bb68427cc1c754e0022fe60a897b25f13e"
+        }
+      },
+      "pointerAndKeyboardTo": "1",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=independence&time=night#independence",
+      "angle": "1",
+      "title": "Со стороны проспекта",
+      "hint": "Найдите длинный Дом правительства и кирпичную башню справа от него. Снимок сделан выше: сравнивайте порядок зданий, а не линию горизонта.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К фасаду →",
+          "to": "2",
+          "pos": [
+            157,
+            403.53125,
+            101,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "aea9ed5c00c60c806ba61ade6a2489ebb9d55927c25ab85b938d13bf32966086",
+      "screen": {
+        "file": "independence-1-night-fallback-390x844.jpg",
+        "bytes": 60657,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "71601e50406ac25d2c458b33620e03149948b11333248d634c4c0c7f9d74387f"
+      },
+      "photo": {
+        "width": 960,
+        "height": 540,
+        "source": "https://commons.wikimedia.org/wiki/File:Miensk_-_Plac_Niezale%C5%BEna%C5%9Bci.jpg",
+        "credit": "Площадь Независимости\nZedlik · 2009 · CC BY-SA 3.0\n\nПанорама Zedlik, 12.09.2009: слева Дом правительства и Красный костёл, справа проспект. Сборка панорамы автором; здесь миниатюра шириной 960 px, без дополнительного кадрирования. · Оригинал",
+        "title": "Площадь Независимости",
+        "asset": "photos/independence.jpg",
+        "sha256": "1879184068153843184637af18f76268c1d7586ccec99e9e2be5ef39163ea417"
+      }
+    },
+    {
+      "url": "?visit=independence&time=night&angle=2#independence",
+      "angle": "2",
+      "title": "Между двумя крыльями",
+      "hint": "Две полосы остекления поднимаются выше боковых крыльев. От симметричной оси центрального входа отсчитайте ряды окон.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Со стороны костёла →",
+          "to": "3",
+          "pos": [
+            24,
+            425.53125,
+            176,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "760494afbe8908c65536599015916df245c4465b0f86c8587529791f03d2202d",
+      "screen": {
+        "file": "independence-2-night-fallback-390x844.jpg",
+        "bytes": 64456,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "76d6c249d11b9f26826ddd9aadf37b9b64f81a2fccdd651c5352acf074456d5b"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:House_of_Government_%28Minsk%29_20190502.jpg",
+        "credit": "Фасад Дома правительства\nSuicasmo · 2019 · CC BY-SA 4.0\n\nОт входа до крыши тянутся две тёмные полосы окон лестничных клеток. По краям корпуса становятся ниже и выступают в сторону площади. Съёмка: 02.05.2019. Уменьшение до 960 px по ширине, без кадрирования. · Оригинал",
+        "title": "Фасад Дома правительства",
+        "asset": "gallery/government-facade.jpg",
+        "sha256": "f5a03ffdf2e03c03262d69a741d74c9dec57c7f14daf48b56c9de1af8911167f"
+      }
+    },
+    {
+      "url": "?visit=independence&time=night&angle=3#independence",
+      "angle": "3",
+      "title": "Со стороны Красного костёла",
+      "hint": "Костёл остаётся за плечом. Найдите чашу по сходящимся дорожкам. На вечерней фотографии сравните её край и отражение; полный кадр доступен у автора.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        221.53125,
+        390,
+        141.375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Через сквер →",
+          "to": "4",
+          "pos": [
+            157,
+            403.53125,
+            124,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "d3be8df68a2a3fa949bdc8dd9818f2a59e49cb6e0268a7c1fc9f8e5a83401444",
+      "screen": {
+        "file": "independence-3-night-fallback-390x844.jpg",
+        "bytes": 60083,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "a740c621a1ef7b25e4e984b7d75e8d7326435380a4691e66000cdef50d8ab07d"
+      },
+      "photo": {
+        "width": 960,
+        "height": 269,
+        "source": "https://commons.wikimedia.org/wiki/File:Belorussia_19.jpg",
+        "credit": "Линия воды вечером\nMNSK Forever · CC BY-SA 4.0\n\nФрагмент нижней части вечернего кадра: оставлены стекло, линия воды и площадь; на полном кадре выше видны фигуры. Дата автора: 2022–2024, точнее не указана. Обрезано по высоте до участка y=1700–3375 px, затем уменьшено до 960 px; цвет не менялся. · Оригинал",
+        "title": "Линия воды вечером",
+        "asset": "gallery/independence-evening.jpg",
+        "sha256": "80fd03e5819bc1c44c3b2a4e4eee37b3e4b81cfe43421bbec70cc6bc362a4251"
+      }
+    },
+    {
+      "url": "?visit=independence&time=night&angle=4#independence",
+      "angle": "4",
+      "title": "Обратно через сквер",
+      "hint": "Дорожки и световые фонари уходят к проспекту. Фотография снята с высоты: границы клумб видны на ней иначе.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К фонтану →",
+          "to": "5",
+          "pos": [
+            157,
+            403.53125,
+            110,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "88ee67f9ff004406358b83402fbbbe9db2d7b7fb08eb5ea783b708f98c0e730a",
+      "screen": {
+        "file": "independence-4-night-fallback-390x844.jpg",
+        "bytes": 61196,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "d9e38c03e5d47fa2544564c324cff5ec4b3c7cc7a32d5c9bfa866623b6f3f103"
+      },
+      "photo": {
+        "width": 960,
+        "height": 604,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A1%D0%BA%D0%B2%D0%B5%D1%80_%D0%BF%D0%B0_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D1%8B_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96.jpg",
+        "credit": "Две дорожки над галереями\nZedlik · 2009 · CC BY-SA 3.0\n\nВид сверху, сентябрь 2009. Сравнивайте план дорожек, а не высоту горизонта. Съёмка: сентябрь 2009; в карточке 12.09, в EXIF 11.09. Уменьшение до 960 px по ширине, без кадрирования. · Оригинал",
+        "title": "Две дорожки над галереями",
+        "asset": "gallery/independence-garden.jpg",
+        "sha256": "034c7e95d2994d07cc2791bbd33eff9303695110df622388adfcec4111846647"
+      }
+    },
+    {
+      "url": "?visit=independence&time=night&angle=5#independence",
+      "angle": "5",
+      "title": "К фонтану по дорожке",
+      "hint": "Подойдите с юго-запада. Внизу виден каменный борт, над ним стекло, а три силуэта птиц отделяются от неба.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К борту →",
+          "to": "6",
+          "pos": [
+            157,
+            403.53125,
+            93,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "8b79c850574e6531104242f2bbb705b81c1344d0dfe68855992260eb78b73a21",
+      "screen": {
+        "file": "independence-5-night-fallback-390x844.jpg",
+        "bytes": 59114,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "67fc7a688b46414f6581a576bc3a9c6758b2d66f570ad14e8c8f733736fdc1fa"
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:Fountain_Niezalie%C5%BEnasci_Square_Minsk.JPG",
+        "credit": "Аисты над фонтаном\nHerbert wie · 2019 · CC BY-SA 4.0\n\nПроследите, как от края чаши к центру сходятся металлические рёбра. Над их пересечением взлетают аисты. Съёмка: 16.08.2019. Уменьшение до 960 px по ширине, без кадрирования. · Оригинал",
+        "title": "Аисты над фонтаном",
+        "asset": "gallery/square-storks.jpg",
+        "sha256": "5b73cfbf3227ddc35da252f9c960c959dda72703c51a7e640455f0bf5d3082f9"
+      }
+    },
+    {
+      "url": "?visit=independence&time=night&angle=6#independence",
+      "angle": "6",
+      "title": "На изгибе чаши",
+      "hint": "Посмотрите вдоль ближнего края. Струи находятся внутри борта, а поперечные пояса делят стекло на секции. Ночью сравните отблеск с отдельным вечерним фото.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К малым куполам →",
+          "to": "7",
+          "pos": [
+            157,
+            403.53125,
+            155,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "530be10ae4e1676b86ec5d6630bcfed92e6bdcd8cb558671ba806986686ee704",
+      "screen": {
+        "file": "independence-6-night-fallback-390x844.jpg",
+        "bytes": 62765,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "a9c7602cd15e09756f209ab05375947a9c2d6ee845946f45dbe4200229427a03"
+      },
+      "photo": {
+        "width": 960,
+        "height": 269,
+        "source": "https://commons.wikimedia.org/wiki/File:Belorussia_19.jpg",
+        "credit": "Линия воды вечером\nMNSK Forever · CC BY-SA 4.0\n\nФрагмент нижней части вечернего кадра: оставлены стекло, линия воды и площадь; на полном кадре выше видны фигуры. Дата автора: 2022–2024, точнее не указана. Обрезано по высоте до участка y=1700–3375 px, затем уменьшено до 960 px; цвет не менялся. · Оригинал",
+        "title": "Линия воды вечером",
+        "asset": "gallery/independence-evening.jpg",
+        "sha256": "80fd03e5819bc1c44c3b2a4e4eee37b3e4b81cfe43421bbec70cc6bc362a4251"
+      }
+    },
+    {
+      "url": "?visit=independence&time=night&angle=7#independence",
+      "angle": "7",
+      "title": "Фонари в перспективе",
+      "hint": "Ряд малых куполов идёт перед башнями костёла. В отличие от центрального фонтана, эти фонари стоят ниже и не окружены открытой водой.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К переплёту →",
+          "to": "8",
+          "pos": [
+            157,
+            403.53125,
+            125,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "ade7ac03c13d6e01fb5af6e807282f4e5b4635b99069435b342335b5193c2e17",
+      "screen": {
+        "file": "independence-7-night-fallback-390x844.jpg",
+        "bytes": 64534,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "10865c2f39b3ff8862c5d1c5afe2c155ec1df7314e9cdcf92fd439cf9f6b7817"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saints_Simon_and_Helena_on_Independence_Square,_Minsk.jpg",
+        "credit": "Купола перед костёлом\nWowan1978 · 2022 · CC BY-SA 4.0\n\nНад площадью видны только стеклянные купола и их резные основания. Через эти окна дневной свет попадает в подземные галереи «Столицы». Съёмка: 20.05.2022. Уменьшение до 960 px по ширине, без кадрирования. · Оригинал",
+        "title": "Купола перед костёлом",
+        "asset": "gallery/square-skylights.jpg",
+        "sha256": "7886e4d9cc3915fe9d12296c14c9acbbf4ef4646134a0055c15dcba716f8c603"
+      }
+    },
+    {
+      "url": "?visit=independence&time=night&angle=8#independence",
+      "angle": "8",
+      "title": "Переплёт и край клумбы",
+      "hint": "С дорожки видны радиальные переплёты, каменная полоса и гравий у основания. Фото показывает тот же тип светового фонаря, а не обмер отдельного переплёта.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К проспекту →",
+          "to": "1",
+          "pos": [
+            157,
+            403.53125,
+            123,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "b72efb4213f76218f3c0aeb35aad271529c8fbb23de47dd734185ada71ee602c",
+      "screen": {
+        "file": "independence-8-night-fallback-390x844.jpg",
+        "bytes": 63207,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "e4826050d8e00589450415736d06adc9ca92a31cb2cd36dac195023490f38158"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saints_Simon_and_Helena_on_Independence_Square,_Minsk.jpg",
+        "credit": "Купола перед костёлом\nWowan1978 · 2022 · CC BY-SA 4.0\n\nНад площадью видны только стеклянные купола и их резные основания. Через эти окна дневной свет попадает в подземные галереи «Столицы». Съёмка: 20.05.2022. Уменьшение до 960 px по ширине, без кадрирования. · Оригинал",
+        "title": "Купола перед костёлом",
+        "asset": "gallery/square-skylights.jpg",
+        "sha256": "7886e4d9cc3915fe9d12296c14c9acbbf4ef4646134a0055c15dcba716f8c603"
+      }
+    }
+  ],
+  "consoleExceptions": [],
+  "captureRequested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "engine": "159.0.8154.112",
+  "browserDiagnostics": [],
+  "firstDrawWaitSeconds": 0.142,
+  "manualDragVerified": false,
+  "routeBefore": {
+    "url": "?walk=avenue#independence",
+    "d": 0,
+    "title": "Площадь Независимости",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "52a95ffa2b00bbbd263827375a04343158795b5011b0816bb16fef13c468bec6"
+  },
+  "routeAfter": {
+    "url": "?walk=avenue#independence",
+    "d": 0,
+    "title": "Площадь Независимости",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "52a95ffa2b00bbbd263827375a04343158795b5011b0816bb16fef13c468bec6"
+  },
+  "success": true
+}

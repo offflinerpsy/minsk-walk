@@ -1,0 +1,105 @@
+{
+  "entrySHA256": "f36741ff767b40466259ce1e82d12f647099d698b849b8fe46d715d43df44cc1",
+  "mode": "Local HTTP server serving repository web entry, no deployment",
+  "rows": [
+    {
+      "angle": 1,
+      "url": "/?visit=independence&angle=1#independence",
+      "poster": {
+        "path": "/public/visits/independence-1.webp",
+        "sha256": "d593538a3f0dcdc3cd9211185a498fcc2bea2a75efb53a6b34f22a6c4ee83b06"
+      },
+      "pairedPhoto": {
+        "path": "/public/photos/independence.jpg",
+        "sha256": "1879184068153843184637af18f76268c1d7586ccec99e9e2be5ef39163ea417"
+      }
+    },
+    {
+      "angle": 2,
+      "url": "/?visit=independence&angle=2#independence",
+      "poster": {
+        "path": "/public/visits/independence-2.webp",
+        "sha256": "ff2593849acff29fdc451d62dad6c9c07b2b7205d55fec1322bd63bdf297b58e"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/government-facade.jpg",
+        "sha256": "f5a03ffdf2e03c03262d69a741d74c9dec57c7f14daf48b56c9de1af8911167f"
+      }
+    },
+    {
+      "angle": 3,
+      "url": "/?visit=independence&angle=3#independence",
+      "poster": {
+        "path": "/public/visits/independence-3.webp",
+        "sha256": "ed91112b135ef383817915a14be4577417fdfb2013e4361ede987f34f9e3a17c"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/independence-evening.jpg",
+        "sha256": "80fd03e5819bc1c44c3b2a4e4eee37b3e4b81cfe43421bbec70cc6bc362a4251"
+      }
+    },
+    {
+      "angle": 4,
+      "url": "/?visit=independence&angle=4#independence",
+      "poster": {
+        "path": "/public/visits/independence-4.webp",
+        "sha256": "59aa92ec8dd432720e7a9ef8ac3a2c2f71590bbb5d68dfcff331411037733222"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/independence-garden.jpg",
+        "sha256": "034c7e95d2994d07cc2791bbd33eff9303695110df622388adfcec4111846647"
+      }
+    },
+    {
+      "angle": 5,
+      "url": "/?visit=independence&angle=5#independence",
+      "poster": {
+        "path": "/public/visits/independence-5.webp",
+        "sha256": "fd4d2ae7388ca9858c1dbbe049f8c367ab9b395f66d0f5d4e193eeba09c3c15a"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/square-storks.jpg",
+        "sha256": "5b73cfbf3227ddc35da252f9c960c959dda72703c51a7e640455f0bf5d3082f9"
+      }
+    },
+    {
+      "angle": 6,
+      "url": "/?visit=independence&angle=6#independence",
+      "poster": {
+        "path": "/public/visits/independence-6.webp",
+        "sha256": "e684599eec4b666485623d479c36183f9f5b6dac2e6e8a8fe9a7b9c306337223"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/independence-evening.jpg",
+        "sha256": "80fd03e5819bc1c44c3b2a4e4eee37b3e4b81cfe43421bbec70cc6bc362a4251"
+      }
+    },
+    {
+      "angle": 7,
+      "url": "/?visit=independence&angle=7#independence",
+      "poster": {
+        "path": "/public/visits/independence-7.webp",
+        "sha256": "4ef6cc52d12bafcb01cb3e707dd229f7cc1c5fa06ddd550e2e4dd27040916552"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/square-skylights.jpg",
+        "sha256": "7886e4d9cc3915fe9d12296c14c9acbbf4ef4646134a0055c15dcba716f8c603"
+      }
+    },
+    {
+      "angle": 8,
+      "url": "/?visit=independence&angle=8#independence",
+      "poster": {
+        "path": "/public/visits/independence-8.webp",
+        "sha256": "1feb929b30d0189baa5d87250bd0318b41f89815474e952bfd565c0a97c3e5a7"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/square-skylights.jpg",
+        "sha256": "7886e4d9cc3915fe9d12296c14c9acbbf4ef4646134a0055c15dcba716f8c603"
+      }
+    }
+  ],
+  "pageErrors": [],
+  "failedLocalAssets": [],
+  "success": true
+}
