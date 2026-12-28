@@ -1,0 +1,145 @@
+{
+  "base": "e9c43e75ee9b2eb7f4756a231c21072d0e93bb36",
+  "route": [
+    {
+      "from": [
+        243.65,
+        265
+      ],
+      "to": [
+        208.99,
+        226.52
+      ],
+      "steps": 739,
+      "length": 65.98123326940693,
+      "maxHeight": 0.006360547945246431,
+      "bed": [
+        215.55,
+        231.8,
+        7.05
+      ],
+      "radiusUnits": "model metres",
+      "grade": "estimate, not measured on site"
+    },
+    {
+      "from": [
+        208.99,
+        226.52
+      ],
+      "to": [
+        243.65,
+        265
+      ],
+      "steps": 739,
+      "length": 65.98123326940694,
+      "maxHeight": 0.006360547945246431,
+      "bed": [
+        215.55,
+        231.8,
+        7.05
+      ],
+      "radiusUnits": "model metres",
+      "grade": "estimate, not measured on site"
+    }
+  ],
+  "profiles": {
+    "1350-webgl": {
+      "viewport": {
+        "width": 1350,
+        "height": 875
+      },
+      "webgl": true,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 С Интернациональной: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 По участку: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 Вдоль колонн: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Полукруглый свет: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Наличник и свес: day/night rendered, source credit + license, same comparison returned",
+        "angle 6 Назад к улице: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 1 -> 2",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 3 -> 4",
+        "projected pin is visible, hit-tested and follows 5 -> 3",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+        "exact WebGL view matrix restored after manual yaw and pitch",
+        "PASS 1350x875 WebGL2 (SwiftShader)"
+      ],
+      "errors": []
+    },
+    "390-webgl": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "webgl": true,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 С Интернациональной: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 По участку: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 Вдоль колонн: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Полукруглый свет: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Наличник и свес: day/night rendered, source credit + license, same comparison returned",
+        "angle 6 Назад к улице: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 1 -> 2",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 3 -> 4",
+        "projected pin is visible, hit-tested and follows 5 -> 3",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+        "exact WebGL view matrix restored after manual yaw and pitch",
+        "PASS 390x844 WebGL2 (SwiftShader)"
+      ],
+      "errors": []
+    },
+    "390-fallback": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "webgl": false,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 С Интернациональной: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 По участку: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 Вдоль колонн: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Полукруглый свет: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Наличник и свес: day/night rendered, source credit + license, same comparison returned",
+        "angle 6 Назад к улице: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 1 -> 2",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 3 -> 4",
+        "projected pin is visible, hit-tested and follows 5 -> 3",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}",
+        "PASS 390x844 WebGL disabled"
+      ],
+      "errors": []
+    },
+    "1350-fallback": {
+      "viewport": {
+        "width": 1350,
+        "height": 875
+      },
+      "webgl": false,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 С Интернациональной: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 По участку: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 Вдоль колонн: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Полукруглый свет: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Наличник и свес: day/night rendered, source credit + license, same comparison returned",
+        "angle 6 Назад к улице: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 1 -> 2",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 3 -> 4",
+        "projected pin is visible, hit-tested and follows 5 -> 3",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}",
+        "PASS 1350x875 WebGL disabled"
+      ],
+      "errors": []
+    }
+  }
+}

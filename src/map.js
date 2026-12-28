@@ -279,6 +279,9 @@ export function drawMap(detail = false) {
     if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26)
       add(x, z, 5 + r() * 10)
   }
+  // Mature tree beside the manor gate (2020 street photo); inferred position,
+  // set aside from the mapped path so that its trunk does not block access.
+  add(242.33, 255.86, 12.2)
   shadows(c, planted, 0, 0, R)
   return { image: c.canvas, planted }
 }

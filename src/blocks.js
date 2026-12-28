@@ -10,11 +10,13 @@ import { city, rand, ground } from './geo.js'
 import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
 import { extra } from './extra.js'
+import { manorGate } from './vankovich.js'
 import { front } from './fronts.js'
 import { elevation, makeElevation, museumID, riverHouseID } from './oldfront.js'
 const fronts = new Map([
   [25387321, [-110.75, 312.75, -1.073]],
   [25327537, [-16.3, 249.23, -1.832]],
+  [78411542, [239.65, 244.26, -0.906]],
   [25327517, [205.5, 222.6, 0.806]],
   [25327511, [168.7, 207.6, 0.684]],
 ])
@@ -226,6 +228,10 @@ function styleFor(b, r) {
     roof = 0xa6a4a1
     wall = 0xcac7c1
   }
+  if (id === 78411542) {
+    roof = 0x99583e
+    wall = 0xeee7d7
+  }
   if (id === 25327517) {
     roof = 0x834436
     wall = 0xd3d9c0
@@ -246,7 +252,7 @@ function styleFor(b, r) {
     historic,
     prospect,
     utility,
-    shops: shops && id !== museumID && id !== riverHouseID,
+    shops: shops && id !== 25327517 && id !== 78411542 && id !== museumID && id !== riverHouseID,
     roofKind: hip ? (redRoof ? bay.tile : bay.zinc) : bay.gravel,
     trim: historic ? 0xf9f4e7 : classical ? 0xe9dfcb : 0xc6c2b9,
     arcade: prospect && [25387473, 25434675, 35995661, 35995662, 27422412].includes(id),
@@ -262,6 +268,9 @@ function block(b, shell, trim, facades) {
   if (id === 25327517) {
     height = 5.4
     levels = 1
+  }
+  if (id === 78411542) {
+    height = 4.0; levels = 1
   }
   if (id === museumID) height = 9.2
   const base = ground(b.cx, b.cz) + (id === museumID ? 0.46 : 0),
@@ -715,6 +724,7 @@ export function blocks(scene, skies, clock = { value: 0 }) {
   const sky = { value: skies[0] },
     phase = { value: 0 },
     stonework = landmarkMaterial(sky, phase, clock)
+  bake(scene, manorGate(), stonework)
   const replaced = new Set(prospect.flatMap((m) => m.skip))
   for (const model of prospect) {
     const g = model.make()
