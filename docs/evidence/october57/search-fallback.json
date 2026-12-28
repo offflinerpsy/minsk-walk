@@ -1,0 +1,20 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "query": "Октябрьская площадь",
+    "place": "#october",
+    "opened": "?visit=october#october",
+    "render": "fallback",
+    "frozenSHA256": "506ab3af00531bfc640d6ed171c184d109b1a001f1be29e2d7210e3d8f7d2eb2"
+  },
+  {
+    "width": 1350,
+    "height": 875,
+    "query": "Октябрьская площадь",
+    "place": "#october",
+    "opened": "?visit=october#october",
+    "render": "fallback",
+    "frozenSHA256": "506ab3af00531bfc640d6ed171c184d109b1a001f1be29e2d7210e3d8f7d2eb2"
+  }
+]

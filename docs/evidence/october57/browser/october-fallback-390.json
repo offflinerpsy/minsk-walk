@@ -1,0 +1,831 @@
+{
+  "buildSHA256": "506ab3af00531bfc640d6ed171c184d109b1a001f1be29e2d7210e3d8f7d2eb2",
+  "slug": "october",
+  "width": 390,
+  "height": 844,
+  "renderer": "fallback",
+  "runs": [
+    {
+      "url": "?visit=october#october",
+      "angle": "1",
+      "title": "С противоположной стороны проспекта",
+      "hint": "Последовательно найдите край сквера, открытое мощение, светлую кровлю дворца.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        221.53125,
+        390,
+        141.375
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Посмотреть сбоку →",
+          "to": "2",
+          "pos": [
+            151,
+            403.53125,
+            162,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "2bafee78a46cd84de5e26150a6b5e1a8e6baae4d8910dfa7028b2cd2f484ccc3",
+      "screen": {
+        "file": "october-1-day-fallback-390x844.jpg",
+        "bytes": 69469,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "098b358c9fb7829cc6dae083e75c89c34e386eb7ee3b6c99cac89e3b62d39c01"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 1067,
+        "source": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p2.jpg",
+        "credit": "Через проспект\nHomoatrox · 2019 · CC BY-SA 3.0\n\nСо стороны ограды сквера видны проспект, большое пространство площади и Дворец Республики. Снято 16.11.2019, 12:58. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал",
+        "title": "Через проспект",
+        "asset": "gallery/october-skver.jpg",
+        "sha256": "3e14ef63b195f687940cc9ead4f4ee13015ff66cb951270fc7b4a8092ecf30de",
+        "screen": {
+          "file": "october-1-photo-fallback-390x844.jpg",
+          "bytes": 60969,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "add0aa14df67e04460d4be78a998204e0d9992556d95d3e158aa3fef2ed4176b"
+        }
+      },
+      "pointerAndKeyboardTo": "2",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=october&angle=2#october",
+      "angle": "2",
+      "title": "Вдоль Октябрьской площади",
+      "hint": "Увидьте фасад под углом: ближняя опора отделяется от тёмного стекла.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        221.53125,
+        390,
+        141.375
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К знаку дорог →",
+          "to": "3",
+          "pos": [
+            151,
+            403.53125,
+            132,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "87a3002836fa24b8eb71a6eb7606202ec0305b236798850399c3177b432bd5bf",
+      "screen": {
+        "file": "october-2-day-fallback-390x844.jpg",
+        "bytes": 66516,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "6a9918417462c38f5c33922ac0a826d2c6be47b0ddf2febee48b8773370104ae"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 322,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D1%81%D1%82%D1%80%D1%8B%D1%87%D0%BD%D1%96%D1%86%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D0%B0_(%D0%BA%D0%B0%D1%81%D1%82%D1%80._2018)_(03).jpg",
+        "credit": "Два разных дворца\nЧаховіч Уладзіслаў · 2018 · CC BY-SA 3.0\n\nДворец Республики с плоской кровлей слева; Дворец культуры профсоюзов справа. Снято 06.10.2018. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал",
+        "title": "Два разных дворца",
+        "asset": "gallery/october-pan.jpg",
+        "sha256": "4031d5cc87ba4673f499a682cd7195a40d4f40b849733fd3e59d31dd94d260d6",
+        "screen": {
+          "file": "october-2-photo-fallback-390x844.jpg",
+          "bytes": 49229,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "b6b58901527123a13bbb9ca32f5206913a43a065aaa48fa2c377ca5a2eed18c0"
+        }
+      },
+      "pointerAndKeyboardTo": "3",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=october&angle=3#october",
+      "angle": "3",
+      "title": "От проспекта к знаку",
+      "hint": "На подходе сопоставьте низкую пирамиду с дворцом за ней. На зимней фотографии каток закрывает часть мощения; крупный вид знака вынесен в источники.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Осмотреть основание →",
+          "to": "4",
+          "pos": [
+            24,
+            425.53125,
+            187,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "95ed231ea7dd649220bae4f20f6ec79f412a597edc76462cbddeb330bbd0c70f",
+      "screen": {
+        "file": "october-3-day-fallback-390x844.jpg",
+        "bytes": 62617,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "c2b4a2cfe66e01aaa6127a58de5ccd56ab0e4031da72e06c8bebfc626fa483cd"
+      },
+      "photo": {
+        "width": 960,
+        "height": 699,
+        "source": "https://commons.wikimedia.org/wiki/File:Eislauffl%C3%A4che_vor_dem_Palast_der_Republik_%2852756673317%29.jpg",
+        "credit": "Октябрьская площадь\nThomas Vogt · CC BY 2.0\n\nДворец Республики за зимним катком на Октябрьской площади\n\nЗдесь показано окружение. Точная фотосверка: Точный снимок · Sergey A., 15.09.2026.",
+        "title": "Октябрьская площадь",
+        "asset": "photos/october.jpg",
+        "sha256": "0acde40492a486b724b2beaf6a887bfdf74ced6a01bc59d3ab8473ee821aa9b0",
+        "screen": {
+          "file": "october-3-photo-fallback-390x844.jpg",
+          "bytes": 56997,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "61dc09fa0562964b5114aabdd53cf3f51665d5aa2ec4e944539ec4201a692801"
+        }
+      },
+      "pointerAndKeyboardTo": "4",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=october&angle=4#october",
+      "angle": "4",
+      "title": "Камень и основание вблизи",
+      "hint": "Подойдите со стороны площади и повернитесь к проспекту. Видны площадка, край цоколя, четыре отдельные тумбы. Оригинал крупно доступен по ссылке.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К парадной лестнице →",
+          "to": "5",
+          "pos": [
+            24,
+            425.53125,
+            182,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "aed22cdae6f3ede938d496ea575201541afab40242184903db765fd180445a76",
+      "screen": {
+        "file": "october-4-day-fallback-390x844.jpg",
+        "bytes": 65075,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "2dca53f4896bcf08354ef434c590731234fa0c2efdef085f8b4d8f7eb44b2492"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 322,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D1%81%D1%82%D1%80%D1%8B%D1%87%D0%BD%D1%96%D1%86%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D0%B0_(%D0%BA%D0%B0%D1%81%D1%82%D1%80._2018)_(03).jpg",
+        "credit": "Два разных дворца\nЧаховіч Уладзіслаў · 2018 · CC BY-SA 3.0\n\nДворец Республики с плоской кровлей слева; Дворец культуры профсоюзов справа. Снято 06.10.2018. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал\n\nЗдесь показано окружение. Точная фотосверка: Точный снимок · Sergey A., 15.09.2026.",
+        "title": "Два разных дворца",
+        "asset": "gallery/october-pan.jpg",
+        "sha256": "4031d5cc87ba4673f499a682cd7195a40d4f40b849733fd3e59d31dd94d260d6",
+        "screen": {
+          "file": "october-4-photo-fallback-390x844.jpg",
+          "bytes": 49894,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "caa46a502527327a10e4b7b2c1669bd0fb370f6f7d27a4313d92269f22627e6c"
+        }
+      },
+      "pointerAndKeyboardTo": "5",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=october&angle=5#october",
+      "angle": "5",
+      "title": "Парадная лестница",
+      "hint": "Сравните ширину лестницы с ритмом стоек: двери стоят глубже наружной кромки кровли.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К дверям →",
+          "to": "6",
+          "pos": [
+            151,
+            403.53125,
+            103,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "2a3b966cd4b9e1a4d3c9a8399b1d7b80b4e0c16712fb30c43df737e49bb7c0ed",
+      "screen": {
+        "file": "october-5-day-fallback-390x844.jpg",
+        "bytes": 58728,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "048347156b3586751e6a92f654ce0673677ce550ff08792080fd05290facc9b6"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 1067,
+        "source": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p2.jpg",
+        "credit": "Через проспект\nHomoatrox · 2019 · CC BY-SA 3.0\n\nСо стороны ограды сквера видны проспект, большое пространство площади и Дворец Республики. Снято 16.11.2019, 12:58. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал\n\nЗдесь показано окружение. Точная фотосверка: Точный снимок · Sergey A., 15.09.2026.",
+        "title": "Через проспект",
+        "asset": "gallery/october-skver.jpg",
+        "sha256": "3e14ef63b195f687940cc9ead4f4ee13015ff66cb951270fc7b4a8092ecf30de",
+        "screen": {
+          "file": "october-5-photo-fallback-390x844.jpg",
+          "bytes": 57752,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "614d5ea6f4c460c3f3313a363b5ac9ee2d41e701502743c026477dcd41f1879c"
+        }
+      },
+      "pointerAndKeyboardTo": "6",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=october&angle=6#october",
+      "angle": "6",
+      "title": "У входа, под кровлей",
+      "hint": "Между двумя опорами подойдите к стеклу. Двери остаются границей прогулки; за стекло маршрут не ведёт.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Обернуться к проспекту →",
+          "to": "7",
+          "pos": [
+            24,
+            425.53125,
+            203,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "3651372b9e96085c93ac5fa7317e53457760b76121b51b500d73b824c15ed2c5",
+      "screen": {
+        "file": "october-6-day-fallback-390x844.jpg",
+        "bytes": 49630,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "160ef459acbcf1d5f5197f956fc04cb9020596398f02534efe8456b921e41d1c"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 322,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D1%81%D1%82%D1%80%D1%8B%D1%87%D0%BD%D1%96%D1%86%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D0%B0_(%D0%BA%D0%B0%D1%81%D1%82%D1%80._2018)_(03).jpg",
+        "credit": "Два разных дворца\nЧаховіч Уладзіслаў · 2018 · CC BY-SA 3.0\n\nДворец Республики с плоской кровлей слева; Дворец культуры профсоюзов справа. Снято 06.10.2018. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал\n\nЗдесь показано окружение. Точная фотосверка: Точный снимок · Sergey A., 15.09.2026.",
+        "title": "Два разных дворца",
+        "asset": "gallery/october-pan.jpg",
+        "sha256": "4031d5cc87ba4673f499a682cd7195a40d4f40b849733fd3e59d31dd94d260d6",
+        "screen": {
+          "file": "october-6-photo-fallback-390x844.jpg",
+          "bytes": 44776,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "d0217e676c997bfb749b6b618abc276eddc123759a42a6efaea7cea00b9c7ca8"
+        }
+      },
+      "pointerAndKeyboardTo": "7",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=october&angle=7#october",
+      "angle": "7",
+      "title": "Обратно через площадь",
+      "hint": "Повернитесь от парадного входа: перед вами открытая площадь и зелёный край проспекта.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К началу площади →",
+          "to": "1",
+          "pos": [
+            151,
+            403.53125,
+            159,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "73ee09dd9423a968f47d1cccb424b020e8c463ee331ad5d09a003df8a41652bf",
+      "screen": {
+        "file": "october-7-day-fallback-390x844.jpg",
+        "bytes": 66471,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "ffb6a375c0b8fa09f3f377d3b0030191c01d50e3807755b5756354507e34aca4"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 901,
+        "source": "https://commons.wikimedia.org/wiki/File:20260915_Minsk_92.jpg",
+        "credit": "Через площадь\nSergey A. · 2026 · CC BY 4.0\n\nВид от Дворца Республики поперёк площади к скверу и другому дворцу. Снято 15.09.2026, 15:51:54. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал",
+        "title": "Через площадь",
+        "asset": "gallery/october-92.jpg",
+        "sha256": "a83dbe708fdb4a5fa81a553eea0cb3339ea3d2c38f2ac0aa6d1dc2672bdccb13",
+        "screen": {
+          "file": "october-7-photo-fallback-390x844.jpg",
+          "bytes": 60411,
+          "size": [
+            390,
+            844
+          ],
+          "sha256": "a7935376f9c09598828f3ecdc4c010156d965658228a4a18c5231812782d59a7"
+        }
+      },
+      "pointerAndKeyboardTo": "1",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=october&time=night#october",
+      "angle": "1",
+      "title": "С противоположной стороны проспекта",
+      "hint": "Последовательно найдите край сквера, открытое мощение, светлую кровлю дворца.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        221.53125,
+        390,
+        141.375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Посмотреть сбоку →",
+          "to": "2",
+          "pos": [
+            151,
+            403.53125,
+            162,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "3e69fea987224b88912924f465005637b7a2857eee0d1d0464ff326c11f23846",
+      "screen": {
+        "file": "october-1-night-fallback-390x844.jpg",
+        "bytes": 63693,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "b6872489b110c0d1488bfd7634ad20116d34112b1ba54c53a43e39beb764c36d"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 1067,
+        "source": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p2.jpg",
+        "credit": "Через проспект\nHomoatrox · 2019 · CC BY-SA 3.0\n\nСо стороны ограды сквера видны проспект, большое пространство площади и Дворец Республики. Снято 16.11.2019, 12:58. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал",
+        "title": "Через проспект",
+        "asset": "gallery/october-skver.jpg",
+        "sha256": "3e14ef63b195f687940cc9ead4f4ee13015ff66cb951270fc7b4a8092ecf30de"
+      }
+    },
+    {
+      "url": "?visit=october&time=night&angle=2#october",
+      "angle": "2",
+      "title": "Вдоль Октябрьской площади",
+      "hint": "Увидьте фасад под углом: ближняя опора отделяется от тёмного стекла.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        221.53125,
+        390,
+        141.375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К знаку дорог →",
+          "to": "3",
+          "pos": [
+            151,
+            403.53125,
+            132,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "eb6efb0086e2bd4e29b46507cdeb9100394a00f5f4ce6bd493644efb106737b3",
+      "screen": {
+        "file": "october-2-night-fallback-390x844.jpg",
+        "bytes": 59506,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "cd36e2ff16d86828ee4de9b6ee71822b757a3461b7e9670ba5301629e53ce41a"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 322,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D1%81%D1%82%D1%80%D1%8B%D1%87%D0%BD%D1%96%D1%86%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D0%B0_(%D0%BA%D0%B0%D1%81%D1%82%D1%80._2018)_(03).jpg",
+        "credit": "Два разных дворца\nЧаховіч Уладзіслаў · 2018 · CC BY-SA 3.0\n\nДворец Республики с плоской кровлей слева; Дворец культуры профсоюзов справа. Снято 06.10.2018. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал",
+        "title": "Два разных дворца",
+        "asset": "gallery/october-pan.jpg",
+        "sha256": "4031d5cc87ba4673f499a682cd7195a40d4f40b849733fd3e59d31dd94d260d6"
+      }
+    },
+    {
+      "url": "?visit=october&time=night&angle=3#october",
+      "angle": "3",
+      "title": "От проспекта к знаку",
+      "hint": "На подходе сопоставьте низкую пирамиду с дворцом за ней. На зимней фотографии каток закрывает часть мощения; крупный вид знака вынесен в источники.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Осмотреть основание →",
+          "to": "4",
+          "pos": [
+            24,
+            425.53125,
+            187,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "4eb496316d1b866008f471a5a2a88b4551174d3b83d83c3a47b4c0552c37a34a",
+      "screen": {
+        "file": "october-3-night-fallback-390x844.jpg",
+        "bytes": 56360,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "f4f62ebfd4086107e3fb501d8bd60fcb919680b4727b22bc82f1f7d8f9b239d6"
+      },
+      "photo": {
+        "width": 960,
+        "height": 699,
+        "source": "https://commons.wikimedia.org/wiki/File:Eislauffl%C3%A4che_vor_dem_Palast_der_Republik_%2852756673317%29.jpg",
+        "credit": "Октябрьская площадь\nThomas Vogt · CC BY 2.0\n\nДворец Республики за зимним катком на Октябрьской площади\n\nЗдесь показано окружение. Точная фотосверка: Точный снимок · Sergey A., 15.09.2026.",
+        "title": "Октябрьская площадь",
+        "asset": "photos/october.jpg",
+        "sha256": "0acde40492a486b724b2beaf6a887bfdf74ced6a01bc59d3ab8473ee821aa9b0"
+      }
+    },
+    {
+      "url": "?visit=october&time=night&angle=4#october",
+      "angle": "4",
+      "title": "Камень и основание вблизи",
+      "hint": "Подойдите со стороны площади и повернитесь к проспекту. Видны площадка, край цоколя, четыре отдельные тумбы. Оригинал крупно доступен по ссылке.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К парадной лестнице →",
+          "to": "5",
+          "pos": [
+            24,
+            425.53125,
+            182,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "6da79ec249340115944f48f8a42123f1522a53605e1bcbeb9f6c864de9d24847",
+      "screen": {
+        "file": "october-4-night-fallback-390x844.jpg",
+        "bytes": 58589,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "c83b76b6b3069347243cd37b3966059a31d0d50cb736ce7da965956f6aff6238"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 322,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D1%81%D1%82%D1%80%D1%8B%D1%87%D0%BD%D1%96%D1%86%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D0%B0_(%D0%BA%D0%B0%D1%81%D1%82%D1%80._2018)_(03).jpg",
+        "credit": "Два разных дворца\nЧаховіч Уладзіслаў · 2018 · CC BY-SA 3.0\n\nДворец Республики с плоской кровлей слева; Дворец культуры профсоюзов справа. Снято 06.10.2018. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал\n\nЗдесь показано окружение. Точная фотосверка: Точный снимок · Sergey A., 15.09.2026.",
+        "title": "Два разных дворца",
+        "asset": "gallery/october-pan.jpg",
+        "sha256": "4031d5cc87ba4673f499a682cd7195a40d4f40b849733fd3e59d31dd94d260d6"
+      }
+    },
+    {
+      "url": "?visit=october&time=night&angle=5#october",
+      "angle": "5",
+      "title": "Парадная лестница",
+      "hint": "Сравните ширину лестницы с ритмом стоек: двери стоят глубже наружной кромки кровли.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К дверям →",
+          "to": "6",
+          "pos": [
+            151,
+            403.53125,
+            103,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "e63e9fedb57d5b7cb54fc1c3eb427db1689bf85a59e461bc5932cc85c11b4147",
+      "screen": {
+        "file": "october-5-night-fallback-390x844.jpg",
+        "bytes": 52369,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "320fb762fb8361b3d3e3ca0b3f791e9a314666602c36a7a1d7345be7e75895f8"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 1067,
+        "source": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p2.jpg",
+        "credit": "Через проспект\nHomoatrox · 2019 · CC BY-SA 3.0\n\nСо стороны ограды сквера видны проспект, большое пространство площади и Дворец Республики. Снято 16.11.2019, 12:58. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал\n\nЗдесь показано окружение. Точная фотосверка: Точный снимок · Sergey A., 15.09.2026.",
+        "title": "Через проспект",
+        "asset": "gallery/october-skver.jpg",
+        "sha256": "3e14ef63b195f687940cc9ead4f4ee13015ff66cb951270fc7b4a8092ecf30de"
+      }
+    },
+    {
+      "url": "?visit=october&time=night&angle=6#october",
+      "angle": "6",
+      "title": "У входа, под кровлей",
+      "hint": "Между двумя опорами подойдите к стеклу. Двери остаются границей прогулки; за стекло маршрут не ведёт.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Обернуться к проспекту →",
+          "to": "7",
+          "pos": [
+            24,
+            425.53125,
+            203,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "f226f39056f52a54272226e42012dff1703ed4b27f5724315e267a7110e786d5",
+      "screen": {
+        "file": "october-6-night-fallback-390x844.jpg",
+        "bytes": 46598,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "b24ea4a4ca222b23102b5cad4c1377abfced3de1c153874fe6c468757739e126"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 322,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D1%81%D1%82%D1%80%D1%8B%D1%87%D0%BD%D1%96%D1%86%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%88%D1%87%D0%B0_(%D0%BA%D0%B0%D1%81%D1%82%D1%80._2018)_(03).jpg",
+        "credit": "Два разных дворца\nЧаховіч Уладзіслаў · 2018 · CC BY-SA 3.0\n\nДворец Республики с плоской кровлей слева; Дворец культуры профсоюзов справа. Снято 06.10.2018. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал\n\nЗдесь показано окружение. Точная фотосверка: Точный снимок · Sergey A., 15.09.2026.",
+        "title": "Два разных дворца",
+        "asset": "gallery/october-pan.jpg",
+        "sha256": "4031d5cc87ba4673f499a682cd7195a40d4f40b849733fd3e59d31dd94d260d6"
+      }
+    },
+    {
+      "url": "?visit=october&time=night&angle=7#october",
+      "angle": "7",
+      "title": "Обратно через площадь",
+      "hint": "Повернитесь от парадного входа: перед вами открытая площадь и зелёный край проспекта.",
+      "stage": [
+        0,
+        0,
+        390,
+        362.90625
+      ],
+      "caption": [
+        0,
+        244.71875,
+        390,
+        118.1875
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К началу площади →",
+          "to": "1",
+          "pos": [
+            151,
+            403.53125,
+            159,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "268d9a66cfcfce326fe17befebd2fc691fb3708f9385ec80519e4e265dc0dd60",
+      "screen": {
+        "file": "october-7-night-fallback-390x844.jpg",
+        "bytes": 59417,
+        "size": [
+          390,
+          844
+        ],
+        "sha256": "6feb1cf201dba4d14f64d364b1d48bd92a2217ce7d1e6b647a676c7fd187ab1f"
+      },
+      "photo": {
+        "width": 1600,
+        "height": 901,
+        "source": "https://commons.wikimedia.org/wiki/File:20260915_Minsk_92.jpg",
+        "credit": "Через площадь\nSergey A. · 2026 · CC BY 4.0\n\nВид от Дворца Республики поперёк площади к скверу и другому дворцу. Снято 15.09.2026, 15:51:54. Редакционная копия: уменьшение, JPEG, без ретуши. · Оригинал",
+        "title": "Через площадь",
+        "asset": "gallery/october-92.jpg",
+        "sha256": "a83dbe708fdb4a5fa81a553eea0cb3339ea3d2c38f2ac0aa6d1dc2672bdccb13"
+      }
+    }
+  ],
+  "consoleExceptions": [],
+  "captureRequested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "engine": "159.0.8154.112",
+  "browserDiagnostics": [],
+  "firstDrawWaitSeconds": 0.301,
+  "manualDragVerified": false,
+  "routeBefore": {
+    "url": "?walk=avenue&back=1#october",
+    "d": 1439.59534188583,
+    "title": "Октябрьская площадь",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "5e9044104e93f24f431cdcd4c4a492f9f0d61393fdf055c4b792bb115ec96388"
+  },
+  "routeAfter": {
+    "url": "?walk=avenue&back=1#october",
+    "d": 1439.59534188583,
+    "title": "Октябрьская площадь",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "5e9044104e93f24f431cdcd4c4a492f9f0d61393fdf055c4b792bb115ec96388"
+  },
+  "success": true
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "october",
+  "profiles": [
+    {
+      "mode": "fallback",
+      "size": [
+        1350,
+        875
+      ],
+      "views": 7,
+      "photoComparisons": 14,
+      "mouse": 7,
+      "enter": 7,
+      "cameraReturn": true,
+      "routeBefore": "?walk=avenue&back=1#october",
+      "routePosition": 1439.59534188583,
+      "matrixMaxDelta": null,
+      "identicalFallback": true,
+      "exceptions": [],
+      "raw": "october-fallback-1350.json",
+      "sheet": "october-fallback-1350-sheet.jpg"
+    },
+    {
+      "mode": "fallback",
+      "size": [
+        390,
+        844
+      ],
+      "views": 7,
+      "photoComparisons": 14,
+      "mouse": 7,
+      "enter": 7,
+      "cameraReturn": true,
+      "routeBefore": "?walk=avenue&back=1#october",
+      "routePosition": 1439.59534188583,
+      "matrixMaxDelta": null,
+      "identicalFallback": true,
+      "exceptions": [],
+      "raw": "october-fallback-390.json",
+      "sheet": "october-fallback-390-sheet.jpg"
+    },
+    {
+      "mode": "webgl",
+      "size": [
+        1350,
+        875
+      ],
+      "views": 7,
+      "photoComparisons": 14,
+      "mouse": 1,
+      "enter": 1,
+      "cameraReturn": true,
+      "routeBefore": "?walk=avenue&back=1#october",
+      "routePosition": 1439.59534188583,
+      "matrixMaxDelta": 0.0,
+      "identicalFallback": null,
+      "exceptions": [],
+      "raw": "october-webgl-1350.json",
+      "sheet": "october-webgl-1350-sheet.jpg"
+    },
+    {
+      "mode": "webgl",
+      "size": [
+        390,
+        844
+      ],
+      "views": 7,
+      "photoComparisons": 14,
+      "mouse": 1,
+      "enter": 1,
+      "cameraReturn": true,
+      "routeBefore": "?walk=avenue&back=1#october",
+      "routePosition": 1439.59534188583,
+      "matrixMaxDelta": 0.0,
+      "identicalFallback": null,
+      "exceptions": [],
+      "raw": "october-webgl-390.json",
+      "sheet": "october-webgl-390-sheet.jpg"
+    }
+  ],
+  "sha256": [
+    "506ab3af00531bfc640d6ed171c184d109b1a001f1be29e2d7210e3d8f7d2eb2"
+  ],
+  "ngems": 28,
+  "comparisons": 56,
+  "mouse": 16,
+  "keyboard": 16,
+  "returns": 4,
+  "exceptions": 0
+}
