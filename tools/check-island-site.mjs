@@ -18,10 +18,12 @@ const base='http://127.0.0.1:'+port.address().port+'/minsk-walk/'
 const b=await chromium.launch({executablePath:process.env.CHROME, args:webgl?['--use-angle=swiftshader','--enable-unsafe-swiftshader']:['--disable-webgl']})
 const p=await b.newPage({viewport:mob?{width:390,height:844}:{width:1350,height:875},reducedMotion:'reduce'})
 p.setDefaultTimeout(120000)
-const errors=[];p.on('pageerror',e=>errors.push(String(e)));p.on('response',r=>{if(r.status()>=400 && !r.url().endsWith('favicon.ico')) errors.push(r.status()+' '+r.url())})
+const errors=[];p.on('console',m=>{if(/THREE.WebGLProgram: Shader Error|VALIDATE_STATUS false|WebGL context lost/i.test(m.text()))errors.push(m.text().slice(0,180))});p.on('pageerror',e=>errors.push(String(e)));p.on('response',r=>{if(r.status()>=400 && !r.url().endsWith('favicon.ico')) errors.push(r.status()+' '+r.url())})
 const alive=async()=>{await p.waitForFunction(()=>document.getElementById('loading')?.hidden);assert.equal(await p.locator('body').evaluate(x=>x.classList.contains('live')),webgl)}
 const log=[]
 try{
+  const viewport=mob?[390,844]:[1350,875]
+  assert.deepEqual(await p.evaluate(()=>[innerWidth,innerHeight]),viewport)
   // Six views: a real shared deep-link entry, then visible UI cycling.
   await p.goto(base+'?visit=island&angle=4#island',{waitUntil:'domcontentloaded'});await alive()
   await p.locator('#vTitle').waitFor();assert.equal((await p.locator('#vTitle').textContent()).trim(),'Часовня у воды')
@@ -34,6 +36,10 @@ try{
     await p.locator('#vTime').evaluate(b=>{for(let i=0;i<3 && !(new URL(location.href).searchParams.get('time')==='night');i++)b.click()})
     assert.equal(new URL(p.url()).searchParams.get('time'),'night')
     if (!webgl) {await p.locator('#vImage').evaluate(im=>im.decode());assert.notEqual(await p.locator('#vImage').getAttribute('src'),d)}
+    if(angle==='3'||angle==='5'){
+      if(webgl)await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))))
+      await p.screenshot({path:ev+'/runtime-'+mode+'-angle'+angle+'-night.png',timeout:120000})
+    }
     await p.locator('#vTime').evaluate(b=>b.click())
     if(await p.locator('#vSpots button').count())labelled=+angle
     await p.locator('#vPair').evaluate(el=>el.click()); await p.locator('#vImage').evaluate(img=>img.decode())
@@ -70,6 +76,6 @@ try{
   }
   assert.deepEqual(errors,[])
   if(webgl)assert.equal(await p.locator('#world').evaluate(c=>c.getContext('webgl2')?.isContextLost()),false)
-  writeFileSync(ev+'/site-'+mode+'.json',JSON.stringify({mode,views:log,pinTarget:to,route,errors},null,2))
+  writeFileSync(ev+'/site-'+mode+'.json',JSON.stringify({mode,viewport,views:log,pinTarget:to,route,errors},null,2))
   console.log('PASS',mode,route,log.map(x=>x[0]))
 }finally{await b.close();port.close()}

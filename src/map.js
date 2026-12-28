@@ -1,4 +1,4 @@
-import { entranceLawn, plantedInMemorialApproach } from './islandFootprint.js'
+import { plantedInMemorialApproach } from './islandFootprint.js'
 import { paintCurbs } from './curbs.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
@@ -164,9 +164,7 @@ export function paint(c, x, z, r, detail, planted) {
   c.lineJoin = c.lineCap = 'round'
   for (const p of city.grass) if (show(p[0])) area(c, p, detail ? '#849951' : '#b3cda0')
   for (const p of city.paved) if (show(p[0])) area(c, p, detail ? '#beb6aa' : '#fcfaf6')
-  // The wide shore photograph resolves a lawn tongue between the two mapped paths.
-  // Keep the coarse terrain map (which seeds randomized planting) unchanged.
-  if (close && show(entranceLawn)) area(c, [entranceLawn], '#849951')
+  // The entrance stone now sits on the imported grass polygon; no painted substitute.
   for (const p of city.pools) if (show(p[0])) area(c, p, detail ? '#548892' : '#8cc5cf', '#ded6c4', 1)
   for (const p of city.water)
     if (show(p[0])) {

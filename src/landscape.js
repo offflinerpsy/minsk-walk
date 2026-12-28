@@ -6,6 +6,7 @@ import { installSquare, pavingShader } from './paving.js'
 import { installAvenueLamps } from './additions/avenue-lamp.js'
 import { streetGlow } from './lighting.js'
 import * as T from 'three'
+import { refineIsland } from './islandTerrain.js'
 import { entranceStone } from './islandStone.js'
 import { buildSpan } from './bridge.js'
 import { railAxis } from './oldTownRails.js'
@@ -109,6 +110,7 @@ function terrain(scene, image, planted, night, wash) {
   `,
       )
   }
+  refineIsland(g, scene, material)
   const land = new T.Mesh(g, material)
   land.receiveShadow = true
   scene.add(land)

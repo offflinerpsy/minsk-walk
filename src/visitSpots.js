@@ -1,4 +1,5 @@
 import { PerspectiveCamera, Vector3 } from 'three'
+import { entryStone } from './islandFootprint.js'
 import { surface } from './geo.js'
 
 // View numbers match the public ?angle= links. By default the pin sits on
@@ -7,7 +8,7 @@ export const locations = {
   island: {
     1: [{label:'На мост', to:2, at:[-96.3,-305.05,1.0]}],
     2: [{label:'На берег', to:3, at:[-124,-313.8,0.95]}],
-    3: [{label:'Камень', to:5, at:[-131.0,-305.9,0.84]}],
+    3: [{label:'Камень', to:5, at:[entryStone.x,entryStone.z,entryStone.h*.66]}],
     6: [{label:'На мост', to:2, at:[-96.3,-305.05,1.0]}],
   },
   station: {

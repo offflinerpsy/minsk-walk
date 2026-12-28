@@ -5,7 +5,7 @@ import { roadHeight } from './curbs.js'
 // Uneven lower flanks and the near-flat top are visible in the wide views.
 // No lettering, icon, wreaths or people are reconstructed from photographs.
 export function entranceStone() {
-  const points=[], colors=[], corners=10, base=new T.Color('#9b8b7b')
+  const points=[], colors=[], corners=10, base=new T.Color('#a08b7b')
   const rings=[[-.12,.93],[.14,.99],[.57,1],[.78,.96],[.93,.81],[.99,.57]]
   const ring = (level,i) => {
     const [h,k]=rings[level],a=(i%corners)*Math.PI*2/corners+.09
@@ -23,7 +23,7 @@ export function entranceStone() {
       const a=ring(n-1,i),b=ring(n-1,i+1),c=ring(n,i+1),d=ring(n,i)
       add(a,d,c,i+.2*n);add(a,c,b,i+.2*n+.01)
     }
-    add(ring(5,i),[-.14,1.416,0],ring(5,i+1),i)
+    add(ring(5,i),[-.14,s.h+.016,0],ring(5,i+1),i)
   }
   const geom=new T.BufferGeometry();geom.setAttribute('position',new T.Float32BufferAttribute(points,3))
   geom.setAttribute('color',new T.Float32BufferAttribute(colors,3));geom.computeVertexNormals()

@@ -1,4 +1,5 @@
 import * as T from 'three'
+import { onHillPatch } from './islandFootprint.js'
 import { city, ground, R, samples, clamp, pass, passages, rand } from './geo.js'
 import { tracks } from './trail.js'
 
@@ -19,6 +20,7 @@ export const boarding = [
 // The south-east half of each terrain cell belongs to a different
 // triangle. Sample its plane so the ironwork follows the actual road surface.
 export function roadHeight(x, z) {
+  if (onHillPatch(x,z)) return ground(x,z)
   const h = (2 * R) / (samples - 1),
     a = Math.floor(x / h) * h,
     b = Math.floor(z / h) * h
