@@ -1,0 +1,7 @@
+import {resolve} from 'node:path';import{readFileSync as R}from'node:fs';import{pathToFileURL}from'node:url';import{createHash}from'node:crypto';
+const [repo,evidence,slug]=process.argv.slice(2),{surface}=await import(pathToFileURL(resolve(repo,'src/geo.js')).href),vs=JSON.parse(R(resolve(repo,'data/trade-unions-visit.json'))).views,sha=b=>createHash('sha256').update(b).digest('hex'),hash=sha(R(resolve(repo,'dist/index.html'))),rows=[];
+for(const w of[390,1350]){const d=JSON.parse(R(resolve(evidence,slug+'-webgl-'+w+'.json')));if(!d.success||hash!==d.buildSHA256||d.runs.length!==2*vs.length)throw Error('unverified data');
+for(const row of d.runs){const[x,z,h,a,b,t]=vs[+row.angle-1].pose,m=row.viewMatrix,ey=surface(x,z)+h,ty=surface(a,b)+t;
+const xyz=[0,4,8].map(i=>-(m[i]*m[12]+m[i+1]*m[13]+m[i+2]*m[14])),abs3=Math.hypot(xyz[0]-x,xyz[1]-ey,xyz[2]-z),dx=a-x,dy=ty-ey,dz=b-z,norm=Math.hypot(dx,dy,dz),fv=[-m[2],-m[6],-m[10]],delta=Math.hypot(fv[0]-dx/norm,fv[1]-dy/norm,fv[2]-dz/norm),angleErrorDeg=2*Math.asin(Math.min(1,delta/2))*180/Math.PI;
+if(abs3>.014||angleErrorDeg>.025)throw Error('real GPU pose mismatch '+JSON.stringify({w,i:row.angle,xyz,abs3,angleErrorDeg}));rows.push({viewport:[w,w===390?844:875],view:+row.angle,phase:row.phase,actualRenderEye:xyz,cameraXYZ:[x,ey,z],maxXYZError_m:abs3,aimError_deg:angleErrorDeg});}}
+console.log(JSON.stringify({buildSHA256:hash,slug,checks:rows.length,maxPositionError_m:Math.max(...rows.map(r=>r.maxXYZError_m)),maxAimError_deg:Math.max(...rows.map(r=>r.aimError_deg)),rows},null,2));
