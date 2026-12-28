@@ -1,0 +1,188 @@
+{
+  "release": "f0cf4bfa9da685809744baf6193f8083c4daca4c43774718b227f80285b43ea8",
+  "profiles": [
+    {
+      "width": 390,
+      "height": 844,
+      "rows": [
+        {
+          "requested": "?visit=zybitskaya&angle=1#zybitskaya",
+          "posterSHA256": "740e6ac658f6e28bc8e179679187128e7b921a53921fb19dbcf97062f06e6f90",
+          "angle": 1,
+          "title": "Выход из Музыкального",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Вдоль улицы →"
+          ],
+          "url": "?visit=zybitskaya#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=2#zybitskaya",
+          "posterSHA256": "44a04568cccb364b3399004e8d92dd850f0d9470032b53f5d276f4e093b0b9d4",
+          "angle": 2,
+          "title": "От запада к востоку",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Развернуться →"
+          ],
+          "url": "?visit=zybitskaya&angle=2#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=3#zybitskaya",
+          "posterSHA256": "887a88c6002c502101f8dd283dc17396b6cc0aa98910b3c85570bae26b9351f4",
+          "angle": 3,
+          "title": "С востока обратно",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К фасаду →"
+          ],
+          "url": "?visit=zybitskaya&angle=3#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=4#zybitskaya",
+          "posterSHA256": "9439d3ad1365a9cd2eeffc2a9dc061088f7cccaf22a41548047307ad8d97d39c",
+          "angle": 4,
+          "title": "Светлый фасад прямо",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Под углом →"
+          ],
+          "url": "?visit=zybitskaya&angle=4#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=5#zybitskaya",
+          "posterSHA256": "b185cb1c0aee84b60bf7a00d105bb9ebfd620c95249220300152d1c813e5beaf",
+          "angle": 5,
+          "title": "Ряд под углом",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К витрине →"
+          ],
+          "url": "?visit=zybitskaya&angle=5#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=6#zybitskaya",
+          "posterSHA256": "050e17a5e66b512a52cdf4832dec3092a3d39b5bd176081fb21caa17dae4e027",
+          "angle": 6,
+          "title": "К витрине",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К порогу →"
+          ],
+          "url": "?visit=zybitskaya&angle=6#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=7#zybitskaya",
+          "posterSHA256": "c21d9270f2c8389d453f698d217e5448fb78dd176d2f7109918765035923faf8",
+          "angle": 7,
+          "title": "Дверь между навесами",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К переулку →"
+          ],
+          "url": "?visit=zybitskaya&angle=7#zybitskaya"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "rows": [
+        {
+          "requested": "?visit=zybitskaya&angle=1#zybitskaya",
+          "posterSHA256": "740e6ac658f6e28bc8e179679187128e7b921a53921fb19dbcf97062f06e6f90",
+          "angle": 1,
+          "title": "Выход из Музыкального",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Вдоль улицы →"
+          ],
+          "url": "?visit=zybitskaya#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=2#zybitskaya",
+          "posterSHA256": "44a04568cccb364b3399004e8d92dd850f0d9470032b53f5d276f4e093b0b9d4",
+          "angle": 2,
+          "title": "От запада к востоку",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Развернуться →"
+          ],
+          "url": "?visit=zybitskaya&angle=2#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=3#zybitskaya",
+          "posterSHA256": "887a88c6002c502101f8dd283dc17396b6cc0aa98910b3c85570bae26b9351f4",
+          "angle": 3,
+          "title": "С востока обратно",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К фасаду →"
+          ],
+          "url": "?visit=zybitskaya&angle=3#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=4#zybitskaya",
+          "posterSHA256": "9439d3ad1365a9cd2eeffc2a9dc061088f7cccaf22a41548047307ad8d97d39c",
+          "angle": 4,
+          "title": "Светлый фасад прямо",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Под углом →"
+          ],
+          "url": "?visit=zybitskaya&angle=4#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=5#zybitskaya",
+          "posterSHA256": "b185cb1c0aee84b60bf7a00d105bb9ebfd620c95249220300152d1c813e5beaf",
+          "angle": 5,
+          "title": "Ряд под углом",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К витрине →"
+          ],
+          "url": "?visit=zybitskaya&angle=5#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=6#zybitskaya",
+          "posterSHA256": "050e17a5e66b512a52cdf4832dec3092a3d39b5bd176081fb21caa17dae4e027",
+          "angle": 6,
+          "title": "К витрине",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К порогу →"
+          ],
+          "url": "?visit=zybitskaya&angle=6#zybitskaya"
+        },
+        {
+          "requested": "?visit=zybitskaya&angle=7#zybitskaya",
+          "posterSHA256": "c21d9270f2c8389d453f698d217e5448fb78dd176d2f7109918765035923faf8",
+          "angle": 7,
+          "title": "Дверь между навесами",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К переулку →"
+          ],
+          "url": "?visit=zybitskaya&angle=7#zybitskaya"
+        }
+      ],
+      "exceptions": []
+    }
+  ],
+  "browser": "159.0.8154.112"
+}

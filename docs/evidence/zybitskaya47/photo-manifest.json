@@ -1,0 +1,158 @@
+[
+  {
+    "file": "gallery/zyb-f1.jpg",
+    "author": "Homoatrox",
+    "date": "2020-02-24",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk,_February_2020)_p1.jpg",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/3/33/Zybickaja_street_(Minsk,_February_2020)_p1.jpg",
+    "local": {
+      "sha256": "6a1f1df3ce7f4d81bf53663233ad28d9838c724748de74d7a68d9e5e0c692c26",
+      "bytes": 191609,
+      "pixels": [
+        1280,
+        853
+      ]
+    },
+    "downloadedOriginal": {
+      "sha256": "d7838df379379552e83f6420790f7a35e70ab13bdeb19d98b5d9d0d3129195b9",
+      "bytes": 3852191,
+      "pixels": [
+        5472,
+        3648
+      ]
+    }
+  },
+  {
+    "file": "gallery/zyb-s05.jpg",
+    "author": "Homoatrox",
+    "date": "2019-08-12",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p05.jpg",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Zybickaja_street_(Minsk)_p05.jpg",
+    "local": {
+      "sha256": "decc1920b6f04a00d84fb374b1fb37c72ca16d6555d9efad1c87f57903f09698",
+      "bytes": 211353,
+      "pixels": [
+        1280,
+        853
+      ]
+    },
+    "downloadedOriginal": {
+      "sha256": "1bdb25348ba9c447e5cc230620980b0478104fd7a5d7817baed1ef6b491d24b3",
+      "bytes": 4508775,
+      "pixels": [
+        5472,
+        3648
+      ]
+    }
+  },
+  {
+    "file": "gallery/zyb-s07.jpg",
+    "author": "Homoatrox",
+    "date": "2019-08-12",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p07.jpg",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Zybickaja_street_(Minsk)_p07.jpg",
+    "local": {
+      "sha256": "392f4ad91fa7f4b76910861be620a0cc7af80222419f9116cbaef0f60d5c3e01",
+      "bytes": 225907,
+      "pixels": [
+        1280,
+        853
+      ]
+    },
+    "downloadedOriginal": {
+      "sha256": "1fa14b592202afadcfed0ef9b804e3a47c4d26f41498f1aa4130419c95a7667f",
+      "bytes": 4293373,
+      "pixels": [
+        5472,
+        3648
+      ]
+    }
+  },
+  {
+    "file": "gallery/zyb-s08.jpg",
+    "author": "Homoatrox",
+    "date": "2019-08-12",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p08.jpg",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Zybickaja_street_(Minsk)_p08.jpg",
+    "local": {
+      "sha256": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6",
+      "bytes": 213406,
+      "pixels": [
+        1280,
+        853
+      ]
+    },
+    "downloadedOriginal": {
+      "sha256": "0d4fc923997bd64a5e7d2976ce811c483a9e609e56962011b5693aca8a63de58",
+      "bytes": 3518581,
+      "pixels": [
+        5472,
+        3648
+      ]
+    }
+  },
+  {
+    "file": "gallery/zyb-music.jpg",
+    "author": "Homoatrox",
+    "date": "2019-08-12",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/9/90/Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg",
+    "local": {
+      "sha256": "7797350dd73dcd3cf3cad8972443ec26585af66b9cbbae4a41b05ee4527b75b3",
+      "bytes": 130753,
+      "pixels": [
+        960,
+        640
+      ]
+    },
+    "note": "Earlier project derivative. The original URL is cited; no source-file SHA is claimed for this copy."
+  },
+  {
+    "file": "photos/zybitskaya.jpg",
+    "author": "Homoatrox",
+    "date": "2019-10-16",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_October_2019.jpg",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/8/84/Zybickaja_street_(Minsk)_October_2019.jpg",
+    "local": {
+      "sha256": "7d0f4149800cd5e2fffc42ce53f5812e18bc62fd6379d65fb93cb021e029a302",
+      "bytes": 156428,
+      "pixels": [
+        960,
+        640
+      ]
+    },
+    "note": "Earlier project derivative. The original URL is cited; no source-file SHA is claimed for this copy."
+  },
+  {
+    "file": "gallery/zyb-shop-detail.jpg",
+    "derivativeOf": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Zybickaja_street_(Minsk)_p08.jpg",
+    "license": "CC BY-SA 3.0",
+    "local": {
+      "sha256": "8f829e107ed3e563a7b72439fa1c88aaa1fde7abf27b94a920e24ecd848397b0",
+      "bytes": 181739,
+      "pixels": [
+        957,
+        860
+      ]
+    }
+  },
+  {
+    "file": "gallery/zyb-door-detail.jpg",
+    "derivativeOf": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Zybickaja_street_(Minsk)_p08.jpg",
+    "license": "CC BY-SA 3.0",
+    "local": {
+      "sha256": "8e36ae7129d2e88623847c2f3ac99c2431e3195fc88f5844b80433360d6de8e7",
+      "bytes": 104760,
+      "pixels": [
+        527,
+        860
+      ]
+    }
+  }
+]

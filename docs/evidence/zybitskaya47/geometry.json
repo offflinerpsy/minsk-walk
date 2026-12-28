@@ -1,0 +1,106 @@
+{
+  "units": "metres; model surfaces, not as-built dimensions",
+  "edgeLength": 53.286021,
+  "glassSetback": 0.34,
+  "doorWidth": 1.86,
+  "thresholdWidth": 2.01,
+  "checks": 2424,
+  "assemblySkirtVertices": 156,
+  "verticesFoldingThroughActualTerrain": 78,
+  "maxFrontDifference": 0,
+  "maxDoorDifference": 0,
+  "pavingSkin": 0.018,
+  "views": [
+    {
+      "title": "Выход из Музыкального",
+      "pose": [
+        189.99,
+        190,
+        1.68,
+        216,
+        163,
+        3.85
+      ],
+      "bearing": 43.930084,
+      "onDryAccessibleGround": true
+    },
+    {
+      "title": "От запада к востоку",
+      "pose": [
+        10.19,
+        104.18,
+        1.68,
+        103,
+        118.8,
+        3.55
+      ],
+      "bearing": 98.952019,
+      "onDryAccessibleGround": true
+    },
+    {
+      "title": "С востока обратно",
+      "pose": [
+        275,
+        197.9,
+        1.68,
+        187,
+        160,
+        3.6
+      ],
+      "bearing": 293.300666,
+      "onDryAccessibleGround": true
+    },
+    {
+      "title": "Светлый фасад прямо",
+      "pose": [
+        185.466,
+        158.732,
+        1.68,
+        193.9,
+        139.5,
+        6.1
+      ],
+      "bearing": 23.67937,
+      "onDryAccessibleGround": true
+    },
+    {
+      "title": "Ряд под углом",
+      "pose": [
+        225.5,
+        169.8,
+        1.68,
+        194.5,
+        140.5,
+        5.4
+      ],
+      "bearing": 313.385124,
+      "onDryAccessibleGround": true
+    },
+    {
+      "title": "К витрине",
+      "pose": [
+        191.212,
+        146.128,
+        1.66,
+        192.801,
+        139.018,
+        1.58
+      ],
+      "bearing": 12.597902,
+      "onDryAccessibleGround": true
+    },
+    {
+      "title": "Дверь между навесами",
+      "pose": [
+        194.903,
+        146.874,
+        1.65,
+        196.414,
+        140.242,
+        1.05
+      ],
+      "bearing": 12.834882,
+      "onDryAccessibleGround": true
+    }
+  ]
+}

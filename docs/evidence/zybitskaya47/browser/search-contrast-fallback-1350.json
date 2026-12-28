@@ -1,0 +1,375 @@
+{
+  "searchQuery": "Зыбицкая улица",
+  "result": "Зыбицкая улица\nул. Зыбицкая, Верхний город",
+  "searchUrl": "#zybitskaya",
+  "width": 1350,
+  "height": 875,
+  "mode": "fallback",
+  "views": [
+    {
+      "angle": 1,
+      "recordedUrl": "?visit=zybitskaya#zybitskaya",
+      "daypart": [
+        {
+          "phase": "День",
+          "markers": [
+            {
+              "label": "Вдоль улицы →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(22, 66, 59)",
+                "minimum": 11.1907
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(19, 62, 56)",
+                "minimum": 11.8387
+              }
+            }
+          ]
+        },
+        {
+          "phase": "Ночь",
+          "markers": [
+            {
+              "label": "Вдоль улицы →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(22, 66, 59)",
+                "minimum": 11.1907
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "angle": 2,
+      "recordedUrl": "?visit=zybitskaya&time=night&angle=2#zybitskaya",
+      "daypart": [
+        {
+          "phase": "День",
+          "markers": [
+            {
+              "label": "Развернуться →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(19, 62, 56)",
+                "minimum": 11.8387
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              }
+            }
+          ]
+        },
+        {
+          "phase": "Ночь",
+          "markers": [
+            {
+              "label": "Развернуться →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "angle": 3,
+      "recordedUrl": "?visit=zybitskaya&time=night&angle=3#zybitskaya",
+      "daypart": [
+        {
+          "phase": "День",
+          "markers": [
+            {
+              "label": "К фасаду →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(25, 71, 63)",
+                "minimum": 10.4249
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(20, 64, 57)",
+                "minimum": 11.5246
+              }
+            }
+          ]
+        },
+        {
+          "phase": "Ночь",
+          "markers": [
+            {
+              "label": "К фасаду →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(19, 62, 56)",
+                "minimum": 11.8387
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "angle": 4,
+      "recordedUrl": "?visit=zybitskaya&time=night&angle=4#zybitskaya",
+      "daypart": [
+        {
+          "phase": "День",
+          "markers": [
+            {
+              "label": "Под углом →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(22, 66, 59)",
+                "minimum": 11.1907
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              }
+            }
+          ]
+        },
+        {
+          "phase": "Ночь",
+          "markers": [
+            {
+              "label": "Под углом →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(25, 71, 63)",
+                "minimum": 10.4249
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "angle": 5,
+      "recordedUrl": "?visit=zybitskaya&time=night&angle=5#zybitskaya",
+      "daypart": [
+        {
+          "phase": "День",
+          "markers": [
+            {
+              "label": "К витрине →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              }
+            }
+          ]
+        },
+        {
+          "phase": "Ночь",
+          "markers": [
+            {
+              "label": "К витрине →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(27, 75, 67)",
+                "minimum": 9.8403
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(20, 64, 58)",
+                "minimum": 11.5119
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "angle": 6,
+      "recordedUrl": "?visit=zybitskaya&time=night&angle=6#zybitskaya",
+      "daypart": [
+        {
+          "phase": "День",
+          "markers": [
+            {
+              "label": "К порогу →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(19, 62, 56)",
+                "minimum": 11.8387
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              }
+            }
+          ]
+        },
+        {
+          "phase": "Ночь",
+          "markers": [
+            {
+              "label": "К порогу →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(19, 62, 56)",
+                "minimum": 11.8387
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "angle": 7,
+      "recordedUrl": "?visit=zybitskaya&angle=7#zybitskaya",
+      "daypart": [
+        {
+          "phase": "День",
+          "markers": [
+            {
+              "label": "К переулку →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(22, 66, 59)",
+                "minimum": 11.1907
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              }
+            }
+          ]
+        },
+        {
+          "phase": "Ночь",
+          "markers": [
+            {
+              "label": "К переулку →",
+              "rest": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 60, 54)",
+                "minimum": 12.1716
+              },
+              "hover": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(29, 78, 69)",
+                "minimum": 9.4258
+              },
+              "focus": {
+                "foreground": "rgb(255, 255, 255)",
+                "background": "rgb(18, 61, 55)",
+                "minimum": 12.0111
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pageErrors": []
+}

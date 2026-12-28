@@ -102,3 +102,18 @@
 | Ворота Минска | [Если встать под карнизом](public/gallery/gates-sculptures.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2.jpg>) |
 | Ворота Минска | [Из зала вокзала](public/gallery/gates-through-glass.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2_%D0%B2%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4_%D0%B7_%D0%B2%D0%B0%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0.jpg>) |
 | Ворота Минска | [Улица перед башнями](public/gallery/gates-square.jpg) | Wowan1978 · 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:Gate_of_Minsk_architectural_ensemble_at_Pryvakzalnaya_Square.jpg>) |
+
+## Зыбицкая: парные виды, №47
+
+Все шесть фотографий принадлежат **Homoatrox**, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Та же лицензия действует для включённых уменьшений и фрагментов; фотографии не переводятся под MIT. Даты съёмки, не публикации.
+
+| Фото в проекте | Дата | Карточка | Оригинал | Подготовка |
+|---|---|---|---|---|
+| [Западная сторона, октябрь](public/photos/zybitskaya.jpg) | 2019-10-16 | [Commons](<https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_October_2019.jpg>) | [JPEG](<https://upload.wikimedia.org/wikipedia/commons/8/84/Zybickaja_street_(Minsk)_October_2019.jpg>) | Ранее подготовленное уменьшение. |
+| [Зимний взгляд с востока](public/gallery/zyb-f1.jpg) | 2020-02-24 | [Commons](<https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk,_February_2020)_p1.jpg>) | [JPEG](<https://upload.wikimedia.org/wikipedia/commons/3/33/Zybickaja_street_(Minsk,_February_2020)_p1.jpg>) | Пропорциональное уменьшение и сжатие JPEG. |
+| [Мансарды в перспективе](public/gallery/zyb-s05.jpg) | 2019-08-12 | [Commons](<https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p05.jpg>) | [JPEG](<https://upload.wikimedia.org/wikipedia/commons/5/5a/Zybickaja_street_(Minsk)_p05.jpg>) | Пропорциональное уменьшение и сжатие JPEG. |
+| [Две стороны улицы](public/gallery/zyb-s07.jpg) | 2019-08-12 | [Commons](<https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p07.jpg>) | [JPEG](<https://upload.wikimedia.org/wikipedia/commons/a/a1/Zybickaja_street_(Minsk)_p07.jpg>) | Пропорциональное уменьшение и сжатие JPEG. |
+| [Фронт северного ряда](public/gallery/zyb-s08.jpg) | 2019-08-12 | [Commons](<https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p08.jpg>) | [JPEG](<https://upload.wikimedia.org/wikipedia/commons/d/d8/Zybickaja_street_(Minsk)_p08.jpg>) | Пропорциональное уменьшение и сжатие JPEG. |
+| [Вниз мимо дома №3](public/gallery/zyb-music.jpg) | 2019-08-12 | [Commons](<https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg>) | [JPEG](<https://upload.wikimedia.org/wikipedia/commons/9/90/Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg>) | Ранее подготовленное уменьшение. |
+
+Детали [витрины](public/gallery/zyb-shop-detail.jpg) и [дверной зоны](public/gallery/zyb-door-detail.jpg) вырезаны из p08. Границы в долях оригинала: (0,35; 0,425)–(0,58; 0,735) и (0,465; 0,46)–(0,582; 0,747). Ничего не дорисовано. Контактные листы объединяют эти фотографии и рендеры; фотографическая часть приписана автору и остаётся CC BY-SA 3.0.

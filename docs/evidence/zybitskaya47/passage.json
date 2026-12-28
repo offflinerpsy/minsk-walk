@@ -1,0 +1,52 @@
+{
+  "posts": [
+    {
+      "local": [
+        -16.279999999999998,
+        3.04
+      ],
+      "world": [
+        177.76969060519673,
+        135.7459197094466
+      ]
+    },
+    {
+      "local": [
+        -3.52,
+        3.04
+      ],
+      "world": [
+        189.45545719169996,
+        140.87041571254434
+      ]
+    },
+    {
+      "local": [
+        8.02,
+        3.04
+      ],
+      "world": [
+        200.0239326155438,
+        145.50495206644308
+      ]
+    },
+    {
+      "local": [
+        24.48,
+        3.04
+      ],
+      "world": [
+        215.0982051871616,
+        152.11539126793122
+      ]
+    }
+  ],
+  "directAndDiagonalStops": 192,
+  "tangentCrossingsBlocked": 96,
+  "acceptedBypassSegments": 360,
+  "acceptedDoorSegments": 6105,
+  "axisSlideSegmentsChecked": 3920,
+  "minAxisSlideClearanceM": 0.2700000000000585,
+  "minPipeToOpeningM": 0.3419999999999992,
+  "minPipeToDoorM": 0.9319999999999998
+}

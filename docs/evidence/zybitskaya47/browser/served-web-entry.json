@@ -1,0 +1,93 @@
+{
+  "entrySHA256": "38019343ea2fdaef98f9819df8ac3019d6ede599d853042a8de358ea1bb1d4d1",
+  "mode": "Local HTTP server serving repository web entry, no deployment",
+  "rows": [
+    {
+      "angle": 1,
+      "url": "/?visit=zybitskaya&angle=1#zybitskaya",
+      "poster": {
+        "path": "/public/visits/zybitskaya-1.webp",
+        "sha256": "740e6ac658f6e28bc8e179679187128e7b921a53921fb19dbcf97062f06e6f90"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/zyb-music.jpg",
+        "sha256": "7797350dd73dcd3cf3cad8972443ec26585af66b9cbbae4a41b05ee4527b75b3"
+      }
+    },
+    {
+      "angle": 2,
+      "url": "/?visit=zybitskaya&angle=2#zybitskaya",
+      "poster": {
+        "path": "/public/visits/zybitskaya-2.webp",
+        "sha256": "44a04568cccb364b3399004e8d92dd850f0d9470032b53f5d276f4e093b0b9d4"
+      },
+      "pairedPhoto": {
+        "path": "/public/photos/zybitskaya.jpg",
+        "sha256": "7d0f4149800cd5e2fffc42ce53f5812e18bc62fd6379d65fb93cb021e029a302"
+      }
+    },
+    {
+      "angle": 3,
+      "url": "/?visit=zybitskaya&angle=3#zybitskaya",
+      "poster": {
+        "path": "/public/visits/zybitskaya-3.webp",
+        "sha256": "887a88c6002c502101f8dd283dc17396b6cc0aa98910b3c85570bae26b9351f4"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/zyb-f1.jpg",
+        "sha256": "6a1f1df3ce7f4d81bf53663233ad28d9838c724748de74d7a68d9e5e0c692c26"
+      }
+    },
+    {
+      "angle": 4,
+      "url": "/?visit=zybitskaya&angle=4#zybitskaya",
+      "poster": {
+        "path": "/public/visits/zybitskaya-4.webp",
+        "sha256": "9439d3ad1365a9cd2eeffc2a9dc061088f7cccaf22a41548047307ad8d97d39c"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/zyb-s08.jpg",
+        "sha256": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6"
+      }
+    },
+    {
+      "angle": 5,
+      "url": "/?visit=zybitskaya&angle=5#zybitskaya",
+      "poster": {
+        "path": "/public/visits/zybitskaya-5.webp",
+        "sha256": "b185cb1c0aee84b60bf7a00d105bb9ebfd620c95249220300152d1c813e5beaf"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/zyb-s05.jpg",
+        "sha256": "decc1920b6f04a00d84fb374b1fb37c72ca16d6555d9efad1c87f57903f09698"
+      }
+    },
+    {
+      "angle": 6,
+      "url": "/?visit=zybitskaya&angle=6#zybitskaya",
+      "poster": {
+        "path": "/public/visits/zybitskaya-6.webp",
+        "sha256": "050e17a5e66b512a52cdf4832dec3092a3d39b5bd176081fb21caa17dae4e027"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/zyb-shop-detail.jpg",
+        "sha256": "8f829e107ed3e563a7b72439fa1c88aaa1fde7abf27b94a920e24ecd848397b0"
+      }
+    },
+    {
+      "angle": 7,
+      "url": "/?visit=zybitskaya&angle=7#zybitskaya",
+      "poster": {
+        "path": "/public/visits/zybitskaya-7.webp",
+        "sha256": "c21d9270f2c8389d453f698d217e5448fb78dd176d2f7109918765035923faf8"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/zyb-door-detail.jpg",
+        "sha256": "8e36ae7129d2e88623847c2f3ac99c2431e3195fc88f5844b80433360d6de8e7"
+      }
+    }
+  ],
+  "pageErrors": [],
+  "failedLocalAssets": [],
+  "success": true
+}
