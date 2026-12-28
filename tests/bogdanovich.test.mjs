@@ -5,6 +5,7 @@ import { visitFor } from '../src/visitData.js'
 import { locations } from '../src/visitSpots.js'
 import { museumID, makeElevation } from '../src/oldfront.js'
 import { neighbourElevation } from '../src/bogdanovichDetails.js'
+import { measureMuseum } from '../tools/check-bogdanovich-geometry.mjs'
 const museum=visitFor('bogdanovich')
 test('7А and 9А are separate surveyed footprints, every viewpoint is outdoors at eye level',()=>{
   const main=city.buildings.find(b=>b[0]===museumID), neighbour=city.buildings.find(b=>b[0]===25327515)
@@ -38,5 +39,26 @@ test('only three photographed facades of the independent 9А way get its new rel
     assert.equal(neighbourElevation(museumID,w,u,v),null)
   }
   assert.equal(count,3)
-  assert.ok(makeElevation('museum',18.79).children.some(m=>m.geometry.type==='RingGeometry'))
+  assert.ok(makeElevation('museum',18.79).children.some(m=>m.name==='museum-railing-scroll'))
+})
+
+test('all five lower treads clear rendered ground and have buried footing across their whole width',()=>{
+  const {steps}=measureMuseum()
+  assert.equal(steps.length,5)
+  for(const t of steps) {
+    assert.equal(t.grid,2093)
+    assert.ok(t.clearance[0]>.05,'minimum tread clearance for '+t.tread)
+    assert.ok(t.closestBurial>.018,'footing in ground at '+t.tread)
+  }
+})
+test('the twelve forged curls meet actual post bodies at the shared rail depth',()=>{
+  const {attachment}=measureMuseum()
+  assert.equal(attachment.length,12)
+  for(const curl of attachment) assert.ok(curl.inPost>=2&&curl.depthDeviation===0)
+})
+test('whole sign projects between the lanterns and the mobile view keeps the stair toe above its caption',()=>{
+  const {legend,characterSlots,screens}=measureMuseum()
+  assert.equal(characterSlots,legend.replaceAll(' ','').length)
+  for(const s of screens) assert.ok(s.leftGap>12&&s.rightGap>12&&s.signLetterSize>13)
+  assert.ok(screens[0].stepJoinBottom<276)
 })

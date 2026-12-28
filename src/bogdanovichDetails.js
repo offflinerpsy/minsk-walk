@@ -9,29 +9,71 @@ function box(g,color,x,y,z,w,h,d,shape=cube) {
 const ink=0x292925, iron=0x303234, ochre=0xe6bd76, cream=0xffe8b9, glass=0x34424a
 const glyph={
  'М':['00 06 23 46 40'],'У':['06 23 46','23 10'],'З':['06 36 45 43 32 42 41 30 00','12 32'],'Е':['46 06 00 40','03 33'],'Й':['00 06','00 46 40','17 28 37'],'Б':['46 06 00 30 41 42 33 03'],'А':['00 26 40','12 32'],'Г':['00 06 46'],'Д':['00 04 15 16 36 30','00 40','00 0-1','40 4-1'],'Н':['00 06','03 43','40 46'],'О':['10 30 41 45 36 16 05 01 10'],'В':['00 06 36 45 44 33 03','33 42 41 30 00'],'І':['20 26','10 30','16 36'],'Ч':['06 03 12 42','46 40'],'9':['10 30 42 45 36 16 05 03 12 32 44'],'.':['20 21']}
-function lettering(g, text, cx,y,z,unit,color=ink) {
+export const museumLegend = 'МУЗЕЙ М. БАГДАНОВІЧА'
+export const museumLanternOffset = 1.68
+export const museumRail = { left:-1.26, right:1.26, y:2.12, z:2.32, height:1.02, divisions:12 }
+
+function lettering(g, text, cx,y,z,unit,color=ink,verticalUnit=unit,mark=false) {
   const sx=cx-(text.length*6-2)*unit/2
   for (const [i,c] of [...text].entries()) for(const path of glyph[c]||[]) {
     const points=path.split(' ').map(s=>[+s[0],Number(s.slice(1))])
     for(let k=1;k<points.length;k++) {
-      const [x1,y1]=points[k-1],[x2,y2]=points[k],dx=x2-x1,dy=y2-y1
-      const m=box(g,color,sx+(6*i+(x1+x2)/2)*unit,y+(y1+y2)*unit/2,z,
-        Math.hypot(dx,dy)*unit+unit*.36,unit*.74,.013,face)
+      const [x1,y1]=points[k-1],[x2,y2]=points[k],dx=(x2-x1)*unit,dy=(y2-y1)*verticalUnit
+      const m=box(g,color,sx+(6*i+(x1+x2)/2)*unit,y+(y1+y2)*verticalUnit/2,z,
+        Math.hypot(dx,dy)+unit*.38,unit*(mark ? .90 : .74),.013,face)
+      if (mark) m.userData.museumGlyph=i
       m.rotation.z=Math.atan2(dy,dx)
     }
   }
 }
+// Museum sign is installed before the risalit offset, together with its lanterns.
 export function museumSign(g) {
-  box(g,0xe6d9bd,0,5.144,.246,3.95,.376,.064)
-  lettering(g,'МУЗЕЙ М. БАГДАНОВІЧА',0,5.035,.289,.033)
-  for(const side of [-1,1]) {
-    box(g,0x6b5c4c,side*1.34,3.57,.236,.62,.48,.065)
-    // Mock scrolls on the outside of the main landing, abstracting the original forging.
-    for(let j=0;j<3;j++) for(const sign of [-1,1]) {
-      const arc=new T.RingGeometry(.081,.105,9,1,0,Math.PI*1.72)
-      const m=box(g,iron,side*(.22+j*.35)+sign*.08,2.64,2.354,1,1,1,arc)
-      m.rotation.z=sign<0?Math.PI/2:-Math.PI/2
+  const plate=box(g,0xe6d9bd,0,5.131,.246,2.68,.318,.064)
+  plate.name='museum-sign-background'
+  // Preserve the local lantern wash when landmark materials are batched.
+  plate.userData.museumSignWash=true
+  lettering(g,museumLegend,0,5.008,.289,.0208,0x161915,.040,true)
+  for(const side of [-1,1]) box(g,0x6b5c4c,side*1.34,3.57,.236,.62,.48,.065)
+}
+
+// Forge each curl in the rail plane. Start on a real vertical post's centreline;
+// the circular end turns inside a two-bay span rather than floating in front.
+export function museumScrolls(g) {
+  const {left,right,y,z,height,divisions}=museumRail
+  const interval=(right-left)/divisions
+  for(let i=0;i<divisions;i++) {
+    const direction=i%2===0 ? 1 : -1
+    const post=left+(i+(direction<0?1:0))*interval, row=y+height*.53
+    const points=[]
+    points.push(new T.Vector3(post,row,z))
+    points.push(new T.Vector3(post+direction*.029,row+.049,z))
+    points.push(new T.Vector3(post+direction*.059,row+.081,z))
+    for(let j=0;j<=18;j++) {
+      const t=j/18, angle=Math.PI*.61+Math.PI*1.78*t, radius=.084-.066*t
+      points.push(new T.Vector3(post+direction*(.105+radius*Math.cos(angle)),row+radius*Math.sin(angle),z))
     }
+    const curve=new T.CatmullRomCurve3(points), vertices=[], triangles=[], samples=16
+    // Two crossed strips give the fine forged iron its profile from both sides
+    // without taking the three historic elevations over their triangle budget.
+    for(let flat=0;flat<2;flat++) {
+      for(let k=0;k<=samples;k++) {
+        const t=k/samples, p=curve.getPoint(t), tangent=curve.getTangent(t)
+        for(const d of [-.011,.011])
+          vertices.push(p.x+(flat?0:-tangent.y*d),p.y+(flat?0:tangent.x*d),z+(flat?d:0))
+        if(k<samples) {
+          const j=2*(flat*(samples+1)+k)
+          triangles.push(j,j+2,j+1,j+2,j+3,j+1)
+        }
+      }
+    }
+    const band=new T.BufferGeometry()
+    band.setAttribute('position',new T.Float32BufferAttribute(vertices,3))
+    band.setIndex(triangles);band.computeVertexNormals()
+    const mesh=box(g,iron,0,0,0,1,1,1,band)
+    if(!mats.has('forged')) mats.set('forged',new T.MeshLambertMaterial({color:iron,side:T.DoubleSide}))
+    mesh.material=mats.get('forged')
+    mesh.name='museum-railing-scroll'
+    mesh.userData.anchor=[post,row,z]
   }
 }
 // Three observed faces of the neighbouring yellow house, not the museum facade.

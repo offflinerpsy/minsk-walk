@@ -1,0 +1,55 @@
+{
+  "offlineSHA256": "f4ab2f154bfd7a483804f5bb4b34c0efa3c95d1f4371a34379dd1623184a04af",
+  "cases": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "main": [
+        {
+          "path": "street/bogdanovich.jpg",
+          "embedded": "f876e210cfcf2f33ff6e3f5ca81066f893b374a8f726954de824ecbabffc42f5"
+        },
+        {
+          "path": "night/street/bogdanovich.webp",
+          "embedded": "7267c60f2164218400b6b24ba0d6b58c02ea570588bda525d143fdb24caf88a2"
+        },
+        {
+          "path": "views/bogdanovich.jpg",
+          "embedded": "c0b213d468c74b10c049a0b0e6a13855ff0ecf7a56687484d24dccd9f2a47187"
+        },
+        {
+          "path": "night/views/bogdanovich.webp",
+          "embedded": "94be3d6418c12ac5c7537afbbf5bab62a81655bceb71c69be1a2c907e9577ee9"
+        }
+      ],
+      "nightSignSHA256": "28d4bd3f7a4a90b905de3b08f748d82c0996fb903dec7dd029458285017d0a89"
+    },
+    {
+      "viewport": [
+        1350,
+        875
+      ],
+      "main": [
+        {
+          "path": "street/bogdanovich.jpg",
+          "embedded": "f876e210cfcf2f33ff6e3f5ca81066f893b374a8f726954de824ecbabffc42f5"
+        },
+        {
+          "path": "night/street/bogdanovich.webp",
+          "embedded": "7267c60f2164218400b6b24ba0d6b58c02ea570588bda525d143fdb24caf88a2"
+        },
+        {
+          "path": "views/bogdanovich.jpg",
+          "embedded": "c0b213d468c74b10c049a0b0e6a13855ff0ecf7a56687484d24dccd9f2a47187"
+        },
+        {
+          "path": "night/views/bogdanovich.webp",
+          "embedded": "94be3d6418c12ac5c7537afbbf5bab62a81655bceb71c69be1a2c907e9577ee9"
+        }
+      ],
+      "nightSignSHA256": "28d4bd3f7a4a90b905de3b08f748d82c0996fb903dec7dd029458285017d0a89"
+    }
+  ]
+}

@@ -609,7 +609,9 @@ function landmarkMaterial(sky, phase, clock) {
   float nearFactor=1.-smoothstep(25.,135.,length(vViewPosition));
   vec2 p=abs(n.y)>.75?metre.xz:wall;
   diffuseColor.rgb*=.988+nearFactor*(grain(floor(p*65.))-.5)*.116;
-  ${architecturalLight}
+  // Restrained warm lantern wash; only the small 7A sign panel carries finish -2.
+  if(liteSeed< -1.5){totalEmissiveRadiance+=vec3(.20,.145,.080)*smoothstep(.35,1.6,phase);}
+  else ${architecturalLight}
   ${avenueWash}
   ${independenceLight}
   else ${stationHallLight}
@@ -698,7 +700,7 @@ function bake(scene, g, stonework, panes) {
       p.push(v.x, v.y, v.z)
       n.push(w.x, w.y, w.z)
       c.push(tint.r, tint.g, tint.b)
-      finish.push(o.userData.avenueFinish ?? code)
+      finish.push(o.userData.museumSignWash ? -2 : (o.userData.avenueFinish ?? code))
     }
   })
   let geometry = new T.BufferGeometry()

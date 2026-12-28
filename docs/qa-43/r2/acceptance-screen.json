@@ -1,0 +1,266 @@
+[
+  {
+    "profile": "390-static",
+    "frame": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 362.90625
+    },
+    "cameraProjection": {
+      "sign": {
+        "glyph": [
+          475.99245,
+          803.93138,
+          250.18426,
+          290.19993
+        ],
+        "la": [
+          380.53462,
+          432.04066,
+          260.58026,
+          373.4078
+        ],
+        "ra": [
+          847.82267,
+          899.32782,
+          260.6941,
+          373.49676
+        ],
+        "gapLeft": 43.95179,
+        "gapRight": 43.89129
+      },
+      "stepJoin": [
+        409.92069,
+        881.31995,
+        589.68797,
+        629.72351
+      ]
+    },
+    "signMinMarginLeftPx": 13.391561015625001,
+    "signMinMarginRightPx": 13.373127421875,
+    "allGlyphHeightPx": 12.192274453125,
+    "lastStairGroundJoinMaxYPx": 251.447006953125,
+    "captionCounterTopPx": 300.71875,
+    "groundJoinClearAboveCaptionPx": 49.271743046875,
+    "angles": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "before": "1001.54965897592",
+    "after": "1001.54965897592",
+    "deltaMatrix": null,
+    "mainStopChecks": 4,
+    "jsErrors": [],
+    "testedArtifactSHA256": "c1872e77648b1b1cc26a54a5b39f8cb4733d0feed7fd220616e3d6f3bcfdb340",
+    "daySignPixelContrastp90p10": 3.05,
+    "nightSignPixelContrastp90p10": 6.25,
+    "phasesPixelRect": [
+      147,
+      137,
+      243,
+      146
+    ]
+  },
+  {
+    "profile": "390-gl",
+    "frame": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 362.90625
+    },
+    "cameraProjection": {
+      "sign": {
+        "glyph": [
+          138.37245,
+          251.60125,
+          129.72564,
+          143.54201
+        ],
+        "la": [
+          105.41333,
+          123.19703,
+          133.3151,
+          172.27153
+        ],
+        "ra": [
+          266.75578,
+          284.53917,
+          133.35441,
+          172.30224
+        ],
+        "gapLeft": 15.17542,
+        "gapRight": 15.15453
+      },
+      "stepJoin": [
+        115.55958,
+        278.32152,
+        246.94746,
+        260.77069
+      ]
+    },
+    "signMinMarginLeftPx": 15.17542,
+    "signMinMarginRightPx": 15.15453,
+    "allGlyphHeightPx": 13.816370000000006,
+    "lastStairGroundJoinMaxYPx": 260.77069,
+    "captionCounterTopPx": 300.71875,
+    "groundJoinClearAboveCaptionPx": 39.94806,
+    "angles": [
+      4,
+      5,
+      6
+    ],
+    "before": "1009.7",
+    "after": "1009.7",
+    "deltaMatrix": 0.0,
+    "mainStopChecks": 0,
+    "jsErrors": [],
+    "testedArtifactSHA256": "c1872e77648b1b1cc26a54a5b39f8cb4733d0feed7fd220616e3d6f3bcfdb340",
+    "daySignPixelContrastp90p10": 4.69,
+    "nightSignPixelContrastp90p10": 6.43,
+    "phasesPixelRect": [
+      140,
+      131,
+      250,
+      142
+    ]
+  },
+  {
+    "profile": "1350-static",
+    "frame": {
+      "x": 0,
+      "y": 0,
+      "w": 918,
+      "h": 875
+    },
+    "cameraProjection": {
+      "sign": {
+        "glyph": [
+          475.99245,
+          803.93138,
+          250.18426,
+          290.19993
+        ],
+        "la": [
+          380.53462,
+          432.04066,
+          260.58026,
+          373.4078
+        ],
+        "ra": [
+          847.82267,
+          899.32782,
+          260.6941,
+          373.49676
+        ],
+        "gapLeft": 43.95179,
+        "gapRight": 43.89129
+      },
+      "stepJoin": [
+        409.92069,
+        881.31995,
+        589.68797,
+        629.72351
+      ]
+    },
+    "signMinMarginLeftPx": 31.521674390625,
+    "signMinMarginRightPx": 31.478284546875,
+    "allGlyphHeightPx": 28.698738328125,
+    "lastStairGroundJoinMaxYPx": 602.254829828125,
+    "captionCounterTopPx": 734.546875,
+    "groundJoinClearAboveCaptionPx": 132.29204517187497,
+    "angles": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "before": "1001.54965897592",
+    "after": "1001.54965897592",
+    "deltaMatrix": null,
+    "mainStopChecks": 4,
+    "jsErrors": [],
+    "testedArtifactSHA256": "c1872e77648b1b1cc26a54a5b39f8cb4733d0feed7fd220616e3d6f3bcfdb340",
+    "daySignPixelContrastp90p10": 4.8,
+    "nightSignPixelContrastp90p10": 7.79,
+    "phasesPixelRect": [
+      343,
+      332,
+      575,
+      357
+    ]
+  },
+  {
+    "profile": "1350-gl",
+    "frame": {
+      "x": 0,
+      "y": 0,
+      "w": 918,
+      "h": 875
+    },
+    "cameraProjection": {
+      "sign": {
+        "glyph": [
+          325.70745,
+          592.23064,
+          315.74145,
+          348.26307
+        ],
+        "la": [
+          248.12677,
+          289.98687,
+          324.1905,
+          415.88793
+        ],
+        "ra": [
+          627.90206,
+          669.76143,
+          324.28303,
+          415.96023
+        ],
+        "gapLeft": 35.72058,
+        "gapRight": 35.67142
+      },
+      "stepJoin": [
+        272.00947,
+        655.12604,
+        591.66359,
+        624.20135
+      ]
+    },
+    "signMinMarginLeftPx": 35.72058,
+    "signMinMarginRightPx": 35.67142,
+    "allGlyphHeightPx": 32.52162000000004,
+    "lastStairGroundJoinMaxYPx": 624.20135,
+    "captionCounterTopPx": 734.546875,
+    "groundJoinClearAboveCaptionPx": 110.34552499999995,
+    "angles": [
+      4,
+      5,
+      6
+    ],
+    "before": "1009.7",
+    "after": "1009.7",
+    "deltaMatrix": 0.0,
+    "mainStopChecks": 0,
+    "jsErrors": [],
+    "testedArtifactSHA256": "c1872e77648b1b1cc26a54a5b39f8cb4733d0feed7fd220616e3d6f3bcfdb340",
+    "daySignPixelContrastp90p10": 5.95,
+    "nightSignPixelContrastp90p10": 9.45,
+    "phasesPixelRect": [
+      327,
+      317,
+      591,
+      347
+    ]
+  }
+]

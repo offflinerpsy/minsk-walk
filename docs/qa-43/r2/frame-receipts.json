@@ -1,0 +1,142 @@
+[
+  {
+    "path": "public/street/bogdanovich.jpg",
+    "oldSHA256": "90d2f194e93924818b02f40dfd5cef1d93ad79a3e000b5adeb1df4e17a9d0631",
+    "newSHA256": "f876e210cfcf2f33ff6e3f5ca81066f893b374a8f726954de824ecbabffc42f5",
+    "bytes": 142230,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/night/street/bogdanovich.webp",
+    "oldSHA256": "caede353b62495ffb7e965af617c71434361d1fd0cd84bf03bbf1013378cb871",
+    "newSHA256": "7267c60f2164218400b6b24ba0d6b58c02ea570588bda525d143fdb24caf88a2",
+    "bytes": 38836,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/views/bogdanovich.jpg",
+    "oldSHA256": "ca86337cc25d59761f65915d14af3f9948c96814361c8494e1312d2f30c8032e",
+    "newSHA256": "c0b213d468c74b10c049a0b0e6a13855ff0ecf7a56687484d24dccd9f2a47187",
+    "bytes": 191873,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/night/views/bogdanovich.webp",
+    "oldSHA256": "a22233ede1ae3e4082e8875baf8574be24d5acc4d4190b9dbdc4fadab2831f46",
+    "newSHA256": "94be3d6418c12ac5c7537afbbf5bab62a81655bceb71c69be1a2c907e9577ee9",
+    "bytes": 49350,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/visits/bogdanovich-2.webp",
+    "oldSHA256": "fd1a9cd8a5593397f601ccd654768163ce4c7d6d239a6840763d937ecde2cbe7",
+    "newSHA256": "dbdd0e58402d85829e20147d904e430496c0b208f8520404ca2507eceb523530",
+    "bytes": 76480,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/visits/bogdanovich-2-night.webp",
+    "oldSHA256": "c822c22b55f998947f63f1507821e8b5bd11265001c2085fd11359dd99fd2d4e",
+    "newSHA256": "05e6d5341e33e5f1a144fa0b707992e026d19688c942d6b92b276af506554c9e",
+    "bytes": 41376,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/visits/bogdanovich-3.webp",
+    "oldSHA256": "176cd235f8c1901df2ce94ecb728df94fac6c89c51df954d25b0f7450f82999b",
+    "newSHA256": "dd55f6cd9a38b70c300c10ca8b1e1bb3769af7e46b1c3a505a35caa567e0cb5e",
+    "bytes": 70048,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/visits/bogdanovich-3-night.webp",
+    "oldSHA256": "a1f020ad300e6167237726a1fcfbdaddba4045e71659246b334b1119118e75ae",
+    "newSHA256": "28c58e289d07c1255644a60cb22c680239997c4b9c32f2b26b04141fc198ec0c",
+    "bytes": 37476,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/visits/bogdanovich-4.webp",
+    "oldSHA256": "7c844a6af43b3f6f26d557d85f6aa5d6d398b33434626bd7ffb12fe86440a647",
+    "newSHA256": "b745622bcc3f7efdeec9a785c79d625e585c1cc0e1e26ccd6897c69699e26ae4",
+    "bytes": 64076,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/visits/bogdanovich-4-night.webp",
+    "oldSHA256": "441d7dba4f1c47fdbe10d83fd30247979cb0214d867d5c976b0b9425b0987f2a",
+    "newSHA256": "0a1e33ca57dd13753f33100e8d509ac11d9fbee61322243fb9ee4e48382002e1",
+    "bytes": 40940,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/visits/bogdanovich-5.webp",
+    "oldSHA256": "f9b2a6db03845f50896deff4c94fe53a48f4f65225f864a6d1f932d4a45cb44d",
+    "newSHA256": "f44faf9c9fbc576b18b485f0177f231daa9c091ff98efa0a7de78bf65c0cb657",
+    "bytes": 69454,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/visits/bogdanovich-5-night.webp",
+    "oldSHA256": "b6022223d72a7abd20418bedf9fb57866499e96426490f15ad585aeafc21324d",
+    "newSHA256": "cf3af59042c4aef1142dabc9c74874c1b84826c0c75714577b83ad917c0c0f3f",
+    "bytes": 43644,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/visits/bogdanovich-6.webp",
+    "oldSHA256": "f68b6a0ee1c68cf60b93b8d5857f23a9c23aa97bf4596f8568db754ef0dfe886",
+    "newSHA256": "f08bdc679e0e2e5357f076a60d18959280206203fb7d79a4bd18c87e62a0d8dd",
+    "bytes": 55466,
+    "pixels": [
+      1280,
+      800
+    ]
+  },
+  {
+    "path": "public/visits/bogdanovich-6-night.webp",
+    "oldSHA256": "b712a359a342a0aff2f28bab99c9beaae26484bdb93591db2cfbb3206cf117fc",
+    "newSHA256": "28d4bd3f7a4a90b905de3b08f748d82c0996fb903dec7dd029458285017d0a89",
+    "bytes": 42948,
+    "pixels": [
+      1280,
+      800
+    ]
+  }
+]

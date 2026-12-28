@@ -1,0 +1,151 @@
+{
+  "legend": "МУЗЕЙ М. БАГДАНОВІЧА",
+  "characterSlots": 18,
+  "steps": [
+    {
+      "tread": 1,
+      "top": 0.6,
+      "grid": 2093,
+      "clearance": [
+        0.61325,
+        0.72325
+      ],
+      "closestBurial": 0.03475
+    },
+    {
+      "tread": 2,
+      "top": 0.475,
+      "grid": 2093,
+      "clearance": [
+        0.48218,
+        0.59218
+      ],
+      "closestBurial": 0.04082
+    },
+    {
+      "tread": 3,
+      "top": 0.35,
+      "grid": 2093,
+      "clearance": [
+        0.35111,
+        0.46111
+      ],
+      "closestBurial": 0.04689
+    },
+    {
+      "tread": 4,
+      "top": 0.225,
+      "grid": 2093,
+      "clearance": [
+        0.22005,
+        0.33005
+      ],
+      "closestBurial": 0.05295
+    },
+    {
+      "tread": 5,
+      "top": 0.1,
+      "grid": 2093,
+      "clearance": [
+        0.08898,
+        0.19898
+      ],
+      "closestBurial": 0.05902
+    }
+  ],
+  "attachment": [
+    {
+      "post": -1.25989,
+      "inPost": 5,
+      "depthDeviation": 0
+    },
+    {
+      "post": -0.83992,
+      "inPost": 4,
+      "depthDeviation": 0
+    },
+    {
+      "post": -0.83992,
+      "inPost": 4,
+      "depthDeviation": 0
+    },
+    {
+      "post": -0.41996,
+      "inPost": 4,
+      "depthDeviation": 0
+    },
+    {
+      "post": -0.41996,
+      "inPost": 4,
+      "depthDeviation": 0
+    },
+    {
+      "post": 0,
+      "inPost": 4,
+      "depthDeviation": 0
+    },
+    {
+      "post": 0,
+      "inPost": 4,
+      "depthDeviation": 0
+    },
+    {
+      "post": 0.41996,
+      "inPost": 4,
+      "depthDeviation": 0
+    },
+    {
+      "post": 0.41996,
+      "inPost": 4,
+      "depthDeviation": 0
+    },
+    {
+      "post": 0.83992,
+      "inPost": 4,
+      "depthDeviation": 0
+    },
+    {
+      "post": 0.83992,
+      "inPost": 4,
+      "depthDeviation": 0
+    },
+    {
+      "post": 1.25989,
+      "inPost": 5,
+      "depthDeviation": 0
+    }
+  ],
+  "railDepth": 2.32,
+  "screens": [
+    {
+      "frame": [
+        390,
+        362.90625
+      ],
+      "signLetterSize": 13.81637,
+      "leftGap": 15.17541,
+      "rightGap": 15.15452,
+      "stepJoinBottom": 263.85882
+    },
+    {
+      "frame": [
+        918,
+        875
+      ],
+      "signLetterSize": 32.52162,
+      "leftGap": 35.72058,
+      "rightGap": 35.67142,
+      "stepJoinBottom": 631.47033
+    },
+    {
+      "frame": [
+        1280,
+        800
+      ],
+      "signLetterSize": 40.01567,
+      "leftGap": 43.95178,
+      "rightGap": 43.89129,
+      "stepJoinBottom": 638.6675
+    }
+  ]
+}

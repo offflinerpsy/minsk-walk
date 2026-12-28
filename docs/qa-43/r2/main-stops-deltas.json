@@ -1,0 +1,66 @@
+[
+  {
+    "file": "public/street/bogdanovich.jpg",
+    "originalSHA256": "90d2f194e93924818b02f40dfd5cef1d93ad79a3e000b5adeb1df4e17a9d0631",
+    "newSHA256": "f876e210cfcf2f33ff6e3f5ca81066f893b374a8f726954de824ecbabffc42f5",
+    "imageSize": [
+      1280,
+      800
+    ],
+    "numPixelsOver8Luminance": 323411,
+    "boundingBox": [
+      0,
+      79,
+      1280,
+      800
+    ]
+  },
+  {
+    "file": "public/night/street/bogdanovich.webp",
+    "originalSHA256": "caede353b62495ffb7e965af617c71434361d1fd0cd84bf03bbf1013378cb871",
+    "newSHA256": "7267c60f2164218400b6b24ba0d6b58c02ea570588bda525d143fdb24caf88a2",
+    "imageSize": [
+      1280,
+      800
+    ],
+    "numPixelsOver8Luminance": 213699,
+    "boundingBox": [
+      0,
+      0,
+      1280,
+      800
+    ]
+  },
+  {
+    "file": "public/views/bogdanovich.jpg",
+    "originalSHA256": "ca86337cc25d59761f65915d14af3f9948c96814361c8494e1312d2f30c8032e",
+    "newSHA256": "c0b213d468c74b10c049a0b0e6a13855ff0ecf7a56687484d24dccd9f2a47187",
+    "imageSize": [
+      1280,
+      800
+    ],
+    "numPixelsOver8Luminance": 400258,
+    "boundingBox": [
+      0,
+      0,
+      1280,
+      800
+    ]
+  },
+  {
+    "file": "public/night/views/bogdanovich.webp",
+    "originalSHA256": "a22233ede1ae3e4082e8875baf8574be24d5acc4d4190b9dbdc4fadab2831f46",
+    "newSHA256": "94be3d6418c12ac5c7537afbbf5bab62a81655bceb71c69be1a2c907e9577ee9",
+    "imageSize": [
+      1280,
+      800
+    ],
+    "numPixelsOver8Luminance": 210189,
+    "boundingBox": [
+      0,
+      0,
+      1280,
+      800
+    ]
+  }
+]
