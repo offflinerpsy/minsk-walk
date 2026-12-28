@@ -433,7 +433,7 @@ export function addLife(scene, city, ground) {
   farTorso.name = 'Distant pedestrians'
   rims.name = 'Rolling wheels'
   let phase = 0
-  const update = (seconds, camera) => {
+  const update = (seconds, camera, clearTrafficWithin = 0) => {
     for (const mesh of batches) mesh.count = 0
     cars.length = people.length = 0
     camera.updateWorldMatrix(true, false)
@@ -533,6 +533,11 @@ export function addLife(scene, city, ground) {
             (distance - (a.bus ? 4.5 : car ? 2.2 : 0.95)) * 2,
           ),
         )
+        // Exhibit-only sightline: do not freeze a route or remove an actor from the
+        // city. Fade its entire vehicle (shadow and lamps included) as it approaches
+        // the foreground of the fixed photograph-comparison camera.
+        if (clearTrafficWithin && car)
+          a.reveal *= Math.max(0, Math.min(1, (Math.sqrt(flat) - clearTrafficWithin) / 8))
         if (!a.reveal || (city === map && (!pass(x, z) || (!car && blockedSurface(x, z))))) continue
         if (car) cars.push(a)
         else people.push(a)

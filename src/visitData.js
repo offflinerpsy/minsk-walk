@@ -1,3 +1,4 @@
+import gostiny from '../data/visit-gostiny-dvor.json' with { type: 'json' }
 import opera from '../data/visit-opera.json' with { type: 'json' }
 import hall from '../data/visit-town-hall.json' with { type: 'json' }
 import church from '../data/visit-red-church.json' with { type: 'json' }
@@ -33,7 +34,10 @@ function prepare(raw) {
     license,
     credit,
   }
-  const photos = [hero, ...raw.photos, ...(extras[raw.id] ?? [])]
+  // Keep the cover first, retaining a visit-specific caption/date if the
+  // atlas identifies the same source. Never duplicate a comparison image.
+  const coverNote = raw.photos.find(f => f.photo === hero.photo && decodeURIComponent(f.source) === decodeURIComponent(hero.source))
+  const photos = [coverNote ? {...hero, ...coverNote} : hero, ...raw.photos, ...(extras[raw.id] ?? [])]
   return {
     ...raw,
     cover: raw.id === 'station' ? 'gallery/station-evening.jpg' : p.photo,
@@ -54,7 +58,7 @@ function prepare(raw) {
       p.lon,
   }
 }
-export const visits = [station, gates, church, hall, opera].map(prepare)
+export const visits = [station, gates, church, hall, opera, gostiny].map(prepare)
 export const visitFor = (id) => visits.find((v) => v.id === id)
 export function pairedView(v, photo, angle) {
   const file = v.photos[photo].photo

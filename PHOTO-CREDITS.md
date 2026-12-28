@@ -102,3 +102,19 @@
 | Ворота Минска | [Если встать под карнизом](public/gallery/gates-sculptures.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2.jpg>) |
 | Ворота Минска | [Из зала вокзала](public/gallery/gates-through-glass.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2_%D0%B2%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4_%D0%B7_%D0%B2%D0%B0%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0.jpg>) |
 | Ворота Минска | [Улица перед башнями](public/gallery/gates-square.jpg) | Wowan1978 · 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:Gate_of_Minsk_architectural_ensemble_at_Pryvakzalnaya_Square.jpg>) |
+
+<a id="gostiny39-photo-credits"></a>
+
+## Гостиный двор · пешеходный визит № 39
+
+Оригинальные фотографии не использованы как текстуры. Даты — по карточкам фотографов. Полные кадры без кадрирования, JPEG меньшего размера; сохранены указанные условия, в том числе ShareAlike. Права на отдельно изображённые произведения не выводились из лицензий фотографов; рисунки, вывески и современное оформление не воспроизводили.
+
+| Копия | Автор, дата | Страница оригинала | Лицензия | Размер использованного JPEG |
+|---|---|---|---|---|
+| [Корпуса у площади](public/gallery/gostiny-approach.jpg) | Anna Chervonets, 27.09.2012 | [Commons](<https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB._%D0%A1%D0%B2%D0%B0%D0%B1%D0%BE%D0%B4%D1%8B,_2,_4,_8.JPG>) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 1400×933; уменьшено, JPEG |
+| [Четыре колонны](public/gallery/gostiny-portico.jpg) | Чаховіч Уладзіслаў, 06.10.2018 | [Commons](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%93%D0%B0%D1%81%D1%86%D1%96%D0%BD%D1%8B_%D0%B4%D0%B2%D0%BE%D1%80._%D0%9F%D0%BE%D1%80%D1%86%D1%96%D0%BA_(01).jpg>) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 900×1200; уменьшено, JPEG |
+| [Угол у Ратуши](public/gallery/gostiny-turn.jpg) | Anna Chervonets, 27.09.2012 | [Commons](<https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB._%D0%A1%D0%B2%D0%B0%D0%B1%D0%BE%D0%B4%D1%8B,_2,_4,_8_-1.JPG>) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 1400×933; уменьшено, JPEG |
+| [Витрины и балконы № 4](public/gallery/gostiny-balconies.jpg) | Ludvig14, 04.08.2018 | [Commons](<https://commons.wikimedia.org/wiki/File:Minsk_SvobodySquare4_001_1601.jpg>) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 1400×933; уменьшено, JPEG |
+| [Вдоль витрин ночью](public/gallery/gostiny-night-oblique.jpg) | Чаховіч Уладзіслаў, 11.01.2022 | [Commons](<https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%87%D0%BD%D1%8B_%D0%B7%D1%96%D0%BC%D0%BE%D0%B2%D1%8B_%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%92%D0%B5%D1%80%D1%85%D0%BD%D1%96_%D0%93%D0%BE%D1%80%D0%B0%D0%B4._2022_(14).jpg>) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 900×1200; уменьшено, JPEG |
+| [Вид с пешеходной площади](public/gallery/gostiny-promenade.jpg) | Homoatrox, 12.08.2019 | [Commons](<https://commons.wikimedia.org/wiki/File:Hasciny_dvor_(Minsk)_p01.jpg>) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 1400×933; уменьшено, JPEG |
+| [Торговый фасад № 4 с другого тротуара](public/photos/gostiny-dvor.jpg) | Ludvig14, 04.08.2018 | [Commons](<https://commons.wikimedia.org/wiki/File:Minsk_SvobodySquare4_001_1603.jpg>) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 960×574; готовая копия из проекта |

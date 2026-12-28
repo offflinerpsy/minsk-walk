@@ -4,6 +4,13 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  'gostiny-dvor': {
+    1: [{ label: 'К портику', to: 2, at: [-55,327,5.2], beside: true }],
+    2: [{ label: 'Обойти угол', to: 3, at: [-65.1, 300.4, 6.25], beside: true, extraShift: 26 }],
+    3: [{ label: 'Весь фасад', to: 4, at: [-95.0, 343, 6.6], beside: true }],
+    4: [{ label: 'К витринам', to: 5, at: [-110.75, 312.75, 9.0], beside: true, narrowShift: 72, shiftBelow: 475 }],
+    5: [{ label: 'Отойти', to: 4, beside: true }],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },
@@ -72,7 +79,16 @@ export function placeSpots(host, v, index, camera, choose) {
   const used = []
   for (const s of spots) {
     const pos = projectSpot(v, s, lens)
-    const x = Math.round((width + pos.x * w) / 2),
+    // Adjacent annotation, not a sticker on the exhibit. Reserve the label as well
+    // as the button; scale with the rendered view (letterboxed in fallback).
+    const offset = s.beside ? Math.min(178, Math.max(88, w * 0.17)) : 0
+    const anchorX = Math.round((width + pos.x * w) / 2 - offset)
+    // Clear the projected outer column / dome as well as their centres. Keep
+    // the adjacent label on screen without pulling an offscreen anchor into view.
+    // The shopfront label sits on opposite sides of the dome near this breakpoint;
+    // sliding between the two positions would cover it.
+    const shift = s.extraShift ?? (width < s.shiftBelow ? s.narrowShift : 0)
+    const x = shift && anchorX >= 28 ? Math.max(Math.min(48, anchorX), anchorX - shift) : anchorX,
       y = Math.round((height - pos.y * h) / 2)
     if (pos.z > 1 || pos.z < 0 || x < 28 || x > width - 32 || y < 24 || y > height - 69) continue
     if ((x > width - 84 && Math.abs(y - height * 0.46) < 99) || (y < 68 && (x < 163 || x > width - 175)))

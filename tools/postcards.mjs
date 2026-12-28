@@ -27,6 +27,7 @@ const views = visit
       views.map((s, i) => ({
         id: id + '-' + (i + 1),
         pose: s.pose,
+        clearTrafficWithin: s.clearTrafficWithin,
         air: s.pose[2] > 5 && !s.interior,
       })),
     )
