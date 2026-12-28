@@ -3,6 +3,7 @@
 // hand-shifted tile. The OSM walls/roof behind the study remain in place.
 import * as T from 'three'
 import { ground } from './geo.js'
+import { roadHeight } from './curbs.js'
 const cube = new T.BoxGeometry(),
   circle = new T.CylinderGeometry(1, 1, 1, 24)
 const chalk = 0xf2eadc,
@@ -43,6 +44,10 @@ export function musicLaneElevation(id, x, z, X, Z, base) {
     u = (X - x) / W,
     v = (Z - z) / W
   const level = (a, d) => ground(mx - u * a + v * d, mz - v * a - u * d) - base
+  // The map colour is painted on TWO flat triangles per height-map cell.
+  // ground() is bilinear inside a cell and can differ from that exact mesh;
+  // at a threshold, interpolate the same diagonal as THREE.PlaneGeometry.
+  const paving = (a, d) => roadHeight(mx - u*a + v*d, mz - v*a - u*d) - base
   const add = (geo, col, a, y, d, w, h, t) => {
     if (!mat.has(col)) mat.set(col, new T.MeshLambertMaterial({ color: col }))
     const m = new T.Mesh(geo, mat.get(col))
@@ -108,10 +113,10 @@ export function musicLaneElevation(id, x, z, X, Z, base) {
         beam(a - w / 2, y + dir * h * 0.4, a + w / 2, y - dir * h * 0.4, d + 0.33, 0.03, 0.033, iron)
     }
   }
-  function door(a, bottom, d, w, h) {
+  function door(a, bottom, d, w, h, flush = false) {
     box(a, bottom + h * 0.5, d, w + 0.36, h + 0.3, 0.22, chalk)
     box(a, bottom + h * 0.5, d + 0.128, w, h, 0.092, iron)
-    box(a, bottom + h * 0.5, d + 0.152, w - 0.13, h - 0.11, 0.06, oak)
+    box(a, bottom + h * 0.5, d + 0.152, w - 0.13, flush ? h : h - 0.11, 0.06, oak)
     for (const i of [-1, 1])
       for (const k of [0.27, 0.72])
         box(a + i * w * 0.22, bottom + h * k, d + 0.2, w * 0.32, h * 0.33, 0.038, 0x433128)
@@ -228,7 +233,7 @@ export function musicLaneElevation(id, x, z, X, Z, base) {
         const a = -W / 2 + ((i + 0.5) * W) / 9
         const isDoor = i === 0 || i === 6
         if (isDoor) {
-          const y = level(a, 1.13) + 0.26
+          const y = Math.max(paving(a - 0.91, 1.32), paving(a + 0.91, 1.32)) + 0.26
           door(a, y, 0.17, 1.13, 2.29)
           const top = y + 2.95
           for (const dir of [-1, 1]) {
@@ -238,13 +243,28 @@ export function musicLaneElevation(id, x, z, X, Z, base) {
           triangle(a, top - 0.34, 1.29, 2.32, 0.64, 0.11, 0x4e4741)
           for (const s of [-1, 1]) beam(a + s * 1.02, top - 0.31, a, top + 0.31, 1.37, 0.06, 0.1, iron)
           for (let j = 0; j < 3; j++) bed(a, y - j * 0.092, 0.63 + j * 0.26, 1.82, 0.34, 0x917867)
+          // The two side rails are fixed THROUGH the middle tread, not in
+          // air outside its 0.91 m half-width. Their outer ends stay on the street side.
           for (const side of [-1, 1]) {
-            const F = a + side * 0.98
-            box(F, y + 0.52, 0.85, 0.045, 0.96, 0.05, iron)
+            const F = a + side * 0.79, bottom = y - 0.092
+            slab(F, bottom, y + 0.98, 0.87, 0.045, 0.05, iron)
             box(F, y + 0.95, 0.93, 0.055, 0.059, 1.2, iron)
           }
+          // The lateral rail in the reference stands on a low masonry curb.
+          // Deform a local solid at its four feet so it follows the actual slope
+          // instead of interpolating the centreline or adding a level plinth.
+          const kerb = cube.clone(), pts = kerb.attributes.position
+          for (let k=0; k<pts.count; k++) {
+            const A = a+2.13+pts.getX(k)*1.74, D = 1.11+pts.getZ(k)*0.19
+            pts.setXYZ(k, A, paving(A,D)+(pts.getY(k)>0 ? 0.11 : -0.018), D)
+          }
+          pts.needsUpdate=true
+          kerb.computeVertexNormals()
+          add(kerb,0x947665,0,0,0,1,1,1)
           for (let j = 0; j < 6; j++) {
-            box(a + 1.38 + j * 0.3, y + 0.42, 1.11, 0.029, 0.87, 0.034, iron)
+            const A = a+1.38+j*0.3
+            // 5 mm insertion accommodates the sloping corners of the post and curb.
+            slab(A, paving(A,1.11)+0.105, y+0.87, 1.11, 0.029, 0.034, iron)
           }
           box(a + 2.13, y + 0.87, 1.11, 1.64, 0.063, 0.066, iron)
         } else {
@@ -270,7 +290,11 @@ export function musicLaneElevation(id, x, z, X, Z, base) {
     box(0, H - 0.1, 0.07, W + 0.01, 0.2, 0.36, chalk)
     box(0, H + 0.09, 0.1, W + 0.06, 0.13, 0.43, chalk)
     if (part === 'corner') {
-      door(0, 0.97, 0.17, 1.21, 2.21)
+      // Photograph: the door meets the paving directly. The stone sill stays
+      // inside the reveal; do not put a conjectural stair out on the street.
+      const sill = Math.max(paving(-0.61,0.322),paving(0.61,0.322))+0.007
+      door(0, sill, 0.17, 1.21, 2.21, true)
+      bed(0, sill, 0.31, 1.26, 0.17, 0xa39886)
       door(0, 3.51, 0.16, 1.11, 2.21)
       box(0, 3.45, 0.42, W + 0.08, 0.22, 0.87, cream)
       for (let i = -5; i <= 5; i++) box(i * 0.204, 3.94, 0.85, 0.032, 0.86, 0.035, iron)

@@ -1,5 +1,5 @@
 {
-  "build": "6fbfc77fbf1c4bbdb7c792297917a5bd28d03bd225519ce41dc51209cb9e11fc",
+  "build": "a087ca8041fe83c7cb81eca8aaa46f0adb0f427492d4d1c6b2bf057ae3070995",
   "cards": {
     "day / aerial": "a2d14562e8c13a3e8533bb53fdfbff6b74a95e5e5c469a3c66e1ab4423a613ed",
     "day / pedestrian": "ff68a2de14e618e46b55b5e3791080372be39fbfc0e0763e8f68e6e864fa63f5",
@@ -25,8 +25,8 @@
     },
     "focus": {
       "fg": "rgb(255, 255, 255)",
-      "bg": "rgb(12, 49, 45)",
-      "ratio": 14.0670535864321
+      "bg": "rgb(17, 58, 53)",
+      "ratio": 12.49654231544858
     }
   },
   "keyboard": "Tab → Enter → Space: виды 1 → 2 → 3; после Enter фокус остался на кнопке",

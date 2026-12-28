@@ -38,3 +38,19 @@ for index, view in enumerate(data["views"], 1):
             sheet.paste(img, (x + (483-img.width)//2, y + (308-img.height)//2))
     draw.text((18,411), credit + "  ·  фото: Wikimedia Commons; источник и обработка — в music44.md.", font=font(16), fill="#d9e1df")
     sheet.save(out / f"{index:02d}.jpg", quality=88, optimize=True)
+
+# Extra close-up, independent of the public visitor cameras. IKS's full view
+# remains accessible as photo 1; the numbers below are pixels in its 960×720 preview.
+near = out.parent / 'music-1-sill.webp'
+if near.exists() and near.with_name('music-1-sill-night.webp').exists():
+    sheet = Image.new('RGB', (1200,370), '#172025'); d = ImageDraw.Draw(sheet)
+    d.text((16,10),'Дом №1 · низ двери и наклон мощения',font=font(25,True),fill='white')
+    for i,(name,file) in enumerate([('IKS, 2016 · фрагмент',ROOT/'public/gallery/music-corner.jpg'),('Модель · день',near),('Модель · ночь',near.with_name('music-1-sill-night.webp'))]):
+        x = 12+i*396; d.text((x,53),name,font=font(16,True),fill='#d9e1df')
+        with Image.open(file) as raw:
+            img=ImageOps.exif_transpose(raw).convert('RGB')
+            if not i: img=img.crop((642,430,879,691))
+            img.thumbnail((380,235),Image.Resampling.LANCZOS)
+            sheet.paste(img,(x+(380-img.width)//2,83+(235-img.height)//2))
+    d.text((16,336),'Фотография: IKS / Wikimedia Commons, CC BY-SA 4.0. Источник и границы кадрирования — в R2.md.',font=font(15),fill='#c6d6d7')
+    sheet.save(out/'01-sill.jpg', quality=88, optimize=True)

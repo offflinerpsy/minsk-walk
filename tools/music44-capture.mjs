@@ -1,5 +1,5 @@
 // Capture the 8 street studies plus the ordinary map in a single local
-// Chromium/SwiftShader session. Writes only these 20 static images.
+// Chromium/SwiftShader session. Writes 20 static images, or two QA-only close-ups with --sill.
 import { build } from 'esbuild'
 import { spawn } from 'node:child_process'
 import { mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs'
@@ -9,10 +9,14 @@ import { createInterface } from 'node:readline'
 import visit from '../data/visit-music.json' with { type: 'json' }
 const work = mkdtempSync(join(tmpdir(), 'minsk-music-')),
   files = []
-const v = visit.views.map((p, i) => ({ id: 'music-' + (i + 1), pose: p.pose, quiet: true, air: false }))
+// Optional QA-only near view: the original corner remains
+// available in its street context at angle 1. This second camera stays on
+// the same pavement and enlarges the jamb-to-paving joint without digital zoom.
+const near = process.argv.includes('--sill')
+const v = near ? [{id:'music-1-sill',pose:[58.9,267.97,1.65,61.49,266.13,0.65],minFov:62,quiet:true,air:false}] : visit.views.map((p, i) => ({ id: 'music-' + (i + 1), pose: p.pose, minFov: p.minFov || 0, quiet: true, air: false }))
 for (const phase of [0, 2]) {
-  for (const p of v) files.push(['public/visits/' + p.id + (phase ? '-night' : '') + '.webp', p.id, 'webp'])
-  for (const prefix of ['views', 'street'])
+  for (const p of v) files.push([(near ? 'docs/evidence/music44/' : 'public/visits/') + p.id + (phase ? '-night' : '') + '.webp', p.id, 'webp'])
+  if (!near) for (const prefix of ['views', 'street'])
     files.push([
       'public/' + (phase ? 'night/' : '') + prefix + '/music.' + (phase ? 'webp' : 'jpg'),
       'music',
@@ -30,7 +34,7 @@ for(const phase of [0,2]){
   await w.renderFrames(${JSON.stringify(v)},false,phase)
   // renderFrames may be called more than once; restore ordinary street life.
   w.resetInspection()
-  for(const street of [false,true])await w.renderFrames([points.find(p=>p.id==='music')],street,phase)
+  if(!${near})for(const street of [false,true])await w.renderFrames([points.find(p=>p.id==='music')],street,phase)
 }`,
   },
   bundle: true,

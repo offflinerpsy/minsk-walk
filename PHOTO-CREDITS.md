@@ -106,3 +106,5 @@
 ## Музыкальный переулок: пять снимков, авторы и обработка
 
 [Источники и пары по каждому ракурсу](docs/music44.md) · [проверка улицы, спуска и оригиналов](docs/music-photo-sources.md).
+
+- Музыкальный переулок №5: This is Andy, 04.01.2018, [карточка](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_5_%282%29.jpg), [исходник](https://upload.wikimedia.org/wikipedia/commons/8/87/%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_5_%282%29.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). gallery/music-andy.jpg уменьшен, gallery/music-andy-portal.jpg кадрирован и уменьшен. Лицензия фотографий не изменена.

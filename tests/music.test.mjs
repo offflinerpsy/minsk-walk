@@ -57,6 +57,30 @@ test('Music: photo references, details, licensed media and links in every outdoo
   for (const p of v.photos) {
     assert.ok(p.credit && p.year && p.license && new URL(p.original).protocol === 'https:')
   }
-  assert.equal(v.photos.length, 5)
+  assert.equal(v.photos.length, 6)
   assert.equal(v.videos.length, 1)
+})
+
+import { measured } from '../tools/music44-contact.mjs'
+test('Every foot at both #3 entrance railings contacts a real tread or low masonry support at all corners', () => {
+  assert.equal(measured.railPosts,16)
+  assert.equal(measured.contacts.length,17)
+  assert.equal(measured.footprintSamples,85)
+  for(const row of measured.contacts) for(const s of row.samples){
+    assert.ok(s.signedGapMm<=0.01 && s.signedGapMm > -8, row.name+': '+s.signedGapMm+' mm')
+  }
+  assert.ok(measured.seatedMaxMm<=0.1,'all masonry feet continue to the triangulated terrain')
+})
+test('The corner door leaf meets its own sill along the whole width without an exterior step',()=>{
+  const sill=measured.contacts.find(r=>r.name==='#1/полотно-порог')
+  for(const point of sill.samples){
+    assert.ok(Math.abs(point.signedGapMm)<0.01)
+    assert.ok(point.supportTopY-point.terrainY>=-.003 && point.supportTopY-point.terrainY<.05)
+  }
+})
+test('The four revised cameras frame the named objects within the usable scene, including the separate poster camera',()=>{
+  for(const box of measured.screenBounds){
+    const low=box.height*(box.mode==='poster'?.01:.12),high=box.height*(box.mode==='poster'?.87:.78)
+    assert.ok(box.x[0]>box.width*.03 && box.x[1]<box.width*.91 && box.y[0]>low && box.y[1]<high,JSON.stringify(box))
+  }
 })

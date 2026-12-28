@@ -306,7 +306,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       image.alt = crop ? v.views[angle].compareAlt : (current.alt ?? current.title)
       image.src = photo() ? ASSETS[crop || current.photo] : poster(angle)
     } else if (reset) {
-      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit', !!v.quiet)
+      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit', !!v.quiet, current.minFov || 0)
     }
     if (reset) {
       shiftX = shiftY = 0

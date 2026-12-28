@@ -1,0 +1,143 @@
+{
+  "which": "music",
+  "observations": {
+    "posts": [
+      {
+        "localX": -13.030391,
+        "bottomY": 9.166215,
+        "terrainY": 8.977964,
+        "surfaceY": 9.166215,
+        "bottomMinusSurfaceM": 0,
+        "surfaceMesh": "917867"
+      },
+      {
+        "localX": -11.450391,
+        "bottomY": 9.166215,
+        "terrainY": 8.929223,
+        "surfaceY": 9.166215,
+        "bottomMinusSurfaceM": 0,
+        "surfaceMesh": "917867"
+      },
+      {
+        "localX": -10.860391,
+        "bottomY": 9.024848,
+        "terrainY": 8.919848,
+        "surfaceY": 9.029848,
+        "bottomMinusSurfaceM": -0.005,
+        "surfaceMesh": "947665"
+      },
+      {
+        "localX": -10.560391,
+        "bottomY": 9.015594,
+        "terrainY": 8.910594,
+        "surfaceY": 9.020594,
+        "bottomMinusSurfaceM": -0.005,
+        "surfaceMesh": "947665"
+      },
+      {
+        "localX": -10.260391,
+        "bottomY": 9.006339,
+        "terrainY": 8.901339,
+        "surfaceY": 9.011339,
+        "bottomMinusSurfaceM": -0.005,
+        "surfaceMesh": "947665"
+      },
+      {
+        "localX": -9.960391,
+        "bottomY": 8.997085,
+        "terrainY": 8.892085,
+        "surfaceY": 9.002085,
+        "bottomMinusSurfaceM": -0.005,
+        "surfaceMesh": "947665"
+      },
+      {
+        "localX": -9.660391,
+        "bottomY": 8.98783,
+        "terrainY": 8.88283,
+        "surfaceY": 8.99283,
+        "bottomMinusSurfaceM": -0.005,
+        "surfaceMesh": "947665"
+      },
+      {
+        "localX": -9.360391,
+        "bottomY": 8.978575,
+        "terrainY": 8.873575,
+        "surfaceY": 8.983575,
+        "bottomMinusSurfaceM": -0.005,
+        "surfaceMesh": "947665"
+      },
+      {
+        "localX": 5.330195,
+        "bottomY": 8.555117,
+        "terrainY": 8.363492,
+        "surfaceY": 8.555117,
+        "bottomMinusSurfaceM": 0,
+        "surfaceMesh": "917867"
+      },
+      {
+        "localX": 6.910195,
+        "bottomY": 8.555117,
+        "terrainY": 8.306627,
+        "surfaceY": 8.555117,
+        "bottomMinusSurfaceM": 0,
+        "surfaceMesh": "917867"
+      },
+      {
+        "localX": 7.500195,
+        "bottomY": 8.40069,
+        "terrainY": 8.29569,
+        "surfaceY": 8.405199,
+        "bottomMinusSurfaceM": -0.004509,
+        "surfaceMesh": "947665"
+      },
+      {
+        "localX": 7.800195,
+        "bottomY": 8.389893,
+        "terrainY": 8.284893,
+        "surfaceY": 8.393175,
+        "bottomMinusSurfaceM": -0.003282,
+        "surfaceMesh": "947665"
+      },
+      {
+        "localX": 8.100195,
+        "bottomY": 8.377742,
+        "terrainY": 8.272742,
+        "surfaceY": 8.381151,
+        "bottomMinusSurfaceM": -0.003409,
+        "surfaceMesh": "947665"
+      },
+      {
+        "localX": 8.400195,
+        "bottomY": 8.365106,
+        "terrainY": 8.260106,
+        "surfaceY": 8.369043,
+        "bottomMinusSurfaceM": -0.003936,
+        "surfaceMesh": "947665"
+      },
+      {
+        "localX": 8.700195,
+        "bottomY": 8.352471,
+        "terrainY": 8.247471,
+        "surfaceY": 8.35685,
+        "bottomMinusSurfaceM": -0.004379,
+        "surfaceMesh": "947665"
+      },
+      {
+        "localX": 9.000195,
+        "bottomY": 8.339835,
+        "terrainY": 8.234835,
+        "surfaceY": 8.344657,
+        "bottomMinusSurfaceM": -0.004823,
+        "surfaceMesh": "947665"
+      }
+    ],
+    "door": {
+      "localX": 0,
+      "bottomY": 9.8604,
+      "terrainY": 9.837145,
+      "surfaceY": 9.8604,
+      "bottomMinusSurfaceM": 0,
+      "surfaceMesh": "a39886"
+    }
+  }
+}
