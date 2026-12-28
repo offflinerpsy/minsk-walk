@@ -1,7 +1,7 @@
 // Emit deterministic *walked* close-up poses for the normal 2.7 cm input
-// in the review. Render through tools/postcards.mjs, never changing game views.
+// in the review. Render through tools/check-manor-facade-frames.mjs, never changing game views.
 import assert from 'node:assert/strict'
-import {surface,ground,walkStep} from '../src/geo.js'
+import {surface,walkStep} from '../src/geo.js'
 import {toStreet} from '../src/manorSite.js'
 const poses=[]
 for(const [id,u,sign] of [['door',0,1],['left-window',-6.7,1]]){
@@ -23,6 +23,7 @@ for(const [id,u,sign] of [['door',0,1],['left-window',-6.7,1]]){
  // Looking obliquely along the jamb distinguishes the front face and recess,
  // which would fill almost the entire frame when looking straight ahead.
  const aim=toStreet(u+sign*2.6, v-1.0)
- poses.push({id,local:[u,v],lastFullStepV:finalStepV,firstBlockedV:blocked,eye:y,pose:[...p,y-ground(...p),...aim,y-.05-ground(...aim)]})
+ // startWorld.present interprets BOTH heights relative to the walking surface.
+ poses.push({id,local:[u,v],lastFullStepV:finalStepV,firstBlockedV:blocked,eye:y,pose:[...p,1.77,...aim,y-.05-surface(...aim)]})
 }
 console.log(JSON.stringify(poses,null,2))

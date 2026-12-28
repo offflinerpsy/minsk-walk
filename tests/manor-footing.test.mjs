@@ -204,7 +204,11 @@ test('Both close-up capture origins straddle the true walkable boundary to 0.01 
   assert.notEqual(walkStep(...from,surface(...from),...p),null)
   assert.equal(walkStep(...p,surface(...p),...b),null)
   assert(Math.hypot(s.pose[0]-p[0],s.pose[1]-p[1])<1e-8)
-  assert(Math.abs(ground(...p)+s.pose[2]-surface(...p)-playerEye)<1e-8)
+  // Playback uses surface(x,z) for BOTH pose offsets, not bare terrain.
+  const cameraY=surface(...p)+s.pose[2],targetY=surface(s.pose[3],s.pose[4])+s.pose[5]
+  assert(Math.abs(cameraY-s.eye)<1e-8 && Math.abs(cameraY-9.328)<1e-8)
+  assert(Math.abs(cameraY-surface(...p)-playerEye)<1e-8)
+  assert(Math.abs(targetY-(cameraY-.05))<1e-8)
   const clearance=v-frontAt(u,s.eye)
   for(const [width,height,fov] of [[1350,875,55],[390,844,68],[1600,900,55]]){
    const h=Math.tan(fov*Math.PI/360)
@@ -212,5 +216,35 @@ test('Both close-up capture origins straddle the true walkable boundary to 0.01 
    assert(remaining>.19)
    console.log('near-plane-sphere',JSON.stringify({id:s.id,width,height,fov,near:nearPlane,remaining:+remaining.toFixed(6)}))
   }
+ }
+})
+
+test('Four R4 frames bind post-draw camera, direction, walked origins and WebP bytes',async()=>{
+ const {readFile}=await import('node:fs/promises')
+ const {execFileSync}=await import('node:child_process')
+ const {fileURLToPath}=await import('node:url')
+ const {createHash}=await import('node:crypto')
+ const dir=new URL('../docs/evidence/manor-r3/',import.meta.url)
+ const shots=JSON.parse(await readFile(new URL('poses.json',dir)))
+ const generated=JSON.parse(execFileSync(process.execPath,[fileURLToPath(new URL('../tools/manor-facade-poses.mjs',import.meta.url))]))
+ assert.deepEqual(shots,generated)
+ const {frames,capture}=JSON.parse(await readFile(new URL('frames.json',dir)))
+ assert.equal(capture,'startWorld/offline/post-draw')
+ assert.deepEqual(frames.map(f=>[f.id,f.phase]),[['door',0],['left-window',0],['door',2],['left-window',2]])
+ assert.equal(new Set(frames.map(f=>f.sha256)).size,4)
+ for(const f of frames){
+  const {pose}=shots.find(s=>s.id===f.id)
+  const [x,z,,tx,tz]=pose
+  assert(Math.hypot(f.x-x,f.z-z)<1e-8)
+  assert(Math.abs(f.y-9.328)<1e-8 && Math.abs(f.eyeAboveSurface-1.77)<1e-8)
+  assert(Math.abs(f.y-surface(f.x,f.z)-1.77)<1e-8 && Math.abs(f.surface-surface(f.x,f.z))<1e-8)
+  assert(Math.abs(f.aimedY-9.278)<1e-8)
+  const aim=new T.Vector3(tx-x,-.05,tz-z).normalize()
+  assert(aim.distanceTo(new T.Vector3(...f.direction))<1e-8)
+  assert.deepEqual([f.width,f.height],[1280,800])
+  assert.equal(f.file,f.id+(f.phase===2?'-night':'')+'.webp')
+  const bytes=await readFile(new URL(f.file,dir))
+  assert.equal(bytes.toString('ascii',8,12),'WEBP')
+  assert.equal(createHash('sha256').update(bytes).digest('hex'),f.sha256)
  }
 })
