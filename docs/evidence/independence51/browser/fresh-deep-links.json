@@ -1,0 +1,212 @@
+{
+  "release": "98627b9d4a36f0c5a9c27c429d97e661b7e2afc114adb856f6f1fc0df8e75619",
+  "profiles": [
+    {
+      "width": 390,
+      "height": 844,
+      "rows": [
+        {
+          "requested": "?visit=independence&angle=1#independence",
+          "posterSHA256": "d593538a3f0dcdc3cd9211185a498fcc2bea2a75efb53a6b34f22a6c4ee83b06",
+          "angle": 1,
+          "title": "Со стороны проспекта",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К фасаду →"
+          ],
+          "url": "?visit=independence#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=2#independence",
+          "posterSHA256": "ff2593849acff29fdc451d62dad6c9c07b2b7205d55fec1322bd63bdf297b58e",
+          "angle": 2,
+          "title": "Между двумя крыльями",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Со стороны костёла →"
+          ],
+          "url": "?visit=independence&angle=2#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=3#independence",
+          "posterSHA256": "ed91112b135ef383817915a14be4577417fdfb2013e4361ede987f34f9e3a17c",
+          "angle": 3,
+          "title": "Со стороны Красного костёла",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Через сквер →"
+          ],
+          "url": "?visit=independence&angle=3#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=4#independence",
+          "posterSHA256": "59aa92ec8dd432720e7a9ef8ac3a2c2f71590bbb5d68dfcff331411037733222",
+          "angle": 4,
+          "title": "Обратно через сквер",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К фонтану →"
+          ],
+          "url": "?visit=independence&angle=4#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=5#independence",
+          "posterSHA256": "fd4d2ae7388ca9858c1dbbe049f8c367ab9b395f66d0f5d4e193eeba09c3c15a",
+          "angle": 5,
+          "title": "К фонтану по дорожке",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К борту →"
+          ],
+          "url": "?visit=independence&angle=5#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=6#independence",
+          "posterSHA256": "e684599eec4b666485623d479c36183f9f5b6dac2e6e8a8fe9a7b9c306337223",
+          "angle": 6,
+          "title": "На изгибе чаши",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К малым куполам →"
+          ],
+          "url": "?visit=independence&angle=6#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=7#independence",
+          "posterSHA256": "4ef6cc52d12bafcb01cb3e707dd229f7cc1c5fa06ddd550e2e4dd27040916552",
+          "angle": 7,
+          "title": "Фонари в перспективе",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К переплёту →"
+          ],
+          "url": "?visit=independence&angle=7#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=8#independence",
+          "posterSHA256": "1feb929b30d0189baa5d87250bd0318b41f89815474e952bfd565c0a97c3e5a7",
+          "angle": 8,
+          "title": "Переплёт и край клумбы",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К проспекту →"
+          ],
+          "url": "?visit=independence&angle=8#independence"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "rows": [
+        {
+          "requested": "?visit=independence&angle=1#independence",
+          "posterSHA256": "d593538a3f0dcdc3cd9211185a498fcc2bea2a75efb53a6b34f22a6c4ee83b06",
+          "angle": 1,
+          "title": "Со стороны проспекта",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К фасаду →"
+          ],
+          "url": "?visit=independence#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=2#independence",
+          "posterSHA256": "ff2593849acff29fdc451d62dad6c9c07b2b7205d55fec1322bd63bdf297b58e",
+          "angle": 2,
+          "title": "Между двумя крыльями",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Со стороны костёла →"
+          ],
+          "url": "?visit=independence&angle=2#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=3#independence",
+          "posterSHA256": "ed91112b135ef383817915a14be4577417fdfb2013e4361ede987f34f9e3a17c",
+          "angle": 3,
+          "title": "Со стороны Красного костёла",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Через сквер →"
+          ],
+          "url": "?visit=independence&angle=3#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=4#independence",
+          "posterSHA256": "59aa92ec8dd432720e7a9ef8ac3a2c2f71590bbb5d68dfcff331411037733222",
+          "angle": 4,
+          "title": "Обратно через сквер",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К фонтану →"
+          ],
+          "url": "?visit=independence&angle=4#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=5#independence",
+          "posterSHA256": "fd4d2ae7388ca9858c1dbbe049f8c367ab9b395f66d0f5d4e193eeba09c3c15a",
+          "angle": 5,
+          "title": "К фонтану по дорожке",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К борту →"
+          ],
+          "url": "?visit=independence&angle=5#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=6#independence",
+          "posterSHA256": "e684599eec4b666485623d479c36183f9f5b6dac2e6e8a8fe9a7b9c306337223",
+          "angle": 6,
+          "title": "На изгибе чаши",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К малым куполам →"
+          ],
+          "url": "?visit=independence&angle=6#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=7#independence",
+          "posterSHA256": "4ef6cc52d12bafcb01cb3e707dd229f7cc1c5fa06ddd550e2e4dd27040916552",
+          "angle": 7,
+          "title": "Фонари в перспективе",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К переплёту →"
+          ],
+          "url": "?visit=independence&angle=7#independence"
+        },
+        {
+          "requested": "?visit=independence&angle=8#independence",
+          "posterSHA256": "1feb929b30d0189baa5d87250bd0318b41f89815474e952bfd565c0a97c3e5a7",
+          "angle": 8,
+          "title": "Переплёт и край клумбы",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К проспекту →"
+          ],
+          "url": "?visit=independence&angle=8#independence"
+        }
+      ],
+      "exceptions": []
+    }
+  ],
+  "browser": "159.0.8154.112"
+}
