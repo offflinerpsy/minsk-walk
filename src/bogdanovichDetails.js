@@ -136,10 +136,65 @@ function neighbourGable(g,width) {
   }
   for(let i=1;i<8;i++) b('9a-front-baluster',iron,cx-hw+i*hw/4,(top+floor)/2,zf,.036,top-floor,.036)
   for(let i=0;i<=8;i++) b('9a-deck-open-iron',iron,cx-hw+i*hw/4,floor-.005,(zr+zf)/2,.046,.047,zf-zr)
-  // Fixed ladder on the outside of the wall, seen on both photos.
-  const lx=cx+.66, low=2.68
-  for(const dx of [-.20,.20]) b('9a-ladder-rail',iron,lx+dx,(floor+low)/2,.35,.040,floor-low,.045)
-  for(let y=low+.20;y<floor;y+=.37) b('9a-rung',iron,lx,y,.35,.40,.034,.039)
+  // P34/P38: the ladder hangs from the underside of the iron balcony and
+  // stands ahead of the narrow masonry pier, not on or inside a window.
+  const lx=.03, railZ=.65, low=2.68, railHalf=.23, railTop=floor-.04
+  // The cross-member intersects both returns at its ends and the deck slats
+  // above it. The two continuous stiles overlap it at their upper ends.
+  b('9a-landing-crossmember',iron,cx,floor-.065,railZ,2*hw+.035,.085,.075)
+  for(const dx of [-railHalf,railHalf]){
+    const x=lx+dx
+    b('9a-ladder-rail',iron,x,(railTop+low)/2,railZ,.055,railTop-low,.050)
+    for(const y of [3.49,5.43,7.13]){
+      b('9a-ladder-anchor-plate',iron,x,y,.235,.11,.15,.07)
+      b('9a-ladder-standoff',iron,x,y,(.236+railZ)/2,.05,.043,railZ-.236)
+    }
+  }
+  for(let y=low+.20;y<railTop-.12;y+=.37)
+    b('9a-rung',iron,lx,y,railZ,railHalf*2+.014,.045,.043)
+}
+
+// Curved window heads below the balcony, not semicircular fanlights. Both
+// 2020 photographs show two pairs, a head moulding following each opening
+// and a separate shallow arched hood higher up. All dimensions are estimates.
+function shortEndWindows(g,width){
+  const bottom=3.10, shoulder=5.64, rise=.22, half=.77, front=.095, depth=.20
+  const centres=[-.34,-.115,.115,.34].map(v=>v*width)
+  const wall=new T.Shape();wall.moveTo(-width/2,-.8);wall.lineTo(width/2,-.8)
+  wall.lineTo(width/2,8);wall.lineTo(-width/2,8);wall.closePath()
+  const opening=(Path,cx,h,y,head,r)=>{
+    const p=new Path();p.moveTo(cx-h,y);p.lineTo(cx-h,head)
+    p.quadraticCurveTo(cx,head+r*2,cx+h,head);p.lineTo(cx+h,y);p.closePath();return p
+  }
+  const headBand=(h1,h2,y,r,thick)=>{
+    const p=new T.Shape()
+    p.moveTo(-h1,y);p.quadraticCurveTo(0,y+2*r,h1,y)
+    p.lineTo(h2,y+thick);p.quadraticCurveTo(0,y+thick+2*r,-h2,y+thick)
+    p.closePath();return p
+  }
+  const solid=(name,color,shape,z,extrude)=>{
+    const part=box(g,color,0,0,z,1,1,1,new T.ExtrudeGeometry(shape,{depth:extrude,bevelEnabled:false,curveSegments:8}))
+    part.name=name;return part
+  }
+  const part=(name,color,x,y,z,w,h,d)=>{const m=box(g,color,x,y,z,w,h,d);m.name=name;return m}
+  for(const x of centres) wall.holes.push(opening(T.Path,x,half,bottom,shoulder,rise))
+  solid('9a-lower-wall-four-holes',ochre,wall,front-depth,depth)
+  for(const [i,x] of centres.entries()){
+    const named=(label,m)=>{m.name='9a-window-'+label;m.userData.bay=i+1;return m}
+    // The face of the sash is behind the wall. Offset its frame, then its
+    // glazing, so an oblique ray sees a real reveal, not a flat dark patch.
+    named('sash',solid('',0x5b463a,opening(T.Shape,x,half+.016,bottom-.014,shoulder+.008,rise),-.052,.03))
+    named('pane',solid('',glass,opening(T.Shape,x,half-.068,bottom+.075,shoulder-.069,rise),-.021,.016))
+    for(const side of [-1,1]) named('jamb',part('',cream,x+side*(half+.078), (shoulder+bottom)/2,front+.047,.156,shoulder-bottom,.100))
+    named('head',solid('',cream,headBand(half,half+.156,shoulder,rise,.156),front-.002,.100)).position.x=x
+    named('hood',solid('',cream,headBand(half+.13,half+.19,shoulder+.58,rise+.035,.120),front+.005,.146)).position.x=x
+    named('hood-lip',solid('',0xf8e2b5,headBand(half+.168,half+.198,shoulder+.679,rise+.035,.045),front+.082,.090)).position.x=x
+    named('sill',part('',0x9a8b76,x,bottom-.063,.199,2*half+.43,.126,.350))
+    named('mullion',part('',0x514238,x,(bottom+shoulder+rise)/2,.019,.055,shoulder+rise-bottom,.044))
+    for(const [height,thick] of [[shoulder-.52,.078],[bottom+.89,.048]])
+      named('crossbar',part('',0x514238,x,height,.020,2*half-.09,thick,.048))
+  }
+  part('9a-centre-pier',0xf1d29d,0,3.59,.121,.73,8.78,.20)
 }
 // Three observed faces of the neighbouring yellow house, not the museum facade.
 export function neighbourElevation(id,width,u,v) {
@@ -154,7 +209,8 @@ export function neighbourElevation(id,width,u,v) {
     b(0x4d4234,x,y,.344,.065,h,.045); b(0x4d4234,x,y+.12,.344,w,.065,.045)
     b(cream,x,y-h*.5-.11,.205,w+.46,.123,.34)
   }
-  b(ochre,0,3.60,-.04,width,8.8,.16)
+  if(shortEnd) shortEndWindows(g,width)
+  else b(ochre,0,3.60,-.04,width,8.8,.16)
   for(const y of [2.30,7.64,7.95]) b(cream,0,y,.13,width,.15,.32)
   for(const side of [-1,1]) b(cream,side*(width/2-.25),4.02,.18,.46,7.82,.37)
   if(!shortEnd) {
@@ -168,7 +224,6 @@ export function neighbourElevation(id,width,u,v) {
   } else {
     b(0x3b3731,width/2-.78,2.73,.20,.43,.49,.10)
     lettering(g,'9А',width/2-.78,2.64,.263,.028,cream)
-    for(const x of [-3.85,0,3.85]) win(x,4.67,1.35,2.65)
     neighbourGable(g,width)
   }
   function winDormer(x){b(0x352c29,x,8.67,.07,1.27,1.04,.09);b(glass,x,8.68,.123,1.08,.89,.065);b(0x53483c,x,8.68,.164,.067,.9,.025)}

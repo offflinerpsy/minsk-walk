@@ -1,0 +1,68 @@
+{
+  "units": "metres; axis aligned bounds in the actual short end local frame, conservative for curved trim; independent first-surface rays at y=4.48m with 5mm lateral sampling.",
+  "width": 14.803377992877165,
+  "firstSurfaceGlazedBays": [
+    {
+      "bay": 1,
+      "x1": -5.801689,
+      "x2": -4.261689
+    },
+    {
+      "bay": 2,
+      "x1": -2.471689,
+      "x2": -0.931689
+    },
+    {
+      "bay": 3,
+      "x1": 0.933311,
+      "x2": 2.473311
+    },
+    {
+      "bay": 4,
+      "x1": 4.263311,
+      "x2": 5.803311
+    }
+  ],
+  "windowParts": 44,
+  "ladderToWindowPairs": 1232,
+  "broadphaseIntersectingPairs": 0,
+  "minBoxClearance": 0.461458,
+  "rails": 2,
+  "rungs": 14,
+  "rungsMeetingBothRails": 14,
+  "railsToLandingCrossmember": [
+    true,
+    true
+  ],
+  "crossmemberToDeckSlats": 9,
+  "crossmemberToSideRims": 2,
+  "standoffsToRail": 6,
+  "standoffsToPlate": 6,
+  "platesToPier": 6,
+  "railBounds": [
+    {
+      "min": {
+        "x": -0.2275,
+        "y": 2.6800000000000006,
+        "z": 0.625
+      },
+      "max": {
+        "x": -0.17250000000000001,
+        "y": 7.9750000000000005,
+        "z": 0.675
+      }
+    },
+    {
+      "min": {
+        "x": 0.2325,
+        "y": 2.6800000000000006,
+        "z": 0.625
+      },
+      "max": {
+        "x": 0.28750000000000003,
+        "y": 7.9750000000000005,
+        "z": 0.675
+      }
+    }
+  ]
+}

@@ -1146,3 +1146,6 @@ body.vWide {
   outline-offset:2px;
   box-shadow:0 0 0 2px #fff;
 }
+
+/* A photographic subject may occupy the normal right-hand tool strip. */
+#vStage.vLeftTools .vTools { left: var(--gap); right: auto; }

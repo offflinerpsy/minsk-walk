@@ -1,0 +1,106 @@
+[
+  {
+    "mode": "webgl",
+    "size": [
+      390,
+      844
+    ],
+    "sha": "3889f6f83b4996fe21d7912c55fad2fb51ae37480e1c3d86d9766500f8594610",
+    "log": "bogdanovich-webgl-390.json",
+    "photoComparisons": 14,
+    "angles": 2,
+    "pointerAndEnter": 7,
+    "returnUrl": "?walk=old-town&metres=1009.7#bridge",
+    "routeMetres": 1009.7,
+    "restoredMatrixDelta": 0.0,
+    "posterMatch": false,
+    "screens": [
+      "bogdanovich-1-day-webgl-390x844.jpg",
+      "bogdanovich-7-day-webgl-390x844.jpg",
+      "bogdanovich-1-night-webgl-390x844.jpg",
+      "bogdanovich-7-night-webgl-390x844.jpg"
+    ],
+    "photoScreens": [
+      "bogdanovich-1-photo-webgl-390x844.jpg",
+      "bogdanovich-7-photo-webgl-390x844.jpg"
+    ]
+  },
+  {
+    "mode": "webgl",
+    "size": [
+      1350,
+      875
+    ],
+    "sha": "3889f6f83b4996fe21d7912c55fad2fb51ae37480e1c3d86d9766500f8594610",
+    "log": "bogdanovich-webgl-1350.json",
+    "photoComparisons": 14,
+    "angles": 2,
+    "pointerAndEnter": 7,
+    "returnUrl": "?walk=old-town&metres=1009.7#bridge",
+    "routeMetres": 1009.7,
+    "restoredMatrixDelta": 0.0,
+    "posterMatch": false,
+    "screens": [
+      "bogdanovich-1-day-webgl-1350x875.jpg",
+      "bogdanovich-7-day-webgl-1350x875.jpg",
+      "bogdanovich-1-night-webgl-1350x875.jpg",
+      "bogdanovich-7-night-webgl-1350x875.jpg"
+    ],
+    "photoScreens": [
+      "bogdanovich-1-photo-webgl-1350x875.jpg",
+      "bogdanovich-7-photo-webgl-1350x875.jpg"
+    ]
+  },
+  {
+    "mode": "static",
+    "size": [
+      390,
+      844
+    ],
+    "sha": "3889f6f83b4996fe21d7912c55fad2fb51ae37480e1c3d86d9766500f8594610",
+    "log": "bogdanovich-static-390.json",
+    "photoComparisons": 14,
+    "angles": 2,
+    "pointerAndEnter": 7,
+    "returnUrl": "?walk=old-town#trinity",
+    "routeMetres": 1001.54965897592,
+    "restoredMatrixDelta": null,
+    "posterMatch": true,
+    "screens": [
+      "bogdanovich-1-day-static-390x844.jpg",
+      "bogdanovich-7-day-static-390x844.jpg",
+      "bogdanovich-1-night-static-390x844.jpg",
+      "bogdanovich-7-night-static-390x844.jpg"
+    ],
+    "photoScreens": [
+      "bogdanovich-1-photo-static-390x844.jpg",
+      "bogdanovich-7-photo-static-390x844.jpg"
+    ]
+  },
+  {
+    "mode": "static",
+    "size": [
+      1350,
+      875
+    ],
+    "sha": "3889f6f83b4996fe21d7912c55fad2fb51ae37480e1c3d86d9766500f8594610",
+    "log": "bogdanovich-static-1350.json",
+    "photoComparisons": 14,
+    "angles": 2,
+    "pointerAndEnter": 7,
+    "returnUrl": "?walk=old-town#trinity",
+    "routeMetres": 1001.54965897592,
+    "restoredMatrixDelta": null,
+    "posterMatch": true,
+    "screens": [
+      "bogdanovich-1-day-static-1350x875.jpg",
+      "bogdanovich-7-day-static-1350x875.jpg",
+      "bogdanovich-1-night-static-1350x875.jpg",
+      "bogdanovich-7-night-static-1350x875.jpg"
+    ],
+    "photoScreens": [
+      "bogdanovich-1-photo-static-1350x875.jpg",
+      "bogdanovich-7-photo-static-1350x875.jpg"
+    ]
+  }
+]

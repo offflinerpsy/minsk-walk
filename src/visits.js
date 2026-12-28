@@ -261,6 +261,8 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     const w = getWorld(),
       { v, angle, photo: index } = state
     const current = photo() ? v.photos[index] : v.views[angle]
+    // Keep the zoom controls off the featured facade in oblique photo pairs.
+    $('vStage').classList.toggle('vLeftTools', current.toolsSide === 'left')
     const item = photo() ? index : angle
     const image = $('vImage')
     image.hidden = !photo() && !!w
