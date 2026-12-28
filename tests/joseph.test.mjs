@@ -88,3 +88,29 @@ test('Herzen uses the mapped northern corner: street gable and contiguous lower 
   }
   assert.ok(herzenGable(new T.Vector2(76.9,142.9),new T.Vector2(86.8,122.6)))
 })
+
+test('guide buttons keep WCAG AA text at rest, hover and press, with a two-tone keyboard ring', () => {
+  const css = readFileSync('src/visits.css', 'utf8')
+  const props = (suffix = '') => {
+    const key = '#vDetailSlot .vSpotLink' + suffix
+    const rule = css.match(new RegExp(key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*\\{([^}]+)\\}'))
+    assert.ok(rule, key)
+    return Object.fromEntries(rule[1].trim().split(';').filter(s => s.trim()).map(s => s.split(':').map(t => t.trim())))
+  }
+  const luminance = hex => {
+    let s = hex.slice(1)
+    if (s.length === 3) s = Array.from(s, c => c + c).join('')
+    return [0.2126, 0.7152, 0.0722].reduce((v, weight, i) => {
+      const channel = parseInt(s.slice(i * 2, i * 2 + 2), 16) / 255
+      return v + weight * (channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4)
+    }, 0)
+  }
+  const contrast = (a, b) => (Math.max(luminance(a), luminance(b)) + .05) / (Math.min(luminance(a), luminance(b)) + .05)
+  const normal = props()
+  for (const state of [normal, {...normal, ...props(':hover')}, {...normal, ...props(':active')}, {...normal, ...props(':focus-visible')}]) {
+    assert.ok(contrast(state.color, state.background) >= 4.5)
+  }
+  const focus = props(':focus-visible')
+  assert.match(focus.outline, /^[3-9]px solid #/)
+  assert.ok(contrast(focus.outline.split(' ').at(-1), focus['box-shadow'].split(' ').at(-1)) >= 3)
+})
