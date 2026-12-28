@@ -5,7 +5,7 @@ import { oldTown } from './trail.js'
 const $ = (id) => document.getElementById(id)
 const metres = (n) => Math.round(n).toLocaleString('ru-RU') + ' м'
 const rates = [1, 2, 4, 8]
-export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before, after }) {
+export function walkPanel({ getWorld, map, openPhoto, openBogdanovich, changePlace, night, before, after }) {
   const panel = $('trailPanel')
   let track = oldTown,
     { stops, nearest, ahead, length, sample, advance, trailView, upcoming } = track
@@ -35,6 +35,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       return active
     },
     position: () => ({ d, dir }),
+    viewState: () => (getWorld() && look ? { ...look } : null),
     start,
     leave,
     visit,
@@ -51,6 +52,11 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
 
   $('trailExit').onclick = leave
   $('trailPhoto').onclick = seePhoto
+  $('trailBogdanovich').onclick = () => {
+    if (!active || track !== oldTown) return
+    pause()
+    openBogdanovich()
+  }
   $('trailMap').onclick = map.show
   $('trailReverse').onclick = reverse
   $('trailPrev').onclick = () => step(-1)
@@ -77,7 +83,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       $('trailMarks').append(mark)
     }
   }
-  function start(id, back = false, distance = null, next = oldTown) {
+  function start(id, back = false, distance = null, next = oldTown, restoreView = null) {
     if (active) leave()
     setTrack(next)
     before()
@@ -92,6 +98,12 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
     else visit(stops.find((s) => s.id === id) ?? stops[0])
     if (d === forwardEnd()) dir *= -1
+    if (getWorld() && restoreView) {
+      look = { ...restoreView }
+      pan = true
+      getWorld().walkAt(look)
+      map.update(look.x, look.z, look.heading, topic.point, true)
+    }
     refresh(true)
     last = performance.now()
     raf = requestAnimationFrame(tick)
@@ -204,6 +216,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
   }
   function refresh(force = false) {
     const next = atStop ?? ahead(d, dir)
+    $('trailBogdanovich').hidden = track !== oldTown || nearest(d).id !== 'trinity'
     const meter = Math.round(d)
     if (!force && previousMeter === meter && next === topic) return
     previousMeter = meter

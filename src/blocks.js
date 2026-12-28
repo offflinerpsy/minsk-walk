@@ -11,6 +11,7 @@ import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
 import { extra } from './extra.js'
 import { front } from './fronts.js'
+import { neighbourElevation } from './bogdanovichDetails.js'
 import { elevation, makeElevation, museumID, riverHouseID } from './oldfront.js'
 const fronts = new Map([
   [25387321, [-110.75, 312.75, -1.073]],
@@ -210,6 +211,7 @@ function styleFor(b, r) {
   )
   let roof = tint(tags.roof, plainRoof),
     wall = tint(tags.paint, plainWall)
+  if (id === 25327515) wall = 0xe6bd76
   if (id === museumID) {
     wall = 0xe4d6c3
     roof = 0x7d4235
@@ -293,7 +295,7 @@ function block(b, shell, trim, facades) {
       const study = loop === outline && elevation(id, length, u, v)
       const model = study
         ? makeElevation(study, length)
-        : loop === outline && avenueElevation(id, length, u, v, height)
+        : loop === outline && (neighbourElevation(id, length, u, v) || avenueElevation(id, length, u, v, height))
       if (model) {
         model.position.set(mx, base, mz)
         model.rotation.y = Math.atan2(v, -u)

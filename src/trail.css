@@ -543,3 +543,5 @@ dialog.routes {
 #showArchitecture:hover {
   background: #e2efe8;
 }
+
+#trailBogdanovich { margin: 8px 0 0; color: #173e36; border: 1px solid #aac2b6; border-radius: 8px; padding: 6px 10px; font-weight: 700; background: #f1f7f3; }

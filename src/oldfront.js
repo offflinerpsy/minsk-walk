@@ -1,6 +1,7 @@
 // The photograph determines the elevation. The OSM edge determines the bearing
 // and the width. +X is right in a head-on view, +Z comes towards the viewer.
 import * as T from 'three'
+import { museumSign } from './bogdanovichDetails.js'
 const cube = new T.BoxGeometry()
 const circle = new T.CylinderGeometry(1, 1, 1, 24)
 const metal = 0x252b30,
@@ -268,9 +269,17 @@ export function makeElevation(kind, width) {
     sash(0, 7.14, 1.03, 1.56)
     door(0, 2.12, 1.41, 2.72)
     box(0x846237, 0, 5.118, 0.152, 2.26, 0.206, 0.111)
+    museumSign(g)
     pediment(9.19, 8.27, 2.82)
     box(putty, 0, 10.305, 0.23, 0.72, 0.15, 0.72, circle).rotation.x = Math.PI / 2
     box(metal, 0, 10.305, 0.31, 0.612, 0.056, 0.612, circle).rotation.x = Math.PI / 2
+    // Short central risalit below the pediment. Move its window frames and sign
+    // together, not just the trim, so oblique views retain reveals and parallax.
+    for (const m of g.children) {
+      if ((Math.abs(m.position.x)<3.5 && m.position.y>=1.7 && m.scale.x<9) || (m.position.y>=9.15 && Math.abs(m.position.x)<3.5)) m.position.z+=.25
+    }
+    box(wall,0,5.60,.116,8.18,7.05,.27)
+    for (const x of [-4.03,4.03]) box(putty,x,5.59,.255,.12,7.03,.14)
     const step = 0xaca18e
     box(0xb7a68c, 0, 0.55, 0.93, 2.52, 3, 1.71)
     box(step, 0, 2.04, 1.17, 2.54, 0.15, 2.35)

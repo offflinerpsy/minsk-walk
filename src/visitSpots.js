@@ -4,6 +4,15 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  bogdanovich: {
+    1: [{ label: 'Поворот во двор', to: 2, guide: true }],
+    2: [{ label: 'Оба балкона', to: 3, guide: true }],
+    3: [{ label: 'Вдоль фасада', to: 4, guide: true }],
+    4: [{ label: 'У ступеней', to: 5, guide: true }],
+    5: [{ label: 'Вывеска и дверь', to: 6, guide: true }],
+    6: [{ label: 'Обратно к дому 9А', to: 7, guide: true }],
+    7: [{ label: 'С верхней улицы', to: 1, guide: true }],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },
@@ -60,8 +69,28 @@ export function projectSpot(v, spot, camera) {
 }
 
 export function placeSpots(host, v, index, camera, choose) {
-  host.replaceChildren()
   const spots = locations[v.id]?.[index + 1]
+  // Keep the navigation button itself alive: Enter/Space changes its next
+  // destination without losing keyboard focus or jumping the document to top.
+  if (spots?.length === 1 && spots[0].guide) {
+    const s = spots[0]
+    let b = host.querySelector('.vSpotLink')
+    if (!b) {
+      const dock = document.createElement('div')
+      dock.className = 'vSpotDock'
+      b = document.createElement('button')
+      b.type = 'button'
+      b.className = 'vSpotLink'
+      dock.append(b)
+      host.replaceChildren(dock)
+    }
+    b.dataset.spot = s.to
+    b.setAttribute('aria-label', 'Следующий вид: ' + v.views[s.to - 1].title)
+    b.textContent = s.label + ' →'
+    b.onclick = () => choose(s.to - 1)
+    return
+  }
+  host.replaceChildren()
   if (!spots) return
   const lens = camera ?? stillLens(v.views[index].pose)
   lens.updateMatrixWorld()

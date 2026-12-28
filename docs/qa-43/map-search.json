@@ -1,0 +1,37 @@
+{
+  "build": "0a24d3b3cf5d2085e3dc1585fc637f8c89cfe9e71f9510eea704db5696685fb9",
+  "cases": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "no WebGL",
+      "query": "Музей Максима",
+      "keyboardResult": "Музей Максима Богдановича\nул. Максима Богдановича, 7А",
+      "hash": "#bogdanovich",
+      "clickedMapMarker": "Музей Максима Богдановича",
+      "streetAndAirImageSHA256": {
+        "fly": "ca86337cc25d59761f65915d14af3f9948c96814361c8494e1312d2f30c8032e",
+        "walk": "90d2f194e93924818b02f40dfd5cef1d93ad79a3e000b5adeb1df4e17a9d0631"
+      },
+      "virtualVisitCounter": "ВИД ИЗ МОДЕЛИ · 01 / 07"
+    },
+    {
+      "viewport": [
+        1350,
+        875
+      ],
+      "mode": "no WebGL",
+      "query": "Музей Максима",
+      "keyboardResult": "Музей Максима Богдановича\nул. Максима Богдановича, 7А",
+      "hash": "#bogdanovich",
+      "clickedMapMarker": "Музей Максима Богдановича",
+      "streetAndAirImageSHA256": {
+        "fly": "ca86337cc25d59761f65915d14af3f9948c96814361c8494e1312d2f30c8032e",
+        "walk": "90d2f194e93924818b02f40dfd5cef1d93ad79a3e000b5adeb1df4e17a9d0631"
+      },
+      "virtualVisitCounter": "ВИД ИЗ МОДЕЛИ · 01 / 07"
+    }
+  ]
+}
