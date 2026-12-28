@@ -10,6 +10,8 @@ import { city, rand, ground } from './geo.js'
 import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
 import { extra } from './extra.js'
+import { splitHerzenWing, herzenGable } from './additions/herzen-approach.js'
+import { josephMarket } from './additions/joseph-market.js'
 import { josephNeighbour } from './additions/joseph-neighbours.js'
 import { churchWay, makeJoseph } from './additions/joseph.js'
 import { front } from './fronts.js'
@@ -260,10 +262,19 @@ function styleFor(b, r) {
   }
 }
 // Local axes run along the façade, up, and out toward the street.
-function block(b, shell, trim, facades) {
+function block(b, shell, trim, facades, split = false) {
   let [id, rings, height, levels, old, hip, , tags = {}] = b
   const r = rand(id),
     s = styleFor(b, r)
+  if (id === 25327505 && !split) {
+    for (const part of splitHerzenWing(b)) block(part, shell, trim, facades, true)
+    return
+  }
+  if (id === 25327498) { height = 4.9; levels = 1 }
+  if (id === 25327525) {
+    facades.add(josephMarket(b, ground(b.cx, b.cz)))
+    return
+  }
   if (id === 25327517) {
     height = 5.4
     levels = 1
@@ -298,7 +309,7 @@ function block(b, shell, trim, facades) {
       const study = loop === outline && elevation(id, length, u, v)
       const model = study
         ? makeElevation(study, length)
-        : loop === outline && (josephNeighbour(id, loop[i], loop[(i + 1) % loop.length]) || avenueElevation(id, length, u, v, height))
+        : loop === outline && ((id === 25327498 && herzenGable(loop[i],loop[(i+1)%loop.length])) || josephNeighbour(id, loop[i], loop[(i + 1) % loop.length]) || avenueElevation(id, length, u, v, height))
       if (model) {
         model.position.set(mx, base, mz)
         model.rotation.y = Math.atan2(v, -u)

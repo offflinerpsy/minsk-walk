@@ -50,7 +50,7 @@ test('Joseph silhouette rises from lower aisles to nave and pediment; portal vie
 test('Joseph does not conflate monastery front or the arched street-facing market row with the church', () => {
   const v2 = (a, b) => new T.Vector2(a, b)
   assert.ok(josephNeighbour(25327547, v2(-7.9, 239.6), v2(-22.6, 235.5)))
-  assert.ok(josephNeighbour(25327525, v2(43.3, 264.7), v2(-11, 285.6)))
+  assert.equal(josephNeighbour(25327525, v2(43.3, 264.7), v2(-11, 285.6)), null)
   assert.equal(josephNeighbour(churchWay, v2(43.3, 264.7), v2(-11, 285.6)), null)
 })
 test('Close portal uses an attributed derivative, not a new invented photograph or a new viewing position', () => {
@@ -64,4 +64,27 @@ test('Close portal uses an attributed derivative, not a new invented photograph 
       .toString('hex'),
     'ffd8ff',
   )
+})
+test('Joseph approach starts near the lower Herzen junction; hipped arcades have a stepped frontage',async()=>{
+  const {raisedBay,josephMarket}=await import('../src/additions/joseph-market.js')
+  assert.ok(v.views[0].pose[1]<120)
+  assert.ok(raisedBay(-20,284)); assert.ok(!raisedBay(-29,266))
+  const b=city.buildings.find(w=>w[0]===25327525),g=josephMarket(b,0)
+  const ray=new T.Raycaster()
+  function height(x,z){ray.set(new T.Vector3(x,30,z),new T.Vector3(0,-1,0));return ray.intersectObject(g,true)[0].point.y}
+  assert.ok(height(-24.5,280)>height(-27,265)+1)
+  for(const view of [2,3,4])assert.equal(locations.joseph[view][0].guide,true)
+})
+test('Herzen uses the mapped northern corner: street gable and contiguous lower right wing', async () => {
+  const { splitHerzenWing, herzenGable } = await import('../src/additions/herzen-approach.js')
+  const [low, rest] = splitHerzenWing(city.buildings.find(b => b[0] === 25327505))
+  assert.equal(low[3], 1)
+  assert.ok(rest[2] > low[2] * 2)
+  const edgeZ = b => b[1][0].filter((_,i)=>i%2)
+  assert.equal(Math.max(...edgeZ(low)), Math.min(...edgeZ(rest)))
+  for(const section of [low,rest]) {
+    assert.ok(section[5][1].length > 0)
+    assert.ok(section[5][0].every(p=>p.length===3 && p.every(Number.isFinite)))
+  }
+  assert.ok(herzenGable(new T.Vector2(76.9,142.9),new T.Vector2(86.8,122.6)))
 })

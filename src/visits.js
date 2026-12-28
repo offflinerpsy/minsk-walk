@@ -1,6 +1,6 @@
 import { icon } from './icons.js'
 import { pairedView, tabs, visits, visitPoster, visitUrl } from './visitData.js'
-import { placeSpots } from './visitSpots.js'
+import { locations, placeSpots } from './visitSpots.js'
 import { clamp } from './geo.js'
 const $ = (id) => document.getElementById(id)
 const count = (i, n) => String(i + 1).padStart(2, '0') + ' / ' + String(n).padStart(2, '0')
@@ -62,7 +62,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     </div>
     <aside id="vPanel" aria-label="Путеводитель">
       <div class="vHeading">
-        <div><h1>${esc(v.title)}</h1>${link(v.map, esc(v.address))}</div>
+        <div><h1>${esc(v.title)}</h1>${link(v.map, esc(v.address))}<span id="vDetailSlot"></span></div>
         ${circle('vShare', 'share', 'Скопировать ссылку')}
       </div>
       <div class="vTabs">${tabs.map((key, i) => `<button data-page="${key}">${['Обзор', 'Фото · ' + v.photos.length, 'Видео', 'Источники'][i]}</button>`).join('')}</div>
@@ -138,7 +138,12 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
   }
   function pin() {
     if (!state) return
-    const host = $('vSpots')
+    const host = $('vSpots'), entries = locations[state.v.id]?.[state.angle + 1]
+    // For an axial facade, reserve an actual layout slot outside the picture.
+    // The same link remains keyboard-accessible at any aspect ratio.
+    if (entries?.every(s => s.guide)) {
+      if (host.parentNode !== $('vDetailSlot')) $('vDetailSlot').append(host)
+    } else if (host.parentNode !== $('vStage')) $('vFrame').after(host)
     if (
       state.tab !== 'story' ||
       body.contains('vWide') ||

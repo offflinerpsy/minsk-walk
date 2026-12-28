@@ -5,9 +5,9 @@ import { ground } from './geo.js'
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
   joseph: {
-    2: [{label: 'Фронтон', to: 3, at: [-16.68, 249.33, 21.25]}],
-    3: [{label: 'Портал', to: 5, at: [-17.2, 249.2, 4.65]}],
-    4: [{label: 'Главный фасад', to: 3, at: [-16.68, 249.33, 14.92]}],
+    2: [{label: 'Фронтон', to: 3, guide: true}],
+    3: [{label: 'Портал', to: 5, guide: true}],
+    4: [{label: 'Главный фасад', to: 3, guide: true}],
     6: [{label: 'К фасаду', to: 3, at: [-17.3, 242.9, 10.9]}],
   },
   station: {
@@ -77,6 +77,20 @@ export function placeSpots(host, v, index, camera, choose) {
   const h = camera ? height : w / 1.6
   const used = []
   for (const s of spots) {
+    // These are links to another view, not pins claiming an architectural
+    // feature at one exact pixel. Keep them in the guide, outside the scene.
+    if (s.guide) {
+      const dock = host.querySelector('.vSpotDock') || host.appendChild(document.createElement('div'))
+      dock.className = 'vSpotDock'
+      const b = document.createElement('button')
+      b.className = 'vSpotLink'
+      b.dataset.spot = s.to
+      b.setAttribute('aria-label', s.label + ' · ' + v.views[s.to - 1].title)
+      b.textContent = s.label + ' →'
+      b.onclick = () => choose(s.to - 1)
+      dock.append(b)
+      continue
+    }
     const pos = projectSpot(v, s, lens)
     const x = Math.round((width + pos.x * w) / 2),
       y = Math.round((height - pos.y * h) / 2)

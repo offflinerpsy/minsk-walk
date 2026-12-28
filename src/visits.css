@@ -1123,3 +1123,16 @@ body.vWide {
     max-height: 22dvh;
   }
 }
+
+/* The detail marker is a guide control, not a claim that the label's
+   pixel marks an exact point on the building. It never covers the view. */
+#vDetailSlot:empty, #vDetailSlot:not(:has(button)) { display:none }
+#vDetailSlot { display:inline-flex; vertical-align:middle; margin-left:8px }
+#vDetailSlot #vSpots { position:static; }
+.vSpotDock { display:inline-flex; align-items:center; }
+.vSpotLink {
+  display:inline-flex; min-height:40px; border-radius:24px; padding:0 13px;
+  color:white; background:#123c36; border:1px solid #cedfd3; font-weight:700;
+  font-size:13px; pointer-events:auto; box-shadow:0 2px 8px #132a2b52;
+}
+.vSpotLink:focus-visible { outline:3px solid #ffdc89; outline-offset:2px }
