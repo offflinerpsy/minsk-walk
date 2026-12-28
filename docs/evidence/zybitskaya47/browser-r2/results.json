@@ -1,0 +1,26 @@
+{
+  "webgl-390": {
+    "build": "333bd907f158247687621fd447b69a026429dde512e8870579ce971a1286a35c",
+    "screens": 9,
+    "photoComparisons": 14,
+    "routeExact": true
+  },
+  "webgl-1350": {
+    "build": "333bd907f158247687621fd447b69a026429dde512e8870579ce971a1286a35c",
+    "screens": 9,
+    "photoComparisons": 6,
+    "routeExact": true
+  },
+  "fallback-390": {
+    "build": "333bd907f158247687621fd447b69a026429dde512e8870579ce971a1286a35c",
+    "screens": 21,
+    "photoComparisons": 14,
+    "routeExact": true
+  },
+  "fallback-1350": {
+    "build": "333bd907f158247687621fd447b69a026429dde512e8870579ce971a1286a35c",
+    "screens": 21,
+    "photoComparisons": 14,
+    "routeExact": true
+  }
+}
