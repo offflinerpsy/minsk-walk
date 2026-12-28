@@ -1,0 +1,262 @@
+{
+  "base": "af0c7b242fe36d7c0c3db20538a920f55c06ecc2",
+  "route": [
+    {
+      "from": [
+        243.65,
+        265
+      ],
+      "to": [
+        208.99,
+        226.52
+      ],
+      "steps": 739,
+      "length": 65.98123326940693,
+      "maxHeight": 0.006360547945246431,
+      "bed": [
+        215.55,
+        231.8,
+        7.05
+      ],
+      "radiusUnits": "model metres",
+      "grade": "estimate, not measured on site"
+    },
+    {
+      "from": [
+        208.99,
+        226.52
+      ],
+      "to": [
+        243.65,
+        265
+      ],
+      "steps": 739,
+      "length": 65.98123326940694,
+      "maxHeight": 0.006360547945246431,
+      "bed": [
+        215.55,
+        231.8,
+        7.05
+      ],
+      "radiusUnits": "model metres",
+      "grade": "estimate, not measured on site"
+    }
+  ],
+  "connectedWalk": [
+    {
+      "reverse": false,
+      "length": 69.87284695531592,
+      "steps": 1403,
+      "largest": 0.14981917538034928
+    },
+    {
+      "reverse": true,
+      "length": 69.87284695531594,
+      "steps": 1403,
+      "largest": 0.14981917538034928
+    }
+  ],
+  "geometry": {
+    "manor-platform": {
+      "samples": 1701,
+      "minimumBurial": 0.08500094596015817,
+      "endBurial": [
+        1.179602868790977,
+        0.08500094596015817
+      ],
+      "minTopOverTerrain": 0.09783870536044947,
+      "maxTopOverTerrain": 1.2341627669732604,
+      "walkFloorError": 0
+    },
+    "manor-stair-1": {
+      "samples": 1701,
+      "minimumBurial": 0.08500095986770795,
+      "endBurial": [
+        0.22372834911984718,
+        0.08500095986770795
+      ],
+      "minTopOverTerrain": 0.43295241619192737,
+      "maxTopOverTerrain": 0.5763850314953096,
+      "walkFloorError": 0
+    },
+    "manor-stair-2": {
+      "samples": 1701,
+      "minimumBurial": 0.08500096964297921,
+      "endBurial": [
+        0.22206662434078606,
+        0.08500096964297921
+      ],
+      "minTopOverTerrain": 0.3182468764380131,
+      "maxTopOverTerrain": 0.46001775718709137,
+      "walkFloorError": 8.881784197001252e-16
+    },
+    "manor-stair-3": {
+      "samples": 1701,
+      "minimumBurial": 0.08500097941822826,
+      "endBurial": [
+        0.22040489956173115,
+        0.08500097941822826
+      ],
+      "minTopOverTerrain": 0.20354133668409968,
+      "maxTopOverTerrain": 0.343650482878874,
+      "walkFloorError": 0
+    },
+    "manor-stair-4": {
+      "samples": 1701,
+      "minimumBurial": 0.0850009891934631,
+      "endBurial": [
+        0.21874317478266203,
+        0.0850009891934631
+      ],
+      "minTopOverTerrain": 0.0888357969302005,
+      "maxTopOverTerrain": 0.22728320857067086,
+      "walkFloorError": 8.881784197001252e-16
+    }
+  },
+  "priorReproduction": [
+    {
+      "u": 8.24,
+      "v": 3.46,
+      "burial": 0.14192760061282872,
+      "exposed": 1.17723611232059,
+      "walkDelta": 0
+    },
+    {
+      "u": 8.24,
+      "v": 0.82,
+      "burial": 0.08589563254423371,
+      "exposed": 1.233268080389185,
+      "walkDelta": 0
+    }
+  ],
+  "gatepostFraming": [
+    [
+      {
+        "screenX": 0.3334224984788512,
+        "screenY": 0.5757347896863123
+      },
+      {
+        "screenX": 0.780836324376079,
+        "screenY": 0.5218701517544895
+      }
+    ],
+    [
+      {
+        "screenX": 0.353003489790272,
+        "screenY": 0.5990107457151247
+      },
+      {
+        "screenX": 0.7478243415013016,
+        "screenY": 0.5285916161262716
+      }
+    ]
+  ],
+  "camera": {
+    "x": 240.538,
+    "z": 265.963,
+    "axis": 3.6919935181270365,
+    "edge": 1.7919935181270366,
+    "name": "Интернациональная улица",
+    "width": 3.8
+  },
+  "profiles": {
+    "390-webgl": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "webgl": true,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 С Интернациональной: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 По участку: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 Вдоль колонн: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Полукруглый свет: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Наличник и свес: day/night rendered, source credit + license, same comparison returned",
+        "angle 6 Назад к улице: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 1 -> 2",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 3 -> 4",
+        "projected pin is visible, hit-tested and follows 5 -> 3",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+        "exact WebGL view matrix restored after manual yaw and pitch",
+        "PASS 390x844 WebGL2 (SwiftShader)"
+      ],
+      "errors": []
+    },
+    "390-fallback": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "webgl": false,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 С Интернациональной: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 По участку: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 Вдоль колонн: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Полукруглый свет: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Наличник и свес: day/night rendered, source credit + license, same comparison returned",
+        "angle 6 Назад к улице: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 1 -> 2",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 3 -> 4",
+        "projected pin is visible, hit-tested and follows 5 -> 3",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}",
+        "PASS 390x844 WebGL disabled"
+      ],
+      "errors": []
+    },
+    "1350-webgl": {
+      "viewport": {
+        "width": 1350,
+        "height": 875
+      },
+      "webgl": true,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 С Интернациональной: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 По участку: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 Вдоль колонн: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Полукруглый свет: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Наличник и свес: day/night rendered, source credit + license, same comparison returned",
+        "angle 6 Назад к улице: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 1 -> 2",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 3 -> 4",
+        "projected pin is visible, hit-tested and follows 5 -> 3",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+        "exact WebGL view matrix restored after manual yaw and pitch",
+        "PASS 1350x875 WebGL2 (SwiftShader)"
+      ],
+      "errors": []
+    },
+    "1350-fallback": {
+      "viewport": {
+        "width": 1350,
+        "height": 875
+      },
+      "webgl": false,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 С Интернациональной: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 По участку: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 Вдоль колонн: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Полукруглый свет: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Наличник и свес: day/night rendered, source credit + license, same comparison returned",
+        "angle 6 Назад к улице: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 1 -> 2",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 3 -> 4",
+        "projected pin is visible, hit-tested and follows 5 -> 3",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}",
+        "PASS 1350x875 WebGL disabled"
+      ],
+      "errors": []
+    }
+  }
+}

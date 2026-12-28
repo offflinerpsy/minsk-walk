@@ -104,6 +104,7 @@ function catalogue(album = reel?.tour ?? tourFor(place)) {
     album,
     visit: monument ? () => portal.open(monument) : null,
     enter: (idx, play) => enterShot(idx, play, album),
+    manorDetour: place.id === 'town-hall' ? () => portal.open(visitFor('vankovich')) : null,
     active: reel?.tour === album ? reel.idx : undefined,
   })
 }
@@ -319,12 +320,16 @@ function story() {
       ) +
       '</p>' +
       (v ? '<button id="openVisit">' + icon('museum') + ' Виртуальный визит</button>' : '') +
+      (trail.active && p.id === 'town-hall'
+        ? '<button id="manorDetour">' + icon('museum') + ' Отдельный визит: Дом Ваньковичей</button>'
+        : '') +
       '<button id="there">' +
       icon(trail.active || fly ? 'walk' : 'fly') +
       (trail.active ? 'Вернуться на маршрут' : fly ? 'Посмотреть с улицы' : 'Подняться над городом') +
       '</button></div>',
   )
   if (v) $('openVisit').onclick = () => portal.open(v)
+  if ($('manorDetour')) $('manorDetour').onclick = () => portal.open(visitFor('vankovich'))
   $('there').onclick = () => {
     close()
     if (trail.active) return
@@ -392,8 +397,9 @@ const portal = visitPanel({
       if (trail.active) {
         const { d, dir } = trail.position(),
           route = trail.track,
-          origin = place.id
-        resumeVisit = () => trail.start(origin, dir === -1, d, route)
+          origin = place.id,
+          view = trail.viewState()
+        resumeVisit = () => trail.start(origin, dir === -1, d, route, view)
       } else if (reel) {
         const { idx, tour, ms } = reel
         resumeVisit = () => {

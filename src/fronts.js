@@ -1,3 +1,4 @@
+import { manorFront } from './vankovich.js'
 // Additional façade studies, referenced to the images in PHOTO-CREDITS.md.
 import * as T from 'three'
 export function front(id) {
@@ -110,17 +111,27 @@ export function front(id) {
       for (let j = -2.25; j <= 2.25; j += 0.24) box(x + j, y + 0.41, 1.78, 0.047, 0.9, 0.05, iron)
     }
     box(0, 3.47, 1.36, 10.3, 0.2, 2.65, 0x337677).rotation.x = 0.19
+  } else if (id === 78411542) {
+    // Street-side wing 33В is distinct from the mansion. The central bay faces
+    // the garden; its balcony and gable are visible through the street fence.
+    const width = 9.3, eave = 6.2
+    box(0,2.6,-1.0,width,7.2,2.13,0xeee6d3)
+    box(0,3.10,0.45,width+.3,.18,1.16,milk)
+    for(const x of [-3.5,0,3.5]) {
+      window(x,4.47,1.03,1.67,.15)
+      box(x,1.42,.84,.26,3.0,.29,milk)
+    }
+    for(let x=-4.5;x<=4.51;x+=1.5)box(x,3.66,1.0,.09,1.02,.10,milk)
+    for(const y of [3.27,4.10])box(0,y,1.0,width,.09,.12,milk)
+    for(let x=-3.75;x<=3.76;x+=1.5)for(const d of [-1,1])
+      box(x,3.68,1.02,1.58,.065,.085,milk).rotation.z=d*.48
+    pediment(width,2.39,eave,.02,milk)
+    const half=new T.Shape();half.moveTo(-.63,0);half.absarc(0,0,.63,Math.PI,0,true);half.closePath()
+    add(new T.ShapeGeometry(half),0,6.68,.56,glass)
+    for(const d of [-1,1])box(d*width/4,eave+1.28,-4.0,
+      Math.hypot(width/2,2.39)+.40,.16,9.05,0x9f5646).rotation.z=-d*Math.atan2(2.39,width/2)
   } else if (id === 25327517) {
-    box(0, 2.39, 0, 31, 5.9, 0.5, 0xccd1ad)
-    for (let i = -5; i <= 5; i++) if (i) window(i * 2.78, 2.65, 1.3, 2.45, 0.33)
-    box(0, 2, 0.39, 1.8, 4, 0.29, wood)
-    box(0, 5.3, 0.25, 31, 0.3, 1, milk)
-    for (let x of [-6.9, -4.15, -1.4, 1.4, 4.15, 6.9]) pillar(x, 5.3, 1.3)
-    box(0, 5.28, 1, 14.9, 0.46, 2.4, milk)
-    pediment(15, 3.8, 5.59, 1.24, milk)
-    round(0, 5.95, 1.76, 1.66, glass)
-    box(0, 4.99, 1.88, 4, 1.8, 0.1, milk)
-    for (let i = -1; i <= 1; i++) box(i * 0.65, 6.56, 1.86, 0.1, 1.45, 0.12, milk)
+    return manorFront()
   } else {
     box(0, 5.2, 0, 17.48, 12, 0.44, 0xdbcac2)
     pediment(13.6, 2.7, 11.2, -0.1, milk)

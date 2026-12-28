@@ -1,3 +1,4 @@
+import { blockedManor, nearManor, porchTop, anchor as manorAnchor } from './manorSite.js'
 import { createUnderpasses } from './underpasses.js'
 import city from '../data/city.json' with { type: 'json' }
 import levels from '../data/heights.json' with { type: 'json' }
@@ -79,6 +80,10 @@ export function onSpan(x, z) {
   return t < 0 || t > 1 ? -1 : t
 }
 export function surface(x, z) {
+  if(nearManor(x,z)){
+    const top=porchTop(x,z)
+    if(top!==null)return ground(...manorAnchor)+top
+  }
   const t = onSpan(x, z)
   return t < 0 ? ground(x, z) : deckAt(t)
 }
@@ -121,7 +126,7 @@ export function inRiver(x, z) {
   return c
 }
 export const wet = (x, z) => inRiver(x, z) && !bridge(x, z)
-export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z)
+export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !blockedManor(x, z) && !houseAt(x, z) && !wet(x, z)
 export function landing(x, z) {
   x = clamp(x, -edge + 1, edge - 1)
   z = clamp(z, -edge + 1, edge - 1)
@@ -136,7 +141,15 @@ export function landing(x, z) {
 }
 for (let p of points) [p.x, p.z] = project(p.lat, p.lon)
 export const rand = (seed) => () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296
-export const { passages, underpassFloor, underpassPaths, walkStep, blockedSurface } = createUnderpasses(
+const { passages, underpassFloor, underpassPaths, walkStep: levelStep, blockedSurface } = createUnderpasses(
   surface,
   pass,
 )
+
+export { passages, underpassFloor, underpassPaths, blockedSurface }
+export function walkStep(x,z,y,X,Z){
+  const next=levelStep(x,z,y,X,Z)
+  // Do not hop through the high plinth or fall off its low-side end.
+  if(next!==null && nearManor(X,Z) && (porchTop(x,z)!==null || porchTop(X,Z)!==null) && Math.abs(next-y)>.245)return null
+  return next
+}

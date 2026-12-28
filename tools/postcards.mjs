@@ -22,7 +22,7 @@ const square = !!process.env.SQUARE
 const visit = process.env.VISIT
 const monuments = visits.filter((v) => visit === 'all' || v.id === visit)
 if (visit && !monuments.length) throw Error('Unknown visit')
-const views = visit
+const views = process.env.QA_VIEWS ? JSON.parse(readFileSync(process.env.QA_VIEWS, 'utf8')) : visit
   ? monuments.flatMap(({ id, views }) =>
       views.map((s, i) => ({
         id: id + '-' + (i + 1),
@@ -111,7 +111,7 @@ for await (const line of createInterface({ input: proc.stderr })) {
     join(
       out,
       result[1] +
-        (square || trail || visit
+        (square || trail || visit || process.env.QA_VIEWS
           ? phase === 2
             ? '-night.webp'
             : '.webp'
