@@ -1123,3 +1123,29 @@ body.vWide {
     max-height: 22dvh;
   }
 }
+
+/* The detail marker is a guide control, not a claim that the label's
+   pixel marks an exact point on the building. It never covers the view. */
+#vDetailSlot:empty, #vDetailSlot:not(:has(button)) { display:none }
+#vDetailSlot { display:inline-flex; vertical-align:middle; margin-left:8px }
+#vDetailSlot #vSpots { position:static; }
+.vSpotDock { display:inline-flex; align-items:center; }
+#vDetailSlot .vSpotLink {
+  display:inline-flex; min-height:40px; border-radius:24px; padding:0 13px;
+  color:#fff; background:#123c36; border:1px solid #cedfd3; font-weight:700;
+  font-size:13px; pointer-events:auto; box-shadow:0 2px 8px #132a2b52;
+}
+/* Override the site-wide button:hover accent only for this dark guide chip.
+   Keep the foreground constant so even intermediate transition frames pass. */
+@media (hover: hover) {
+  #vDetailSlot .vSpotLink:hover { background:#20534a; }
+}
+#vDetailSlot .vSpotLink:active { background:#0b302c; }
+#vDetailSlot .vSpotLink:focus-visible {
+  outline:3px solid #123c36;
+  outline-offset:2px;
+  box-shadow:0 0 0 2px #fff;
+}
+
+/* A photographic subject may occupy the normal right-hand tool strip. */
+#vStage.vLeftTools .vTools { left: var(--gap); right: auto; }

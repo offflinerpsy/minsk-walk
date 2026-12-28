@@ -1,6 +1,7 @@
 // The photograph determines the elevation. The OSM edge determines the bearing
 // and the width. +X is right in a head-on view, +Z comes towards the viewer.
 import * as T from 'three'
+import { museumSign, museumScrolls, museumRail, museumLanternOffset } from './bogdanovichDetails.js'
 const cube = new T.BoxGeometry()
 const circle = new T.CylinderGeometry(1, 1, 1, 24)
 const metal = 0x252b30,
@@ -61,11 +62,13 @@ export function makeElevation(kind, width) {
       line(metal, x, y + b * height, X, Y + b * height, z, b === 1 ? 0.054 : 0.025, 0.05)
   }
   function light(x, y, z) {
+    const first = g.children.length
     box(metal, x, y - 0.17, z - 0.12, 0.054, 0.6, 0.06)
     box(metal, x, y - 0.12, z, 0.075, 0.05, 0.31)
     box(0xf9c772, x, y + 0.05, z + 0.1, 0.19, 0.29, 0.19)
     for (const d of [-1, 1]) box(metal, x, y + 0.05 + d * 0.17, z + 0.1, 0.25, 0.057, 0.25)
     for (const d of [-1, 1]) box(metal, x + d * 0.09, y + 0.04, z + 0.19, 0.019, 0.32, 0.024)
+    if (museum) for (const piece of g.children.slice(first)) piece.userData.museumLantern = Math.sign(x)
   }
   function sash(x, y, w, h, flag = '') {
     const edge = museum ? white : putty
@@ -116,7 +119,7 @@ export function makeElevation(kind, width) {
     }
     for (const d of [-1, 0, 1])
       box(glass, x + w * 0.29 * d, bottom + 0.854 * h, 0.331, w * 0.219, h * 0.14, 0.056)
-    for (const d of [-1, 1]) light(x + d * (w / 2 + 0.77), bottom + h - 0.08, 0.37)
+    for (const d of [-1, 1]) light(x + d * (museum ? museumLanternOffset : w / 2 + 0.77), bottom + h - 0.08, 0.37)
   }
   function pediment(y, w, height) {
     const shape = new T.Shape([
@@ -267,14 +270,22 @@ export function makeElevation(kind, width) {
     }
     sash(0, 7.14, 1.03, 1.56)
     door(0, 2.12, 1.41, 2.72)
-    box(0x846237, 0, 5.118, 0.152, 2.26, 0.206, 0.111)
+    museumSign(g)
     pediment(9.19, 8.27, 2.82)
     box(putty, 0, 10.305, 0.23, 0.72, 0.15, 0.72, circle).rotation.x = Math.PI / 2
     box(metal, 0, 10.305, 0.31, 0.612, 0.056, 0.612, circle).rotation.x = Math.PI / 2
+    // Short central risalit below the pediment. Move its window frames and sign
+    // together, not just the trim, so oblique views retain reveals and parallax.
+    for (const m of g.children) {
+      if ((Math.abs(m.position.x)<3.5 && m.position.y>=1.7 && m.scale.x<9) || (m.position.y>=9.15 && Math.abs(m.position.x)<3.5)) m.position.z+=.25
+    }
+    box(wall,0,5.60,.116,8.18,7.05,.27)
+    for (const x of [-4.03,4.03]) box(putty,x,5.59,.255,.12,7.03,.14)
     const step = 0xaca18e
     box(0xb7a68c, 0, 0.55, 0.93, 2.52, 3, 1.71)
     box(step, 0, 2.04, 1.17, 2.54, 0.15, 2.35)
-    rail(-1.26, 2.12, 1.26, 2.12, 2.32, 1.02)
+    rail(museumRail.left, museumRail.y, museumRail.right, museumRail.y, museumRail.z, museumRail.height)
+    museumScrolls(g)
     for (const d of [-1, 1]) {
       for (let j = 0; j < 7; j++) {
         const top = 2.12 - (j + 1) * 0.157
@@ -285,15 +296,25 @@ export function makeElevation(kind, width) {
       rail(d * 1.24, 2.12, d * 3.21, 1.02, 2.318, 1.02)
       rail(d * 3.21, 1.02, d * 4.51, 1.02, 2.318, 1.02)
       for (let j = 0; j < 4; j++) {
-        const top = 1.02 - 0.18 * (j + 1)
+        const top = 1.02 - 0.105 * (j + 1)
         box(step, d * (3.04 - 0.32 * j), top * 0.5 - 0.17, 3.49, 0.322, top + 0.34, 1.24)
       }
-      rail(d * 3.19, 1.02, d * 1.94, 0.3, 4.11, 0.98)
+      rail(d * 3.19, 1.02, d * 1.94, 0.6, 4.11, 0.98)
       rail(d * 3.19, 1.02, d * 4.53, 1.02, 4.11, 0.98)
       for (let i = 0; i < 10; i++) box(metal, d * 4.51, 1.53, 2.42 + 0.18 * i, 0.026, 1.01, 0.026)
       box(metal, d * 4.51, 2.025, 3.22, 0.05, 0.05, 1.85)
     }
-    for (let i = 0; i < 5; i++) box(step, 0, 0.23 - i * 0.161, 3.06 + 0.274 * i, 3.69, 0.22, 0.313)
+    // The existing court is -0.12..+0.02 m along this stair footprint.
+    // Submerge the solid footing; taper the run up to a real intermediate landing.
+    const foundation=-.158
+    const treadAt=(top,z,depth,name)=>{
+      const slab=box(0x998977,0,(top+foundation)/2,z,3.69,top-foundation,depth)
+      slab.name=name
+      box(0xb8ab95,0,top-.023,z,3.69,.046,depth).name=name+'-cap'
+    }
+    treadAt(.60,2.78,.305,'museum-lower-landing')
+    for(let i=0;i<5;i++) treadAt(.60-i*.125,3.06+.274*i,.285,'museum-lower-tread-'+(i+1))
+
   } else {
     const broad = kind === 'river'
     box(wall, 0, 2.66, -0.056, size, 7.47, 0.18)

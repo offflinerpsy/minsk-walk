@@ -1,0 +1,92 @@
+{
+  "artifactSha256": "0a24d3b3cf5d2085e3dc1585fc637f8c89cfe9e71f9510eea704db5696685fb9",
+  "matrix": [
+    {
+      "width": 390,
+      "height": 844,
+      "normal": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(18, 60, 54)",
+        "outline": "none",
+        "width": "3px",
+        "focus": false,
+        "stage": false,
+        "ratio": 12.17
+      },
+      "hover": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(32, 83, 74)",
+        "outline": "none",
+        "width": "3px",
+        "focus": false,
+        "stage": false,
+        "ratio": 8.76
+      },
+      "active": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(11, 48, 44)",
+        "outline": "none",
+        "width": "3px",
+        "focus": false,
+        "stage": false,
+        "ratio": 14.25
+      },
+      "focus": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(18, 60, 54)",
+        "outline": "solid",
+        "width": "3px",
+        "focus": true,
+        "stage": false,
+        "ratio": 12.17
+      },
+      "Enter": 5,
+      "Space": 6,
+      "nextTab": "vShare"
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "normal": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(18, 60, 54)",
+        "outline": "none",
+        "width": "3px",
+        "focus": false,
+        "stage": false,
+        "ratio": 12.17
+      },
+      "hover": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(32, 83, 74)",
+        "outline": "none",
+        "width": "3px",
+        "focus": false,
+        "stage": false,
+        "ratio": 8.76
+      },
+      "active": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(11, 48, 44)",
+        "outline": "none",
+        "width": "3px",
+        "focus": false,
+        "stage": false,
+        "ratio": 14.25
+      },
+      "focus": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(18, 60, 54)",
+        "outline": "solid",
+        "width": "3px",
+        "focus": true,
+        "stage": false,
+        "ratio": 12.17
+      },
+      "Enter": 5,
+      "Space": 6,
+      "nextTab": "vShare"
+    }
+  ],
+  "chromium": "159.0.8154.112"
+}

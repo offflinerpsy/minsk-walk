@@ -1,0 +1,723 @@
+{
+  "buildSHA256": "3889f6f83b4996fe21d7912c55fad2fb51ae37480e1c3d86d9766500f8594610",
+  "slug": "bogdanovich",
+  "width": 1350,
+  "height": 875,
+  "renderer": "static",
+  "runs": [
+    {
+      "url": "?visit=bogdanovich#bogdanovich",
+      "angle": "1",
+      "title": "С верхней улицы",
+      "hint": "У жёлтого дома посмотрите на тёмный балкон под треугольным фронтоном. За оградой балкона виден углублённый проём, а вдоль длинной стены идут слуховые окна. Это сосед музея, дом 9А.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Поворот во двор →",
+          "to": "2",
+          "pos": [
+            955.6875,
+            124.21875,
+            151,
+            40
+          ]
+        }
+      ],
+      "toolbar": {
+        "stageX": 0,
+        "stageWidth": 918,
+        "left": 852,
+        "right": 896,
+        "top": 320.75,
+        "bottom": 466.75
+      },
+      "posterSHA256": "f57c1c20f2d0c44c6fc388f2a8dda82ac6529ca2dcf156fb71bf24aea4e94dc6",
+      "screen": {
+        "file": "bogdanovich-1-day-static-1350x875.jpg",
+        "bytes": 166819,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "c41f084d4b06669637ea08eb342e422eb50d099e0e16b4d4eab3444458f57aa1"
+      },
+      "photo": {
+        "width": 1120,
+        "height": 747,
+        "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_%28Minsk%2C_February_2020%29_p34.jpg",
+        "credit": "Угол дома 9А\nHomoatrox · 2020 · CC BY-SA 3.0\n\nБоковые окна, торцевой балкон и водосток принадлежат соседу музея. · Оригинал",
+        "title": "Угол дома 9А",
+        "asset": "gallery/bogdanovich-approach.jpg",
+        "sha256": "2f0a9dec0fa5ace1c81db100647e6d37851549b36f2a8ffe74f532dd70ae9ef9",
+        "screen": {
+          "file": "bogdanovich-1-photo-static-1350x875.jpg",
+          "bytes": 164789,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "15f1c2df2d64021244b4df3176539427819200c2bf61b2e1b88cf7a3a5b33adf"
+        }
+      },
+      "pointerAndKeyboardTo": "2",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bogdanovich&angle=2#bogdanovich",
+      "angle": "2",
+      "title": "Поворот во двор",
+      "hint": "Посмотрите налево из нижнего двора. На фото p36 ориентиры те же: светлый фасад 7А и край жёлтого соседнего дома справа; здесь поворот показан под углом.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Оба балкона →",
+          "to": "3",
+          "pos": [
+            955.6875,
+            124.21875,
+            125,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "bb6064801c99c55747a8443d2ccd6a89cf33c8b8fe74c8f60443930243156187",
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p36.jpg",
+        "credit": "Музей Максима Богдановича\nHomoatrox · 2020 · CC BY-SA 3.0\n\nСветлый фасад музея с двумя балконами и тёмным круглым медальоном в треугольном фронтоне. · Оригинал",
+        "title": "Музей Максима Богдановича",
+        "asset": "photos/bogdanovich.jpg",
+        "sha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9"
+      },
+      "pointerAndKeyboardTo": "3",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bogdanovich&angle=3#bogdanovich",
+      "angle": "3",
+      "title": "Оба балкона",
+      "hint": "С противоположной стороны сопоставьте два балкона, круг под коньком и лестницу. Фотограф стоял ближе: камера модели немного отодвинута для обзора всего фасада.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Вдоль фасада →",
+          "to": "4",
+          "pos": [
+            955.6875,
+            124.21875,
+            132,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "5535f430b42f05e2c49db3c23020fa2a83a935cca3e6ed9608b767e7775a6d10",
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p36.jpg",
+        "credit": "Музей Максима Богдановича\nHomoatrox · 2020 · CC BY-SA 3.0\n\nСветлый фасад музея с двумя балконами и тёмным круглым медальоном в треугольном фронтоне. · Оригинал",
+        "title": "Музей Максима Богдановича",
+        "asset": "photos/bogdanovich.jpg",
+        "sha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9"
+      },
+      "pointerAndKeyboardTo": "4",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bogdanovich&angle=4#bogdanovich",
+      "angle": "4",
+      "title": "Вдоль фасада",
+      "hint": "Ближний балкон выступает над окном, дальний виден за центральной частью. На фотографии 2005 года стена голубая; для модели выбран более поздний светлый тон.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "У ступеней →",
+          "to": "5",
+          "pos": [
+            955.6875,
+            124.21875,
+            116,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "7fedc506ae87d573bba5386caf0a1b7cb309909987e85fb54be696393e250899",
+      "photo": {
+        "width": 1120,
+        "height": 838,
+        "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Maksim_Bahdanovich_Museum-2.jpg",
+        "credit": "Вдоль балконов\nHanna Zelenko · 2005 · CC BY-SA 3.0\n\nСнимок 2005 года важен для линии балконов, не для современного цвета стены. · Оригинал",
+        "title": "Вдоль балконов",
+        "asset": "gallery/bogdanovich-oblique.jpg",
+        "sha256": "d8ddc406ad0ea906875edb0f25f483599c8a26a202060c363d0e7b3026e3c29a"
+      },
+      "pointerAndKeyboardTo": "5",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bogdanovich&angle=5#bogdanovich",
+      "angle": "5",
+      "title": "У ступеней",
+      "hint": "С мощения видны основание цоколя, первый марш и площадка между боковыми ограждениями.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Вывеска и дверь →",
+          "to": "6",
+          "pos": [
+            955.6875,
+            124.21875,
+            150,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "1d8e75bc5753bd361884647935a81adad7eed1c91438676e91029304b2e39048",
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p36.jpg",
+        "credit": "Музей Максима Богдановича\nHomoatrox · 2020 · CC BY-SA 3.0\n\nСветлый фасад музея с двумя балконами и тёмным круглым медальоном в треугольном фронтоне. · Оригинал",
+        "title": "Музей Максима Богдановича",
+        "asset": "photos/bogdanovich.jpg",
+        "sha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9"
+      },
+      "pointerAndKeyboardTo": "6",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bogdanovich&angle=6#bogdanovich",
+      "angle": "6",
+      "title": "Вывеска и дверь",
+      "hint": "Остановитесь перед наружной лестницей. Над дверью читается «МУЗЕЙ М. БАГДАНОВІЧА», по сторонам два фонаря. Маршрут не ведёт внутрь.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Обратно к дому 9А →",
+          "to": "7",
+          "pos": [
+            955.6875,
+            124.21875,
+            165,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "3ff0d759458e4443773b8b644c3505bc75dfb6751b2019572d0aaff4f2961b76",
+      "photo": {
+        "width": 1120,
+        "height": 840,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA%2C_%D0%9B%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C._%D0%91%D0%B0%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D1%96%D1%87%D0%B0.jpg",
+        "credit": "Таблички и фонари\nKotjara kamenskaja · 2007 · CC BY-SA 4.0\n\nСнимок 2007 года показывает надпись и фонари. Не переносим текст старых информационных табличек или открытые створки в современную сцену. · Оригинал",
+        "title": "Таблички и фонари",
+        "asset": "gallery/bogdanovich-sign.jpg",
+        "sha256": "8ef7885158ef8754a50ca760fd81eef68d4489ed9294d327569799792d81a22b"
+      },
+      "pointerAndKeyboardTo": "7",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bogdanovich&angle=7#bogdanovich",
+      "angle": "7",
+      "title": "Обратно к дому 9А",
+      "hint": "Из нижнего двора видна каменная ограда, а на торце жёлтого дома над ней выступает металлический балкон. Сравните его с видом от верхней улицы. За ограду маршрут не ведёт.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "С верхней улицы →",
+          "to": "1",
+          "pos": [
+            955.6875,
+            124.21875,
+            155,
+            40
+          ]
+        }
+      ],
+      "toolbar": {
+        "stageX": 0,
+        "stageWidth": 918,
+        "left": 29.6875,
+        "right": 73.6875,
+        "top": 320.75,
+        "bottom": 466.75
+      },
+      "posterSHA256": "14d6885df4647220d33cfad8f77a199392a6e90c4126c945523f3db4cd9b6b9d",
+      "screen": {
+        "file": "bogdanovich-7-day-static-1350x875.jpg",
+        "bytes": 177622,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "bad665e16d4b37a63adb4c8edff0e1c2f88f5be3a88416b8ce3e9d878944c07c"
+      },
+      "photo": {
+        "width": 1120,
+        "height": 827,
+        "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_%28Minsk%2C_February_2020%29_p38.jpg",
+        "credit": "Двор и подпорная стена\nHomoatrox · 2020 · CC BY-SA 3.0\n\nНа обратном взгляде длинная стена 9А стоит над мощением; справа от каменной стены видны ступени. · Оригинал",
+        "title": "Двор и подпорная стена",
+        "asset": "gallery/bogdanovich-return.jpg",
+        "sha256": "0c269bd5917b2dda260ec056a9a7c30c0508a949ceacd927a2f7694533175855",
+        "screen": {
+          "file": "bogdanovich-7-photo-static-1350x875.jpg",
+          "bytes": 180006,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "cab526b22e7bf1da451fd73c6c64251e8f1f1939b00826e8797067b502cd7914"
+        },
+        "toolsRight": 73.6875
+      },
+      "pointerAndKeyboardTo": "1",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bogdanovich&time=night#bogdanovich",
+      "angle": "1",
+      "title": "С верхней улицы",
+      "hint": "У жёлтого дома посмотрите на тёмный балкон под треугольным фронтоном. За оградой балкона виден углублённый проём, а вдоль длинной стены идут слуховые окна. Это сосед музея, дом 9А.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Поворот во двор →",
+          "to": "2",
+          "pos": [
+            955.6875,
+            124.21875,
+            151,
+            40
+          ]
+        }
+      ],
+      "toolbar": {
+        "stageX": 0,
+        "stageWidth": 918,
+        "left": 852,
+        "right": 896,
+        "top": 320.75,
+        "bottom": 466.75
+      },
+      "posterSHA256": "e043f95a796afa8c51c7d8bce15330846c81dca115a78147b59f0cf515baeadd",
+      "screen": {
+        "file": "bogdanovich-1-night-static-1350x875.jpg",
+        "bytes": 139929,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "6fc7fbcafe3deab25086830db9c0687e1447cd85ae55d51bad904f470786b908"
+      },
+      "photo": {
+        "width": 1120,
+        "height": 747,
+        "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_%28Minsk%2C_February_2020%29_p34.jpg",
+        "credit": "Угол дома 9А\nHomoatrox · 2020 · CC BY-SA 3.0\n\nБоковые окна, торцевой балкон и водосток принадлежат соседу музея. · Оригинал",
+        "title": "Угол дома 9А",
+        "asset": "gallery/bogdanovich-approach.jpg",
+        "sha256": "2f0a9dec0fa5ace1c81db100647e6d37851549b36f2a8ffe74f532dd70ae9ef9"
+      }
+    },
+    {
+      "url": "?visit=bogdanovich&time=night&angle=2#bogdanovich",
+      "angle": "2",
+      "title": "Поворот во двор",
+      "hint": "Посмотрите налево из нижнего двора. На фото p36 ориентиры те же: светлый фасад 7А и край жёлтого соседнего дома справа; здесь поворот показан под углом.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Оба балкона →",
+          "to": "3",
+          "pos": [
+            955.6875,
+            124.21875,
+            125,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "9408276964f31fda64b8141fec7cef6fa656c3413146dc60637390d36e1e7eaa",
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p36.jpg",
+        "credit": "Музей Максима Богдановича\nHomoatrox · 2020 · CC BY-SA 3.0\n\nСветлый фасад музея с двумя балконами и тёмным круглым медальоном в треугольном фронтоне. · Оригинал",
+        "title": "Музей Максима Богдановича",
+        "asset": "photos/bogdanovich.jpg",
+        "sha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9"
+      }
+    },
+    {
+      "url": "?visit=bogdanovich&time=night&angle=3#bogdanovich",
+      "angle": "3",
+      "title": "Оба балкона",
+      "hint": "С противоположной стороны сопоставьте два балкона, круг под коньком и лестницу. Фотограф стоял ближе: камера модели немного отодвинута для обзора всего фасада.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Вдоль фасада →",
+          "to": "4",
+          "pos": [
+            955.6875,
+            124.21875,
+            132,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "a02796a6460b6fe7f7acde7110149eba80d947da98d7fb5bd989be7f862c6046",
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p36.jpg",
+        "credit": "Музей Максима Богдановича\nHomoatrox · 2020 · CC BY-SA 3.0\n\nСветлый фасад музея с двумя балконами и тёмным круглым медальоном в треугольном фронтоне. · Оригинал",
+        "title": "Музей Максима Богдановича",
+        "asset": "photos/bogdanovich.jpg",
+        "sha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9"
+      }
+    },
+    {
+      "url": "?visit=bogdanovich&time=night&angle=4#bogdanovich",
+      "angle": "4",
+      "title": "Вдоль фасада",
+      "hint": "Ближний балкон выступает над окном, дальний виден за центральной частью. На фотографии 2005 года стена голубая; для модели выбран более поздний светлый тон.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "У ступеней →",
+          "to": "5",
+          "pos": [
+            955.6875,
+            124.21875,
+            116,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "0b8409675a9609c85d94928b75e8879be12b8f3c46720d8bbb34e5c9da237fcd",
+      "photo": {
+        "width": 1120,
+        "height": 838,
+        "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Maksim_Bahdanovich_Museum-2.jpg",
+        "credit": "Вдоль балконов\nHanna Zelenko · 2005 · CC BY-SA 3.0\n\nСнимок 2005 года важен для линии балконов, не для современного цвета стены. · Оригинал",
+        "title": "Вдоль балконов",
+        "asset": "gallery/bogdanovich-oblique.jpg",
+        "sha256": "d8ddc406ad0ea906875edb0f25f483599c8a26a202060c363d0e7b3026e3c29a"
+      }
+    },
+    {
+      "url": "?visit=bogdanovich&time=night&angle=5#bogdanovich",
+      "angle": "5",
+      "title": "У ступеней",
+      "hint": "С мощения видны основание цоколя, первый марш и площадка между боковыми ограждениями.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Вывеска и дверь →",
+          "to": "6",
+          "pos": [
+            955.6875,
+            124.21875,
+            150,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "cb9b29c655620902e9e438e9205bd44f33cda6c1e441327b3761af1f555137e4",
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p36.jpg",
+        "credit": "Музей Максима Богдановича\nHomoatrox · 2020 · CC BY-SA 3.0\n\nСветлый фасад музея с двумя балконами и тёмным круглым медальоном в треугольном фронтоне. · Оригинал",
+        "title": "Музей Максима Богдановича",
+        "asset": "photos/bogdanovich.jpg",
+        "sha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9"
+      }
+    },
+    {
+      "url": "?visit=bogdanovich&time=night&angle=6#bogdanovich",
+      "angle": "6",
+      "title": "Вывеска и дверь",
+      "hint": "Остановитесь перед наружной лестницей. Над дверью читается «МУЗЕЙ М. БАГДАНОВІЧА», по сторонам два фонаря. Маршрут не ведёт внутрь.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Обратно к дому 9А →",
+          "to": "7",
+          "pos": [
+            955.6875,
+            124.21875,
+            165,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "a180c3a5710fe6ca8229016efc152aa15bf8cc91fbc1b141eca40b76422eb4b5",
+      "photo": {
+        "width": 1120,
+        "height": 840,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA%2C_%D0%9B%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C._%D0%91%D0%B0%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D1%96%D1%87%D0%B0.jpg",
+        "credit": "Таблички и фонари\nKotjara kamenskaja · 2007 · CC BY-SA 4.0\n\nСнимок 2007 года показывает надпись и фонари. Не переносим текст старых информационных табличек или открытые створки в современную сцену. · Оригинал",
+        "title": "Таблички и фонари",
+        "asset": "gallery/bogdanovich-sign.jpg",
+        "sha256": "8ef7885158ef8754a50ca760fd81eef68d4489ed9294d327569799792d81a22b"
+      }
+    },
+    {
+      "url": "?visit=bogdanovich&time=night&angle=7#bogdanovich",
+      "angle": "7",
+      "title": "Обратно к дому 9А",
+      "hint": "Из нижнего двора видна каменная ограда, а на торце жёлтого дома над ней выступает металлический балкон. Сравните его с видом от верхней улицы. За ограду маршрут не ведёт.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "С верхней улицы →",
+          "to": "1",
+          "pos": [
+            955.6875,
+            124.21875,
+            155,
+            40
+          ]
+        }
+      ],
+      "toolbar": {
+        "stageX": 0,
+        "stageWidth": 918,
+        "left": 29.6875,
+        "right": 73.6875,
+        "top": 320.75,
+        "bottom": 466.75
+      },
+      "posterSHA256": "86f6aa011b7ae39ec0f71ef19ea42ec79cadba54f9d369c8050829f62f7e063e",
+      "screen": {
+        "file": "bogdanovich-7-night-static-1350x875.jpg",
+        "bytes": 145542,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "67e82a90e1c0a15b91887eb7a77c00321fe2defdc51f9d42e865d91c3f3d63a2"
+      },
+      "photo": {
+        "width": 1120,
+        "height": 827,
+        "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_%28Minsk%2C_February_2020%29_p38.jpg",
+        "credit": "Двор и подпорная стена\nHomoatrox · 2020 · CC BY-SA 3.0\n\nНа обратном взгляде длинная стена 9А стоит над мощением; справа от каменной стены видны ступени. · Оригинал",
+        "title": "Двор и подпорная стена",
+        "asset": "gallery/bogdanovich-return.jpg",
+        "sha256": "0c269bd5917b2dda260ec056a9a7c30c0508a949ceacd927a2f7694533175855",
+        "toolsRight": 73.6875
+      }
+    }
+  ],
+  "consoleExceptions": [],
+  "captureRequested": [
+    1,
+    7
+  ],
+  "engine": "159.0.8154.112",
+  "manualDragVerified": false,
+  "routeBefore": {
+    "url": "?walk=old-town#trinity",
+    "d": 1001.54965897592,
+    "title": "Троицкое предместье",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "a7fb51a61a210a90ebe8ac6951e9cb54dc2d16336f3e307de41be052096fb61d"
+  },
+  "routeAfter": {
+    "url": "?walk=old-town#trinity",
+    "d": 1001.54965897592,
+    "title": "Троицкое предместье",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "a7fb51a61a210a90ebe8ac6951e9cb54dc2d16336f3e307de41be052096fb61d"
+  },
+  "success": true
+}

@@ -1,0 +1,76 @@
+{
+  "ok": true,
+  "context": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "batchCount": 21300,
+  "signVertices": 36,
+  "signCode": 256,
+  "attributeType": "Uint16Array",
+  "records": [
+    {
+      "view": "direct",
+      "signNightBlackSky": [
+        42,
+        30,
+        16
+      ],
+      "signNightWhiteSky": [
+        42,
+        30,
+        16
+      ],
+      "nightLampsMovedAway": [
+        7,
+        6,
+        5
+      ],
+      "dayLightsOff": [
+        7,
+        6,
+        5
+      ],
+      "windowControlBlackSky": [
+        7,
+        6,
+        5
+      ],
+      "windowControlWhiteSky": [
+        55,
+        55,
+        53
+      ]
+    },
+    {
+      "view": "oblique",
+      "signNightBlackSky": [
+        43,
+        31,
+        16
+      ],
+      "signNightWhiteSky": [
+        43,
+        31,
+        16
+      ],
+      "nightLampsMovedAway": [
+        7,
+        7,
+        5
+      ],
+      "dayLightsOff": [
+        7,
+        7,
+        5
+      ],
+      "windowControlBlackSky": [
+        7,
+        7,
+        5
+      ],
+      "windowControlWhiteSky": [
+        65,
+        64,
+        62
+      ]
+    }
+  ]
+}

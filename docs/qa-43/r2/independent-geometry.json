@@ -1,0 +1,233 @@
+{
+  "method": "three mesh triangles versus each real vertical-rod box; top and foundation sampled against rendered pair of ground triangles; camera screen bounds from actual mesh vertices",
+  "curls": 12,
+  "rods": 13,
+  "contact": [
+    [
+      {
+        "rodX": -1.26,
+        "triangles": 7
+      }
+    ],
+    [
+      {
+        "rodX": -0.84,
+        "triangles": 4
+      }
+    ],
+    [
+      {
+        "rodX": -0.84,
+        "triangles": 4
+      }
+    ],
+    [
+      {
+        "rodX": -0.42,
+        "triangles": 4
+      }
+    ],
+    [
+      {
+        "rodX": -0.42,
+        "triangles": 4
+      }
+    ],
+    [
+      {
+        "rodX": 0,
+        "triangles": 4
+      }
+    ],
+    [
+      {
+        "rodX": 0,
+        "triangles": 4
+      }
+    ],
+    [
+      {
+        "rodX": 0.42,
+        "triangles": 4
+      }
+    ],
+    [
+      {
+        "rodX": 0.42,
+        "triangles": 4
+      }
+    ],
+    [
+      {
+        "rodX": 0.84,
+        "triangles": 4
+      }
+    ],
+    [
+      {
+        "rodX": 0.84,
+        "triangles": 4
+      }
+    ],
+    [
+      {
+        "rodX": 1.26,
+        "triangles": 7
+      }
+    ]
+  ],
+  "steps": [
+    {
+      "name": "museum-lower-tread-1",
+      "points": 2093,
+      "topAboveTriangulatedTerrain": [
+        0.61325,
+        0.72325
+      ],
+      "bottomAboveTerrain": [
+        -0.14475,
+        -0.03475
+      ]
+    },
+    {
+      "name": "museum-lower-tread-2",
+      "points": 2093,
+      "topAboveTriangulatedTerrain": [
+        0.48218,
+        0.59218
+      ],
+      "bottomAboveTerrain": [
+        -0.15082,
+        -0.04082
+      ]
+    },
+    {
+      "name": "museum-lower-tread-3",
+      "points": 2093,
+      "topAboveTriangulatedTerrain": [
+        0.35111,
+        0.46111
+      ],
+      "bottomAboveTerrain": [
+        -0.15689,
+        -0.04689
+      ]
+    },
+    {
+      "name": "museum-lower-tread-4",
+      "points": 2093,
+      "topAboveTriangulatedTerrain": [
+        0.22005,
+        0.33005
+      ],
+      "bottomAboveTerrain": [
+        -0.16295,
+        -0.05295
+      ]
+    },
+    {
+      "name": "museum-lower-tread-5",
+      "points": 2093,
+      "topAboveTriangulatedTerrain": [
+        0.08898,
+        0.19898
+      ],
+      "bottomAboveTerrain": [
+        -0.16902,
+        -0.05902
+      ]
+    }
+  ],
+  "projection": {
+    "390x362.90625": {
+      "sign": {
+        "glyph": [
+          138.37245,
+          251.60125,
+          129.72564,
+          143.54201
+        ],
+        "la": [
+          105.41333,
+          123.19703,
+          133.3151,
+          172.27153
+        ],
+        "ra": [
+          266.75578,
+          284.53917,
+          133.35441,
+          172.30224
+        ],
+        "gapLeft": 15.17542,
+        "gapRight": 15.15453
+      },
+      "stepJoin": [
+        115.55958,
+        278.32152,
+        246.94746,
+        260.77069
+      ]
+    },
+    "918x875": {
+      "sign": {
+        "glyph": [
+          325.70745,
+          592.23064,
+          315.74145,
+          348.26307
+        ],
+        "la": [
+          248.12677,
+          289.98687,
+          324.1905,
+          415.88793
+        ],
+        "ra": [
+          627.90206,
+          669.76143,
+          324.28303,
+          415.96023
+        ],
+        "gapLeft": 35.72058,
+        "gapRight": 35.67142
+      },
+      "stepJoin": [
+        272.00947,
+        655.12604,
+        591.66359,
+        624.20135
+      ]
+    },
+    "1280x800": {
+      "sign": {
+        "glyph": [
+          475.99245,
+          803.93138,
+          250.18426,
+          290.19993
+        ],
+        "la": [
+          380.53462,
+          432.04066,
+          260.58026,
+          373.4078
+        ],
+        "ra": [
+          847.82267,
+          899.32782,
+          260.6941,
+          373.49676
+        ],
+        "gapLeft": 43.95179,
+        "gapRight": 43.89129
+      },
+      "stepJoin": [
+        409.92069,
+        881.31995,
+        589.68797,
+        629.72351
+      ]
+    }
+  }
+}

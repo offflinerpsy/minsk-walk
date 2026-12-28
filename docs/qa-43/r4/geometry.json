@@ -1,0 +1,262 @@
+{
+  "batch": {
+    "checkedVertices": 7872,
+    "allVertices": 19758,
+    "emittedVertices": 19758,
+    "maxWorldResidualMetres": 0.0000076439
+  },
+  "basis": "local triangles of the model; not field measurements",
+  "width": 14.80338,
+  "counts": {
+    "openings": 4,
+    "glass": 4,
+    "segmentalHeads": 4,
+    "separateHoods": 4,
+    "rails": 2,
+    "rungs": 14,
+    "stays": 6
+  },
+  "bays": [
+    {
+      "bay": 1,
+      "x": -5.03315,
+      "width": 1.404
+    },
+    {
+      "bay": 2,
+      "x": -1.70239,
+      "width": 1.404
+    },
+    {
+      "bay": 3,
+      "x": 1.70239,
+      "width": 1.404
+    },
+    {
+      "bay": 4,
+      "x": 5.03315,
+      "width": 1.404
+    }
+  ],
+  "extents": {
+    "railZ": [
+      0.625,
+      0.675
+    ],
+    "sillZMax": 0.374,
+    "railY": [
+      2.68,
+      7.975
+    ],
+    "landingY": [
+      7.9075,
+      7.9925
+    ]
+  },
+  "tests": [
+    {
+      "objects": "rails",
+      "against": "allWindowParts",
+      "pairs": 88,
+      "intersections": 0,
+      "conservativeClearanceZ": 0.251
+    },
+    {
+      "objects": "rails",
+      "against": "sills",
+      "pairs": 8,
+      "intersections": 0,
+      "conservativeClearanceZ": 0.251
+    },
+    {
+      "objects": "rails",
+      "against": "crossbars",
+      "pairs": 16,
+      "intersections": 0,
+      "conservativeClearanceZ": 0.581
+    },
+    {
+      "objects": "rails",
+      "against": "mullions",
+      "pairs": 8,
+      "intersections": 0,
+      "conservativeClearanceZ": 0.584
+    },
+    {
+      "objects": "rungs",
+      "against": "allWindowParts",
+      "pairs": 616,
+      "intersections": 0,
+      "conservativeClearanceZ": 0.2545
+    },
+    {
+      "objects": "rungs",
+      "against": "sills",
+      "pairs": 56,
+      "intersections": 0,
+      "conservativeClearanceZ": 0.2545
+    },
+    {
+      "objects": "rungs",
+      "against": "crossbars",
+      "pairs": 112,
+      "intersections": 0,
+      "conservativeClearanceZ": 0.5845
+    },
+    {
+      "objects": "rungs",
+      "against": "mullions",
+      "pairs": 56,
+      "intersections": 0,
+      "conservativeClearanceZ": 0.5875
+    },
+    {
+      "objects": "wallStays",
+      "against": "allWindowParts",
+      "pairs": 264,
+      "intersections": 0,
+      "conservativeClearanceZ": 0
+    },
+    {
+      "objects": "wallStays",
+      "against": "sills",
+      "pairs": 24,
+      "intersections": 0,
+      "conservativeClearanceZ": 0
+    },
+    {
+      "objects": "wallStays",
+      "against": "crossbars",
+      "pairs": 48,
+      "intersections": 0,
+      "conservativeClearanceZ": 0.192
+    },
+    {
+      "objects": "wallStays",
+      "against": "mullions",
+      "pairs": 24,
+      "intersections": 0,
+      "conservativeClearanceZ": 0.195
+    }
+  ],
+  "connections": {
+    "railsTouchLanding": [
+      true,
+      true
+    ],
+    "eachRungTouchesBothRails": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "eachStayTouchesRail": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eachStayTouchesWallPlate": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eachPlateTouchesSolidPier": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "landingTouchesSides": 2,
+    "landingTouchesDeck": 9
+  },
+  "cameras": [
+    {
+      "view": 1,
+      "panes": [
+        {
+          "bay": 1,
+          "visible": 44,
+          "sampled": 108
+        },
+        {
+          "bay": 2,
+          "visible": 22,
+          "sampled": 108
+        },
+        {
+          "bay": 3,
+          "visible": 66,
+          "sampled": 108
+        },
+        {
+          "bay": 4,
+          "visible": 66,
+          "sampled": 108
+        }
+      ],
+      "stiles": [
+        {
+          "visible": 99,
+          "sampled": 100
+        },
+        {
+          "visible": 99,
+          "sampled": 100
+        }
+      ]
+    },
+    {
+      "view": 7,
+      "panes": [
+        {
+          "bay": 1,
+          "visible": 66,
+          "sampled": 108
+        },
+        {
+          "bay": 2,
+          "visible": 44,
+          "sampled": 108
+        },
+        {
+          "bay": 3,
+          "visible": 11,
+          "sampled": 108
+        },
+        {
+          "bay": 4,
+          "visible": 33,
+          "sampled": 108
+        }
+      ],
+      "stiles": [
+        {
+          "visible": 99,
+          "sampled": 100
+        },
+        {
+          "visible": 99,
+          "sampled": 100
+        }
+      ]
+    }
+  ]
+}
