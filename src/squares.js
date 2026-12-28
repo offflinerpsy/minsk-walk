@@ -1,6 +1,7 @@
 // OSM footprints 25327560 and 346312699, with estimated vertical proportions.
 import * as T from 'three'
 import { glyph } from './station.js'
+import { reliefDepth } from './victoryRelief.js'
 import { ground } from './geo.js'
 const grey = 0xb5aea5,
   granite = 0x948c85,
@@ -113,6 +114,62 @@ function inscription(g, text, x, z, yaw, top, width) {
     }
   }
 }
+// The visible face carries three distinct cues: crest, relief, and a small
+// bronze sword with laurel on the sloping apron. These are new symbols made
+// from simple facets, not a tracing, scan or photographic texture.
+function victoryFoot(g) {
+  const depth = 2.7, rise = 1.3, front = 5.97, bottom = 1.38
+  const apron = add(g, 0x765e53, 0, bottom + rise / 2, 0,
+    new T.CylinderGeometry((front-depth)*Math.SQRT2,front*Math.SQRT2,rise,4,1,false,Math.PI/4))
+  apron.name='victory-inclined-foot'
+  const tablet = new T.Group()
+  tablet.name='victory-sword-and-laurel'
+  tablet.rotation.x=-Math.atan2(depth,rise)
+  tablet.position.set(0,bottom+rise*.57+.045,front-depth*.57+.035)
+  g.add(tablet)
+  function figure(parent,name,points,color,z) {
+    const sh=new T.Shape()
+    points.forEach(([x,y],i)=>sh[i?'lineTo':'moveTo'](x,y))
+    sh.closePath()
+    const mesh=add(parent,color,0,0,z,new T.ExtrudeGeometry(sh,{depth:.045,bevelEnabled:false}))
+    mesh.name=name
+    return mesh
+  }
+  const aged=0x745a38, highlight=0xb29161
+  figure(tablet,'victory-sword',[[-2.24,.13],[-1.77,-.03],[1.01,-.10],[1.04,-.30],[1.17,-.30],[1.19,-.055],[1.72,-.065],[1.83,-.13],[1.94,-.04],[1.92,.08],[1.77,.13],[1.19,.08],[1.16,.3],[1.02,.3],[1.01,.105],[-1.75,.15]],aged,0)
+  figure(tablet,'victory-sword-ridge',[[-2.02,.11],[.96,.075],[.96,.015],[-1.65,.045]],highlight,.053)
+  const stem=[[-1.20,-.33],[-.79,-.07],[-.09,.20],[.57,.26],[1.03,.34],[.58,.19],[-.08,.13],[-.76,-.13]]
+  figure(tablet,'victory-branch',stem,highlight,.11)
+  for(let i=0;i<6;i++){
+    const x=-.95+i*.31, y=-.20+.44*Math.sin((i+1)*.24)
+    for(const d of [-1,1]){
+      const leaf=figure(tablet,'victory-laurel-leaf',[[0,0],[.04,.12*d],[.22,.22*d],[.29,.21*d],[.18,.065*d]],i%2?aged:highlight,.15)
+      leaf.position.x=x+(d<0?.11:0);leaf.position.y=y
+    }
+  }
+  // The high emblem belongs to the shaft; leave a stone band between it
+  // and the cast. Only its recessed silhouette and raised boss are indicated.
+  const crest=new T.Group();crest.name='victory-front-crest'
+  crest.position.set(0,9.14,2.47);g.add(crest)
+  const shield=[[-1.04,1.34],[-.45,1.24],[0,1.4],[.45,1.24],[1.04,1.34],[1.00,-.4],[.79,-.92],[.4,-1.17],[0,-1.34],[-.4,-1.17],[-.79,-.92],[-1.0,-.4]]
+  figure(crest,'victory-crest-outline',shield,0x574b3e,0)
+  const inner=figure(crest,'victory-crest-face',shield,0x877760,.057);inner.scale.set(.89,.88,1)
+  const medallion=add(crest,0x64553e,0,.04,.13,new T.CircleGeometry(.49,12));medallion.name='victory-crest-centre'
+  // Low separate wreaths flank the steps. A schematic symmetrical placement,
+  // not a survey of all four centres. Keep the central line to the panel clear.
+  for(const x of [-1,1])for(const z of [-1,1]){
+    const w=group(x*5.98,z*5.98,Math.atan2(x,z));w.name='victory-perimeter-wreath'
+    w.position.y=1.10;g.add(w)
+    box(w,0x504749,0,-.21,.14,2.48,.46,2.1)
+    const bow=add(w,aged,0,.20,.02,new T.TorusGeometry(.72,.13,6,26))
+    bow.rotation.x=-1.15;bow.scale.x=1.23
+    for(let i=0;i<16;i++){
+      const a=i*Math.PI/8
+      const leaf=add(w,i%2?0x736043:aged,.88*Math.cos(a),.21+.29*Math.sin(a),.02-.66*Math.sin(a),new T.SphereGeometry(1,6,4))
+      leaf.scale.set(.23,.09,.14);leaf.rotation.y=a
+    }
+  }
+}
 function victory() {
   const g = group(1188.35, -186.25, -0.871)
   // Root elevation is applied by blocks(), lettering is independently level.
@@ -142,7 +199,7 @@ function victory() {
       i === 0 ? 1.18 : 0.36,
       18 - i * 1.16,
     )
-  box(g, dark, 0, 1.71, 0, 8.84, 0.98, 8.84)
+  victoryFoot(g)
   box(g, granite, 0, 4.48, 0, 6.02, 4.8, 6.02)
   box(g, bronze, 0, 6.87, 0, 6.2, 0.28, 6.2)
   box(g, grey, 0, 7.27, 0, 5.64, 0.61, 5.64)
@@ -155,29 +212,32 @@ function victory() {
     g.add(f)
     box(f, bronze, 0, 4.45, 3.06, 5.1, 3.58, 0.22)
     box(f, 0x42382f, 0, 4.45, 3.19, 4.82, 3.28, 0.1)
-    for (let i = -5; i <= 5; i++) {
-      const h = 1.14 + 0.64 * Math.cos(j + 1.35 * i)
-      box(f, bronze, i * 0.411, 3.26 + h / 2, 3.29, 0.39, h, 0.18).rotation.z = Math.sin(i) * 0.15
-      add(f, 0x74624a, i * 0.411, 3.37 + h, 3.29, new T.SphereGeometry(0.19, 6, 4))
+    // Raised bronze above stepped dark stone. An abstract cast surface rather
+    // than a copy of an artist's figures or an invented face/inscription.
+    const field = new T.PlaneGeometry(4.75, 3.17, 114, 76)
+    const pts = field.attributes.position, colors = []
+    const patina=new T.Color(0x4c4439), polish=new T.Color(0xcdb48a), tint=new T.Color()
+    for (let k=0;k<pts.count;k++) {
+      const x=pts.getX(k), y=pts.getY(k), depth=reliefDepth(j,x,y)
+      pts.setZ(k,depth)
+      // High surfaces catch more light, recesses retain a dark patina; no
+      // glow or added night spotlight. Keep enough tonal separation on mobile.
+      const polishAmount=Math.min(.95,depth*2.55)
+      tint.copy(patina).lerp(polish,polishAmount)
+      colors.push(tint.r,tint.g,tint.b)
     }
+    field.setAttribute('color',new T.Float32BufferAttribute(colors,3))
+    field.computeVertexNormals()
+    const cast = new T.Mesh(field, new T.MeshLambertMaterial({vertexColors:true}))
+    cast.name='victory-cast-'+j
+    cast.userData.castPatina=true
+    cast.position.set(0,4.45,3.25)
+    f.add(cast)
+    box(f,0x5e5044,0,2.68,3.20,5.25,.16,.28)
+    box(f,0x7a6c5e,0,6.25,3.20,5.26,.14,.30)
     for (const side of [-1, 1]) box(f, 0x736b60, side * 2.67, 4.43, 3.095, 0.19, 3.9, 0.29)
     for (let i = 1; i < 19; i++)
       box(f, granite, 0, 7.52 + 1.39 * i, 2.493 - 0.0636 * i, 4.96 - 0.127 * i, 0.028, 0.025)
-    const crown = add(f, bronze, 0, 1.98, 5.68, new T.TorusGeometry(1.25, 0.25, 6, 26))
-    crown.rotation.x = -1.1
-    for (let i = 0; i < 17; i++) {
-      const a = (i * Math.PI * 2) / 17
-      const m = add(
-        f,
-        0x736043,
-        1.24 * Math.cos(a),
-        1.99 + 0.56 * Math.sin(a),
-        5.68 - 1.1 * Math.sin(a),
-        new T.SphereGeometry(1, 6, 4),
-      )
-      m.scale.set(0.32, 0.185, 0.24)
-      m.rotation.y = a
-    }
     function star(radius, color, z) {
       const s = new T.Shape()
       for (let i = 0; i < 10; i++) {
@@ -197,7 +257,13 @@ function victory() {
     ])
       add(f, c, 0, 35.83, z, new T.CircleGeometry(r, 24))
   }
-  add(g, bronze, 0, 0.33, 10.9, new T.CylinderGeometry(1.24, 0.77, 0.52, 16))
+  // Recess in a polished red stone surround appears square, not a raised bowl.
+  box(g,0x543a35,0,.20,10.9,3.30,.24,3.30)
+  box(g,0x272528,0,.33,10.9,2.65,.025,2.65)
+  for (const sign of [-1,1]) {
+    box(g,0x89695f,sign*1.49,.35,10.9,.33,.12,3.30)
+    box(g,0x866258,0,.35,10.9+sign*1.49,2.68,.12,.33)
+  }
   for (let k = 0; k < 6; k++)
     add(
       g,

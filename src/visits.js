@@ -44,14 +44,14 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
   }
   function open(v, settings = {}) {
     const returnToRoute = prepare(v.id)
-    state = { v, tab: 'story', angle: 0, photo: 0, ...settings }
+    state = { v, tab: 'story', angle: 0, photo: 0, showLocator: true, ...settings }
     body.add('visiting')
     body.remove('vWide')
     shell.hidden = false
     shell.innerHTML = `<div id="vStage">
-      <div id="vFrame" tabindex="0" aria-label="Осмотр достопримечательности"><img id="vImage" hidden draggable="false" alt=""></div>
+      <div id="vFrame" tabindex="0" aria-label="Осмотр достопримечательности"><img id="vImage" hidden draggable="false" alt=""><div id="vLocatorOverlay" hidden aria-hidden="true"></div></div>
       <div id="vSpots"></div>
-      <div class="vTop"><button id="vAll">${icon('grid')}Все места</button>
+      <div class="vTop"><button id="vAll">${icon('grid')}Все места</button><button type="button" id="vLocatorToggle" hidden aria-controls="vLocatorOverlay"></button>
         <div>${circle('vTime', 'sun', 'Время суток')}${circle('vWide', 'full', 'Развернуть вид')}${circle('vClose', 'x', returnToRoute ? 'Вернуться на маршрут' : 'Вернуться в город')}</div>
       </div>
       <div class="vTools">${circle('vPlus', 'plus', 'Приблизить')}${circle('vMinus', 'minus', 'Отдалить')}${circle('vCenter', 'locate', 'Вернуть исходный вид')}</div>
@@ -131,6 +131,20 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     magnify(zoom)
   }
   const photo = () => state?.tab === 'photos'
+  // Only annotate the full photograph paired with this camera, never a different gallery image.
+  const pairedDetail = () => {
+    if (!photo()) return null
+    const view = state.v.views[state.angle]
+    return view.match === state.v.photos[state.photo].photo ? view.originalDetail : null
+  }
+  function setLocator() {
+    const layer = $('vLocatorOverlay'), button = $('vLocatorToggle')
+    layer.hidden = button.hidden || !state.showLocator
+    if (button) {
+      button.setAttribute('aria-pressed', String(state.showLocator))
+      button.textContent = state.showLocator ? 'Скрыть рамку' : 'Показать рамку'
+    }
+  }
   const poster = (i) => ASSETS[visitPoster(state.v.id, i, getPhase() === 2)]
   function selectAngle(i) {
     state.angle = i
@@ -182,6 +196,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       }
       panel.innerHTML = `<div class="vFilm">${v.views.map((s, i) => `<button data-camera="${i}" title="${esc(s.title)}" aria-label="${esc(s.title)}"><img src="${poster(i)}" alt=""><small>${i + 1}</small></button>`).join('')}</div>
       <div class="vActions">${inside >= 0 ? '<button id="vInside"></button>' : ''}<button id="vPair">${icon('camera')}Сравнить с фото</button></div>
+      <p id="vExternalDetail" class="vNote" hidden></p>
       <p id="vHintMobile"></p>
       <p class="vIntro">${esc(v.intro)}</p>
       ${
@@ -269,6 +284,12 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       count(item, photo() ? v.photos.length : v.views.length)
     $('vTitle').textContent = current.title
     if (current.interior) $('vCounter').textContent = 'Реконструкция · ' + count(angle, v.views.length)
+    if ($('vExternalDetail')) {
+      const ref = current.originalDetail
+      $('vExternalDetail').hidden = !ref
+      $('vExternalDetail').innerHTML = ref ? link(ref.url, esc(ref.label)) + ' · ' + esc(ref.credit) : ''
+      $('vPair').innerHTML = icon('camera') + (ref ? 'Общий вид основания' : 'Сравнить с фото')
+    }
     if ($('vHintMobile')) $('vHintMobile').textContent = current.detail
     if ($('vInside'))
       $('vInside').innerHTML = icon('museum') + (current.interior ? 'К фасаду' : 'Войти внутрь')
@@ -279,6 +300,10 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       b.setAttribute('aria-pressed', +b.dataset.camera === angle)
       b.querySelector('img').src = poster(+b.dataset.camera)
     }
+    const layer = $('vLocatorOverlay')
+    $('vLocatorToggle').hidden = true
+    layer.replaceChildren()
+    layer.hidden = true
     if (photo()) {
       const view = pairedView(v, index, angle)
       const back = $('vReturn')
@@ -294,6 +319,19 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
       $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
         <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>`
+      const detail = pairedDetail()
+      if (detail?.locator) {
+        const { size, rect, description } = detail.locator
+        // SVG and the uncropped image share exactly the same contain/meet coordinate system.
+        layer.innerHTML = `<svg viewBox="0 0 ${size.join(' ')}" preserveAspectRatio="xMidYMid meet"><rect x="${rect[0]}" y="${rect[1]}" width="${rect[2]}" height="${rect[3]}" rx="3"/></svg>`
+        const box = document.createElement('div')
+        box.className = 'vLocatorLegend'
+        box.innerHTML = `<p>${esc(description)}</p><p>${link(detail.url, esc(detail.label))} · ${esc(detail.credit)}</p>`
+        $('vCredit').append(box)
+        $('vLocatorToggle').hidden = false
+        $('vLocatorToggle').onclick = () => { state.showLocator = !state.showLocator; setLocator() }
+        setLocator()
+      }
       if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {
@@ -315,7 +353,8 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     display()
   }
   function magnify(factor) {
-    zoom = clamp(factor, 1, 4)
+    const wideOnly = !!pairedDetail()?.locator
+    zoom = wideOnly ? 1 : clamp(factor, 1, 4)
     const w = getWorld()
     if (!photo() && w) {
       w.camera.zoom = zoom
@@ -329,7 +368,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       el.style.transform = 'translate(' + shiftX + 'px,' + shiftY + 'px) scale(' + zoom + ')'
     }
     $('vMinus').disabled = zoom <= 1
-    $('vPlus').disabled = zoom >= 4
+    $('vPlus').disabled = wideOnly || zoom >= 4
     pin()
   }
   function movement() {

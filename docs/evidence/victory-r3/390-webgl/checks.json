@@ -1,0 +1,13 @@
+{
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "webgl": true,
+  "checks": [
+    "day offline file: original wide JPG 960x720 exact SHA; locator screen box 214.5,211.52,27.22,16.25; hide/show by keyboard, no zoom; model and photo each open exact URL in new tab. Same view 4, phase, route & distance restored: {\"url\":\"?walk=victory-rim&metres=37.4&back=1#victory\",\"metres\":\"37.4\"}",
+    "night offline file: original wide JPG 960x720 exact SHA; locator screen box 214.5,211.52,27.22,16.25; hide/show by keyboard, no zoom; model and photo each open exact URL in new tab. Same view 4, phase, route & distance restored: {\"url\":\"?time=night&walk=victory-rim&metres=37.4&back=1#victory\",\"metres\":\"37.4\"}",
+    "PASS 390x844 WebGL2; original tab issued zero http(s) requests"
+  ],
+  "errors": []
+}
