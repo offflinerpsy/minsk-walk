@@ -3,7 +3,7 @@ import {execFileSync} from 'node:child_process'
 import assert from 'node:assert/strict'
 import * as T from 'three'
 import {visitFor} from '../src/visitData.js'
-import {city, surface, pass, inside, blockedSurface} from '../src/geo.js'
+import {city, surface, ground, R, samples, pass, inside, blockedSurface} from '../src/geo.js'
 import {front} from '../src/fronts.js'
 import {gostinyShopApron} from '../src/map.js'
 import {addLife} from '../src/life.js'
@@ -97,4 +97,50 @@ test('Approach sees a single outward-facing bevel for the balcony, door and arch
   assert.ok(f.children.some(o=>o.userData.porticoLimestone&&o.geometry.type==='LatheGeometry'))
   const wall=f.children.find(o=>o.scale.x===10.9)
   assert.ok(wall.material.color.r<shafts[0].material.color.r*.6)
+})
+
+test('Portico: four complete base footprints bear on two distinct plinths with no lintel closing the stair',()=>{
+  const g=front(25387237);g.updateMatrixWorld(true)
+  const tagged=n=>g.children.filter(o=>o.name===n)
+  const plinths=tagged('gostiny-pair-plinth'), bases=tagged('gostiny-column-base')
+  assert.equal(plinths.length,2); assert.equal(bases.length,4)
+  const down=new T.Vector3(0,-1,0)
+  for(const base of bases){
+    const b=new T.Box3().setFromObject(base)
+    for(const dx of [-.545,0,.545])for(const dz of [-.545,0,.545]){
+      const ray=new T.Raycaster(new T.Vector3(base.position.x+dx,b.min.y+.01,base.position.z+dz),down)
+      const hit=ray.intersectObjects(plinths,false)[0]
+      assert.ok(hit&&Math.abs(hit.point.y-b.min.y)<.00001,'plinth must meet every tested base corner')
+    }
+  }
+  assert.ok(plinths.every(o=>{const bounds=new T.Box3().setFromObject(o);return bounds.max.x<-1.25||bounds.min.x>1.25}),'central passage stays open')
+})
+
+test('Portico: eight solid consecutive treads and terrain-following toes across all three front edges',()=>{
+  const g=front(25387237), down=new T.Vector3(0,-1,0)
+  const toes=g.children.filter(o=>['gostiny-pair-plinth','gostiny-stair-tread'].includes(o.name))
+  const stairs=toes.filter(o=>o.name==='gostiny-stair-tread')
+  assert.equal(stairs.length,8);g.updateMatrixWorld(true)
+  const bs=stairs.map(o=>new T.Box3().setFromObject(o))
+  for(let i=1;i<bs.length;i++){assert.ok(Math.abs(bs[i].max.z-bs[i-1].min.z)<1e-5);assert.ok(Math.abs(bs[i].max.y-bs[i-1].max.y-.18)<1e-5)}
+  assert.ok(bs.at(-1).min.z<=1.97,'top landing meets recessed door')
+  // Derive actual triangle surface (not bilinear interpolation) using barycentric interpolation
+  // on the same height raster and diagonal used by landscape.js.
+  const building=city.buildings.find(b=>b[0]===25387237)
+  const baseY=surface(building.cx,building.cz),c=Math.cos(2.079),s=Math.sin(2.079)
+  const world=(x,z)=>[-66.70+c*x+s*z,301.13-s*x+c*z]
+  const step=2*R/(samples-1), y=(x,z)=>{
+    const ax=Math.floor((x+R)/step)*step-R,bz=Math.floor((z+R)/step)*step-R,u=(x-ax)/step,v=(z-bz)/step
+    const [A,B,C,D]=[[0,0],[1,0],[0,1],[1,1]].map(([i,j])=>ground(ax+i*step,bz+j*step))
+    return (u+v<=1?A*(1-u-v)+B*u+C*v:B*(1-v)+C*(1-u)+D*(u+v-1))-baseY
+  }
+  for(const solid of toes){
+    const b=new T.Box3().setFromObject(solid);solid.material=solid.material.clone();solid.material.side=T.DoubleSide
+    for(let k=0;k<=40;k++)for(const z of [b.min.z+.002,(b.min.z+b.max.z)/2,b.max.z-.002]){
+      const x=T.MathUtils.lerp(b.min.x+.002,b.max.x-.002,k/40)
+      const h=y(...world(x,z)),hits=new T.Raycaster(new T.Vector3(x,4,z),down).intersectObject(solid)
+      assert.ok(hits.at(-1)?.point.y < h-.03,'stone must extend through mesh at every sample')
+      assert.ok(hits[0]?.point.y>h,'stone emerges from terrain')
+    }
+  }
 })

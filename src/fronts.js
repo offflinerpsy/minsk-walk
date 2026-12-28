@@ -1,5 +1,6 @@
 // Additional façade studies, referenced to the images in PHOTO-CREDITS.md.
 import * as T from 'three'
+import {plinthTop, addGostinyFootings} from './gostinyPortico.js'
 export function front(id) {
   const g = new T.Group(),
     mats = new Map(),
@@ -170,10 +171,10 @@ export function front(id) {
     for (let x=-3.38;x<=3.4;x+=0.32)
       add(new T.LatheGeometry([[0.12,0],[0.1,0.14],[0.14,0.24],[0.065,0.50],[0.10,0.78]].map(([r,h])=>new T.Vector2(r,h)),7),x,4.47,2.82,ivory)
     for (const x of [-4.87,-2.22,2.22,4.87]) {
-      const shaft=add(new T.CylinderGeometry(0.35,0.46,7.35,20),x,4.26,4.38,ivory)
+      const shaft=add(new T.CylinderGeometry(0.35,0.46,7.90-(plinthTop+.55),20),x,(7.90+plinthTop+.55)/2,4.38,ivory)
       shaft.name='gostiny-portico-column'
-      box(x,0.47,4.38,1.1,0.38,1.1,cream)
-      for (const [r,h,y] of [[0.55,0.22,0.7],[0.48,0.15,7.89],[0.57,0.17,8.08]])
+      box(x,plinthTop+.21,4.38,1.1,.42,1.1,cream).name='gostiny-column-base'
+      for (const [r,h,y] of [[0.55,0.22,plinthTop+.47],[0.48,0.15,7.89],[0.57,0.17,8.08]])
         add(new T.CylinderGeometry(r,r,h,20),x,y,4.38,ivory)
       box(x,8.22,4.38,1.18,0.2,1.1,ivory)
     }
@@ -187,7 +188,7 @@ export function front(id) {
     add(new T.ShapeGeometry(fan),0,9.36,4.9,glass)
     box(0,9.9,4.92,0.075,1.08,0.05,ivory)
     for (const dir of [-1,1]) box(dir*0.43,9.81,4.92,0.06,1.14,0.05,ivory).rotation.z=-dir*Math.PI/4
-    for(let i=0;i<3;i++)box(0,0.08+i*0.16,3.08-i*0.26,8.85,0.16,3.02-i*0.52,cream)
+    addGostinyFootings(add)
   } else if (id === 25387321) {
     let white = 0xe6e7de
     box(0, 5.7, 0, 55.5, 12.9, 0.45, white)

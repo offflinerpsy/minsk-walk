@@ -11,10 +11,11 @@ import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
 import { extra } from './extra.js'
 import { front } from './fronts.js'
+import { gostinyFrontPlacement } from './gostinyPortico.js'
 import { elevation, makeElevation, museumID, riverHouseID } from './oldfront.js'
 const fronts = new Map([
   // East/pedestrian frontage of the trading block, not the Town Hall porch.
-  [25387237, [-66.70, 301.13, 2.079]],
+  [25387237, gostinyFrontPlacement],
   [25387321, [-110.75, 312.75, -1.073]],
   [25327537, [-16.3, 249.23, -1.832]],
   [25327517, [205.5, 222.6, 0.806]],

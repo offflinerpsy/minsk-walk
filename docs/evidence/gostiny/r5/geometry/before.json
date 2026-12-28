@@ -1,0 +1,46 @@
+{
+  "terrain": "production height grid, indexed triangulation and cutStairs; independent vertical raycast in world space",
+  "old": true,
+  "footings": 0,
+  "treads": 0,
+  "baseDatum": 0.28,
+  "baseline": {
+    "outer": [
+      {
+        "x": -4.87,
+        "gap": 0.4131535301101106,
+        "otherSupport": null
+      },
+      {
+        "x": -2.22,
+        "gap": 0.47903184498009455,
+        "otherSupport": 0.16000000000000014
+      },
+      {
+        "x": 2.22,
+        "gap": 0.5894092079814708,
+        "otherSupport": 0.16000000000000014
+      },
+      {
+        "x": 4.87,
+        "gap": 0.6552876212334968,
+        "otherSupport": null
+      }
+    ],
+    "step": [
+      {
+        "x": -4.3,
+        "gap": 0.14765186150695797
+      },
+      {
+        "x": 0,
+        "gap": 0.25454877362007977
+      },
+      {
+        "x": 4.3,
+        "gap": 0.3614458215384637
+      }
+    ]
+  },
+  "axes": []
+}

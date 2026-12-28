@@ -1,0 +1,71 @@
+{
+  "buildSha256": "0fd405108e1837304ce48dccdf1ff33411e41fd8c2811fed318060c87919876d",
+  "checkedSource": "Production geometry and exact built HTML",
+  "modes": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "webgl": false,
+      "result": [
+        "PASS direct link 2, day/night, paired Четыре колонны 900,1200 + source + licence + return; source/video tabs restore angle.",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}",
+        "PASS 390x844 WebGL disabled"
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "webgl": true,
+      "result": [
+        "GPU matrix 2 eyeXYZ -42.000,11.946,288.000; above surface 1.770 m",
+        "PASS direct link 2, day/night, paired Четыре колонны 900,1200 + source + licence + return; source/video tabs restore angle.",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+        "exact WebGL view matrix restored after manual yaw and pitch",
+        "PASS 390x844 WebGL2 (SwiftShader)"
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1350,
+        "height": 875
+      },
+      "webgl": false,
+      "result": [
+        "PASS direct link 2, day/night, paired Четыре колонны 900,1200 + source + licence + return; source/video tabs restore angle.",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}",
+        "legacy URL and final-angle image OK: station 6",
+        "legacy URL and final-angle image OK: gates 6",
+        "legacy URL and final-angle image OK: red-church 6",
+        "legacy URL and final-angle image OK: town-hall 4",
+        "legacy URL and final-angle image OK: opera 4",
+        "PASS 1350x875 WebGL disabled"
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1350,
+        "height": 875
+      },
+      "webgl": true,
+      "result": [
+        "GPU matrix 2 eyeXYZ -42.000,11.946,288.000; above surface 1.770 m",
+        "PASS direct link 2, day/night, paired Четыре колонны 900,1200 + source + licence + return; source/video tabs restore angle.",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+        "exact WebGL view matrix restored after manual yaw and pitch",
+        "PASS 1350x875 WebGL2 (SwiftShader)"
+      ]
+    }
+  ]
+}

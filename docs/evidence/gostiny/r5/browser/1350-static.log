@@ -1,0 +1,18 @@
+OPEN ?visit=gostiny-dvor&angle=2#gostiny-dvor
+PASS direct link 2, day/night, paired Четыре колонны 900,1200 + source + licence + return; source/video tabs restore angle.
+projected pin is visible, hit-tested and follows 2 -> 3
+OPEN ?view=linden#town-hall
+Guided shot restored: {"url":"?view=linden#town-hall","shot":"В тени у Ратуши","progress":"scaleX(0.5)","playing":"Продолжить"}
+OPEN ?walk=old-town&metres=37.4&back=1#town-hall
+same published fallback stop restored: {"url":"?walk=old-town#town-hall","d":"0"}
+OPEN ?visit=station&angle=6#station
+legacy URL and final-angle image OK: station 6
+OPEN ?visit=gates&angle=6#gates
+legacy URL and final-angle image OK: gates 6
+OPEN ?visit=red-church&angle=6#red-church
+legacy URL and final-angle image OK: red-church 6
+OPEN ?visit=town-hall&angle=4#town-hall
+legacy URL and final-angle image OK: town-hall 4
+OPEN ?visit=opera&angle=4#opera
+legacy URL and final-angle image OK: opera 4
+PASS 1350x875 WebGL disabled

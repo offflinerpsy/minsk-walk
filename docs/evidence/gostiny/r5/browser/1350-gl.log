@@ -1,0 +1,13 @@
+OPEN ?visit=gostiny-dvor&angle=2#gostiny-dvor
+CAPTURE angle-2-day
+CAPTURE angle-2-night
+GPU matrix 2 eyeXYZ -42.000,11.946,288.000; above surface 1.770 m
+CAPTURE photo-2
+PASS direct link 2, day/night, paired Четыре колонны 900,1200 + source + licence + return; source/video tabs restore angle.
+projected pin is visible, hit-tested and follows 2 -> 3
+OPEN ?view=linden#town-hall
+Guided shot restored: {"url":"?view=linden#town-hall","shot":"В тени у Ратуши","progress":"scaleX(0.5)","playing":"Продолжить"}
+OPEN ?walk=old-town&metres=37.4&back=1#town-hall
+same arbitrary chainage restored: {"url":"?walk=old-town&metres=37.4&back=1#town-hall","d":"37.4"}
+exact WebGL view matrix restored after manual yaw and pitch
+PASS 1350x875 WebGL2 (SwiftShader)

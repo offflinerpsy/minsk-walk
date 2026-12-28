@@ -5,6 +5,7 @@ import {Vector3} from 'three'
 import {clearPin,screenExhibits} from '../src/gostinyPinLayout.js'
 import {city,ground} from '../src/geo.js'
 import {front} from '../src/fronts.js'
+import {gostinyFrontPlacement} from '../src/gostinyPortico.js'
 import {stillLens,projectSpot,locations} from '../src/visitSpots.js'
 import {visitFor} from '../src/visitData.js'
 
@@ -13,7 +14,7 @@ const cases=[[2,25387237,'columns','gostiny-portico-column',4],[4,25387321,'shop
 const blocks=readFileSync(new URL('../src/blocks.js',import.meta.url),'utf8')
 for(const [n,id,key,name,count] of cases) {
   test('Pin protection contains every vertex in the real '+key+' of Gostiny Dvor',()=>{
-    const [x,z,angle]=blocks.match(new RegExp('\\['+id+',\\s*\\[([^\\]]+)\\]'))[1].split(',').map(Number)
+    const [x,z,angle]=id===25387237?gostinyFrontPlacement:blocks.match(new RegExp('\\['+id+',\\s*\\[([^\\]]+)\\]'))[1].split(',').map(Number)
     const geo=front(id),building=city.buildings.find(b=>b[0]===id)
     geo.position.set(x,ground(building.cx,building.cz),z);geo.rotation.y=angle;geo.updateMatrixWorld(true)
     const shapes=geo.children.filter(o=>o.name===name)
