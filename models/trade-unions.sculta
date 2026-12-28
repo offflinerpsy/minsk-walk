@@ -1,0 +1,17 @@
+# Modules of the Palace of Trade Unions portico. Source coordinates: X horizontal,
+# Z up, minus Y to the square. Sculta glTF export rotates to glTF +Y up.
+units("m")
+# Plain shafts, not fluted (the attached pilasters behind them are fluted).
+shaft = revolve([(0.66,0),(0.66,0.22),(0.635,2.8),(0.575,9.44),(0.575,9.69)],segs=28)
+foot = revolve([(0.87,0),(0.87,0.085),(0.77,0.12),(0.82,0.175),(0.82,0.255),(0.715,0.30),(0.735,0.36),(0.68,0.43)],segs=28)
+bell = revolve([(0.59,0),(0.635,0.055),(0.635,0.13),(0.598,0.18),(0.62,0.42),(0.72,0.73),(0.88,0.91),(0.90,0.99)],segs=24)
+leaf = extrude2d([(-0.12,0),(-0.215,0.20),(-0.18,0.35),(-0.22,0.47),(-0.12,0.51),(0,0.66),(0.12,0.51),(0.22,0.47),(0.18,0.35),(0.215,0.20),(0.12,0)],-0.10,0.02,plane="xz")
+def ring(R,r,n) = [(R*cos(i*pi/n),R*sin(i*pi/n)) for i in range(n+1)] + [(r*cos(i*pi/n),r*sin(i*pi/n)) for i in range(n,-1,-1)]
+# Three recessed transoms above central doors, repeated in JS, not over front capitals.
+archive = extrude2d(ring(1.43,1.215,28),-0.26,0.20,plane="xz")
+# Left-of-centre pediment section over a segmental opening; mirrored right half in JS.
+# The shallow curved opening and its sill leave the figural silhouettes in relief.
+def intr(x) = 3.12*(1-(x/9.0)*(x/9.0))
+tympanum = extrude2d([(-19.8,0),(-9,0)] + [(x,intr(x)) for x in range(-8,1)] + [(0,6.15)],0,0.42,plane="xz")
+assert size_z(shaft) > 9
+assert size_x(archive) > 2.8
