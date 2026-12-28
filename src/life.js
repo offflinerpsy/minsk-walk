@@ -752,6 +752,7 @@ export function addLife(scene, city, ground) {
       }
     }
   }
+  update.setVisible = (show) => { group.visible = show }
   update.dusk = (mode) => {
     phase = mode
     pools.material.opacity = mode === 2 ? 0.33 : 0.17

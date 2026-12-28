@@ -86,3 +86,22 @@
 **Видео**
 
 - [Ворота Минска · белорусские башни-близнецы](<https://www.youtube.com/watch?v=IyZkAa9t_qk>) · Андрей Захаренко · 2025
+
+## Октябрьская площадь (#57)
+
+- [«Белгоспроект» · портфолио проектной организации, Дворец Республики](https://belgos.by/proektyi)
+- [А. В. Лысенко. Главная улица Минска (Ленинский проспект), Минск, 1963, с. 30–31 · оцифровка](https://djvu.online/file/eJdURr3TKSKTa)
+- [Каталог Российской государственной библиотеки · издание Лысенко](https://search.rsl.ru/ru/record/01006334073)
+- [Дмитрий Ленковец. Авторский фотоотчёт 8 июня 2021 года, «Октябрьская площадь» · внешняя ссылка](https://ldd.by/minsk-kuropaty-raubichi/)
+- [«Чалавек і свет. Мая Радзіма — Беларусь». Издательский центр БГУ, 2018; иллюстрация дворца и знака](https://ermalinskaya.wordpress.com/wp-content/uploads/2021/04/chal_i_svet_4kl_panou_bel_rus_2018.pdf#page=139)
+- [Первичная геопривязка знака · OpenStreetMap, объект 849184172](https://www.openstreetmap.org/way/849184172)
+- [Второй контур того же знака, не здание · OpenStreetMap 1149985543](https://www.openstreetmap.org/way/1149985543)
+- [Армен Сардаров, автор проекта мемориального знака · Архитектура и строительство](https://ais.by/article/12116-2)
+
+- [26:08 · выход на Октябрьскую площадь](https://www.youtube.com/watch?v=Vn6OmqjGZ2M&t=1568s) — Moscow and Beyond - 4K Walks · 27.07.2022
+- [26:45 · Дворец Республики](https://www.youtube.com/watch?v=Vn6OmqjGZ2M&t=1605s) — Moscow and Beyond - 4K Walks · 27.07.2022
+- [27:40 · Нулевой километр](https://www.youtube.com/watch?v=Vn6OmqjGZ2M&t=1660s) — Moscow and Beyond - 4K Walks · 27.07.2022
+- [29:34 · продолжение по проспекту](https://www.youtube.com/watch?v=Vn6OmqjGZ2M&t=1774s) — Moscow and Beyond - 4K Walks · 27.07.2022
+- [00:00 · Дворец Республики; 01:05 · площадь; 01:47 · Нулевой километр (главы издателя)](https://www.youtube.com/watch?v=rNtP-l5MKNo&t=107s) — Dr. Zucchini
+
+Главы сверены по тексту издателей; покадровая точность не заявляется. Авторский снимок знака у Ленковца остаётся внешней ссылкой. Ближняя модель — самостоятельное объёмное приближение без текста картушей.

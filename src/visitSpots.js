@@ -4,6 +4,13 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  october: { ...Object.fromEntries(
+    ['Посмотреть сбоку', 'К знаку дорог', 'Осмотреть основание', 'К парадной лестнице', 'На 13-ю ступень', 'Обернуться к проспекту', 'К началу площади']
+      .map((label, i) => [i + 1, [{label, to: (i + 1) % 7 + 1, guide: true}]]),
+  ),
+    6: [{label:'Сместиться на 5 м вдоль опор',to:8,guide:true},{label:'Обернуться к проспекту',to:7,guide:true}],
+    8: [{label:'К исходной точке на лестнице',to:6,guide:true},{label:'Обернуться к проспекту',to:7,guide:true}]
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },
@@ -71,6 +78,24 @@ export function placeSpots(host, v, index, camera, choose) {
   const h = camera ? height : w / 1.6
   const used = []
   for (const s of spots) {
+    // These are links to another view, not pins claiming an architectural
+    // feature at one exact pixel. Keep them in the guide, outside the scene.
+    if (s.guide) {
+      const dock = host.querySelector('.vSpotDock') || host.appendChild(document.createElement('div'))
+      dock.className = 'vSpotDock'
+      const b = document.createElement('button')
+      b.className = 'vSpotLink'
+      b.dataset.spot = s.to
+      b.setAttribute('aria-label', s.label + ' · ' + v.views[s.to - 1].title)
+      b.textContent = s.label + ' →'
+      b.onclick = () => {
+        const keyboard = document.activeElement === b && b.matches(':focus-visible')
+        choose(s.to - 1)
+        if (keyboard) (host.querySelector('button') || document.getElementById('vFrame')).focus({ preventScroll: true })
+      }
+      dock.append(b)
+      continue
+    }
     const pos = projectSpot(v, s, lens)
     const x = Math.round((width + pos.x * w) / 2),
       y = Math.round((height - pos.y * h) / 2)

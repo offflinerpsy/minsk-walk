@@ -1,0 +1,61 @@
+{
+  "sha256": "75437d73d92c5c63245dba44cd496b9415629623f53abbb29327cc01469158e7",
+  "profiles": [
+    {
+      "mode": "fallback",
+      "width": 390,
+      "height": 844,
+      "comparisons": 16,
+      "realMouseEnter": 6,
+      "otherDOM": 10,
+      "camera": null,
+      "distance": 1439.59534188583,
+      "identicalFallback": true,
+      "sheet": "sheet-fallback-390.jpg",
+      "file": "october-fallback-390.json",
+      "exceptions": []
+    },
+    {
+      "mode": "fallback",
+      "width": 1350,
+      "height": 875,
+      "comparisons": 16,
+      "realMouseEnter": 6,
+      "otherDOM": 10,
+      "camera": null,
+      "distance": 1439.59534188583,
+      "identicalFallback": true,
+      "sheet": "sheet-fallback-1350.jpg",
+      "file": "october-fallback-1350.json",
+      "exceptions": []
+    },
+    {
+      "mode": "webgl",
+      "width": 390,
+      "height": 844,
+      "comparisons": 16,
+      "realMouseEnter": 6,
+      "otherDOM": 10,
+      "camera": 0.0,
+      "distance": 1439.59534188583,
+      "identicalFallback": null,
+      "sheet": "sheet-webgl-390.jpg",
+      "file": "october-webgl-390.json",
+      "exceptions": []
+    },
+    {
+      "mode": "webgl",
+      "width": 1350,
+      "height": 875,
+      "comparisons": 16,
+      "realMouseEnter": 6,
+      "otherDOM": 10,
+      "camera": 0.0,
+      "distance": 1439.59534188583,
+      "identicalFallback": null,
+      "sheet": "sheet-webgl-1350.jpg",
+      "file": "october-webgl-1350.json",
+      "exceptions": []
+    }
+  ]
+}

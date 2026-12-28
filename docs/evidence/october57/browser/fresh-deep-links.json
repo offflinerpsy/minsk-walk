@@ -1,0 +1,188 @@
+{
+  "release": "506ab3af00531bfc640d6ed171c184d109b1a001f1be29e2d7210e3d8f7d2eb2",
+  "profiles": [
+    {
+      "width": 390,
+      "height": 844,
+      "rows": [
+        {
+          "requested": "?visit=october&angle=1#october",
+          "posterSHA256": "2bafee78a46cd84de5e26150a6b5e1a8e6baae4d8910dfa7028b2cd2f484ccc3",
+          "angle": 1,
+          "title": "С противоположной стороны проспекта",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Посмотреть сбоку →"
+          ],
+          "url": "?visit=october#october"
+        },
+        {
+          "requested": "?visit=october&angle=2#october",
+          "posterSHA256": "87a3002836fa24b8eb71a6eb7606202ec0305b236798850399c3177b432bd5bf",
+          "angle": 2,
+          "title": "Вдоль Октябрьской площади",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К знаку дорог →"
+          ],
+          "url": "?visit=october&angle=2#october"
+        },
+        {
+          "requested": "?visit=october&angle=3#october",
+          "posterSHA256": "95ed231ea7dd649220bae4f20f6ec79f412a597edc76462cbddeb330bbd0c70f",
+          "angle": 3,
+          "title": "От проспекта к знаку",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Осмотреть основание →"
+          ],
+          "url": "?visit=october&angle=3#october"
+        },
+        {
+          "requested": "?visit=october&angle=4#october",
+          "posterSHA256": "aed22cdae6f3ede938d496ea575201541afab40242184903db765fd180445a76",
+          "angle": 4,
+          "title": "Камень и основание вблизи",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К парадной лестнице →"
+          ],
+          "url": "?visit=october&angle=4#october"
+        },
+        {
+          "requested": "?visit=october&angle=5#october",
+          "posterSHA256": "2a3b966cd4b9e1a4d3c9a8399b1d7b80b4e0c16712fb30c43df737e49bb7c0ed",
+          "angle": 5,
+          "title": "Парадная лестница",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К дверям →"
+          ],
+          "url": "?visit=october&angle=5#october"
+        },
+        {
+          "requested": "?visit=october&angle=6#october",
+          "posterSHA256": "3651372b9e96085c93ac5fa7317e53457760b76121b51b500d73b824c15ed2c5",
+          "angle": 6,
+          "title": "У входа, под кровлей",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Обернуться к проспекту →"
+          ],
+          "url": "?visit=october&angle=6#october"
+        },
+        {
+          "requested": "?visit=october&angle=7#october",
+          "posterSHA256": "73ee09dd9423a968f47d1cccb424b020e8c463ee331ad5d09a003df8a41652bf",
+          "angle": 7,
+          "title": "Обратно через площадь",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К началу площади →"
+          ],
+          "url": "?visit=october&angle=7#october"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "rows": [
+        {
+          "requested": "?visit=october&angle=1#october",
+          "posterSHA256": "2bafee78a46cd84de5e26150a6b5e1a8e6baae4d8910dfa7028b2cd2f484ccc3",
+          "angle": 1,
+          "title": "С противоположной стороны проспекта",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Посмотреть сбоку →"
+          ],
+          "url": "?visit=october#october"
+        },
+        {
+          "requested": "?visit=october&angle=2#october",
+          "posterSHA256": "87a3002836fa24b8eb71a6eb7606202ec0305b236798850399c3177b432bd5bf",
+          "angle": 2,
+          "title": "Вдоль Октябрьской площади",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К знаку дорог →"
+          ],
+          "url": "?visit=october&angle=2#october"
+        },
+        {
+          "requested": "?visit=october&angle=3#october",
+          "posterSHA256": "95ed231ea7dd649220bae4f20f6ec79f412a597edc76462cbddeb330bbd0c70f",
+          "angle": 3,
+          "title": "От проспекта к знаку",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Осмотреть основание →"
+          ],
+          "url": "?visit=october&angle=3#october"
+        },
+        {
+          "requested": "?visit=october&angle=4#october",
+          "posterSHA256": "aed22cdae6f3ede938d496ea575201541afab40242184903db765fd180445a76",
+          "angle": 4,
+          "title": "Камень и основание вблизи",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К парадной лестнице →"
+          ],
+          "url": "?visit=october&angle=4#october"
+        },
+        {
+          "requested": "?visit=october&angle=5#october",
+          "posterSHA256": "2a3b966cd4b9e1a4d3c9a8399b1d7b80b4e0c16712fb30c43df737e49bb7c0ed",
+          "angle": 5,
+          "title": "Парадная лестница",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К дверям →"
+          ],
+          "url": "?visit=october&angle=5#october"
+        },
+        {
+          "requested": "?visit=october&angle=6#october",
+          "posterSHA256": "3651372b9e96085c93ac5fa7317e53457760b76121b51b500d73b824c15ed2c5",
+          "angle": 6,
+          "title": "У входа, под кровлей",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Обернуться к проспекту →"
+          ],
+          "url": "?visit=october&angle=6#october"
+        },
+        {
+          "requested": "?visit=october&angle=7#october",
+          "posterSHA256": "73ee09dd9423a968f47d1cccb424b020e8c463ee331ad5d09a003df8a41652bf",
+          "angle": 7,
+          "title": "Обратно через площадь",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К началу площади →"
+          ],
+          "url": "?visit=october&angle=7#october"
+        }
+      ],
+      "exceptions": []
+    }
+  ],
+  "browser": "159.0.8154.112"
+}

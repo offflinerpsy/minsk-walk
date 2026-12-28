@@ -2,6 +2,7 @@
 import * as T from 'three'
 import { glyph } from './station.js'
 import { ground } from './geo.js'
+import { addForecourt } from './additions/october.js'
 const grey = 0xb5aea5,
   granite = 0x948c85,
   dark = 0x343235,
@@ -40,7 +41,7 @@ function palace() {
   for (const side of [-1, 1]) {
     const f = group(0, 0, side < 0 ? Math.PI : 0)
     g.add(f)
-    for (let k = 0; k < 10; k++)
+    if (side < 0) for (let k = 0; k < 10; k++)
       box(f, k % 2 ? grey : 0xaca499, 0, 2.77 - 0.118 * k, 70.2 + 0.48 * k, 91 + 0.5 * k, 0.17, 0.54)
     for (let i = -26; i <= 26; i++) box(f, slate, i * 1.63, 14, 59.58, 0.085, 22, 0.14)
     for (let y = 3; y <= 24; y += 2) box(f, 0x706960, 0, y, 59.62, 88, 0.085, 0.16)
@@ -73,6 +74,9 @@ function palace() {
     box(f, slate, 0, 24.2, 69.3, 112.2, 0.4, 1.43)
     box(f, grey, 0, 27.92, 69.72, 113, 0.32, 1.6)
   }
+  // Keep the ceremonial entrance above the sloping pavement across its width.
+  for (const child of g.children) child.position.y += 1.5
+  addForecourt(g, ground)
   return g
 }
 // Letters follow the two curved facades. The red strokes also glow at dusk.
@@ -210,7 +214,7 @@ function victory() {
   return g
 }
 export const squares = [
-  { id: 'october', skip: [25327560], make: palace, view: [266, 575, 52, 248, 442, 13, 306, 512, 14] },
+  { id: 'october', skip: [25327560,1149985543], make: palace, view: [266, 575, 52, 248, 442, 13, 306, 512, 14] },
   {
     id: 'victory',
     skip: [346312699],

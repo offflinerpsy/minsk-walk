@@ -1,0 +1,93 @@
+{
+  "entrySHA256": "c53c64066eb917bcc750573ee76a940336f73df7d63762c268fb8e1ef170ee83",
+  "mode": "Local HTTP server serving repository web entry, no deployment",
+  "rows": [
+    {
+      "angle": 1,
+      "url": "/?visit=october&angle=1#october",
+      "poster": {
+        "path": "/public/visits/october-1.webp",
+        "sha256": "2bafee78a46cd84de5e26150a6b5e1a8e6baae4d8910dfa7028b2cd2f484ccc3"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/october-skver.jpg",
+        "sha256": "3e14ef63b195f687940cc9ead4f4ee13015ff66cb951270fc7b4a8092ecf30de"
+      }
+    },
+    {
+      "angle": 2,
+      "url": "/?visit=october&angle=2#october",
+      "poster": {
+        "path": "/public/visits/october-2.webp",
+        "sha256": "87a3002836fa24b8eb71a6eb7606202ec0305b236798850399c3177b432bd5bf"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/october-pan.jpg",
+        "sha256": "4031d5cc87ba4673f499a682cd7195a40d4f40b849733fd3e59d31dd94d260d6"
+      }
+    },
+    {
+      "angle": 3,
+      "url": "/?visit=october&angle=3#october",
+      "poster": {
+        "path": "/public/visits/october-3.webp",
+        "sha256": "95ed231ea7dd649220bae4f20f6ec79f412a597edc76462cbddeb330bbd0c70f"
+      },
+      "pairedPhoto": {
+        "path": "/public/photos/october.jpg",
+        "sha256": "0acde40492a486b724b2beaf6a887bfdf74ced6a01bc59d3ab8473ee821aa9b0"
+      }
+    },
+    {
+      "angle": 4,
+      "url": "/?visit=october&angle=4#october",
+      "poster": {
+        "path": "/public/visits/october-4.webp",
+        "sha256": "aed22cdae6f3ede938d496ea575201541afab40242184903db765fd180445a76"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/october-pan.jpg",
+        "sha256": "4031d5cc87ba4673f499a682cd7195a40d4f40b849733fd3e59d31dd94d260d6"
+      }
+    },
+    {
+      "angle": 5,
+      "url": "/?visit=october&angle=5#october",
+      "poster": {
+        "path": "/public/visits/october-5.webp",
+        "sha256": "2a3b966cd4b9e1a4d3c9a8399b1d7b80b4e0c16712fb30c43df737e49bb7c0ed"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/october-skver.jpg",
+        "sha256": "3e14ef63b195f687940cc9ead4f4ee13015ff66cb951270fc7b4a8092ecf30de"
+      }
+    },
+    {
+      "angle": 6,
+      "url": "/?visit=october&angle=6#october",
+      "poster": {
+        "path": "/public/visits/october-6.webp",
+        "sha256": "3651372b9e96085c93ac5fa7317e53457760b76121b51b500d73b824c15ed2c5"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/october-pan.jpg",
+        "sha256": "4031d5cc87ba4673f499a682cd7195a40d4f40b849733fd3e59d31dd94d260d6"
+      }
+    },
+    {
+      "angle": 7,
+      "url": "/?visit=october&angle=7#october",
+      "poster": {
+        "path": "/public/visits/october-7.webp",
+        "sha256": "73ee09dd9423a968f47d1cccb424b020e8c463ee331ad5d09a003df8a41652bf"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/october-92.jpg",
+        "sha256": "a83dbe708fdb4a5fa81a553eea0cb3339ea3d2c38f2ac0aa6d1dc2672bdccb13"
+      }
+    }
+  ],
+  "pageErrors": [],
+  "failedLocalAssets": [],
+  "success": true
+}
