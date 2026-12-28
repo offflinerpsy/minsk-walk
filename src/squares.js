@@ -1,6 +1,7 @@
 // OSM footprints 25327560 and 346312699, with estimated vertical proportions.
 import * as T from 'three'
 import { glyph } from './station.js'
+import { reliefDepth } from './victoryRelief.js'
 import { ground } from './geo.js'
 const grey = 0xb5aea5,
   granite = 0x948c85,
@@ -157,24 +158,17 @@ function victory() {
     box(f, 0x42382f, 0, 4.45, 3.19, 4.82, 3.28, 0.1)
     // Raised bronze above stepped dark stone. An abstract cast surface rather
     // than a copy of an artist's figures or an invented face/inscription.
-    const field = new T.PlaneGeometry(4.75, 3.17, 68, 40)
+    const field = new T.PlaneGeometry(4.75, 3.17, 114, 76)
     const pts = field.attributes.position, colors = []
-    const lobes = [[-.76,.02,.33,.85],[-.51,.08,.28,.74],[-.23,.08,.28,.65],
-      [.04,.14,.28,.84],[.29,.01,.20,.70],[.49,.12,.23,.79],[.72,.0,.28,.77]]
+    const patina=new T.Color(0x4c4439), polish=new T.Color(0xcdb48a), tint=new T.Color()
     for (let k=0;k<pts.count;k++) {
-      const u=pts.getX(k)/2.375, v=pts.getY(k)/1.585
-      const p=u*(j%2?-1:1), baseline=-.61+.09*Math.sin(5*p+j)
-      let lift=0
-      for(const [cx,cy,w,h] of lobes) {
-        const d=((p-cx-.13*v)/w)**2+((v-cy-.07*Math.sin(j+cx*3))/h)**2
-        if(v>baseline) lift=Math.max(lift,.29*Math.max(0,1-d)**.61)
-      }
-      const edge=Math.min(1,8*(1-Math.abs(u)),8*(1-Math.abs(v)))
-      const swale=.035*Math.cos(18*p+6*v+j)*Math.cos(11*v-5*p)
-      const dz=Math.max(0,lift+swale)*Math.max(0,edge)
-      pts.setZ(k,dz)
-      const c=new T.Color(0x5a4837).lerp(new T.Color(0xa38760),Math.min(.9,dz*2.2))
-      colors.push(c.r,c.g,c.b)
+      const x=pts.getX(k), y=pts.getY(k), depth=reliefDepth(j,x,y)
+      pts.setZ(k,depth)
+      // High surfaces catch more light, recesses retain a dark patina; no
+      // glow or added night spotlight. Keep enough tonal separation on mobile.
+      const polishAmount=Math.min(.95,depth*2.55)
+      tint.copy(patina).lerp(polish,polishAmount)
+      colors.push(tint.r,tint.g,tint.b)
     }
     field.setAttribute('color',new T.Float32BufferAttribute(colors,3))
     field.computeVertexNormals()

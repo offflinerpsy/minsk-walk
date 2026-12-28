@@ -182,6 +182,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       }
       panel.innerHTML = `<div class="vFilm">${v.views.map((s, i) => `<button data-camera="${i}" title="${esc(s.title)}" aria-label="${esc(s.title)}"><img src="${poster(i)}" alt=""><small>${i + 1}</small></button>`).join('')}</div>
       <div class="vActions">${inside >= 0 ? '<button id="vInside"></button>' : ''}<button id="vPair">${icon('camera')}Сравнить с фото</button></div>
+      <p id="vExternalDetail" class="vNote" hidden></p>
       <p id="vHintMobile"></p>
       <p class="vIntro">${esc(v.intro)}</p>
       ${
@@ -269,6 +270,12 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       count(item, photo() ? v.photos.length : v.views.length)
     $('vTitle').textContent = current.title
     if (current.interior) $('vCounter').textContent = 'Реконструкция · ' + count(angle, v.views.length)
+    if ($('vExternalDetail')) {
+      const ref = current.originalDetail
+      $('vExternalDetail').hidden = !ref
+      $('vExternalDetail').innerHTML = ref ? link(ref.url, esc(ref.label)) + ' · ' + esc(ref.credit) : ''
+      $('vPair').innerHTML = icon('camera') + (ref ? 'Общий вид основания' : 'Сравнить с фото')
+    }
     if ($('vHintMobile')) $('vHintMobile').textContent = current.detail
     if ($('vInside'))
       $('vInside').innerHTML = icon('museum') + (current.interior ? 'К фасаду' : 'Войти внутрь')

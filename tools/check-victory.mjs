@@ -1,9 +1,9 @@
 // Browser acceptance; run after npm run build. Requires Node >=22, Chromium and
 // playwright-core installed separately for QA. No requests to the public site.
 import { createRequire } from 'node:module'
-import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
-import { resolve } from 'node:path'
-import { pathToFileURL } from 'node:url'
+import { mkdirSync, readFileSync, writeFileSync, existsSync, createReadStream } from 'node:fs'
+import { resolve, dirname, extname, sep } from 'node:path'
+import { createServer } from 'node:http'
 import assert from 'node:assert/strict'
 const require = createRequire(import.meta.url)
 const {chromium} = require(process.env.PLAYWRIGHT_CORE || 'playwright-core')
@@ -12,7 +12,18 @@ const mobile=process.argv.includes('--mobile'), gl=process.argv.includes('--webg
 const vp = mobile ? {width:390,height:844} : {width:1350,height:875}
 const out=resolve(process.env.EVIDENCE || 'dist/victory-evidence',vp.width+'-'+(gl?'webgl':'fallback'))
 mkdirSync(out,{recursive:true})
-const origin=pathToFileURL(resolve(process.env.VICTORY_HTML || 'dist/index.html')).href
+// Serve from loopback: local file:// blocks WebGL texture upload for the
+// split site's otherwise valid images and would produce black skies in proof.
+const entry=resolve(process.env.VICTORY_HTML || 'dist/index.html'), dir=dirname(entry)
+const mime={'.jpg':'image/jpeg','.webp':'image/webp','.html':'text/html;charset=utf-8'}
+const server=createServer((req,res)=>{
+ const u=new URL(req.url,'http://127.0.0.1').pathname
+ const f=u==='/' ? entry : resolve(dir,'.'+u)
+ if(!(f===entry || (f.startsWith(dir+sep+'public'+sep) && ['.webp','.jpg'].includes(extname(f)))) || !existsSync(f)){res.writeHead(404);res.end();return}
+ res.writeHead(200,{'Content-Type':mime[extname(f)]});createReadStream(f).pipe(res)
+})
+await new Promise(r=>server.listen(0,'127.0.0.1',r))
+const origin='http://127.0.0.1:'+server.address().port+'/'
 const browser=await chromium.launch({executablePath:process.env.CHROME, headless:true, args:gl ? ['--use-angle=swiftshader','--enable-unsafe-swiftshader']:['--disable-webgl']})
 const page=await browser.newPage({viewport:vp,reducedMotion:'reduce',deviceScaleFactor:1})
 page.setDefaultTimeout(120000)
@@ -26,6 +37,19 @@ if(gl) await page.addInitScript(() => {
   window.cancelAnimationFrame=id=>q.delete(id)
   window.__victoryRender=()=>{const work=Array.from(q.values());q.clear();const now=performance.now();for(const cb of work)cb(now);if(document.body.classList.contains('live'))document.getElementById('world').getContext('webgl2').finish()}
   const p=WebGL2RenderingContext.prototype,get=p.getUniformLocation,set=p.uniformMatrix4fv, view=new WeakSet()
+  window.__victorySkies=new Set()
+  for(const op of ['texImage2D','texSubImage2D']){
+    const upload=p[op]
+    p[op]=function(...args){
+      const result=upload.apply(this,args),image=args.at(-1)
+      if(image instanceof HTMLImageElement && image.naturalWidth>0){
+        for(const name of ['sky.jpg','evening.jpg'])
+          if(image.currentSrc.endsWith('/'+name) || (typeof ASSETS!=='undefined' && image.currentSrc===ASSETS[name]))
+            window.__victorySkies.add(name)
+      }
+      return result
+    }
+  }
   p.getUniformLocation=function(program,key){const loc=get.call(this,program,key);if(loc&&key==='viewMatrix')view.add(loc);return loc}
   p.uniformMatrix4fv=function(loc,t,a,...rest){if(loc&&view.has(loc))window.__victoryCamera=Array.from(a).map(v=>+v.toFixed(5));return set.call(this,loc,t,a,...rest)}
 })
@@ -36,7 +60,7 @@ const $=s=>page.locator(s), click=async s=>$(s).evaluate(e=>e.click())
 const cdp=await page.context().newCDPSession(page)
 const tick=()=>gl?page.evaluate(()=>window.__victoryRender()):page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))
 async function go(query) {
-  await page.goto(origin+query,{waitUntil:'load',timeout:240000})
+  await page.goto(origin+query,{waitUntil:'networkidle',timeout:240000})
   if(gl) for(let i=0;i<12;i++){
     if(await page.evaluate(()=>document.getElementById('loading')?.hidden)) break
     await tick()
@@ -53,6 +77,15 @@ async function assertAngle(n){
 async function take(name,whole=false) {
  await tick()
  if(!gl) await $('#vImage').evaluate(e=>e.decode())
+ if(gl){
+   const sky=name.includes('night')?'evening.jpg':'sky.jpg'
+   let ready=false
+   for(let i=0;i<6;i++){
+     if(await page.evaluate(s=>window.__victorySkies.has(s),sky)){ready=true;break}
+     await tick()
+   }
+   assert(ready,'missing GPU upload for '+sky+' before '+name)
+ }
  const opts={path:out+'/'+name+'.jpg',type:'jpeg',quality:82,timeout:100000}
  if(process.argv.includes('--verify-captured') && existsSync(opts.path)){console.log('verified previously captured '+name);return}
  if(!gl){if(whole) await page.screenshot(opts);else await $('#vStage').screenshot(opts);return}
@@ -93,6 +126,13 @@ try {
     for(let j=0;j<3&&new URL(page.url()).searchParams.get('time')!=='night';j++)await click('#vTime')
     assert.equal(new URL(page.url()).searchParams.get('time'),'night');await take('angle-'+(i+1)+'-night')
     if(i===1)await take('whole-night',true)
+    if(i===3) {
+      const exact=page.locator('#vExternalDetail a')
+      assert(await exact.isVisible())
+      assert.equal(await exact.getAttribute('href'),'https://www.nemiga.info/karta-minska/victory-square/bembel.htm')
+      assert.match(await $('#vExternalDetail').innerText(),/2009.*внешний просмотр/)
+      assert.match(await $('#vPair').innerText(),/Общий вид/)
+    } else assert(await $('#vExternalDetail').isHidden())
     await click('#vPair');await $('#vImage').evaluate(e=>e.decode())
     const [w,h]=await $('#vImage').evaluate(e=>[e.naturalWidth,e.naturalHeight]);assert(w>150&&h>140)
     assert(await $('#vCredit a[href*="commons.wikimedia.org"]').count());assert(await $('#vCredit a[href*="creativecommons.org"]').count())
@@ -108,7 +148,36 @@ try {
   await click('#vClose');await tick()
   assert.deepEqual(await trailState(),before);log('route position and direction returned: '+JSON.stringify(before))
   if(gl){assert.deepEqual(await page.evaluate(()=>window.__victoryCamera),eye);log('same 16-entry view matrix after manual yaw/pitch and return')}
-  if(gl) assert(await $('#world').evaluate(e=>!e.getContext('webgl2').isContextLost()))
+  // Opening from the far end must expose two different semantic buttons
+  // despite their shared city place ID. Use actual pointer and keyboard inputs.
+  async function mapStop(from, to, keyboard) {
+    await click('#trailMap')
+    const buttons=page.locator('#labels button:visible')
+    assert.equal(await buttons.count(),2)
+    const names=await buttons.evaluateAll(xs=>xs.map(x=>x.getAttribute('aria-label')))
+    assert.deepEqual(names,['1. Внешний тротуар','2. Перспектива проспекта'])
+    const dest=page.locator('[data-stop-index="'+to+'"]')
+    const rect=await dest.boundingBox()
+    assert(rect && await dest.evaluate(e=>{const r=e.getBoundingClientRect();return e.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2))}))
+    if (from===1 && to===0 && !keyboard) await page.screenshot({path:out+'/map-both-stops.jpg',type:'jpeg',quality:85})
+    if(keyboard){
+      await page.keyboard.press(to===1?'Tab':'Shift+Tab')
+      assert(await dest.evaluate(b=>document.activeElement===b))
+      await page.keyboard.press('Enter')
+    } else {
+      await page.mouse.click(rect.x+rect.width/2,rect.y+rect.height/2)
+    }
+    await page.waitForFunction(()=>document.getElementById('atlas').hidden,null,{polling:50})
+    await tick()
+    const state=await trailState(),expected=to===0?0:61.2929652258878
+    assert(Math.abs(Number(state.d)-expected)<1e-6)
+    log('Map '+(keyboard?'keyboard':'real pointer')+' '+from+' -> '+names[to]+': '+state.d+' m')
+  }
+  await click('#trailMarks button:last-child')
+  for(const keys of [false,true]){
+    await mapStop(1,0,keys);await mapStop(0,1,keys)
+  }
+  if(gl){assert(await $('#world').evaluate(e=>!e.getContext('webgl2').isContextLost()));log('HTTP same-origin: day and evening sky textures uploaded to WebGL before screenshots')}
   assert.deepEqual(errs,[]);log('PASS '+vp.width+'x'+vp.height+' '+(gl?'WebGL2 (SwiftShader)':'WebGL disabled'))
   writeFileSync(out+'/checks.json',JSON.stringify({viewport:vp,webgl:gl,checks:records,errors:errs},null,2))
-} finally {await browser.close()}
+} finally {await browser.close();server.close()}

@@ -61,3 +61,20 @@ test('Mapped 176 m TV mast is open lattice rather than a city-block extrusion',a
   assert(Number.isFinite(s.length()) && s.y<24)
  }
 })
+
+test('Relief has four independent depth profiles and a raised central arm on the viewed panel', async()=>{
+ const {reliefDepth:z}=await import('../src/victoryRelief.js')
+ const profiles=new Set()
+ for(let face=0;face<4;face++){
+   let tiers=new Set(), cells=[]
+   for(let y=-1.55;y<=1.55;y+=.05)for(let x=-2.35;x<=2.35;x+=.05){
+     const depth=z(face,x,y);assert(depth>=0&&depth<.40)
+     tiers.add(Math.floor(depth/.045));cells.push(Math.round(depth*100))
+   }
+   assert(tiers.size>=7);profiles.add(cells.join(','))
+ }
+ assert.equal(profiles.size,4)
+ assert(z(0,-.64,1.27)>.22) // raised forearm / hand, above the central head
+ assert(z(0,-.25,.91)<.01) // daylight notch between the head and the raised arm
+ assert(z(0,-.08,.69)>.22)
+})

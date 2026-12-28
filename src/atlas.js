@@ -20,18 +20,31 @@ export function atlas(select, jump) {
     trail,
     drag,
     last = 0
-  const labels = points.map((p, i) => {
-    let b = document.createElement('button')
-    buttons.append(b)
-    b.title = p.title
-    b.setAttribute('aria-label', p.title)
-    b.onclick = () => {
-      hide()
-      if (trail) trail.visit(stops.find((t) => t.id === p.id))
-      else select(p)
-    }
-    return b
-  })
+  // A route can visit the same landmark from two different sidewalk nodes.
+  // Keep stop identity (not its parent place ID) all the way to the button.
+  let labels = []
+  function makeLabels() {
+    buttons.replaceChildren()
+    labels = (trail ? stops : points).map((item, i) => {
+      const p = trail ? item.point : item
+      const label = trail ? (item.label || p.title) : p.title
+      const button = document.createElement('button')
+      button.type = 'button'
+      button.title = label
+      button.setAttribute('aria-label', trail ? (i+1) + '. ' + label : label)
+      if (trail) button.dataset.stopIndex = String(i)
+      button.onclick = () => {
+        hide()
+        if (trail) {
+          trail.visit(item)
+          el('trailMap').focus({preventScroll:true})
+        } else select(p)
+      }
+      buttons.append(button)
+      return { p, label, button, anchor: trail ? item : null }
+    })
+  }
+  makeLabels()
   function place(c, a, b, scale, w, h) {
     c.fillStyle = '#dbe4dd'
     c.fillRect(0, 0, w, h)
@@ -149,24 +162,17 @@ export function atlas(select, jump) {
       ctx.fillText(name, X, Z)
     }
     let taken = []
-    const order = points
-      .map((p, i) => i)
-      .sort((a, b) => Number(points[b] === current) - Number(points[a] === current))
+    const order = labels.map((_, i) => i)
+    if (!trail) order.sort((a, b) => Number(labels[b].p === current) - Number(labels[a].p === current))
     for (let i of order) {
-      const p = points[i],
-        button = labels[i],
-        anchor = stops.find((t) => t.id === p.id)
-      if (trail && !anchor) {
-        button.hidden = true
-        continue
-      }
+      const { p, label, button, anchor } = labels[i]
       const [ax, az] = trail ? path[anchor.index] : [p.x, p.z]
       const X = w / 2 + (ax - x) * s,
         Y = h / 2 + (az - z) * s - 6
       button.hidden = X < 0 || X > w || Y < 0 || Y > h
-      button.classList.toggle('active', p === current)
+      button.classList.toggle('active', trail ? Math.abs(trail.position().d - anchor.at) < 0.1 : p === current)
       if (button.hidden) continue
-      let width = ctx.measureText(p.title).width + 50
+      let width = ctx.measureText(label).width + 50
       let full =
         width < w &&
         X > width / 2 &&
@@ -176,7 +182,7 @@ export function atlas(select, jump) {
         button.hidden = true
         continue
       }
-      button.textContent = String((trail ? stops.indexOf(anchor) : i) + 1) + (full ? '  ' + p.title : '')
+      button.textContent = String(i + 1) + (full ? '  ' + label : '')
       taken.push([X, Y, full ? width : 32])
       button.style.left = X + 'px'
       button.style.top = Y + 'px'
@@ -209,6 +215,7 @@ export function atlas(select, jump) {
       )
     } else el('atlasTop').querySelector('b').textContent = 'Карта Минска'
     draw()
+    if (trail) (labels.find(x=>!x.button.hidden && x.button.classList.contains('active')) || labels.find(x=>!x.button.hidden))?.button.focus({preventScroll:true})
   }
   function hide() {
     modal.hidden = true
@@ -277,6 +284,7 @@ export function atlas(select, jump) {
   function follow(run) {
     trail = run
     if (run) ({ path, stops, marks, length } = run.track)
+    makeLabels()
     update(px, pz, heading, current, true)
   }
   return { follow, update, show, hide, toggle: () => (modal.hidden ? show() : hide()) }
