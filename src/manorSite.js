@@ -5,6 +5,10 @@ const S=Math.sin(bearing), C=Math.cos(bearing)
 export const toStreet=(u,v)=>[origin[0]+C*u+S*v,origin[1]-S*u+C*v]
 export const toManor=(x,z)=>[(x-origin[0])*C-(z-origin[1])*S,(x-origin[0])*S+(z-origin[1])*C]
 export const columnXs=[-7.8,-5.59,-3.36,-1.12,1.12,3.36,5.59,7.8],columnZ=3.1
+// The drawn 31 m front is separate from the mapped OSM shell. At pedestrian
+// height its deepest trim (handle) projects to v=1.389 m. A single rounded
+// envelope avoids snagging on every individual window while sidestepping.
+export const facade={half:15.5,back:.015,tip:1.39,clearance:.40}
 export const deck={half:8.25,near:.81,far:3.47,top:.87}, stairWidth=2.12
 // Lower tread clears the local high side while staying reachable from the low side.
 // Tops are level; the four edges meet, without overlaps or slivers of empty air.
@@ -26,6 +30,8 @@ export const approach=[[243.65,265.0],gate,[238,257.3],[237.5,255.6],[222.4,237.
 export function blockedManor(x,z){
  if(nearManor(x,z)){
    const [u,v]=toManor(x,z)
+   const {half,back,tip,clearance}=facade
+   if(Math.hypot(Math.max(0,Math.abs(u)-half),Math.max(0,back-v,v-tip))<=clearance)return true
    // Circle for the walker's body against the 53 cm square plinth (Minkowski sum).
    if(Math.abs(v-columnZ)<.50 && columnXs.some(c=>Math.hypot(Math.max(0,Math.abs(u-c)-.265),Math.max(0,Math.abs(v-columnZ)-.265))<=.22))return true
  }

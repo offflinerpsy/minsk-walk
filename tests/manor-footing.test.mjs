@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import * as T from 'three'
 import {ground,surface,pass,walkStep,R,samples,city} from '../src/geo.js'
 import {manorFront,floor} from '../src/vankovich.js'
-import {origin,bearing,deck,stair,toStreet,columnXs,columnZ,approach,gate,gateAngle} from '../src/manorSite.js'
+import {origin,bearing,deck,stair,toStreet,toManor,columnXs,columnZ,approach,gate,gateAngle} from '../src/manorSite.js'
 import {visitFor} from '../src/visitData.js'
 const EPS=1e-5
 // Same grid coordinates, diagonal and per-vertex elevations as landscape.terrain.
@@ -84,7 +84,7 @@ test('Central steps are traversable up/down; high sides have no instant jump or 
  assert.equal(walkStep(x,z,surface(x,z),X,Z),null);assert.equal(walkStep(X,Z,surface(X,Z),x,z),null)
 })
 test('From the new viewing position one can walk through the gate, around the flowerbed, climb all four steps and return',()=>{
- const path=[visitFor('vankovich').views[0].pose.slice(0,2),...approach.slice(1),toStreet(0,5.4),toStreet(0,2.5)]
+ const path=[visitFor('vankovich').views[0].pose.slice(0,2),...approach.slice(1),toStreet(0,5.4),toStreet(0,1.83)]
  for(const reverse of [false,true]){
    const pts=reverse?[...path].reverse():path;let [x,z]=pts[0],y=surface(x,z),length=0,steps=0,largest=0
    for(const [X,Z] of pts.slice(1)){const a=x,b=z,l=Math.hypot(X-x,Z-z),n=Math.ceil(l/.05);length+=l
@@ -142,4 +142,75 @@ test('Gate camera stays clear during simulated street traffic (actual car instan
  }
  console.log('moving traffic',{seconds:45,frames:181,nearbyInstances:traffic,nearestVehicleOrigin:near,foreground})
  assert(traffic>0);assert(near>2);assert.equal(foreground,0)
+})
+
+// Coordinator reproduction: sample the *rendered* joinery at eye height, from
+// outside to inside, then approach with the same walkStep used by free walking.
+// Signed gaps matter: an absolute distance would incorrectly pass inside a wall.
+const openings=[['door',0],...[-6.7,-4.47,-2.235,2.235,4.47,6.7].map(u=>['window',u]),['wall',-3.36],['wall',3.36]]
+const frontAt=(u,y)=>{
+ const [x,z]=toStreet(u,2.4)
+ ray.set(new T.Vector3(x,y,z),new T.Vector3(-Math.sin(bearing),0,-Math.cos(bearing)))
+ const hit=ray.intersectObject(model,true)[0];assert(hit,'ray missed facade at '+u)
+ return toManor(hit.point.x,hit.point.z)[1]
+}
+const playerEye=1.77, step=.027, nearPlane=.18
+test('Facade stops normal and both diagonal approaches before actual frames, door and wall',()=>{
+ for(const [name,target] of openings)for(const du of [0,-.012,.012]){
+  // Aim all three approaches at the same opening rather than drifting to
+  // another opening before contact. Start behind the column row on the deck.
+  let u=target-du*22,v=2.4,accepted=0,stopped=false
+  for(let j=0;j<100;j++){
+   const p=toStreet(u,v),next=toStreet(u+du,v-step)
+   assert(pass(...p),'last accepted position must be passable')
+   if(walkStep(...p,surface(...p),...next)===null){stopped=true;break}
+   u+=du;v-=step;accepted++
+  }
+  const eye=surface(...toStreet(u,v))+playerEye,front=frontAt(u,eye),gap=v-front
+  assert(stopped && accepted>10 && accepted<40,name+' did not stop on the outside')
+  assert(Math.abs(u-target)<.07,'wrong approach target '+u)
+  // Bounding sphere of the near-plane corners, for both acceptance viewports,
+  // is conservative even with yaw/pitch away from the wall normal.
+  for(const a of [1350/875,390/844,16/9]){
+    const t=Math.tan((a<1?68:55)*Math.PI/360)
+    assert(gap>nearPlane*Math.hypot(1,t,t*a),'near plane enters '+name+'; signed gap='+gap)
+  }
+  assert(front>1 && front<1.4, 'ray hit something other than facade')
+  console.log('facade',JSON.stringify({name,target,du,accepted,stopV:+v.toFixed(4),faceV:+front.toFixed(4),clearance:+gap.toFixed(4)}))
+ }
+})
+test('Continuous sidestep across all six frames in both directions; no snag on the door',()=>{
+ let u=-7.5,v=2.4
+ for(let j=0;j<80;j++){const a=toStreet(u,v),b=toStreet(u,v-step);if(walkStep(...a,surface(...a),...b)===null)break;v-=step}
+ assert(v>1.7 && v<2,'did not stop against facade')
+ for(const direction of [1,-1])for(let i=0;i<500;i++){
+  const a=toStreet(u,v),U=u+direction*.03,b=toStreet(U,v)
+  assert.notEqual(walkStep(...a,surface(...a),...b),null,'cannot slide at '+U)
+  // Pushing inward during the slide still cannot cut across the model.
+  const inward=toStreet(U,v-step)
+  assert.equal(walkStep(...a,surface(...a),...inward),null)
+  u=U
+ }
+ assert(Math.abs(u+7.5)<EPS);console.log('facade lateral: 1000 accepted sidesteps, 1000 blocked inward diagonals')
+})
+
+test('Both close-up capture origins straddle the true walkable boundary to 0.01 mm and preserve the whole near plane',async()=>{
+ const {readFile}=await import('node:fs/promises')
+ const shots=JSON.parse(await readFile(new URL('../docs/evidence/manor-r3/poses.json',import.meta.url)))
+ assert.deepEqual(shots.map(s=>s.id),['door','left-window'])
+ for(const s of shots){
+  const [u,v]=s.local, p=toStreet(u,v), b=toStreet(u,s.firstBlockedV), from=toStreet(u,s.lastFullStepV)
+  assert(v-s.firstBlockedV>0 && v-s.firstBlockedV<1e-5)
+  assert.notEqual(walkStep(...from,surface(...from),...p),null)
+  assert.equal(walkStep(...p,surface(...p),...b),null)
+  assert(Math.hypot(s.pose[0]-p[0],s.pose[1]-p[1])<1e-8)
+  assert(Math.abs(ground(...p)+s.pose[2]-surface(...p)-playerEye)<1e-8)
+  const clearance=v-frontAt(u,s.eye)
+  for(const [width,height,fov] of [[1350,875,55],[390,844,68],[1600,900,55]]){
+   const h=Math.tan(fov*Math.PI/360)
+   const remaining=clearance-nearPlane*Math.hypot(1,h,h*width/height)
+   assert(remaining>.19)
+   console.log('near-plane-sphere',JSON.stringify({id:s.id,width,height,fov,near:nearPlane,remaining:+remaining.toFixed(6)}))
+  }
+ }
 })
