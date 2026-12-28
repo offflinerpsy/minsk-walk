@@ -1,0 +1,1517 @@
+{
+  "scope": "Actual release; no origin deploy, physical measurements or device claims. SwiftShader/WebGL2 on Linux; software fallback with --disable-webgl. No synthetic substitutes. Mirror RGB deltas observed before vs after bridge railing draw only in the real reflection target.",
+  "releaseSHA256": "81bd82e72c58c5ffc7e2eb3d78d7c4560058db1e156569bf7e15a931db4830b9",
+  "profiles": {
+    "390-webgl": {
+      "renderedFrames": 16,
+      "photosCompared": 16,
+      "pointerAndKeyboard": 8,
+      "screenshots": 24,
+      "exceptions": [],
+      "route": "?walk=old-town&metres=1259.4#bridge",
+      "returnMatrixDelta": 0.0,
+      "reflectionRailIsolated": [
+        {
+          "angle": "day/1",
+          "pixels": 2257,
+          "bounds": [
+            0,
+            75,
+            383,
+            105
+          ],
+          "target": [
+            384,
+            256
+          ],
+          "lighting": {
+            "lightLevel": 1,
+            "strength": 1,
+            "count": 24
+          }
+        },
+        {
+          "angle": "day/3",
+          "pixels": 1154,
+          "bounds": [
+            124,
+            0,
+            245,
+            104
+          ],
+          "target": [
+            384,
+            256
+          ],
+          "lighting": {
+            "lightLevel": 1,
+            "strength": 1,
+            "count": 78
+          }
+        },
+        {
+          "angle": "day/4",
+          "pixels": 1706,
+          "bounds": [
+            30,
+            0,
+            177,
+            140
+          ],
+          "target": [
+            384,
+            256
+          ],
+          "lighting": {
+            "lightLevel": 1,
+            "strength": 1,
+            "count": 114
+          }
+        },
+        {
+          "angle": "night/1",
+          "pixels": 2257,
+          "bounds": [
+            0,
+            75,
+            383,
+            105
+          ],
+          "target": [
+            384,
+            256
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 272
+          }
+        },
+        {
+          "angle": "night/2",
+          "pixels": 1970,
+          "bounds": [
+            128,
+            0,
+            280,
+            105
+          ],
+          "target": [
+            384,
+            256
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 302
+          }
+        },
+        {
+          "angle": "night/3",
+          "pixels": 1154,
+          "bounds": [
+            124,
+            0,
+            245,
+            104
+          ],
+          "target": [
+            384,
+            256
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 329
+          }
+        },
+        {
+          "angle": "night/4",
+          "pixels": 1706,
+          "bounds": [
+            30,
+            0,
+            177,
+            140
+          ],
+          "target": [
+            384,
+            256
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 357
+          }
+        },
+        {
+          "angle": "night/5",
+          "pixels": 3493,
+          "bounds": [
+            150,
+            0,
+            383,
+            125
+          ],
+          "target": [
+            384,
+            256
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 382
+          }
+        },
+        {
+          "angle": "night/6",
+          "pixels": 804,
+          "bounds": [
+            130,
+            0,
+            236,
+            83
+          ],
+          "target": [
+            384,
+            256
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 406
+          }
+        },
+        {
+          "angle": "night/7",
+          "pixels": 2042,
+          "bounds": [
+            82,
+            0,
+            286,
+            79
+          ],
+          "target": [
+            384,
+            256
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 435
+          }
+        },
+        {
+          "angle": "night/8",
+          "pixels": 1689,
+          "bounds": [
+            110,
+            30,
+            252,
+            111
+          ],
+          "target": [
+            384,
+            256
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 463
+          }
+        }
+      ],
+      "cameraCentreMatchedXZ": 16,
+      "cameraCentres": {
+        "day/1": {
+          "xyz": [
+            -101.99999783500638,
+            1.8212800092346126,
+            -276.0000003284616
+          ],
+          "requestedXZ": [
+            -102,
+            -276
+          ],
+          "horizontalDeltaMetres": 2.1897681158843514e-06
+        },
+        "day/2": {
+          "xyz": [
+            -63.200005926289464,
+            2.4903810369154233,
+            -294.60001608824757
+          ],
+          "requestedXZ": [
+            -63.2,
+            -294.6
+          ],
+          "horizontalDeltaMetres": 1.714504639694421e-05
+        },
+        "day/3": {
+          "xyz": [
+            -75.51000597724162,
+            2.9165524145602157,
+            -297.7400035204501
+          ],
+          "requestedXZ": [
+            -75.51,
+            -297.74
+          ],
+          "horizontalDeltaMetres": 6.936929159719345e-06
+        },
+        "day/4": {
+          "xyz": [
+            -86.6300005185054,
+            3.96413426996845,
+            -301.77001066153787
+          ],
+          "requestedXZ": [
+            -86.63,
+            -301.77
+          ],
+          "horizontalDeltaMetres": 1.0674138744388152e-05
+        },
+        "day/5": {
+          "xyz": [
+            -76.9599993454411,
+            1.9908003780053634,
+            -304.7300000349452
+          ],
+          "requestedXZ": [
+            -76.96,
+            -304.73
+          ],
+          "horizontalDeltaMetres": 6.554910404980416e-07
+        },
+        "day/6": {
+          "xyz": [
+            -96.29999224404693,
+            4.253612679733592,
+            -305.04999670288976
+          ],
+          "requestedXZ": [
+            -96.3,
+            -305.05
+          ],
+          "horizontalDeltaMetres": 8.427677257453116e-06
+        },
+        "day/7": {
+          "xyz": [
+            -112.79999270185516,
+            3.1333850286860017,
+            -310.4999975911696
+          ],
+          "requestedXZ": [
+            -112.8,
+            -310.5
+          ],
+          "horizontalDeltaMetres": 7.685400580368589e-06
+        },
+        "day/8": {
+          "xyz": [
+            -129.5999914393346,
+            1.7700000435559669,
+            -316.60000268645075
+          ],
+          "requestedXZ": [
+            -129.6,
+            -316.6
+          ],
+          "horizontalDeltaMetres": 8.972291219018162e-06
+        },
+        "night/1": {
+          "xyz": [
+            -101.99999783500638,
+            1.8212800092346126,
+            -276.0000003284616
+          ],
+          "requestedXZ": [
+            -102,
+            -276
+          ],
+          "horizontalDeltaMetres": 2.1897681158843514e-06
+        },
+        "night/2": {
+          "xyz": [
+            -63.200005926289464,
+            2.4903810369154233,
+            -294.60001608824757
+          ],
+          "requestedXZ": [
+            -63.2,
+            -294.6
+          ],
+          "horizontalDeltaMetres": 1.714504639694421e-05
+        },
+        "night/3": {
+          "xyz": [
+            -75.51000597724162,
+            2.9165524145602157,
+            -297.7400035204501
+          ],
+          "requestedXZ": [
+            -75.51,
+            -297.74
+          ],
+          "horizontalDeltaMetres": 6.936929159719345e-06
+        },
+        "night/4": {
+          "xyz": [
+            -86.6300005185054,
+            3.96413426996845,
+            -301.77001066153787
+          ],
+          "requestedXZ": [
+            -86.63,
+            -301.77
+          ],
+          "horizontalDeltaMetres": 1.0674138744388152e-05
+        },
+        "night/5": {
+          "xyz": [
+            -76.9599993454411,
+            1.9908003780053634,
+            -304.7300000349452
+          ],
+          "requestedXZ": [
+            -76.96,
+            -304.73
+          ],
+          "horizontalDeltaMetres": 6.554910404980416e-07
+        },
+        "night/6": {
+          "xyz": [
+            -96.29999224404693,
+            4.253612679733592,
+            -305.04999670288976
+          ],
+          "requestedXZ": [
+            -96.3,
+            -305.05
+          ],
+          "horizontalDeltaMetres": 8.427677257453116e-06
+        },
+        "night/7": {
+          "xyz": [
+            -112.79999270185516,
+            3.1333850286860017,
+            -310.4999975911696
+          ],
+          "requestedXZ": [
+            -112.8,
+            -310.5
+          ],
+          "horizontalDeltaMetres": 7.685400580368589e-06
+        },
+        "night/8": {
+          "xyz": [
+            -129.5999914393346,
+            1.7700000435559669,
+            -316.60000268645075
+          ],
+          "requestedXZ": [
+            -129.6,
+            -316.6
+          ],
+          "horizontalDeltaMetres": 8.972291219018162e-06
+        }
+      },
+      "actualSceneLuma": [
+        {
+          "angle": 1,
+          "day": 155.668,
+          "night": 64.613,
+          "nightDayRatio": 0.4151
+        },
+        {
+          "angle": 2,
+          "day": 140.748,
+          "night": 68.938,
+          "nightDayRatio": 0.4898
+        },
+        {
+          "angle": 3,
+          "day": 129.256,
+          "night": 58.015,
+          "nightDayRatio": 0.4488
+        },
+        {
+          "angle": 4,
+          "day": 123.643,
+          "night": 49.502,
+          "nightDayRatio": 0.4004
+        },
+        {
+          "angle": 5,
+          "day": 119.051,
+          "night": 51.506,
+          "nightDayRatio": 0.4326
+        },
+        {
+          "angle": 6,
+          "day": 127.873,
+          "night": 58.801,
+          "nightDayRatio": 0.4598
+        },
+        {
+          "angle": 7,
+          "day": 127.859,
+          "night": 59.716,
+          "nightDayRatio": 0.467
+        },
+        {
+          "angle": 8,
+          "day": 146.137,
+          "night": 64.294,
+          "nightDayRatio": 0.44
+        }
+      ],
+      "liveSearch": {
+        "query": "Горбатый мост",
+        "result": "Горбатый мост\nПереход на остров Слёз",
+        "hash": "#bridge"
+      },
+      "mobileLiveMarkerContrast": [
+        {
+          "angle": 1,
+          "phase": "day",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true,
+          "focusedDestination": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": true
+          },
+          "focusContrastVerified": true
+        },
+        {
+          "angle": 2,
+          "phase": "day",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true,
+          "focusedDestination": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": true
+          },
+          "focusContrastVerified": true
+        },
+        {
+          "angle": 3,
+          "phase": "day",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true,
+          "focusedDestination": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": true
+          },
+          "focusContrastVerified": true
+        },
+        {
+          "angle": 4,
+          "phase": "day",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true,
+          "focusedDestination": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": true
+          },
+          "focusContrastVerified": true
+        },
+        {
+          "angle": 5,
+          "phase": "day",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true,
+          "focusedDestination": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": true
+          },
+          "focusContrastVerified": true
+        },
+        {
+          "angle": 6,
+          "phase": "day",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true,
+          "focusedDestination": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": true
+          },
+          "focusContrastVerified": true
+        },
+        {
+          "angle": 7,
+          "phase": "day",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true,
+          "focusedDestination": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": true
+          },
+          "focusContrastVerified": true
+        },
+        {
+          "angle": 8,
+          "phase": "day",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true,
+          "focusedDestination": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": true
+          },
+          "focusContrastVerified": true
+        },
+        {
+          "angle": 1,
+          "phase": "night",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true
+        },
+        {
+          "angle": 2,
+          "phase": "night",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true
+        },
+        {
+          "angle": 3,
+          "phase": "night",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true
+        },
+        {
+          "angle": 4,
+          "phase": "night",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true
+        },
+        {
+          "angle": 5,
+          "phase": "night",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true
+        },
+        {
+          "angle": 6,
+          "phase": "night",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true
+        },
+        {
+          "angle": 7,
+          "phase": "night",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true
+        },
+        {
+          "angle": 8,
+          "phase": "night",
+          "default": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": false,
+            "focusVisible": false
+          },
+          "hover": {
+            "foreground": "rgb(255, 255, 255)",
+            "background": "rgb(18, 60, 54)",
+            "minRatio": 12.171574182535924,
+            "hover": true,
+            "focusVisible": false
+          },
+          "actualHoverVerified": true
+        }
+      ]
+    },
+    "390-fallback": {
+      "renderedFrames": 16,
+      "photosCompared": 16,
+      "pointerAndKeyboard": 8,
+      "screenshots": 24,
+      "exceptions": [],
+      "route": "?walk=old-town#bridge",
+      "returnMatrixDelta": null,
+      "reflectionRailIsolated": [],
+      "cameraCentreMatchedXZ": 0,
+      "cameraCentres": {},
+      "actualSceneLuma": [
+        {
+          "angle": 1,
+          "day": 145.331,
+          "night": 60.232,
+          "nightDayRatio": 0.4144
+        },
+        {
+          "angle": 2,
+          "day": 134.286,
+          "night": 62.961,
+          "nightDayRatio": 0.4689
+        },
+        {
+          "angle": 3,
+          "day": 120.111,
+          "night": 52.663,
+          "nightDayRatio": 0.4385
+        },
+        {
+          "angle": 4,
+          "day": 116.47,
+          "night": 44.681,
+          "nightDayRatio": 0.3836
+        },
+        {
+          "angle": 5,
+          "day": 109.079,
+          "night": 46.042,
+          "nightDayRatio": 0.4221
+        },
+        {
+          "angle": 6,
+          "day": 117.24,
+          "night": 51.537,
+          "nightDayRatio": 0.4396
+        },
+        {
+          "angle": 7,
+          "day": 119.809,
+          "night": 51.951,
+          "nightDayRatio": 0.4336
+        },
+        {
+          "angle": 8,
+          "day": 137.042,
+          "night": 59.875,
+          "nightDayRatio": 0.4369
+        }
+      ],
+      "liveSearch": null,
+      "mobileLiveMarkerContrast": []
+    },
+    "1350-webgl": {
+      "renderedFrames": 16,
+      "photosCompared": 16,
+      "pointerAndKeyboard": 8,
+      "screenshots": 24,
+      "exceptions": [],
+      "route": "?walk=old-town&metres=1259.4#bridge",
+      "returnMatrixDelta": 0.0,
+      "reflectionRailIsolated": [
+        {
+          "angle": "day/1",
+          "pixels": 9040,
+          "bounds": [
+            0,
+            152,
+            767,
+            211
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 1,
+            "strength": 1,
+            "count": 24
+          }
+        },
+        {
+          "angle": "day/2",
+          "pixels": 7935,
+          "bounds": [
+            256,
+            0,
+            562,
+            214
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 1,
+            "strength": 1,
+            "count": 54
+          }
+        },
+        {
+          "angle": "day/4",
+          "pixels": 6902,
+          "bounds": [
+            58,
+            0,
+            358,
+            280
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 1,
+            "strength": 1,
+            "count": 123
+          }
+        },
+        {
+          "angle": "day/5",
+          "pixels": 14085,
+          "bounds": [
+            300,
+            0,
+            767,
+            252
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 1,
+            "strength": 1,
+            "count": 155
+          }
+        },
+        {
+          "angle": "day/6",
+          "pixels": 3314,
+          "bounds": [
+            258,
+            0,
+            475,
+            170
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 1,
+            "strength": 1,
+            "count": 186
+          }
+        },
+        {
+          "angle": "day/7",
+          "pixels": 8357,
+          "bounds": [
+            164,
+            0,
+            577,
+            161
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 1,
+            "strength": 1,
+            "count": 218
+          }
+        },
+        {
+          "angle": "day/8",
+          "pixels": 6595,
+          "bounds": [
+            219,
+            64,
+            504,
+            223
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 1,
+            "strength": 1,
+            "count": 245
+          }
+        },
+        {
+          "angle": "night/1",
+          "pixels": 9040,
+          "bounds": [
+            0,
+            152,
+            767,
+            211
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 280
+          }
+        },
+        {
+          "angle": "night/2",
+          "pixels": 7935,
+          "bounds": [
+            256,
+            0,
+            562,
+            214
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 302
+          }
+        },
+        {
+          "angle": "night/3",
+          "pixels": 4790,
+          "bounds": [
+            241,
+            0,
+            494,
+            211
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 325
+          }
+        },
+        {
+          "angle": "night/4",
+          "pixels": 6902,
+          "bounds": [
+            58,
+            0,
+            358,
+            280
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 344
+          }
+        },
+        {
+          "angle": "night/5",
+          "pixels": 14085,
+          "bounds": [
+            300,
+            0,
+            767,
+            252
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 367
+          }
+        },
+        {
+          "angle": "night/6",
+          "pixels": 3314,
+          "bounds": [
+            258,
+            0,
+            475,
+            170
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 392
+          }
+        },
+        {
+          "angle": "night/7",
+          "pixels": 8357,
+          "bounds": [
+            164,
+            0,
+            577,
+            161
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 413
+          }
+        },
+        {
+          "angle": "night/8",
+          "pixels": 6595,
+          "bounds": [
+            219,
+            64,
+            504,
+            223
+          ],
+          "target": [
+            768,
+            512
+          ],
+          "lighting": {
+            "lightLevel": 0.12,
+            "strength": 1,
+            "count": 438
+          }
+        }
+      ],
+      "cameraCentreMatchedXZ": 16,
+      "cameraCentres": {
+        "day/1": {
+          "xyz": [
+            -101.99999783500638,
+            1.8212800092346126,
+            -276.0000003284616
+          ],
+          "requestedXZ": [
+            -102,
+            -276
+          ],
+          "horizontalDeltaMetres": 2.1897681158843514e-06
+        },
+        "day/2": {
+          "xyz": [
+            -63.200005926289464,
+            2.4903810369154233,
+            -294.60001608824757
+          ],
+          "requestedXZ": [
+            -63.2,
+            -294.6
+          ],
+          "horizontalDeltaMetres": 1.714504639694421e-05
+        },
+        "day/3": {
+          "xyz": [
+            -75.51000597724162,
+            2.9165524145602157,
+            -297.7400035204501
+          ],
+          "requestedXZ": [
+            -75.51,
+            -297.74
+          ],
+          "horizontalDeltaMetres": 6.936929159719345e-06
+        },
+        "day/4": {
+          "xyz": [
+            -86.6300005185054,
+            3.96413426996845,
+            -301.77001066153787
+          ],
+          "requestedXZ": [
+            -86.63,
+            -301.77
+          ],
+          "horizontalDeltaMetres": 1.0674138744388152e-05
+        },
+        "day/5": {
+          "xyz": [
+            -76.9599993454411,
+            1.9908003780053634,
+            -304.7300000349452
+          ],
+          "requestedXZ": [
+            -76.96,
+            -304.73
+          ],
+          "horizontalDeltaMetres": 6.554910404980416e-07
+        },
+        "day/6": {
+          "xyz": [
+            -96.29999224404693,
+            4.253612679733592,
+            -305.04999670288976
+          ],
+          "requestedXZ": [
+            -96.3,
+            -305.05
+          ],
+          "horizontalDeltaMetres": 8.427677257453116e-06
+        },
+        "day/7": {
+          "xyz": [
+            -112.79999270185516,
+            3.1333850286860017,
+            -310.4999975911696
+          ],
+          "requestedXZ": [
+            -112.8,
+            -310.5
+          ],
+          "horizontalDeltaMetres": 7.685400580368589e-06
+        },
+        "day/8": {
+          "xyz": [
+            -129.5999914393346,
+            1.7700000435559669,
+            -316.60000268645075
+          ],
+          "requestedXZ": [
+            -129.6,
+            -316.6
+          ],
+          "horizontalDeltaMetres": 8.972291219018162e-06
+        },
+        "night/1": {
+          "xyz": [
+            -101.99999783500638,
+            1.8212800092346126,
+            -276.0000003284616
+          ],
+          "requestedXZ": [
+            -102,
+            -276
+          ],
+          "horizontalDeltaMetres": 2.1897681158843514e-06
+        },
+        "night/2": {
+          "xyz": [
+            -63.200005926289464,
+            2.4903810369154233,
+            -294.60001608824757
+          ],
+          "requestedXZ": [
+            -63.2,
+            -294.6
+          ],
+          "horizontalDeltaMetres": 1.714504639694421e-05
+        },
+        "night/3": {
+          "xyz": [
+            -75.51000597724162,
+            2.9165524145602157,
+            -297.7400035204501
+          ],
+          "requestedXZ": [
+            -75.51,
+            -297.74
+          ],
+          "horizontalDeltaMetres": 6.936929159719345e-06
+        },
+        "night/4": {
+          "xyz": [
+            -86.6300005185054,
+            3.96413426996845,
+            -301.77001066153787
+          ],
+          "requestedXZ": [
+            -86.63,
+            -301.77
+          ],
+          "horizontalDeltaMetres": 1.0674138744388152e-05
+        },
+        "night/5": {
+          "xyz": [
+            -76.9599993454411,
+            1.9908003780053634,
+            -304.7300000349452
+          ],
+          "requestedXZ": [
+            -76.96,
+            -304.73
+          ],
+          "horizontalDeltaMetres": 6.554910404980416e-07
+        },
+        "night/6": {
+          "xyz": [
+            -96.29999224404693,
+            4.253612679733592,
+            -305.04999670288976
+          ],
+          "requestedXZ": [
+            -96.3,
+            -305.05
+          ],
+          "horizontalDeltaMetres": 8.427677257453116e-06
+        },
+        "night/7": {
+          "xyz": [
+            -112.79999270185516,
+            3.1333850286860017,
+            -310.4999975911696
+          ],
+          "requestedXZ": [
+            -112.8,
+            -310.5
+          ],
+          "horizontalDeltaMetres": 7.685400580368589e-06
+        },
+        "night/8": {
+          "xyz": [
+            -129.5999914393346,
+            1.7700000435559669,
+            -316.60000268645075
+          ],
+          "requestedXZ": [
+            -129.6,
+            -316.6
+          ],
+          "horizontalDeltaMetres": 8.972291219018162e-06
+        }
+      },
+      "actualSceneLuma": [
+        {
+          "angle": 1,
+          "day": 157.902,
+          "night": 62.865,
+          "nightDayRatio": 0.3981
+        },
+        {
+          "angle": 2,
+          "day": 142.146,
+          "night": 66.147,
+          "nightDayRatio": 0.4653
+        },
+        {
+          "angle": 3,
+          "day": 128.864,
+          "night": 55.68,
+          "nightDayRatio": 0.4321
+        },
+        {
+          "angle": 4,
+          "day": 124.098,
+          "night": 47.063,
+          "nightDayRatio": 0.3792
+        },
+        {
+          "angle": 5,
+          "day": 117.114,
+          "night": 49.093,
+          "nightDayRatio": 0.4192
+        },
+        {
+          "angle": 6,
+          "day": 127.504,
+          "night": 55.487,
+          "nightDayRatio": 0.4352
+        },
+        {
+          "angle": 7,
+          "day": 127.922,
+          "night": 55.874,
+          "nightDayRatio": 0.4368
+        },
+        {
+          "angle": 8,
+          "day": 146.735,
+          "night": 62.354,
+          "nightDayRatio": 0.4249
+        }
+      ],
+      "liveSearch": null,
+      "mobileLiveMarkerContrast": []
+    },
+    "1350-fallback": {
+      "renderedFrames": 16,
+      "photosCompared": 16,
+      "pointerAndKeyboard": 8,
+      "screenshots": 24,
+      "exceptions": [],
+      "route": "?walk=old-town#bridge",
+      "returnMatrixDelta": null,
+      "reflectionRailIsolated": [],
+      "cameraCentreMatchedXZ": 0,
+      "cameraCentres": {},
+      "actualSceneLuma": [
+        {
+          "angle": 1,
+          "day": 145.485,
+          "night": 61.144,
+          "nightDayRatio": 0.4203
+        },
+        {
+          "angle": 2,
+          "day": 135.515,
+          "night": 63.735,
+          "nightDayRatio": 0.4703
+        },
+        {
+          "angle": 3,
+          "day": 120.775,
+          "night": 53.096,
+          "nightDayRatio": 0.4396
+        },
+        {
+          "angle": 4,
+          "day": 117.263,
+          "night": 45.239,
+          "nightDayRatio": 0.3858
+        },
+        {
+          "angle": 5,
+          "day": 108.713,
+          "night": 46.098,
+          "nightDayRatio": 0.424
+        },
+        {
+          "angle": 6,
+          "day": 117.722,
+          "night": 51.782,
+          "nightDayRatio": 0.4399
+        },
+        {
+          "angle": 7,
+          "day": 120.784,
+          "night": 52.403,
+          "nightDayRatio": 0.4339
+        },
+        {
+          "angle": 8,
+          "day": 138.139,
+          "night": 61.527,
+          "nightDayRatio": 0.4454
+        }
+      ],
+      "liveSearch": null,
+      "mobileLiveMarkerContrast": []
+    }
+  }
+}

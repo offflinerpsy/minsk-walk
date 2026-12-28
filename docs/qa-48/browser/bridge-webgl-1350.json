@@ -1,0 +1,1958 @@
+{
+  "buildSHA256": "81bd82e72c58c5ffc7e2eb3d78d7c4560058db1e156569bf7e15a931db4830b9",
+  "slug": "bridge",
+  "width": 1350,
+  "height": 875,
+  "renderer": "webgl",
+  "runs": [
+    {
+      "url": "?visit=bridge#bridge",
+      "angle": "1",
+      "title": "Дуга над водой",
+      "hint": "Смотрите на нижнюю тёмную полосу: на её фоне светлый подкос отделяется от берега и встречается с пролётом.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": true,
+      "labels": [
+        {
+          "s": "К подходу →",
+          "to": "2",
+          "pos": [
+            1133.6875,
+            68.953125,
+            109,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.985460102558136,
+        -0.004358262754976749,
+        -0.16985100507736206,
+        0,
+        8.673617379884035e-19,
+        0.9996709823608398,
+        -0.025650886818766594,
+        0,
+        0.16990691423416138,
+        0.02527792565524578,
+        0.9851358532905579,
+        0,
+        147.41123962402344,
+        4.711483955383301,
+        254.61941528320312,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 1,
+        "strength": 1,
+        "count": 24
+      },
+      "mirrorRailProof": {
+        "angle": "day/1",
+        "pixels": 9040,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          0,
+          152,
+          767,
+          211
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-1-day-webgl-1350x875.jpg",
+        "bytes": 211588,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "cc0df964ebf241d3c8bb91ef5e303fae199fd36e6e4898f4a36036de5de98fcb"
+      },
+      "photo": {
+        "width": 960,
+        "height": 643,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C_%D0%9D%D0%B5%D0%BC%D0%B8%D0%B3%D0%B0.jpg",
+        "credit": "Низкий профиль с берега\nNasta Falei · 2010 · CC BY-SA 4.0\n\n03.10.2010. Превью Commons 960 × 643 без обрезки. Вертикальный ряд ограды читается над светлой кромкой, у острова раскрыт наклонный подкос. · Оригинал",
+        "title": "Низкий профиль с берега",
+        "asset": "gallery/bridge-bank-profile.jpg",
+        "sha256": "b5305ca11c520d4cb0f9bc22874c3d3c7edb53f727c9ad1e1372a771d727aa3c",
+        "screen": {
+          "file": "bridge-1-photo-webgl-1350x875.jpg",
+          "bytes": 251171,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "4b3cad13e9561db58afac0b55853b2d78a220d1caa7fa54fd44ecbf9354de613"
+        }
+      },
+      "pointerAndKeyboardTo": "2",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=2#bridge",
+      "angle": "2",
+      "title": "Со Сторожовской",
+      "hint": "Стык с дорожкой перед двумя рядами перил ведёт на мост. Верхние кромки ещё заслоняют часть часовни.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": true,
+      "labels": [
+        {
+          "s": "На подъём →",
+          "to": "3",
+          "pos": [
+            1133.6875,
+            68.953125,
+            112,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.30002662539482117,
+        0.039979174733161926,
+        0.9530926942825317,
+        0,
+        1.734723475976807e-18,
+        0.999121367931366,
+        -0.04190992936491966,
+        0,
+        -0.9539308547973633,
+        0.012574095278978348,
+        0.299763023853302,
+        0,
+        -262.06634521484375,
+        3.7428195476531982,
+        148.6500244140625,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 1,
+        "strength": 1,
+        "count": 54
+      },
+      "mirrorRailProof": {
+        "angle": "day/2",
+        "pixels": 7935,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          256,
+          0,
+          562,
+          214
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-2-day-webgl-1350x875.jpg",
+        "bytes": 175987,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "148c1f3a4bb35a4be31856b3b0432bdf2518f2419e9eeaa33e46e4624b450266"
+      },
+      "photo": {
+        "width": 960,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-mainland-axis.jpg",
+        "sha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+        "screen": {
+          "file": "bridge-2-photo-webgl-1350x875.jpg",
+          "bytes": 147531,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "458d734617413e45d773af48838668209eac4788dba89596ed65ba3579046fb7"
+        }
+      },
+      "pointerAndKeyboardTo": "3",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=3#bridge",
+      "angle": "3",
+      "title": "Начало подъёма",
+      "hint": "Первые стойки остаются вертикальными, а поручень поднимается над ними вместе с настилом.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": true,
+      "labels": [
+        {
+          "s": "К настилу →",
+          "to": "4",
+          "pos": [
+            1133.6875,
+            68.953125,
+            107,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.3251112401485443,
+        0.02618258073925972,
+        0.9453132748603821,
+        0,
+        3.469446951953614e-18,
+        0.9996166229248047,
+        -0.02768663689494133,
+        0,
+        -0.945675790309906,
+        0.009001236408948898,
+        0.32498660683631897,
+        0,
+        -257.016357421875,
+        1.7416408061981201,
+        168.22286987304688,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 1,
+        "strength": 1,
+        "count": 86
+      },
+      "mirrorRailProof": {
+        "angle": "day/2",
+        "pixels": 7935,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          256,
+          0,
+          562,
+          214
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-3-day-webgl-1350x875.jpg",
+        "bytes": 167554,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "77b85d61ea3206d884e8ff8a4040233912652fdeda914df5406f3b6922566181"
+      },
+      "photo": {
+        "width": 960,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-mainland-axis.jpg",
+        "sha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+        "screen": {
+          "file": "bridge-3-photo-webgl-1350x875.jpg",
+          "bytes": 147018,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "0506c8b98a6620c22dee7e14c72808c0a4e688767e58c4445fee3a20ad5c7e4c"
+        }
+      },
+      "pointerAndKeyboardTo": "4",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=4#bridge",
+      "angle": "4",
+      "title": "У крепления ограды",
+      "hint": "У края видно, где опорная стойка входит в светлое основание. Крупный план позволяет сравнить с покрытием; тип скрытого крепежа неизвестен.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": true,
+      "labels": [
+        {
+          "s": "Вдоль перил →",
+          "to": "5",
+          "pos": [
+            1133.6875,
+            68.953125,
+            126,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        -0.06060943007469177,
+        -0.2233545333147049,
+        0.9728510975837708,
+        0,
+        3.122502256758253e-17,
+        0.9746429324150085,
+        0.22376590967178345,
+        0,
+        -0.9981615543365479,
+        0.013562324456870556,
+        -0.059072550386190414,
+        0,
+        -306.4658203125,
+        -19.120115280151367,
+        65.56472778320312,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 1,
+        "strength": 1,
+        "count": 123
+      },
+      "mirrorRailProof": {
+        "angle": "day/4",
+        "pixels": 6902,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          58,
+          0,
+          358,
+          280
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-4-day-webgl-1350x875.jpg",
+        "bytes": 190805,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "34359f71faea4dcb0cc79f89cba03fb3712d1c428ff47da9b63fce43ae8bba4c"
+      },
+      "photo": {
+        "width": 343,
+        "height": 261,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-rail-foot-detail.jpg",
+        "sha256": "86f6b4fe2e1c634aec14ccf1467eacd028d3be8c97a9c6f93a199a0b25c2a176",
+        "screen": {
+          "file": "bridge-4-photo-webgl-1350x875.jpg",
+          "bytes": 171205,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "c4bb0cbabe590825ff7108fdab4a1fff3848fa8b098ebf38704be225aa627c21"
+        }
+      },
+      "pointerAndKeyboardTo": "5",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=5#bridge",
+      "angle": "5",
+      "title": "По касательной к перилам",
+      "hint": "Отойдите от оси к северной кромке берега. Через просвет под светлой обвязкой видна тёмная балка; у ограды легко различить редкие стойки и частые вертикали.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · День",
+      "live": true,
+      "labels": [
+        {
+          "s": "На гребень →",
+          "to": "6",
+          "pos": [
+            1133.6875,
+            68.953125,
+            116,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.08543842285871506,
+        -0.0689825788140297,
+        0.9939525723457336,
+        0,
+        9.540979117872439e-18,
+        0.9976003170013428,
+        0.06923574209213257,
+        0,
+        -0.9963434338569641,
+        -0.005915392655879259,
+        0.08523339778184891,
+        0,
+        -297.0404052734375,
+        -9.097519874572754,
+        102.32992553710938,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 1,
+        "strength": 1,
+        "count": 155
+      },
+      "mirrorRailProof": {
+        "angle": "day/5",
+        "pixels": 14085,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          300,
+          0,
+          767,
+          252
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-5-day-webgl-1350x875.jpg",
+        "bytes": 196492,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "e2a9ee8453d2703d3330f6aba3522a38a5d627edb5b1abdcf2a8f86e88a981be"
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D1%82_%D0%BD%D0%B0_%D0%B2%D0%BE%D1%81%D1%82%D1%80%D0%B0%D1%9E_%D1%81%D0%BB%D1%91%D0%B7_-_panoramio.jpg",
+        "credit": "У перил со стороны берега\nDima Sugonyaev · 2012 · CC BY-SA 3.0\n\nСверьте изгиб у входа. Фотограф стоял ниже настила и сбоку, а камера прогулки смотрит вдоль моста. 2012-10-13; уменьшенная копия без кадрирования. · Оригинал",
+        "title": "У перил со стороны берега",
+        "asset": "gallery/bridge-low-entry.jpg",
+        "sha256": "609d61a2d15bf60b19638eefede75b7eaae2c11e361a237997279532f4158373",
+        "screen": {
+          "file": "bridge-5-photo-webgl-1350x875.jpg",
+          "bytes": 166441,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "3cc6a75884c902ac5728e5399c1afc485f5bc7510707706b270382fd6f68fb09"
+        }
+      },
+      "pointerAndKeyboardTo": "6",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=6#bridge",
+      "angle": "6",
+      "title": "С вершины на часовню",
+      "hint": "Взгляд проходит между двумя рядами перил. За концом спуска видна белая башня; осматриваем мост, не заходим в мемориал.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": true,
+      "labels": [
+        {
+          "s": "К сходу →",
+          "to": "7",
+          "pos": [
+            1133.6875,
+            68.953125,
+            92,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.28533482551574707,
+        0.01439870335161686,
+        0.9583197236061096,
+        0,
+        -1.734723475976807e-18,
+        0.9998871684074402,
+        -0.015023251064121723,
+        0,
+        -0.958427906036377,
+        0.004286656621843576,
+        0.28530260920524597,
+        0,
+        -264.89068603515625,
+        -1.5588929653167725,
+        179.38165283203125,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 1,
+        "strength": 1,
+        "count": 186
+      },
+      "mirrorRailProof": {
+        "angle": "day/6",
+        "pixels": 3314,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          258,
+          0,
+          475,
+          170
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-6-day-webgl-1350x875.jpg",
+        "bytes": 180552,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "c2b76173a6280504bd493b240e13e037a149ae5f505a7f27546ffe7dbbc487e7"
+      },
+      "photo": {
+        "width": 960,
+        "height": 540,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Belarus_30_%2851924728013%29.jpg",
+        "credit": "Вниз к развилке\nOmri Westmark / Explanders.com · Сайт автора · 2016 · CC BY 2.0\n\n2016-06-10; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "Вниз к развилке",
+        "asset": "gallery/island-landing-axis.jpg",
+        "sha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+        "screen": {
+          "file": "bridge-6-photo-webgl-1350x875.jpg",
+          "bytes": 180540,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "751b22ecb695cc1d4c96cc2839a82c9f4c8b5eaa972b3254e135207869996f54"
+        }
+      },
+      "pointerAndKeyboardTo": "7",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=7#bridge",
+      "angle": "7",
+      "title": "Спуск к острову",
+      "hint": "У конца перил меняется рисунок покрытия. Вперёд выходит дорожка; у другого края пролёта она уже скрывалась за вершиной.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": true,
+      "labels": [
+        {
+          "s": "Обернуться →",
+          "to": "8",
+          "pos": [
+            1133.6875,
+            68.953125,
+            122,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.29408586025238037,
+        -0.20930399000644684,
+        0.9325799345970154,
+        0,
+        -2.0816681711721685e-17,
+        0.9757275581359863,
+        0.2189878523349762,
+        0,
+        -0.9557790160179138,
+        -0.06440122425556183,
+        0.28694766759872437,
+        0,
+        -263.59649658203125,
+        -46.66340255737305,
+        193.60609436035156,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 1,
+        "strength": 1,
+        "count": 218
+      },
+      "mirrorRailProof": {
+        "angle": "day/7",
+        "pixels": 8357,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          164,
+          0,
+          577,
+          161
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-7-day-webgl-1350x875.jpg",
+        "bytes": 200213,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "ec44d9e30c21abdfa2f0470eb378c85e32776de2afa699a35f6804a56e949bf2"
+      },
+      "photo": {
+        "width": 960,
+        "height": 540,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Belarus_30_%2851924728013%29.jpg",
+        "credit": "Вниз к развилке\nOmri Westmark / Explanders.com · Сайт автора · 2016 · CC BY 2.0\n\n2016-06-10; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "Вниз к развилке",
+        "asset": "gallery/island-landing-axis.jpg",
+        "sha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+        "screen": {
+          "file": "bridge-7-photo-webgl-1350x875.jpg",
+          "bytes": 181738,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "3f9d0fad24c764292d735008e996b87a268dc64dccc39e9ac9a8413a861ee82e"
+        }
+      },
+      "pointerAndKeyboardTo": "8",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&angle=8#bridge",
+      "angle": "8",
+      "title": "В обратную сторону",
+      "hint": "С островной дорожки хорошо виден весь подъём: за гребнем появляются крыши Троицкого. Вернитесь взглядом к началу того же моста.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": true,
+      "labels": [
+        {
+          "s": "К профилю →",
+          "to": "1",
+          "pos": [
+            1133.6875,
+            68.953125,
+            116,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        -0.3244834244251251,
+        -0.024870876222848892,
+        -0.945564329624176,
+        0,
+        1.734723475976807e-18,
+        0.9996542930603027,
+        -0.026293586939573288,
+        0,
+        0.9458913803100586,
+        -0.008531833067536354,
+        -0.32437121868133545,
+        0,
+        257.4161682128906,
+        -7.693831920623779,
+        -225.1945343017578,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 1,
+        "strength": 1,
+        "count": 245
+      },
+      "mirrorRailProof": {
+        "angle": "day/8",
+        "pixels": 6595,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          219,
+          64,
+          504,
+          223
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-8-day-webgl-1350x875.jpg",
+        "bytes": 213109,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "dc38153164e876b2533003f41f38cb17f9678341cbb05d1949f688fc17bedf21"
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:Bridge_Island_of_Tears_Ulitsa_Storozhovskaya_Minsk.JPG",
+        "credit": "От острова к Троицкому\nHerbert wie · 2019 · CC BY-SA 4.0\n\n15.08.2019. Уже используемая в городе уменьшенная копия, без новой обрезки. Видны дорожки острова, дуга перил и ряд домов за пролётом. · Оригинал",
+        "title": "От острова к Троицкому",
+        "asset": "photos/island.jpg",
+        "sha256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+        "screen": {
+          "file": "bridge-8-photo-webgl-1350x875.jpg",
+          "bytes": 249857,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "82bcfcee3aeb5efcac350734b456f269d71434e35063e43af366abecb51e1e78"
+        }
+      },
+      "pointerAndKeyboardTo": "1",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=bridge&time=night#bridge",
+      "angle": "1",
+      "title": "Дуга над водой",
+      "hint": "Смотрите на нижнюю тёмную полосу: на её фоне светлый подкос отделяется от берега и встречается с пролётом.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": true,
+      "labels": [
+        {
+          "s": "К подходу →",
+          "to": "2",
+          "pos": [
+            1133.6875,
+            68.953125,
+            109,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.985460102558136,
+        -0.004358262754976749,
+        -0.16985100507736206,
+        0,
+        8.673617379884035e-19,
+        0.9996709823608398,
+        -0.025650886818766594,
+        0,
+        0.16990691423416138,
+        0.02527792565524578,
+        0.9851358532905579,
+        0,
+        147.41123962402344,
+        4.711483955383301,
+        254.61941528320312,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 0.12,
+        "strength": 1,
+        "count": 280
+      },
+      "mirrorRailProof": {
+        "angle": "night/1",
+        "pixels": 9040,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          0,
+          152,
+          767,
+          211
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-1-night-webgl-1350x875.jpg",
+        "bytes": 160088,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "5b9184a5e763abb662bee5b3885b13a11f5ef65bad2d3ef9b700055e2a4bea61"
+      },
+      "photo": {
+        "width": 960,
+        "height": 643,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C_%D0%9D%D0%B5%D0%BC%D0%B8%D0%B3%D0%B0.jpg",
+        "credit": "Низкий профиль с берега\nNasta Falei · 2010 · CC BY-SA 4.0\n\n03.10.2010. Превью Commons 960 × 643 без обрезки. Вертикальный ряд ограды читается над светлой кромкой, у острова раскрыт наклонный подкос. · Оригинал",
+        "title": "Низкий профиль с берега",
+        "asset": "gallery/bridge-bank-profile.jpg",
+        "sha256": "b5305ca11c520d4cb0f9bc22874c3d3c7edb53f727c9ad1e1372a771d727aa3c"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=2#bridge",
+      "angle": "2",
+      "title": "Со Сторожовской",
+      "hint": "Стык с дорожкой перед двумя рядами перил ведёт на мост. Верхние кромки ещё заслоняют часть часовни.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": true,
+      "labels": [
+        {
+          "s": "На подъём →",
+          "to": "3",
+          "pos": [
+            1133.6875,
+            68.953125,
+            112,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.30002662539482117,
+        0.039979174733161926,
+        0.9530926942825317,
+        0,
+        1.734723475976807e-18,
+        0.999121367931366,
+        -0.04190992936491966,
+        0,
+        -0.9539308547973633,
+        0.012574095278978348,
+        0.299763023853302,
+        0,
+        -262.06634521484375,
+        3.7428195476531982,
+        148.6500244140625,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 0.12,
+        "strength": 1,
+        "count": 302
+      },
+      "mirrorRailProof": {
+        "angle": "night/2",
+        "pixels": 7935,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          256,
+          0,
+          562,
+          214
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-2-night-webgl-1350x875.jpg",
+        "bytes": 142586,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "5c8884e671bb4e3e31b9dacb800808541fd1215263dd0714c3f8a1f23ac19040"
+      },
+      "photo": {
+        "width": 960,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-mainland-axis.jpg",
+        "sha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=3#bridge",
+      "angle": "3",
+      "title": "Начало подъёма",
+      "hint": "Первые стойки остаются вертикальными, а поручень поднимается над ними вместе с настилом.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": true,
+      "labels": [
+        {
+          "s": "К настилу →",
+          "to": "4",
+          "pos": [
+            1133.6875,
+            68.953125,
+            107,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.3251112401485443,
+        0.02618258073925972,
+        0.9453132748603821,
+        0,
+        3.469446951953614e-18,
+        0.9996166229248047,
+        -0.02768663689494133,
+        0,
+        -0.945675790309906,
+        0.009001236408948898,
+        0.32498660683631897,
+        0,
+        -257.016357421875,
+        1.7416408061981201,
+        168.22286987304688,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 0.12,
+        "strength": 1,
+        "count": 325
+      },
+      "mirrorRailProof": {
+        "angle": "night/3",
+        "pixels": 4790,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          241,
+          0,
+          494,
+          211
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-3-night-webgl-1350x875.jpg",
+        "bytes": 136082,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "f3b0027bca9eae745d5404db244f13bdc3d9c01d453dd0910b748b7e8436559d"
+      },
+      "photo": {
+        "width": 960,
+        "height": 432,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-mainland-axis.jpg",
+        "sha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=4#bridge",
+      "angle": "4",
+      "title": "У крепления ограды",
+      "hint": "У края видно, где опорная стойка входит в светлое основание. Крупный план позволяет сравнить с покрытием; тип скрытого крепежа неизвестен.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": true,
+      "labels": [
+        {
+          "s": "Вдоль перил →",
+          "to": "5",
+          "pos": [
+            1133.6875,
+            68.953125,
+            126,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        -0.06060943007469177,
+        -0.2233545333147049,
+        0.9728510975837708,
+        0,
+        3.122502256758253e-17,
+        0.9746429324150085,
+        0.22376590967178345,
+        0,
+        -0.9981615543365479,
+        0.013562324456870556,
+        -0.059072550386190414,
+        0,
+        -306.4658203125,
+        -19.120115280151367,
+        65.56472778320312,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 0.12,
+        "strength": 1,
+        "count": 344
+      },
+      "mirrorRailProof": {
+        "angle": "night/4",
+        "pixels": 6902,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          58,
+          0,
+          358,
+          280
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-4-night-webgl-1350x875.jpg",
+        "bytes": 159426,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "c826ed73fcd0514020b96366972934a4dfc8fc5d22cb74fe5583b9a5b79dacda"
+      },
+      "photo": {
+        "width": 343,
+        "height": 261,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_%2811537571143%29.jpg",
+        "credit": "По оси моста\nThomas Depenbusch (Depi) · 2013 · CC BY 2.0\n\n2013-12-24; уменьшенная фотография, без кадрирования и обработки. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "По оси моста",
+        "asset": "gallery/bridge-rail-foot-detail.jpg",
+        "sha256": "86f6b4fe2e1c634aec14ccf1467eacd028d3be8c97a9c6f93a199a0b25c2a176"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=5#bridge",
+      "angle": "5",
+      "title": "По касательной к перилам",
+      "hint": "Отойдите от оси к северной кромке берега. Через просвет под светлой обвязкой видна тёмная балка; у ограды легко различить редкие стойки и частые вертикали.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": true,
+      "labels": [
+        {
+          "s": "На гребень →",
+          "to": "6",
+          "pos": [
+            1133.6875,
+            68.953125,
+            116,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.08543842285871506,
+        -0.0689825788140297,
+        0.9939525723457336,
+        0,
+        9.540979117872439e-18,
+        0.9976003170013428,
+        0.06923574209213257,
+        0,
+        -0.9963434338569641,
+        -0.005915392655879259,
+        0.08523339778184891,
+        0,
+        -297.0404052734375,
+        -9.097519874572754,
+        102.32992553710938,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 0.12,
+        "strength": 1,
+        "count": 367
+      },
+      "mirrorRailProof": {
+        "angle": "night/5",
+        "pixels": 14085,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          300,
+          0,
+          767,
+          252
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-5-night-webgl-1350x875.jpg",
+        "bytes": 154493,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "c75d025f3024a872d2df5ddac235e49ce0c32c3ff012613f8684ec43f6a01f6c"
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D1%82_%D0%BD%D0%B0_%D0%B2%D0%BE%D1%81%D1%82%D1%80%D0%B0%D1%9E_%D1%81%D0%BB%D1%91%D0%B7_-_panoramio.jpg",
+        "credit": "У перил со стороны берега\nDima Sugonyaev · 2012 · CC BY-SA 3.0\n\nСверьте изгиб у входа. Фотограф стоял ниже настила и сбоку, а камера прогулки смотрит вдоль моста. 2012-10-13; уменьшенная копия без кадрирования. · Оригинал",
+        "title": "У перил со стороны берега",
+        "asset": "gallery/bridge-low-entry.jpg",
+        "sha256": "609d61a2d15bf60b19638eefede75b7eaae2c11e361a237997279532f4158373"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=6#bridge",
+      "angle": "6",
+      "title": "С вершины на часовню",
+      "hint": "Взгляд проходит между двумя рядами перил. За концом спуска видна белая башня; осматриваем мост, не заходим в мемориал.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": true,
+      "labels": [
+        {
+          "s": "К сходу →",
+          "to": "7",
+          "pos": [
+            1133.6875,
+            68.953125,
+            92,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.28533482551574707,
+        0.01439870335161686,
+        0.9583197236061096,
+        0,
+        -1.734723475976807e-18,
+        0.9998871684074402,
+        -0.015023251064121723,
+        0,
+        -0.958427906036377,
+        0.004286656621843576,
+        0.28530260920524597,
+        0,
+        -264.89068603515625,
+        -1.5588929653167725,
+        179.38165283203125,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 0.12,
+        "strength": 1,
+        "count": 392
+      },
+      "mirrorRailProof": {
+        "angle": "night/6",
+        "pixels": 3314,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          258,
+          0,
+          475,
+          170
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-6-night-webgl-1350x875.jpg",
+        "bytes": 148208,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "dd3559747af448d5cdcb5db1df3b8d8422770118975fd671f82a8962646465da"
+      },
+      "photo": {
+        "width": 960,
+        "height": 540,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Belarus_30_%2851924728013%29.jpg",
+        "credit": "Вниз к развилке\nOmri Westmark / Explanders.com · Сайт автора · 2016 · CC BY 2.0\n\n2016-06-10; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "Вниз к развилке",
+        "asset": "gallery/island-landing-axis.jpg",
+        "sha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=7#bridge",
+      "angle": "7",
+      "title": "Спуск к острову",
+      "hint": "У конца перил меняется рисунок покрытия. Вперёд выходит дорожка; у другого края пролёта она уже скрывалась за вершиной.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": true,
+      "labels": [
+        {
+          "s": "Обернуться →",
+          "to": "8",
+          "pos": [
+            1133.6875,
+            68.953125,
+            122,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        0.29408586025238037,
+        -0.20930399000644684,
+        0.9325799345970154,
+        0,
+        -2.0816681711721685e-17,
+        0.9757275581359863,
+        0.2189878523349762,
+        0,
+        -0.9557790160179138,
+        -0.06440122425556183,
+        0.28694766759872437,
+        0,
+        -263.59649658203125,
+        -46.66340255737305,
+        193.60609436035156,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 0.12,
+        "strength": 1,
+        "count": 413
+      },
+      "mirrorRailProof": {
+        "angle": "night/7",
+        "pixels": 8357,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          164,
+          0,
+          577,
+          161
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-7-night-webgl-1350x875.jpg",
+        "bytes": 159148,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "f8a7dc4ae986ef5a264be4e068017d194d70ec5f6efb83b7222ea5f234d27a90"
+      },
+      "photo": {
+        "width": 960,
+        "height": 540,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Belarus_30_%2851924728013%29.jpg",
+        "credit": "Вниз к развилке\nOmri Westmark / Explanders.com · Сайт автора · 2016 · CC BY 2.0\n\n2016-06-10; уменьшенная фотография, без кадрирования и обработки. · Оригинал",
+        "title": "Вниз к развилке",
+        "asset": "gallery/island-landing-axis.jpg",
+        "sha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c"
+      }
+    },
+    {
+      "url": "?visit=bridge&time=night&angle=8#bridge",
+      "angle": "8",
+      "title": "В обратную сторону",
+      "hint": "С островной дорожки хорошо виден весь подъём: за гребнем появляются крыши Троицкого. Вернитесь взглядом к началу того же моста.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": true,
+      "labels": [
+        {
+          "s": "К профилю →",
+          "to": "1",
+          "pos": [
+            1133.6875,
+            68.953125,
+            116,
+            40
+          ]
+        }
+      ],
+      "viewMatrix": [
+        -0.3244834244251251,
+        -0.024870876222848892,
+        -0.945564329624176,
+        0,
+        1.734723475976807e-18,
+        0.9996542930603027,
+        -0.026293586939573288,
+        0,
+        0.9458913803100586,
+        -0.008531833067536354,
+        -0.32437121868133545,
+        0,
+        257.4161682128906,
+        -7.693831920623779,
+        -225.1945343017578,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "riverDraw": {
+        "lightLevel": 0.12,
+        "strength": 1,
+        "count": 438
+      },
+      "mirrorRailProof": {
+        "angle": "night/8",
+        "pixels": 6595,
+        "framebuffer": [
+          768,
+          512
+        ],
+        "rgbReadType": 5131,
+        "glReadFormat": 6408,
+        "uniqueRailDraw": {
+          "vertices": 1260,
+          "instances": 52
+        },
+        "changedBounds": [
+          219,
+          64,
+          504,
+          223
+        ]
+      },
+      "mirrorReadError": null,
+      "screen": {
+        "file": "bridge-8-night-webgl-1350x875.jpg",
+        "bytes": 160446,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "71f1b61bdf45cf4e487bb59841d49181c9504f3e001e5a7033e315388b845479"
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:Bridge_Island_of_Tears_Ulitsa_Storozhovskaya_Minsk.JPG",
+        "credit": "От острова к Троицкому\nHerbert wie · 2019 · CC BY-SA 4.0\n\n15.08.2019. Уже используемая в городе уменьшенная копия, без новой обрезки. Видны дорожки острова, дуга перил и ряд домов за пролётом. · Оригинал",
+        "title": "От острова к Троицкому",
+        "asset": "photos/island.jpg",
+        "sha256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b"
+      }
+    }
+  ],
+  "consoleExceptions": [],
+  "captureRequested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "engine": "159.0.8154.112",
+  "manualDragVerified": true,
+  "routeBefore": {
+    "url": "?walk=old-town&metres=1259.4#bridge",
+    "d": 1259.4,
+    "title": "Горбатый мост",
+    "matrix": [
+      0.6090425252914429,
+      -0.012331009842455387,
+      0.7930417060852051,
+      0,
+      -1.734723475976807e-18,
+      0.9998791217803955,
+      0.015547126531600952,
+      0,
+      -0.7931375503540039,
+      -0.009468861855566502,
+      0.6089689135551453,
+      0,
+      -193.5386199951172,
+      -6.087470054626465,
+      232.699462890625,
+      1
+    ],
+    "vp": [
+      1350,
+      875
+    ]
+  },
+  "routeAfter": {
+    "url": "?walk=old-town&metres=1259.4#bridge",
+    "d": 1259.4,
+    "title": "Горбатый мост",
+    "matrix": [
+      0.6090425252914429,
+      -0.012331009842455387,
+      0.7930417060852051,
+      0,
+      -1.734723475976807e-18,
+      0.9998791217803955,
+      0.015547126531600952,
+      0,
+      -0.7931375503540039,
+      -0.009468861855566502,
+      0.6089689135551453,
+      0,
+      -193.5386199951172,
+      -6.087470054626465,
+      232.699462890625,
+      1
+    ],
+    "vp": [
+      1350,
+      875
+    ]
+  },
+  "matrixMaxDelta": 0.0,
+  "success": true
+}

@@ -1,0 +1,438 @@
+{
+  "modelWay": 258255181,
+  "spanLengthM": 52.90491470553563,
+  "modeledWidthM": 4.8,
+  "deckRiseAboveEndpointLinearM": 2.23,
+  "routeStopM": 1264.0824291973936,
+  "scope": "Five longitudinal lanes, ±1.65 m, treating 2 m of modeled bank at either end separately. Native predicated walkability; top triangle rays on bridge geometry; not proof of current real-world accessibility. Direction of each pass is sampled, not two unrelated distances.",
+  "counts": {
+    "walk": 7210,
+    "blocked": 0,
+    "deckRays": 6690,
+    "uncoveredDeck": 0
+  },
+  "maxSurfaceMismatchMm": 3.298883875015979,
+  "maxTravelStepMm": 13.996321662701927,
+  "blockedExamples": [],
+  "missingDeckExamples": [],
+  "joints": [
+    {
+      "end": "Mainland transition",
+      "edge": "deck",
+      "n": 101,
+      "absent": 0,
+      "maxAbsoluteMm": 0.017440419305625454,
+      "signedRangeMm": [
+        -0.017440419305625454,
+        -0.01629364882171913
+      ],
+      "worstOffsetM": 2.23,
+      "stepSeparationMm": 0.2
+    },
+    {
+      "end": "Mainland transition",
+      "edge": "land",
+      "n": 101,
+      "absent": 0,
+      "maxAbsoluteMm": 0.0066614322311586704,
+      "signedRangeMm": [
+        -0.0066614322311586704,
+        -0.005505677171502299
+      ],
+      "worstOffsetM": -2.23,
+      "stepSeparationMm": 0.2
+    },
+    {
+      "end": "Island transition",
+      "edge": "deck",
+      "n": 101,
+      "absent": 0,
+      "maxAbsoluteMm": 0.01884664973172967,
+      "signedRangeMm": [
+        -0.01884664973172967,
+        -0.0184664867159956
+      ],
+      "worstOffsetM": 1.7393999999999998,
+      "stepSeparationMm": 0.2
+    },
+    {
+      "end": "Island transition",
+      "edge": "land",
+      "n": 101,
+      "absent": 0,
+      "maxAbsoluteMm": 0.0007642931738605085,
+      "signedRangeMm": [
+        -0.0007642931738605085,
+        -0.0003725218753469761
+      ],
+      "worstOffsetM": -2.23,
+      "stepSeparationMm": 0.2
+    }
+  ],
+  "mesh": [
+    {
+      "name": "Railing – two rows",
+      "instances": 52,
+      "triangles": 420
+    },
+    {
+      "name": "",
+      "instances": 1,
+      "triangles": 208
+    },
+    {
+      "name": "Walking surface",
+      "instances": 1,
+      "triangles": 208
+    },
+    {
+      "name": "",
+      "instances": 1,
+      "triangles": 208
+    },
+    {
+      "name": "",
+      "instances": 1,
+      "triangles": 208
+    },
+    {
+      "name": "",
+      "instances": 1,
+      "triangles": 208
+    },
+    {
+      "name": "",
+      "instances": 1,
+      "triangles": 208
+    },
+    {
+      "name": "Visible inclined support",
+      "instances": 1,
+      "triangles": 12
+    },
+    {
+      "name": "Visible inclined support",
+      "instances": 1,
+      "triangles": 12
+    },
+    {
+      "name": "Visible inclined support",
+      "instances": 1,
+      "triangles": 12
+    },
+    {
+      "name": "Visible inclined support",
+      "instances": 1,
+      "triangles": 12
+    },
+    {
+      "name": "Visible inclined support",
+      "instances": 1,
+      "triangles": 12
+    },
+    {
+      "name": "Visible inclined support",
+      "instances": 1,
+      "triangles": 12
+    },
+    {
+      "name": "Visible inclined support",
+      "instances": 1,
+      "triangles": 12
+    },
+    {
+      "name": "Visible inclined support",
+      "instances": 1,
+      "triangles": 12
+    },
+    {
+      "name": "Mainland transition",
+      "instances": 1,
+      "triangles": 160
+    },
+    {
+      "name": "Island transition",
+      "instances": 1,
+      "triangles": 200
+    }
+  ],
+  "entrySampleCm": 1,
+  "entry": [
+    [
+      {
+        "offset": -1.76,
+        "stepMm": 1.7346887597369243,
+        "pavingSurfaceDeltaMm": [
+          0.04080670631312344,
+          -0.06451717086641828
+        ]
+      },
+      {
+        "offset": -1.54,
+        "stepMm": 1.7411246893584975,
+        "pavingSurfaceDeltaMm": [
+          0.03086052796630323,
+          -0.06451717086608522
+        ]
+      },
+      {
+        "offset": -1.32,
+        "stepMm": 1.7475606189799597,
+        "pavingSurfaceDeltaMm": [
+          0.03729645758809852,
+          -0.06451717086575215
+        ]
+      },
+      {
+        "offset": -1.1,
+        "stepMm": 1.7539965486034204,
+        "pavingSurfaceDeltaMm": [
+          0.02735027924094524,
+          -0.0645171708675285
+        ]
+      },
+      {
+        "offset": -0.88,
+        "stepMm": 1.76043247822244,
+        "pavingSurfaceDeltaMm": [
+          0.03378620886262951,
+          -0.06451717086886077
+        ]
+      },
+      {
+        "offset": -0.66,
+        "stepMm": 1.7668684078440133,
+        "pavingSurfaceDeltaMm": [
+          0.04022213848453582,
+          -0.0645171708685277
+        ]
+      },
+      {
+        "offset": -0.44,
+        "stepMm": 1.7733043374654756,
+        "pavingSurfaceDeltaMm": [
+          0.030275960137493563,
+          -0.06451717086819464
+        ]
+      },
+      {
+        "offset": -0.22,
+        "stepMm": 1.7797402670889362,
+        "pavingSurfaceDeltaMm": [
+          0.036711889759510896,
+          -0.06451717086575215
+        ]
+      },
+      {
+        "offset": 0,
+        "stepMm": 1.7861761967105094,
+        "pavingSurfaceDeltaMm": [
+          0.026765711412246596,
+          -0.06451717086541908
+        ]
+      },
+      {
+        "offset": 0.22,
+        "stepMm": 1.7926121263319716,
+        "pavingSurfaceDeltaMm": [
+          0.03320164103393086,
+          -0.06451717086519704
+        ]
+      },
+      {
+        "offset": 0.44,
+        "stepMm": 1.7990480559555433,
+        "pavingSurfaceDeltaMm": [
+          0.03963757065605922,
+          -0.06451717086708442
+        ]
+      },
+      {
+        "offset": 0.66,
+        "stepMm": 1.8054839855768945,
+        "pavingSurfaceDeltaMm": [
+          0.029689099822594045,
+          -0.06451717086675135
+        ]
+      },
+      {
+        "offset": 0.88,
+        "stepMm": 1.8119199151984677,
+        "pavingSurfaceDeltaMm": [
+          0.036125029443945245,
+          -0.06451717086641828
+        ]
+      },
+      {
+        "offset": 1.1,
+        "stepMm": 1.8183558448175985,
+        "pavingSurfaceDeltaMm": [
+          0.04139081150056345,
+          -0.0645171708719694
+        ]
+      },
+      {
+        "offset": 1.32,
+        "stepMm": 1.824791774440948,
+        "pavingSurfaceDeltaMm": [
+          0.032614780719031344,
+          -0.06451717086941589
+        ]
+      },
+      {
+        "offset": 1.54,
+        "stepMm": 1.8312277040625213,
+        "pavingSurfaceDeltaMm": [
+          0.03905071034082663,
+          -0.06451717086919384
+        ]
+      },
+      {
+        "offset": 1.76,
+        "stepMm": 1.8376636336839836,
+        "pavingSurfaceDeltaMm": [
+          0.029104531993784377,
+          -0.06451717086886077
+        ]
+      }
+    ],
+    [
+      {
+        "offset": -1.76,
+        "stepMm": 1.9207621687490213,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892262713,
+          0.007820402541630633
+        ]
+      },
+      {
+        "offset": -1.54,
+        "stepMm": 1.922898948563817,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892262713,
+          0.008661365580933666
+        ]
+      },
+      {
+        "offset": -1.32,
+        "stepMm": 1.9250357283795705,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892368185,
+          0.010798145395576886
+        ]
+      },
+      {
+        "offset": -1.1,
+        "stepMm": 1.9271725081924234,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892164181,
+          0.0074957615176368675
+        ]
+      },
+      {
+        "offset": -0.88,
+        "stepMm": 1.929309288011119,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892087853,
+          0.007770485294128493
+        ]
+      },
+      {
+        "offset": -0.66,
+        "stepMm": 1.9314460678268448,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892193325,
+          0.009907265108799468
+        ]
+      },
+      {
+        "offset": -0.44,
+        "stepMm": 1.9335828476416406,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892193325,
+          0.008467223828342862
+        ]
+      },
+      {
+        "offset": -0.22,
+        "stepMm": 1.935719627453536,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275891879687,
+          0.010604003643430171
+        ]
+      },
+      {
+        "offset": 0,
+        "stepMm": 1.937856407268332,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275891879687,
+          0.007301619765726075
+        ]
+      },
+      {
+        "offset": 0.22,
+        "stepMm": 1.939993187082989,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275891879687,
+          0.009438399580438683
+        ]
+      },
+      {
+        "offset": 0.44,
+        "stepMm": 1.9421299668969523,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892262713,
+          0.011575179395012514
+        ]
+      },
+      {
+        "offset": 0.66,
+        "stepMm": 1.944266746711637,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892262713,
+          0.008273082075530014
+        ]
+      },
+      {
+        "offset": 0.88,
+        "stepMm": 1.9464035265274875,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892368185,
+          0.010409861890325889
+        ]
+      },
+      {
+        "offset": 1.1,
+        "stepMm": 1.948540306346197,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892297408,
+          0.012158174563847712
+        ]
+      },
+      {
+        "offset": 1.32,
+        "stepMm": 1.950677086159161,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892087853,
+          0.009244257827917268
+        ]
+      },
+      {
+        "offset": 1.54,
+        "stepMm": 1.9528138659738181,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892087853,
+          0.011381037642574365
+        ]
+      },
+      {
+        "offset": 1.76,
+        "stepMm": 1.9549506457886001,
+        "pavingSurfaceDeltaMm": [
+          -0.06450275892087853,
+          0.008078940323244521
+        ]
+      }
+    ]
+  ]
+}

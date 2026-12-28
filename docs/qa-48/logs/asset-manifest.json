@@ -1,0 +1,290 @@
+[
+  {
+    "angle": 1,
+    "pose": [
+      -102,
+      -276,
+      1.66,
+      -97,
+      -305,
+      0
+    ],
+    "match": "gallery/bridge-bank-profile.jpg",
+    "comparison": "public/gallery/bridge-bank-profile.jpg",
+    "files": {
+      "public/gallery/bridge-bank-profile.jpg": {
+        "sha256": "b5305ca11c520d4cb0f9bc22874c3d3c7edb53f727c9ad1e1372a771d727aa3c",
+        "size": [
+          960,
+          643
+        ]
+      },
+      "public/visits/bridge-1.webp": {
+        "sha256": "d58ee85fccb95639e084ff55926829272f4ee822f731ec1c550c7f87dad623b1",
+        "size": [
+          1280,
+          800
+        ]
+      },
+      "public/visits/bridge-1-night.webp": {
+        "sha256": "5aec846d2e529bc6c47840987f1976a881d011529edac69062aa7ca59089d3f9",
+        "size": [
+          1280,
+          800
+        ]
+      }
+    }
+  },
+  {
+    "angle": 2,
+    "pose": [
+      -63.2,
+      -294.6,
+      1.68,
+      -88,
+      -302.4,
+      1.16
+    ],
+    "match": "gallery/bridge-mainland-axis.jpg",
+    "comparison": "public/gallery/bridge-mainland-axis.jpg",
+    "files": {
+      "public/gallery/bridge-mainland-axis.jpg": {
+        "sha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+        "size": [
+          960,
+          432
+        ]
+      },
+      "public/visits/bridge-2.webp": {
+        "sha256": "7b59a261c8f811de3de2022f4117b2f375767bc252924209f81febef686bf2c4",
+        "size": [
+          1280,
+          800
+        ]
+      },
+      "public/visits/bridge-2-night.webp": {
+        "sha256": "b140025db37de0e105bcc847773109d955c80558ea90727d545a7387a9229147",
+        "size": [
+          1280,
+          800
+        ]
+      }
+    }
+  },
+  {
+    "angle": 3,
+    "pose": [
+      -75.51,
+      -297.74,
+      1.68,
+      -100.7,
+      -306.4,
+      1.18
+    ],
+    "match": "gallery/bridge-mainland-axis.jpg",
+    "comparison": "public/gallery/bridge-mainland-axis.jpg",
+    "files": {
+      "public/gallery/bridge-mainland-axis.jpg": {
+        "sha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+        "size": [
+          960,
+          432
+        ]
+      },
+      "public/visits/bridge-3.webp": {
+        "sha256": "76847c8f549cc8cd2b75bfc0d5783cb9136383a0b79522a8ead15c5aa2407361",
+        "size": [
+          1280,
+          800
+        ]
+      },
+      "public/visits/bridge-3-night.webp": {
+        "sha256": "60ad3401cd071b156dfcde90aff8bb8e03385ae93f594854e1b35bfabb82e465",
+        "size": [
+          1280,
+          800
+        ]
+      }
+    }
+  },
+  {
+    "angle": 4,
+    "pose": [
+      -86.63,
+      -301.77,
+      1.62,
+      -91.9,
+      -301.45,
+      0.21
+    ],
+    "match": "gallery/bridge-mainland-axis.jpg",
+    "comparison": "public/gallery/bridge-rail-foot-detail.jpg",
+    "files": {
+      "public/gallery/bridge-rail-foot-detail.jpg": {
+        "sha256": "86f6b4fe2e1c634aec14ccf1467eacd028d3be8c97a9c6f93a199a0b25c2a176",
+        "size": [
+          343,
+          261
+        ]
+      },
+      "public/visits/bridge-4.webp": {
+        "sha256": "a63a951ec120e2922d9a10b306968e7780c7a1c621798e735640e62dd7e1fce4",
+        "size": [
+          1280,
+          800
+        ]
+      },
+      "public/visits/bridge-4-night.webp": {
+        "sha256": "25025fbd04c82b10195b15e5ba366a9a24c0804e502b0201f649cbb41d32f821",
+        "size": [
+          1280,
+          800
+        ]
+      }
+    }
+  },
+  {
+    "angle": 5,
+    "pose": [
+      -76.96,
+      -304.73,
+      1.66,
+      -92.12,
+      -306.03,
+      0.82
+    ],
+    "match": "gallery/bridge-low-entry.jpg",
+    "comparison": "public/gallery/bridge-low-entry.jpg",
+    "files": {
+      "public/gallery/bridge-low-entry.jpg": {
+        "sha256": "609d61a2d15bf60b19638eefede75b7eaae2c11e361a237997279532f4158373",
+        "size": [
+          960,
+          720
+        ]
+      },
+      "public/visits/bridge-5.webp": {
+        "sha256": "64b12338c72b05fb921320d2e67748ddae9ade4ac60ebe2a650533c57461127b",
+        "size": [
+          1280,
+          800
+        ]
+      },
+      "public/visits/bridge-5-night.webp": {
+        "sha256": "08cdae4b34e6de15f6a691d0fb0a56d1a151266ae277aa7684dee56a34336877",
+        "size": [
+          1280,
+          800
+        ]
+      }
+    }
+  },
+  {
+    "angle": 6,
+    "pose": [
+      -96.3,
+      -305.05,
+      1.67,
+      -151.79,
+      -321.57,
+      5.0
+    ],
+    "match": "gallery/island-landing-axis.jpg",
+    "comparison": "public/gallery/island-landing-axis.jpg",
+    "files": {
+      "public/gallery/island-landing-axis.jpg": {
+        "sha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+        "size": [
+          960,
+          540
+        ]
+      },
+      "public/visits/bridge-6.webp": {
+        "sha256": "88741d3fef8aa5650ca61f65b9150cfcc528059f3946a85af9b7a9b6572de1a2",
+        "size": [
+          1280,
+          800
+        ]
+      },
+      "public/visits/bridge-6-night.webp": {
+        "sha256": "85d8f71056968328ce1edf1d2971207da2e15ea553960a9cab340366876b3732",
+        "size": [
+          1280,
+          800
+        ]
+      }
+    }
+  },
+  {
+    "angle": 7,
+    "pose": [
+      -112.8,
+      -310.5,
+      1.67,
+      -124.5,
+      -314.1,
+      0.29
+    ],
+    "match": "gallery/island-landing-axis.jpg",
+    "comparison": "public/gallery/island-landing-axis.jpg",
+    "files": {
+      "public/gallery/island-landing-axis.jpg": {
+        "sha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+        "size": [
+          960,
+          540
+        ]
+      },
+      "public/visits/bridge-7.webp": {
+        "sha256": "f24cc4f5db1f44be275c052d7b39e256022f71f905dfa9cf5a5f82f239d393a2",
+        "size": [
+          1280,
+          800
+        ]
+      },
+      "public/visits/bridge-7-night.webp": {
+        "sha256": "a4f2968ea01a0a54098a20d76a15b8f861720ac2940007cd4f9794f92355548d",
+        "size": [
+          1280,
+          800
+        ]
+      }
+    }
+  },
+  {
+    "angle": 8,
+    "pose": [
+      -129.6,
+      -316.6,
+      1.67,
+      -76.4,
+      -298.35,
+      1.88
+    ],
+    "match": "photos/island.jpg",
+    "comparison": "public/photos/island.jpg",
+    "files": {
+      "public/photos/island.jpg": {
+        "sha256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+        "size": [
+          960,
+          720
+        ]
+      },
+      "public/visits/bridge-8.webp": {
+        "sha256": "4709e26f8f53621538ac7abf92c50faae568ecee8adf5adfa7d6de1e77b23694",
+        "size": [
+          1280,
+          800
+        ]
+      },
+      "public/visits/bridge-8-night.webp": {
+        "sha256": "d7ca402315cf88cb7b15a098592fa5f16b7c161571821557b3f08f6a9a91e167",
+        "size": [
+          1280,
+          800
+        ]
+      }
+    }
+  }
+]

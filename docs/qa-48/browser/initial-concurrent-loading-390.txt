@@ -1,0 +1,4 @@
+Первый конкурирующий запуск: Chromium 390 × 844, программный WebGL2.
+playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 120000ms exceeded.
+Call log: waiting for locator("#loading") to be hidden.
+Этот запуск не включён в итог; успешный повтор на той же сборке: bridge-webgl-390.json.

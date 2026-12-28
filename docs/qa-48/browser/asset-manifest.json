@@ -1,0 +1,207 @@
+{
+  "stop": "bridge",
+  "offlineSHA256": "81bd82e72c58c5ffc7e2eb3d78d7c4560058db1e156569bf7e15a931db4830b9",
+  "siteEntrySHA256": "9000337fbb094c38251c4a88d08cc357ae82682ba7d9af19c88c90653d289381",
+  "views": [
+    {
+      "angle": 1,
+      "view": "Дуга над водой",
+      "camera": [
+        -102,
+        -276,
+        1.66
+      ],
+      "target": [
+        -97,
+        -305,
+        0
+      ],
+      "headingEastOfNorth": 9.78,
+      "relativeLink": "?visit=bridge&angle=1",
+      "sourceAsset": "gallery/bridge-bank-profile.jpg",
+      "comparedPhoto": "gallery/bridge-bank-profile.jpg",
+      "photoSHA256": "b5305ca11c520d4cb0f9bc22874c3d3c7edb53f727c9ad1e1372a771d727aa3c",
+      "daySHA256": "d58ee85fccb95639e084ff55926829272f4ee822f731ec1c550c7f87dad623b1",
+      "nightSHA256": "5aec846d2e529bc6c47840987f1976a881d011529edac69062aa7ca59089d3f9",
+      "renderDimensions": [
+        1280,
+        800
+      ]
+    },
+    {
+      "angle": 2,
+      "view": "Со Сторожовской",
+      "camera": [
+        -63.2,
+        -294.6,
+        1.68
+      ],
+      "target": [
+        -88,
+        -302.4,
+        1.16
+      ],
+      "headingEastOfNorth": 287.46,
+      "relativeLink": "?visit=bridge&angle=2",
+      "sourceAsset": "gallery/bridge-mainland-axis.jpg",
+      "comparedPhoto": "gallery/bridge-mainland-axis.jpg",
+      "photoSHA256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+      "daySHA256": "7b59a261c8f811de3de2022f4117b2f375767bc252924209f81febef686bf2c4",
+      "nightSHA256": "b140025db37de0e105bcc847773109d955c80558ea90727d545a7387a9229147",
+      "renderDimensions": [
+        1280,
+        800
+      ]
+    },
+    {
+      "angle": 3,
+      "view": "Начало подъёма",
+      "camera": [
+        -75.51,
+        -297.74,
+        1.68
+      ],
+      "target": [
+        -100.7,
+        -306.4,
+        1.18
+      ],
+      "headingEastOfNorth": 288.97,
+      "relativeLink": "?visit=bridge&angle=3",
+      "sourceAsset": "gallery/bridge-mainland-axis.jpg",
+      "comparedPhoto": "gallery/bridge-mainland-axis.jpg",
+      "photoSHA256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+      "daySHA256": "76847c8f549cc8cd2b75bfc0d5783cb9136383a0b79522a8ead15c5aa2407361",
+      "nightSHA256": "60ad3401cd071b156dfcde90aff8bb8e03385ae93f594854e1b35bfabb82e465",
+      "renderDimensions": [
+        1280,
+        800
+      ]
+    },
+    {
+      "angle": 4,
+      "view": "У крепления ограды",
+      "camera": [
+        -86.63,
+        -301.77,
+        1.62
+      ],
+      "target": [
+        -91.9,
+        -301.45,
+        0.21
+      ],
+      "headingEastOfNorth": 266.53,
+      "relativeLink": "?visit=bridge&angle=4",
+      "sourceAsset": "gallery/bridge-mainland-axis.jpg",
+      "comparedPhoto": "gallery/bridge-rail-foot-detail.jpg",
+      "photoSHA256": "86f6b4fe2e1c634aec14ccf1467eacd028d3be8c97a9c6f93a199a0b25c2a176",
+      "daySHA256": "a63a951ec120e2922d9a10b306968e7780c7a1c621798e735640e62dd7e1fce4",
+      "nightSHA256": "25025fbd04c82b10195b15e5ba366a9a24c0804e502b0201f649cbb41d32f821",
+      "renderDimensions": [
+        1280,
+        800
+      ]
+    },
+    {
+      "angle": 5,
+      "view": "По касательной к перилам",
+      "camera": [
+        -76.96,
+        -304.73,
+        1.66
+      ],
+      "target": [
+        -92.12,
+        -306.03,
+        0.82
+      ],
+      "headingEastOfNorth": 274.9,
+      "relativeLink": "?visit=bridge&angle=5",
+      "sourceAsset": "gallery/bridge-low-entry.jpg",
+      "comparedPhoto": "gallery/bridge-low-entry.jpg",
+      "photoSHA256": "609d61a2d15bf60b19638eefede75b7eaae2c11e361a237997279532f4158373",
+      "daySHA256": "64b12338c72b05fb921320d2e67748ddae9ade4ac60ebe2a650533c57461127b",
+      "nightSHA256": "08cdae4b34e6de15f6a691d0fb0a56d1a151266ae277aa7684dee56a34336877",
+      "renderDimensions": [
+        1280,
+        800
+      ]
+    },
+    {
+      "angle": 6,
+      "view": "С вершины на часовню",
+      "camera": [
+        -96.3,
+        -305.05,
+        1.67
+      ],
+      "target": [
+        -151.79,
+        -321.57,
+        5.0
+      ],
+      "headingEastOfNorth": 286.58,
+      "relativeLink": "?visit=bridge&angle=6",
+      "sourceAsset": "gallery/island-landing-axis.jpg",
+      "comparedPhoto": "gallery/island-landing-axis.jpg",
+      "photoSHA256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+      "daySHA256": "88741d3fef8aa5650ca61f65b9150cfcc528059f3946a85af9b7a9b6572de1a2",
+      "nightSHA256": "85d8f71056968328ce1edf1d2971207da2e15ea553960a9cab340366876b3732",
+      "renderDimensions": [
+        1280,
+        800
+      ]
+    },
+    {
+      "angle": 7,
+      "view": "Спуск к острову",
+      "camera": [
+        -112.8,
+        -310.5,
+        1.67
+      ],
+      "target": [
+        -124.5,
+        -314.1,
+        0.29
+      ],
+      "headingEastOfNorth": 287.1,
+      "relativeLink": "?visit=bridge&angle=7",
+      "sourceAsset": "gallery/island-landing-axis.jpg",
+      "comparedPhoto": "gallery/island-landing-axis.jpg",
+      "photoSHA256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+      "daySHA256": "f24cc4f5db1f44be275c052d7b39e256022f71f905dfa9cf5a5f82f239d393a2",
+      "nightSHA256": "a4f2968ea01a0a54098a20d76a15b8f861720ac2940007cd4f9794f92355548d",
+      "renderDimensions": [
+        1280,
+        800
+      ]
+    },
+    {
+      "angle": 8,
+      "view": "В обратную сторону",
+      "camera": [
+        -129.6,
+        -316.6,
+        1.67
+      ],
+      "target": [
+        -76.4,
+        -298.35,
+        1.88
+      ],
+      "headingEastOfNorth": 108.93,
+      "relativeLink": "?visit=bridge&angle=8",
+      "sourceAsset": "photos/island.jpg",
+      "comparedPhoto": "photos/island.jpg",
+      "photoSHA256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+      "daySHA256": "4709e26f8f53621538ac7abf92c50faae568ecee8adf5adfa7d6de1e77b23694",
+      "nightSHA256": "d7ca402315cf88cb7b15a098592fa5f16b7c161571821557b3f08f6a9a91e167",
+      "renderDimensions": [
+        1280,
+        800
+      ]
+    }
+  ]
+}

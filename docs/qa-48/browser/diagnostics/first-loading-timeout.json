@@ -1,0 +1,21 @@
+{
+  "buildSHA256": "81bd82e72c58c5ffc7e2eb3d78d7c4560058db1e156569bf7e15a931db4830b9",
+  "slug": "bridge",
+  "width": 390,
+  "height": 844,
+  "renderer": "webgl",
+  "runs": [],
+  "consoleExceptions": [],
+  "captureRequested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "engine": "159.0.8154.112",
+  "failure": "TimeoutError('Locator.wait_for: Timeout 120000ms exceeded.\\nCall log:\\n  - waiting for locator(\"#loading\") to be hidden\\n')"
+}

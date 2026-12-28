@@ -1,0 +1,119 @@
+{
+  "spanMetres": 52.90491470553563,
+  "original": {
+    "s": 22.23,
+    "from": 2.2,
+    "to": 2.28,
+    "startingFloor": 2.5651682675175946,
+    "stepResult": null
+  },
+  "sampleIntervals": 662,
+  "fullSpan": {
+    "stations": 663,
+    "transverse": 3978,
+    "diagonal": 5272,
+    "reverse": 1326
+  },
+  "fiveMetreTransverseRuns": [
+    {
+      "s": 5,
+      "side": -1,
+      "lastAccepted": -2.16,
+      "firstBlocked": -2.24
+    },
+    {
+      "s": 5,
+      "side": 1,
+      "lastAccepted": 2.16,
+      "firstBlocked": 2.24
+    },
+    {
+      "s": 47.90491470553563,
+      "side": -1,
+      "lastAccepted": -2.16,
+      "firstBlocked": -2.24
+    },
+    {
+      "s": 47.90491470553563,
+      "side": 1,
+      "lastAccepted": 2.16,
+      "firstBlocked": 2.24
+    }
+  ],
+  "tipSweeps": 8,
+  "freeOutsideTips": 4,
+  "throughWalks": [
+    {
+      "w": -2.2,
+      "dir": -1,
+      "from": 56.90491470553563,
+      "to": -3.999999999999993,
+      "steps": 170
+    },
+    {
+      "w": -2.2,
+      "dir": 1,
+      "from": -4,
+      "to": 56.904914705535624,
+      "steps": 170
+    },
+    {
+      "w": -2.18,
+      "dir": -1,
+      "from": 56.90491470553563,
+      "to": -3.999999999999993,
+      "steps": 170
+    },
+    {
+      "w": -2.18,
+      "dir": 1,
+      "from": -4,
+      "to": 56.904914705535624,
+      "steps": 170
+    },
+    {
+      "w": 0,
+      "dir": -1,
+      "from": 56.90491470553563,
+      "to": -3.999999999999993,
+      "steps": 170
+    },
+    {
+      "w": 0,
+      "dir": 1,
+      "from": -4,
+      "to": 56.904914705535624,
+      "steps": 170
+    },
+    {
+      "w": 2.18,
+      "dir": -1,
+      "from": 56.90491470553563,
+      "to": -3.999999999999993,
+      "steps": 170
+    },
+    {
+      "w": 2.18,
+      "dir": 1,
+      "from": -4,
+      "to": 56.904914705535624,
+      "steps": 170
+    },
+    {
+      "w": 2.2,
+      "dir": -1,
+      "from": 56.90491470553563,
+      "to": -3.999999999999993,
+      "steps": 170
+    },
+    {
+      "w": 2.2,
+      "dir": 1,
+      "from": -4,
+      "to": 56.904914705535624,
+      "steps": 170
+    }
+  ],
+  "acceptedThroughSteps": 1700,
+  "maxThroughHeightChange": 0.06256877406463934
+}
