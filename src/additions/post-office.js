@@ -463,6 +463,7 @@ function parapet(g) {
 
 // Trace the service wings and the circular hall behind the avenue facade.
 // The portico in the mapped outline is reconstructed separately in front.
+const roofHeight = 22.051
 function body(g) {
   const ring = city.buildings.find((b) => b[0] === postOfficeWay)[1][0]
   const contour = []
@@ -476,7 +477,9 @@ function body(g) {
   const plan = new T.Shape(contour.map(([x, z]) => new T.Vector2(x, -z)))
   const geo = new T.ExtrudeGeometry(plan, { depth: 23.88, bevelEnabled: false })
   mesh(g, 0xd4bda5, geo, 0, -1.85, 0).rotation.x = -pi / 2
-  mesh(g, 0x757573, new T.ShapeGeometry(plan), 0, 22.051, 0).rotation.x = -pi / 2
+  const roof = mesh(g, 0x757573, new T.ShapeGeometry(plan), 0, roofHeight, 0)
+  roof.name = 'main-roof-deck'
+  roof.rotation.x = -pi / 2
   // Rear and end elevations. Outside normals correspond to +Z in each frame.
   for (let i = 0; i < contour.length; i++) {
     const [x, z] = contour[i],
@@ -511,14 +514,25 @@ export function createPostOffice() {
   body(g)
   // Open 2018/2019 square-side photographs show blue rooftop lettering on
   // the SHORT return, distinct from the inscription above the entrance.
-  const end = child(g, 53.65, 22.25, -19.45, Math.PI/2 + .05)
+  // Actual edge (OSM #25387549): (52.86,-3.71) to (54.43,-35.16).
+  // Run parallel to it, 0.76 m inboard. The previous rotation diverged
+  // from that edge and put three feet outside the building. Ludvig14's
+  // photo shows lattice rails behind the letters; their section is estimated.
+  const end = child(g, 52.89, roofHeight, -19.45, Math.PI/2 - Math.atan2(1.57,31.45))
+  end.name = 'end-sign'
+  for(const y of [.88,1.94])box(end,0x6d6860,0,y,.013,17.5,.064,.085)
+  const postHeight = 2.02
   const strokes = {П:['0006','0040','4046'],А:['0620','2046','1434'],Ш:['0006','2026','4046','0646'],
     Т:['0040','2026'],М:['0006','0023','2340','4046']}
   for(let i=-3;i<=3;i++){
-    box(end,0x6d6860,i*2.62,.51,0,.085,1.12,.085)
+    const upright=box(end,0x6d6860,i*2.62,postHeight/2,0,.085,postHeight,.085)
+    upright.name='roof-sign-post-'+(i+4)
+    // Short back-stay to the inboard side, based on the visible frame.
+    const beam=box(end,0x6d6860,i*2.62,.465,-.25,.052,Math.hypot(.93,.5),.052)
+    beam.rotation.x=Math.atan2(.5,.93)
     for(const [a,b,c,d] of strokes['ПАШТАМТ'[i+3]])
-      stroke(end,0x39668e, i*2.62+(Number(a)-2)*.39, 1.35+(3-Number(b))*.24,
-        i*2.62+(Number(c)-2)*.39, 1.35+(3-Number(d))*.24, .08,.16,.09)
+      stroke(end,0x39668e, i*2.62+(Number(a)-2)*.39, 1.56+(3-Number(b))*.24,
+        i*2.62+(Number(c)-2)*.39, 1.56+(3-Number(d))*.24, .08,.16,.09)
   }
   wing(g, -1, 45.62)
   wing(g, 1, 42.12)

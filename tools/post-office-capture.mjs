@@ -7,9 +7,13 @@ import { createInterface } from 'node:readline'
 import visit from '../data/visit-post-office.json' with { type: 'json' }
 const work = mkdtempSync(join(tmpdir(), 'minsk-post-office-')),
   files = []
-const v=visit.views.map((p,i)=>({id:'post-office-'+(i+1),pose:p.pose,minFov:p.minFov || 0,quiet:true,air:false}))
+const v=visit.views.map((p,i)=>({id:'post-office-'+(i+1),pose:p.pose,minFov:p.minFov || 0,horizontalFov:p.horizontalFov || 0,quiet:true,air:false}))
+const frontOnly = process.env.POST_CAPTURE === 'front'
+const roof = {id:'post-office-roof-detail',pose:[-417.98407, 1212.42452, 26.3, -400.11287, 1215.24101, 23.02],air:true,quiet:true}
 for(const phase of [0,2]){
-  for(const p of v)files.push(['public/visits/'+p.id+(phase?'-night':'')+'.webp',p.id,'webp'])
+  for(const p of (frontOnly?v.slice(0,1):v))files.push(['public/visits/'+p.id+(phase?'-night':'')+'.webp',p.id,'webp'])
+  if(frontOnly)continue
+  files.push(['docs/evidence/post-office52/roof-sign'+(phase?'-night':'-day')+'.webp',roof.id,'webp'])
   for(const prefix of ['views','street'])files.push(['public/'+(phase?'night/':'')+prefix+'/post-office.'+(phase?'webp':'jpg'),'post-office',phase?'webp':'jpeg'])
   files.push(['public/trail/post-office'+(phase?'-night':'')+'.webp','avenue-post-office','webp'])
 }
@@ -23,7 +27,8 @@ import {tracks} from './src/trail.js'
 const avenue=tracks.find(t=>t.key==='avenue')
 const w=startWorld(document.createElement('canvas'),()=>{},null,true)
 for(const phase of [0,2]){
-  await w.renderFrames(${JSON.stringify(v)},false,phase)
+  await w.renderFrames(${JSON.stringify(frontOnly?v.slice(0,1):[...v,roof])},false,phase)
+  if(${frontOnly})continue
   // renderFrames may be called more than once; restore ordinary street life.
   w.resetInspection()
   for(const street of [false,true])await w.renderFrames([points.find(p=>p.id==='post-office')],street,phase)

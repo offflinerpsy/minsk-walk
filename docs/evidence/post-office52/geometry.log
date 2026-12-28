@@ -1,18 +1,24 @@
-✔ Post office: 1,203 sill rays touch all three doors across their full widths (178.754511ms)
+✔ Post office: 1,203 sill rays touch all three doors across their full widths (232.280135ms)
 ℹ three twin doors, 18 panes; max sill/paving gap = 0.0000006 mm
-✔ Post office: 1,033 street-edge rays meet the analytic grade without an exposed lip (136.994744ms)
+✔ Post office: 1,033 street-edge rays meet the analytic grade without an exposed lip (137.577245ms)
 ℹ max front-edge deviation = 0.1970843 mm
-✔ Post office: both paired column bases rest on buried continuous plinths (2.190528ms)
+✔ Post office: both paired column bases rest on buried continuous plinths (4.675254ms)
 ℹ 902 plinth/grade samples; min penetration=0.08000 m; max ring gap=0.0000000 m
-✔ All six post-office poses are open exterior eye-level camera positions (1.638481ms)
-✔ Visitors reach each real door from the sidewalk, but not through it, piers or plinths (10.910334ms)
+✔ All six post-office poses are open exterior eye-level camera positions (3.257528ms)
+✔ Visitors reach each real door from the sidewalk, but not through it, piers or plinths (41.718085ms)
 ℹ 3120 clear approach samples; 43 rejected door, pier and plinth probes
-✔ Lintel bears the flanking and inner upper piers across all three doors (1.537709ms)
-ℹ tests 6
+✔ Lintel bears the flanking and inner upper piers across all three doors (1.461591ms)
+✔ Square-side roof sign: 25 underside probes per upright hit the actual short-end roof, excluding the sign (114.239636ms)
+ℹ post 1 x=52.49811 z=-11.59978 footY=22.051000 max|gap|=0.000000 mm (25/25); post 2 x=52.62874 z=-14.21652 footY=22.051000 max|gap|=0.000000 mm (25/25); post 3 x=52.75937 z=-16.83326 footY=22.051000 max|gap|=0.000000 mm (25/25); post 4 x=52.89000 z=-19.45000 footY=22.051000 max|gap|=0.000000 mm (25/25); post 5 x=53.02063 z=-22.06674 footY=22.051000 max|gap|=0.000000 mm (25/25); post 6 x=53.15126 z=-24.68348 footY=22.051000 max|gap|=0.000000 mm (25/25); post 7 x=53.28189 z=-27.30022 footY=22.051000 max|gap|=0.000000 mm (25/25)
+✔ Avenue frontage: both wings, cornice, plinth and portal project within the complete frame in all three aspects (115.555426ms)
+ℹ 390×362.90625: x=21.38…368.76px; y=124.43…202.52px; 43130 actual facade vertices
+ℹ 918×875: x=50.33…868.01px; y=303.29…487.09px; 43130 actual facade vertices
+ℹ 1280×800: x=70.18…1210.29px; y=212.86…469.15px; 43130 actual facade vertices
+ℹ tests 8
 ℹ suites 0
-ℹ pass 6
+ℹ pass 8
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 1108.660632
+ℹ duration_ms 1896.081308

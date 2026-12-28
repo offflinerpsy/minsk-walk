@@ -109,7 +109,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
   let covered = false
   let tier = 0,
     shotId = null,
-    shotMinFov = 0
+    shotMinFov = 0,
+    shotHorizontalFov = 0
   function fitLens() {
     // Preserve both towers when the phone is held vertically.
     const wide = shotId === 'arrival' || shotId === 'skyline' || shotId === 'return'
@@ -120,7 +121,11 @@ export function startWorld(canvas, frame, ready, offline = false) {
         : wide
           ? Math.min(102, Math.max(normal, (2 * Math.atan(0.605 / camera.aspect) * 180) / Math.PI))
           : normal
-    const selected = Math.max(fov, shotMinFov)
+    // A wide, front-on elevation keeps its horizontal angle on every stage.
+    // The eye stays on the actual sidewalk, not behind the opposite block.
+    const selected = shotHorizontalFov
+      ? 2 * Math.atan(Math.tan(shotHorizontalFov * Math.PI / 360) / camera.aspect) * 180 / Math.PI
+      : Math.max(fov, shotMinFov)
     if (camera.fov !== selected) {
       camera.fov = selected
       camera.updateProjectionMatrix()
@@ -130,6 +135,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     move.setVisible(true)
     shotId = null
     shotMinFov = 0
+    shotHorizontalFov = 0
     fitLens()
   }
   function resize() {
@@ -194,11 +200,12 @@ export function startWorld(canvas, frame, ready, offline = false) {
     let [xx, zz] = landing(u, v)
     go(flying ? position(x, z, h) : position(xx, zz, eye), position(a, b, flying ? t : k), immediate)
   }
-  function present([x, z, h, a, b, t], air, id = null, quiet = false, minFov = 0) {
+  function present([x, z, h, a, b, t], air, id = null, quiet = false, minFov = 0, horizontalFov = 0) {
     move.setVisible(!quiet)
-    if (shotId !== id || shotMinFov !== minFov) {
+    if (shotId !== id || shotMinFov !== minFov || shotHorizontalFov !== horizontalFov) {
       shotId = id
       shotMinFov = minFov
+      shotHorizontalFov = horizontalFov
       fitLens()
     }
     flying = !!air
@@ -379,7 +386,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
         flying = !street
 
         for (const p of list) {
-          if (p.pose) present(p.pose, p.air, null, !!p.quiet, p.minFov || 0)
+          if (p.pose) present(p.pose, p.air, null, !!p.quiet, p.minFov || 0, p.horizontalFov || 0)
           else { finishShot(); visit(p, true) }
           update(4200)
           console.log(

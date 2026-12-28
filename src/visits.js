@@ -261,6 +261,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     const w = getWorld(),
       { v, angle, photo: index } = state
     const current = photo() ? v.photos[index] : v.views[angle]
+    $('vStage').toggleAttribute('data-wide-elevation', !photo() && !!current.horizontalFov)
     const crop = photo() && v.views[angle].match === current.photo && v.views[angle].compareCrop
     const item = photo() ? index : angle
     const image = $('vImage')
@@ -306,7 +307,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       image.alt = crop ? v.views[angle].compareAlt : (current.alt ?? current.title)
       image.src = photo() ? ASSETS[crop || current.photo] : poster(angle)
     } else if (reset) {
-      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit', !!v.quiet, current.minFov || 0)
+      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit', !!v.quiet, current.minFov || 0, current.horizontalFov || 0)
     }
     if (reset) {
       shiftX = shiftY = 0

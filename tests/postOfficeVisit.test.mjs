@@ -97,3 +97,52 @@ test('Lintel bears the flanking and inner upper piers across all three doors',()
     assert.ok(lintel.min.x<=b.min.x && lintel.max.x>=b.max.x && lintel.min.z<=b.min.z && lintel.max.z>=b.max.z)
   }
 })
+
+test('Square-side roof sign: 25 underside probes per upright hit the actual short-end roof, excluding the sign',t=>{
+  const sign=obj('end-sign'),deck=obj('main-roof-deck')
+  const rest=scene.children.filter(m=>m!==sign), q=new T.Vector3(), basis=new T.Vector3()
+  const sample=[-.5,-.25,0,.25,.5], table=[]
+  for(let i=1;i<=7;i++){
+    const foot=obj('roof-sign-post-'+i)
+    foot.localToWorld(basis.set(0,-.5,0)); let max=0
+    for(const u of sample)for(const v of sample){
+      foot.localToWorld(q.set(u,-.5,v));ray.set(q.clone().add(new T.Vector3(0,.04,0)),down)
+      const hit=ray.intersectObjects(rest,true)[0]
+      assert.equal(hit?.object?.name,deck.name,'unsigned roof missing at post '+i)
+      max=Math.max(max,Math.abs(hit.point.y-q.y))
+    }
+    assert.ok(max<.000001,'post '+i+' gap '+max+' m')
+    table.push('post '+i+' x='+basis.x.toFixed(5)+' z='+basis.z.toFixed(5)+' footY='+basis.y.toFixed(6)+' max|gap|='+ (max*1000).toFixed(6)+' mm (25/25)')
+  }
+  t.diagnostic(table.join('; '))
+})
+
+test('Avenue frontage: both wings, cornice, plinth and portal project within the complete frame in all three aspects', t=>{
+  const d=visit.views[0], [x,z,h,tx,tz,th]=d.pose
+  const fx=post=>origin.clone().setY(ground(origin.x,origin.z)).add(new T.Vector3(...post).applyAxisAngle(new T.Vector3(0,1,0),angle))
+  // Measure the actual meshes at the front of the building, not only illustrative landmarks.
+  const feature=[],a=new T.Vector3()
+  scene.traverse(m=>{
+    if(!m.isMesh)return
+    const pos=m.geometry.attributes.position
+    for(let j=0;j<pos.count;j++){
+      m.localToWorld(a.fromBufferAttribute(pos,j))
+      if(a.z>=-3.80&&a.z<2 && a.y>=-.76)feature.push(fx(a.toArray()))
+    }
+  })
+  assert.ok(feature.length>10000)
+  const originEye=new T.Vector3(x,surface(x,z)+h,z),target=new T.Vector3(tx,surface(tx,tz)+th,tz)
+  assert.ok(pass(x,z) && !blockedSurface(x,z) && h===1.7)
+  const front=new T.Vector3(0,0,-1).applyAxisAngle(new T.Vector3(0,1,0),angle)
+  assert.ok(front.dot(target.clone().sub(originEye).setY(0).normalize())>.99999, 'straight, not oblique')
+  for(const [W,H] of [[390,362.90625],[918,875],[1280,800]]){
+    const vf=2*Math.atan(Math.tan(d.horizontalFov*Math.PI/360)/(W/H))*180/Math.PI
+    const cam=new T.PerspectiveCamera(vf,W/H,.18,1370);cam.position.copy(originEye)
+    cam.lookAt(target);cam.updateMatrixWorld(true)
+    let l=Infinity,r=-l,hi=l,lo=-l
+    for(const p of feature){const s=p.clone().project(cam),px=(s.x+1)*W/2,py=(1-s.y)*H/2
+      assert.ok(s.z>0&&s.z<1);l=Math.min(l,px);r=Math.max(r,px);hi=Math.min(hi,py);lo=Math.max(lo,py)}
+    assert.ok(l>W*.045 && r<W*.955 && hi>H*.20&&lo<H*.68,[l,r,hi,lo].join(','))
+    t.diagnostic(W+'×'+H+': x='+l.toFixed(2)+'…'+r.toFixed(2)+'px; y='+hi.toFixed(2)+'…'+lo.toFixed(2)+'px; '+feature.length+' actual facade vertices')
+  }
+})

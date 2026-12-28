@@ -1146,3 +1146,14 @@ body.vWide {
   outline-offset:2px;
   box-shadow:0 0 0 2px #fff;
 }
+
+/* A straight-on panorama uses the full horizontal frame. Keep the zoom
+   controls in the sky above the cornice rather than across the right wing. */
+#vStage[data-wide-elevation] .vTools {
+  top: max(74px, calc(env(safe-area-inset-top) + 54px));
+  transform: none;
+  flex-direction: row;
+}
+@media (max-width: 760px) {
+  #vStage[data-wide-elevation] .vTools { top: max(56px, calc(env(safe-area-inset-top) + 47px)); }
+}
