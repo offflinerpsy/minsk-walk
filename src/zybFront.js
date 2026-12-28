@@ -3,12 +3,13 @@
 // p05, p07, p08, August 2019. Everything behind opaque shop glazing is omitted.
 import * as T from 'three'
 const cube = new T.BoxGeometry(), mats = new Map()
-export const zybShopId=386718948
+import {zybShopId,canopies,postXs,postWidth,postDepth,isShopFace} from './zybLayout.js'
+export {zybShopId}
 export const shopBayCenters=[-24,-20.2,-16.4,-12.6,-8.8,-5,-1.2,2.6,6.4,10.2,14,17.8,21.6,25]
 export const doorBay=2.6
 export function zybStreetElevation(id,L,u,v,surface) {
   if(id===78411554 && Math.abs(L-93.614)<0.5 && u>.90 && v>.395) return market(L,surface)
-  if(id!==zybShopId || Math.abs(L-53.288)>0.5 || u>-.9 || v>-.37) return null
+  if(!isShopFace(id,L,u,v)) return null
   const group=new T.Group(), wall=0xcac6bb, shade=0x8e8780,white=0xe6e4da, metal=0x3f3639,
     roof=0x806b70, glass=0x34424a, timber=0x655b52, led=0xf8d52e
   group.name='zybitskaya-2-5-south'
@@ -97,14 +98,15 @@ export function zybStreetElevation(id,L,u,v,surface) {
   const arched=new T.Mesh(new T.ExtrudeGeometry(crown,{depth:.045,bevelEnabled:false}),mats.get(glass))
   arched.position.set(g,11.88,.47);group.add(arched)
   box(metal,g,12.30,.54,.072,.84,.045)
-  for(const x of [-24.8,-12.6,2.4,13,24.9])box(metal,x,3.70,.19,.076,6.80,.09)
+  // Downpipes follow solid masonry between bays, never either pane of a shop.
+  for(const i of [0,3,6,9,12])box(metal,right(i),3.70,.095,.076,6.80,.09,'pier-downpipe')
   const arch=new T.Shape();arch.moveTo(-1.91,12.3);arch.lineTo(0,13.69);arch.lineTo(1.91,12.3);arch.closePath()
   if(!mats.has(white))mats.set(white,new T.MeshLambertMaterial({color:white}))
   const cap=new T.Mesh(new T.ExtrudeGeometry(arch,{depth:.42,bevelEnabled:false}),mats.get(white));cap.position.set(g,0,-.15);group.add(cap)
-  for(const [a,b,c] of [[-16.4,-3.4,0x352f32],[7.9,24.6,0xcdc1ab]]){
+  for(const [a,b,c] of canopies){
     const x=(a+b)/2,w=b-a;const canopy=box(c,x,3.24,1.64,w,.10,3.04);canopy.rotation.x=.14
     box(c,x,3.02,3.1,w,.18,.10)
-    for(const p of [a+.12,b-.12]){const floor=surface(p,3.04);box(metal,p,(floor+3.03)/2,3.04,.065,3.03-floor,.065)}
+    for(const p of postXs([a,b])){const floor=surface(p,postDepth);box(metal,p,(floor+3.03)/2,postDepth,postWidth,3.03-floor,postWidth,'awning-post')}
   }
   for(const x of [-18.1,4.4,24.5]){
     box(metal,x,2.90,.17,.07,.44,.27);box(metal,x,3.06,.34,.07,.07,.36)

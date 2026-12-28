@@ -7,8 +7,18 @@ import { createInterface } from 'node:readline'
 import visit from '../data/visit-zybitskaya.json' with { type: 'json' }
 const work = mkdtempSync(join(tmpdir(), 'minsk-zybitskaya-')),
   files = []
-const v=visit.views.map((p,i)=>({id:'zybitskaya-'+(i+1),pose:p.pose,minFov:p.minFov || 0,quiet:true,air:false}))
+// Separate inspection photos, not extra stops or changed navigation.
+const doorAudit = process.argv.includes('--door-audit')
+const doorFrame = (x,d) => {
+  const L=Math.hypot(48.8,21.4)
+  return [193.9+(48.8*x-21.4*d)/L,139.5+(21.4*x+48.8*d)/L]
+}
+const extras=[['door-near',2.6,3.7],['door-oblique',6.9,4.4]].map(([id,x,d])=>({
+  id,pose:[...doorFrame(x,d),1.65,...doorFrame(2.6,-.29),1.1],quiet:true,air:false
+}))
+const v=doorAudit ? extras : visit.views.map((p,i)=>({id:'zybitskaya-'+(i+1),pose:p.pose,minFov:p.minFov || 0,quiet:true,air:false}))
 for(const phase of [0,2]){
+  if(doorAudit){for(const p of v)files.push(['docs/evidence/zybitskaya47/'+p.id+(phase?'-night':'')+'.webp',p.id,'webp']);continue}
   for(const p of v)files.push(['public/visits/'+p.id+(phase?'-night':'')+'.webp',p.id,'webp'])
   for(const prefix of ['views','street'])files.push(['public/'+(phase?'night/':'')+prefix+'/zybitskaya.'+(phase?'webp':'jpg'),'zybitskaya',phase?'webp':'jpeg'])
   files.push(['public/trail/zybitskaya'+(phase?'-night':'')+'.webp','old-town-zybitskaya','webp'])
@@ -23,6 +33,7 @@ import {oldTown} from './src/trail.js'
 const w=startWorld(document.createElement('canvas'),()=>{},null,true)
 for(const phase of [0,2]){
   await w.renderFrames(${JSON.stringify(v)},false,phase)
+  if(${doorAudit}) continue
   // renderFrames may be called more than once; restore ordinary street life.
   w.resetInspection()
   for(const street of [false,true])await w.renderFrames([points.find(p=>p.id==='zybitskaya')],street,phase)

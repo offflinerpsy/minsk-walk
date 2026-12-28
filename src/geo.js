@@ -1,3 +1,4 @@
+import { makeCanopyCollision } from './zybLayout.js'
 import { createUnderpasses } from './underpasses.js'
 import city from '../data/city.json' with { type: 'json' }
 import levels from '../data/heights.json' with { type: 'json' }
@@ -121,7 +122,8 @@ export function inRiver(x, z) {
   return c
 }
 export const wet = (x, z) => inRiver(x, z) && !bridge(x, z)
-export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z)
+const awnings=makeCanopyCollision(city.buildings)
+export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z) && !awnings.hits(x,z)
 export function landing(x, z) {
   x = clamp(x, -edge + 1, edge - 1)
   z = clamp(z, -edge + 1, edge - 1)
@@ -136,7 +138,11 @@ export function landing(x, z) {
 }
 for (let p of points) [p.x, p.z] = project(p.lat, p.lon)
 export const rand = (seed) => () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296
-export const { passages, underpassFloor, underpassPaths, walkStep, blockedSurface } = createUnderpasses(
+const {walkStep: levelStep, ...tunnels} = createUnderpasses(
   surface,
   pass,
 )
+export const {passages,underpassFloor,underpassPaths,blockedSurface}=tunnels
+export function walkStep(x,z,floorY,X,Z){
+  return awnings.hits(x,z,X,Z) ? null : levelStep(x,z,floorY,X,Z)
+}

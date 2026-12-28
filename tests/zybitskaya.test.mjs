@@ -38,3 +38,19 @@ test('Zybickaja: low market row and higher attic are distinct; longitudinal walk
   for(let i=1;i<axes.length;i++){const [a,z]=axes[i-1],[b,w]=axes[i]
     for(let n=0;n<=100;n++)assert(pass(a+(b-a)*n/100,z+(w-z)*n/100),'public street axis')}
 })
+
+import {checkApproaches} from '../tools/zybitskaya-passage.mjs'
+test('Measured metal, player movement and unblocked paths across the public doorstep at №2/5',()=>{
+  const r=checkApproaches()
+  assert.equal(r.directAndDiagonalStops,192)
+  assert.equal(r.tangentCrossingsBlocked,96)
+  assert(r.acceptedDoorSegments>5000)
+  assert(r.acceptedBypassSegments>300)
+})
+test('Views in both directions distinguish the lost riverside blocks from the modern frontage',()=>{
+  const first=v.chapters[0]
+  assert.match(first.text,/Замчища.*юго-восток вдоль Свислочи/)
+  assert.match(first.text,/три квартала/);assert.match(first.text,/1950–60/)
+  assert.match(v.sources[first.source].url,/#page=57$/)
+  assert.match(first.text,/не датирует нынешний фасад/)
+})
