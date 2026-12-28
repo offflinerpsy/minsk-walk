@@ -84,7 +84,24 @@ test('only view 4 marks its original wide photo; detail is an explicit online li
   assert.equal(marked.length, 1)
   const view = v.views[3];assert.equal(marked[0],view)
   assert.equal(view.match,'gallery/victory-front.jpg')
-  assert.deepEqual(view.originalDetail.locator,{size:[960,720],rect:[528,434,67,40],description:'Юго-западная грань: прямо под венком, над ступенями, на передней стороне постамента.'})
+  assert.deepEqual(view.originalDetail.locator,{size:[960,720],rect:[528,434,67,40],description:'Юго-западная грань: рамка отмечает плиту между гербом и наклонным основанием с мечом и лавровой ветвью.'})
   assert.match(view.originalDetail.label,/нужен интернет/)
   assert.equal(view.originalDetail.url,'https://www.nemiga.info/karta-minska/victory-square/bembel.htm')
+})
+
+
+test('the viewed relief has a crest above, a blade and laurel on the inclined front, and four off-axis wreaths',()=>{
+  const g=squares.find(p=>p.id==='victory').make(), at=n=>{const e=g.getObjectByName(n);assert.ok(e,n);return e}
+  const [cast,crest,apron,motif]=['victory-cast-0','victory-front-crest','victory-inclined-foot','victory-sword-and-laurel'].map(at)
+  assert(crest.position.y-1.34>cast.position.y+1.59)
+  assert(motif.position.z>cast.position.z && motif.position.y<cast.position.y-1.59)
+  assert(apron.geometry.parameters.radiusBottom>apron.geometry.parameters.radiusTop)
+  assert(Math.abs(motif.position.x)<.001 && motif.rotation.x<-.5)
+  assert.equal(at('victory-sword').parent,motif);assert.equal(at('victory-branch').parent,motif)
+  assert(motif.children.filter(c=>c.name==='victory-laurel-leaf').length>=6)
+  const wreaths=g.children.filter(c=>c.name==='victory-perimeter-wreath')
+  assert.equal(wreaths.length,4);assert(wreaths.every(w=>Math.abs(w.position.x)>5 && Math.abs(w.position.z)>5))
+  let rings=0;g.traverse(e=>{if(e.geometry?.type==='TorusGeometry'){rings++;assert(wreaths.includes(e.parent))}});assert.equal(rings,4)
+  assert.equal(v.views[3].title,'Горельеф «9 мая 1945 г.»')
+  for(const view of v.views.slice(2,4)) assert.doesNotMatch(JSON.stringify(view),/над венком|под венком/i)
 })

@@ -1,0 +1,15 @@
+{
+  "viewport": {
+    "width": 1350,
+    "height": 875
+  },
+  "webgl": true,
+  "checks": [
+    "day exact 16-element trail view matrix restored after manual look",
+    "day offline file: original wide JPG 960x720 exact SHA; locator screen box 504.9,508.26,64.07,38.25; hide/show by keyboard, no zoom; model and photo each open exact URL in new tab. Same view 4, phase, route & distance restored: {\"url\":\"?walk=victory-rim&metres=37.4&back=1#victory\",\"metres\":\"37.4\"}",
+    "night exact 16-element trail view matrix restored after manual look",
+    "night offline file: original wide JPG 960x720 exact SHA; locator screen box 504.9,508.26,64.07,38.25; hide/show by keyboard, no zoom; model and photo each open exact URL in new tab. Same view 4, phase, route & distance restored: {\"url\":\"?time=night&walk=victory-rim&metres=37.4&back=1#victory\",\"metres\":\"37.4\"}",
+    "PASS 1350x875 WebGL2; original tab issued zero http(s) requests"
+  ],
+  "errors": []
+}

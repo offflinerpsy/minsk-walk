@@ -1,0 +1,23 @@
+{
+  "viewport": {
+    "width": 1350,
+    "height": 875
+  },
+  "webgl": false,
+  "checks": [
+    "angle 1 Вдоль внешнего тротуара: day/night rendered, source credit + license, same comparison returned",
+    "angle 2 Ось проспекта с тротуара: day/night rendered, source credit + license, same comparison returned",
+    "angle 3 У монумента · смена камеры: day/night rendered, source credit + license, same comparison returned",
+    "angle 4 Горельеф «9 мая 1945 г.»: day/night rendered, source credit + license, same comparison returned",
+    "angle 5 В сторону центра: day/night rendered, source credit + license, same comparison returned",
+    "projected pin is visible, hit-tested and follows 1 -> 3",
+    "projected pin is visible, hit-tested and follows 3 -> 4",
+    "route position and direction returned: {\"url\":\"?walk=victory-rim&metres=61.3&back=1#victory\",\"d\":\"61.2929652258878\"}",
+    "Map real pointer 1 -> 1. Внешний тротуар: 0 m",
+    "Map real pointer 0 -> 2. Перспектива проспекта: 61.2929652258878 m",
+    "Map keyboard 1 -> 1. Внешний тротуар: 0 m",
+    "Map keyboard 0 -> 2. Перспектива проспекта: 61.2929652258878 m",
+    "PASS 1350x875 WebGL disabled"
+  ],
+  "errors": []
+}

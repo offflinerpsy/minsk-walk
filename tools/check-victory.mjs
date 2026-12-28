@@ -53,7 +53,10 @@ if(gl) await page.addInitScript(() => {
     }
   }
   p.getUniformLocation=function(program,key){const loc=get.call(this,program,key);if(loc&&key==='viewMatrix')view.add(loc);return loc}
-  p.uniformMatrix4fv=function(loc,t,a,...rest){if(loc&&view.has(loc))window.__victoryCamera=Array.from(a).map(v=>+v.toFixed(5));return set.call(this,loc,t,a,...rest)}
+  p.uniformMatrix4fv=function(loc,t,a,...rest){// The river occasionally renders a mirrored auxiliary camera with negative up.
+    // Track the upright, roll-free world view, not that auxiliary draw call
+    // or the origin-centred fullscreen quad. This walk never rolls/inverts the eye.
+    if(loc&&view.has(loc)&&a[5]>0&&Math.abs(a[4])<1e-5&&Math.abs(a[12])+Math.abs(a[14])>20)window.__victoryCamera=Array.from(a).map(v=>+v.toFixed(5));return set.call(this,loc,t,a,...rest)}
 })
 const errs=[],records=[]
 page.on('pageerror',e=>errs.push(e.message))

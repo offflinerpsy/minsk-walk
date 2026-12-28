@@ -21,9 +21,21 @@ export async function checkWideDetail({ page,vp,gl,out,go,tick,click,assertAngle
     console.log('OPEN autonomous '+phase)
     await go('?walk=victory-rim&metres=37.4&back=1'+(phase==='night'?'&time=night':'')+'#victory')
     console.log('LOADED '+phase)
+    let eye
+    if(gl){
+      const x=vp.width<500?160:615,y=vp.width<500?280:320
+      const initial=await page.evaluate(()=>window.__victoryCamera)
+      await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x+48,y-17,{steps:3});await page.mouse.up();await tick()
+      eye=await page.evaluate(()=>window.__victoryCamera)
+      assert.equal(eye?.length,16);assert.notDeepEqual(eye,initial)
+    }
     const before=await trail()
     assert(new URL(page.url()).searchParams.has('back'))
-    await click('#trailPhoto');await click('#openVisit');await click('[data-camera="3"]');await assertAngle(4);await tick()
+    await click('#trailPhoto');await click('#openVisit')
+    await click('[data-camera="2"]');await assertAngle(3);await tick()
+    if(!gl)await $('#vImage').evaluate(e=>e.decode())
+    await capture('view3-'+phase)
+    await click('[data-camera="3"]');await assertAngle(4);await tick()
     assert.match(await $('#vTime').getAttribute('aria-label'),phase==='night'?/Ночь/:/День/)
     console.log('VIEW 4 '+phase)
     const story=await state()
@@ -64,6 +76,7 @@ export async function checkWideDetail({ page,vp,gl,out,go,tick,click,assertAngle
     await click('#vReturn');await tick();await assertAngle(4);const st=await state()
     assert.equal(st.url,story.url);assert.equal(st.phase,story.phase)
     await click('#vClose');await tick();assert.deepEqual(await trail(),before)
+    if(gl){assert.deepEqual(await page.evaluate(()=>window.__victoryCamera),eye);log(phase+' exact 16-element trail view matrix restored after manual look')}
     log(phase+' offline file: original wide JPG 960x720 exact SHA; locator screen box '+g.actual.map(x=>+x.toFixed(2)).join(',')+'; hide/show by keyboard, no zoom; model and photo each open exact URL in new tab. Same view 4, phase, route & distance restored: '+JSON.stringify(before))
   }
   assert.deepEqual(attempts,[]);assert.deepEqual(errs,[])
