@@ -1,3 +1,4 @@
+import { inPlazaFixture, fountainCentre } from './plazaFootprints.js'
 import { paintCurbs } from './curbs.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
@@ -147,6 +148,7 @@ function shadows(c, planted, x, z, r) {
   }
   for (const [a, b, h] of planted) {
     if (Math.abs(a - x) > r + 10 || Math.abs(b - z) > r + 10) continue
+    if (inPlazaFixture(a, b)) continue
     const rad = h * 0.55
     c.drawImage(shade.canvas, a - rad, b - rad, rad * 2, rad * 2)
   }
@@ -227,7 +229,29 @@ export function paint(c, x, z, r, detail, planted) {
     }
     c.restore()
   }
+  if (close || !detail) fountainApron(c,x,z,r,detail)
   if (close) shadows(c, planted, x, z, r)
+}
+// The evening source shows paired radial strips approaching the bowl. Paint the
+// observed motif on the terrain, not as flat floating slabs; exact divisions
+// and radius beyond the photo are approximate. No new walkway is inferred.
+function fountainApron(c, centreX, centreZ, radius, detail) {
+ const [x,z] = fountainCentre
+ if (Math.abs(centreX-x)>radius+23 || Math.abs(centreZ-z)>radius+23) return
+ c.save()
+ c.beginPath(); c.arc(x,z,21.5,0,2*Math.PI); c.arc(x,z,16.3,0,2*Math.PI,true)
+ c.clip('evenodd')
+ c.fillStyle=detail?'#b89a86':'#eee2d1'; c.fillRect(x-22,z-22,44,44)
+ c.lineCap='butt'
+ for(let i=0;i<12;i++){
+   const a=i*Math.PI/6+.516, dx=Math.sin(a), dz=Math.cos(a)
+   for(const offset of [-.56,.56]){
+     const u=x+offset*dz,v=z-offset*dx
+     stroke(c,[u+16*dx,v+16*dz,u+22*dx,v+22*dz],.31,detail?'#d9cbbb':'#e6d8c7')
+   }
+ }
+ c.beginPath();c.arc(x,z,20.8,0,2*Math.PI);c.lineWidth=.24;c.strokeStyle=detail?'#d5beaa':'#e6d8c7';c.stroke()
+ c.restore()
 }
 function clearView(x, z) {
   for (const [, , , a, b, , u, v] of Object.values(views)) {
@@ -279,6 +303,7 @@ export function drawMap(detail = false) {
     if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26)
       add(x, z, 5 + r() * 10)
   }
+  fountainApron(c,0,0,R,true) // after procedural tree positions have been sampled
   shadows(c, planted, 0, 0, R)
   return { image: c.canvas, planted }
 }

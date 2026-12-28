@@ -1,3 +1,4 @@
+import { fountainCentre, skylights } from './plazaFootprints.js'
 import { naveInterior, portalDetails } from './redDetails.js'
 import { lettering, surface } from './avenueDetail.js'
 import * as T from 'three'
@@ -890,32 +891,8 @@ function independence() {
   government(g)
   paving(g)
   monument(site(g, -754.53, 1271.17, 0.516))
-  fountain(site(g, -587.83, 1264.32))
-  skylight(site(g, -707.95, 1353.81), 7.53, 1.79, 20)
-  for (const [x, z] of [
-    [-489.4, 1192.6],
-    [-524.9, 1235.2],
-    [-542.9, 1199.9],
-    [-665, 1272.5],
-    [-761.6, 1309],
-    [-720.1, 1285.7],
-  ]) {
-    skylight(site(g, x, z), 5.44, 1.16, 16, x < -700)
-  }
-  for (const [x, z] of [
-    [-530.2, 1215.6],
-    [-622.9, 1293],
-    [-509.9, 1204.2],
-    [-516.7, 1207.7],
-    [-543.6, 1222.6],
-    [-536.9, 1219],
-    [-629.55, 1296.6],
-    [-648.9, 1307.3],
-    [-642, 1303.2],
-    [-655.7, 1311.3],
-  ]) {
-    skylight(site(g, x, z), 2.74, 0.94, 12)
-  }
+  fountain(site(g, ...fountainCentre))
+  for(const [x,z,r,h,n] of skylights) skylight(site(g,x,z),r,h,n,n===16 && x < -700)
   return g
 }
 
