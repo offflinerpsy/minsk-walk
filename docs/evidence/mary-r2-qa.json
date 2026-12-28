@@ -1,0 +1,217 @@
+{
+  "base": "0ed311fd85a0e1b665b3bfe777508e12432d01ac",
+  "pavement_m": [
+    {
+      "side": "left",
+      "stair_clearance_m": 0.04999999999999982,
+      "old_min_m": 0.02309554983648937,
+      "old_max_m": 0.02576888793577986,
+      "minimum_m": -0.04190445016351063,
+      "maximum_m": -0.03923111206422014,
+      "sample_count": 81,
+      "corners": [
+        {
+          "x": -134.6569547481849,
+          "z": 419.86666964230636,
+          "base_minus_paving_m": -0.04026436201451844,
+          "old_base_minus_paving_m": 0.024735637985481562
+        },
+        {
+          "x": -134.45194372956087,
+          "z": 419.706761911903,
+          "base_minus_paving_m": -0.04190445016351063,
+          "old_base_minus_paving_m": 0.02309554983648937
+        },
+        {
+          "x": -134.78611099197218,
+          "z": 419.7010838195716,
+          "base_minus_paving_m": -0.03923111206422014,
+          "old_base_minus_paving_m": 0.02576888793577986
+        },
+        {
+          "x": -134.58109997334816,
+          "z": 419.54117608916823,
+          "base_minus_paving_m": -0.04087120021321056,
+          "old_base_minus_paving_m": 0.024128799786789445
+        }
+      ]
+    },
+    {
+      "side": "right",
+      "stair_clearance_m": 0.04999999999999982,
+      "old_min_m": 0.03874190622672252,
+      "old_max_m": 0.04141524432601301,
+      "minimum_m": -0.02625809377327748,
+      "maximum_m": -0.02358475567398699,
+      "sample_count": 81,
+      "corners": [
+        {
+          "x": -136.61274929696407,
+          "z": 417.3592271837511,
+          "base_minus_paving_m": -0.02461800562428529,
+          "old_base_minus_paving_m": 0.040381994375714714
+        },
+        {
+          "x": -136.40773827834005,
+          "z": 417.19931945334775,
+          "base_minus_paving_m": -0.02625809377327748,
+          "old_base_minus_paving_m": 0.03874190622672252
+        },
+        {
+          "x": -136.74190554075136,
+          "z": 417.1936413610163,
+          "base_minus_paving_m": -0.02358475567398699,
+          "old_base_minus_paving_m": 0.04141524432601301
+        },
+        {
+          "x": -136.53689452212734,
+          "z": 417.03373363061297,
+          "base_minus_paving_m": -0.02522484382297918,
+          "old_base_minus_paving_m": 0.03977515617702082
+        }
+      ]
+    }
+  ],
+  "untouched_geometry": [
+    {
+      "id": "hall",
+      "part": "entire landmark",
+      "before": {
+        "digest": "bcb3dce43683bfe9881cad1448681793b8cdeb0b03b0539a71705a83e66d4c14",
+        "meshes": 2450
+      },
+      "after": {
+        "digest": "bcb3dce43683bfe9881cad1448681793b8cdeb0b03b0539a71705a83e66d4c14",
+        "meshes": 2450
+      }
+    },
+    {
+      "id": "spirit",
+      "part": "entire landmark",
+      "before": {
+        "digest": "1db12d4692b0ea7d4a34b5d8dac9d25042ca93977ad9ddd5724f0bb7e0d391d6",
+        "meshes": 754
+      },
+      "after": {
+        "digest": "1db12d4692b0ea7d4a34b5d8dac9d25042ca93977ad9ddd5724f0bb7e0d391d6",
+        "meshes": 754
+      }
+    },
+    {
+      "id": "mary",
+      "part": "entrance walls, portal and steps (fence excluded)",
+      "before": {
+        "digest": "3062f1af2d002cd70df4e79c1d16a38109663dd607cbca7b289e15fe0a0efe98",
+        "meshes": 120
+      },
+      "after": {
+        "digest": "3062f1af2d002cd70df4e79c1d16a38109663dd607cbca7b289e15fe0a0efe98",
+        "meshes": 120
+      }
+    }
+  ],
+  "browser": {
+    "390-webgl": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "webgl": true,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 У ратуши: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 Через площадь: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 У дверей: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Под двумя башнями: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Карниз вблизи: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 2 -> 4",
+        "projected pin is visible, hit-tested and follows 4 -> 5",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+        "exact WebGL view matrix restored after manual yaw and pitch",
+        "PASS 390x844 WebGL2 (SwiftShader)"
+      ],
+      "errors": []
+    },
+    "390-fallback": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "webgl": false,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 У ратуши: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 Через площадь: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 У дверей: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Под двумя башнями: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Карниз вблизи: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 2 -> 4",
+        "projected pin is visible, hit-tested and follows 4 -> 5",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}",
+        "PASS 390x844 WebGL disabled"
+      ],
+      "errors": []
+    },
+    "1350-webgl": {
+      "viewport": {
+        "width": 1350,
+        "height": 875
+      },
+      "webgl": true,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 У ратуши: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 Через площадь: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 У дверей: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Под двумя башнями: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Карниз вблизи: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 2 -> 4",
+        "projected pin is visible, hit-tested and follows 4 -> 5",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+        "exact WebGL view matrix restored after manual yaw and pitch",
+        "PASS 1350x875 WebGL2 (SwiftShader)"
+      ],
+      "errors": []
+    },
+    "1350-fallback": {
+      "viewport": {
+        "width": 1350,
+        "height": 875
+      },
+      "webgl": false,
+      "checks": [
+        "Town Hall street-camera entry: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "angle 1 У ратуши: day/night rendered, source credit + license, same comparison returned",
+        "angle 2 Через площадь: day/night rendered, source credit + license, same comparison returned",
+        "angle 3 У дверей: day/night rendered, source credit + license, same comparison returned",
+        "angle 4 Под двумя башнями: day/night rendered, source credit + license, same comparison returned",
+        "angle 5 Карниз вблизи: day/night rendered, source credit + license, same comparison returned",
+        "projected pin is visible, hit-tested and follows 2 -> 3",
+        "projected pin is visible, hit-tested and follows 2 -> 4",
+        "projected pin is visible, hit-tested and follows 4 -> 5",
+        "same excursion shot + position {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+        "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}",
+        "PASS 1350x875 WebGL disabled"
+      ],
+      "errors": []
+    }
+  },
+  "tests": 164,
+  "site_sha256": "901ffc19ffe9ef2d5d32109a055419162185e920c814f64b0c0855518449cdd8",
+  "offline_sha256": "57ab2ac71a3e1be92f443f85bdb0052014e350230fb6b50b41e04afaf148f352",
+  "source_video": {
+    "publisher": "Юрий путешествует",
+    "url": "https://rutube.ru/video/4028aceb2a8c29cfffc8d5e0efacce1a/?t=45",
+    "decoded_observations_s": [
+      "45.010: real exterior iron fence in foreground and layered portico/column corner",
+      "50.023: facade, stairs, tower openings dark, no proof of vertical grilles in tower"
+    ],
+    "method": "independent H.264 decode; not a browser player proof; no frames redistributed"
+  }
+}

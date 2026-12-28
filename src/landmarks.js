@@ -680,7 +680,7 @@ function cityHall(g) {
 }
 
 // A recessed belfry with paired piers and a moulded impost, on all four sides.
-function belfry(g, y, top, w, opening, c, trim = chalk, open = false) {
+function belfry(g, y, top, w, opening, c, trim = chalk, open = false, maryCornice = false) {
   const h = top - y
   if (open) {
     const r = opening * 0.39
@@ -699,7 +699,29 @@ function belfry(g, y, top, w, opening, c, trim = chalk, open = false) {
     ])
     ball(g, iron, 0, y + 0.32 * h - 0.04, 0, 0.09)
   } else box(g, c, 0, y + h / 2, 0, w, h, w)
-  cornice(g, 0, top, 0, w, w, trim, slate)
+  if (maryCornice) {
+    // Zelenko, 25 May 2026: the moulding turns out over each paired corner
+    // pilaster. The central wall runs behind the corner, not flush with it.
+    // Photo-proportioned profile, not a measured architectural section.
+    // The far surfaces in the two reference photos remain in deep shade.
+    // Line the underside of the existing solid cap, never the aperture.
+    box(g, 0x514b49, 0, top - 0.65, 0, w - 0.98, 0.055, w - 0.98)
+    const courses = [
+      [-0.57, 0.14, 0.12, bone], [-0.43, 0.14, 0.19, trim],
+      [-0.30, 0.12, 0.26, bone], [-0.17, 0.17, 0.34, trim],
+      [-0.05, 0.09, 0.39, bone], [0.035, 0.08, 0.44, slate],
+    ]
+    for (const [offset, height, out, color] of courses) {
+      // One continuous stepped plan, not coplanar overlapping rectangles.
+      const a = w / 2 + out, b = a + 0.24, k = w / 2 - 0.72
+      const outline = [[-b,-b],[-k,-b],[-k,-a],[k,-a],[k,-b],[b,-b],
+        [b,-k],[a,-k],[a,k],[b,k],[b,b],[k,b],[k,a],[-k,a],[-k,b],
+        [-b,b],[-b,k],[-a,k],[-a,-k],[-b,-k]]
+      const layer = relief(g, color, 0, top + offset - height / 2, 0, outline, height)
+      layer.position.z = 0
+      layer.rotation.x = -pi / 2
+    }
+  } else cornice(g, 0, top, 0, w, w, trim, slate)
   faceRing(g, 0, 0, (f) => {
     for (const s of sides) {
       const x = s * (w / 2 - 0.35)
@@ -731,10 +753,16 @@ function belfry(g, y, top, w, opening, c, trim = chalk, open = false) {
       }
       soffit.push([-r, low])
       relief(f, c, 0, y, w / 2 - 0.28, soffit, 0.56)
+      // The inside plaster of the opposite wall is visible through the arch.
+      // Same cutout at full height: sight lines through both arches stay open.
+      if (maryCornice) relief(f, 0x5d5550, 0, y, w / 2 - 0.573, soffit, 0.022)
       relief(f, trim, 0, y, w / 2 + 0.04, casing, 0.14)
       for (const s of sides)
         box(f, trim, s * (r + 0.08), y + (mid + low) / 2, w / 2 + 0.04, 0.16, mid - low, 0.14)
-      rail(f, opening + 0.16, w / 2 + 0.09, y + low, 0.67, iron)
+      // The Mary reference shows clear arched openings above a stone sill;
+      // retain the separate Holy Spirit rail, not a generic grille here.
+      if (!maryCornice) rail(f, opening + 0.16, w / 2 + 0.09, y + low, 0.67, iron)
+      else box(f, trim, 0, y + low - 0.08, w / 2, opening + 0.35, 0.16, 0.68)
     } else {
       light(f, 0, y + h * 0.141, w / 2, opening, h * 0.657, 0.5, trim, iron, false)
       for (let j = 0; j < 5; j++)
@@ -1055,8 +1083,8 @@ function saintMary(root) {
     box(tower, chalk, 0, 12.58, 3.13, 2.46, 0.21, 0.41)
     statue(tower, 12.79, 3.19)
     box(tower, bone, 0, 16.77, 3.19, 1.66, 1.24, 0.13)
-    belfry(tower, 19.06, 24.95, 4.83, 1.78, ivory, bone, true)
-    belfry(tower, 24.97, 29.95, 3.81, 1.28, ivory, chalk, true)
+    belfry(tower, 19.06, 24.95, 4.83, 1.78, ivory, bone, true, true)
+    belfry(tower, 24.97, 29.95, 3.81, 1.28, ivory, chalk, true, true)
     box(tower, ivory, 0, 30.89, 0, 2.96, 1.91, 2.96)
     cornice(tower, 0, 31.99, 0, 3.1, 3.1, bone, slate)
     faceRing(tower, 0, 0, (f) => {
@@ -1064,8 +1092,18 @@ function saintMary(root) {
       disc(f, iron, 0, 30.83, 1.56, 0.42)
       box(f, bone, 1.64, 30.42, 1.62, 0.43, 0.86, 0.48)
       ball(f, stone, 1.64, 30.97, 1.62, 0.27)
-      ball(f, stone, 2.16, 25.44, 2.15, 0.23)
-      box(f, bone, 2.16, 25.17, 2.15, 0.45, 0.44, 0.45)
+      // Vase on a square plinth above the strongly broken cornice. Its
+      // flared bowl and tiny lid read differently from a ball on a peg.
+      const corner = part(f, 2.34, 2.34)
+      box(corner, bone, 0, 25.09, 0, 0.72, 0.18, 0.72)
+      box(corner, ivory, 0, 25.42, 0, 0.56, 0.52, 0.56)
+      box(corner, bone, 0, 25.71, 0, 0.66, 0.08, 0.66)
+      box(corner, slate, 0, 25.77, 0, 0.75, 0.055, 0.75)
+      lathe(corner, stone, 0, 25.795, 0, [
+        [0,0],[0.105,0],[0.12,0.035],[0.07,0.08],[0.095,0.13],
+        [0.145,0.19],[0.185,0.30],[0.195,0.37],[0.21,0.40],
+        [0.14,0.43],[0.08,0.46],[0.055,0.50],[0.04,0.53],[0,0.55],
+      ])
     })
     lathe(tower, slate, 0, 32, 0, [
       [1.96, 0],
@@ -1157,7 +1195,11 @@ function saintMary(root) {
       box(fence, iron, 0.26 * i, 1.46, 0, 0.031, 1.83, 0.034)
       drum(fence, iron, 0.26 * i, 2.42, 0, 0.053, 0.16, 0, 4)
     }
-    box(fence, stone, -side * 1.73, 1.52, 0, 0.21, 2.31, 0.26)
+    // Keep the existing alignment and original top (2.675). A submerged
+    // footing seats all four underside corners on this sloping paved area.
+    const foot = 0.30, cap = 2.675
+    const post = box(fence, stone, -side * 1.73, (foot + cap) / 2, 0, 0.21, cap - foot, 0.26)
+    post.name = side < 0 ? 'mary-fence-left' : 'mary-fence-right'
   }
   gable(g, bone, 0, 4.82, 21.99, 3.47, 0.67, 1.01)
   light(g, 0, 5.81, 21.55, 2.14, 3.96, 0.36, bone)
