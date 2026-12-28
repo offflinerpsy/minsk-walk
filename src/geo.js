@@ -1,3 +1,4 @@
+import { gumWalkY, gumWall } from './gumSite.js'
 import { createUnderpasses } from './underpasses.js'
 import city from '../data/city.json' with { type: 'json' }
 import levels from '../data/heights.json' with { type: 'json' }
@@ -20,6 +21,12 @@ export function ground(x, z) {
     ((levels[i] * (1 - a) + levels[i + 1] * a) * (1 - b) +
       (levels[i + samples] * (1 - a) + levels[i + samples + 1] * a) * b)
   )
+}
+// Interpolate the actual two triangles in the rendered terrain grid (not a bilinear patch).
+export function roadHeight(x,z) {
+  const h=2*R/(samples-1),a=Math.floor(x/h)*h,b=Math.floor(z/h)*h,u=(x-a)/h,v=(z-b)/h
+  if (u+v<=1) return ground(a,b)*(1-u-v)+ground(a+h,b)*u+ground(a,b+h)*v
+  return ground(a+h,b+h)*(u+v-1)+ground(a+h,b)*(1-v)+ground(a,b+h)*(1-u)
 }
 export function inside(x, z, path) {
   let c = false
@@ -80,7 +87,7 @@ export function onSpan(x, z) {
 }
 export function surface(x, z) {
   const t = onSpan(x, z)
-  return t < 0 ? ground(x, z) : deckAt(t)
+  return t < 0 ? (gumWalkY(x,z,roadHeight) ?? ground(x, z)) : deckAt(t)
 }
 function bridge(x, z) {
   if (onSpan(x, z) >= 0) return true
@@ -121,7 +128,7 @@ export function inRiver(x, z) {
   return c
 }
 export const wet = (x, z) => inRiver(x, z) && !bridge(x, z)
-export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z)
+export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !gumWall(x,z) && !wet(x, z)
 export function landing(x, z) {
   x = clamp(x, -edge + 1, edge - 1)
   z = clamp(z, -edge + 1, edge - 1)

@@ -1,7 +1,8 @@
 import { naveInterior, portalDetails } from './redDetails.js'
 import { lettering, surface } from './avenueDetail.js'
 import * as T from 'three'
-import { ground } from './geo.js'
+import { ground, roadHeight, R, samples } from './geo.js'
+import { gumDoors as doorCentres, sillTop, sillVertices, apron } from './gumSite.js'
 import { inlay } from './independenceLight.js'
 
 // Each root has a level datum. Detached objects follow the terrain independently.
@@ -1024,9 +1025,26 @@ function pediment(g, x, y, w, h) {
   for (const s of sides) beam(g, cornice, x + (s * w) / 2, y, x, y + h, 0.56, 0.17, 0.43)
   box(g, cornice, x, y, 0.47, w + 0.17, 0.21, 0.42)
 }
-function gumDoors(g) {
+function gumDoors(host) {
   for (const i of [-1, 0, 1]) {
-    const x = i * 3.63
+    const x = doorCentres[i+1], datum = ground(43,716)
+    // Lower each pair of leaves to its measured-in-model sill, rather than
+    // adding a staircase in front of the entire elevation. The sidewalk slopes.
+    const g = at(host,0,0,0,sillTop(i+1,roadHeight)-datum-.755)
+    const us=sillVertices(i+1,2*R/(samples-1)), positions=[], idx=[]
+    for(const u of us){
+      for(const d of [.40,1.06,1.70]){
+        positions.push(x+u,apron(i+1,u,d,roadHeight)-datum,d)
+      }
+    }
+    for(let j=0;j<us.length-1;j++)for(let k=0;k<2;k++){
+      const a=3*j+k;idx.push(a,a+1,a+3,a+3,a+1,a+4)
+    }
+    const geo=new T.BufferGeometry()
+    geo.setAttribute('position',new T.Float32BufferAttribute(positions,3))
+    geo.setIndex(idx);geo.computeVertexNormals()
+    const patch=mesh(host,plinth,geo,0,0,0)
+    patch.name='gum-sill-'+(i+2)
     arch(g, iron, x, 0.68, 0.31, 3.43, 5.69, 0.28)
     surface(arch(g, 0x374049, x, 0.73, 0.47, 3.13, 5.41, 0.15), 'dark')
     for (let j = 0; j < 14; j++) {
@@ -1059,7 +1077,8 @@ function gumDoors(g) {
     box(g, iron, x, 4.53, 0.56, 3.02, 0.19, 0.22)
     drum(g, iron, x + 1.771, 2.64, 0.48, 0.122, 0.12, 4.19, 9)
   }
-  lettering(g, 'УНІВЕРМАГ', 0, 6.99, 0.49, 11.9, 0.72, 0xe3b373, 0.48)
+  const g=host
+  lettering(g, 'УНИВЕРМАГ', 0, 6.99, 0.49, 11.9, 0.72, 0xe3b373, 0.48)
   for (const s of sides) {
     box(g, ivory, s * 6.52, 3.72, 0.19, 0.72, 5.64, 0.57)
     box(g, cornice, s * 6.52, 6.65, 0.25, 0.95, 0.4, 0.73)
@@ -1067,10 +1086,11 @@ function gumDoors(g) {
     box(g, brass, s * 7.59, 3.69, 0.324, 0.75, 1.32, 0.07)
     for (let i = 0; i < 4; i++) box(g, iron, s * 7.59, 3.42 + i * 0.19, 0.37, 0.57, 0.046, 0.05)
   }
-  for (let i = 0; i < 5; i++)
-    box(g, plinth, 0, 0.85 - i * 0.18, 1.03 + i * 0.39, 12.14 + 0.29 * i, 0.18, 0.44)
+
 }
 const blossom = new T.IcosahedronGeometry(1)
+const sculptedJamb = new T.CylinderGeometry(1, 1, 1, 5, 1, true, -pi/2, pi),
+  wallRing = new T.RingGeometry(.72, 1, 9)
 function gumPier(g, x, aboveDoor) {
   // A blocky pier up to the first cornice, then twinned, slender orders.
   box(g, limestone, x, aboveDoor ? 14.82 : 11.55, 0.166, 1.46, aboveDoor ? 13.81 : 20.41, 0.58)
@@ -1095,6 +1115,15 @@ function gumPier(g, x, aboveDoor) {
         'flowers',
       ).rotation.z = Math.sin(i * 1.42) * 0.33
     })
+    // Svetlov's and Čachovič's street-level photos show two slender, banded
+    // half-shafts in the shadows alongside the flat, lamp-bearing pier.
+    for (const side of sides) {
+      const u=x+side*.99
+      mesh(g,0xa49179,sculptedJamb,u,4.24,.38,.145,4.57,.145)
+      for (const y of [2.60,4.06,5.52])
+        mesh(g,0x756d61,sculptedJamb,u,y,.38,.152,.115,.152)
+      mesh(g,0xb59a5e,wallRing,u,1.42,.48,.13,.16,.13)
+    }
     box(g, iron, x, 4.88, 0.756, 0.057, 2.29, 0.092)
     box(g, brass, x, 5.21, 0.85, 0.127, 0.124, 0.49)
     drum(g, 0xf9c772, x, 5.63, 1.06, 0.142, 0.157, 0.76, 8)
@@ -1122,6 +1151,14 @@ function gumPier(g, x, aboveDoor) {
 function shoppingFacade(g, w, n, main) {
   const span = (w - (main ? 6.1 : 2.9)) / n
   lintels(g, w, main)
+  // At the skyline the stone coping steps up between short, flat piers.
+  // The stronger shadow beneath the continuous cornice turns the corner.
+  box(g,inset,0,24.24,.51,w+.55,.15,.83)
+  box(g,cornice,0,24.41,.62,w+.72,.12,1.0)
+  row(n+1,span*(n+1), x=>{
+    box(g,limestone,x,24.89,.22,1.73,.69,.72)
+    box(g,cornice,x,25.25,.22,1.91,.105,.84)
+  })
   row(n, span * n, (x) => {
     if (!main || Math.abs(x) > span) shopGlass(g, x, 4.13, span - 3.05, 5.01)
     shopGlass(g, x, 10.58, span - 2.98, 4.05, true)
@@ -1139,20 +1176,20 @@ function shoppingFacade(g, w, n, main) {
       roundel(g, inset, x, 20.01, 0.29, 1.37, 20, 0.16)
       roundel(g, cornice, x, 20.01, 0.404, 1.24, 20, 0.13)
       surface(roundel(g, 0x637281, x, 20.01, 0.487, 0.99, 20, 0.06), 'cool')
-      for (const s of sides)
-        for (let i = 0; i < 4; i++) {
-          const a = i * 0.525 - 0.85
-          box(
-            g,
-            marble,
-            x + s * 1.31 * Math.cos(a),
-            20.01 + 1.31 * Math.sin(a),
-            0.536,
-            0.185,
-            0.38,
-            0.16,
-          ).rotation.z = s * a
-        }
+      // Rounded ceramic silhouettes beside each oculus, not a row of keystones.
+      // The minute implements, eyes and folds cannot be recovered from the general photo.
+      for(const sign of sides){
+        const u=x+sign*1.34, side=sign<0 ? -.09 : .09
+        box(g,ivory,u,18.97,.55,.53,.13,.35)
+        const figure=face(g,sign<0?0xc5ad97:0xb9aa99,[
+          [u-.15,19.02],[u+.17,19.02],[u+.11+side,19.55],
+          [u+.17+side,19.93],[u+.13,20.33],[u-.09,20.38],
+          [u-.22,20.05],[u-.13+side,19.59]
+        ],.535,.21)
+        figure.name='gum-ceramic-silhouette'
+        mesh(g,0xcbb8a1,blossom,u+.025,20.51,.54,.13,.17,.12)
+      }
+
     }
     // Gilt palmettes on the tall plain attic.
     box(g, inset, x, 22.32, 0.45, 2.02, 0.28, 0.57)

@@ -1,0 +1,15 @@
+Actual face contact rays 3249 max edge deviation 0.006820206607471846 mm; leaf bottom error (m) 1.7763568394002505e-15
+Clear paths 110 actual walkStep samples 18480 straight/diagonal stopped 1938 max vertical step 0.013330352471088602 m
+✔ GUM: original tour is retained; six distinct eye-level viewpoints are on accessible pavement (3.372322ms)
+✔ GUM: the real tri-mesh touches the bottoms of all six leaves and graded pavement across the three sills (90.045164ms)
+✔ GUM: all three door approaches remain open, but the doors, display glass and corner piers are closed (214.780283ms)
+✔ GUM: distinct licensed originals, no unsupported stair count, publisher chapter and honest visual crops (9.758694ms)
+✔ GUM: every stop on the detail loop lives in the guide and returns to the exact angle after its photo (0.549371ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1534.805888

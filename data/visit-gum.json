@@ -1,0 +1,256 @@
+{
+  "id": "gum",
+  "quiet": true,
+  "intro": "У ГУМа два уличных фасада. Начните с угла Ленина, затем пройдите взглядом вдоль витрин к трём аркам на проспекте. Весь визит проходит снаружи.",
+  "heroDetails": {
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Independence-Lenin_Minsk_2.jpg",
+    "date": "2012-01-23",
+    "year": 2012,
+    "caption": "Перекрёсток и два крыла, 23 января 2012. Автор указывает Photoshop. В проекте копия уменьшена; отдельные детали показаны как фрагменты исходного кадра."
+  },
+  "chapters": [
+    {
+      "title": "Один магазин, два адреса",
+      "text": "Универмаг появился в Минске раньше этого здания. Директор Николай Карачун вспоминал, что первый магазин открылся 28 мая 1934 года на другом перекрёстке. А сюда, на нынешний проспект Независимости, покупатели впервые пришли 5 ноября 1951 года. Зимний кадр помогает отличить два фасада: главный вход находится не на углу, а посередине длинного крыла.",
+      "source": 0,
+      "also": [
+        2,
+        6
+      ],
+      "illustration": "photos/gum.jpg"
+    },
+    {
+      "title": "Что видно пешеходу",
+      "text": "На фотографии, снятой с тротуара в июне 2014 года, дальние витрины постепенно сужаются, пока взгляд не упирается в три арки. Чтобы прочитать отделку, не обязательно смотреть на весь дом сразу: сравните выступающий камень между окнами, тонкую оправу стекла и настенный светильник. Временную рекламу и содержимое витрин не воспроизводим как исторический факт.",
+      "source": 3,
+      "also": [
+        4,
+        5,
+        8,
+        9
+      ],
+      "illustration": "gallery/gum-detail.jpg"
+    },
+    {
+      "title": "Кто стоит рядом с окном",
+      "text": "На верхнем этаже главного фасада видны круглые окна. Карпенкова описывает рядом с ними глазурованные фигуры: женщину с серпом и мужчину с молотом и книгой. Исследовательница связывает декор с работами Гжели 1947–1949 годов по рисункам В. Е. Ковалевского, ссылаясь на более раннюю публикацию. В модели передана пара силуэтов, а не точные копии фигур.",
+      "source": 1,
+      "also": [
+        2
+      ],
+      "illustration": "photos/gum.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Николай Карачун, директор ГУМа: открытие первого и нынешнего магазинов, «Директор», 2011",
+      "url": "https://director.by/arkhiv-zhurnala/arkhiv-nomerov-2011/86--10-148-2011/2945--60-"
+    },
+    {
+      "title": "М. Л. Карпенкова · «Художественно-выразительный потенциал рельефов в советском послевоенном зодчестве (на примере архитектуры Беларуси)», 2015, с. 92–93",
+      "url": "https://www.art-gzhel.ru/download/zbornik_nauk/3.pdf#page=93"
+    },
+    {
+      "title": "Homoatrox · перекрёсток, 23 января 2012",
+      "url": "https://commons.wikimedia.org/wiki/File:Independence-Lenin_Minsk_2.jpg"
+    },
+    {
+      "title": "Svetlov Artem · движение к входу, 11 июня 2014",
+      "url": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_-_panoramio_%28499%29.jpg"
+    },
+    {
+      "title": "Svetlov Artem · витрины, 11 июня 2014",
+      "url": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_-_panoramio_%28504%29.jpg"
+    },
+    {
+      "title": "Чаховіч Уладзіслаў · простенки, 10 мая 2020",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%9C%D0%B0%D0%BB%D0%B0%D0%B4%D0%B7%D1%91%D0%B6%D0%BD%D0%B0%D0%B9_%D0%B4%D0%B0_%D0%9F%D1%80%D0%B0%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B0._18.jpg"
+    },
+    {
+      "title": "OpenStreetMap · контур универмага, проспект Независимости, 21",
+      "url": "https://www.openstreetmap.org/way/27422412"
+    },
+    {
+      "title": "Снимок входа, Никита Майков · только внешняя ссылка, не включён в сборку",
+      "url": "https://lori.ru/57548398"
+    },
+    {
+      "title": "This is Andy · зимний вид фасадов, 7 января 2018",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C_21_%282%29.jpg"
+    },
+    {
+      "title": "This is Andy · длинное крыло со стороны площади, 7 января 2018",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C_21_%281%29.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "title": "ГУМ · глава 22:53, городской маршрут от площади",
+      "publisher": "Moscow and Beyond – 4K Walks · 24 июля 2022",
+      "url": "https://www.youtube.com/watch?v=0uct93h_Igs&t=1373s"
+    },
+    {
+      "title": "Прогулка по проспекту · ГУМ, начало главы 20:12",
+      "publisher": "Moscow and Beyond – 4K Walks · 27 июля 2022",
+      "url": "https://www.youtube.com/watch?v=Vn6OmqjGZ2M&t=1212s"
+    }
+  ],
+  "photos": [
+    {
+      "id": "gum-promenade",
+      "photo": "gallery/gum-promenade.jpg",
+      "title": "По проспекту к трём аркам",
+      "alt": "Длинная стена слева; впереди по ходу тротуара видны три арки входа.",
+      "caption": "Длинная стена слева; впереди по ходу тротуара видны три арки входа. JPEG уменьшен с сохранением пропорций; без кадрирования.",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_-_panoramio_%28499%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Minsk%2C_Belarus_-_panoramio_%28499%29.jpg",
+      "credit": "Svetlov Artem",
+      "year": 2014,
+      "date": "2014-06-11",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "gum-detail",
+      "photo": "gallery/gum-detail.jpg",
+      "title": "Простенок между витринами",
+      "alt": "Слева на переднем плане выступающая опора, по фасаду уходят в глубину лампы и витрины.",
+      "caption": "Слева на переднем плане выступающая опора, по фасаду уходят в глубину лампы и витрины. JPEG уменьшен с сохранением пропорций; без кадрирования.",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_-_panoramio_%28504%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Minsk%2C_Belarus_-_panoramio_%28504%29.jpg",
+      "credit": "Svetlov Artem",
+      "year": 2014,
+      "date": "2014-06-11",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "gum-pier",
+      "photo": "gallery/gum-pier.jpg",
+      "title": "Между двумя витринами",
+      "alt": "Вид прямо на простенок с фонарём. По обе стороны стекло отступает вглубь относительно камня.",
+      "caption": "Вид прямо на простенок с фонарём. По обе стороны стекло отступает вглубь относительно камня. JPEG уменьшен с сохранением пропорций; без кадрирования.",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%9C%D0%B0%D0%BB%D0%B0%D0%B4%D0%B7%D1%91%D0%B6%D0%BD%D0%B0%D0%B9_%D0%B4%D0%B0_%D0%9F%D1%80%D0%B0%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B0._18.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%9C%D0%B0%D0%BB%D0%B0%D0%B4%D0%B7%D1%91%D0%B6%D0%BD%D0%B0%D0%B9_%D0%B4%D0%B0_%D0%9F%D1%80%D0%B0%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B0._18.jpg",
+      "credit": "Чаховіч Уладзіслаў",
+      "year": 2020,
+      "date": "2020-05-10",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "gum-2018",
+      "photo": "gallery/gum-2018.jpg",
+      "title": "Короткое крыло и угол зимой",
+      "alt": "Зимнее солнце освещает длинный фасад слева; на короткой стороне справа видны треугольные фронтоны и высокий аттик.",
+      "caption": "Авторский снимок 2816×2112 от 7 января 2018. Для приложения использована уменьшенная копия 1000×750; кадр целиком, без ретуши.",
+      "credit": "This is Andy",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C_21_%282%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C_21_%282%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "date": "2018-01-07",
+      "year": 2018
+    },
+    {
+      "id": "gum-avenue-2018",
+      "photo": "gallery/gum-avenue-2018.jpg",
+      "title": "Длинное крыло с другой стороны",
+      "alt": "Вся стена вдоль проспекта от ближнего торца до перекрёстка; три арки и круглые окна видны вместе.",
+      "caption": "This is Andy, 7 января 2018 года. Уменьшенная копия 1000×753 с исходного кадра 2778×2091, без кадрирования.",
+      "credit": "This is Andy",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C_21_%281%29.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C_21_%281%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "date": "2018-01-07",
+      "year": 2018
+    }
+  ],
+  "views": [
+    {
+      "title": "Угол проспекта и Ленина",
+      "detail": "Длинное крыло уходит влево, короткое вправо. Проследите, как карнизы огибают угол.",
+      "pose": [
+        156.815,
+        721.575,
+        1.7,
+        80.252,
+        720.162,
+        10
+      ],
+      "match": "photos/gum.jpg",
+      "horizontalFov": 65
+    },
+    {
+      "title": "Фасад на проспекте",
+      "detail": "Найдите три тёмные арки в центре нижнего ряда. Над ними повторяются круглые окна.",
+      "pose": [
+        97.968,
+        766.542,
+        1.7,
+        73.793,
+        733.61,
+        10
+      ],
+      "match": "gallery/gum-avenue-2018.jpg",
+      "horizontalFov": 106
+    },
+    {
+      "title": "Вдоль улицы Ленина",
+      "detail": "За поворотом витрины заканчиваются раньше. Сверьте фронтоны и верхний выступ короткого крыла на фото угла.",
+      "pose": [
+        110.571,
+        661.19,
+        1.7,
+        94.816,
+        694.42,
+        11
+      ],
+      "match": "gallery/gum-2018.jpg"
+    },
+    {
+      "title": "Вдоль витрин",
+      "detail": "Идите взглядом от ближнего каменного простенка к входу: стекло и фонари расположены в разных плоскостях.",
+      "pose": [
+        57.275,
+        753.54,
+        1.7,
+        74.403,
+        733.468,
+        3.2
+      ],
+      "match": "gallery/gum-detail.jpg"
+    },
+    {
+      "title": "Перед входом",
+      "detail": "Три арки стоят в ряд. Внизу светлая кромка тротуара подходит к дверям; выше проходит надпись.",
+      "pose": [
+        78.353,
+        744.486,
+        1.7,
+        74.164,
+        734.056,
+        2.8
+      ],
+      "match": "gallery/gum-promenade.jpg",
+      "compareCrop": "gallery/gum-entry-crop.jpg",
+      "compareAlt": "Увеличенный фрагмент: три арки видны под углом, часть порога закрывают прохожие."
+    },
+    {
+      "title": "Взгляд вверх: круглые окна",
+      "detail": "Найдите круглое окно между узкими стойками. По бокам от него выступают небольшие керамические фигуры.",
+      "pose": [
+        84.876,
+        740.758,
+        1.7,
+        77.728,
+        730.888,
+        19.4
+      ],
+      "match": "photos/gum.jpg",
+      "compareCrop": "gallery/gum-oculi-crop.jpg",
+      "compareAlt": "Фрагмент верхнего яруса: круглый проём, фигурное обрамление и выступы карниза."
+    }
+  ]
+}
