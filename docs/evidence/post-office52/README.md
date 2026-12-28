@@ -27,3 +27,5 @@
 
 ### Воспроизведение
 `CHROME=/path/to/chromium node tools/post-office-capture.mjs` получает 12 кадров визита (6×2), 4 кадра основной остановки и 2 кадра остановки на проспекте; `npm test`; `npm run build`. Откройте итоговый HTML с приведёнными query-параметрами. [Локальные тесты](npm-test.log) · [Сборка](npm-build.log) · [Захват](capture.log).
+
+- [Браузерная проверка в четырёх профилях](browser/README.md).
