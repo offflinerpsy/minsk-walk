@@ -108,7 +108,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
   const quality = qualityWindow()
   let covered = false
   let tier = 0,
-    shotId = null
+    shotId = null,
+    exhibitTrafficRadius = 0
   function fitLens() {
     // Preserve both towers when the phone is held vertically.
     const wide = shotId === 'arrival' || shotId === 'skyline' || shotId === 'return'
@@ -125,6 +126,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     }
   }
   function finishShot() {
+    exhibitTrafficRadius = 0
     shotId = null
     fitLens()
   }
@@ -171,6 +173,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     }
   }
   function visit(p, immediate = false) {
+    exhibitTrafficRadius = 0
     let [x, z, h, a, b, t, u, v, k] = views[p.id] || [
       p.x - 55,
       p.z + 60,
@@ -190,7 +193,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
     let [xx, zz] = landing(u, v)
     go(flying ? position(x, z, h) : position(xx, zz, eye), position(a, b, flying ? t : k), immediate)
   }
-  function present([x, z, h, a, b, t], air, id = null) {
+  function present([x, z, h, a, b, t], air, id = null, clearTrafficWithin = 0) {
+    exhibitTrafficRadius = clearTrafficWithin
     if (shotId !== id) {
       shotId = id
       fitLens()
@@ -199,6 +203,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     go(position(x, z, h), position(a, b, t), true)
   }
   function walkAt({ x, z, heading, pitch, floor }) {
+    exhibitTrafficRadius = 0
     flying = false
     trip = null
     camera.position.set(x, (floor ?? ground(x, z)) + eye, z)
@@ -330,7 +335,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
       shadowPos.y = cp.y
     }
     haze.position.copy(cp)
-    move(now / 1000, camera)
+    move(now / 1000, camera, exhibitTrafficRadius)
     groundLayer.tick(now / 1000, cp, !!trip)
     if (
       now - shadowTime >=
@@ -372,7 +377,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
         flying = !street
 
         for (const p of list) {
-          if (p.pose) present(p.pose, p.air)
+          if (p.pose) present(p.pose, p.air, null, p.clearTrafficWithin)
           else visit(p, true)
           update(4200)
           console.log(

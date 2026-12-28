@@ -6,8 +6,8 @@ import { ground } from './geo.js'
 export const locations = {
   freedom: {
     1: [{ label: 'К Ратуше', to: 2, at: [-72, 376, 7] }, { label: 'К Гостиному двору', to: 3 }],
-    2: [{ label: 'Циферблат', to: 4, at: [-62.15, 375.67, 21.7] }],
-    4: [{ label: 'К портику', to: 2, at: [-62.1, 375.7, 20] }],
+    2: [{ label: 'Циферблат', to: 4, at: [-62.15, 375.67, 21.7], beside: true }],
+    4: [{ label: 'К портику', to: 2, at: [-62.1, 375.7, 20], beside: true }],
   },
   station: {
     1: [
@@ -77,7 +77,10 @@ export function placeSpots(host, v, index, camera, choose) {
   const used = []
   for (const s of spots) {
     const pos = projectSpot(v, s, lens)
-    const x = Math.round((width + pos.x * w) / 2),
+    // Adjacent annotation, not a sticker on the exhibit. Reserve the label as well
+    // as the button; scale with the rendered view (letterboxed in fallback).
+    const offset = s.beside ? Math.min(178, Math.max(88, w * 0.17)) : 0
+    const x = Math.round((width + pos.x * w) / 2 - offset),
       y = Math.round((height - pos.y * h) / 2)
     if (pos.z > 1 || pos.z < 0 || x < 28 || x > width - 32 || y < 24 || y > height - 69) continue
     if ((x > width - 84 && Math.abs(y - height * 0.46) < 99) || (y < 68 && (x < 163 || x > width - 175)))

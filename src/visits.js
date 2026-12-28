@@ -300,7 +300,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       image.alt = current.alt ?? current.title
       image.src = photo() ? ASSETS[current.photo] : poster(angle)
     } else if (reset) {
-      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit')
+      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit', current.clearTrafficWithin)
     }
     if (reset) {
       shiftX = shiftY = 0

@@ -5,6 +5,10 @@ import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import assert from 'node:assert/strict'
+import { PerspectiveCamera, Vector3 } from 'three'
+import { landmark } from '../src/landmarks.js'
+import { ground } from '../src/geo.js'
+import { stillLens } from '../src/visitSpots.js'
 const require = createRequire(import.meta.url)
 const {chromium} = require(process.env.PLAYWRIGHT_CORE || 'playwright-core')
 const v=JSON.parse(readFileSync('data/visit-freedom.json'))
@@ -24,7 +28,7 @@ if(gl) await page.addInitScript(() => {
   let serial=0;const q=new Map()
   window.requestAnimationFrame=f=>{const id=++serial;q.set(id,f);return id}
   window.cancelAnimationFrame=id=>q.delete(id)
-  window.__freedomRender=()=>{const work=Array.from(q.values());q.clear();const now=performance.now();for(const cb of work)cb(now);if(document.body.classList.contains('live'))document.getElementById('world').getContext('webgl2').finish()}
+  window.__freedomRender=(time)=>{const work=Array.from(q.values());q.clear();const now=time??performance.now();for(const cb of work)cb(now);if(document.body.classList.contains('live'))document.getElementById('world').getContext('webgl2').finish()}
   const p=WebGL2RenderingContext.prototype,get=p.getUniformLocation,set=p.uniformMatrix4fv, view=new WeakSet()
   p.getUniformLocation=function(program,key){const loc=get.call(this,program,key);if(loc&&key==='viewMatrix')view.add(loc);return loc}
   p.uniformMatrix4fv=function(loc,t,a,...rest){if(loc&&view.has(loc)){
@@ -41,7 +45,7 @@ page.on('pageerror',e=>errs.push(e.message))
 page.on('console',s=>{if(/Shader Error|VALIDATE_STATUS false/.test(s.text())) errs.push(s.text().slice(0,300))})
 const $=s=>page.locator(s), click=async s=>$(s).evaluate(e=>e.click())
 const cdp=await page.context().newCDPSession(page)
-const tick=()=>gl?page.evaluate(()=>window.__freedomRender()):page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))
+const tick=(time)=>gl?page.evaluate(t=>window.__freedomRender(t),time):page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))
 async function go(query) {
   console.log('OPEN',query);await page.goto(origin+query,{waitUntil:'load',timeout:240000})
   if(gl) for(let i=0;i<12;i++){
@@ -58,8 +62,8 @@ async function assertAngle(n){
  assert.equal(await $('#vTitle').textContent(),v.views[n-1].title)
  assert.equal(await $('#vImage').isHidden(),gl)
 }
-async function take(name,whole=false) {
- await tick()
+async function take(name,whole=false,time) {
+ await tick(time)
  if(!gl) await $('#vImage').evaluate(e=>e.decode())
  const opts={path:out+'/'+name+'.jpg',type:'jpeg',quality:82,timeout:100000}
  if(process.argv.includes('--verify-captured') && existsSync(opts.path)){console.log('verified previously captured '+name);return}
@@ -67,6 +71,44 @@ async function take(name,whole=false) {
  const clip = whole ? {x:0,y:0,width:vp.width,height:vp.height} : await $('#vStage').evaluate(e=>{const {x,y,width,height}=e.getBoundingClientRect();return{x,y,width,height}})
  const {data}=await cdp.send('Page.captureScreenshot',{format:'jpeg',quality:82,fromSurface:true,clip:{...clip,scale:1}})
  writeFileSync(opts.path,Buffer.from(data,'base64'));console.log('CAPTURE '+name)
+}
+// Measure the complete real control and label, not only their anchor. Project all
+// clock/shield mesh vertices, including their relief, into the actual host rect.
+const hall = landmark('hall',38.91,25.04)
+hall.position.set(-58.54,ground(-58.54,382.75),382.75)
+hall.rotation.y = -2.66965
+hall.updateMatrixWorld(true)
+const details = ['hall-clock','hall-crest'].flatMap(name => hall.getObjectsByProperty('name',name))
+async function verifyClearance(n,phase) {
+ const host=await $('#vSpots').boundingBox(), button=$('[data-spot="'+(n===2?4:2)+'"]')
+ const controls=await Promise.all([button.boundingBox(),button.locator('span').boundingBox()])
+ assert.ok(controls.every(Boolean),'missing target or label')
+ const w=gl?host.width:Math.min(host.width,host.height*1.6), h=gl?host.height:w/1.6
+ let camera=stillLens(v.views[n-1].pose)
+ if(gl){
+   camera=new PerspectiveCamera(Math.min(97,Math.max(55,2*Math.atan(.735/(w/h))*180/Math.PI)),w/h,.18,1370)
+   const matrix=await page.evaluate(()=>window.__freedomCamera)
+   assert.equal(matrix?.length,16,'actual camera matrix')
+   camera.matrixWorldInverse.fromArray(matrix)
+   camera.matrixWorld.copy(camera.matrixWorldInverse).invert()
+ }
+ const local=new Vector3()
+ let closest=Infinity
+ for (const feature of details) {
+   let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity
+   feature.traverse(mesh=>{
+     const pos=mesh.geometry?.attributes.position
+     if(!pos)return
+     for(let i=0;i<pos.count;i++){
+       local.fromBufferAttribute(pos,i).applyMatrix4(mesh.matrixWorld).project(camera)
+       const x=host.x+host.width/2+local.x*w/2,y=host.y+host.height/2-local.y*h/2
+       left=Math.min(left,x);right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y)
+     }
+   })
+   for (const r of controls) closest=Math.min(closest,Math.hypot(Math.max(0,left-r.x-r.width,r.x-right),Math.max(0,top-r.y-r.height,r.y-bottom)))
+ }
+ assert(closest>=8,'Clock/shield encroachment: '+closest+' px, '+n+', '+phase)
+ log('PASS label AND button clearance from clock/shield: '+n+' '+phase+', '+closest.toFixed(1)+' CSS px')
 }
 async function pin(n,to){
  await click('[data-camera="'+(n-1)+'"]');await tick()
@@ -89,8 +131,12 @@ try {
     await go('?visit=freedom&angle='+n+'#freedom'); await assertAngle(n);
     assert.equal(await $('#vInside').count(),0);
     await take('angle-'+n+'-day');
+    if(n===2||n===4)await verifyClearance(n,'day');
+    if(gl&&n===3)for(const t of [31800,139500])await take('angle-3-day-'+t,false,t);
     for(let j=0;j<3&&new URL(page.url()).searchParams.get('time')!=='night';j++)await click('#vTime');
     assert.equal(new URL(page.url()).searchParams.get('time'),'night');await take('angle-'+n+'-night');
+    if(n===2||n===4)await verifyClearance(n,'night');
+    if(gl&&n===3)for(const t of [31800,139500])await take('angle-3-night-'+t,false,t);
     if(gl){
       const m=await page.evaluate(()=>window.__freedomCamera);
       assert(m?.length===16,'did not observe a GPU view matrix');
