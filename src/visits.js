@@ -19,6 +19,15 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
   const pointers = new Map()
   const shell = $('visitShell')
   const body = document.body.classList
+  // A split-panel breakpoint changes the canvas box before a window resize
+  // handler or the next animation frame has presented the new camera.
+  const visitStageObserver = typeof ResizeObserver === 'function' ? new ResizeObserver(entries => {
+    const stage = $('vStage')
+    if (state?.v.id !== 'gostiny-dvor' || !stage || !entries.some(e => e.target === stage)) return
+    const world = getWorld(), aspect = stage.clientWidth / Math.max(1,stage.clientHeight)
+    if (world && Math.abs(world.camera.aspect - aspect) > .0001) world.resize()
+    pin()
+  }) : null
   function shelf() {
     popup(
       `<section class="vLibrary"><small>Минск · Виртуальные визиты</small>
@@ -96,6 +105,8 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     $('vCenter').onclick = () => display()
     for (const b of shell.querySelectorAll('[data-page]')) b.onclick = () => showTab(b.dataset.page)
     movement()
+    visitStageObserver?.disconnect()
+    if (v.id === 'gostiny-dvor') visitStageObserver?.observe($('vStage'))
     getWorld()?.resize()
     showTab(state.tab, true)
     $('vFrame').focus({ preventScroll: true })
@@ -103,6 +114,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
   function exit(street = false) {
     if (!state) return
     state = null
+    visitStageObserver?.disconnect()
     pointers.clear()
     body.remove('visiting', 'vWide', 'photoVisit')
     shell.hidden = true
@@ -139,6 +151,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
   function pin() {
     if (!state) return
     const host = $('vSpots')
+    shell.querySelector('.vSpotDocked')?.remove()
     if (
       state.tab !== 'story' ||
       body.contains('vWide') ||
@@ -150,6 +163,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     }
     placeSpots(host, state.v, state.angle, getWorld()?.camera, selectAngle)
   }
+  document.fonts?.ready.then(() => { if (state?.v.id === 'gostiny-dvor') pin() })
   addEventListener('resize', () => {
     if (state) requestAnimationFrame(pin)
   })
@@ -300,7 +314,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       image.alt = current.alt ?? current.title
       image.src = photo() ? ASSETS[current.photo] : poster(angle)
     } else if (reset) {
-      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit')
+      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit', current.clearTrafficWithin)
     }
     if (reset) {
       shiftX = shiftY = 0

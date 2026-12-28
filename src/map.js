@@ -241,6 +241,14 @@ function clearView(x, z) {
   }
   return true
 }
+// The municipal map contains no tree row along this frontage. Open views from
+// 2015, 2018 and 2022 show low temporary planters, not continuous mature crowns.
+// This applies ONLY to generated landscaping; surveyed trees are never removed.
+export function gostinyShopApron(x,z) {
+  const dx=x+110.75, dz=z-312.75
+  const along=0.477*dx+0.879*dz, out=-0.879*dx+0.477*dz
+  return Math.abs(along)<30.8 && out>-0.5 && out<21
+}
 export function drawMap(detail = false) {
   const c = canvas(detail ? 4096 : 3072)
   paint(c, 0, 0, R, detail)
@@ -270,14 +278,18 @@ export function drawMap(detail = false) {
     add(-89 + i * 7, 191 - i * 3.7, 7 + r() * 4)
   }
   for (let i = 0; i < 7; i++) add(-31 + i * 3.9, 359 + i * 7.7, 7 + r() * 3)
-  for (let i = 0; i < 6; i++)
-    add(i === 4 ? -101.8 : -127 + i * 6, i === 4 ? 331.4 : 308 + i * 6, 8.5 + r() * 2.5)
+  // Former decorative tree line stood directly in the display windows of
+  // Svobody 4. None of its six positions came from OSM; the 2018 and 2022
+  // comparison photos show an open sidewalk here. Preserve the landscape seed.
+  for (let i = 0; i < 6; i++) r()
   for (let i = 0; i < 113000; i++) {
     const x = r() * R * 2 - R,
       z = r() * R * 2 - R
     const m = 4 * (Math.floor((z + R) * scale) * c.canvas.width + Math.floor((x + R) * scale))
-    if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26)
-      add(x, z, 5 + r() * 10)
+    if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26) {
+      const height=5+r()*10
+      if (!gostinyShopApron(x,z)) add(x,z,height)
+    }
   }
   shadows(c, planted, 0, 0, R)
   return { image: c.canvas, planted }

@@ -1,0 +1,58 @@
+{
+  "terrain": "production height grid, indexed triangulation and cutStairs; independent vertical raycast in world space",
+  "old": false,
+  "footings": 2,
+  "treads": 8,
+  "baseDatum": 1.26,
+  "baseline": {
+    "outer": [],
+    "step": []
+  },
+  "axes": [
+    {
+      "x": -4.87,
+      "footprintProbes": 9,
+      "worstBaseGap": 9.53674295089968e-9,
+      "worstBottomGap": -0.18000013215967314
+    },
+    {
+      "x": -2.22,
+      "footprintProbes": 9,
+      "worstBaseGap": 9.53674295089968e-9,
+      "worstBottomGap": -0.18000014083068194
+    },
+    {
+      "x": 2.22,
+      "footprintProbes": 9,
+      "worstBaseGap": 9.53674295089968e-9,
+      "worstBottomGap": -0.18139659134079622
+    },
+    {
+      "x": 4.87,
+      "footprintProbes": 9,
+      "worstBaseGap": 9.53674295089968e-9,
+      "worstBottomGap": -0.18696896699918142
+    }
+  ],
+  "treadTops": [
+    0,
+    0.18000000715255737,
+    0.36000001430511475,
+    0.5400000214576721,
+    0.7200000286102295,
+    0.8999999761581421,
+    1.0800000429153442,
+    1.2599999904632568
+  ],
+  "checkedArea": {
+    "samples": 14776,
+    "worstBottomGap": -0.1800001172023613,
+    "deepestBottom": -0.19569171397595397,
+    "frontEdgeSamples": 81,
+    "worstEdgeBottom": -0.18000014815899945,
+    "firstStepAboveGrade": [
+      0.22756469257370782,
+      0.29165313896847067
+    ]
+  }
+}

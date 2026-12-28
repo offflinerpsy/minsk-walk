@@ -11,8 +11,11 @@ import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
 import { extra } from './extra.js'
 import { front } from './fronts.js'
+import { gostinyFrontPlacement } from './gostinyPortico.js'
 import { elevation, makeElevation, museumID, riverHouseID } from './oldfront.js'
 const fronts = new Map([
+  // East/pedestrian frontage of the trading block, not the Town Hall porch.
+  [25387237, gostinyFrontPlacement],
   [25387321, [-110.75, 312.75, -1.073]],
   [25327537, [-16.3, 249.23, -1.832]],
   [25327517, [205.5, 222.6, 0.806]],
@@ -214,6 +217,10 @@ function styleFor(b, r) {
     wall = 0xe4d6c3
     roof = 0x7d4235
   }
+  if (id === 25387237 || id === 25387224) {
+    wall = id === 25387237 ? 0xede7d9 : 0xeaddc0
+    roof = 0x7c5951
+  }
   if (id === riverHouseID) {
     wall = 0xf1cea2
     roof = 0x7b5546
@@ -264,6 +271,7 @@ function block(b, shell, trim, facades) {
     levels = 1
   }
   if (id === museumID) height = 9.2
+  if (id === 25387237) { height = 9.34; levels = 2 }
   const base = ground(b.cx, b.cz) + (id === museumID ? 0.46 : 0),
     top = base + height
   const loops = rings.map((p) => {
@@ -519,7 +527,7 @@ function block(b, shell, trim, facades) {
       c.y / 4,
     )
   }
-  const slope = [25431428, 25431445].includes(id) ? 0.12 : old ? 0.54 : 0.39
+  const slope = [25431428, 25431445].includes(id) ? 0.12 : id === 25387237 ? 0.27 : old ? 0.54 : 0.39
   if (hip) for (const face of hip[1]) shell.roof(hip[0], face, top, slope, s.roof, s.roofKind + 0.4)
   if (!anchor || s.utility || fronts.has(id) || height < 5) return
   const edge = outline[longest],
@@ -587,7 +595,7 @@ function landmarkMaterial(sky, phase, clock) {
         '#include <begin_vertex>',
         `
     #include <begin_vertex>
-    surfaceType=finishType>4.5 ? 1. : finishType;
+    surfaceType=finishType>254.5 ? 0. : (finishType>4.5 ? 1. : finishType);
     liteSeed=finishType;
     metre=position;
   `,
@@ -607,6 +615,9 @@ function landmarkMaterial(sky, phase, clock) {
   float nearFactor=1.-smoothstep(25.,135.,length(vViewPosition));
   vec2 p=abs(n.y)>.75?metre.xz:wall;
   diffuseColor.rgb*=.988+nearFactor*(grain(floor(p*65.))-.5)*.116;
+  // Stub-free local night wash on portico limestone: brighter on outward
+  // faces, not on the rear wall or other landmarks.
+  if(liteSeed>254.5)totalEmissiveRadiance+=min(phase,1.)*vec3(.115,.095,.069)*(.42+.58*max(0.,dot(n,normalize(vec3(.75,.25,-.30)))));
   ${architecturalLight}
   ${avenueWash}
   ${independenceLight}
@@ -696,7 +707,7 @@ function bake(scene, g, stonework, panes) {
       p.push(v.x, v.y, v.z)
       n.push(w.x, w.y, w.z)
       c.push(tint.r, tint.g, tint.b)
-      finish.push(o.userData.avenueFinish ?? code)
+      finish.push(o.userData.porticoLimestone ? 255 : (o.userData.avenueFinish ?? code))
     }
   })
   let geometry = new T.BufferGeometry()

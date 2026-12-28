@@ -1,0 +1,126 @@
+{
+  "issue": 39,
+  "commit": "1fbdd67a27881413f5c574df743f3fa316145bb4",
+  "tree": "5617a383d01370fb4f09d3a20807635f4bd47ddd",
+  "distribution": {
+    "sha256": "f234560e4a8fb8db9095d8f02ff95663076317d4c9c41af5ef03551f76039dd9",
+    "bytes": 46708545
+  },
+  "httpSha256": "d7acc4e3555eb9d82ec4e940190e8b5764db45bf6fbd226d9566b20348c65e85",
+  "views": 5,
+  "tests": 163,
+  "browser": "Chromium 131.0.6778.0, Playwright Core 1.49.1, ANGLE SwiftShader, two static fallbacks",
+  "profiles": [
+    {
+      "profile": "390-fallback",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "webgl2": false,
+      "directLinksOpened": 5,
+      "hitTestedMarkers": 5,
+      "jpegScreenshots": 15,
+      "minSeparationCssPx": {
+        "porticoColumn": 20.11,
+        "dome": 17.5
+      },
+      "minGapToActualTrianglesCssPx": {
+        "2": 20.884,
+        "4": 17.502
+      },
+      "route": "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}",
+      "guided": "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+      "exactYawPitchRestored": false,
+      "maxAimErrorDegrees": null,
+      "extraDynamicTimesS": [],
+      "pageErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "profile": "1350-fallback",
+      "viewport": {
+        "width": 1350,
+        "height": 875
+      },
+      "webgl2": false,
+      "directLinksOpened": 5,
+      "hitTestedMarkers": 5,
+      "jpegScreenshots": 15,
+      "minSeparationCssPx": {
+        "porticoColumn": 12.71,
+        "dome": 45.45
+      },
+      "minGapToActualTrianglesCssPx": {
+        "2": 16.475,
+        "4": 46.422
+      },
+      "route": "same published fallback stop restored: {\"url\":\"?walk=old-town#town-hall\",\"d\":\"0\"}",
+      "guided": "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+      "exactYawPitchRestored": false,
+      "maxAimErrorDegrees": null,
+      "extraDynamicTimesS": [],
+      "pageErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "profile": "390-webgl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "webgl2": true,
+      "directLinksOpened": 5,
+      "hitTestedMarkers": 5,
+      "jpegScreenshots": 27,
+      "minSeparationCssPx": {
+        "porticoColumn": 13.04,
+        "dome": 3.05
+      },
+      "minGapToActualTrianglesCssPx": {
+        "2": 14.139,
+        "4": 3.049
+      },
+      "route": "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+      "guided": "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+      "exactYawPitchRestored": true,
+      "maxAimErrorDegrees": 0.0108,
+      "extraDynamicTimesS": [
+        31.8,
+        139.5
+      ],
+      "pageErrors": 0,
+      "externalRequests": 0
+    },
+    {
+      "profile": "1350-webgl",
+      "viewport": {
+        "width": 1350,
+        "height": 875
+      },
+      "webgl2": true,
+      "directLinksOpened": 5,
+      "hitTestedMarkers": 5,
+      "jpegScreenshots": 27,
+      "minSeparationCssPx": {
+        "porticoColumn": 0,
+        "dome": 71.91
+      },
+      "minGapToActualTrianglesCssPx": {
+        "2": 0.583,
+        "4": 73.566
+      },
+      "route": "same arbitrary chainage restored: {\"url\":\"?walk=old-town&metres=37.4&back=1#town-hall\",\"d\":\"37.4\"}",
+      "guided": "Guided shot restored: {\"url\":\"?view=linden#town-hall\",\"shot\":\"В тени у Ратуши\",\"progress\":\"scaleX(0.5)\",\"playing\":\"Продолжить\"}",
+      "exactYawPitchRestored": true,
+      "maxAimErrorDegrees": 0.0108,
+      "extraDynamicTimesS": [
+        31.8,
+        139.5
+      ],
+      "pageErrors": 0,
+      "externalRequests": 0
+    }
+  ],
+  "limitation": "local build, not production or combined #37; no physical iOS, no field measurements, no external video playback"
+}
