@@ -93,13 +93,35 @@ export function front(id) {
     box(0, 3.89, 0.47, 55.6, 0.27, 0.94, milk)
     for (let d of [-1, 1]) {
       let x = d * 25.8
-      box(x, 12.8, 0, 3.6, 1.65, 2, white)
-      add(new T.SphereGeometry(1.87, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2), x, 13.5, -0.7, iron)
-      box(x, 15.6, -0.7, 0.12, 2.3, 0.12, iron)
+      // Svobody 4, Ludvig14 (2018): projecting end bays with square eaves,
+      // round sheet-metal caps and small finials. The caps are not church spires.
+      box(x, 6.52, 0.07, 3.55, 13.9, 1.14, white)
+      box(x, 12.99, -0.19, 4.12, 0.24, 3.87, milk)
+      box(x, 13.27, -0.2, 4.35, 0.12, 4.1, roof)
+      for (const y of [2, 6, 10]) window(x, y, 1.27, 2.23, 0.68)
+      const cap = add(new T.LatheGeometry([
+        [1.72,0], [1.76,0.25], [1.73,0.78], [1.59,1.36],
+        [1.32,1.86], [0.87,2.22], [0.32,2.43], [0.16,2.5],
+      ].map(([r,h]) => new T.Vector2(r,h)), 24), x, 13.33, -0.22, iron)
+      cap.name = 'gostiny-end-dome'
+      add(new T.CylinderGeometry(0.05, 0.23, 0.66, 8), x, 16.09, -0.22, iron)
+      box(x, 17.08, -0.22, 0.055, 1.75, 0.055, iron)
     }
-    box(0, 12.7, 0.48, 11.3, 2.8, 0.5, white)
-    pediment(11.6, 2, 14, 0.14, white)
-    for (let x of [-1.4, 0, 1.4]) window(x, 13.36, 0.72, 1.65, 0.8)
+    box(0, 12.73, 0.48, 12.1, 2.87, 0.6, white)
+    // The middle rises in a shallow curved outline with three rounded lights;
+    // not the triangular pediment of the neighbouring town hall.
+    const attic = new T.Shape()
+    attic.moveTo(-6.08, 0)
+    attic.bezierCurveTo(-6.0, 0.67, -3.1, 1.72, -1.05, 2.55)
+    attic.quadraticCurveTo(0, 2.88, 1.05, 2.55)
+    attic.bezierCurveTo(3.1, 1.72, 6.0, 0.67, 6.08, 0)
+    attic.closePath()
+    add(new T.ExtrudeGeometry(attic,{depth:0.56,bevelEnabled:false}),0,14.02,0.22,white)
+    for (const x of [-1.41, 0, 1.41]) {
+      const high = x === 0 ? 0.3 : 0
+      window(x, 13.29 + high, 0.75, 1.22, 0.81)
+      round(x, 13.9 + high, 0.99, 0.39, glass)
+    }
     for (let [x, y] of [
       [-15, 8],
       [15, 8],

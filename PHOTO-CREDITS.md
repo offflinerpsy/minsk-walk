@@ -102,3 +102,13 @@
 | Ворота Минска | [Если встать под карнизом](public/gallery/gates-sculptures.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2.jpg>) |
 | Ворота Минска | [Из зала вокзала](public/gallery/gates-through-glass.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2_%D0%B2%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4_%D0%B7_%D0%B2%D0%B0%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0.jpg>) |
 | Ворота Минска | [Улица перед башнями](public/gallery/gates-square.jpg) | Wowan1978 · 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:Gate_of_Minsk_architectural_ensemble_at_Pryvakzalnaya_Square.jpg>) |
+
+## Визит «Площадь Свободы»
+
+- [Два здания с тротуара](public/gallery/freedom-overview.jpg) · [Horakvlado, 26.03.2015](<https://commons.wikimedia.org/wiki/File:Minsk_City_Hall,_Freedom_square,_Minsk_-_the_capital_of_Republic_of_Belarus_03.JPG>) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Новая копия: полный кадр 1600×1065 → 1400×932, JPEG без метаданных.
+- [Портик Ратуши](public/gallery/hall-right.jpg) · [DBatura, 28.02.2024](<https://commons.wikimedia.org/wiki/File:City_Hall,_Minsk2024.jpg>) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Готовая копия проекта, полный кадр 651×869, без новой обработки.
+- [Гостиный двор](public/photos/gostiny-dvor.jpg) · [Ludvig14, 04.08.2018](<https://commons.wikimedia.org/wiki/File:Minsk_SvobodySquare4_001_1603.jpg>) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Готовая копия проекта: полный кадр, JPEG 960×574; без новой обработки.
+- [На высоте циферблатов](public/gallery/hall-clock.jpg) · [Ludvig14, 08.08.2018](<https://commons.wikimedia.org/wiki/File:Minsk_CityHall_001_6538.jpg>) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Готовый фрагмент 2610×3000 → 1392×1600, JPEG; без новой обработки.
+- [К собору](public/photos/freedom.jpg) · [Maks Karochkin, 11.06.2009](<https://commons.wikimedia.org/wiki/File:Minsk_Freedom_square.jpg>) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Готовая копия: полный кадр, уменьшен до 960×765, JPEG; без новой обработки.
+
+[Полное сравнение и границы использования](docs/freedom37.md).

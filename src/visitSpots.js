@@ -4,6 +4,11 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  freedom: {
+    1: [{ label: 'К Ратуше', to: 2, at: [-72, 376, 7] }, { label: 'К Гостиному двору', to: 3 }],
+    2: [{ label: 'Циферблат', to: 4, at: [-62.15, 375.67, 21.7] }],
+    4: [{ label: 'К портику', to: 2, at: [-62.1, 375.7, 20] }],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },
