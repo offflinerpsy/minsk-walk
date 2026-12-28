@@ -108,7 +108,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
   const quality = qualityWindow()
   let covered = false
   let tier = 0,
-    shotId = null
+    shotId = null,
+    shotMinFov = 0
   function fitLens() {
     // Preserve both towers when the phone is held vertically.
     const wide = shotId === 'arrival' || shotId === 'skyline' || shotId === 'return'
@@ -119,13 +120,16 @@ export function startWorld(canvas, frame, ready, offline = false) {
         : wide
           ? Math.min(102, Math.max(normal, (2 * Math.atan(0.605 / camera.aspect) * 180) / Math.PI))
           : normal
-    if (camera.fov !== fov) {
-      camera.fov = fov
+    const selected = Math.max(fov, shotMinFov)
+    if (camera.fov !== selected) {
+      camera.fov = selected
       camera.updateProjectionMatrix()
     }
   }
   function finishShot() {
+    move.setVisible(true)
     shotId = null
+    shotMinFov = 0
     fitLens()
   }
   function resize() {
@@ -190,9 +194,11 @@ export function startWorld(canvas, frame, ready, offline = false) {
     let [xx, zz] = landing(u, v)
     go(flying ? position(x, z, h) : position(xx, zz, eye), position(a, b, flying ? t : k), immediate)
   }
-  function present([x, z, h, a, b, t], air, id = null) {
-    if (shotId !== id) {
+  function present([x, z, h, a, b, t], air, id = null, quiet = false, minFov = 0) {
+    move.setVisible(!quiet)
+    if (shotId !== id || shotMinFov !== minFov) {
       shotId = id
+      shotMinFov = minFov
       fitLens()
     }
     flying = !!air
@@ -357,6 +363,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   }
   if (offline)
     return {
+      resetInspection: () => move.setVisible(true),
       async renderFrames(list, street, phase) {
         await Promise.all(
           skies.map(
@@ -372,8 +379,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
         flying = !street
 
         for (const p of list) {
-          if (p.pose) present(p.pose, p.air)
-          else visit(p, true)
+          if (p.pose) present(p.pose, p.air, null, !!p.quiet, p.minFov || 0)
+          else { finishShot(); visit(p, true) }
           update(4200)
           console.log(
             'FRAME ' +

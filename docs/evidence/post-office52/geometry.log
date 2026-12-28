@@ -1,0 +1,18 @@
+✔ Post office: 1,203 sill rays touch all three doors across their full widths (178.754511ms)
+ℹ three twin doors, 18 panes; max sill/paving gap = 0.0000006 mm
+✔ Post office: 1,033 street-edge rays meet the analytic grade without an exposed lip (136.994744ms)
+ℹ max front-edge deviation = 0.1970843 mm
+✔ Post office: both paired column bases rest on buried continuous plinths (2.190528ms)
+ℹ 902 plinth/grade samples; min penetration=0.08000 m; max ring gap=0.0000000 m
+✔ All six post-office poses are open exterior eye-level camera positions (1.638481ms)
+✔ Visitors reach each real door from the sidewalk, but not through it, piers or plinths (10.910334ms)
+ℹ 3120 clear approach samples; 43 rejected door, pier and plinth probes
+✔ Lintel bears the flanking and inner upper piers across all three doors (1.537709ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1108.660632
