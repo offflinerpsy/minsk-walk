@@ -1,0 +1,198 @@
+{
+  "before": {
+    "front-context-day.webp": {
+      "sha256": "20de4488fd6ea9774d435136fe918b84c9545d9ef1f727863113ec9ea87fd753",
+      "bytes": 47534,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "front-context-night.webp": {
+      "sha256": "7ca98ee7df9b7db9ee5e831fde06dbf813332587c3f3298fd5ee71d00cfc724a",
+      "bytes": 39930,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "front-oblique-day.webp": {
+      "sha256": "f879e80e6914deb935a213768d205c3d23472f8e36f26a7b1b65ede4f305bb05",
+      "bytes": 6502,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "front-oblique-night.webp": {
+      "sha256": "2117a957771eff05932bdb1149f2ffd81f69d0263964250380ff243792ed433f",
+      "bytes": 5550,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "front-straight-day.webp": {
+      "sha256": "b1c51a545a99087de44c1b19cc322ed2cd1b616c69975fa4e279998de10b3c55",
+      "bytes": 9154,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "front-straight-night.webp": {
+      "sha256": "de75407a1aa4d61ce8599ac5f35b1519e5b6b3b6baa88ab5d44d91425ceaae40",
+      "bytes": 7898,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-context-day.webp": {
+      "sha256": "aeab8e577df8a1fcf3f5c3a4c8d2a84febfb8cc1028d24f4a07b39cecd06cbb6",
+      "bytes": 39192,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-context-night.webp": {
+      "sha256": "5ec9f85fcca48c9d0525ceb0d32624af21362baa28f2d5901852a545a7e0bd49",
+      "bytes": 26680,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-oblique-day.webp": {
+      "sha256": "3c7405758e0c2ee6c0ea5f4b222aacdcd69391c9c37f8f4796b87010c3113a15",
+      "bytes": 18936,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-oblique-night.webp": {
+      "sha256": "fc2eaa1efa8ecc58c2d9a7c3fb1ee63a4d59eff68c62b0a4756bb6c3c7540f67",
+      "bytes": 14402,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-straight-day.webp": {
+      "sha256": "1eb33e7c5563457d6bcaab10ba7331f64b6e5734ae40036e91bc6d04e8baf758",
+      "bytes": 11642,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-straight-night.webp": {
+      "sha256": "c6269cc9105333f0ec42e4f36d5bb781b07f994eb1946802e6a2dd00a346c3e5",
+      "bytes": 8948,
+      "size": [
+        1280,
+        800
+      ]
+    }
+  },
+  "after": {
+    "front-context-day.webp": {
+      "sha256": "20de4488fd6ea9774d435136fe918b84c9545d9ef1f727863113ec9ea87fd753",
+      "bytes": 47534,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "front-context-night.webp": {
+      "sha256": "7ca98ee7df9b7db9ee5e831fde06dbf813332587c3f3298fd5ee71d00cfc724a",
+      "bytes": 39930,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "front-oblique-day.webp": {
+      "sha256": "ba7621d03dad7918f1fa35ffc6b562a9fcd6a859c71fc3a82dc82c87bb512b76",
+      "bytes": 10538,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "front-oblique-night.webp": {
+      "sha256": "5d24e8f76de295b1c79276571da9d99780152f01276978bf57e9f8762eac417a",
+      "bytes": 8480,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "front-straight-day.webp": {
+      "sha256": "eb3f3ef247f6d841a4654f62274ddc93afa2c1d9b6136e674fb2967cbf33e47d",
+      "bytes": 10674,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "front-straight-night.webp": {
+      "sha256": "3f1a33784af63a5c8c2d45a45f57f12a5376a9189dad9d54cd31af5143eb9562",
+      "bytes": 8712,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-context-day.webp": {
+      "sha256": "aeab8e577df8a1fcf3f5c3a4c8d2a84febfb8cc1028d24f4a07b39cecd06cbb6",
+      "bytes": 39192,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-context-night.webp": {
+      "sha256": "5ec9f85fcca48c9d0525ceb0d32624af21362baa28f2d5901852a545a7e0bd49",
+      "bytes": 26680,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-oblique-day.webp": {
+      "sha256": "0a808a8f19a6a898c9a9b7859fd75947fdd4b32eafd5ef15e9d10497edf69c10",
+      "bytes": 29670,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-oblique-night.webp": {
+      "sha256": "9c8fc1a98ada51ca4de8d09946380f04991eee2a95d92558cb535323186b3e8a",
+      "bytes": 17564,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-straight-day.webp": {
+      "sha256": "b785ba62bec7e74936a9b760e38eba3841d77879022c50495daa772dcfce7e27",
+      "bytes": 15202,
+      "size": [
+        1280,
+        800
+      ]
+    },
+    "rear-straight-night.webp": {
+      "sha256": "f521dab898825416fb363170d2cba469bf44c6996ed7502748d1cd5b2e10da13",
+      "bytes": 11272,
+      "size": [
+        1280,
+        800
+      ]
+    }
+  }
+}

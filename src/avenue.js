@@ -2,7 +2,7 @@ import { naveInterior, portalDetails } from './redDetails.js'
 import { lettering, surface } from './avenueDetail.js'
 import * as T from 'three'
 import { ground, roadHeight, R, samples } from './geo.js'
-import { gumDoors as doorCentres, sillTop, sillVertices, apron } from './gumSite.js'
+import { gumLeninSide, gumCapWidthExtra, gumDoors as doorCentres, sillTop, sillVertices, apron } from './gumSite.js'
 import { inlay } from './independenceLight.js'
 
 // Each root has a level datum. Detached objects follow the terrain independently.
@@ -940,7 +940,7 @@ function lintels(g, w, main) {
     box(g, inset, 0, y - 0.15, 0.21, w + 0.29, 0.29, 0.58)
     box(g, cornice, 0, y + 0.04, 0.37, w + 0.54, 0.23, 0.85)
     box(g, limestone, 0, y + 0.22, 0.22, w + 0.39, 0.15, 0.62)
-    box(g, zinc, 0, y + 0.31, 0.62, w + 0.61, 0.063, 0.45)
+    box(g, zinc, 0, y + 0.31, 0.62, w + gumCapWidthExtra, 0.063, 0.45)
   }
   row(Math.round(w / 0.57), w, (x) => box(g, cornice, x, 17.59, 0.26, 0.21, 0.26, 0.26))
 }
@@ -1224,7 +1224,7 @@ function gum() {
   officeGrid(g, -28.82, 9.13, -pi / 2, 38, 10, 5)
   officeGrid(g, -13.25, 1.19, pi / 2, 21.53, 6, 5)
   shoppingFacade(at(g, 12.44, 33.22), 82.36, 8, true)
-  shoppingFacade(at(g, 53.66, 15.73, pi / 2), 35.06, 5, false)
+  shoppingFacade(at(g, gumLeninSide.u, gumLeninSide.v, pi / 2), gumLeninSide.width, 5, false)
   // Roof lights, ventilation heads and parapets are visible from the avenue.
   for (const s of sides) {
     box(g, limestone, 12.42, 24.69, 23 + s * 10.01, 82.45, 0.44, 0.39)

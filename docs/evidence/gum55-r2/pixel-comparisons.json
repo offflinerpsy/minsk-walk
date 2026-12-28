@@ -1,0 +1,98 @@
+{
+  "front-context-day.webp": {
+    "samePixels": true,
+    "meanAbsoluteRGB": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "front-context-night.webp": {
+    "samePixels": true,
+    "meanAbsoluteRGB": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "front-oblique-day.webp": {
+    "samePixels": false,
+    "meanAbsoluteRGB": [
+      14.8451,
+      15.5883,
+      14.4385
+    ]
+  },
+  "front-oblique-night.webp": {
+    "samePixels": false,
+    "meanAbsoluteRGB": [
+      12.7247,
+      11.9057,
+      10.8544
+    ]
+  },
+  "front-straight-day.webp": {
+    "samePixels": false,
+    "meanAbsoluteRGB": [
+      14.6769,
+      14.6702,
+      14.4279
+    ]
+  },
+  "front-straight-night.webp": {
+    "samePixels": false,
+    "meanAbsoluteRGB": [
+      12.6709,
+      11.3692,
+      10.8673
+    ]
+  },
+  "rear-context-day.webp": {
+    "samePixels": true,
+    "meanAbsoluteRGB": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "rear-context-night.webp": {
+    "samePixels": true,
+    "meanAbsoluteRGB": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "rear-oblique-day.webp": {
+    "samePixels": false,
+    "meanAbsoluteRGB": [
+      34.213,
+      30.9715,
+      29.4911
+    ]
+  },
+  "rear-oblique-night.webp": {
+    "samePixels": false,
+    "meanAbsoluteRGB": [
+      29.0385,
+      25.2249,
+      23.4749
+    ]
+  },
+  "rear-straight-day.webp": {
+    "samePixels": false,
+    "meanAbsoluteRGB": [
+      30.2676,
+      30.5254,
+      31.3364
+    ]
+  },
+  "rear-straight-night.webp": {
+    "samePixels": false,
+    "meanAbsoluteRGB": [
+      32.6302,
+      29.1026,
+      26.8043
+    ]
+  }
+}

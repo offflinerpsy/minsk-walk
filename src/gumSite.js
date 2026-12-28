@@ -2,6 +2,12 @@
 // Independent of Three so navigation and the visible three sills share one datum.
 const c = Math.cos(.693), s = Math.sin(.693)
 export const gumFront = 33.22, gumDoors = [-3.63, 0, 3.63], sillHalf = 1.59
+// The Lenin elevation's cap overhangs *both* longitudinal ends. These are
+// shared mesh dimensions; keep the walker radius clear of the outer cap
+// (not just the masonry block). The doors are on the other elevation.
+export const gumLeninSide = {u:53.66, v:15.73, width:35.06}
+export const gumCapWidthExtra = .61
+const sideHalf = (gumLeninSide.width + gumCapWidthExtra) / 2 + .20
 export const gumWorld = (u, v) => [43 + c*u + s*v, 716 - s*u + c*v]
 export const gumLocal = (x, z) => [c*(x-43) - s*(z-716), s*(x-43) + c*(z-716)]
 export function sillTop(i, terrain) {
@@ -25,7 +31,7 @@ export function gumWall(x,z) {
   const [u,v]=gumLocal(x,z),d=v-gumFront
   const atDoor = gumDoors.some(a => Math.abs(u - 12.44 - a) < 1.67)
   if (u >= -28.76 && u <= 53.8 && d >= -.65 && d < (atDoor ? .97 : 1.32)) return true
-  return u>=53.2&&u<=54.93&&v>=-1.8&&v<=33.34
+  return u>=53.2 && u<=54.93 && Math.abs(v-gumLeninSide.v)<=sideHalf
 }
 
 // Intersections of the outer edge with both axes and diagonals of the terrain

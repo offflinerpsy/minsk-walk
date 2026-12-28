@@ -1,0 +1,989 @@
+{
+  "meshCount": 4,
+  "bodyRadius": 0.18,
+  "eyeHeight": 1.77,
+  "belts": [
+    {
+      "min": [
+        53.57999999999997,
+        -1.945000000000011,
+        16.320680000000003
+      ],
+      "max": [
+        54.160000000000004,
+        33.40500000000001,
+        16.610680000000002
+      ]
+    },
+    {
+      "min": [
+        53.60499999999995,
+        -2.0700000000000145,
+        16.540680000000002
+      ],
+      "max": [
+        54.455,
+        33.530000000000044,
+        16.77068
+      ]
+    },
+    {
+      "min": [
+        53.569999999999965,
+        -1.9950000000000188,
+        16.760680000000004
+      ],
+      "max": [
+        54.19,
+        33.455000000000005,
+        16.910680000000003
+      ]
+    },
+    {
+      "min": [
+        54.05499999999999,
+        -2.105000000000043,
+        16.894180000000002
+      ],
+      "max": [
+        54.50500000000005,
+        33.56499999999996,
+        16.957180000000005
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "review-rear-120",
+      "requested": 74,
+      "accepted": 73,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.95,
+        -1.9000000000000001
+      ]
+    },
+    {
+      "name": "review-front",
+      "requested": 75,
+      "accepted": 74,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.25,
+        33.78
+      ]
+    },
+    {
+      "name": "rear-end-on-53.85--1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.63229166666667,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-53.85-0",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.85,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-53.85-1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.067708333333336,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54--1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.782291666666666,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54-0",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54-1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.217708333333334,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54.17--1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.95229166666667,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54.17-0",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.17,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54.17-1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.387708333333336,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54.29--1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.072291666666665,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54.29-0",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.29,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54.29-1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.50770833333333,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54.42--1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.20229166666667,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54.42-0",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.42,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-end-on-54.42-1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.637708333333336,
+        -2.314583333333333
+      ]
+    },
+    {
+      "name": "rear-side-on--0.18--0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        -2.28625
+      ]
+    },
+    {
+      "name": "rear-side-on--0.18-0",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        -1.98
+      ]
+    },
+    {
+      "name": "rear-side-on--0.18-0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        -1.67375
+      ]
+    },
+    {
+      "name": "rear-side-on-0--0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        -2.10625
+      ]
+    },
+    {
+      "name": "rear-side-on-0-0",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        -1.8
+      ]
+    },
+    {
+      "name": "rear-side-on-0-0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        -1.4937500000000001
+      ]
+    },
+    {
+      "name": "rear-side-on-0.18--0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        -1.9262500000000002
+      ]
+    },
+    {
+      "name": "rear-side-on-0.18-0",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        -1.62
+      ]
+    },
+    {
+      "name": "rear-side-on-0.18-0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        -1.3137500000000002
+      ]
+    },
+    {
+      "name": "front-end-on-53.85--1.1",
+      "requested": 49,
+      "accepted": 48,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.3,
+        34.56
+      ]
+    },
+    {
+      "name": "front-end-on-53.85-0",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.85,
+        33.77458333333333
+      ]
+    },
+    {
+      "name": "front-end-on-53.85-1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.067708333333336,
+        33.77458333333333
+      ]
+    },
+    {
+      "name": "front-end-on-54--1.1",
+      "requested": 49,
+      "accepted": 48,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.45,
+        34.56
+      ]
+    },
+    {
+      "name": "front-end-on-54-0",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54,
+        33.77458333333333
+      ]
+    },
+    {
+      "name": "front-end-on-54-1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.217708333333334,
+        33.77458333333333
+      ]
+    },
+    {
+      "name": "front-end-on-54.17--1.1",
+      "requested": 49,
+      "accepted": 48,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.620000000000005,
+        34.56
+      ]
+    },
+    {
+      "name": "front-end-on-54.17-0",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.17,
+        33.77458333333333
+      ]
+    },
+    {
+      "name": "front-end-on-54.17-1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.387708333333336,
+        33.77458333333333
+      ]
+    },
+    {
+      "name": "front-end-on-54.29--1.1",
+      "requested": 49,
+      "accepted": 48,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.739999999999995,
+        34.56
+      ]
+    },
+    {
+      "name": "front-end-on-54.29-0",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.29,
+        33.77458333333333
+      ]
+    },
+    {
+      "name": "front-end-on-54.29-1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.50770833333333,
+        33.77458333333333
+      ]
+    },
+    {
+      "name": "front-end-on-54.42--1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.20229166666667,
+        33.77458333333333
+      ]
+    },
+    {
+      "name": "front-end-on-54.42-0",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.42,
+        33.77458333333333
+      ]
+    },
+    {
+      "name": "front-end-on-54.42-1.1",
+      "requested": 78,
+      "accepted": 77,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.637708333333336,
+        33.77458333333333
+      ]
+    },
+    {
+      "name": "front-side-on--0.18--0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        32.77375
+      ]
+    },
+    {
+      "name": "front-side-on--0.18-0",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        33.08
+      ]
+    },
+    {
+      "name": "front-side-on--0.18-0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        33.38625
+      ]
+    },
+    {
+      "name": "front-side-on-0--0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        32.95375
+      ]
+    },
+    {
+      "name": "front-side-on-0-0",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        33.26
+      ]
+    },
+    {
+      "name": "front-side-on-0-0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        33.56625
+      ]
+    },
+    {
+      "name": "front-side-on-0.18--0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        33.13375
+      ]
+    },
+    {
+      "name": "front-side-on-0.18-0",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        33.44
+      ]
+    },
+    {
+      "name": "front-side-on-0.18-0.7",
+      "requested": 55,
+      "accepted": 54,
+      "blocked": 1,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        54.94875,
+        33.746249999999996
+      ]
+    }
+  ],
+  "walkways": [
+    {
+      "name": "pavement",
+      "requested": 835,
+      "accepted": 835,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        50,
+        35.76
+      ]
+    },
+    {
+      "name": "pavement",
+      "requested": 835,
+      "accepted": 835,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.15,
+        -2.6
+      ]
+    },
+    {
+      "name": "pavement",
+      "requested": 848,
+      "accepted": 848,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        50,
+        36.11
+      ]
+    },
+    {
+      "name": "pavement",
+      "requested": 848,
+      "accepted": 848,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.15,
+        -2.95
+      ]
+    },
+    {
+      "name": "pavement",
+      "requested": 847,
+      "accepted": 847,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        50,
+        35.76
+      ]
+    },
+    {
+      "name": "pavement",
+      "requested": 847,
+      "accepted": 847,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.15,
+        -2.6
+      ]
+    },
+    {
+      "name": "pavement",
+      "requested": 860,
+      "accepted": 860,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        50,
+        36.11
+      ]
+    },
+    {
+      "name": "pavement",
+      "requested": 860,
+      "accepted": 860,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.15,
+        -2.95
+      ]
+    },
+    {
+      "name": "pavement",
+      "requested": 861,
+      "accepted": 861,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        50,
+        35.76
+      ]
+    },
+    {
+      "name": "pavement",
+      "requested": 861,
+      "accepted": 861,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.15,
+        -2.6
+      ]
+    },
+    {
+      "name": "pavement",
+      "requested": 874,
+      "accepted": 874,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        50,
+        36.11
+      ]
+    },
+    {
+      "name": "pavement",
+      "requested": 874,
+      "accepted": 874,
+      "blocked": 0,
+      "eyeIn": 0,
+      "bodyIn": 0,
+      "capsuleIn": 0,
+      "firstEye": null,
+      "firstBody": null,
+      "last": [
+        53.15,
+        -2.95
+      ]
+    }
+  ]
+}
