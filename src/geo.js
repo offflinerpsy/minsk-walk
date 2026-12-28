@@ -63,6 +63,10 @@ export const islandSpan = bridges.find((r) => r[7] === 258255181 && r[3].length 
   258255181,
 ]
 export const spanWidth = 4.8
+// Shared with the visible rows; the collision strip accounts for the curb and
+// a small walking clearance. The end faces remain open between the two rails.
+export const spanRailOffset = spanWidth / 2 - 0.07
+const railClearance = 0.13, railInner = spanRailOffset - railClearance, railOuter = spanRailOffset + railClearance
 const [ax, az, bx, bz] = islandSpan[3]
 export const lengthOfSpan = Math.hypot(bx - ax, bz - az)
 const dx = (bx - ax) / lengthOfSpan,
@@ -144,7 +148,28 @@ export function inRiver(x, z) {
   return c
 }
 export const wet = (x, z) => inRiver(x, z) && !bridge(x, z)
-export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z)
+// Sweep the whole step against the finite rail strips, not just its endpoint.
+// In particular a diagonal can enter and leave a strip around a rail tip.
+const minX = Math.min(ax,bx)-railOuter, maxX = Math.max(ax,bx)+railOuter,
+  minZ = Math.min(az,bz)-railOuter, maxZ = Math.max(az,bz)+railOuter
+function hitsSpanRail(x,z,X=x,Z=z) {
+  if ((x<minX && X<minX)||(x>maxX && X>maxX)||(z<minZ && Z<minZ)||(z>maxZ && Z>maxZ)) return false
+  const s=(x-ax)*dx+(z-az)*dz, side=-(x-ax)*dz+(z-az)*dx,
+    ds=(X-x)*dx+(Z-z)*dz, dw=-(X-x)*dz+(Z-z)*dx
+  // Limit the swept interval to the physical length; beyond each end one
+  // may fan out over the bank. Tolerance absorbs metre-to-world roundoff.
+  let lo=0, hi=1
+  if (Math.abs(ds)<1e-10) {
+    if (s < -1e-9 || s > lengthOfSpan+1e-9) return false
+  } else {
+    const ta=-s/ds, tb=(lengthOfSpan-s)/ds
+    lo=Math.max(lo,Math.min(ta,tb)); hi=Math.min(hi,Math.max(ta,tb)); if (lo>hi) return false
+  }
+  const a=side+lo*dw,b=side+hi*dw, left=Math.min(a,b),right=Math.max(a,b)
+  return (right>railInner+1e-9 && left<railOuter-1e-9) ||
+         (right>-railOuter+1e-9 && left<-railInner-1e-9)
+}
+export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !hitsSpanRail(x,z) && !houseAt(x, z) && !wet(x, z)
 export function landing(x, z) {
   x = clamp(x, -edge + 1, edge - 1)
   z = clamp(z, -edge + 1, edge - 1)
@@ -159,7 +184,11 @@ export function landing(x, z) {
 }
 for (let p of points) [p.x, p.z] = project(p.lat, p.lon)
 export const rand = (seed) => () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296
-export const { passages, underpassFloor, underpassPaths, walkStep, blockedSurface } = createUnderpasses(
+export const { passages, underpassFloor, underpassPaths, walkStep: stepOnFloor, blockedSurface } = createUnderpasses(
   surface,
   pass,
 )
+
+export function walkStep(x,z,floorY,X,Z) {
+  return hitsSpanRail(x,z,X,Z) ? null : stepOnFloor(x,z,floorY,X,Z)
+}

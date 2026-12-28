@@ -1,5 +1,5 @@
 import * as T from 'three'
-import { islandSpan, spanWidth, lengthOfSpan, deckAt, rand, apronLength, approachY, spanPoint, terrainStep, R } from './geo.js'
+import { islandSpan, spanRailOffset, lengthOfSpan, deckAt, rand, apronLength, approachY, spanPoint, terrainStep, R } from './geo.js'
 import { texture } from './textures.js'
 import { canvas } from './map.js'
 import rail from '../models/island-rail.json' with { type: 'json' }
@@ -41,7 +41,7 @@ export function buildSpan() {
   g.rotation.y = -Math.atan2(z1 - z, x1 - x)
   g.name = 'Humpback Bridge'
   const panels = new T.InstancedMesh(railing(), new T.MeshLambertMaterial({ color: 0x3f4441 }), n * 2)
-  const border = spanWidth / 2 - 0.07
+  const border = spanRailOffset
   for (let i = 0; i < n; i++) {
     const a = deckAt(i / n),
       b = deckAt((i + 1) / n)

@@ -104,3 +104,13 @@ test('Actual movement controller reaches the opposite landing and returns on eac
     assert.deepEqual([x,z,y],start)
   }
 })
+
+import {audit as auditBridgeEdges} from '../docs/qa-48/check-walk-edges.mjs'
+
+test('Finite rails retain the floor through lateral, diagonal and skimming steps; both open ends stay walkable',()=>{
+  const r=auditBridgeEdges()
+  assert.equal(r.original.stepResult,null)
+  assert.equal(r.fiveMetreTransverseRuns.length,4)
+  assert.ok(r.fullSpan.stations>660 && r.fullSpan.transverse>3900 && r.fullSpan.diagonal>5200)
+  assert.equal(r.throughWalks.length,10)
+})
