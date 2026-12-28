@@ -1,0 +1,81 @@
+{
+  "entrySHA256": "3497990698544d144dd73562c1e0bd3f530137209cc942bbc3afc57ec4cb8e45",
+  "mode": "Local HTTP server serving repository web entry, no deployment",
+  "rows": [
+    {
+      "angle": 1,
+      "url": "/?visit=gum&angle=1#gum",
+      "poster": {
+        "path": "/public/visits/gum-1.webp",
+        "sha256": "2ac8c0356ae79cb20aa502314ea72e01b82b24d7ecfa8845f7f5ce1eaf17b353"
+      },
+      "pairedPhoto": {
+        "path": "/public/photos/gum.jpg",
+        "sha256": "a0506260b742e8bf8d96fbf9274c721bf777ba4f46eb06f12672b40486b864f2"
+      }
+    },
+    {
+      "angle": 2,
+      "url": "/?visit=gum&angle=2#gum",
+      "poster": {
+        "path": "/public/visits/gum-2.webp",
+        "sha256": "66fce737f4823bbcf33b9b9b9c4243157100f8cb25f7bca35399e308b2396d24"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/gum-avenue-2018.jpg",
+        "sha256": "8dc0df34857c7652b96f13a1ea316484d2a2f1454d3dc53224d9f2f472d9e65e"
+      }
+    },
+    {
+      "angle": 3,
+      "url": "/?visit=gum&angle=3#gum",
+      "poster": {
+        "path": "/public/visits/gum-3.webp",
+        "sha256": "3cbb42c4e6452596faab6fe80ae414371222924e99cd7904ee5d4fd8d2563d78"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/gum-2018.jpg",
+        "sha256": "060a30c5c86d4bd73109cb1913978281fbfc1e4b0dd9530a8febc0b35be3ffa7"
+      }
+    },
+    {
+      "angle": 4,
+      "url": "/?visit=gum&angle=4#gum",
+      "poster": {
+        "path": "/public/visits/gum-4.webp",
+        "sha256": "879ae1628bba3e79eaade87a6289f5b4eb74dfd47d200dd71e59b3faeb7f6b9f"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/gum-detail.jpg",
+        "sha256": "1e7bf7fd2a49f4508ad3d33c2cf0418cffbead464efbc29d97c5f288660369c1"
+      }
+    },
+    {
+      "angle": 5,
+      "url": "/?visit=gum&angle=5#gum",
+      "poster": {
+        "path": "/public/visits/gum-5.webp",
+        "sha256": "c551b0875e234400be3a74ef8726103d141032208d3af3885fd8fb843fea0fbf"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/gum-entry-crop.jpg",
+        "sha256": "51c4d569dd8d202ec65f2fb4a04d9a77a76f6249522136ea2a7e4f33bd7eaa01"
+      }
+    },
+    {
+      "angle": 6,
+      "url": "/?visit=gum&angle=6#gum",
+      "poster": {
+        "path": "/public/visits/gum-6.webp",
+        "sha256": "a9bef0adde593d726afbfb8797c8f91adb811f0d0b89bb9db49e9862dcdf4fa5"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/gum-oculi-crop.jpg",
+        "sha256": "d9024373a4c8b5675c508173b3b0e8867ae178cac648a389ea5c82edef14ddc9"
+      }
+    }
+  ],
+  "pageErrors": [],
+  "failedLocalAssets": [],
+  "success": true
+}

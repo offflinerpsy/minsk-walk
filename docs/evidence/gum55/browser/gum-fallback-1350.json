@@ -1,0 +1,717 @@
+{
+  "buildSHA256": "269b35254fdd5a49c4946814f6622916622898e6e15ceaa390118c2a7ba9cfdb",
+  "slug": "gum",
+  "width": 1350,
+  "height": 875,
+  "renderer": "fallback",
+  "runs": [
+    {
+      "url": "?visit=gum#gum",
+      "angle": "1",
+      "title": "Угол проспекта и Ленина",
+      "hint": "Длинное крыло уходит влево, короткое вправо. Проследите, как карнизы огибают угол.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К проспекту →",
+          "to": "2",
+          "pos": [
+            1142.6875,
+            68.953125,
+            123,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "2ac8c0356ae79cb20aa502314ea72e01b82b24d7ecfa8845f7f5ce1eaf17b353",
+      "screen": {
+        "file": "gum-1-day-fallback-1350x875.jpg",
+        "bytes": 170717,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "e1166c5017c4777a0415d259252f26845b6bdfaa103d99e49836fa4fc8577d9b"
+      },
+      "photo": {
+        "width": 960,
+        "height": 585,
+        "source": "https://commons.wikimedia.org/wiki/File:Independence-Lenin_Minsk_2.jpg",
+        "credit": "ГУМ\nHomoatrox · 2012 · CC BY-SA 3.0\n\nПерекрёсток и два крыла, 23 января 2012. Автор указывает Photoshop. В проекте копия уменьшена; отдельные детали показаны как фрагменты исходного кадра. · Оригинал",
+        "title": "ГУМ",
+        "asset": "photos/gum.jpg",
+        "sha256": "a0506260b742e8bf8d96fbf9274c721bf777ba4f46eb06f12672b40486b864f2",
+        "screen": {
+          "file": "gum-1-photo-fallback-1350x875.jpg",
+          "bytes": 189466,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "5720285644f6558ceaf400303b8b817ef022a6c9edae03a59408ad483e34f70d"
+        }
+      },
+      "pointerAndKeyboardTo": "2",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=gum&angle=2#gum",
+      "angle": "2",
+      "title": "Фасад на проспекте",
+      "hint": "Найдите три тёмные арки в центре нижнего ряда. Над ними повторяются круглые окна.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К улице Ленина →",
+          "to": "3",
+          "pos": [
+            955.6875,
+            90.953125,
+            145,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "66fce737f4823bbcf33b9b9b9c4243157100f8cb25f7bca35399e308b2396d24",
+      "screen": {
+        "file": "gum-2-day-fallback-1350x875.jpg",
+        "bytes": 157563,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "945d5c360d8409a30b557413e97c42e5aae9af71783a1fc59f3504c890f6d8f0"
+      },
+      "photo": {
+        "width": 1000,
+        "height": 753,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C_21_%281%29.jpg",
+        "credit": "Длинное крыло с другой стороны\nThis is Andy · 2018 · CC BY-SA 4.0\n\nThis is Andy, 7 января 2018 года. Уменьшенная копия 1000×753 с исходного кадра 2778×2091, без кадрирования. · Оригинал",
+        "title": "Длинное крыло с другой стороны",
+        "asset": "gallery/gum-avenue-2018.jpg",
+        "sha256": "8dc0df34857c7652b96f13a1ea316484d2a2f1454d3dc53224d9f2f472d9e65e",
+        "screen": {
+          "file": "gum-2-photo-fallback-1350x875.jpg",
+          "bytes": 190682,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "fa6d7fa84474ba33145e44cb8c4ef412c8013a4bb41a3e72f9510715037b3f87"
+        }
+      },
+      "pointerAndKeyboardTo": "3",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=gum&angle=3#gum",
+      "angle": "3",
+      "title": "Вдоль улицы Ленина",
+      "hint": "За поворотом витрины заканчиваются раньше. Сверьте фронтоны и верхний выступ короткого крыла на фото угла.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Вдоль витрин →",
+          "to": "4",
+          "pos": [
+            955.6875,
+            90.953125,
+            132,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "3cbb42c4e6452596faab6fe80ae414371222924e99cd7904ee5d4fd8d2563d78",
+      "screen": {
+        "file": "gum-3-day-fallback-1350x875.jpg",
+        "bytes": 161183,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "aee7950d27c85c47609e1e5f3cac31e6d8520fbf9ccf73dc66fbe21dbb97ac4c"
+      },
+      "photo": {
+        "width": 1000,
+        "height": 750,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C_21_%282%29.jpg",
+        "credit": "Короткое крыло и угол зимой\nThis is Andy · 2018 · CC BY-SA 4.0\n\nАвторский снимок 2816×2112 от 7 января 2018. Для приложения использована уменьшенная копия 1000×750; кадр целиком, без ретуши. · Оригинал",
+        "title": "Короткое крыло и угол зимой",
+        "asset": "gallery/gum-2018.jpg",
+        "sha256": "060a30c5c86d4bd73109cb1913978281fbfc1e4b0dd9530a8febc0b35be3ffa7",
+        "screen": {
+          "file": "gum-3-photo-fallback-1350x875.jpg",
+          "bytes": 180154,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "fba2c06c092c744aa2a3fa5ca5a288021febbc0bd06e2be0a9169b25ff52921c"
+        }
+      },
+      "pointerAndKeyboardTo": "4",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=gum&angle=4#gum",
+      "angle": "4",
+      "title": "Вдоль витрин",
+      "hint": "Идите взглядом от ближнего каменного простенка к входу: стекло и фонари расположены в разных плоскостях.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К трём аркам →",
+          "to": "5",
+          "pos": [
+            1142.6875,
+            68.953125,
+            128,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "879ae1628bba3e79eaade87a6289f5b4eb74dfd47d200dd71e59b3faeb7f6b9f",
+      "screen": {
+        "file": "gum-4-day-fallback-1350x875.jpg",
+        "bytes": 163728,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "88120d347e076ccd234cef5afdd7a9b51c128f492cc641b8ef6e44e55f6ea1fd"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_-_panoramio_%28504%29.jpg",
+        "credit": "Простенок между витринами\nSvetlov Artem · 2014 · CC BY 3.0\n\nСлева на переднем плане выступающая опора, по фасаду уходят в глубину лампы и витрины. JPEG уменьшен с сохранением пропорций; без кадрирования. · Оригинал",
+        "title": "Простенок между витринами",
+        "asset": "gallery/gum-detail.jpg",
+        "sha256": "1e7bf7fd2a49f4508ad3d33c2cf0418cffbead464efbc29d97c5f288660369c1",
+        "screen": {
+          "file": "gum-4-photo-fallback-1350x875.jpg",
+          "bytes": 238232,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "e4f856f5f1f2b4ecdce25030614b8f235431d0b337d9a7ddf7628fc6b94215ae"
+        }
+      },
+      "pointerAndKeyboardTo": "5",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=gum&angle=5#gum",
+      "angle": "5",
+      "title": "Перед входом",
+      "hint": "Три арки стоят в ряд. Внизу светлая кромка тротуара подходит к дверям; выше проходит надпись.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Взгляд вверх →",
+          "to": "6",
+          "pos": [
+            1142.6875,
+            68.953125,
+            129,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "c551b0875e234400be3a74ef8726103d141032208d3af3885fd8fb843fea0fbf",
+      "screen": {
+        "file": "gum-5-day-fallback-1350x875.jpg",
+        "bytes": 147338,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "0303b672fa3951b012706a64aaa2f010058a8d56b431180a0ae9747acbfd7575"
+      },
+      "photo": {
+        "width": 991,
+        "height": 1000,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_-_panoramio_%28499%29.jpg",
+        "credit": "По проспекту к трём аркам\nSvetlov Artem · 2014 · CC BY 3.0\n\nДлинная стена слева; впереди по ходу тротуара видны три арки входа. JPEG уменьшен с сохранением пропорций; без кадрирования. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "По проспекту к трём аркам",
+        "asset": "gallery/gum-entry-crop.jpg",
+        "sha256": "51c4d569dd8d202ec65f2fb4a04d9a77a76f6249522136ea2a7e4f33bd7eaa01",
+        "screen": {
+          "file": "gum-5-photo-fallback-1350x875.jpg",
+          "bytes": 213120,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "60b484500d01c6f0bfabfe014f4a7f5b657379321d6432b3cede4317b830661d"
+        }
+      },
+      "pointerAndKeyboardTo": "6",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=gum&angle=6#gum",
+      "angle": "6",
+      "title": "Взгляд вверх: круглые окна",
+      "hint": "Найдите круглое окно между узкими стойками. По бокам от него выступают небольшие керамические фигуры.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К углу →",
+          "to": "1",
+          "pos": [
+            1142.6875,
+            68.953125,
+            83,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "a9bef0adde593d726afbfb8797c8f91adb811f0d0b89bb9db49e9862dcdf4fa5",
+      "screen": {
+        "file": "gum-6-day-fallback-1350x875.jpg",
+        "bytes": 156325,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "db53486b7932f94aab19449fda27b3406a961c77de2653182ba16da32a66fa28"
+      },
+      "photo": {
+        "width": 940,
+        "height": 605,
+        "source": "https://commons.wikimedia.org/wiki/File:Independence-Lenin_Minsk_2.jpg",
+        "credit": "ГУМ\nHomoatrox · 2012 · CC BY-SA 3.0\n\nПерекрёсток и два крыла, 23 января 2012. Автор указывает Photoshop. В проекте копия уменьшена; отдельные детали показаны как фрагменты исходного кадра. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "ГУМ",
+        "asset": "gallery/gum-oculi-crop.jpg",
+        "sha256": "d9024373a4c8b5675c508173b3b0e8867ae178cac648a389ea5c82edef14ddc9",
+        "screen": {
+          "file": "gum-6-photo-fallback-1350x875.jpg",
+          "bytes": 150977,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "bd31a0752dc964b75023ae1e8ab86f0606e70e170007633867f55033a8e518ec"
+        }
+      },
+      "pointerAndKeyboardTo": "1",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=gum&time=night#gum",
+      "angle": "1",
+      "title": "Угол проспекта и Ленина",
+      "hint": "Длинное крыло уходит влево, короткое вправо. Проследите, как карнизы огибают угол.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К проспекту →",
+          "to": "2",
+          "pos": [
+            1142.6875,
+            68.953125,
+            123,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "4ad82b1304a3458956f3296c86bace95d9a9ef0fe973c09a31d78102d47e3009",
+      "screen": {
+        "file": "gum-1-night-fallback-1350x875.jpg",
+        "bytes": 161666,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "e207e000a94b010f2fbf88ad0075f56300c45f9c7224fa4a7323b5e2a49e9142"
+      },
+      "photo": {
+        "width": 960,
+        "height": 585,
+        "source": "https://commons.wikimedia.org/wiki/File:Independence-Lenin_Minsk_2.jpg",
+        "credit": "ГУМ\nHomoatrox · 2012 · CC BY-SA 3.0\n\nПерекрёсток и два крыла, 23 января 2012. Автор указывает Photoshop. В проекте копия уменьшена; отдельные детали показаны как фрагменты исходного кадра. · Оригинал",
+        "title": "ГУМ",
+        "asset": "photos/gum.jpg",
+        "sha256": "a0506260b742e8bf8d96fbf9274c721bf777ba4f46eb06f12672b40486b864f2"
+      }
+    },
+    {
+      "url": "?visit=gum&time=night&angle=2#gum",
+      "angle": "2",
+      "title": "Фасад на проспекте",
+      "hint": "Найдите три тёмные арки в центре нижнего ряда. Над ними повторяются круглые окна.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К улице Ленина →",
+          "to": "3",
+          "pos": [
+            955.6875,
+            90.953125,
+            145,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "99cb53168eae311ebf3d0ebfb5d0a6595f0be896d3c2f39b0c06d555c6664f45",
+      "screen": {
+        "file": "gum-2-night-fallback-1350x875.jpg",
+        "bytes": 148354,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "347f18308fb30a21d22f41effe3b7b8d9108a96474d00ebe502e7474e878116d"
+      },
+      "photo": {
+        "width": 1000,
+        "height": 753,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C_21_%281%29.jpg",
+        "credit": "Длинное крыло с другой стороны\nThis is Andy · 2018 · CC BY-SA 4.0\n\nThis is Andy, 7 января 2018 года. Уменьшенная копия 1000×753 с исходного кадра 2778×2091, без кадрирования. · Оригинал",
+        "title": "Длинное крыло с другой стороны",
+        "asset": "gallery/gum-avenue-2018.jpg",
+        "sha256": "8dc0df34857c7652b96f13a1ea316484d2a2f1454d3dc53224d9f2f472d9e65e"
+      }
+    },
+    {
+      "url": "?visit=gum&time=night&angle=3#gum",
+      "angle": "3",
+      "title": "Вдоль улицы Ленина",
+      "hint": "За поворотом витрины заканчиваются раньше. Сверьте фронтоны и верхний выступ короткого крыла на фото угла.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Вдоль витрин →",
+          "to": "4",
+          "pos": [
+            955.6875,
+            90.953125,
+            132,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "d3e54a638f3c1d308c35c04bde87679b5db5ab5c2d4c39679be4df96ba9667c5",
+      "screen": {
+        "file": "gum-3-night-fallback-1350x875.jpg",
+        "bytes": 156348,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "02d9716985e2b7d52b1a347d75b2dcae6127c9696dc817e53929f1466c04164a"
+      },
+      "photo": {
+        "width": 1000,
+        "height": 750,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2C_21_%282%29.jpg",
+        "credit": "Короткое крыло и угол зимой\nThis is Andy · 2018 · CC BY-SA 4.0\n\nАвторский снимок 2816×2112 от 7 января 2018. Для приложения использована уменьшенная копия 1000×750; кадр целиком, без ретуши. · Оригинал",
+        "title": "Короткое крыло и угол зимой",
+        "asset": "gallery/gum-2018.jpg",
+        "sha256": "060a30c5c86d4bd73109cb1913978281fbfc1e4b0dd9530a8febc0b35be3ffa7"
+      }
+    },
+    {
+      "url": "?visit=gum&time=night&angle=4#gum",
+      "angle": "4",
+      "title": "Вдоль витрин",
+      "hint": "Идите взглядом от ближнего каменного простенка к входу: стекло и фонари расположены в разных плоскостях.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К трём аркам →",
+          "to": "5",
+          "pos": [
+            1142.6875,
+            68.953125,
+            128,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "2ed419b5984abc1f882a0cbc8adb8972d39c8554c3837d230997305d6c66feef",
+      "screen": {
+        "file": "gum-4-night-fallback-1350x875.jpg",
+        "bytes": 149142,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "00666f8a9d8a1bb712f98b962066ce3ceccdf6d89e716d18bf057ba5e64c093c"
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_-_panoramio_%28504%29.jpg",
+        "credit": "Простенок между витринами\nSvetlov Artem · 2014 · CC BY 3.0\n\nСлева на переднем плане выступающая опора, по фасаду уходят в глубину лампы и витрины. JPEG уменьшен с сохранением пропорций; без кадрирования. · Оригинал",
+        "title": "Простенок между витринами",
+        "asset": "gallery/gum-detail.jpg",
+        "sha256": "1e7bf7fd2a49f4508ad3d33c2cf0418cffbead464efbc29d97c5f288660369c1"
+      }
+    },
+    {
+      "url": "?visit=gum&time=night&angle=5#gum",
+      "angle": "5",
+      "title": "Перед входом",
+      "hint": "Три арки стоят в ряд. Внизу светлая кромка тротуара подходит к дверям; выше проходит надпись.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Взгляд вверх →",
+          "to": "6",
+          "pos": [
+            1142.6875,
+            68.953125,
+            129,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "7f07bea13353ab277adb2b5fd49659b036096babd4294ec89e63097c82370df4",
+      "screen": {
+        "file": "gum-5-night-fallback-1350x875.jpg",
+        "bytes": 145269,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "a867ed92ea36dee1339d28c23f9cd76960248fb54794be6a4ed10e382dc90da7"
+      },
+      "photo": {
+        "width": 991,
+        "height": 1000,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk%2C_Belarus_-_panoramio_%28499%29.jpg",
+        "credit": "По проспекту к трём аркам\nSvetlov Artem · 2014 · CC BY 3.0\n\nДлинная стена слева; впереди по ходу тротуара видны три арки входа. JPEG уменьшен с сохранением пропорций; без кадрирования. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "По проспекту к трём аркам",
+        "asset": "gallery/gum-entry-crop.jpg",
+        "sha256": "51c4d569dd8d202ec65f2fb4a04d9a77a76f6249522136ea2a7e4f33bd7eaa01"
+      }
+    },
+    {
+      "url": "?visit=gum&time=night&angle=6#gum",
+      "angle": "6",
+      "title": "Взгляд вверх: круглые окна",
+      "hint": "Найдите круглое окно между узкими стойками. По бокам от него выступают небольшие керамические фигуры.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К углу →",
+          "to": "1",
+          "pos": [
+            1142.6875,
+            68.953125,
+            83,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "281b7af84020c3f4ea2915aca18caf1098d37232bc4cd1d9082fe7abf650dbe7",
+      "screen": {
+        "file": "gum-6-night-fallback-1350x875.jpg",
+        "bytes": 150756,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "adaa4b8e116bb125142d8280ec3166b9ce07be34db3437e3c70d8360bf8d4afa"
+      },
+      "photo": {
+        "width": 940,
+        "height": 605,
+        "source": "https://commons.wikimedia.org/wiki/File:Independence-Lenin_Minsk_2.jpg",
+        "credit": "ГУМ\nHomoatrox · 2012 · CC BY-SA 3.0\n\nПерекрёсток и два крыла, 23 января 2012. Автор указывает Photoshop. В проекте копия уменьшена; отдельные детали показаны как фрагменты исходного кадра. Фрагмент оригинала, не другая точка съёмки. · Оригинал",
+        "title": "ГУМ",
+        "asset": "gallery/gum-oculi-crop.jpg",
+        "sha256": "d9024373a4c8b5675c508173b3b0e8867ae178cac648a389ea5c82edef14ddc9"
+      }
+    }
+  ],
+  "consoleExceptions": [],
+  "captureRequested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "engine": "159.0.8154.112",
+  "browserDiagnostics": [],
+  "firstDrawWaitSeconds": 0.158,
+  "manualDragVerified": false,
+  "routeBefore": {
+    "url": "?walk=avenue#gum",
+    "d": 1047.52420927022,
+    "title": "ГУМ",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "bd3562df13dfa5b451479dad9359b74e72e19f24c863ee8eaa2a78c7af84fed9"
+  },
+  "routeAfter": {
+    "url": "?walk=avenue#gum",
+    "d": 1047.52420927022,
+    "title": "ГУМ",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "bd3562df13dfa5b451479dad9359b74e72e19f24c863ee8eaa2a78c7af84fed9"
+  },
+  "success": true
+}

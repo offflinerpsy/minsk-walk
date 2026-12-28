@@ -1,0 +1,164 @@
+{
+  "release": "269b35254fdd5a49c4946814f6622916622898e6e15ceaa390118c2a7ba9cfdb",
+  "profiles": [
+    {
+      "width": 390,
+      "height": 844,
+      "rows": [
+        {
+          "requested": "?visit=gum&angle=1#gum",
+          "posterSHA256": "2ac8c0356ae79cb20aa502314ea72e01b82b24d7ecfa8845f7f5ce1eaf17b353",
+          "angle": 1,
+          "title": "Угол проспекта и Ленина",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К проспекту →"
+          ],
+          "url": "?visit=gum#gum"
+        },
+        {
+          "requested": "?visit=gum&angle=2#gum",
+          "posterSHA256": "66fce737f4823bbcf33b9b9b9c4243157100f8cb25f7bca35399e308b2396d24",
+          "angle": 2,
+          "title": "Фасад на проспекте",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К улице Ленина →"
+          ],
+          "url": "?visit=gum&angle=2#gum"
+        },
+        {
+          "requested": "?visit=gum&angle=3#gum",
+          "posterSHA256": "3cbb42c4e6452596faab6fe80ae414371222924e99cd7904ee5d4fd8d2563d78",
+          "angle": 3,
+          "title": "Вдоль улицы Ленина",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Вдоль витрин →"
+          ],
+          "url": "?visit=gum&angle=3#gum"
+        },
+        {
+          "requested": "?visit=gum&angle=4#gum",
+          "posterSHA256": "879ae1628bba3e79eaade87a6289f5b4eb74dfd47d200dd71e59b3faeb7f6b9f",
+          "angle": 4,
+          "title": "Вдоль витрин",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К трём аркам →"
+          ],
+          "url": "?visit=gum&angle=4#gum"
+        },
+        {
+          "requested": "?visit=gum&angle=5#gum",
+          "posterSHA256": "c551b0875e234400be3a74ef8726103d141032208d3af3885fd8fb843fea0fbf",
+          "angle": 5,
+          "title": "Перед входом",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Взгляд вверх →"
+          ],
+          "url": "?visit=gum&angle=5#gum"
+        },
+        {
+          "requested": "?visit=gum&angle=6#gum",
+          "posterSHA256": "a9bef0adde593d726afbfb8797c8f91adb811f0d0b89bb9db49e9862dcdf4fa5",
+          "angle": 6,
+          "title": "Взгляд вверх: круглые окна",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К углу →"
+          ],
+          "url": "?visit=gum&angle=6#gum"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "rows": [
+        {
+          "requested": "?visit=gum&angle=1#gum",
+          "posterSHA256": "2ac8c0356ae79cb20aa502314ea72e01b82b24d7ecfa8845f7f5ce1eaf17b353",
+          "angle": 1,
+          "title": "Угол проспекта и Ленина",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К проспекту →"
+          ],
+          "url": "?visit=gum#gum"
+        },
+        {
+          "requested": "?visit=gum&angle=2#gum",
+          "posterSHA256": "66fce737f4823bbcf33b9b9b9c4243157100f8cb25f7bca35399e308b2396d24",
+          "angle": 2,
+          "title": "Фасад на проспекте",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К улице Ленина →"
+          ],
+          "url": "?visit=gum&angle=2#gum"
+        },
+        {
+          "requested": "?visit=gum&angle=3#gum",
+          "posterSHA256": "3cbb42c4e6452596faab6fe80ae414371222924e99cd7904ee5d4fd8d2563d78",
+          "angle": 3,
+          "title": "Вдоль улицы Ленина",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Вдоль витрин →"
+          ],
+          "url": "?visit=gum&angle=3#gum"
+        },
+        {
+          "requested": "?visit=gum&angle=4#gum",
+          "posterSHA256": "879ae1628bba3e79eaade87a6289f5b4eb74dfd47d200dd71e59b3faeb7f6b9f",
+          "angle": 4,
+          "title": "Вдоль витрин",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К трём аркам →"
+          ],
+          "url": "?visit=gum&angle=4#gum"
+        },
+        {
+          "requested": "?visit=gum&angle=5#gum",
+          "posterSHA256": "c551b0875e234400be3a74ef8726103d141032208d3af3885fd8fb843fea0fbf",
+          "angle": 5,
+          "title": "Перед входом",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Взгляд вверх →"
+          ],
+          "url": "?visit=gum&angle=5#gum"
+        },
+        {
+          "requested": "?visit=gum&angle=6#gum",
+          "posterSHA256": "a9bef0adde593d726afbfb8797c8f91adb811f0d0b89bb9db49e9862dcdf4fa5",
+          "angle": 6,
+          "title": "Взгляд вверх: круглые окна",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К углу →"
+          ],
+          "url": "?visit=gum&angle=6#gum"
+        }
+      ],
+      "exceptions": []
+    }
+  ],
+  "browser": "159.0.8154.112"
+}
