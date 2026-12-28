@@ -1,3 +1,4 @@
+import { zybStreetElevation } from './zybFront.js'
 import { architecturalLight } from './lighting.js'
 import { independenceLight } from './independenceLight.js'
 import { stationHallLight } from './stationHall.js'
@@ -214,6 +215,8 @@ function styleFor(b, r) {
     wall = 0xe4d6c3
     roof = 0x7d4235
   }
+  if (id === 386718948) { roof = 0x6e6268; wall = 0xcac6bb }
+  if (id === 78411554) { roof = 0x635654; wall = 0xd1c4a1 }
   if (id === riverHouseID) {
     wall = 0xf1cea2
     roof = 0x7b5546
@@ -291,9 +294,9 @@ function block(b, shell, trim, facades) {
         mx = (x + X) / 2,
         mz = (z + Z) / 2
       const study = loop === outline && elevation(id, length, u, v)
-      const model = study
+      const model = (loop === outline && zybStreetElevation(id, length,u,v,(a,d)=>ground(mx-u*a+v*d,mz-v*a-u*d)-base)) || (study
         ? makeElevation(study, length)
-        : loop === outline && avenueElevation(id, length, u, v, height)
+        : loop === outline && avenueElevation(id, length, u, v, height))
       if (model) {
         model.position.set(mx, base, mz)
         model.rotation.y = Math.atan2(v, -u)

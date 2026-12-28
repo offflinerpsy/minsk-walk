@@ -4,7 +4,7 @@ import { visits, pairedView, visitFor } from '../src/visitData.js'
 import { locations, projectSpot, stillLens } from '../src/visitSpots.js'
 
 for (const [id, scenes] of Object.entries(locations)) {
-  test(id + ' labels lead to valid views and sit inside the matching day / night frame', () => {
+  test(id + ' links reach valid views and spatial pins sit inside the matching day/night frame', () => {
     const v = visitFor(id)
     assert.ok(v)
     for (const [index, spots] of Object.entries(scenes)) {
@@ -12,6 +12,9 @@ for (const [id, scenes] of Object.entries(locations)) {
       for (const spot of spots) {
         assert.ok(spot.label.length && v.views[spot.to - 1])
         assert.notEqual(+index, spot.to)
+        // Guide links have no projected location: they live in the side panel.
+        // Their visibility and mouse/keyboard operation are tested in the browser.
+        if (spot.guide) { assert.equal(spot.guide,true); continue }
         const p = projectSpot(v, spot, lens)
         assert.ok(Math.abs(p.x) < 0.96 && Math.abs(p.y) < 0.94 && p.z > 0 && p.z < 1, spot.label)
         // Turning around must not place a clickable marker on the far side.

@@ -1,0 +1,234 @@
+{
+  "id": "zybitskaya",
+  "quiet": true,
+  "intro": "Внизу Музыкального уклон внезапно сменяется почти продольной улицей. Поверните голову в обе стороны: низкие крыши на одной стороне и тёмные мансарды на другой запоминаются лучше номера дома.",
+  "chapters": [
+    {
+      "title": "Что действительно старше",
+      "text": "На листе 1863 года изображён проект двух каменных домов на углу Зыбицкой и Волоцкой. У него есть архивный шифр, но это чертёж, а не снимок сегодняшней стены. Он подтверждает, что улица и застройка в этом месте существовали как предмет планирования, а не возраст стоящих перед вами домов.",
+      "source": 0,
+      "also": [
+        1
+      ]
+    },
+    {
+      "title": "Поднимите взгляд от витрин",
+      "text": "На северной стороне светлая стена переходит в крутой тёмный скат. В нём два ряда окон; светлая вертикальная вставка с небольшим фронтоном разрезает их. На другой стороне свет падает на намного более низкую кровлю. Такой перепад виден на снимках 2019 и 2020 годов.",
+      "source": 2,
+      "also": [
+        3
+      ],
+      "illustration": "gallery/zyb-s07.jpg"
+    },
+    {
+      "title": "Между двумя навесами",
+      "text": "Внизу лучше виден масштаб улицы: один навес тёмный, соседний светлее, а между ними нет крытой галереи. Сравните со снимком и подойдите к двери. Здесь мы останавливаемся: по наружной фотографии нельзя восстановить, что за стеклом.",
+      "source": 2,
+      "illustration": "gallery/zyb-s08.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "1863 · проект двух каменных домов; НГА Беларуси, ф. 1477, оп. 1, д. 1561, л. 22",
+      "url": "https://commons.wikimedia.org/wiki/File:Miensk,_Zybickaja-Va%C5%82ockaja,_Va%C5%84kovi%C4%8D._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA,_%D0%97%D1%8B%D0%B1%D1%96%D1%86%D0%BA%D0%B0%D1%8F-%D0%92%D0%B0%D0%BB%D0%BE%D1%86%D0%BA%D0%B0%D1%8F,_%D0%92%D0%B0%D0%BD%D1%8C%D0%BA%D0%BE%D0%B2%D1%96%D1%87_(1863).jpg"
+    },
+    {
+      "title": "Белорусский союз архитекторов · Возрождение исторического центра Минска, с. 57",
+      "url": "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=57"
+    },
+    {
+      "title": "Homoatrox · северная застройка и кровли, 12 августа 2019",
+      "url": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p08.jpg"
+    },
+    {
+      "title": "Homoatrox · обратный уличный вид, 24 февраля 2020",
+      "url": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk,_February_2020)_p1.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Zybitskaya Street · начало главы 43:33",
+      "publisher": "Moscow and Beyond – 4K Walks",
+      "url": "https://www.youtube.com/watch?v=0uct93h_Igs&t=2613s"
+    }
+  ],
+  "photos": [
+    {
+      "id": "zyb-f1",
+      "photo": "gallery/zyb-f1.jpg",
+      "title": "Зимний взгляд с востока",
+      "alt": "Низкие скаты и выступающие фронтоны слева при взгляде вдоль Зыбицкой.",
+      "caption": "24 февраля 2020. С этого конца хорошо видно, насколько низкая южная сторона.",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk,_February_2020)_p1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Zybickaja_street_(Minsk,_February_2020)_p1.jpg",
+      "year": 2020,
+      "date": "2020-02-24"
+    },
+    {
+      "id": "zyb-s05",
+      "photo": "gallery/zyb-s05.jpg",
+      "title": "Мансарды в перспективе",
+      "alt": "По правой стороне перспективы идут витрины под навесами и два ряда окон в скате.",
+      "caption": "12 августа 2019. Снимок с восточной части улицы. Тёмные и светлые навесы отмечают линию тротуара.",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p05.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Zybickaja_street_(Minsk)_p05.jpg",
+      "year": 2019,
+      "date": "2019-08-12"
+    },
+    {
+      "id": "zyb-s07",
+      "photo": "gallery/zyb-s07.jpg",
+      "title": "Две стороны улицы",
+      "alt": "На ближнем плане пологая крыша невысокого ряда; за ней выше мансарда с двумя ярусами окон.",
+      "caption": "Снято выше уровня улицы: это сопоставление силуэтов, а не точная точка прогулки.",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p07.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Zybickaja_street_(Minsk)_p07.jpg",
+      "year": 2019,
+      "date": "2019-08-12"
+    },
+    {
+      "id": "zyb-s08",
+      "photo": "gallery/zyb-s08.jpg",
+      "title": "Фронт северного ряда",
+      "alt": "Между тёмным и бежевым навесами внизу видны дверные проёмы и вывески.",
+      "caption": "12 августа 2019. Снимок сверху; за навесами нельзя надёжно определить все размеры и материалы порога.",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_p08.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Zybickaja_street_(Minsk)_p08.jpg",
+      "year": 2019,
+      "date": "2019-08-12"
+    },
+    {
+      "id": "music-downhill",
+      "photo": "gallery/zyb-music.jpg",
+      "title": "Вниз мимо дома №3",
+      "alt": "Угловая стена охристого дома слева и козырьки дальше по переулку, мощение идёт вниз.",
+      "caption": "Тот же спуск к реке, снятый выше по переулку. Это направление подхода, а не точка выхода на улицу.",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg",
+      "year": 2019,
+      "date": "2019-08-12"
+    }
+  ],
+  "views": [
+    {
+      "title": "Выход из Музыкального",
+      "detail": "Спуститесь до развилки. За поперечной улицей поднимается светлый дом с более тёмным верхом.",
+      "match": "gallery/zyb-music.jpg",
+      "pose": [
+        189.99,
+        190,
+        1.68,
+        216,
+        163,
+        3.85
+      ]
+    },
+    {
+      "title": "От запада к востоку",
+      "detail": "За поворотом линия карнизов уходит вправо. Напротив высоких домов у мостовой остаётся низкий ряд.",
+      "match": "photos/zybitskaya.jpg",
+      "pose": [
+        10.19,
+        104.18,
+        1.68,
+        103,
+        118.8,
+        3.55
+      ]
+    },
+    {
+      "title": "С востока обратно",
+      "detail": "Слева от вас низкие крыши; высокий ряд теперь справа. Два направления не являются зеркальными копиями.",
+      "match": "gallery/zyb-f1.jpg",
+      "pose": [
+        275,
+        197.9,
+        1.68,
+        187,
+        160.0,
+        3.6
+      ]
+    },
+    {
+      "title": "Светлый фасад прямо",
+      "detail": "Найдите светлую вертикальную вставку с фронтоном. По обе стороны от неё окна врезаны прямо в крутой металлический скат.",
+      "match": "gallery/zyb-s08.jpg",
+      "pose": [
+        185.466,
+        158.732,
+        1.68,
+        193.9,
+        139.5,
+        6.1
+      ],
+      "minFov": 69
+    },
+    {
+      "title": "Ряд под углом",
+      "detail": "В косом виде заметны выступ галереи, два разных навеса и глубина тёмных оконных проёмов.",
+      "match": "gallery/zyb-s05.jpg",
+      "pose": [
+        225.5,
+        169.8,
+        1.68,
+        194.5,
+        140.5,
+        5.4
+      ],
+      "minFov": 60
+    },
+    {
+      "title": "К витрине",
+      "detail": "Подойдите к витрине рядом с проходом между навесами. Стойка рамы находится глубже светлого края стены.",
+      "match": "gallery/zyb-s08.jpg",
+      "pose": [
+        191.212,
+        146.128,
+        1.66,
+        192.801,
+        139.018,
+        1.58
+      ],
+      "compareCrop": "gallery/zyb-shop-detail.jpg",
+      "compareAlt": "Фрагмент p08: тёмный навес, витрина и ряд входов за террасой.",
+      "minFov": 64
+    },
+    {
+      "title": "Дверь между навесами",
+      "detail": "Взгляд с мощения, до самого порога. Проход заканчивается у стекла: интерьер по этим снимкам не восстанавливался.",
+      "match": "gallery/zyb-s08.jpg",
+      "pose": [
+        194.903,
+        146.874,
+        1.65,
+        196.414,
+        140.242,
+        1.05
+      ],
+      "compareCrop": "gallery/zyb-door-detail.jpg",
+      "compareAlt": "Фрагмент p08: дверной участок между тёмной и светлой террасами.",
+      "minFov": 62
+    }
+  ],
+  "heroDetails": {
+    "year": 2019,
+    "date": "2019-10-16",
+    "caption": "16 октября 2019 года. Смотреть с запада на восток: справа перспектива заворачивает вместе с улицей. Уменьшенная копия; автор Homoatrox.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/Zybickaja_street_(Minsk)_October_2019.jpg"
+  }
+}
