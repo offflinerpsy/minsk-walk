@@ -121,23 +121,6 @@ export function front(id) {
     round(0, 5.95, 1.76, 1.66, glass)
     box(0, 4.99, 1.88, 4, 1.8, 0.1, milk)
     for (let i = -1; i <= 1; i++) box(i * 0.65, 6.56, 1.86, 0.1, 1.45, 0.12, milk)
-  } else {
-    box(0, 5.2, 0, 17.48, 12, 0.44, 0xdbcac2)
-    pediment(13.6, 2.7, 11.2, -0.1, milk)
-    for (let i = -2; i <= 2; i++) {
-      let x = i * 3.24
-      for (let y of [1.76, 5.58, 9.43]) window(x, y, 1.42, 2.1)
-    }
-    for (let y of [3.47, 7, 11]) box(0, y, 0.26, 17.66, 0.22, 0.65, milk)
-    box(0, 2, 0.5, 2, 4, 0.32, wood)
-    round(0, 6.5, 0.48, 1.19, milk)
-    round(0, 6.5, 0.57, 0.9, glass)
-    for (let i of [-1.65, 1.65]) pillar(i, 6.8, 0.65, 0.22)
-    for (let i of [-1, 1]) {
-      box(i, 3.85, 1.25, 0.82, 0.08, 0.1, iron)
-      box(i * 1.4, 4.1, 1.25, 0.39, 0.6, 0.39, 0xffefbf)
-      box(i * 1.4, 4.47, 1.25, 0.5, 0.15, 0.5, iron)
-    }
   }
   return g
 }

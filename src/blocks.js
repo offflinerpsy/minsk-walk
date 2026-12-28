@@ -11,12 +11,12 @@ import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
 import { extra } from './extra.js'
 import { front } from './fronts.js'
+import { musicLaneElevation } from './musicLane.js'
 import { elevation, makeElevation, museumID, riverHouseID } from './oldfront.js'
 const fronts = new Map([
   [25387321, [-110.75, 312.75, -1.073]],
   [25327537, [-16.3, 249.23, -1.832]],
   [25327517, [205.5, 222.6, 0.806]],
-  [25327511, [168.7, 207.6, 0.684]],
 ])
 const unique = new Map([
   [25387231, ['hall', 38.91, 25.04, -58.54, 382.75, -2.66965]],
@@ -214,6 +214,8 @@ function styleFor(b, r) {
     wall = 0xe4d6c3
     roof = 0x7d4235
   }
+  if (id === 25327511) { roof = 0x527a67; wall = 0xe3d7cf }
+  if (id === 25327528) { roof = 0x894238; wall = 0xf2ede2 }
   if (id === riverHouseID) {
     wall = 0xf1cea2
     roof = 0x7b5546
@@ -263,6 +265,8 @@ function block(b, shell, trim, facades) {
     height = 5.4
     levels = 1
   }
+  if (id === 25327509) height = 6.4
+  if (id === 25327528) height = 6.45
   if (id === museumID) height = 9.2
   const base = ground(b.cx, b.cz) + (id === museumID ? 0.46 : 0),
     top = base + height
@@ -291,9 +295,10 @@ function block(b, shell, trim, facades) {
         mx = (x + X) / 2,
         mz = (z + Z) / 2
       const study = loop === outline && elevation(id, length, u, v)
-      const model = study
+      const lane = loop === outline && musicLaneElevation(id,x,z,X,Z,base)
+      const model = lane || (study
         ? makeElevation(study, length)
-        : loop === outline && avenueElevation(id, length, u, v, height)
+        : loop === outline && avenueElevation(id, length, u, v, height))
       if (model) {
         model.position.set(mx, base, mz)
         model.rotation.y = Math.atan2(v, -u)

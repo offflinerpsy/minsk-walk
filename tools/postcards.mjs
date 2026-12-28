@@ -23,10 +23,11 @@ const visit = process.env.VISIT
 const monuments = visits.filter((v) => visit === 'all' || v.id === visit)
 if (visit && !monuments.length) throw Error('Unknown visit')
 const views = visit
-  ? monuments.flatMap(({ id, views }) =>
+  ? monuments.flatMap(({ id, views, quiet }) =>
       views.map((s, i) => ({
         id: id + '-' + (i + 1),
         pose: s.pose,
+        quiet: !!quiet,
         air: s.pose[2] > 5 && !s.interior,
       })),
     )

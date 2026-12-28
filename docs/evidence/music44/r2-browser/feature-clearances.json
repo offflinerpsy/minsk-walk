@@ -1,0 +1,514 @@
+[
+  {
+    "view": 1,
+    "feature": "threshold",
+    "display": "390 static",
+    "x": [
+      182.5,
+      204.9
+    ],
+    "y": [
+      213.4,
+      216.6
+    ],
+    "gapToTextPx": 84.1,
+    "gapToArrowsPx": 87.3,
+    "gapToGradientTopPx": 28.1
+  },
+  {
+    "view": 3,
+    "feature": "paving",
+    "display": "390 static",
+    "x": [
+      212.3,
+      220.3
+    ],
+    "y": [
+      206.9,
+      219.7
+    ],
+    "gapToTextPx": 81.0,
+    "gapToArrowsPx": 84.2,
+    "gapToGradientTopPx": 25.0
+  },
+  {
+    "view": 3,
+    "feature": "canopy",
+    "display": "390 static",
+    "x": [
+      164.0,
+      228.6
+    ],
+    "y": [
+      104.8,
+      132.3
+    ],
+    "gapToTextPx": 168.4,
+    "gapToArrowsPx": 171.6,
+    "gapToGradientTopPx": 112.4
+  },
+  {
+    "view": 5,
+    "feature": "threshold",
+    "display": "390 static",
+    "x": [
+      169.4,
+      216.9
+    ],
+    "y": [
+      229.5,
+      237.6
+    ],
+    "gapToTextPx": 63.1,
+    "gapToArrowsPx": 66.3,
+    "gapToGradientTopPx": 7.1
+  },
+  {
+    "view": 5,
+    "feature": "lamps",
+    "display": "390 static",
+    "x": [
+      170.0,
+      215.2
+    ],
+    "y": [
+      164.4,
+      168.2
+    ],
+    "gapToTextPx": 132.5,
+    "gapToArrowsPx": 135.7,
+    "gapToGradientTopPx": 76.5
+  },
+  {
+    "view": 5,
+    "feature": "arch",
+    "display": "390 static",
+    "x": [
+      178.0,
+      211.5
+    ],
+    "y": [
+      102.7,
+      166.2
+    ],
+    "gapToTextPx": 134.5,
+    "gapToArrowsPx": 137.7,
+    "gapToGradientTopPx": 78.5
+  },
+  {
+    "view": 8,
+    "feature": "paving",
+    "display": "390 static",
+    "x": [
+      206.2,
+      221.8
+    ],
+    "y": [
+      208.0,
+      221.8
+    ],
+    "gapToTextPx": 79.0,
+    "gapToArrowsPx": 82.1,
+    "gapToGradientTopPx": 23.0
+  },
+  {
+    "view": 8,
+    "feature": "canopy",
+    "display": "390 static",
+    "x": [
+      156.5,
+      231.8
+    ],
+    "y": [
+      99.0,
+      129.1
+    ],
+    "gapToTextPx": 171.6,
+    "gapToArrowsPx": 174.8,
+    "gapToGradientTopPx": 115.6
+  },
+  {
+    "view": 1,
+    "feature": "threshold",
+    "display": "390 webgl",
+    "x": [
+      176.9,
+      209.3
+    ],
+    "y": [
+      227.5,
+      232.1
+    ],
+    "gapToTextPx": 68.6,
+    "gapToArrowsPx": 71.8,
+    "gapToGradientTopPx": 12.6
+  },
+  {
+    "view": 3,
+    "feature": "paving",
+    "display": "390 webgl",
+    "x": [
+      218.5,
+      229.4
+    ],
+    "y": [
+      216.1,
+      233.5
+    ],
+    "gapToTextPx": 67.2,
+    "gapToArrowsPx": 70.4,
+    "gapToGradientTopPx": 11.2
+  },
+  {
+    "view": 3,
+    "feature": "canopy",
+    "display": "390 webgl",
+    "x": [
+      152.9,
+      240.7
+    ],
+    "y": [
+      77.2,
+      114.6
+    ],
+    "gapToTextPx": 186.1,
+    "gapToArrowsPx": 189.3,
+    "gapToGradientTopPx": 130.1
+  },
+  {
+    "view": 5,
+    "feature": "threshold",
+    "display": "390 webgl",
+    "x": [
+      156.8,
+      227.6
+    ],
+    "y": [
+      252.9,
+      265.1
+    ],
+    "gapToTextPx": 35.6,
+    "gapToArrowsPx": 38.8,
+    "gapToGradientTopPx": -20.4
+  },
+  {
+    "view": 5,
+    "feature": "lamps",
+    "display": "390 webgl",
+    "x": [
+      157.8,
+      225.1
+    ],
+    "y": [
+      156.1,
+      161.8
+    ],
+    "gapToTextPx": 139.0,
+    "gapToArrowsPx": 142.1,
+    "gapToGradientTopPx": 83.0
+  },
+  {
+    "view": 5,
+    "feature": "arch",
+    "display": "390 webgl",
+    "x": [
+      169.7,
+      219.6
+    ],
+    "y": [
+      64.2,
+      158.8
+    ],
+    "gapToTextPx": 141.9,
+    "gapToArrowsPx": 145.1,
+    "gapToGradientTopPx": 85.9
+  },
+  {
+    "view": 8,
+    "feature": "paving",
+    "display": "390 webgl",
+    "x": [
+      210.3,
+      231.5
+    ],
+    "y": [
+      217.5,
+      236.3
+    ],
+    "gapToTextPx": 64.4,
+    "gapToArrowsPx": 67.6,
+    "gapToGradientTopPx": 8.4
+  },
+  {
+    "view": 8,
+    "feature": "canopy",
+    "display": "390 webgl",
+    "x": [
+      142.6,
+      245.1
+    ],
+    "y": [
+      69.3,
+      110.3
+    ],
+    "gapToTextPx": 190.5,
+    "gapToArrowsPx": 193.7,
+    "gapToGradientTopPx": 134.5
+  },
+  {
+    "view": 1,
+    "feature": "threshold",
+    "display": "1350 static",
+    "x": [
+      429.5,
+      482.3
+    ],
+    "y": [
+      512.7,
+      520.3
+    ],
+    "gapToTextPx": 214.2,
+    "gapToArrowsPx": 276.7,
+    "gapToGradientTopPx": 109.2
+  },
+  {
+    "view": 3,
+    "feature": "paving",
+    "display": "1350 static",
+    "x": [
+      499.7,
+      518.5
+    ],
+    "y": [
+      497.5,
+      527.6
+    ],
+    "gapToTextPx": 185.0,
+    "gapToArrowsPx": 269.4,
+    "gapToGradientTopPx": 80.0
+  },
+  {
+    "view": 3,
+    "feature": "canopy",
+    "display": "1350 static",
+    "x": [
+      386.1,
+      538.1
+    ],
+    "y": [
+      257.1,
+      321.7
+    ],
+    "gapToTextPx": 390.9,
+    "gapToArrowsPx": 475.3,
+    "gapToGradientTopPx": 285.9
+  },
+  {
+    "view": 5,
+    "feature": "threshold",
+    "display": "1350 static",
+    "x": [
+      398.6,
+      510.6
+    ],
+    "y": [
+      550.5,
+      569.8
+    ],
+    "gapToTextPx": 164.8,
+    "gapToArrowsPx": 227.2,
+    "gapToGradientTopPx": 59.8
+  },
+  {
+    "view": 5,
+    "feature": "lamps",
+    "display": "1350 static",
+    "x": [
+      400.2,
+      506.6
+    ],
+    "y": [
+      397.4,
+      406.4
+    ],
+    "gapToTextPx": 328.2,
+    "gapToArrowsPx": 390.6,
+    "gapToGradientTopPx": 223.2
+  },
+  {
+    "view": 5,
+    "feature": "arch",
+    "display": "1350 static",
+    "x": [
+      418.9,
+      497.9
+    ],
+    "y": [
+      252.1,
+      401.6
+    ],
+    "gapToTextPx": 332.9,
+    "gapToArrowsPx": 395.4,
+    "gapToGradientTopPx": 227.9
+  },
+  {
+    "view": 8,
+    "feature": "paving",
+    "display": "1350 static",
+    "x": [
+      485.5,
+      522.1
+    ],
+    "y": [
+      499.9,
+      532.4
+    ],
+    "gapToTextPx": 202.2,
+    "gapToArrowsPx": 264.6,
+    "gapToGradientTopPx": 97.2
+  },
+  {
+    "view": 8,
+    "feature": "canopy",
+    "display": "1350 static",
+    "x": [
+      368.3,
+      545.6
+    ],
+    "y": [
+      243.4,
+      314.3
+    ],
+    "gapToTextPx": 420.3,
+    "gapToArrowsPx": 482.7,
+    "gapToGradientTopPx": 315.3
+  },
+  {
+    "view": 1,
+    "feature": "threshold",
+    "display": "1350 webgl",
+    "x": [
+      416.5,
+      492.6
+    ],
+    "y": [
+      545.8,
+      556.9
+    ],
+    "gapToTextPx": 177.7,
+    "gapToArrowsPx": 240.1,
+    "gapToGradientTopPx": 72.7
+  },
+  {
+    "view": 3,
+    "feature": "paving",
+    "display": "1350 webgl",
+    "x": [
+      514.4,
+      539.9
+    ],
+    "y": [
+      519.1,
+      560.1
+    ],
+    "gapToTextPx": 152.6,
+    "gapToArrowsPx": 236.9,
+    "gapToGradientTopPx": 47.6
+  },
+  {
+    "view": 3,
+    "feature": "canopy",
+    "display": "1350 webgl",
+    "x": [
+      359.8,
+      566.7
+    ],
+    "y": [
+      192.1,
+      280.0
+    ],
+    "gapToTextPx": 432.6,
+    "gapToArrowsPx": 517.0,
+    "gapToGradientTopPx": 327.6
+  },
+  {
+    "view": 5,
+    "feature": "threshold",
+    "display": "1350 webgl",
+    "x": [
+      366.9,
+      537.6
+    ],
+    "y": [
+      609.9,
+      639.2
+    ],
+    "gapToTextPx": 95.3,
+    "gapToArrowsPx": 157.8,
+    "gapToGradientTopPx": -9.7
+  },
+  {
+    "view": 5,
+    "feature": "lamps",
+    "display": "1350 webgl",
+    "x": [
+      369.4,
+      531.6
+    ],
+    "y": [
+      376.3,
+      390.0
+    ],
+    "gapToTextPx": 344.5,
+    "gapToArrowsPx": 407.0,
+    "gapToGradientTopPx": 239.5
+  },
+  {
+    "view": 5,
+    "feature": "arch",
+    "display": "1350 webgl",
+    "x": [
+      397.9,
+      518.3
+    ],
+    "y": [
+      154.7,
+      382.8
+    ],
+    "gapToTextPx": 351.7,
+    "gapToArrowsPx": 414.2,
+    "gapToGradientTopPx": 246.7
+  },
+  {
+    "view": 8,
+    "feature": "paving",
+    "display": "1350 webgl",
+    "x": [
+      495.0,
+      544.9
+    ],
+    "y": [
+      522.4,
+      566.6
+    ],
+    "gapToTextPx": 168.0,
+    "gapToArrowsPx": 230.4,
+    "gapToGradientTopPx": 63.0
+  },
+  {
+    "view": 8,
+    "feature": "canopy",
+    "display": "1350 webgl",
+    "x": [
+      335.6,
+      576.8
+    ],
+    "y": [
+      173.5,
+      269.9
+    ],
+    "gapToTextPx": 464.7,
+    "gapToArrowsPx": 527.1,
+    "gapToGradientTopPx": 359.7
+  }
+]

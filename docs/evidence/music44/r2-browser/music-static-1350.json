@@ -1,0 +1,903 @@
+{
+  "buildSHA256": "a087ca8041fe83c7cb81eca8aaa46f0adb0f427492d4d1c6b2bf057ae3070995",
+  "slug": "music",
+  "width": 1350,
+  "height": 875,
+  "renderer": "static",
+  "engine": "Chrome Headless Shell 159.0.8154.112",
+  "routeBefore": {
+    "url": "?walk=old-town#zybitskaya",
+    "d": 562.185718489657,
+    "title": "Зыбицкая улица",
+    "matrix": null,
+    "still": [
+      1280,
+      800,
+      "6pY3EQUvs9aDgYhWJFDfLVujbdu/Gc05Uwl41ROeNgiKXyAAA="
+    ],
+    "vp": null,
+    "stillHash": "d97396d69a16df09cf942c93af800009bcf10b83623f49bbfdbd7a49fc5ade27"
+  },
+  "runs": [
+    {
+      "angle": "1",
+      "url": "?visit=music#music",
+      "title": "С Герцена: дом №1",
+      "hint": "Угловая дверь выходит прямо на мощение без наружной лестницы. Над ней небольшой балкон, левее широкая арка.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "jFawKtbcMaqjEp0bjx2wB4E/EveGaC3OVSX7MTnogggAAAAA=="
+      ],
+      "labels": [
+        {
+          "s": "Повернуть →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            113,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "05ae467f852c7da7a68fb73b3bc9a5a31405435052f93aead4b81cd85d93e9ad",
+      "screen": {
+        "file": "music-1-day-static-1350x875.jpg",
+        "bytes": 191876,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "cad0a1bc4a88167973b6d7629be57d2f69105180de396ff616f916c19d2f55a0"
+      },
+      "photo": {
+        "title": "Дом №1 у поворота",
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%97%D0%B0%D0%B2%D1%83%D0%BB%D0%B0%D0%BA_%D0%9C%D1%83%D0%B7%D1%8B%D1%87%D0%BD%D1%8B%2C_1.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\nС Герцена: дом №1\nОткрыть",
+        "credit": [
+          "Дом №1 у поворота",
+          "IKS · 2016 · CC BY-SA 4.0"
+        ],
+        "sha256": "0aa9154a0e9d0ac2467c80c3a892351833cf2bd1d2bf86f947015de2666e836b"
+      },
+      "pointerAndKeyboardTo": "2"
+    },
+    {
+      "angle": "2",
+      "url": "?visit=music&angle=2#music",
+      "title": "Вниз по Музыкальному",
+      "hint": "Поворот у №1 остался за спиной. Линия мощения ведёт под уклон мимо охристой стены к музею.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "dJgNR6CO/YPIjAfBYaVNhELHDa+hU/4GoMXATU8YlJswPJwAAA"
+      ],
+      "labels": [
+        {
+          "s": "К дому №3 →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            113,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "358614b91166e3e6ef64a398ac56ec37d9f964f7ce5addc7c245e084953c8c3b",
+      "photo": {
+        "title": "Вниз мимо дома №3",
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\nВниз по Музыкальному\nОткрыть",
+        "credit": [
+          "Вниз мимо дома №3",
+          "Homoatrox · 2019 · CC BY-SA 3.0"
+        ],
+        "sha256": "7797350dd73dcd3cf3cad8972443ec26585af66b9cbbae4a41b05ee4527b75b3"
+      },
+      "pointerAndKeyboardTo": "3"
+    },
+    {
+      "angle": "3",
+      "url": "?visit=music&angle=3#music",
+      "title": "№3: верхний вход",
+      "hint": "Смотрите от первого козырька вниз: боковые перила стоят на ступенях, короткая секция рядом на низком каменном основании. Для второй двери откройте вид 8.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "J1tQTQcSFfWlTRKjICc+ls7H2KR8tgAd8Zc8YBABpCyAAAAAA="
+      ],
+      "labels": [
+        {
+          "s": "Ко второй двери →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            150,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "06ff821412bc6ddc5a5a76d94b9ae2ee2250bdca0d3b7123f8419db65e143eac",
+      "screen": {
+        "file": "music-3-day-static-1350x875.jpg",
+        "bytes": 159655,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "94edd7da8c77dfad3023608bcb5cd0c33c5f2193e1ea4ddbed31f6970ef63aeb"
+      },
+      "photo": {
+        "title": "Охристый фасад №3",
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_3.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\n№3: верхний вход\nОткрыть",
+        "credit": [
+          "Охристый фасад №3",
+          "This is Andy · 2018 · CC BY-SA 4.0"
+        ],
+        "sha256": "c11b7af3b9f25212acee4f2647b064e137de689961ed51a9a7ba81c6f22771b8"
+      },
+      "pointerAndKeyboardTo": "8"
+    },
+    {
+      "angle": "4",
+      "url": "?visit=music&angle=4#music",
+      "title": "№5: угол и ограда",
+      "hint": "На двух фасадах отдельные треугольные фронтоны. Над входом арка, на боковой стене над окнами небольшие фронтончики. Белая ограда спускается по склону.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "quZynB/DId5qTi+FxbkIBQQQzynEyq1+Cw6+K98ZqA5roAAAA="
+      ],
+      "labels": [
+        {
+          "s": "К фасаду →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            101,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "bd89a42c551acd83333097c4577d578d5d360a053b61ecf4c6501c8a91520b8a",
+      "photo": {
+        "title": "Музыкальный переулок",
+        "width": 960,
+        "height": 644,
+        "source": "https://commons.wikimedia.org/wiki/File:Masons_house_(Minsk)_p02.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\n№5: угол и ограда\nОткрыть",
+        "credit": [
+          "Музыкальный переулок",
+          "Homoatrox · 2019 · CC BY-SA 3.0"
+        ],
+        "sha256": "ccbfb6db75addfc630361c2195ec69fe60e536f4a4724d6c260b3611cadd117b"
+      },
+      "pointerAndKeyboardTo": "5"
+    },
+    {
+      "angle": "5",
+      "url": "?visit=music&angle=5#music",
+      "title": "Прямо перед музеем",
+      "hint": "Из узкого переулка видны дверь, фонари и высокое окно над ними. Вверх ведёт взгляд, а не невидимый проход.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "ysjkxlumn9MoqiyhprDFJVyYCK0DdfDmFsmUKXM0pB84AAAA=="
+      ],
+      "labels": [
+        {
+          "s": "К порогу →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            100,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "2ca5fbfeff43d0ded4c5c0f3d761586da55f5a0f53f6a7efd0c48981a6bbed82",
+      "screen": {
+        "file": "music-5-day-static-1350x875.jpg",
+        "bytes": 162919,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "0c1f985ee3feaa996c94397b5715e911779e440dfdf10e098c6b411777efcf47"
+      },
+      "photo": {
+        "title": "Музей №5 с улицы",
+        "width": 650,
+        "height": 747,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_5_%282%29.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\nПрямо перед музеем\nОткрыть",
+        "credit": [
+          "Музей №5 с улицы",
+          "This is Andy · 2018 · CC BY-SA 4.0"
+        ],
+        "sha256": "a12987cadf5ed2da10153ac6a6bdf43a3e88257a3d61a8eee4466326c06de2ef"
+      },
+      "pointerAndKeyboardTo": "6"
+    },
+    {
+      "angle": "6",
+      "url": "?visit=music&angle=6#music",
+      "title": "К двери на склоне",
+      "hint": "Достаньте взглядом до порога. Слева уровень мощения выше, справа ниже. Небольшой перепад у двери не превращается в лестницу вниз по переулку.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "11jfAoxgmvEmi/9iwR7KTJlubjOWQTizL9VBle8vsb6vjAAA=="
+      ],
+      "labels": [
+        {
+          "s": "Осмотреть улицу →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            156,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "616f3df909214b543aa522776de46fb44dca8df1eb847a08d4a6366df49d0926",
+      "photo": {
+        "title": "Музыкальный переулок",
+        "width": 577,
+        "height": 740,
+        "source": "https://commons.wikimedia.org/wiki/File:Masons_house_(Minsk)_p02.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\nК двери на склоне\nОткрыть",
+        "credit": [
+          "Музыкальный переулок",
+          "Homoatrox · 2019 · CC BY-SA 3.0"
+        ],
+        "sha256": "20333b2030e1a6a23f6c43b4bb437a843703e7a3727a623bf80d468821b6d701"
+      },
+      "pointerAndKeyboardTo": "7"
+    },
+    {
+      "angle": "7",
+      "url": "?visit=music&angle=7#music",
+      "title": "Обратно, к Герцена",
+      "hint": "От музея взгляд идёт вверх, а не к лестнице. Вход с фонарями справа; слева, напротив него, стоит корпус по Интернациональной.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "nE5j9g9jtKZNX4nVSgMPMQaqO/pLOFb1YTvox9yYf3IwAAAA=="
+      ],
+      "labels": [
+        {
+          "s": "К началу →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            99,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "a9dfc8c07a081d07c2f19605f8df62442836c110baad15ee819f0762614e2644",
+      "photo": {
+        "title": "Переулок вверх от музея",
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p01.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\nОбратно, к Герцена\nОткрыть",
+        "credit": [
+          "Переулок вверх от музея",
+          "Homoatrox · 2019 · CC BY-SA 3.0"
+        ],
+        "sha256": "47a9e773be8d1dd79cbeb36b13bd2dc6a11d7eacc03349ca7cf317fb89675415"
+      },
+      "pointerAndKeyboardTo": "1"
+    },
+    {
+      "angle": "8",
+      "url": "?visit=music&angle=8#music",
+      "title": "№3: второй вход",
+      "hint": "Это нижний вход того же дома. Проследите от козырька до стыка ступеней с мощением. Спуск всего переулка находится дальше.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "ezb1LsCUl4eQlww3gaNi892lMgWjqdRsuvCjtVsS7iH2sAAAA="
+      ],
+      "labels": [
+        {
+          "s": "К музею →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            97,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "9ef72d17d9b4e60ad6e214ffc19fb2dae1f9fea3ed2d9dc640864443474eeac5",
+      "screen": {
+        "file": "music-8-day-static-1350x875.jpg",
+        "bytes": 149434,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "6932c9931b8ae5a2b60aaa1c4b12b6ecf6cae17a11a11db47b6340327512ffa7"
+      },
+      "photo": {
+        "title": "Охристый фасад №3",
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_3.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\n№3: второй вход\nОткрыть",
+        "credit": [
+          "Охристый фасад №3",
+          "This is Andy · 2018 · CC BY-SA 4.0"
+        ],
+        "sha256": "c11b7af3b9f25212acee4f2647b064e137de689961ed51a9a7ba81c6f22771b8"
+      },
+      "pointerAndKeyboardTo": "4"
+    },
+    {
+      "angle": "1",
+      "url": "?visit=music&time=night#music",
+      "title": "С Герцена: дом №1",
+      "hint": "Угловая дверь выходит прямо на мощение без наружной лестницы. Над ней небольшой балкон, левее широкая арка.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "i/NWLH+1tUgLlyELPVKkR/NZGq5ZQunTRPEI93fJ5l9gAAAA=="
+      ],
+      "labels": [
+        {
+          "s": "Повернуть →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            113,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "cfa81d7d895aae52f12a26f958015ecdd558f2046348e016cdecd652ff29f084",
+      "screen": {
+        "file": "music-1-night-static-1350x875.jpg",
+        "bytes": 153939,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "e379668e4aaa344e2a33dacfba74f9d58bf4e26842a454c822ef3b30cb55a0cb"
+      },
+      "photo": {
+        "title": "Дом №1 у поворота",
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%97%D0%B0%D0%B2%D1%83%D0%BB%D0%B0%D0%BA_%D0%9C%D1%83%D0%B7%D1%8B%D1%87%D0%BD%D1%8B%2C_1.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\nС Герцена: дом №1\nОткрыть",
+        "credit": [
+          "Дом №1 у поворота",
+          "IKS · 2016 · CC BY-SA 4.0"
+        ],
+        "sha256": "0aa9154a0e9d0ac2467c80c3a892351833cf2bd1d2bf86f947015de2666e836b"
+      }
+    },
+    {
+      "angle": "2",
+      "url": "?visit=music&time=night&angle=2#music",
+      "title": "Вниз по Музыкальному",
+      "hint": "Поворот у №1 остался за спиной. Линия мощения ведёт под уклон мимо охристой стены к музею.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "CRIJ4+Hy2p7J1cCWsErmi2sxoUwYjZFcaNPjIIeDI5T0YAAA=="
+      ],
+      "labels": [
+        {
+          "s": "К дому №3 →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            113,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "dc65a3319eec163958747654e626c85c3203893249250d9ae52efcc13a804c74",
+      "photo": {
+        "title": "Вниз мимо дома №3",
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p02.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\nВниз по Музыкальному\nОткрыть",
+        "credit": [
+          "Вниз мимо дома №3",
+          "Homoatrox · 2019 · CC BY-SA 3.0"
+        ],
+        "sha256": "7797350dd73dcd3cf3cad8972443ec26585af66b9cbbae4a41b05ee4527b75b3"
+      }
+    },
+    {
+      "angle": "3",
+      "url": "?visit=music&time=night&angle=3#music",
+      "title": "№3: верхний вход",
+      "hint": "Смотрите от первого козырька вниз: боковые перила стоят на ступенях, короткая секция рядом на низком каменном основании. Для второй двери откройте вид 8.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "6LPFnWxbO98JxKf9TFgHgMbSSqCTOgWOgaLev3mc81ZBgSAAAA"
+      ],
+      "labels": [
+        {
+          "s": "Ко второй двери →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            150,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "eca475b4fc810c060cc5c42968ba9db494ee7f36cea7502684fd50eb0fd28a40",
+      "screen": {
+        "file": "music-3-night-static-1350x875.jpg",
+        "bytes": 131303,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "8ee1840b934ff4b99654cba0699d8b8262f6f34372f1c84ebcb8b7d3aeb6a9c8"
+      },
+      "photo": {
+        "title": "Охристый фасад №3",
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_3.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\n№3: верхний вход\nОткрыть",
+        "credit": [
+          "Охристый фасад №3",
+          "This is Andy · 2018 · CC BY-SA 4.0"
+        ],
+        "sha256": "c11b7af3b9f25212acee4f2647b064e137de689961ed51a9a7ba81c6f22771b8"
+      }
+    },
+    {
+      "angle": "4",
+      "url": "?visit=music&time=night&angle=4#music",
+      "title": "№5: угол и ограда",
+      "hint": "На двух фасадах отдельные треугольные фронтоны. Над входом арка, на боковой стене над окнами небольшие фронтончики. Белая ограда спускается по склону.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "5ub2l9Tee2NqJx4233Jeq0uRySndltrPp8cSqKaAR6ZMYiQ2AA"
+      ],
+      "labels": [
+        {
+          "s": "К фасаду →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            101,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "0c325d0444debee9a5fc4cd1507ea668cef45212f0e186d7d92d686ee9aa3a69",
+      "photo": {
+        "title": "Музыкальный переулок",
+        "width": 960,
+        "height": 644,
+        "source": "https://commons.wikimedia.org/wiki/File:Masons_house_(Minsk)_p02.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\n№5: угол и ограда\nОткрыть",
+        "credit": [
+          "Музыкальный переулок",
+          "Homoatrox · 2019 · CC BY-SA 3.0"
+        ],
+        "sha256": "ccbfb6db75addfc630361c2195ec69fe60e536f4a4724d6c260b3611cadd117b"
+      }
+    },
+    {
+      "angle": "5",
+      "url": "?visit=music&time=night&angle=5#music",
+      "title": "Прямо перед музеем",
+      "hint": "Из узкого переулка видны дверь, фонари и высокое окно над ними. Вверх ведёт взгляд, а не невидимый проход.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "WBHguBhZHfPgRZvNiTyf0GPJvk2s7YUYch4jEkstEjYGYAAA=="
+      ],
+      "labels": [
+        {
+          "s": "К порогу →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            100,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "1857781d5944b0af580054109da2a27983b7591f3fc20e3bcbb3a3e11fdf68c8",
+      "screen": {
+        "file": "music-5-night-static-1350x875.jpg",
+        "bytes": 136509,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "f7f71b23defa43dc97c6fa4fbb59aa9745bc4a4680e461b985e121c93394749c"
+      },
+      "photo": {
+        "title": "Музей №5 с улицы",
+        "width": 650,
+        "height": 747,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_5_%282%29.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\nПрямо перед музеем\nОткрыть",
+        "credit": [
+          "Музей №5 с улицы",
+          "This is Andy · 2018 · CC BY-SA 4.0"
+        ],
+        "sha256": "a12987cadf5ed2da10153ac6a6bdf43a3e88257a3d61a8eee4466326c06de2ef"
+      }
+    },
+    {
+      "angle": "6",
+      "url": "?visit=music&time=night&angle=6#music",
+      "title": "К двери на склоне",
+      "hint": "Достаньте взглядом до порога. Слева уровень мощения выше, справа ниже. Небольшой перепад у двери не превращается в лестницу вниз по переулку.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "2PS/pU4cw9FyU8w0jMIaJbDcMiTcjOzKcAN2zYXRZNYRrzAQAA"
+      ],
+      "labels": [
+        {
+          "s": "Осмотреть улицу →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            156,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "7516b2672e99fe0fae883e30fdae313317cbabe4e344def7fb9bb88c9a44a2c2",
+      "photo": {
+        "title": "Музыкальный переулок",
+        "width": 577,
+        "height": 740,
+        "source": "https://commons.wikimedia.org/wiki/File:Masons_house_(Minsk)_p02.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\nК двери на склоне\nОткрыть",
+        "credit": [
+          "Музыкальный переулок",
+          "Homoatrox · 2019 · CC BY-SA 3.0"
+        ],
+        "sha256": "20333b2030e1a6a23f6c43b4bb437a843703e7a3727a623bf80d468821b6d701"
+      }
+    },
+    {
+      "angle": "7",
+      "url": "?visit=music&time=night&angle=7#music",
+      "title": "Обратно, к Герцена",
+      "hint": "От музея взгляд идёт вверх, а не к лестнице. Вход с фонарями справа; слева, напротив него, стоит корпус по Интернациональной.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "2RTY3N1ECbIht8/OHtZGyceeL4SsajnICD4zZNuKx7yw4sAgAA"
+      ],
+      "labels": [
+        {
+          "s": "К началу →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            99,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "0ea8c992dc492fc80a97ba0a1eafa2c4e8817f4deed96611052da1b6b96d3aa8",
+      "photo": {
+        "title": "Переулок вверх от музея",
+        "width": 960,
+        "height": 640,
+        "source": "https://commons.wikimedia.org/wiki/File:Muzy%C4%8Dny_lane_%28Minsk%29_p01.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\nОбратно, к Герцена\nОткрыть",
+        "credit": [
+          "Переулок вверх от музея",
+          "Homoatrox · 2019 · CC BY-SA 3.0"
+        ],
+        "sha256": "47a9e773be8d1dd79cbeb36b13bd2dc6a11d7eacc03349ca7cf317fb89675415"
+      }
+    },
+    {
+      "angle": "8",
+      "url": "?visit=music&time=night&angle=8#music",
+      "title": "№3: второй вход",
+      "hint": "Это нижний вход того же дома. Проследите от козырька до стыка ступеней с мощением. Спуск всего переулка находится дальше.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "poster": [
+        1280,
+        800,
+        "Duc+ksaGcwxra8dpe20ZNmhs5F47HqpBXI6J8ozLP2AUQkEAAA"
+      ],
+      "labels": [
+        {
+          "s": "К музею →",
+          "pos": [
+            1109.6875,
+            102.21875,
+            97,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "3068c29b01261b68fd5100be5f1ce64f74fd642528c5cfe299cd0cb7f0720a24",
+      "screen": {
+        "file": "music-8-night-static-1350x875.jpg",
+        "bytes": 127444,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "d46bf19564af7e8ddbe2fcdbb23ec4f73bccc48ba02874793aa6c02c23fc9310"
+      },
+      "photo": {
+        "title": "Охристый фасад №3",
+        "width": 960,
+        "height": 720,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C_%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C_3.jpg",
+        "return": "ВИД ИЗ МОДЕЛИ\n№3: второй вход\nОткрыть",
+        "credit": [
+          "Охристый фасад №3",
+          "This is Andy · 2018 · CC BY-SA 4.0"
+        ],
+        "sha256": "c11b7af3b9f25212acee4f2647b064e137de689961ed51a9a7ba81c6f22771b8"
+      }
+    }
+  ],
+  "routeAfter": {
+    "url": "?walk=old-town#zybitskaya",
+    "d": 562.185718489657,
+    "title": "Зыбицкая улица",
+    "matrix": null,
+    "still": [
+      1280,
+      800,
+      "6pY3EQUvs9aDgYhWJFDfLVujbdu/Gc05Uwl41ROeNgiKXyAAA="
+    ],
+    "vp": null,
+    "stillHash": "d97396d69a16df09cf942c93af800009bcf10b83623f49bbfdbd7a49fc5ade27"
+  },
+  "manualDragVerified": false,
+  "matrixMaxDelta": null,
+  "consoleExceptions": []
+}
