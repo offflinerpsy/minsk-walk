@@ -3,11 +3,10 @@
 // Full extent of the grounds is not known: only the short, photographed
 // front sections by the entrance are drawn. No interior or rear court.
 import * as T from 'three'
-import { bed, gate, gateAngle } from './manorSite.js'
+import { bed, gate, gateAngle, anchor, columnXs, columnZ, deck, stair, toStreet } from './manorSite.js'
 import { ground } from './geo.js'
-export const bearing=.806, origin=[205.5,222.6], floor=ground(200.6,217.3)
-const sin=Math.sin(bearing), cos=Math.cos(bearing)
-export function toStreet(x,z){return [origin[0]+cos*x+sin*z,origin[1]-sin*x+cos*z]}
+export { bearing, origin, toStreet } from './manorSite.js'
+export const floor=ground(...anchor)
 const mats=new Map(), cube=new T.BoxGeometry()
 export function manorFront(){
  const g=new T.Group(), mint=0xcad3bd, pale=0xf7f3df, edge=0xc6c1aa, wine=0x753622, pane=0x364956, charcoal=0x3b3938
@@ -16,7 +15,7 @@ export function manorFront(){
  function strip(c,x,y,X,Y,z,w,d){const m=box(c,(x+X)/2,(y+Y)/2,z,Math.hypot(X-x,Y-y),w,d);m.rotation.z=Math.atan2(Y-y,X-x);return m}
  function prism(c,pts,z,depth){const shape=new T.Shape(pts.map(([x,y])=>new T.Vector2(x,y)));return mesh(new T.ExtrudeGeometry(shape,{depth,bevelEnabled:false}),c,0,0,z)}
  function cylinder(c,x,y,z,r,R,h){return mesh(new T.CylinderGeometry(R,r,h,24),c,x,y,z)}
- const front=1.06, col=3.1, corn=5.33, sill=.87
+ const front=1.06, col=columnZ, corn=5.33, sill=.87
  box(mint,0,2.28,.55,31,6.0,1.07)
  box(0xc1bcaa,0,.14,front,31,.84,.19)
  for(const x of [-14.2,-11.6,-9.3,-6.7,-4.47,-2.235,2.235,4.47,6.7,9.3,11.6,14.2]){
@@ -33,10 +32,16 @@ export function manorFront(){
  for(const x of [-.48,.48]){box(0x4b2924,x,2.9,front+.29,.68,.99,.035);box(0x93553c,x,1.65,front+.29,.68,.54,.035)}
  box(0xd3ac69,-.10,2.03,front+.31,.042,.16,.038)
  // A narrow central flight aligns with the door, not the entire colonnade.
- box(edge,0,sill/2,2.14,16.5,sill,2.66)
- for(let j=0;j<4;j++){const h=sill*(4-j)/5;box(pale,0,h/2,3.62+j*.29,2.12,h,.31)}
+ // Extend each solid footing below the lowest ground on its own footprint.
+ // The absolute top stays level with the threshold, independent of crossfall.
+ for(const [i,b] of [deck,...stair].entries()){
+   const z=(b.near+b.far)/2
+   const base=Math.min(...[-b.half,0,b.half].flatMap(x=>[b.near,z,b.far].map(v=>ground(...toStreet(x,v))-floor)))-.085
+   const mesh=box(i?pale:edge,0,(b.top+base)/2,z,2*b.half,b.top-base,b.far-b.near)
+   mesh.name=i?'manor-stair-'+i:'manor-platform'
+ }
  for(const x of [-6.7,6.7]) {box(pale,x,8.08,-6.65,.8,2.05,.73);box(edge,x,9.08,-6.65,1.02,.18,.89)}
- for(const x of [-7.8,-5.59,-3.36,-1.12,1.12,3.36,5.59,7.8]){
+ for(const x of columnXs){
    box(edge,x,sill+.08,col,.53,.16,.53)
    cylinder(pale,x,2.95,col,.238,.203,4.03)
    cylinder(pale,x,4.95,col,.24,.30,.16)
