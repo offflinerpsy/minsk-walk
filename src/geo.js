@@ -1,3 +1,4 @@
+import { chapelCentre, hillPatch, hillRise, hillWeight, meetsEntryStone, onHillPatch } from './islandFootprint.js'
 import { createUnderpasses } from './underpasses.js'
 import city from '../data/city.json' with { type: 'json' }
 import levels from '../data/heights.json' with { type: 'json' }
@@ -9,7 +10,7 @@ export const R = city.r,
 export const project = (lat, lon) => [(lon - 27.557) * 65700, (53.907 - lat) * 111300]
 export const samples = Math.sqrt(levels.length)
 const half = (samples - 1) / 2
-export function ground(x, z) {
+function baseGround(x, z) {
   let a = clamp((x / R + 1) * half, 0, samples - 1.001),
     b = clamp((z / R + 1) * half, 0, samples - 1.001),
     i = Math.floor(a) + Math.floor(b) * samples
@@ -20,6 +21,23 @@ export function ground(x, z) {
     ((levels[i] * (1 - a) + levels[i + 1] * a) * (1 - b) +
       (levels[i + samples] * (1 - a) + levels[i + samples + 1] * a) * b)
   )
+}
+// Only the memorial lawn needs a finer mesh. The walker, rock, plinth, lighting
+// and rendered triangles sample the same grid; the underlying city DEM is retained.
+const { left, right, top, bottom, step } = hillPatch
+const cols = Math.round((right-left)/step) + 1, rows = Math.round((bottom-top)/step) + 1
+const crown = baseGround(...chapelCentre) + hillRise
+const heights = Float64Array.from({length: cols*rows}, (_, i) => {
+  const x = left + i%cols*step, z = top + Math.floor(i/cols)*step, y = baseGround(x,z)
+  return y + (crown-y)*hillWeight(x,z)
+})
+export function ground(x, z) {
+  if (!onHillPatch(x,z)) return baseGround(x,z)
+  const a=(x-left)/step, b=(z-top)/step, i=Math.floor(a), j=Math.floor(b), k=j*cols+i
+  const u=a-i, v=b-j
+  return u+v <= 1
+    ? heights[k]*(1-u-v) + heights[k+1]*u + heights[k+cols]*v
+    : heights[k+cols+1]*(u+v-1) + heights[k+1]*(1-v) + heights[k+cols]*(1-u)
 }
 export function inside(x, z, path) {
   let c = false
@@ -121,7 +139,7 @@ export function inRiver(x, z) {
   return c
 }
 export const wet = (x, z) => inRiver(x, z) && !bridge(x, z)
-export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z)
+export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z) && !meetsEntryStone(x, z)
 export function landing(x, z) {
   x = clamp(x, -edge + 1, edge - 1)
   z = clamp(z, -edge + 1, edge - 1)

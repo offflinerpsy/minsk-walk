@@ -245,7 +245,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
         .join('')}</div><p class="vNote">Видео откроется на сайте публикатора.</p>`
     } else {
       panel.innerHTML = `<h3>История и архитектура</h3><ol class="vLinks">${v.sources.map((s) => `<li>${link(s.url, esc(s.title))}</li>`).join('')}</ol>
-      <h3>Фотографии</h3><ul class="vLinks">${v.photos.map((f) => `<li>${link(f.source, esc(f.title))}<small>${esc(f.credit)} · ${link(f.licenseUrl, esc(f.license))}</small></li>`).join('')}</ul>
+      <h3>Фотографии</h3><ul class="vLinks">${v.photos.map((f) => `<li>${link(f.source, esc(f.title))}<small>${f.authorUrl ? link(f.authorUrl, esc(f.credit)) : esc(f.credit)} · ${link(f.licenseUrl, esc(f.license))}</small></li>`).join('')}</ul>
       <p class="vNote">Трёхмерная реконструкция выполнена по снимкам разных лет. Размеры и оформление отдельных деталей приблизительные. Фото для сайта уменьшены или перекодированы.</p>`
     }
     panel.scrollTop = 0
@@ -293,7 +293,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       for (const b of shell.querySelectorAll('[data-photo]'))
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
       $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
-        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>`
+        <div>${link(current.source, esc(current.credit))}${current.authorUrl ? ' · ' + link(current.authorUrl, 'Сайт автора') : ''}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>`
       if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {

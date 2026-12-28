@@ -1,3 +1,4 @@
+import { plantedInMemorialApproach } from './islandFootprint.js'
 import { paintCurbs } from './curbs.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
@@ -145,7 +146,8 @@ function shadows(c, planted, x, z, r) {
     shade.fillStyle = gr
     shade.fillRect(0, 0, 96, 96)
   }
-  for (const [a, b, h] of planted) {
+  for (const [a, b, h, omitted] of planted) {
+    if (omitted) continue
     if (Math.abs(a - x) > r + 10 || Math.abs(b - z) > r + 10) continue
     const rad = h * 0.55
     c.drawImage(shade.canvas, a - rad, b - rad, rad * 2, rad * 2)
@@ -162,6 +164,7 @@ export function paint(c, x, z, r, detail, planted) {
   c.lineJoin = c.lineCap = 'round'
   for (const p of city.grass) if (show(p[0])) area(c, p, detail ? '#849951' : '#b3cda0')
   for (const p of city.paved) if (show(p[0])) area(c, p, detail ? '#beb6aa' : '#fcfaf6')
+  // The entrance stone now sits on the imported grass polygon; no painted substitute.
   for (const p of city.pools) if (show(p[0])) area(c, p, detail ? '#548892' : '#8cc5cf', '#ded6c4', 1)
   for (const p of city.water)
     if (show(p[0])) {
@@ -272,6 +275,7 @@ export function drawMap(detail = false) {
   for (let i = 0; i < 7; i++) add(-31 + i * 3.9, 359 + i * 7.7, 7 + r() * 3)
   for (let i = 0; i < 6; i++)
     add(i === 4 ? -101.8 : -127 + i * 6, i === 4 ? 331.4 : 308 + i * 6, 8.5 + r() * 2.5)
+  const generatedStart = planted.length
   for (let i = 0; i < 113000; i++) {
     const x = r() * R * 2 - R,
       z = r() * R * 2 - R
@@ -279,6 +283,10 @@ export function drawMap(detail = false) {
     if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26)
       add(x, z, 5 + r() * 10)
   }
+  // Leave all mapped trees intact. Cull only approximate, randomly seeded trees
+  // from the open bridge-to-chapel sightline visible in the photographs.
+  for (let i=generatedStart; i<planted.length; i++)
+    if (plantedInMemorialApproach(planted[i][0], planted[i][1])) planted[i][3] = true
   shadows(c, planted, 0, 0, R)
   return { image: c.canvas, planted }
 }
