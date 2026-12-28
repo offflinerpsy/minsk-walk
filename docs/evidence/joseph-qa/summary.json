@@ -1,0 +1,291 @@
+{
+  "commit": "3efa9882307715e401f11e904e798be0a299b91a",
+  "modes": [
+    {
+      "mode": "390-webgl",
+      "views": 7,
+      "pins": 4,
+      "returns": [
+        {
+          "reverse": false,
+          "old": {
+            "url": "?walk=old-town&metres=247.6#holy-spirit",
+            "d": "247.6",
+            "title": "Свято-Духов собор",
+            "stage": "Впереди 2 из 6",
+            "dir": false,
+            "fallback": null
+          },
+          "exactGPUViewMatrix": [
+            0.7396602034568787,
+            -0.04617449641227722,
+            0.6713945865631104,
+            0,
+            6.938893903907228e-18,
+            0.9976434111595154,
+            0.06861193478107452,
+            0,
+            -0.672980546951294,
+            -0.0507495179772377,
+            0.7379171252250671,
+            0,
+            219.40509033203125,
+            -1.278548240661621,
+            -94.13909149169922,
+            1
+          ],
+          "staticStop": false
+        },
+        {
+          "reverse": true,
+          "old": {
+            "url": "?walk=old-town&metres=247.6&back=1#town-hall",
+            "d": "247.6",
+            "title": "Минская ратуша",
+            "stage": "Впереди 1 из 6",
+            "dir": true,
+            "fallback": null
+          },
+          "exactGPUViewMatrix": [
+            -0.6894649863243103,
+            0.012276915833353996,
+            -0.7242149710655212,
+            0,
+            1.734723475976807e-18,
+            0.9998563528060913,
+            0.016949597746133804,
+            0,
+            0.7243189811706543,
+            0.011686154641211033,
+            -0.6893659234046936,
+            0,
+            -225.5721435546875,
+            -9.052924156188965,
+            77.70232391357422,
+            1
+          ],
+          "staticStop": false
+        }
+      ]
+    },
+    {
+      "mode": "390-fallback",
+      "views": 7,
+      "pins": 4,
+      "returns": [
+        {
+          "reverse": false,
+          "old": {
+            "url": "?walk=old-town#holy-spirit",
+            "d": "259.798049623846",
+            "title": "Свято-Духов собор",
+            "stage": "Остановка 2 из 6",
+            "dir": false,
+            "fallback": "X0aGQoKHRttfwtqBUWCXZv1RGundQRbMLUGQmoUjsbjDce062yxZY2QAAA=="
+          },
+          "exactGPUViewMatrix": null,
+          "staticStop": true
+        },
+        {
+          "reverse": true,
+          "old": {
+            "url": "?walk=old-town&back=1#holy-spirit",
+            "d": "259.798049623846",
+            "title": "Свято-Духов собор",
+            "stage": "Остановка 2 из 6",
+            "dir": true,
+            "fallback": "X0aGQoKHRttfwtqBUWCXZv1RGundQRbMLUGQmoUjsbjDce062yxZY2QAAA=="
+          },
+          "exactGPUViewMatrix": null,
+          "staticStop": true
+        }
+      ]
+    },
+    {
+      "mode": "1350-webgl",
+      "views": 7,
+      "pins": 4,
+      "returns": [
+        {
+          "reverse": false,
+          "old": {
+            "url": "?walk=old-town&metres=247.6#holy-spirit",
+            "d": "247.6",
+            "title": "Свято-Духов собор",
+            "stage": "Впереди 2 из 6",
+            "dir": false,
+            "fallback": null
+          },
+          "exactGPUViewMatrix": [
+            0.7396602034568787,
+            -0.04617449641227722,
+            0.6713945865631104,
+            0,
+            6.938893903907228e-18,
+            0.9976434111595154,
+            0.06861193478107452,
+            0,
+            -0.672980546951294,
+            -0.0507495179772377,
+            0.7379171252250671,
+            0,
+            219.40509033203125,
+            -1.278548240661621,
+            -94.13909149169922,
+            1
+          ],
+          "staticStop": false
+        },
+        {
+          "reverse": true,
+          "old": {
+            "url": "?walk=old-town&metres=247.6&back=1#town-hall",
+            "d": "247.6",
+            "title": "Минская ратуша",
+            "stage": "Впереди 1 из 6",
+            "dir": true,
+            "fallback": null
+          },
+          "exactGPUViewMatrix": [
+            -0.6894649863243103,
+            0.012276915833353996,
+            -0.7242149710655212,
+            0,
+            0,
+            0.9998563528060913,
+            0.016949597746133804,
+            0,
+            0.7243189811706543,
+            0.011686154641211033,
+            -0.6893659234046936,
+            0,
+            -225.5721435546875,
+            -9.052924156188965,
+            77.70232391357422,
+            1
+          ],
+          "staticStop": false
+        }
+      ]
+    },
+    {
+      "mode": "1350-fallback",
+      "views": 7,
+      "pins": 4,
+      "returns": [
+        {
+          "reverse": false,
+          "old": {
+            "url": "?walk=old-town#holy-spirit",
+            "d": "259.798049623846",
+            "title": "Свято-Духов собор",
+            "stage": "Остановка 2 из 6",
+            "dir": false,
+            "fallback": "X0aGQoKHRttfwtqBUWCXZv1RGundQRbMLUGQmoUjsbjDce062yxZY2QAAA=="
+          },
+          "exactGPUViewMatrix": null,
+          "staticStop": true
+        },
+        {
+          "reverse": true,
+          "old": {
+            "url": "?walk=old-town&back=1#holy-spirit",
+            "d": "259.798049623846",
+            "title": "Свято-Духов собор",
+            "stage": "Остановка 2 из 6",
+            "dir": true,
+            "fallback": "X0aGQoKHRttfwtqBUWCXZv1RGundQRbMLUGQmoUjsbjDce062yxZY2QAAA=="
+          },
+          "exactGPUViewMatrix": null,
+          "staticStop": true
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "path": "gallery/joseph-herzen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%92%D1%83%D0%BB%D1%96%D1%86%D0%B0_%D0%93%D0%B5%D1%80%D1%86%D1%8D%D0%BD%D0%B0_%282017%29_3.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Чаховіч Уладзіслаў",
+      "year": 2017,
+      "sha256": "428b67d8d56b743b6d653534747ac798b587041de9cb14cca2224f995a9cfe3c",
+      "size": [
+        1152,
+        864
+      ]
+    },
+    {
+      "path": "photos/joseph.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_SaintJosephChurch_001_1642.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Ludvig14 · CC BY-SA 4.0",
+      "year": "2018-08-04",
+      "sha256": "00c5edc9f4c84b240f520e302767d8e50781afeed6f92601ae330aabe317750a",
+      "size": [
+        960,
+        964
+      ]
+    },
+    {
+      "path": "gallery/joseph-facade2021.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D1%81%D1%86%D1%91%D0%BB_%D0%AF%D0%B7%D1%8D%D0%BF%D0%B0._Miensk._St._Joseph_Church-1.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "R.zabiela",
+      "year": 2021,
+      "sha256": "63786386a6f32cf1efbe78e55206779d322ed0c1233e7cd4522eab6761899fe2",
+      "size": [
+        1141,
+        1600
+      ]
+    },
+    {
+      "path": "gallery/joseph-oblique.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_SaintJosephChurch_001_3663.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Ludvig14",
+      "year": 2018,
+      "sha256": "9aad9ec6b2620db59ec4acb810a2e950997ecd89237465029f9eccc7a0c802b2",
+      "size": [
+        1600,
+        1032
+      ]
+    },
+    {
+      "path": "gallery/joseph-portal.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_SaintJosephChurch_001_1642.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Ludvig14 · CC BY-SA 4.0",
+      "year": "2018-08-04",
+      "sha256": "ef3656930b07a6c6ed0576e823f7f43bec98e5c11956390a90b1f78d8728bb56",
+      "size": [
+        873,
+        1440
+      ]
+    },
+    {
+      "path": "gallery/joseph-monastery.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_KirillaMefodiya6_001_3691.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Ludvig14",
+      "year": 2018,
+      "sha256": "e006daf1da4cc56a09ac74d606fa9f1fda4c44755f7681b56927f0e6eaebfef4",
+      "size": [
+        1600,
+        1051
+      ]
+    },
+    {
+      "path": "gallery/joseph-rows.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA%2C_%D0%B2%D1%83.%D0%93%D0%B5%D1%80%D1%86%D1%8D%D0%BD%D0%B0%2C_1.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Kotjara kamenskaja",
+      "year": 2007,
+      "sha256": "3fcf95d650d6e6c856f39cfbbde6943b8c06abe8896bdeeeae161075800d212f",
+      "size": [
+        1600,
+        1200
+      ]
+    }
+  ]
+}

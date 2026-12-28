@@ -10,11 +10,14 @@ import { city, rand, ground } from './geo.js'
 import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
 import { extra } from './extra.js'
+import { splitHerzenWing, herzenGable } from './additions/herzen-approach.js'
+import { josephMarket } from './additions/joseph-market.js'
+import { josephNeighbour } from './additions/joseph-neighbours.js'
+import { churchWay, makeJoseph } from './additions/joseph.js'
 import { front } from './fronts.js'
 import { elevation, makeElevation, museumID, riverHouseID } from './oldfront.js'
 const fronts = new Map([
   [25387321, [-110.75, 312.75, -1.073]],
-  [25327537, [-16.3, 249.23, -1.832]],
   [25327517, [205.5, 222.6, 0.806]],
   [25327511, [168.7, 207.6, 0.684]],
 ])
@@ -218,9 +221,13 @@ function styleFor(b, r) {
     wall = 0xf1cea2
     roof = 0x7b5546
   }
-  if (id === 25327537) {
-    roof = 0x874337
-    wall = 0xfff9eb
+  if (id === 25327547) {
+    roof = 0xa3483c
+    wall = 0xedc684
+  }
+  if (id === 25327525) {
+    roof = 0x527f66
+    wall = 0xf4edda
   }
   if (id === 25327560) {
     roof = 0xa6a4a1
@@ -255,10 +262,19 @@ function styleFor(b, r) {
   }
 }
 // Local axes run along the façade, up, and out toward the street.
-function block(b, shell, trim, facades) {
+function block(b, shell, trim, facades, split = false) {
   let [id, rings, height, levels, old, hip, , tags = {}] = b
   const r = rand(id),
     s = styleFor(b, r)
+  if (id === 25327505 && !split) {
+    for (const part of splitHerzenWing(b)) block(part, shell, trim, facades, true)
+    return
+  }
+  if (id === 25327498) { height = 4.9; levels = 1 }
+  if (id === 25327525) {
+    facades.add(josephMarket(b, ground(b.cx, b.cz)))
+    return
+  }
   if (id === 25327517) {
     height = 5.4
     levels = 1
@@ -293,7 +309,7 @@ function block(b, shell, trim, facades) {
       const study = loop === outline && elevation(id, length, u, v)
       const model = study
         ? makeElevation(study, length)
-        : loop === outline && avenueElevation(id, length, u, v, height)
+        : loop === outline && ((id === 25327498 && herzenGable(loop[i],loop[(i+1)%loop.length])) || josephNeighbour(id, loop[i], loop[(i + 1) % loop.length]) || avenueElevation(id, length, u, v, height))
       if (model) {
         model.position.set(mx, base, mz)
         model.rotation.y = Math.atan2(v, -u)
@@ -729,6 +745,12 @@ export function blocks(scene, skies, clock = { value: 0 }) {
     const id = b[0],
       cx = b.cx,
       cz = b.cz
+    if (id === churchWay) {
+      const church = makeJoseph()
+      church.position.y = ground(church.position.x, church.position.z)
+      bake(scene, church, stonework)
+      continue
+    }
     if (unique.has(id)) {
       const [type, w, d, x, z, a] = unique.get(id)
       let g

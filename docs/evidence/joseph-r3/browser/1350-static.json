@@ -1,0 +1,344 @@
+{
+  "sha256": "c7da0b5d21404ff93047aeae30fb07ff22d2ca8ace6d1c78e5a1a6348b8e74b2",
+  "chromium": "159.0.8154.112",
+  "viewport": [
+    1350,
+    875
+  ],
+  "mode": "static",
+  "rows": [
+    {
+      "view": 2,
+      "state": "rest",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(18, 60, 54)",
+      "ratio": 12.171574182535924,
+      "focusVisible": false,
+      "hover": false,
+      "active": false,
+      "outline": [
+        "3px",
+        "none",
+        "rgb(255, 255, 255)",
+        "0px"
+      ],
+      "shadow": "rgba(19, 42, 43, 0.32) 0px 2px 8px 0px",
+      "rect": [
+        1142.6875,
+        102.21875,
+        101,
+        40
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 02 / 07"
+    },
+    {
+      "view": 2,
+      "state": "hover",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(32, 83, 74)",
+      "ratio": 8.758757629221298,
+      "focusVisible": false,
+      "hover": true,
+      "active": false,
+      "outline": [
+        "3px",
+        "none",
+        "rgb(255, 255, 255)",
+        "0px"
+      ],
+      "shadow": "rgba(19, 42, 43, 0.32) 0px 2px 8px 0px",
+      "rect": [
+        1142.6875,
+        102.21875,
+        101,
+        40
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 02 / 07"
+    },
+    {
+      "view": 2,
+      "state": "active",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(11, 48, 44)",
+      "ratio": 14.252939746093872,
+      "focusVisible": false,
+      "hover": true,
+      "active": true,
+      "outline": [
+        "3px",
+        "none",
+        "rgb(255, 255, 255)",
+        "0px"
+      ],
+      "shadow": "rgba(19, 42, 43, 0.32) 0px 2px 8px 0px",
+      "rect": [
+        1144.2025146484375,
+        102.8187484741211,
+        97.969970703125,
+        38.79999542236328
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 02 / 07"
+    },
+    {
+      "view": 2,
+      "state": "focus",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(18, 60, 54)",
+      "ratio": 12.171574182535924,
+      "focusVisible": true,
+      "hover": false,
+      "active": false,
+      "outline": [
+        "3px",
+        "solid",
+        "rgb(18, 60, 54)",
+        "2px"
+      ],
+      "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px",
+      "rect": [
+        1142.6875,
+        102.21875,
+        101,
+        40
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 02 / 07"
+    },
+    {
+      "view": 3,
+      "state": "rest",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(18, 60, 54)",
+      "ratio": 12.171574182535924,
+      "focusVisible": false,
+      "hover": false,
+      "active": false,
+      "outline": [
+        "3px",
+        "none",
+        "rgb(255, 255, 255)",
+        "0px"
+      ],
+      "shadow": "rgba(19, 42, 43, 0.32) 0px 2px 8px 0px",
+      "rect": [
+        1142.6875,
+        102.21875,
+        91,
+        40
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 03 / 07"
+    },
+    {
+      "view": 3,
+      "state": "hover",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(32, 83, 74)",
+      "ratio": 8.758757629221298,
+      "focusVisible": false,
+      "hover": true,
+      "active": false,
+      "outline": [
+        "3px",
+        "none",
+        "rgb(255, 255, 255)",
+        "0px"
+      ],
+      "shadow": "rgba(19, 42, 43, 0.32) 0px 2px 8px 0px",
+      "rect": [
+        1142.6875,
+        102.21875,
+        91,
+        40
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 03 / 07"
+    },
+    {
+      "view": 3,
+      "state": "active",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(11, 48, 44)",
+      "ratio": 14.252939746093872,
+      "focusVisible": false,
+      "hover": true,
+      "active": true,
+      "outline": [
+        "3px",
+        "none",
+        "rgb(255, 255, 255)",
+        "0px"
+      ],
+      "shadow": "rgba(19, 42, 43, 0.32) 0px 2px 8px 0px",
+      "rect": [
+        1144.052490234375,
+        102.8187484741211,
+        88.27001953125,
+        38.79999542236328
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 03 / 07"
+    },
+    {
+      "view": 3,
+      "state": "focus",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(18, 60, 54)",
+      "ratio": 12.171574182535924,
+      "focusVisible": true,
+      "hover": false,
+      "active": false,
+      "outline": [
+        "3px",
+        "solid",
+        "rgb(18, 60, 54)",
+        "2px"
+      ],
+      "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px",
+      "rect": [
+        1142.6875,
+        102.21875,
+        91,
+        40
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 03 / 07"
+    },
+    {
+      "view": 4,
+      "state": "rest",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(18, 60, 54)",
+      "ratio": 12.171574182535924,
+      "focusVisible": false,
+      "hover": false,
+      "active": false,
+      "outline": [
+        "3px",
+        "none",
+        "rgb(255, 255, 255)",
+        "0px"
+      ],
+      "shadow": "rgba(19, 42, 43, 0.32) 0px 2px 8px 0px",
+      "rect": [
+        955.6875,
+        124.21875,
+        140,
+        40
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 04 / 07"
+    },
+    {
+      "view": 4,
+      "state": "hover",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(32, 83, 74)",
+      "ratio": 8.758757629221298,
+      "focusVisible": false,
+      "hover": true,
+      "active": false,
+      "outline": [
+        "3px",
+        "none",
+        "rgb(255, 255, 255)",
+        "0px"
+      ],
+      "shadow": "rgba(19, 42, 43, 0.32) 0px 2px 8px 0px",
+      "rect": [
+        955.6875,
+        124.21875,
+        140,
+        40
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 04 / 07"
+    },
+    {
+      "view": 4,
+      "state": "active",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(11, 48, 44)",
+      "ratio": 14.252939746093872,
+      "focusVisible": false,
+      "hover": true,
+      "active": true,
+      "outline": [
+        "3px",
+        "none",
+        "rgb(255, 255, 255)",
+        "0px"
+      ],
+      "shadow": "rgba(19, 42, 43, 0.32) 0px 2px 8px 0px",
+      "rect": [
+        957.7874755859375,
+        124.8187484741211,
+        135.800048828125,
+        38.79999542236328
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 04 / 07"
+    },
+    {
+      "view": 4,
+      "state": "focus",
+      "color": "rgb(255, 255, 255)",
+      "bg": "rgb(18, 60, 54)",
+      "ratio": 12.171574182535924,
+      "focusVisible": true,
+      "hover": false,
+      "active": false,
+      "outline": [
+        "3px",
+        "solid",
+        "rgb(18, 60, 54)",
+        "2px"
+      ],
+      "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px",
+      "rect": [
+        955.6875,
+        124.21875,
+        140,
+        40
+      ],
+      "outside": true,
+      "mode": "ВИД ИЗ МОДЕЛИ · 04 / 07"
+    }
+  ],
+  "transitions": [
+    [
+      2,
+      3,
+      "mouse"
+    ],
+    [
+      2,
+      3,
+      "Enter"
+    ],
+    [
+      3,
+      5,
+      "mouse"
+    ],
+    [
+      3,
+      5,
+      "Space"
+    ],
+    [
+      4,
+      3,
+      "mouse"
+    ],
+    [
+      4,
+      3,
+      "Enter"
+    ]
+  ],
+  "pageerrors": []
+}

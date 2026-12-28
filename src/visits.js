@@ -1,6 +1,6 @@
 import { icon } from './icons.js'
 import { pairedView, tabs, visits, visitPoster, visitUrl } from './visitData.js'
-import { placeSpots } from './visitSpots.js'
+import { locations, placeSpots } from './visitSpots.js'
 import { clamp } from './geo.js'
 const $ = (id) => document.getElementById(id)
 const count = (i, n) => String(i + 1).padStart(2, '0') + ' / ' + String(n).padStart(2, '0')
@@ -62,7 +62,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     </div>
     <aside id="vPanel" aria-label="Путеводитель">
       <div class="vHeading">
-        <div><h1>${esc(v.title)}</h1>${link(v.map, esc(v.address))}</div>
+        <div><h1>${esc(v.title)}</h1>${link(v.map, esc(v.address))}<span id="vDetailSlot"></span></div>
         ${circle('vShare', 'share', 'Скопировать ссылку')}
       </div>
       <div class="vTabs">${tabs.map((key, i) => `<button data-page="${key}">${['Обзор', 'Фото · ' + v.photos.length, 'Видео', 'Источники'][i]}</button>`).join('')}</div>
@@ -138,7 +138,12 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
   }
   function pin() {
     if (!state) return
-    const host = $('vSpots')
+    const host = $('vSpots'), entries = locations[state.v.id]?.[state.angle + 1]
+    // For an axial facade, reserve an actual layout slot outside the picture.
+    // The same link remains keyboard-accessible at any aspect ratio.
+    if (entries?.every(s => s.guide)) {
+      if (host.parentNode !== $('vDetailSlot')) $('vDetailSlot').append(host)
+    } else if (host.parentNode !== $('vStage')) $('vFrame').after(host)
     if (
       state.tab !== 'story' ||
       body.contains('vWide') ||
@@ -182,7 +187,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       }
       panel.innerHTML = `<div class="vFilm">${v.views.map((s, i) => `<button data-camera="${i}" title="${esc(s.title)}" aria-label="${esc(s.title)}"><img src="${poster(i)}" alt=""><small>${i + 1}</small></button>`).join('')}</div>
       <div class="vActions">${inside >= 0 ? '<button id="vInside"></button>' : ''}<button id="vPair">${icon('camera')}Сравнить с фото</button></div>
-      <p id="vHintMobile"></p>
+      <button id="vApproachStep" class="vMore" hidden></button><p id="vHintMobile"></p>
       <p class="vIntro">${esc(v.intro)}</p>
       ${
         opposite
@@ -256,6 +261,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     const w = getWorld(),
       { v, angle, photo: index } = state
     const current = photo() ? v.photos[index] : v.views[angle]
+    const crop = photo() && v.views[angle].match === current.photo && v.views[angle].compareCrop
     const item = photo() ? index : angle
     const image = $('vImage')
     image.hidden = !photo() && !!w
@@ -269,7 +275,15 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       count(item, photo() ? v.photos.length : v.views.length)
     $('vTitle').textContent = current.title
     if (current.interior) $('vCounter').textContent = 'Реконструкция · ' + count(angle, v.views.length)
-    if ($('vHintMobile')) $('vHintMobile').textContent = current.detail
+    if ($('vHintMobile')) {
+      $('vHintMobile').textContent = current.detail
+      const btn = $('vApproachStep')
+      btn.hidden = !current.walkTo
+      if (current.walkTo) {
+        btn.textContent = current.walkLabel
+        btn.onclick = () => selectAngle(current.walkTo - 1)
+      }
+    }
     if ($('vInside'))
       $('vInside').innerHTML = icon('museum') + (current.interior ? 'К фасаду' : 'Войти внутрь')
     $('vHint').textContent = photo()
@@ -293,12 +307,12 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       for (const b of shell.querySelectorAll('[data-photo]'))
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
       $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
-        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>`
+        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}${crop ? ' Фрагмент: портал, ступени и низ окна. Это кадрирование исходного фото, не новый ракурс съёмки.' : ''}${current.original ? ' · ' + link(current.original, 'Оригинал') : ''}</p>`
       if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {
-      image.alt = current.alt ?? current.title
-      image.src = photo() ? ASSETS[current.photo] : poster(angle)
+      image.alt = crop ? 'Крупный фрагмент фотографии: дверь в нише, выступающая рама портала и ступени.' : (current.alt ?? current.title)
+      image.src = photo() ? ASSETS[crop || current.photo] : poster(angle)
     } else if (reset) {
       w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit')
     }

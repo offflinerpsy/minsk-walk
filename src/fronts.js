@@ -47,40 +47,7 @@ export function front(id) {
         -d * Math.atan2(h, w / 2)
     box(0, y, z + 0.2, w + 0.4, 0.22, 1, milk)
   }
-  if (id === 25327537) {
-    box(0, 5.15, 0, 22.7, 11.8, 0.62, 0xeee2bf)
-    pediment(23, 5.5, 11, -0.3, 0xf4eacb)
-    for (let d of [-1, 1]) {
-      window(9 * d, 8, 1.35, 2.55, 0.36)
-      round(9 * d, 9.25, 0.48, 0.68, glass)
-      window(9 * d, 4.1, 1.1, 1.4, 0.36)
-    }
-    box(0, 6.8, 0.62, 11.7, 15.6, 1.1, 0xf8efdd)
-    box(0, 17, 1, 7.7, 6.8, 0.86, 0xf8efdd)
-    round(0, 20, 1.24, 2.2, milk)
-    round(0, 20, 1.28, 1.75, 0xe7dac2)
-    for (let d of [-1, 1]) {
-      round(d * 4.4, 15.6, 0.9, 1.42, milk)
-      for (let j of [3, 5.45]) {
-        box(d * j, 7.5, 1.15, 0.69, 15, 0.84, milk)
-        box(d * j, 14, 1.24, 1.1, 0.65, 0.97, milk)
-      }
-      box(d * 3.35, 17.3, 1.39, 0.52, 5.45, 0.55, milk)
-      box(d * 4.2, 10.1, 1.2, 0.6, 2.9, 0.13, 0x99896d)
-    }
-    for (let y of [13.2, 13.6, 14.5, 15]) box(0, y, 1, 12, 0.26, 1.55, milk)
-    window(0, 9, 2, 4.4, 1.26)
-    round(0, 11.1, 1.4, 1, glass)
-    window(0, 17.55, 0.99, 1.4, 1.45)
-    round(0, 18.24, 1.62, 0.5, glass)
-    box(0, 2, 1.27, 2.3, 4, 0.4, wood)
-    round(0, 4, 1.47, 1.15, wood)
-    for (let d of [-2.1, 2.1]) pillar(d, 5.8, 1.86)
-    box(0, 6.1, 1.85, 5.6, 0.6, 1.56, milk)
-    box(0, 6.5, 1.85, 5.8, 0.22, 1.67, roof)
-    box(0, 22.4, 1, 0.12, 2, 0.12, iron)
-    box(0, 22.8, 1, 1, 0.1, 0.12, iron)
-  } else if (id === 25387321) {
+  if (id === 25387321) {
     let white = 0xe6e7de
     box(0, 5.7, 0, 55.5, 12.9, 0.45, white)
     for (let i = -10; i <= 10; i++) {

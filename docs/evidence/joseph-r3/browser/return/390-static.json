@@ -1,0 +1,45 @@
+{
+  "build_sha256": "c7da0b5d21404ff93047aeae30fb07ff22d2ca8ace6d1c78e5a1a6348b8e74b2",
+  "mode": "static",
+  "viewport": [
+    390,
+    844
+  ],
+  "views": {
+    "2": {
+      "photo": "Костёл Святого Иосифа\nLudvig14 · 2018 · CC BY-SA 4.0\n\n04.08.2018. Ludvig14 снял фронтон и вход с противоположной стороны улицы. Полный снимок и его крупный фрагмент в ракурсе 5 сняты с одной точки. · Оригинал"
+    },
+    "3": {
+      "photo": "Главный фасад до ремонта\nR.zabiela · 2021 · CC BY 4.0\n\n29.06.2021. На оси фасада стоят дверь, большое расчленённое переплётами окно и верхний проём. Дата съёмки по полю Date; изображение предшествует ремонту. · Оригинал"
+    },
+    "4": {
+      "photo": "Боковая стена за торговыми рядами\nLudvig14 · 2018 · CC BY-SA 4.0\n\n06.08.2018. Из-за низкой зеленоватой кровли видны красный скат костёла и окна центрального нефа. · Оригинал"
+    }
+  },
+  "resize": [],
+  "route": [
+    [
+      {
+        "url": "?walk=old-town#holy-spirit",
+        "d": "259.798049623846",
+        "stop": "Свято-Духов собор",
+        "dir": false,
+        "stage": "Остановка 2 из 6",
+        "matrix": null,
+        "poster": "zaqxRTCbZ8KGt8st9HWMvO6MUi2MXUO0pz7dXphSX0aGQoKHRttfwtqBUWCXZv1RGundQRbMLUGQmoUjsbjDce062yxZY2QAAA=="
+      },
+      {
+        "url": "?walk=old-town#holy-spirit",
+        "d": "259.798049623846",
+        "stop": "Свято-Духов собор",
+        "dir": false,
+        "stage": "Остановка 2 из 6",
+        "matrix": null,
+        "poster": "zaqxRTCbZ8KGt8st9HWMvO6MUi2MXUO0pz7dXphSX0aGQoKHRttfwtqBUWCXZv1RGundQRbMLUGQmoUjsbjDce062yxZY2QAAA=="
+      }
+    ]
+  ],
+  "errors": [],
+  "browserVersion": "159.0.8154.112",
+  "renderer": "ВИД ИЗ МОДЕЛИ · 01 / 07"
+}
