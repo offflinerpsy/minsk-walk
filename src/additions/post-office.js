@@ -1,13 +1,12 @@
 import * as T from 'three'
-import { city } from '../geo.js'
+import { city, ground } from '../geo.js'
+import { apronHeight, postFrame, postSill, postFront, postRear, postFlat } from '../postOfficeGround.js'
 import parts from '../../models/post-office.json' with { type: 'json' }
 
 // Entrance corners from the OSM way. The centre and bearing belong to the
 // projecting portico, not to the centroid of the rear circular hall.
 export const postOfficeWay = 25387549
-const cx = -371.3,
-  cz = 1166.8,
-  yaw = Math.atan2(-13.8, -17)
+const { x:cx,z:cz,yaw }=postFrame
 export const postOfficeView = [-409.67, 1149.28, 30, cx, cz, 11.7, -396.75, 1135.45, 11.15]
 
 const cream = 0xf4e5d1,
@@ -293,8 +292,27 @@ function entrance(g) {
       panel(g, k % 2 ? glass : dark, j * 1.362, 1.53 + k * 1.45, -2.849, 1.203, 1.326)
   }
   for (const y of [1, 3.76, 4.36, 8.63]) box(g, wood, 0, y, -2.72, 9.38, 0.176, 0.4)
-  for (let j = 0; j < 5; j++)
-    box(g, j % 2 ? 0x968c81 : 0x857c72, 0, j * 0.14 - 0.08, -1.17, 10.35, 0.38, 3.79 - j * 0.48)
+  // The July 2024 close-up shows the kick plates meeting a paved apron with
+  // three mats, not five freestanding stairs. Stitch its street edge to the
+  // local terrain and its rear edge to the common door sill, across the width.
+  const C=Math.cos(yaw), S=Math.sin(yaw), sill=postSill, rear=postRear, front=postFront
+  const grade=(x,z)=>ground(cx+x*C+z*S,cz-x*S+z*C) - ground(cx,cz)
+  const apronY=(x,z)=>apronHeight(x,z,grade)
+  const plinth=(x,z,w,d,top)=>{
+    const base=Math.min(...[-w/2,w/2].flatMap(dx=>[-d/2,d/2].map(dz=>grade(x+dx,z+dz))))-.08
+    return box(g,grey,x,(base+top)/2,z,w,top-base,d)
+  }
+  const positions=[], faces=[], nx=80, nz=5
+  for(let j=0;j<=nz;j++)for(let i=0;i<=nx;i++){
+    const x=-5.16+i*10.32/nx,z=[rear,postFlat,-1.05,-.25,.55,front][j]
+    positions.push(x,apronY(x,z),z)
+    if(i<nx && j<nz){const a=j*(nx+1)+i;
+      faces.push(a,a+nx+1,a+1,a+1,a+nx+1,a+nx+2)}
+  }
+  const paving=new T.BufferGeometry()
+  paving.setAttribute('position',new T.Float32BufferAttribute(positions,3))
+  paving.setIndex(faces);paving.computeVertexNormals()
+  mesh(g,0x817d79,paving,0,0,0).name='entry-paving'
   for (const s of signs) {
     const x = s * 8.39
     box(g, wall, x, 8.35, -2.067, 5.14, 19.25, 1.8)
@@ -310,23 +328,49 @@ function entrance(g) {
     panel(g, glass, x, 2.86, -0.974, 1.18, 1.96)
     box(g, cream, s * 5.14, 5.33, -1.69, 1.02, 10.66, 2.82)
     for (let i = 0; i < 15; i++) panel(g, sand, s * 5.14, 0.85 + i * 0.654, -0.263, 1.02, 0.031)
+    plinth(x,-.73,6.36,2.45,.87).name='column-plinth-'+s
     for (const q of signs) column(g, x + q * 2.12, 0.87, -0.56, 13.98, 0.742, true)
+    // The piers of the upper glazing are separate from the two square
+    // piers between the three equally wide ground-floor doorways.
     for (const q of [2.17, 4.32]) {
-      box(g, sand, s * q, 4.754, -1.34, 0.806, 8.23, 0.944)
-      box(g, cream, s * q, 8.408, -1.34, 1.109, 0.507, 1.231)
-      box(g, shadow, s * q, 8.08, -1.34, 0.969, 0.101, 1.026)
+      box(g, sand, s*q, 6.48, -1.34, .806, 4.12, .944)
+      box(g, cream, s*q, 8.408, -1.34, 1.109, .507, 1.231)
+      box(g, shadow, s*q, 8.08, -1.34, .969, .101, 1.026)
+    }
+    for(const q of [1.61,4.83]){
+      const x=s*q
+      box(g,wall,x,(sill+4.42)/2,-1.94,.76,4.42-sill,.89)
+      box(g,grey,x,sill+.075,-1.92,.82,.15,.96)
+      box(g,cream,x,4.23,-1.90,.86,.35,1.02)
+      for(const u of signs) circle(g,sand,x+u*.28,4.27,-1.376,.115)
     }
   }
-  // Three framed door sets aligned with the gaps between the entrance piers.
-  for (const k of [-1, 0, 1]) {
-    const x = k * 3.2,
-      w = k ? 1.312 : 3.494
-    box(g, wood, x, 2.23, -2.516, w, 3.195, 0.235)
-    for (const s of signs) {
-      panel(g, dark, x + s * w * 0.24, 2.366, -2.383, w * 0.415, 2.47)
-      panel(g, bronze, x + s * w * 0.24, 1.18, -2.36, w * 0.39, 0.154)
-      box(g, gold, x + s * 0.105, 2.15, -2.316, 0.046, 0.61, 0.12)
+  // The common stone head carries the upper piers above all three transoms.
+  // Its back overlaps the facade; no upper jamb terminates freely in the air.
+  box(g,wall,0,4.35,-1.94,10.48,.32,2.36).name='entry-lintel'
+  box(g,cream,0,4.17,-2.02,10.44,.10,1.92)
+  for(const k of [-1,0,1]){
+    const x=k*3.22,w=2.46,h=3.02,z=-2.52
+    const d=box(g,wood,x,sill+h/2,z,w,h,.232);d.name='door-set-'+(k+2)
+    panel(g,bronze,x,sill+.115,z+.122,w-.08,.23)
+    for(const sign of signs){
+      const u=x+sign*w/4
+      box(g,0x523b32,u,sill+1.62,z+.125,w/2-.045,h-.31,.017)
+      for(let n=0;n<3;n++){
+        const pane=panel(g,[glass,blue,dark][n],u,sill+1.2+n*.60,z+.147,.68,.40)
+        pane.name='door-pane-'+(k+2)+'-'+sign+'-'+n
+      }
+      panel(g,wood,u,sill+.48,z+.148,.72,.35)
+      stroke(g,bronze,x+sign*.15,sill+1.55,x+sign*.29,sill+.91,z+.182,.053,.07)
+      circle(g,bronze,x+sign*.15,sill+1.55,z+.21,.061)
     }
+    box(g,wood,x,3.64,z,w,1.0,.23)
+    panel(g,glass,x,3.71,z+.124,w-.34,.52)
+    box(g,0x614b3e,x,sill+h+.078,z+.045,w,.155,.245)
+    for(let n=-2;n<=2;n++)circle(g,wood,x+n*.42,sill+h+.078,z+.175,.05)
+    const mat=box(g,grey,x,sill+.003,-2.13,1.77,.006,.34)
+    mat.name='entry-mat-'+(k+2)
+    for(let n=-8;n<=8;n++)box(g,metal,x+n*.095,sill+.007,-2.13,.016,.003,.32)
   }
   transom(g)
   signBoard(g)
@@ -419,6 +463,7 @@ function parapet(g) {
 
 // Trace the service wings and the circular hall behind the avenue facade.
 // The portico in the mapped outline is reconstructed separately in front.
+const roofHeight = 22.051
 function body(g) {
   const ring = city.buildings.find((b) => b[0] === postOfficeWay)[1][0]
   const contour = []
@@ -432,7 +477,9 @@ function body(g) {
   const plan = new T.Shape(contour.map(([x, z]) => new T.Vector2(x, -z)))
   const geo = new T.ExtrudeGeometry(plan, { depth: 23.88, bevelEnabled: false })
   mesh(g, 0xd4bda5, geo, 0, -1.85, 0).rotation.x = -pi / 2
-  mesh(g, 0x757573, new T.ShapeGeometry(plan), 0, 22.051, 0).rotation.x = -pi / 2
+  const roof = mesh(g, 0x757573, new T.ShapeGeometry(plan), 0, roofHeight, 0)
+  roof.name = 'main-roof-deck'
+  roof.rotation.x = -pi / 2
   // Rear and end elevations. Outside normals correspond to +Z in each frame.
   for (let i = 0; i < contour.length; i++) {
     const [x, z] = contour[i],
@@ -465,6 +512,28 @@ export function createPostOffice() {
   g.position.set(cx, 0, cz)
   g.rotation.y = yaw
   body(g)
+  // Open 2018/2019 square-side photographs show blue rooftop lettering on
+  // the SHORT return, distinct from the inscription above the entrance.
+  // Actual edge (OSM #25387549): (52.86,-3.71) to (54.43,-35.16).
+  // Run parallel to it, 0.76 m inboard. The previous rotation diverged
+  // from that edge and put three feet outside the building. Ludvig14's
+  // photo shows lattice rails behind the letters; their section is estimated.
+  const end = child(g, 52.89, roofHeight, -19.45, Math.PI/2 - Math.atan2(1.57,31.45))
+  end.name = 'end-sign'
+  for(const y of [.88,1.94])box(end,0x6d6860,0,y,.013,17.5,.064,.085)
+  const postHeight = 2.02
+  const strokes = {П:['0006','0040','4046'],А:['0620','2046','1434'],Ш:['0006','2026','4046','0646'],
+    Т:['0040','2026'],М:['0006','0023','2340','4046']}
+  for(let i=-3;i<=3;i++){
+    const upright=box(end,0x6d6860,i*2.62,postHeight/2,0,.085,postHeight,.085)
+    upright.name='roof-sign-post-'+(i+4)
+    // Short back-stay to the inboard side, based on the visible frame.
+    const beam=box(end,0x6d6860,i*2.62,.465,-.25,.052,Math.hypot(.93,.5),.052)
+    beam.rotation.x=Math.atan2(.5,.93)
+    for(const [a,b,c,d] of strokes['ПАШТАМТ'[i+3]])
+      stroke(end,0x39668e, i*2.62+(Number(a)-2)*.39, 1.56+(3-Number(b))*.24,
+        i*2.62+(Number(c)-2)*.39, 1.56+(3-Number(d))*.24, .08,.16,.09)
+  }
   wing(g, -1, 45.62)
   wing(g, 1, 42.12)
   entrance(g)

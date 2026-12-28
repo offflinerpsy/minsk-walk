@@ -1,0 +1,41 @@
+{
+  "sha256": "9c722cf81a4b3ae432f2530962e2219562520c2905e3a4392db64e6a73bfebe0",
+  "profiles": {
+    "fallback-390": {
+      "views": 6,
+      "comparisons": 12,
+      "frames": 18,
+      "matrixMaxDelta": null,
+      "sameFallback": true,
+      "routeBefore": 445.266603163935,
+      "routeAfter": 445.266603163935
+    },
+    "fallback-1350": {
+      "views": 6,
+      "comparisons": 12,
+      "frames": 18,
+      "matrixMaxDelta": null,
+      "sameFallback": true,
+      "routeBefore": 445.266603163935,
+      "routeAfter": 445.266603163935
+    },
+    "webgl-390": {
+      "views": 6,
+      "comparisons": 12,
+      "frames": 6,
+      "matrixMaxDelta": 0.0,
+      "sameFallback": false,
+      "routeBefore": 445.266603163935,
+      "routeAfter": 445.266603163935
+    },
+    "webgl-1350": {
+      "views": 6,
+      "comparisons": 12,
+      "frames": 6,
+      "matrixMaxDelta": 0.0,
+      "sameFallback": false,
+      "routeBefore": 445.266603163935,
+      "routeAfter": 445.266603163935
+    }
+  }
+}

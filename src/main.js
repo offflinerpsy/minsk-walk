@@ -392,8 +392,9 @@ const portal = visitPanel({
       if (trail.active) {
         const { d, dir } = trail.position(),
           route = trail.track,
-          origin = place.id
-        resumeVisit = () => trail.start(origin, dir === -1, d, route)
+          origin = place.id,
+          view = trail.viewState()
+        resumeVisit = () => trail.start(origin, dir === -1, d, route, view)
       } else if (reel) {
         const { idx, tour, ms } = reel
         resumeVisit = () => {

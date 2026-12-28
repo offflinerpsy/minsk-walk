@@ -1,0 +1,81 @@
+{
+  "entrySHA256": "e45f1c3938469015d0595285720ec377ab1baf09f051dd319850b8c0f3385e1f",
+  "mode": "Local HTTP server serving repository web entry, no deployment",
+  "rows": [
+    {
+      "angle": 1,
+      "url": "/?visit=post-office&angle=1#post-office",
+      "poster": {
+        "path": "/public/visits/post-office-1.webp",
+        "sha256": "feb66c421559dffbcfef79d300c639cfa76af42ae59c46ddc0381ec45185315e"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/post-12.jpg",
+        "sha256": "17f0030599cb60bff7fd11cbfebcf4309b18bae3a6acdf0e565529907816dee6"
+      }
+    },
+    {
+      "angle": 2,
+      "url": "/?visit=post-office&angle=2#post-office",
+      "poster": {
+        "path": "/public/visits/post-office-2.webp",
+        "sha256": "623a457c0baa5071142e99af0e1cf3ab84e48597785d8d054987c40efe8f3d4d"
+      },
+      "pairedPhoto": {
+        "path": "/public/photos/post-office.jpg",
+        "sha256": "944918f778aa5a91f39f486c84b9621c4ded782902f19a5b72b43c1941584f80"
+      }
+    },
+    {
+      "angle": 3,
+      "url": "/?visit=post-office&angle=3#post-office",
+      "poster": {
+        "path": "/public/visits/post-office-3.webp",
+        "sha256": "e4097d604d41aa26cd485d1d2797472649d2a76bc52307c3982a73397a37d43c"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/post-11.jpg",
+        "sha256": "13519a43c9196bd2d99e1a55fa1857d81289dcdc82034056c129b0ed4f685af2"
+      }
+    },
+    {
+      "angle": 4,
+      "url": "/?visit=post-office&angle=4#post-office",
+      "poster": {
+        "path": "/public/visits/post-office-4.webp",
+        "sha256": "dd357c783f14a943a11ab41489bcc0feaffb8993975deee6bf5e657cfc41d9c8"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/post-14.jpg",
+        "sha256": "3fe37a5cfc9fa5b6d8bc4280e2c8acaf606b033f927ddffd1e8235ab8b9e761f"
+      }
+    },
+    {
+      "angle": 5,
+      "url": "/?visit=post-office&angle=5#post-office",
+      "poster": {
+        "path": "/public/visits/post-office-5.webp",
+        "sha256": "1721301c74bd66520780eb0031a0fd36f728e3e7de6da5e07148c9548150d4ec"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/post-15.jpg",
+        "sha256": "015154906cb573c10ed1832c263385c79fd880f19c885e833e2c778c03139402"
+      }
+    },
+    {
+      "angle": 6,
+      "url": "/?visit=post-office&angle=6#post-office",
+      "poster": {
+        "path": "/public/visits/post-office-6.webp",
+        "sha256": "51ea425426c81283f5991b512a3452ae5438894372cd92b7b629f94f2415a679"
+      },
+      "pairedPhoto": {
+        "path": "/public/gallery/post-13.jpg",
+        "sha256": "0a9ce768e31b32669f698564de6270f766cdef8a7d9ce113cf4f1884f1185384"
+      }
+    }
+  ],
+  "pageErrors": [],
+  "failedLocalAssets": [],
+  "success": true
+}

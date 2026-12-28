@@ -1,0 +1,717 @@
+{
+  "buildSHA256": "9c722cf81a4b3ae432f2530962e2219562520c2905e3a4392db64e6a73bfebe0",
+  "slug": "post-office",
+  "width": 1350,
+  "height": 875,
+  "renderer": "fallback",
+  "runs": [
+    {
+      "url": "?visit=post-office#post-office",
+      "angle": "1",
+      "title": "Весь фасад через проспект",
+      "hint": "Оба угла и цоколь видны сразу. Найдите вход между крыльями и проследите карниз от края до края.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "От площади →",
+          "to": "2",
+          "pos": [
+            955.6875,
+            90.953125,
+            121,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "387e8db1bc4c99d7f5decf84227eed123a61fbd6f163a878a77ba202b336ae1f",
+      "screen": {
+        "file": "post-office-1-day-fallback-1350x875.jpg",
+        "bytes": 174049,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "c1a8c395e912f082a5c12362b39705c279c94cdb6dceaafca0e2888d992e931e"
+      },
+      "photo": {
+        "width": 768,
+        "height": 446,
+        "source": "https://commons.wikimedia.org/wiki/File:Miensk._Main_Post_Office._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%88%D1%82%D0%B0%D0%BC%D1%82_(3).jpg",
+        "credit": "Главный фасад прямо\nR.zabiela · 2024 · CC BY-SA 4.0\n\nВесь ансамбль через проспект: по обеим сторонам портала видны ряды окон. Уменьшенная копия без обрезки. · Оригинал",
+        "title": "Главный фасад прямо",
+        "asset": "gallery/post-12.jpg",
+        "sha256": "17f0030599cb60bff7fd11cbfebcf4309b18bae3a6acdf0e565529907816dee6",
+        "screen": {
+          "file": "post-office-1-photo-fallback-1350x875.jpg",
+          "bytes": 162049,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "19ee6d9c7f98409b5c1ba45fbb16f65e07da248f7d1669202f5181aab0708e48"
+        }
+      },
+      "pointerAndKeyboardTo": "2",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=post-office&angle=2#post-office",
+      "angle": "2",
+      "title": "От площади вдоль проспекта",
+      "hint": "Ближе к вам короткий торец с надписью; главный вход находится дальше по длинному фасаду.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Со стороны ГУМа →",
+          "to": "3",
+          "pos": [
+            955.6875,
+            90.953125,
+            157,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "5e39cc1960dcd1de0c83f96308e740c6717c8e09146b1ddb369b298f90b2081c",
+      "screen": {
+        "file": "post-office-2-day-fallback-1350x875.jpg",
+        "bytes": 174064,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "fa9f0ca235780b01abe0ceed4204e8d9c13f1138a7b185768fd7fe134cc343b1"
+      },
+      "photo": {
+        "width": 960,
+        "height": 618,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti10_001_1781.jpg",
+        "credit": "Главпочтамт\nLudvig14 · 2018 · CC BY-SA 4.0\n\nLudvig14, 4 августа 2018. Со стороны площади видны длинный фасад и короткий торец под синей вывеской. Уменьшенная копия. · Оригинал",
+        "title": "Главпочтамт",
+        "asset": "photos/post-office.jpg",
+        "sha256": "944918f778aa5a91f39f486c84b9621c4ded782902f19a5b72b43c1941584f80",
+        "screen": {
+          "file": "post-office-2-photo-fallback-1350x875.jpg",
+          "bytes": 212599,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "1199b22898ec91b5b1fed70793b66486465aa31800db7cb04ad8beb04243fe6c"
+        }
+      },
+      "pointerAndKeyboardTo": "3",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=post-office&angle=3#post-office",
+      "angle": "3",
+      "title": "Со стороны ГУМа",
+      "hint": "Взгляд с противоположного тротуара со стороны ГУМа: ближе левый торец, справа за крылом видны колонны портала.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К двери →",
+          "to": "4",
+          "pos": [
+            1160.6875,
+            68.953125,
+            94,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "e4097d604d41aa26cd485d1d2797472649d2a76bc52307c3982a73397a37d43c",
+      "screen": {
+        "file": "post-office-3-day-fallback-1350x875.jpg",
+        "bytes": 169838,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "e88b98643da5c3ca87fed18fb8290bcac11ae5d7a381fc250fa4efc3e87f39d5"
+      },
+      "photo": {
+        "width": 768,
+        "height": 470,
+        "source": "https://commons.wikimedia.org/wiki/File:Miensk._Main_Post_Office._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%88%D1%82%D0%B0%D0%BC%D1%82_(1).jpg",
+        "credit": "Фасад со стороны ГУМа\nR.zabiela · 2024 · CC BY-SA 4.0\n\nБлижний торец слева и арка в глубине справа; вид через проспект. Уменьшенная копия без обрезки. · Оригинал",
+        "title": "Фасад со стороны ГУМа",
+        "asset": "gallery/post-11.jpg",
+        "sha256": "13519a43c9196bd2d99e1a55fa1857d81289dcdc82034056c129b0ed4f685af2",
+        "screen": {
+          "file": "post-office-3-photo-fallback-1350x875.jpg",
+          "bytes": 160375,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "00dc09b7028a783d3af2ba0c19af6884d10b48721976fe276045814c46fe1872"
+        }
+      },
+      "pointerAndKeyboardTo": "4",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=post-office&angle=4#post-office",
+      "angle": "4",
+      "title": "Перед порогом",
+      "hint": "У каждого из трёх входов видно две створки. Нижние металлические пластины дверей доходят до площадки с решётками.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "Поднять взгляд →",
+          "to": "5",
+          "pos": [
+            955.6875,
+            90.953125,
+            146,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "dd357c783f14a943a11ab41489bcc0feaffb8993975deee6bf5e657cfc41d9c8",
+      "screen": {
+        "file": "post-office-4-day-fallback-1350x875.jpg",
+        "bytes": 136598,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "e088ff4aba17f933f8921002f749f088147a75444a3b6255088694028eeb2d50"
+      },
+      "photo": {
+        "width": 768,
+        "height": 574,
+        "source": "https://commons.wikimedia.org/wiki/File:Miensk._Main_Post_Office._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%88%D1%82%D0%B0%D0%BC%D1%82_(6).jpg",
+        "credit": "Три пары дверей\nR.zabiela · 2024 · CC BY-SA 4.0\n\nДва светлых простенка, три фрамуги, тёмные двойные двери, металлические пластины и решётки у порога. Уменьшенная копия без обрезки. · Оригинал",
+        "title": "Три пары дверей",
+        "asset": "gallery/post-14.jpg",
+        "sha256": "3fe37a5cfc9fa5b6d8bc4280e2c8acaf606b033f927ddffd1e8235ab8b9e761f",
+        "screen": {
+          "file": "post-office-4-photo-fallback-1350x875.jpg",
+          "bytes": 158801,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "7da89d0f59ef424c8e86e733ccd1870efd32608a5175888408361a8a600a0e1a"
+        }
+      },
+      "pointerAndKeyboardTo": "5",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=post-office&angle=5#post-office",
+      "angle": "5",
+      "title": "Взгляд вверх под арку",
+      "hint": "От близкого края откоса взгляд доходит до тёмного переплёта. По сторонам остаются капители.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К гербу →",
+          "to": "6",
+          "pos": [
+            1160.6875,
+            68.953125,
+            92,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "1721301c74bd66520780eb0031a0fd36f728e3e7de6da5e07148c9548150d4ec",
+      "screen": {
+        "file": "post-office-5-day-fallback-1350x875.jpg",
+        "bytes": 163088,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "2a11e5ae238c5827dfba7d66847b6be3aee7e324309bbfa8606b0a77ecf7a518"
+      },
+      "photo": {
+        "width": 250,
+        "height": 334,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D0%BB%D0%BE%D0%BD%D1%8B_%D0%93%D0%B0%D0%BB%D0%BE%D1%9E%D0%BF%D0%B0%D1%88%D1%82%D0%B0%D0%BC%D1%82%D0%B0.jpg",
+        "credit": "Капители снизу\nЧаховіч Уладзіслаў · 2020 · CC BY-SA 3.0\n\nПара колонн, капители и консоли антаблемента, вид с тротуара вверх. Уменьшенная копия без обрезки. · Оригинал",
+        "title": "Капители снизу",
+        "asset": "gallery/post-15.jpg",
+        "sha256": "015154906cb573c10ed1832c263385c79fd880f19c885e833e2c778c03139402",
+        "screen": {
+          "file": "post-office-5-photo-fallback-1350x875.jpg",
+          "bytes": 169944,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "5099de4ca18c7843433ec64bc156b1b15d29655e15ed60b5fffafa5c64e76582"
+        }
+      },
+      "pointerAndKeyboardTo": "6",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=post-office&angle=6#post-office",
+      "angle": "6",
+      "title": "Аттик над аркой",
+      "hint": "Сравните венчающий рельеф с боковыми выступами и капителями под ними.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · День",
+      "live": false,
+      "labels": [
+        {
+          "s": "К общему виду →",
+          "to": "1",
+          "pos": [
+            955.6875,
+            90.953125,
+            138,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "51ea425426c81283f5991b512a3452ae5438894372cd92b7b629f94f2415a679",
+      "screen": {
+        "file": "post-office-6-day-fallback-1350x875.jpg",
+        "bytes": 162354,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "cd46b1775ff2fc28e636afce29b2391bca31bc5ef92d8135cf12536f7989fec6"
+      },
+      "photo": {
+        "width": 768,
+        "height": 470,
+        "source": "https://commons.wikimedia.org/wiki/File:Miensk._Main_Post_Office._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%88%D1%82%D0%B0%D0%BC%D1%82_(4).jpg",
+        "credit": "Портал и рельеф\nR.zabiela · 2024 · CC BY-SA 4.0\n\nВерх портала, рельеф, пары колонн и полуциркульное окно над входом. Уменьшенная копия без обрезки. · Оригинал",
+        "title": "Портал и рельеф",
+        "asset": "gallery/post-13.jpg",
+        "sha256": "0a9ce768e31b32669f698564de6270f766cdef8a7d9ce113cf4f1884f1185384",
+        "screen": {
+          "file": "post-office-6-photo-fallback-1350x875.jpg",
+          "bytes": 172335,
+          "size": [
+            1350,
+            875
+          ],
+          "sha256": "679c45997e3dd723dfaafd162fdba39d363134957ab493397ed2214606b28556"
+        }
+      },
+      "pointerAndKeyboardTo": "1",
+      "retainedFocus": true
+    },
+    {
+      "url": "?visit=post-office&time=night#post-office",
+      "angle": "1",
+      "title": "Весь фасад через проспект",
+      "hint": "Оба угла и цоколь видны сразу. Найдите вход между крыльями и проследите карниз от края до края.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "От площади →",
+          "to": "2",
+          "pos": [
+            955.6875,
+            90.953125,
+            121,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "00d71d71fe25e4e9dd4c9339bad411359153a993379f0d017d92e13e6f0f0701",
+      "screen": {
+        "file": "post-office-1-night-fallback-1350x875.jpg",
+        "bytes": 150066,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "8c3296a1208e23b7c7eca4be45e7b61b2de9f3552ce8fa41d5c1d764efabbdd1"
+      },
+      "photo": {
+        "width": 768,
+        "height": 446,
+        "source": "https://commons.wikimedia.org/wiki/File:Miensk._Main_Post_Office._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%88%D1%82%D0%B0%D0%BC%D1%82_(3).jpg",
+        "credit": "Главный фасад прямо\nR.zabiela · 2024 · CC BY-SA 4.0\n\nВесь ансамбль через проспект: по обеим сторонам портала видны ряды окон. Уменьшенная копия без обрезки. · Оригинал",
+        "title": "Главный фасад прямо",
+        "asset": "gallery/post-12.jpg",
+        "sha256": "17f0030599cb60bff7fd11cbfebcf4309b18bae3a6acdf0e565529907816dee6"
+      }
+    },
+    {
+      "url": "?visit=post-office&time=night&angle=2#post-office",
+      "angle": "2",
+      "title": "От площади вдоль проспекта",
+      "hint": "Ближе к вам короткий торец с надписью; главный вход находится дальше по длинному фасаду.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Со стороны ГУМа →",
+          "to": "3",
+          "pos": [
+            955.6875,
+            90.953125,
+            157,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "4aa46e53638ba386ef5fab468334bda09c650546fc8992ac31b2ea30ecee8aad",
+      "screen": {
+        "file": "post-office-2-night-fallback-1350x875.jpg",
+        "bytes": 147114,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "b9fda32e7002ca4fae1395c8409b17ead89f14f8beefe09d8ef2724ce9b3e4d4"
+      },
+      "photo": {
+        "width": 960,
+        "height": 618,
+        "source": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti10_001_1781.jpg",
+        "credit": "Главпочтамт\nLudvig14 · 2018 · CC BY-SA 4.0\n\nLudvig14, 4 августа 2018. Со стороны площади видны длинный фасад и короткий торец под синей вывеской. Уменьшенная копия. · Оригинал",
+        "title": "Главпочтамт",
+        "asset": "photos/post-office.jpg",
+        "sha256": "944918f778aa5a91f39f486c84b9621c4ded782902f19a5b72b43c1941584f80"
+      }
+    },
+    {
+      "url": "?visit=post-office&time=night&angle=3#post-office",
+      "angle": "3",
+      "title": "Со стороны ГУМа",
+      "hint": "Взгляд с противоположного тротуара со стороны ГУМа: ближе левый торец, справа за крылом видны колонны портала.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К двери →",
+          "to": "4",
+          "pos": [
+            1160.6875,
+            68.953125,
+            94,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "0c41dde158c85b4a70beb760629c5b24fda346b73baaa8f18ddefc3bc8767e68",
+      "screen": {
+        "file": "post-office-3-night-fallback-1350x875.jpg",
+        "bytes": 149086,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "630c4dc671aa61cd34860c78ad667f73b2e248bc6c276910bb5354eea7940f6b"
+      },
+      "photo": {
+        "width": 768,
+        "height": 470,
+        "source": "https://commons.wikimedia.org/wiki/File:Miensk._Main_Post_Office._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%88%D1%82%D0%B0%D0%BC%D1%82_(1).jpg",
+        "credit": "Фасад со стороны ГУМа\nR.zabiela · 2024 · CC BY-SA 4.0\n\nБлижний торец слева и арка в глубине справа; вид через проспект. Уменьшенная копия без обрезки. · Оригинал",
+        "title": "Фасад со стороны ГУМа",
+        "asset": "gallery/post-11.jpg",
+        "sha256": "13519a43c9196bd2d99e1a55fa1857d81289dcdc82034056c129b0ed4f685af2"
+      }
+    },
+    {
+      "url": "?visit=post-office&time=night&angle=4#post-office",
+      "angle": "4",
+      "title": "Перед порогом",
+      "hint": "У каждого из трёх входов видно две створки. Нижние металлические пластины дверей доходят до площадки с решётками.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "Поднять взгляд →",
+          "to": "5",
+          "pos": [
+            955.6875,
+            90.953125,
+            146,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "7ebca3bf5599932afb022630f6f02fb56f61a61bcfd65666863655a31beac6b6",
+      "screen": {
+        "file": "post-office-4-night-fallback-1350x875.jpg",
+        "bytes": 131289,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "4d12255a60923c72503361b8dace111514305440e6c52ba19403bb17b636b3bf"
+      },
+      "photo": {
+        "width": 768,
+        "height": 574,
+        "source": "https://commons.wikimedia.org/wiki/File:Miensk._Main_Post_Office._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%88%D1%82%D0%B0%D0%BC%D1%82_(6).jpg",
+        "credit": "Три пары дверей\nR.zabiela · 2024 · CC BY-SA 4.0\n\nДва светлых простенка, три фрамуги, тёмные двойные двери, металлические пластины и решётки у порога. Уменьшенная копия без обрезки. · Оригинал",
+        "title": "Три пары дверей",
+        "asset": "gallery/post-14.jpg",
+        "sha256": "3fe37a5cfc9fa5b6d8bc4280e2c8acaf606b033f927ddffd1e8235ab8b9e761f"
+      }
+    },
+    {
+      "url": "?visit=post-office&time=night&angle=5#post-office",
+      "angle": "5",
+      "title": "Взгляд вверх под арку",
+      "hint": "От близкого края откоса взгляд доходит до тёмного переплёта. По сторонам остаются капители.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К гербу →",
+          "to": "6",
+          "pos": [
+            1160.6875,
+            68.953125,
+            92,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "660e96bb3b6a71040271a7cc80952b1949b1149386b9f68a26246baa113b6687",
+      "screen": {
+        "file": "post-office-5-night-fallback-1350x875.jpg",
+        "bytes": 144420,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "6796ae1bfc9f5b32b07809795827d6ee8e248d1058b4f29554657f78146fc87b"
+      },
+      "photo": {
+        "width": 250,
+        "height": 334,
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D0%BB%D0%BE%D0%BD%D1%8B_%D0%93%D0%B0%D0%BB%D0%BE%D1%9E%D0%BF%D0%B0%D1%88%D1%82%D0%B0%D0%BC%D1%82%D0%B0.jpg",
+        "credit": "Капители снизу\nЧаховіч Уладзіслаў · 2020 · CC BY-SA 3.0\n\nПара колонн, капители и консоли антаблемента, вид с тротуара вверх. Уменьшенная копия без обрезки. · Оригинал",
+        "title": "Капители снизу",
+        "asset": "gallery/post-15.jpg",
+        "sha256": "015154906cb573c10ed1832c263385c79fd880f19c885e833e2c778c03139402"
+      }
+    },
+    {
+      "url": "?visit=post-office&time=night&angle=6#post-office",
+      "angle": "6",
+      "title": "Аттик над аркой",
+      "hint": "Сравните венчающий рельеф с боковыми выступами и капителями под ними.",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "phase": "Время суток · Ночь",
+      "live": false,
+      "labels": [
+        {
+          "s": "К общему виду →",
+          "to": "1",
+          "pos": [
+            955.6875,
+            90.953125,
+            138,
+            40
+          ]
+        }
+      ],
+      "posterSHA256": "a593f667323f7ae65727d20eb8947a2294cddee774450fec6960f413138d5d84",
+      "screen": {
+        "file": "post-office-6-night-fallback-1350x875.jpg",
+        "bytes": 149059,
+        "size": [
+          1350,
+          875
+        ],
+        "sha256": "e4eb2a636cf6edc9ea5694814010bd8ae29542028aa53cd77c957e30e09e44a8"
+      },
+      "photo": {
+        "width": 768,
+        "height": 470,
+        "source": "https://commons.wikimedia.org/wiki/File:Miensk._Main_Post_Office._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%88%D1%82%D0%B0%D0%BC%D1%82_(4).jpg",
+        "credit": "Портал и рельеф\nR.zabiela · 2024 · CC BY-SA 4.0\n\nВерх портала, рельеф, пары колонн и полуциркульное окно над входом. Уменьшенная копия без обрезки. · Оригинал",
+        "title": "Портал и рельеф",
+        "asset": "gallery/post-13.jpg",
+        "sha256": "0a9ce768e31b32669f698564de6270f766cdef8a7d9ce113cf4f1884f1185384"
+      }
+    }
+  ],
+  "consoleExceptions": [],
+  "captureRequested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "engine": "159.0.8154.112",
+  "browserDiagnostics": [],
+  "firstDrawWaitSeconds": 0.109,
+  "manualDragVerified": false,
+  "routeBefore": {
+    "url": "?walk=avenue#post-office",
+    "d": 445.266603163935,
+    "title": "Главпочтамт",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "ad0595478b9034ee223eef1d9d3bacadb86a0f01ba68e46ac977d83257992de7"
+  },
+  "routeAfter": {
+    "url": "?walk=avenue#post-office",
+    "d": 445.266603163935,
+    "title": "Главпочтамт",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "ad0595478b9034ee223eef1d9d3bacadb86a0f01ba68e46ac977d83257992de7"
+  },
+  "success": true
+}

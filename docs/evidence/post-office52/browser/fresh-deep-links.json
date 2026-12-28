@@ -1,0 +1,164 @@
+{
+  "release": "4eae01612f6114d2136ff900dbf0d06b9a8f16479b06d274504bc6accaa0bb26",
+  "profiles": [
+    {
+      "width": 390,
+      "height": 844,
+      "rows": [
+        {
+          "requested": "?visit=post-office&angle=1#post-office",
+          "posterSHA256": "feb66c421559dffbcfef79d300c639cfa76af42ae59c46ddc0381ec45185315e",
+          "angle": 1,
+          "title": "Напротив главного входа",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "От площади →"
+          ],
+          "url": "?visit=post-office#post-office"
+        },
+        {
+          "requested": "?visit=post-office&angle=2#post-office",
+          "posterSHA256": "623a457c0baa5071142e99af0e1cf3ab84e48597785d8d054987c40efe8f3d4d",
+          "angle": 2,
+          "title": "От площади вдоль проспекта",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Со стороны ГУМа →"
+          ],
+          "url": "?visit=post-office&angle=2#post-office"
+        },
+        {
+          "requested": "?visit=post-office&angle=3#post-office",
+          "posterSHA256": "e4097d604d41aa26cd485d1d2797472649d2a76bc52307c3982a73397a37d43c",
+          "angle": 3,
+          "title": "Со стороны ГУМа",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К двери →"
+          ],
+          "url": "?visit=post-office&angle=3#post-office"
+        },
+        {
+          "requested": "?visit=post-office&angle=4#post-office",
+          "posterSHA256": "dd357c783f14a943a11ab41489bcc0feaffb8993975deee6bf5e657cfc41d9c8",
+          "angle": 4,
+          "title": "Перед порогом",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Поднять взгляд →"
+          ],
+          "url": "?visit=post-office&angle=4#post-office"
+        },
+        {
+          "requested": "?visit=post-office&angle=5#post-office",
+          "posterSHA256": "1721301c74bd66520780eb0031a0fd36f728e3e7de6da5e07148c9548150d4ec",
+          "angle": 5,
+          "title": "Взгляд вверх под арку",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К гербу →"
+          ],
+          "url": "?visit=post-office&angle=5#post-office"
+        },
+        {
+          "requested": "?visit=post-office&angle=6#post-office",
+          "posterSHA256": "51ea425426c81283f5991b512a3452ae5438894372cd92b7b629f94f2415a679",
+          "angle": 6,
+          "title": "Аттик над аркой",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К общему виду →"
+          ],
+          "url": "?visit=post-office&angle=6#post-office"
+        }
+      ],
+      "exceptions": []
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "rows": [
+        {
+          "requested": "?visit=post-office&angle=1#post-office",
+          "posterSHA256": "feb66c421559dffbcfef79d300c639cfa76af42ae59c46ddc0381ec45185315e",
+          "angle": 1,
+          "title": "Напротив главного входа",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "От площади →"
+          ],
+          "url": "?visit=post-office#post-office"
+        },
+        {
+          "requested": "?visit=post-office&angle=2#post-office",
+          "posterSHA256": "623a457c0baa5071142e99af0e1cf3ab84e48597785d8d054987c40efe8f3d4d",
+          "angle": 2,
+          "title": "От площади вдоль проспекта",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Со стороны ГУМа →"
+          ],
+          "url": "?visit=post-office&angle=2#post-office"
+        },
+        {
+          "requested": "?visit=post-office&angle=3#post-office",
+          "posterSHA256": "e4097d604d41aa26cd485d1d2797472649d2a76bc52307c3982a73397a37d43c",
+          "angle": 3,
+          "title": "Со стороны ГУМа",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К двери →"
+          ],
+          "url": "?visit=post-office&angle=3#post-office"
+        },
+        {
+          "requested": "?visit=post-office&angle=4#post-office",
+          "posterSHA256": "dd357c783f14a943a11ab41489bcc0feaffb8993975deee6bf5e657cfc41d9c8",
+          "angle": 4,
+          "title": "Перед порогом",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "Поднять взгляд →"
+          ],
+          "url": "?visit=post-office&angle=4#post-office"
+        },
+        {
+          "requested": "?visit=post-office&angle=5#post-office",
+          "posterSHA256": "1721301c74bd66520780eb0031a0fd36f728e3e7de6da5e07148c9548150d4ec",
+          "angle": 5,
+          "title": "Взгляд вверх под арку",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К гербу →"
+          ],
+          "url": "?visit=post-office&angle=5#post-office"
+        },
+        {
+          "requested": "?visit=post-office&angle=6#post-office",
+          "posterSHA256": "51ea425426c81283f5991b512a3452ae5438894372cd92b7b629f94f2415a679",
+          "angle": 6,
+          "title": "Аттик над аркой",
+          "visiting": true,
+          "live": false,
+          "labels": [
+            "К общему виду →"
+          ],
+          "url": "?visit=post-office&angle=6#post-office"
+        }
+      ],
+      "exceptions": []
+    }
+  ],
+  "browser": "159.0.8154.112"
+}
