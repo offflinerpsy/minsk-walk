@@ -192,3 +192,13 @@ test('PR66: the visible upper tread still supports the walker across every sub-m
     joints:proof.joins.samples,maxClearanceError_mm:Math.max(proof.timed.maxErrorMm,
       proof.edges.maxErrorMm,proof.joins.maxErrorMm),beforeMeshUnchanged:proof.instanceSHA256}))
 })
+
+test('Both actual Shoes clear the GUM treads during stance and swing in both directions',t=>{
+  const script=fileURLToPath(new URL('../docs/gum-junction-checks/soles-r3/scan.mjs',import.meta.url))
+  const p=JSON.parse(execFileSync(process.execPath,[script,'--check'],{encoding:'utf8'}))
+  assert.deepEqual([p.frames,p.instances,p.deep40,p.under],[940,1880,0,0])
+  assert.equal(Object.keys(p.groups).length,4)
+  assert.ok(p.vertexRays>=86480 && p.edgeRays>=94000)
+  assert.ok(p.swing.transferFeet>400 && p.swing.supportFrames===p.frames)
+  t.diagnostic(JSON.stringify({vertices:p.vertexRays,edges:p.edgeRays,swing:p.swing}))
+})

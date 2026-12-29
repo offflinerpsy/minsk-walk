@@ -21,7 +21,7 @@ export function stairTreadBlocks(stair) {
 }
 
 const layouts=new WeakMap()
-export function visibleStairTop(c,d,r) {
+export function renderedTreads(c) {
   let boxes=layouts.get(c)
   if(!boxes){
     // InstancedMesh stores these transforms in Float32Array; round the
@@ -30,12 +30,16 @@ export function visibleStairTop(c,d,r) {
     boxes=c.stairs.flatMap(stairTreadBlocks).map(b=>{
       const x=Math.fround(b.d), half=Math.fround(b.length)/2
       return {start:x-half,end:x+half, halfWidth:Math.fround(b.width)/2,
-        top:c.floor+Math.fround(b.y)+Math.fround(b.height)/2}
+        top:c.floor+Math.fround(b.y)+Math.fround(b.height)/2, stone:b.material==='stone'}
     })
     layouts.set(c,boxes)
   }
+  return boxes
+}
+
+export function visibleStairTop(c,d,r) {
   let highest=null
-  for(const b of boxes)
+  for(const b of renderedTreads(c))
     if(d>=b.start&&d<=b.end&&Math.abs(r)<=b.halfWidth)
       highest=highest===null?b.top:Math.max(highest,b.top)
   return highest

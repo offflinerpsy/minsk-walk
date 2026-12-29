@@ -4,6 +4,7 @@ import * as models from './lifeModels.js'
 import { shape } from './lifeModels.js'
 import { gumStreams, gumTraffic, gumSignal } from './lifeJunction.js'
 import { gumWalker } from './junctionWalker.js'
+import { stairFoot, stairStride, visualRoot } from './junctionFeet.js'
 import * as T from 'three'
 
 // Some residential ways in the old town are part of the pedestrian precinct.
@@ -119,16 +120,20 @@ export function stepPose(cycle, grade = 0, out = {}) {
   const q = Math.max(0, 2 * f - 1)
   const z = stride * (0.25 - f + q * q * (3 - 2 * q))
   const h = 0.083 + 0.118 * Math.sin(Math.PI * q) ** 2 + z * grade
-  const dy = hipHeight(f) - h
+  out.z = z
+  out.h = h
+  out.foot = -Math.atan(grade) + 0.21 * Math.sin(tau * q)
+  return solveStep(f,out)
+}
+
+function solveStep(f,out) {
+  const z=out.z, dy = hipHeight(f) - out.h
   const reach = Math.hypot(z, dy)
   const angle = Math.atan2(-z, dy)
   const bend = Math.acos(Math.min(1, reach / 0.788))
   out.upper = angle - bend
   out.lower = angle + bend
-  out.z = z
-  out.h = h
   out.length = Math.max(0.394, reach * 0.5)
-  out.foot = -Math.atan(grade) + 0.21 * Math.sin(tau * q)
   return out
 }
 
@@ -263,6 +268,7 @@ export function addLife(scene, city, ground, { speedFactor=1, closedMouths=[] }=
   const thigh = batch(shape(models.thigh), nearPeople * 2)
   const calf = batch(shape(models.calf), nearPeople * 2)
   const shoe = batch(shape(models.shoe), nearPeople * 2)
+  shoe.geometry.computeBoundingBox()
   const farTorso = batch(
     shape((loft) => {
       loft(0xffffff, [0.77, 0.183, -0.12, 0.12], [1.31, 0.226, -0.13, 0.13], [1.39, 0.115, -0.105, 0.09])
@@ -629,9 +635,10 @@ export function addLife(scene, city, ground, { speedFactor=1, closedMouths=[] }=
             }
           continue
         }
-        const cycle = actor.phase + (dir * d) / (stride * s)
+        const cycle = actor.phase + (dir * d) / (actor.slow ? stairStride : stride * s)
         const swing = Math.cos(tau * cycle)
-        const hip = y + hipHeight(cycle) * s
+        const bodyY=actor.slow?visualRoot(actor):y
+        const hip = bodyY + hipHeight(cycle) * s
         if (i >= nearPeople || dist > 58 ** 2) {
           draw(farTorso, x, hip - 0.83 * s, z, angle, 0, s, s, s, color)
           draw(farHead, x, hip - 0.83 * s, z, angle, 0, s, s, s, actor.skin)
@@ -696,7 +703,10 @@ export function addLife(scene, city, ground, { speedFactor=1, closedMouths=[] }=
         for (const sign of sides) {
           const dx = v * s * sign,
             dz = -u * s * sign
-          const leg = stepPose(cycle + (sign === 1 ? 0 : 0.5), grade, pose)
+          const footCycle=cycle + (sign === 1 ? 0 : 0.5)
+          const leg = actor.slow
+            ? solveStep(footCycle,stairFoot(actor,footCycle,sign,shoe.geometry.boundingBox,bodyY,pose))
+            : stepPose(footCycle, grade, pose)
           const kx = x + dx * 0.093,
             kz = z + dz * 0.093
           const knee = -leg.length * Math.sin(leg.upper) * s
@@ -714,7 +724,7 @@ export function addLife(scene, city, ground, { speedFactor=1, closedMouths=[] }=
             s,
             actor.trousers,
           )
-          draw(shoe, kx + u * leg.z * s, y + leg.h * s, kz + v * leg.z * s, angle, leg.foot, s)
+          draw(shoe, kx + u * leg.z * s, bodyY + leg.h * s, kz + v * leg.z * s, angle, leg.foot, s)
           // Shoulder and elbow counter-swing. The elbow always bends forwards.
           const reading = actor.phone && sign === -1
           const gesture = actor.partner === sign ? talk * talk : 0
