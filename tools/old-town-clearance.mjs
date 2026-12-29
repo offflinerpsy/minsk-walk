@@ -109,7 +109,7 @@ function inspect(T, landscape, blocks, route) {
   for (const [x, z] of path) {
     if (last && Math.hypot(x - last.x, z - last.z) < 45) continue
     last = { x, z }
-    layer.tick(0, last, false)
+    layer.tick(0, last, false, route.bridgeWalkDetail)
     scan('trees')
   }
   return { areas: [...areas].slice(0, 30), hit, instances, faces, trees, sampleCount, near }
@@ -123,10 +123,11 @@ import { landscape } from './src/landscape.js'
 import { blocks } from './src/blocks.js'
 import { tracks } from './src/trail.js'
 import { streetShots } from './src/streetShots.js'
+import { readPlan } from './src/routePlanner.js'
 import { surface } from './src/geo.js'
 const key=${JSON.stringify(process.env.TRAIL || 'old-town')}
 const path=streetShots.flatMap(s=>[s.from,s.to])
-const route=key==='street' ? {disjoint:true,path,marks:path.map(()=>0),floorAt:(_,x,z)=>surface(x,z)}:tracks.find(t=>t.key===key)
+const route=key==='street' ? {disjoint:true,path,marks:path.map(()=>0),floorAt:(_,x,z)=>surface(x,z)}:key.startsWith('plan-') ? readPlan(new URLSearchParams({walk:key})):tracks.find(t=>t.key===key)
 const result = (${inspect.toString()})(T,landscape,blocks,route)
 console.log('WALK_CHECK '+ JSON.stringify(result))
 `,
@@ -148,6 +149,7 @@ const proc = spawn(process.env.CHROME || 'chromium', [
   '--headless',
   '--disable-dev-shm-usage',
   '--disable-background-networking',
+  ...(process.env.GRAPH_ACCELERATED_CANVAS==='1'?['--use-angle=swiftshader','--enable-unsafe-swiftshader']:[]),
   '--no-first-run',
   '--user-data-dir=' + join(work, 'profile'),
   '--enable-logging=stderr',

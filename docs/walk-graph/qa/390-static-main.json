@@ -1,0 +1,23 @@
+{
+  "key": "390-static-main",
+  "checks": [
+    "exact viewport at DPR 1",
+    "actual rendering mode",
+    "no page exception"
+  ],
+  "errors": [],
+  "navigator": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.112 Safari/537.36",
+  "viewport": [
+    390,
+    844,
+    1
+  ],
+  "firstControlMs": 3759.0999999998603,
+  "metrics": {
+    "samples": 30,
+    "p95Ms": 16.700000000000273,
+    "meanDrawCalls": 0,
+    "heapBytes": 109633014
+  },
+  "status": "pass"
+}

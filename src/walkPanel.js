@@ -35,6 +35,8 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       return active
     },
     position: () => ({ d, dir }),
+    gaze:()=>look && ({...look}),
+    restoreGaze(saved){if(active&&saved&&getWorld()){look={...saved};pan=true;getWorld().walkAt(look);map.update(look.x,look.z,look.heading,topic.point,true)}},
     start,
     leave,
     visit,
@@ -64,6 +66,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
   bar.oninput = () => seek(Number(bar.value))
   function setTrack(next) {
     track = next
+    $('rgWhere').hidden=!track.graphMode
     ;({ stops, nearest, ahead, length, sample, advance, trailView, upcoming } = track)
     bar.max = String(length)
     panel.setAttribute('aria-label', track.name)
@@ -81,6 +84,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     if (active) leave()
     setTrack(next)
     before()
+    getWorld()?.setBridgeWalkDetail(!!next.bridgeWalkDetail)
     active = true
     document.body.classList.add('walking')
     dir = back ? -1 : 1
@@ -89,8 +93,10 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     speed.setAttribute('aria-label', 'Скорость · 1×')
     panel.hidden = false
     map.follow(player)
-    if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
-    else visit(stops.find((s) => s.id === id) ?? stops[0])
+    if (Number.isFinite(distance) && distance >= 0 && distance <= length && (getWorld()||track.graphMode)) {
+      if (getWorld()) seek(distance,!track.graphMode)
+      else visit(nearest(distance))
+    } else visit(stops.find((s) => s.id === id) ?? stops[0])
     if (d === forwardEnd()) dir *= -1
     refresh(true)
     last = performance.now()
@@ -104,6 +110,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     panel.hidden = true
     document.body.classList.remove('walking')
     map.follow(null)
+    getWorld()?.setBridgeWalkDetail(false)
     getWorld()?.reset()
     after(nearest(d).point)
     topic = null
@@ -120,7 +127,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     atStop = near
     const [x, z] = sample(d)
     const pose = trailView(d, dir, null, 0, near)
-    $('still').src = ASSETS[track.frame(near) + (night() ? '-night' : '') + '.webp']
+    $('still').src = ASSETS[track.staticPhoto?track.staticPhoto(near,night()):track.frame(near) + (night() ? '-night' : '') + '.webp']
     $('still').alt = near.point.title
     $('softMat').hidden = false
     $('softMat').src = $('still').src
@@ -130,7 +137,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
   function visit(stop) {
     seek(stop.at)
   }
-  function seek(distance) {
+  function seek(distance,snapToStop=true) {
     if (!active) return
     playing = false
     dwell = 0
@@ -138,7 +145,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     focused = 0
     d = clamp(distance, 0, length)
     const near = nearest(d)
-    atStop = Math.abs(near.at - d) < 3 || !getWorld() ? near : null
+    atStop = Math.abs(near.at - d) < (snapToStop?3:0.000001) || !getWorld() ? near : null
     if (atStop) d = atStop.at
     look = trailView(d, dir, null, 0, atStop)
     refresh(true)

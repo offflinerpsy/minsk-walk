@@ -1,5 +1,7 @@
 # Мінск · Minsk Walk
 
+**Свой пешеходный путь в этой ветке:** откройте «Маршруты пешком» → «Свой маршрут» и выберите начало и конец. [Схема, контрольные пути и ограничения данных](docs/walk-graph/README.md) · [Кадры и сравнение с main](docs/walk-graph/verification.md).
+
 [**Открыть прогулку**](https://offflinerpsy.github.io/minsk-walk/) · [Предложить место](https://github.com/offflinerpsy/minsk-walk/issues/new?template=place.yml) · [Как помочь проекту](CONTRIBUTING.md)
 
 ![Ворота Минска в сцене Minsk Walk](public/views/gates.jpg)

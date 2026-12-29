@@ -1,0 +1,59 @@
+{
+  "seed": 756,
+  "corridor": "study extent: longitudinal -25..120 m, lateral \u00b160 m; actual onSpan ignores values outside paved deck",
+  "way": 258255181,
+  "baselineBuildSHA256": "123abb5d132e5601495adcc8c38d082db529001f1b1ac137bb5cb7c4e079f9d6",
+  "data": {
+    "audit-tree.out": {
+      "total": 16943,
+      "candidatesOnDeck": [],
+      "nearestOffDeck": {
+        "i": 2010,
+        "x": -115.9431416541338,
+        "z": -324.73557740449905,
+        "h": 7.1794730122201145,
+        "a": 51.30524959354379,
+        "side": -12.478529145284545,
+        "t": -1,
+        "deck": 0.38929393731919004,
+        "ground": 0.027545133233070375,
+        "root": 0.027545133233070375,
+        "inRiver": false,
+        "matchesCity": -1
+      }
+    },
+    "audit-tree-gl-flags.out": {
+      "total": 17428,
+      "candidatesOnDeck": [
+        {
+          "i": 16251,
+          "x": -111.88287511467934,
+          "z": -309.5739919692278,
+          "h": 13.925299355760217,
+          "a": 42.66665978400717,
+          "side": 0.6262105844854933,
+          "t": 0.8064781886803195,
+          "deck": 1.5984046302208876,
+          "ground": 0.0011556559170800896,
+          "root": 0,
+          "inRiver": false,
+          "matchesCity": -1
+        }
+      ],
+      "nearestOffDeck": {
+        "i": 2032,
+        "x": -115.9431416541338,
+        "z": -324.73557740449905,
+        "h": 7.1794730122201145,
+        "a": 51.30524959354379,
+        "side": -12.478529145284545,
+        "t": -1,
+        "deck": 0.38929393731919004,
+        "ground": 0.027545133233070375,
+        "root": 0.027545133233070375,
+        "inRiver": false,
+        "matchesCity": -1
+      }
+    }
+  }
+}

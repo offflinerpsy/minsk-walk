@@ -543,3 +543,7 @@ dialog.routes {
 #showArchitecture:hover {
   background: #e2efe8;
 }
+
+.planner label,.planner output{display:block;margin:.75rem 0;font-weight:650}.planner select{display:block;width:100%;margin-top:.25rem;padding:.65rem;color:inherit;background:white;border:1px solid #778e87;border-radius:.6rem}.planner input{width:1.15rem;height:1.15rem;vertical-align:middle}.planner svg{display:block;width:100%;height:100px;background:#e7efe8;border-radius:.7rem}.planner button,#buildOwnRoute{display:block;margin:.7rem 0;padding:.7rem 1rem}.planner button:disabled{opacity:.55}.planner small{line-height:1.45}.planner .eyebrow{font-size:.72rem;letter-spacing:.1em}
+
+#rgWhere{font-size:.65rem;padding:.15rem .35rem;color:#1d5046;background:#f6fcf6;border:1px solid #9ebeb2;border-radius:.4rem}#rgWhere[hidden]{display:none}.planner #rgGo,.planner #rgResume{height:auto;white-space:normal}

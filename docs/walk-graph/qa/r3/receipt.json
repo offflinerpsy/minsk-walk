@@ -1,0 +1,65 @@
+{
+  "buildSHA256": "a956f371c4565bc80d6b0131843ab8a512297c096b45523b8f26fe58ca6bb5d0",
+  "size": 44773083,
+  "verifiedProfiles": [
+    {
+      "key": "390-static",
+      "checks": 31,
+      "photoReturns": 4,
+      "caseCount": 3
+    },
+    {
+      "key": "390-webgl",
+      "checks": 55,
+      "photoReturns": 5,
+      "caseCount": 3
+    },
+    {
+      "key": "1350-static",
+      "checks": 31,
+      "photoReturns": 4,
+      "caseCount": 3
+    },
+    {
+      "key": "1350-webgl",
+      "checks": 55,
+      "photoReturns": 5,
+      "caseCount": 3
+    }
+  ],
+  "capturedBridgePose": "-94.88803 / 4.36008 / -304.59286 / 1.24917 / 0.03766 / 25.00000 / 1.00000",
+  "captureFrameChecks": [
+    {
+      "file": "390-webgl-bridge-day.webp",
+      "phase": "day",
+      "width": 390,
+      "height": 844,
+      "sha256": "d947f58ff26d48110d3ae93e7261ef950b59167ac7006bb55449c006e15fd151",
+      "meanSceneLuma": 137.01
+    },
+    {
+      "file": "390-webgl-bridge-night.webp",
+      "phase": "night",
+      "width": 390,
+      "height": 844,
+      "sha256": "f88b607c64e5e4298c3d06e88b7356345cf5755afd8c5cd676c2b5436c987e82",
+      "meanSceneLuma": 67.9
+    },
+    {
+      "file": "1350-webgl-bridge-day.webp",
+      "phase": "day",
+      "width": 1350,
+      "height": 875,
+      "sha256": "3d6dfbc4a7b2045fd10080c9005c42481b76b374a8e5ed21daf9d9fbcd82631d",
+      "meanSceneLuma": 135.7
+    },
+    {
+      "file": "1350-webgl-bridge-night.webp",
+      "phase": "night",
+      "width": 1350,
+      "height": 875,
+      "sha256": "4755b67e689998daf9f2608335b713547761d4014f89ffdb9d91404737ea8379",
+      "meanSceneLuma": 55.22
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import { points, clamp, surface } from './geo.js'
 import { views } from './views.js'
 import walks from '../data/avenue-walk.json' with { type: 'json' }
 import { underpassFloor, underpassPaths } from './geo.js'
-function makeTrail(route) {
+export function makeTrail(route) {
   const { key, name, ends, tunnel } = route
   const passage = tunnel ? [...underpassPaths[tunnel]] : []
   if (route.reverse) passage.reverse()

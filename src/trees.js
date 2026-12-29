@@ -6,6 +6,7 @@ import { treeFeet } from './treeFoot.js'
 import { forms, specimen } from './treeModels.js'
 import { barkRelief } from './bark.js'
 import { crowns } from './treeTextures.js'
+import { bridgeDeckPlant } from './routeDecor.js'
 
 // Deform the shadow caster and visible tree identically, including the shared branch anchors.
 function breeze(material, wind, foliage, wash) {
@@ -170,6 +171,7 @@ export function groves(scene, planted, wash) {
   const variants = forms.map((_, i) => specimen(i))
   const districts = new Map()
   const cell = 96
+  let deckTile = null
   for (const [x, z, h] of planted) {
     const i = Math.floor(x / cell),
       j = Math.floor(z / cell)
@@ -183,9 +185,10 @@ export function groves(scene, planted, wash) {
       w = 0.85 + 0.23 * r(),
       q = r()
     const n = q < 0.24 ? 1 : q < 0.52 ? 2 : 0
-    tiles
-      .get(key)
-      .items.push({ x, z, h, y: roadHeight(x, z), a, w, n, color: forms[n].green[Math.floor(r() * 3)] })
+    const tile = tiles.get(key)
+    const deckPlant = bridgeDeckPlant(x, z, h)
+    if (deckPlant) deckTile = tile
+    tile.items.push({ x, z, h, y: roadHeight(x, z), a, w, n, color: forms[n].green[Math.floor(r() * 3)], deckPlant })
   }
   function plant(items, [trunk, crown], near) {
     const trees = [
@@ -225,10 +228,14 @@ export function groves(scene, planted, wash) {
   // Only nearby trees need branches. Group distant trees from nine adjacent
   // tiles in one pair of draws. Rebuild that pair only when membership changes.
   let prevX = Infinity,
-    prevZ = Infinity
-  return (t, { x, z }) => {
+    prevZ = Infinity,
+    deckDetail = false
+  return (t, { x, z }, hideDeckPlant = false) => {
     wind.value = t
-    if (Math.max(Math.abs(x - prevX), Math.abs(z - prevZ)) < 3) return
+    const changed = deckTile && deckDetail !== hideDeckPlant
+    if (!changed && Math.max(Math.abs(x - prevX), Math.abs(z - prevZ)) < 3) return
+    deckDetail = hideDeckPlant
+    const include = item => !hideDeckPlant || !item.deckPlant
     prevX = x
     prevZ = z
     const nearby = []
@@ -242,22 +249,22 @@ export function groves(scene, planted, wash) {
         if (d < 101 ** 2)
           for (const item of tile.items) {
             const d = (item.x - x) ** 2 + (item.z - z) ** 2
-            if (d < 32 ** 2) nearby.push({ item, d })
+            if (d < 32 ** 2 && include(item)) nearby.push({ item, d })
           }
-        if (lod === tile.lod) continue
+        if (lod === tile.lod && !(changed && tile === deckTile)) continue
         if (lod === 1 || tile.lod === 1) dirty = true
         release(tile.meshes)
         tile.lod = lod
         if (lod === 2)
           for (let n = 0; n < variants.length; n++) {
-            const items = tile.items.filter((v) => v.n === n)
+            const items = tile.items.filter((v) => v.n === n && include(v))
             if (items.length) tile.meshes.push(...plant(items, variants[n], true))
           }
       }
       if (dirty) {
         release(district.meshes)
         const items = []
-        for (const tile of district.tiles.values()) if (tile.lod === 1) items.push(...tile.items)
+        for (const tile of district.tiles.values()) if (tile.lod === 1) items.push(...tile.items.filter(include))
         if (items.length) district.meshes = plant(items, [branches, crossed], false)
       }
     }

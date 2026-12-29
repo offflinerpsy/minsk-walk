@@ -1,0 +1,66 @@
+[
+  {
+    "profile": "390-webgl",
+    "phase": "day",
+    "buildBeforeSHA256": "123abb5d132e5601495adcc8c38d082db529001f1b1ac137bb5cb7c4e079f9d6",
+    "buildAfterSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "poseX_Y_Z_heading_pitch_chainage_direction": "-107.21853 / 3.82656 / -308.70139 / 1.24917 / -0.01204 / 37.99697 / 1.00000",
+    "before": "bridge-before/390-webgl-bridge-day.webp",
+    "after": "390-webgl-bridge-day.webp",
+    "cropXYXY": [
+      98,
+      547,
+      129,
+      638
+    ],
+    "oldPlantStripMeanPixelChange": 84.23
+  },
+  {
+    "profile": "390-webgl",
+    "phase": "night",
+    "buildBeforeSHA256": "123abb5d132e5601495adcc8c38d082db529001f1b1ac137bb5cb7c4e079f9d6",
+    "buildAfterSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "poseX_Y_Z_heading_pitch_chainage_direction": "-107.21853 / 3.82656 / -308.70139 / 1.24917 / -0.01204 / 37.99697 / 1.00000",
+    "before": "bridge-before/390-webgl-bridge-night.webp",
+    "after": "390-webgl-bridge-night.webp",
+    "cropXYXY": [
+      98,
+      547,
+      129,
+      638
+    ],
+    "oldPlantStripMeanPixelChange": 39.21
+  },
+  {
+    "profile": "1350-webgl",
+    "phase": "day",
+    "buildBeforeSHA256": "123abb5d132e5601495adcc8c38d082db529001f1b1ac137bb5cb7c4e079f9d6",
+    "buildAfterSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "poseX_Y_Z_heading_pitch_chainage_direction": "-107.21853 / 3.82656 / -308.70139 / 1.24917 / -0.01204 / 37.99697 / 1.00000",
+    "before": "bridge-before/1350-webgl-bridge-day.webp",
+    "after": "1350-webgl-bridge-day.webp",
+    "cropXYXY": [
+      543,
+      677,
+      597,
+      817
+    ],
+    "oldPlantStripMeanPixelChange": 69.98
+  },
+  {
+    "profile": "1350-webgl",
+    "phase": "night",
+    "buildBeforeSHA256": "123abb5d132e5601495adcc8c38d082db529001f1b1ac137bb5cb7c4e079f9d6",
+    "buildAfterSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "poseX_Y_Z_heading_pitch_chainage_direction": "-107.21853 / 3.82656 / -308.70139 / 1.24917 / -0.01204 / 37.99697 / 1.00000",
+    "before": "bridge-before/1350-webgl-bridge-night.webp",
+    "after": "1350-webgl-bridge-night.webp",
+    "cropXYXY": [
+      543,
+      677,
+      597,
+      817
+    ],
+    "oldPlantStripMeanPixelChange": 26.77
+  }
+]

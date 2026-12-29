@@ -1,0 +1,51 @@
+{
+  "key": "390-static",
+  "buildSha256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+  "checks": [
+    "exact viewport at DPR 1",
+    "actual rendering mode",
+    "select endpoints station / gates",
+    "share link station",
+    "source photo station",
+    "same position and bearing after photo station",
+    "map and labels station",
+    "select endpoints town-hall / trinity",
+    "share link town-hall",
+    "source photo town-hall",
+    "same position and bearing after photo town-hall",
+    "map and labels town-hall",
+    "select endpoints bridge / island",
+    "share link bridge",
+    "source photo bridge",
+    "same position and bearing after photo bridge",
+    "map and labels bridge",
+    "reject unknown slope in UI",
+    "direct route opens",
+    "existing search preserved",
+    "no page exception"
+  ],
+  "errors": [],
+  "navigator": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.112 Safari/537.36",
+  "viewport": [
+    390,
+    844,
+    1
+  ],
+  "firstControlMs": 2944.100000000093,
+  "metrics": {
+    "samples": 30,
+    "p95Ms": 16.799999999999727,
+    "meanDrawCalls": 0,
+    "heapBytes": 111579325
+  },
+  "samples": [],
+  "framePoses": {
+    "station-day": "-385.11000 / 20.08152 / 1759.36000 / 2.77378 / 0.30205 / 0.00000 / 1.00000",
+    "station-night": "-385.11000 / 20.08152 / 1759.36000 / 2.77378 / 0.30205 / 0.00000 / 1.00000",
+    "town-hall-day": "-92.22000 / 12.87000 / 373.36000 / -1.84539 / 0.32434 / 0.00000 / 1.00000",
+    "town-hall-night": "-92.22000 / 12.87000 / 373.36000 / -1.84539 / 0.32434 / 0.00000 / 1.00000",
+    "bridge-day": "-71.17000 / 2.32299 / -296.69000 / 1.24784 / 0.06913 / 0.00000 / 1.00000",
+    "bridge-night": "-71.17000 / 2.32299 / -296.69000 / 1.24784 / 0.06913 / 0.00000 / 1.00000"
+  },
+  "status": "pass"
+}

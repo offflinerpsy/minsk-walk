@@ -1,0 +1,194 @@
+[
+  {
+    "key": "390-static",
+    "route": "station",
+    "captureBuildSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "day": {
+      "filename": "390-static-station-day.webp",
+      "sha256": "d26346a857d11bf47bff8d0d283f41666d0cab178a461aea921546c80b57bf63",
+      "meanSceneLuma": 73.28
+    },
+    "night": {
+      "filename": "390-static-station-night.webp",
+      "sha256": "0c938e1cf737fd2cfb9c39a29cacd11c82d3c0fd34f12c2699b14287d9959499",
+      "meanSceneLuma": 38.04
+    },
+    "meanAbsoluteChange": 40.43
+  },
+  {
+    "key": "390-static",
+    "route": "town-hall",
+    "captureBuildSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "day": {
+      "filename": "390-static-town-hall-day.webp",
+      "sha256": "f5d242c52bc8ad84567ed7c97bf128f1abdef0b763aa520b11a25c1db2b17ba0",
+      "meanSceneLuma": 120.92
+    },
+    "night": {
+      "filename": "390-static-town-hall-night.webp",
+      "sha256": "b0d514bfda7a14808dd56b4dc1331a8c2eefcf33c3991a6232a52ed69f31d3f6",
+      "meanSceneLuma": 81.69
+    },
+    "meanAbsoluteChange": 50.63
+  },
+  {
+    "key": "390-static",
+    "route": "bridge",
+    "captureBuildSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "day": {
+      "filename": "390-static-bridge-day.webp",
+      "sha256": "bef14d82ea1bba0128faa59b53444850812ae7cd4c850993febc1d76639bd286",
+      "meanSceneLuma": 97.65
+    },
+    "night": {
+      "filename": "390-static-bridge-night.webp",
+      "sha256": "f106b0567deae1b44165d7441dc987570a55d05f5973c14f2e7b2ade82efbbc3",
+      "meanSceneLuma": 43.92
+    },
+    "meanAbsoluteChange": 53.75
+  },
+  {
+    "key": "390-webgl",
+    "route": "station",
+    "captureBuildSHA256": "123abb5d132e5601495adcc8c38d082db529001f1b1ac137bb5cb7c4e079f9d6",
+    "day": {
+      "filename": "390-webgl-station-day.webp",
+      "sha256": "304c6a3caa5cb50aea886b2af38772f369d45bf90c1c05dde76dae82e9711464",
+      "meanSceneLuma": 156.6
+    },
+    "night": {
+      "filename": "390-webgl-station-night.webp",
+      "sha256": "a5f8bb6ca8199c35f28438a870454be022580f2b02d6dc72d8bde57d5b8c9aec",
+      "meanSceneLuma": 75.5
+    },
+    "meanAbsoluteChange": 83.68
+  },
+  {
+    "key": "390-webgl",
+    "route": "town-hall",
+    "captureBuildSHA256": "123abb5d132e5601495adcc8c38d082db529001f1b1ac137bb5cb7c4e079f9d6",
+    "day": {
+      "filename": "390-webgl-town-hall-day.webp",
+      "sha256": "fe7b823abf6fd66a2a9ff68e10b419529b1e901b31ccf938465430b68969795d",
+      "meanSceneLuma": 185.27
+    },
+    "night": {
+      "filename": "390-webgl-town-hall-night.webp",
+      "sha256": "a9a561517c9bbd9bfc04b499803ff4cce1f52d75e37354e7bf805e128e38f8ec",
+      "meanSceneLuma": 68.26
+    },
+    "meanAbsoluteChange": 117.41
+  },
+  {
+    "key": "390-webgl",
+    "route": "bridge",
+    "captureBuildSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "day": {
+      "filename": "390-webgl-bridge-day.webp",
+      "sha256": "35eee9aa32fd516cc4ac961a27625fe39d57c30665df8b87142b10e6e2907cd6",
+      "meanSceneLuma": 134.32
+    },
+    "night": {
+      "filename": "390-webgl-bridge-night.webp",
+      "sha256": "62172498e21d279b30c8cf02d219f24f924a06e0cc628d0b5407d46dee0c643f",
+      "meanSceneLuma": 70.64
+    },
+    "meanAbsoluteChange": 66.67
+  },
+  {
+    "key": "1350-static",
+    "route": "station",
+    "captureBuildSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "day": {
+      "filename": "1350-static-station-day.webp",
+      "sha256": "64c26f690d6581edf55bca554bef33ae3c4d020f4b84d548765bc996bffd912d",
+      "meanSceneLuma": 99.64
+    },
+    "night": {
+      "filename": "1350-static-station-night.webp",
+      "sha256": "dff67ebf6c934a388a6ac3a621c3eba7a508533ff7c4653feb581945c66aab41",
+      "meanSceneLuma": 60.88
+    },
+    "meanAbsoluteChange": 53.58
+  },
+  {
+    "key": "1350-static",
+    "route": "town-hall",
+    "captureBuildSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "day": {
+      "filename": "1350-static-town-hall-day.webp",
+      "sha256": "aa7f438fcbc96ca0ce474102bf856b7a080ee4acb28279dce46a31549595a84b",
+      "meanSceneLuma": 156.16
+    },
+    "night": {
+      "filename": "1350-static-town-hall-night.webp",
+      "sha256": "5d47d872ddcaf539c673378407cf389244f6039652c37a72a8c9262ae78642c3",
+      "meanSceneLuma": 94.65
+    },
+    "meanAbsoluteChange": 77.34
+  },
+  {
+    "key": "1350-static",
+    "route": "bridge",
+    "captureBuildSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "day": {
+      "filename": "1350-static-bridge-day.webp",
+      "sha256": "454c469bf0c563f5afe05aaf2de145e00c0cd5d03bc673a85597b0a9e947f0be",
+      "meanSceneLuma": 129.86
+    },
+    "night": {
+      "filename": "1350-static-bridge-night.webp",
+      "sha256": "a09c4a33026869b35b60a0665b9ea3fdcaeb615c57cabf13712ecc3c4d857335",
+      "meanSceneLuma": 53.6
+    },
+    "meanAbsoluteChange": 76.38
+  },
+  {
+    "key": "1350-webgl",
+    "route": "station",
+    "captureBuildSHA256": "123abb5d132e5601495adcc8c38d082db529001f1b1ac137bb5cb7c4e079f9d6",
+    "day": {
+      "filename": "1350-webgl-station-day.webp",
+      "sha256": "7aabfec92ef75d9533796f86e87e94b0daa1c5de6fd951657cc8d8a1b01e3b96",
+      "meanSceneLuma": 147.58
+    },
+    "night": {
+      "filename": "1350-webgl-station-night.webp",
+      "sha256": "bc9c4ee750c7133950fc99130cc759e55edffb3bb2a602ae25cf225cbaed914e",
+      "meanSceneLuma": 62.35
+    },
+    "meanAbsoluteChange": 91.43
+  },
+  {
+    "key": "1350-webgl",
+    "route": "town-hall",
+    "captureBuildSHA256": "123abb5d132e5601495adcc8c38d082db529001f1b1ac137bb5cb7c4e079f9d6",
+    "day": {
+      "filename": "1350-webgl-town-hall-day.webp",
+      "sha256": "c192e73ab737ad9d4d333cb1cdd9b92c2b090ffc07f7cd1e00099450d3d2961f",
+      "meanSceneLuma": 166.72
+    },
+    "night": {
+      "filename": "1350-webgl-town-hall-night.webp",
+      "sha256": "c0d4eb169f61cb715520e47695b520ef383137e0c73e62247bd6271e83c69bf4",
+      "meanSceneLuma": 56.65
+    },
+    "meanAbsoluteChange": 112.6
+  },
+  {
+    "key": "1350-webgl",
+    "route": "bridge",
+    "captureBuildSHA256": "3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840",
+    "day": {
+      "filename": "1350-webgl-bridge-day.webp",
+      "sha256": "3418af28fc4a3dee38905f5cd61456c3304d7f2d0ff23bfb38b8fbb5af4492cc",
+      "meanSceneLuma": 137.24
+    },
+    "night": {
+      "filename": "1350-webgl-bridge-night.webp",
+      "sha256": "e19681203f617113081c7a72fed0baed9926ff40244ab5e426922931047742de",
+      "meanSceneLuma": 57.8
+    },
+    "meanAbsoluteChange": 80.8
+  }
+]

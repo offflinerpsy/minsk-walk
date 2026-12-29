@@ -1,0 +1,35 @@
+ok 390-webgl exact viewport at DPR 1
+ok 390-webgl actual rendering mode
+metrics 390-webgl null
+ok 390-webgl select endpoints station / gates
+ok 390-webgl share link station
+ok 390-webgl 3D progress on station
+ok 390-webgl six distinct actual eye poses on station
+ok 390-webgl source photo station
+ok 390-webgl same position and bearing after photo station
+ok 390-webgl map and labels station
+ok 390-webgl actual camera unchanged at station day capture
+ok 390-webgl actual camera unchanged at station night capture
+ok 390-webgl select endpoints town-hall / trinity
+ok 390-webgl share link town-hall
+ok 390-webgl 3D progress on town-hall
+ok 390-webgl six distinct actual eye poses on town-hall
+ok 390-webgl source photo town-hall
+ok 390-webgl same position and bearing after photo town-hall
+ok 390-webgl map and labels town-hall
+ok 390-webgl actual camera unchanged at town-hall day capture
+ok 390-webgl actual camera unchanged at town-hall night capture
+ok 390-webgl select endpoints bridge / island
+ok 390-webgl share link bridge
+ok 390-webgl 3D progress on bridge
+ok 390-webgl six distinct actual eye poses on bridge
+ok 390-webgl source photo bridge
+ok 390-webgl same position and bearing after photo bridge
+ok 390-webgl map and labels bridge
+ok 390-webgl actual camera unchanged at bridge day capture
+ok 390-webgl actual camera unchanged at bridge night capture
+ok 390-webgl reject unknown slope in UI
+ok 390-webgl direct route opens
+ok 390-webgl existing search preserved
+ok 390-webgl no page exception
+{"key":"390-webgl","buildSha256":"3b3b1aa86b0b54511ad231aa993e67c410611fe150d2360ecd21102d92cbd840","checks":["exact viewport at DPR 1","actual rendering mode","select endpoints station / gates","share link station","3D progress on station","six distinct actual eye poses on station","source photo station","same position and bearing after photo station","map and labels station","actual camera unchanged at station day capture","actual camera unchanged at station night capture","select endpoints town-hall / trinity","share link town-hall","3D progress on town-hall","six distinct actual eye poses on town-hall","source photo town-hall","same position and bearing after photo town-hall","map and labels town-hall","actual camera unchanged at town-hall day capture","actual camera unchanged at town-hall night capture","select endpoints bridge / island","share link bridge","3D progress on bridge","six distinct actual eye poses on bridge","source photo bridge","same position and bearing after photo bridge","map and labels bridge","actual camera unchanged at bridge day capture","actual camera unchanged at bridge night capture","reject unknown slope in UI","direct route opens","existing search preserved","no page exception"],"errors":[],"navigator":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.112 Safari/537.36","viewport":[390,844,1],"firstControlMs":41948.59999999963,"metrics":null,"timingNote":"Targeted bridge retest; only first-control time was measured on this revision. 30-interval R1 results remain in bridge-before.","functionalCapture":"Targeted bridge capture with no claim of native FPS; visited all UI states using real scene camera and renderer, pausing its animation queue between requested frames; no synthetic pixels or geometry.","samples":[{"from":"station","to":"gates","eyePoses":[{"fraction":0.1,"pose":"-320.59722 / 18.48562 / 1782.06363 / -1.90758 / 0.03046 / 68.39134 / 1.00000"},{"fraction":0.35,"pose":"-192.77735 / 16.52778 / 1774.81121 / -0.36254 / 0.04870 / 239.36970 / 1.00000"},{"fraction":0.6,"pose":"-332.11632 / 18.39186 / 1714.25698 / 1.23345 / 0.05519 / 410.34806 / 1.00000"},{"fraction":0.9,"pose":"-365.98770 / 18.37934 / 1638.66736 / 2.82256 / 0.05156 / 615.52210 / 1.00000"},{"fraction":1,"pose":"-397.00000 / 18.75448 / 1685.56000 / -1.23511 / 0.44149 / 683.91344 / 1.00000"},{"fraction":0.5,"pose":"-267.57966 / 16.95613 / 1736.89313 / 1.23345 / 0.05765 / 341.95672 / 1.00000"}]},{"from":"town-hall","to":"trinity","eyePoses":[{"fraction":0.1,"pose":"-110.19019 / 12.05864 / 318.82012 / 0.48649 / 0.02979 / 64.98033 / 1.00000"},{"fraction":0.35,"pose":"-192.14511 / 5.34797 / 183.46394 / -0.82642 / 0.03989 / 227.43114 / 1.00000"},{"fraction":0.6,"pose":"-92.84302 / 1.97878 / 59.52587 / -0.56928 / 0.04013 / 389.88196 / 1.00000"},{"fraction":0.9,"pose":"-111.88243 / 2.03239 / -22.10317 / 0.71486 / 0.04791 / 584.82294 / 1.00000"},{"fraction":1,"pose":"-148.72000 / 1.99260 / -75.24000 / -0.72398 / 0.07495 / 649.80326 / 1.00000"},{"fraction":0.5,"pose":"-122.52025 / 3.52574 / 115.64920 / -0.72492 / 0.03304 / 324.90163 / 1.00000"}]},{"from":"bridge","to":"island","eyePoses":[{"fraction":0.1,"pose":"-78.37971 / 3.38869 / -299.09228 / 1.24917 / 0.10421 / 7.59939 / 1.00000"},{"fraction":0.35,"pose":"-96.40397 / 4.35254 / -305.09797 / 1.24917 / 0.03155 / 26.59788 / 1.00000"},{"fraction":0.6,"pose":"-114.42823 / 3.01579 / -311.10367 / 1.24917 / -0.04111 / 45.59637 / 1.00000"},{"fraction":0.9,"pose":"-134.01180 / 1.87000 / -306.52119 / 2.18416 / 0.04767 / 68.39455 / 1.00000"},{"fraction":1,"pose":"-140.38000 / 1.89304 / -302.38000 / 0.53470 / 0.18330 / 75.99394 / 1.00000"},{"fraction":0.5,"pose":"-107.21853 / 3.82656 / -308.70139 / 1.24917 / -0.01204 / 37.99697 / 1.00000"}]}],"framePoses":{"station-day":"-267.57966 / 16.95613 / 1736.89313 / 1.23345 / 0.05765 / 341.95672 / 1.00000","station-night":"-267.57966 / 16.95613 / 1736.89313 / 1.23345 / 0.05765 / 341.95672 / 1.00000","town-hall-day":"-122.52025 / 3.52574 / 115.64920 / -0.72492 / 0.03304 / 324.90163 / 1.00000","town-hall-night":"-122.52025 / 3.52574 / 115.64920 / -0.72492 / 0.03304 / 324.90163 / 1.00000","bridge-day":"-107.21853 / 3.82656 / -308.70139 / 1.24917 / -0.01204 / 37.99697 / 1.00000","bridge-night":"-107.21853 / 3.82656 / -308.70139 / 1.24917 / -0.01204 / 37.99697 / 1.00000"},"captured":["bridge-day","bridge-night"],"status":"pass"}

@@ -1,0 +1,85 @@
+{
+  "key": "1350-static",
+  "buildSha256": "a956f371c4565bc80d6b0131843ab8a512297c096b45523b8f26fe58ca6bb5d0",
+  "checks": [
+    "exact viewport at DPR 1",
+    "actual rendering mode",
+    "resume available only in active WebGL mode station / gates",
+    "new start evaluated only as an independent pair station / gates",
+    "no fabricated continuation distance station / gates",
+    "actual atlas and path labels open station / gates",
+    "real photo opens  station / gates",
+    "photo uses real named stop  station / gates · Вокзал Минск-Пассажирский",
+    "same XYZ / bearing / pitch / metres after photo  station / gates",
+    "resume available only in active WebGL mode town-hall / trinity",
+    "new start evaluated only as an independent pair town-hall / trinity",
+    "separate valid new plan starts at its chosen real anchor town-hall / trinity",
+    "alternate is a fresh route at 0 m, not continuation town-hall / trinity",
+    "real photo opens new route holy-spirit",
+    "photo uses real named stop new route holy-spirit · Свято-Духов собор",
+    "same XYZ / bearing / pitch / metres after photo new route holy-spirit",
+    "alternate camera is at its own real start town-hall / trinity",
+    "actual atlas and path labels open town-hall / trinity",
+    "real photo opens  town-hall / trinity",
+    "photo uses real named stop  town-hall / trinity · Минская ратуша",
+    "same XYZ / bearing / pitch / metres after photo  town-hall / trinity",
+    "resume available only in active WebGL mode bridge / island",
+    "new start evaluated only as an independent pair bridge / island",
+    "no fabricated continuation distance bridge / island",
+    "actual atlas and path labels open bridge / island",
+    "real photo opens bridge reloaded bridge / island",
+    "photo uses real named stop bridge reloaded bridge / island · Горбатый мост",
+    "same XYZ / bearing / pitch / metres after photo bridge reloaded bridge / island",
+    "static deep link selects real nearest stop, no invented camera",
+    "legacy wrong start URL rejected safely",
+    "no page exception"
+  ],
+  "errors": [],
+  "navigator": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.112 Safari/537.36",
+  "viewport": [
+    1350,
+    875,
+    1
+  ],
+  "captureMethod": "Offline native photo view, no WebGL or continuous walk.",
+  "scenarios": [
+    {
+      "from": "station",
+      "to": "gates",
+      "alternate": "bridge",
+      "alternateReachable": false,
+      "url": "?walk=plan-station--gates&metres=25#station",
+      "photo": {
+        "p": "-385.11000 / 20.08152 / 1759.36000 / 2.77378 / 0.30205 / 0.00000 / 1.00000",
+        "stage": "Вокзал Минск-Пассажирский"
+      }
+    },
+    {
+      "from": "town-hall",
+      "to": "trinity",
+      "alternate": "holy-spirit",
+      "alternateReachable": true,
+      "alternatePhoto": {
+        "p": "-107.56000 / 7.11832 / 208.38000 / -1.78444 / 0.22593 / 0.00000 / 1.00000",
+        "stage": "Свято-Духов собор"
+      },
+      "url": "?walk=plan-town-hall--trinity&metres=25#town-hall",
+      "photo": {
+        "p": "-92.22000 / 12.87000 / 373.36000 / -1.84539 / 0.32434 / 0.00000 / 1.00000",
+        "stage": "Минская ратуша"
+      }
+    },
+    {
+      "from": "bridge",
+      "to": "island",
+      "alternate": "station",
+      "alternateReachable": false,
+      "url": "?walk=plan-bridge--island&metres=25#bridge",
+      "reload": {
+        "p": "-71.17000 / 2.32299 / -296.69000 / 1.24784 / 0.06913 / 0.00000 / 1.00000",
+        "stage": "Горбатый мост"
+      }
+    }
+  ],
+  "status": "pass"
+}

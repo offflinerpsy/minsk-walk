@@ -257,10 +257,10 @@ export function landscape(scene) {
     }
   }
   return {
-    tick(t, pos, moving) {
+    tick(t, pos, moving, bridgeWalkDetail = false) {
       patch(pos, moving)
       curbs(pos)
-      trees(t, pos)
+      trees(t, pos, bridgeWalkDetail)
       water.tick(t, pos)
     },
     dusk(phase) {
