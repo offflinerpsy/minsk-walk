@@ -1,0 +1,823 @@
+{
+  "width": 1350,
+  "height": 875,
+  "mode": "fallback",
+  "success": true,
+  "profiles": [
+    [
+      "day",
+      "День"
+    ],
+    [
+      "dusk",
+      "Закат"
+    ],
+    [
+      "night",
+      "Ночь"
+    ]
+  ],
+  "buildSha256": "d4b4a2ac254d8359231207b4b75212663b1c3418e6f184cd3b3b9ba232a67dfd",
+  "runs": [
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=kupala-museum#kupala-museum",
+      "title": "С аллеи между стволами",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "3e7dc29536e623ca3c7d301f7686369847db2a3c03e790fc47b144f7d74b5d28",
+      "overflow": false,
+      "pins": 0,
+      "shot": {
+        "file": "fallback-1350x875-day-view-1.jpg",
+        "sha256": "80eba742b86faf23889e577db385348173fe499303500b22cd515047f2f4ded3",
+        "size": 120748
+      },
+      "unlabelledFacade": true,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+        "sha": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=kupala-museum&angle=2#kupala-museum",
+      "title": "Ритм двух этажей",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "5c382ba248380de8f1890ee8c35c08c6a295bb00e05acb03af1bff8e7ecc2f6b",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-2.jpg",
+        "sha256": "080cdb0e938e8cd38a577128a028216c9bcccee207cdde5ef86b9119bc5b1b96",
+        "size": 128019
+      },
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+        "sha": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "w": 900,
+        "h": 432
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=kupala-museum&angle=3#kupala-museum",
+      "title": "К ступеням слева",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "78bd93fe744004e7dbf85efc190021fa5e73df00494fbe0db35f398a5181be28",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-3.jpg",
+        "sha256": "d19e0d1478768c40247a9d87e0f728e1a7c2776724bfc77a22ad377900522f42",
+        "size": 100158
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG",
+        "sha": "9a5fa22044b43784da9c4e00e19a6be422b65945b553f96b6fd370b620d06295",
+        "w": 654,
+        "h": 850
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": true
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-museum&angle=4#kupala-museum",
+      "title": "Дверь и порог",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "8d4162543ea0a272a02ace511d983fb21a51fb89b6428116d1c858838b1073c5",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-4.jpg",
+        "sha256": "3b7296af5eab99767911e9dffcd53878aceb6b4ddd0be84076c1d983b81381cf",
+        "size": 95893
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+        "sha": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=kupala-museum&angle=5#kupala-museum",
+      "title": "Фонарь и таблички",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "f10ef65a8d28d784377987280ed7a493b7dc53e44d36fc789d57c3eee5c0781f",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-5.jpg",
+        "sha256": "0862fae343b118a55b8e70bee1ce012a3e904edb9850a5af7a9b62a9195039a6",
+        "size": 102212
+      },
+      "motionReference": "https://lori.ru/57846605",
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "4dc018df371a1cdbe26bf0ae664d0213c73b95d826dc14158cd5c0d06d153b33",
+        "w": 283,
+        "h": 284
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-museum&angle=6#kupala-museum",
+      "title": "К верхнему карнизу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "38cbd120dbaecdc7e459ff0bce040a4956b428ddb40d588f9af453259c099486",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-6.jpg",
+        "sha256": "ab1f7cc0303df68c25547605b8608b852c785c741e33831b5b2da2b65b33f71e",
+        "size": 127911
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "bcb6f461cf798928304096b8eda08a488649b62c42de96d51ac45fcd9a7c722b",
+        "w": 689,
+        "h": 383
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=kupala-museum&angle=7#kupala-museum",
+      "title": "Торец с разрешённой дорожки",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "a4685af84d0c4562196e0cbf02f1216374e6495a64bf9c57713fb16c474631b5",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-7.jpg",
+        "sha256": "589e125ebfac7711e9431067cdae0577b2a83893ff4f3c22f09925c5ea52a1bb",
+        "size": 138114
+      },
+      "pin": 7,
+      "detailChain": {
+        "pinLabel": "Окно торца",
+        "from": 7,
+        "photo": "gallery/kupala-museum-east-window-r2.jpg",
+        "sha256": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
+        "input": "mouse",
+        "keyboard": true,
+        "returned": 7,
+        "exactCameraOrImage": true,
+        "samePhase": true,
+        "shots": {}
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_01.JPG",
+        "sha": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
+        "w": 545,
+        "h": 604
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=kupala-museum&angle=8#kupala-museum",
+      "title": "Обратно к аллее",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "6e3fda642e506c9b73fb8b14f04c633b0b0160b670c2ee39f6a4dd8d3b22b84b",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-8.jpg",
+        "sha256": "35551c8c89295d290c41147a9cb92b3ccf82241f4f1c75fe6adfa904efd1dca4",
+        "size": 135452
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg",
+        "sha": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
+        "w": 900,
+        "h": 411
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=kupala-museum&time=dusk#kupala-museum",
+      "title": "С аллеи между стволами",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "a92826e67b5c89550429b69fa12cd8a9cec83d59caecd30fbddebe73da7dce7f",
+      "overflow": false,
+      "pins": 0,
+      "shot": {
+        "file": "fallback-1350x875-dusk-view-1.jpg",
+        "sha256": "84d1d739fea7aa471c6801ed8148e806c4647b819dc546ca113b6c0ab601747f",
+        "size": 116578
+      },
+      "unlabelledFacade": true,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+        "sha": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=kupala-museum&time=dusk&angle=2#kupala-museum",
+      "title": "Ритм двух этажей",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "7d281deb0f9899fb30e82cf393736fb3434486f20fc82d4ac5fe48f4989ad960",
+      "overflow": false,
+      "pins": 1,
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+        "sha": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "w": 900,
+        "h": 432
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=kupala-museum&time=dusk&angle=3#kupala-museum",
+      "title": "К ступеням слева",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "ed64164742b73f6e92427c510f5e19e83752a8e78778be578070accc352fa541",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-dusk-view-3.jpg",
+        "sha256": "efc071711b190f3e21f8ae93c21bb29c041a07c2560b68736e8115496d142fdb",
+        "size": 98180
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG",
+        "sha": "9a5fa22044b43784da9c4e00e19a6be422b65945b553f96b6fd370b620d06295",
+        "w": 654,
+        "h": 850
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-museum&time=dusk&angle=4#kupala-museum",
+      "title": "Дверь и порог",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "8c7f7206988d4a9a6f75b2589d6db2c631fbe21aa749bf0bb4405dbbc807d875",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-dusk-view-4.jpg",
+        "sha256": "08c2eca4b7d7eaf5182545e9f5f1daa694608e25047bba50718a0706610eb3c1",
+        "size": 94938
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+        "sha": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=kupala-museum&time=dusk&angle=5#kupala-museum",
+      "title": "Фонарь и таблички",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "b8bdf1b2a22c0121bf6bc2364d9ad03d683e94e12bb8c1367cded6f11c5b67ea",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-dusk-view-5.jpg",
+        "sha256": "c05781355312aaac9faad0a65f381b1ffc6cb2d3b7ba5c45c54b7b75671b2b46",
+        "size": 101415
+      },
+      "motionReference": "https://lori.ru/57846605",
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "4dc018df371a1cdbe26bf0ae664d0213c73b95d826dc14158cd5c0d06d153b33",
+        "w": 283,
+        "h": 284
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-museum&time=dusk&angle=6#kupala-museum",
+      "title": "К верхнему карнизу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "9412a5c97e4309fa40572a74c75b33cf1ca2b9307b710b2b346b9b1e408c5af9",
+      "overflow": false,
+      "pins": 1,
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "bcb6f461cf798928304096b8eda08a488649b62c42de96d51ac45fcd9a7c722b",
+        "w": 689,
+        "h": 383
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=kupala-museum&time=dusk&angle=7#kupala-museum",
+      "title": "Торец с разрешённой дорожки",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "21a4fd584cfe3b16aeacdd348c9a7721a66ae5348ecaf84c5766e1c60f3a243c",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-dusk-view-7.jpg",
+        "sha256": "752a367d5dbd3eb41c027be09ce46e4ba017d4286849d2925213789d6b43e03a",
+        "size": 129369
+      },
+      "pin": 7,
+      "detailChain": {
+        "pinLabel": "Окно торца",
+        "from": 7,
+        "photo": "gallery/kupala-museum-east-window-r2.jpg",
+        "sha256": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
+        "input": "mouse",
+        "keyboard": true,
+        "returned": 7,
+        "exactCameraOrImage": true,
+        "samePhase": true,
+        "shots": {
+          "opened": {
+            "file": "fallback-1350x875-dusk-window-photo.jpg",
+            "sha256": "122c4863f76f756b6a3bf3061024621bc4ec11f4967ddf1d4201b90dfee86417",
+            "size": 105557
+          },
+          "returned": {
+            "file": "fallback-1350x875-dusk-window-return.jpg",
+            "sha256": "c2736f8634fc6d47e68ae7244bfc7b89220b7cf36c40b868c50aeb9f9d620fc2",
+            "size": 129583
+          }
+        }
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_01.JPG",
+        "sha": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
+        "w": 545,
+        "h": 604
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=kupala-museum&time=dusk&angle=8#kupala-museum",
+      "title": "Обратно к аллее",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "be37ca1386964b99b107dca2e170a51a8bb71b2c99d84bbbe54a230ed4d2e276",
+      "overflow": false,
+      "pins": 1,
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg",
+        "sha": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
+        "w": 900,
+        "h": 411
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=kupala-museum&time=night#kupala-museum",
+      "title": "С аллеи между стволами",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "71a676cc5f54170cc3d0e5cd9eabfbfdfd7cdacea057bdce6f70db378df9ec21",
+      "overflow": false,
+      "pins": 0,
+      "shot": {
+        "file": "fallback-1350x875-night-view-1.jpg",
+        "sha256": "cc41a6b559d001bb85aed767f0befcb7e3c971d863e1e97af3201c8a2c64a449",
+        "size": 100576
+      },
+      "unlabelledFacade": true,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+        "sha": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=kupala-museum&time=night&angle=2#kupala-museum",
+      "title": "Ритм двух этажей",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "40d118ab404e9a7a99ee552408f464c483c9ba81d10eafebc5bdbb63d2aa2562",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-2.jpg",
+        "sha256": "74166b89bea4116585f30f919651514a6b071ba9c9cde23e7a42532af85fa5fc",
+        "size": 102496
+      },
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+        "sha": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "w": 900,
+        "h": 432
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=kupala-museum&time=night&angle=3#kupala-museum",
+      "title": "К ступеням слева",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "f303844229fef07c1b75232654175440fe2bb18bd752e729e10a52cc5b007963",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-3.jpg",
+        "sha256": "a7ea7fd41d3383bb9f51b5fc7a20f09915b32ad184bf077704704882e162d8a7",
+        "size": 90820
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG",
+        "sha": "9a5fa22044b43784da9c4e00e19a6be422b65945b553f96b6fd370b620d06295",
+        "w": 654,
+        "h": 850
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-museum&time=night&angle=4#kupala-museum",
+      "title": "Дверь и порог",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "f118f8ceb645c4ec1aaf1914c16fd76534398ede521307ebd3c4b4be9ec3acb8",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-4.jpg",
+        "sha256": "f84b9a774cb4188b70cee26d4b771f0832f44e46e3f300a09a455bfd0cf2aed7",
+        "size": 88641
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+        "sha": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=kupala-museum&time=night&angle=5#kupala-museum",
+      "title": "Фонарь и таблички",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "9f62ee0dddbae576fe6836ac98750e73376ae359a2a8f3c37e700bfa1fbaa17c",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-5.jpg",
+        "sha256": "adc6ced67d207a97e37169b1edffe94be7684fe90f44441d841f2e09a02cea4e",
+        "size": 94308
+      },
+      "motionReference": "https://lori.ru/57846605",
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "4dc018df371a1cdbe26bf0ae664d0213c73b95d826dc14158cd5c0d06d153b33",
+        "w": 283,
+        "h": 284
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-museum&time=night&angle=6#kupala-museum",
+      "title": "К верхнему карнизу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "9d2e3d1ab4d3964ac906c0c7b3194fdaaeaa7a202cf8bed4cb0a23bae14e17ba",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-6.jpg",
+        "sha256": "7335d32c7357a60e3134141e5ce215c03ddaa4e83007eda12fb9cc2c7e67fece",
+        "size": 105282
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "bcb6f461cf798928304096b8eda08a488649b62c42de96d51ac45fcd9a7c722b",
+        "w": 689,
+        "h": 383
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=kupala-museum&time=night&angle=7#kupala-museum",
+      "title": "Торец с разрешённой дорожки",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "9d2c2b288906326a6dbc97a6c972b211a2c7305f556ec7518adc4106adff511d",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-7.jpg",
+        "sha256": "684c294c13a2d1dc3ff529a81e31200fc565442e1d0135090972562f921d9a02",
+        "size": 108253
+      },
+      "pin": 7,
+      "detailChain": {
+        "pinLabel": "Окно торца",
+        "from": 7,
+        "photo": "gallery/kupala-museum-east-window-r2.jpg",
+        "sha256": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
+        "input": "mouse",
+        "keyboard": true,
+        "returned": 7,
+        "exactCameraOrImage": true,
+        "samePhase": true,
+        "shots": {}
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_01.JPG",
+        "sha": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
+        "w": 545,
+        "h": 604
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=kupala-museum&time=night&angle=8#kupala-museum",
+      "title": "Обратно к аллее",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "6b54ba2d39fb8c021273e7911dc8954e6b9eadf2e9ca0e058e00c001bdbf980a",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-8.jpg",
+        "sha256": "a3385a2f26dc7bd5662e8060420e0bedadfdfb6e7d7175031759672f6a1f29be",
+        "size": 105876
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg",
+        "sha": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
+        "w": 900,
+        "h": 411
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    }
+  ],
+  "errors": [],
+  "method": "Real offline build in Chromium. WebGL loop is stepped for deterministic input and GPU camera matrices, not device FPS.",
+  "engine": "159.0.8154.112",
+  "renderer": null,
+  "routeBefore": {
+    "url": "?time=dusk&walk=kupala-museum&metres=23.2#kupala-museum",
+    "d": 23.2425255598826,
+    "phase": "Время суток · Закат",
+    "step": "Остановка 3 из 6",
+    "matrix": null,
+    "tile": "60adbee3f57d35af9a305beccfe885fcee46853f4898f271c7b3af83c3598b9f"
+  },
+  "duskRouteBeforeShot": {
+    "file": "fallback-1350x875-dusk-route-before.jpg",
+    "sha256": "7e08d1219ddfc0d1c255cf76dacf66283464160fe2a50d42ba209a6e05581a68",
+    "size": 57240
+  },
+  "routeAfter": {
+    "url": "?time=dusk&walk=kupala-museum&metres=23.2#kupala-museum",
+    "d": 23.2425255598826,
+    "phase": "Время суток · Закат",
+    "step": "Остановка 3 из 6",
+    "matrix": null,
+    "tile": "60adbee3f57d35af9a305beccfe885fcee46853f4898f271c7b3af83c3598b9f"
+  },
+  "duskRouteAfterShot": {
+    "file": "fallback-1350x875-dusk-route-after.jpg",
+    "sha256": "c71225ffaada64a433999343bbb217b32f687de71fd67f17e06903d821067815",
+    "size": 57162
+  },
+  "afterOrientation": {
+    "url": "?time=dusk&walk=kupala-museum&metres=23.2#kupala-museum",
+    "d": 23.2425255598826,
+    "phase": "Время суток · Закат",
+    "step": "Остановка 3 из 6",
+    "matrix": null
+  },
+  "rotatedAndReturned": true,
+  "manualPanInput": "photo zoom",
+  "duskAlleyExit": {
+    "before": {
+      "url": "?time=dusk&walk=kupala-museum&metres=166.3#kupala-museum",
+      "d": 166.306227732408,
+      "phase": "Время суток · Закат",
+      "step": "Остановка 6 из 6",
+      "matrix": null,
+      "tile": "2bf8d92e0f8a3df77b3ac3972d98bb4ba5a594568d77d4023bccc27a06a54173"
+    },
+    "after": {
+      "url": "?time=dusk&walk=kupala-museum&metres=166.3#kupala-museum",
+      "d": 166.306227732408,
+      "phase": "Время суток · Закат",
+      "step": "Остановка 6 из 6",
+      "matrix": null,
+      "tile": "2bf8d92e0f8a3df77b3ac3972d98bb4ba5a594568d77d4023bccc27a06a54173"
+    },
+    "shot": {
+      "file": "fallback-1350x875-dusk-alley-exit.jpg",
+      "sha256": "87545dbb4164ba4771d8e8418937d69d32d3fd6cde59d6340550d6fea72f16d4",
+      "size": 106571
+    }
+  },
+  "freeWalkModeNote": "Static fallback has no free walking by design; scoped mesh + walkStep tests run separately.",
+  "atlasAndSearch": {
+    "sixDifferentRouteDistances": [
+      {
+        "label": "1. Развилка с парком",
+        "m": 0.0
+      },
+      {
+        "label": "2. Левый подход",
+        "m": 19.9075791982024
+      },
+      {
+        "label": "3. Дверной порог",
+        "m": 23.2425255598826
+      },
+      {
+        "label": "4. Вдоль карниза",
+        "m": 52.8134564193534
+      },
+      {
+        "label": "5. Взгляд на торец",
+        "m": 106.384437783641
+      },
+      {
+        "label": "6. Возврат на аллею",
+        "m": 166.306227732408
+      }
+    ],
+    "ruBe": [
+      "Государственный литературный музей Янки Купалы",
+      "Дзяржаўны літаратурны музей Янкі Купалы"
+    ]
+  },
+  "staticDuskDirect": [
+    {
+      "query": "?visit=kupala-museum&angle=4&time=dusk",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "8c7f7206988d4a9a6f75b2589d6db2c631fbe21aa749bf0bb4405dbbc807d875"
+    },
+    {
+      "query": "?visit=kupala-museum&angle=4&time=dusk#kupala-museum",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "8c7f7206988d4a9a6f75b2589d6db2c631fbe21aa749bf0bb4405dbbc807d875"
+    },
+    {
+      "query": "?walk=kupala-museum&time=dusk",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "a92826e67b5c89550429b69fa12cd8a9cec83d59caecd30fbddebe73da7dce7f"
+    },
+    {
+      "query": "?walk=kupala-museum&time=dusk#kupala-museum",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "a92826e67b5c89550429b69fa12cd8a9cec83d59caecd30fbddebe73da7dce7f"
+    }
+  ]
+}

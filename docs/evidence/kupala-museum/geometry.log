@@ -1,0 +1,23 @@
+✔ One existing OSM museum footprint and bilingual search card; no invented backyard visit (2.086509ms)
+✔ Reciprocal join with park #76 on a way vertex; consistent coordinate roundtrip, support, bearings (1.10947ms)
+✔ Both approaches and the side alley: supports pass in both directions and have no anomalous rise (179.905132ms)
+✔ Both feet on all five treads match final rendered geometry; cheeks block and doors stay closed (75.425288ms)
+✔ All eight eye points stand on land, have finite attitudes and their photopairs exist (4.343595ms)
+✔ Both entrance plaques mount on real wall and do not cover glazing; all three views see both signs (26.169594ms)
+✔ Correct side photos and window detail are distinct, with true originals and crop provenance (1.339648ms)
+✔ kupala-museum labels lead to valid views and sit inside the matching day / night frame (3.558837ms)
+✔ station labels lead to valid views and sit inside the matching day / night frame (0.525306ms)
+✔ gates labels lead to valid views and sit inside the matching day / night frame (0.208966ms)
+✔ red-church labels lead to valid views and sit inside the matching day / night frame (0.246263ms)
+✔ town-hall labels lead to valid views and sit inside the matching day / night frame (0.153433ms)
+✔ opera labels lead to valid views and sit inside the matching day / night frame (0.154023ms)
+✔ Switching to a photograph preserves the selected view if it shares a reference with other angles (0.324902ms)
+✔ An archive photo without a matching pose is not paired with unrelated geometry (0.119661ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 765.811607

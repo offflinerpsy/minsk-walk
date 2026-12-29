@@ -1,0 +1,75 @@
+{
+  "units": "model metres (not survey)",
+  "photo": "Gruszecki CC0, 2010-06, 640x480, approximate pixel centres only",
+  "photoPixelX": {
+    "portal": 294,
+    "firstWindows": [
+      165,
+      419
+    ],
+    "plaques": [
+      227,
+      362
+    ]
+  },
+  "firstOpeningBounds": [
+    [
+      -5.82,
+      -4.14
+    ],
+    [
+      4.14,
+      5.82
+    ]
+  ],
+  "plaqueBounds": [
+    [
+      -3.15,
+      -2.15
+    ],
+    [
+      2.15,
+      3.15
+    ]
+  ],
+  "gapToFirstWindow": [
+    0.99,
+    0.99
+  ],
+  "gapToOuterJamb": [
+    0.7713,
+    0.7713
+  ],
+  "wallMountRays": 30,
+  "faceVisibility": [
+    {
+      "view": 3,
+      "firstVisiblePlaqueHits": 30
+    },
+    {
+      "view": 4,
+      "firstVisiblePlaqueHits": 30
+    },
+    {
+      "view": 5,
+      "firstVisiblePlaqueHits": 30
+    }
+  ],
+  "endMarker": {
+    "from": 7,
+    "to": 7,
+    "opensPhoto": true,
+    "firstHit": "recessed-window",
+    "localXYZ": [
+      15.867,
+      7.5907,
+      -6.20163
+    ],
+    "worldXYZ": [
+      555.016087,
+      11.848112,
+      85.939017
+    ],
+    "distance": 34.551242
+  }
+}

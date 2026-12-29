@@ -465,5 +465,30 @@
     "photoCollection": "https://commons.wikimedia.org/wiki/Category:Opera_and_Ballet_Theatre,_Minsk",
     "photoTitle": "Minsk ParizhskoyKommuny1 001 4213.jpg",
     "photoAlt": "Центральный вход, широкая лестница и ступенчатый силуэт Большого театра."
+  },
+  {
+    "id": "kupala-museum",
+    "title": "Литературный музей Янки Купалы",
+    "lat": 53.90613,
+    "lon": 27.56524,
+    "address": "ул. Янки Купалы, 4",
+    "district": "Парк Янки Купалы",
+    "text": "От поперечной аллеи выйдите на ось деревянной двери. Нынешнее здание стало домом музея в 1959 году. Это не сохранившийся дом поэта; тот был деревянным.",
+    "sources": [
+      "https://kupala-museum.by/muzej/gistarychnaya-davedka",
+      "https://baranovichi.by/poet-belorysskoi-zemli-k-140-letiu-so-dnia-rojdeniia-ianki-kypaly/"
+    ],
+    "aliases": [
+      "Дзяржаўны літаратурны музей Янкі Купалы",
+      "Государственный литературный музей Янки Купалы",
+      "Купалаўскі музей",
+      "музей Купалы"
+    ],
+    "photo": "photos/kupala-museum.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_State_Literature_Museum.jpg",
+    "photoCredit": "Mi1ancy · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoTitle": "Главный фасад между стволами",
+    "photoAlt": "Главный фасад между стволами. Листва обрамляет фасад. На карточке автор указал октябрь 2026 года; EXIF показывает 2007 год, поэтому точная дата не установлена."
   }
 ]

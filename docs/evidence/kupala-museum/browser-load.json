@@ -1,0 +1,106 @@
+{
+  "browser": "159.0.8154.112",
+  "mode": "WebGL disabled",
+  "viewport": [
+    390,
+    844
+  ],
+  "url": "?walk=old-town#town-hall",
+  "trials": [
+    {
+      "usableMs": 2840.399999999907,
+      "frameMs": [
+        17.5,
+        15.100000000093132,
+        16.59999999962747,
+        16.700000000186265,
+        25.100000000093132,
+        12.600000000093132,
+        12.199999999720603,
+        16.700000000186265,
+        17.199999999720603,
+        20,
+        21.200000000186265,
+        8.600000000093132
+      ],
+      "label": "base",
+      "bytes": 44538666,
+      "sha256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6",
+      "jsHeapBytes": 64085068
+    },
+    {
+      "usableMs": 2932.5,
+      "frameMs": [
+        17.300000000279397,
+        16,
+        17.699999999720603,
+        15.400000000372529,
+        16.699999999720603,
+        16.800000000279397,
+        16.699999999720603,
+        16.5,
+        16.899999999906868,
+        17.5,
+        16.800000000279397,
+        15.399999999906868
+      ],
+      "label": "candidate",
+      "bytes": 49759252,
+      "sha256": "ba07774fe7d43ab8a71fac0b7c42e242e507c54359816451d27d16ec75c2cdc9",
+      "jsHeapBytes": 68918448
+    },
+    {
+      "usableMs": 2981.1999999997206,
+      "frameMs": [
+        16.600000000093132,
+        16.899999999906868,
+        17.200000000186265,
+        15.899999999906868,
+        17,
+        27,
+        8.899999999906868,
+        13.700000000186265,
+        18.299999999813735,
+        15.100000000093132,
+        16.899999999906868,
+        19
+      ],
+      "label": "candidate",
+      "bytes": 49759252,
+      "sha256": "ba07774fe7d43ab8a71fac0b7c42e242e507c54359816451d27d16ec75c2cdc9",
+      "jsHeapBytes": 68883116
+    },
+    {
+      "usableMs": 2490,
+      "frameMs": [
+        15.700000000186265,
+        26.399999999906868,
+        7,
+        17,
+        17.100000000093132,
+        15.699999999720603,
+        16.700000000186265,
+        25.899999999906868,
+        8.5,
+        19.5,
+        12.700000000186265,
+        16.899999999906868
+      ],
+      "label": "base",
+      "bytes": 44538666,
+      "sha256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6",
+      "jsHeapBytes": 64136032
+    }
+  ],
+  "note": "Same CPU and Chromium build, alternating fresh contexts. Wall clock includes other concurrent lanes and is not physical-device performance. 12 genuine rAF intervals; only identical common scene/route sampled.",
+  "candidate": {
+    "medianUsableMs": 2956.8,
+    "p95FrameMs": 19,
+    "medianHeapBytes": 68900782
+  },
+  "base": {
+    "medianUsableMs": 2665.2,
+    "p95FrameMs": 25.9,
+    "medianHeapBytes": 64110550
+  }
+}

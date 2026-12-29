@@ -1,0 +1,39 @@
+{
+  "method": "Same Chromium executable, viewport and device, final city building scene from blocks(scene, skies); includes default OSM geometry in baseline and removal/replacement by the authored model in candidate; no GPU raster or field FPS claimed. Shared attribute buffers counted once; textures excluded.",
+  "trials": [
+    {
+      "label": "base",
+      "meshes": 285,
+      "triangles": 1764548,
+      "typedGeometryBytes": 147658428,
+      "preparationMs": 6461.299999999814
+    },
+    {
+      "label": "candidate",
+      "meshes": 286,
+      "triangles": 1768716,
+      "typedGeometryBytes": 148124796,
+      "preparationMs": 3441.100000000093
+    },
+    {
+      "label": "candidate",
+      "meshes": 286,
+      "triangles": 1768716,
+      "typedGeometryBytes": 148124796,
+      "preparationMs": 3610.899999999907
+    },
+    {
+      "label": "base",
+      "meshes": 285,
+      "triangles": 1764548,
+      "typedGeometryBytes": 147658428,
+      "preparationMs": 3688.5
+    }
+  ],
+  "chromium": "159.0.8154.112",
+  "delta": {
+    "meshes": 1,
+    "triangles": 4168,
+    "typedGeometryBytes": 466368
+  }
+}

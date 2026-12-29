@@ -208,6 +208,12 @@ export function atlas(select, jump) {
         3.4,
       )
     } else el('atlasTop').querySelector('b').textContent = 'Карта Минска'
+    modal.querySelector('#museumRouteStops')?.remove()
+    if (trail?.track.key==='kupala-museum') {
+      const list=document.createElement('details');list.id='museumRouteStops';const sum=document.createElement('summary');sum.textContent='Остановки у музея · '+stops.length;list.append(sum)
+      for(const [i,st] of stops.entries()){const b=document.createElement('button');b.type='button';b.textContent=(i+1)+'. '+st.mapName;b.onclick=()=>{hide();trail.visit(st)};list.append(b)}
+      modal.append(list)
+    }
     draw()
   }
   function hide() {
@@ -242,14 +248,17 @@ export function atlas(select, jump) {
     }
   }
   canvas.onpointerup = (e) => {
-    if (drag && Math.hypot(e.clientX - drag.u, e.clientY - drag.v) < 6) {
+    const press = drag
+    drag = null // A route-stop selection returns early; a subsequent hover must not pan the reopened map.
+    if (press && Math.hypot(e.clientX - press.u, e.clientY - press.v) < 6) {
       let xx = x + (e.clientX - innerWidth / 2) / s,
         zz = z + (e.clientY - innerHeight / 2) / s
       if (Math.abs(xx) > edge || Math.abs(zz) > edge) {
         el('atlasTop').querySelector('span').textContent = 'За границами прогулки'
       } else {
         if (trail) {
-          const found = stops.find(
+          const ordered = trail.track.key==='kupala-museum' ? [...stops].sort((a,b)=>Math.hypot(path[a.index][0]-xx,path[a.index][1]-zz)-Math.hypot(path[b.index][0]-xx,path[b.index][1]-zz)) : stops
+          const found = ordered.find(
             (t) => Math.hypot(path[t.index][0] - xx, path[t.index][1] - zz) * s < 18,
           )
           if (found) {
@@ -264,7 +273,6 @@ export function atlas(select, jump) {
         else jump(xx, zz)
       }
     }
-    drag = null
   }
   canvas.onpointercancel = () => (drag = null)
   canvas.onwheel = (e) => {

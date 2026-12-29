@@ -1,3 +1,4 @@
+import {world as museumWorld, local as museumLocal,parkTrees} from './kupalaThreshold.js'
 import { paintCurbs } from './curbs.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
@@ -250,7 +251,12 @@ export function drawMap(detail = false) {
   const meta = c.getImageData(0, 0, c.canvas.width, c.canvas.height).data
   const planted = [],
     occupied = new Set()
-  function add(x, z, h) {
+  function add(x, z, h, localTree=false) {
+    if(!localTree && Math.abs(x-547)<45 && Math.abs(z-102)<45) {
+      const [u,v]=museumLocal(x,z)
+      // Replace randomly seeded foliage only in the immediate forecourt photographed by Mi1ancy.
+      if(v>-1 && v<29 && Math.abs(u)<20) return
+    }
     const k = Math.floor(x / 4) * 10000 + Math.floor(z / 4)
     if (
       occupied.has(k) ||
@@ -262,6 +268,9 @@ export function drawMap(detail = false) {
       return
     occupied.add(k)
     planted.push([x, z, h])
+  }
+  for (const [u,v,h] of parkTrees) {
+    const [x,z]=museumWorld(u,v); add(x,z,h,true)
   }
   for (const [x, z] of city.trees) add(x, z, 5.5 + r() * 6.5)
   for (let i = 0; i < 9; i++) {
