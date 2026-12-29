@@ -86,3 +86,7 @@
 **Видео**
 
 - [Ворота Минска · белорусские башни-близнецы](<https://www.youtube.com/watch?v=IyZkAa9t_qk>) · Андрей Захаренко · 2025
+
+## Вянок · №77
+
+[Маршрут и источники](docs/vianok-fountain.md) · [авторы, даты и обработка фото](docs/proof-77/photo-register.json) · [сверка OSM way 487106827](docs/proof-77/osm-way.json).

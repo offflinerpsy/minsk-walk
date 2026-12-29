@@ -1,0 +1,135 @@
+{
+  "opaque": "Real Three.js meshes rendered by the scene. Translucent water and jets are excluded, so both states need separate interaction checks.",
+  "receipts": [
+    {
+      "from": 1,
+      "to": 5,
+      "label": "Венок",
+      "target": "wreath",
+      "spotX_Z_Height": [
+        634.9097631,
+        37.1722112,
+        3.3085145
+      ],
+      "originXYZ": [
+        637.3,
+        6.734582399999999,
+        73.3
+      ],
+      "firstMesh": "bronze-poses",
+      "face": 1649,
+      "hitXYZ": [
+        634.909763100885,
+        7.9846269015242015,
+        37.17221121337813
+      ],
+      "depthMetres": 36.22834479106715,
+      "targetToHitMetres": 1.3415359459789169e-8,
+      "geometryCheck": 0.8859658058394974
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "label": "Борт",
+      "target": "coping",
+      "spotX_Z_Height": [
+        642.7510621,
+        48.4147863,
+        0.3866941
+      ],
+      "originXYZ": [
+        637.3,
+        6.734582399999999,
+        73.3
+      ],
+      "firstMesh": "coping",
+      "face": 70,
+      "hitXYZ": [
+        642.7510620826093,
+        5.2580293887107,
+        48.41478637939224
+      ],
+      "depthMetres": 25.517996464591242,
+      "targetToHitMetres": 8.141101633389918e-8,
+      "geometryCheck": 9.026855458171706
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": "Низкая фигура",
+      "target": "lower-figure",
+      "spotX_Z_Height": [
+        636.1267609,
+        35.9496279,
+        1.7113288
+      ],
+      "originXYZ": [
+        632.8,
+        5.792000000000002,
+        46.2
+      ],
+      "firstMesh": "bronze-poses",
+      "face": 3460,
+      "hitXYZ": [
+        636.1267609121014,
+        6.386577332346968,
+        35.94962786271344
+      ],
+      "depthMetres": 10.793099152851681,
+      "targetToHitMetres": 3.926078499678614e-8,
+      "geometryCheck": 0.4975888618165544
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "label": "Верхний венок",
+      "target": "wreath",
+      "spotX_Z_Height": [
+        635.0260512,
+        37.0950155,
+        3.2001309
+      ],
+      "originXYZ": [
+        624.7,
+        6.159836800000001,
+        32.1
+      ],
+      "firstMesh": "bronze-poses",
+      "face": 1580,
+      "hitXYZ": [
+        635.0260512217309,
+        7.876458214225204,
+        37.0950155105119
+      ],
+      "depthMetres": 11.598461228276786,
+      "targetToHitMetres": 2.4408660807783132e-8,
+      "geometryCheck": 0.9315722486318672
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "label": "Низкая фигура",
+      "target": "lower-figure",
+      "spotX_Z_Height": [
+        636.208483,
+        35.4000611,
+        2.1830566
+      ],
+      "originXYZ": [
+        640,
+        6.2668,
+        24.5
+      ],
+      "firstMesh": "patina-details",
+      "face": 1003,
+      "hitXYZ": [
+        636.2084829836647,
+        6.854189206986182,
+        35.40006114696175
+      ],
+      "depthMetres": 11.555602986134007,
+      "targetToHitMetres": 4.978606861799683e-8,
+      "geometryCheck": 0.27058057539254765
+    }
+  ]
+}

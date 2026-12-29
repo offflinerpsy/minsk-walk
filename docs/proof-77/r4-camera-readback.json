@@ -1,0 +1,870 @@
+{
+  "parent": "4357d1c3dca0bf3bd44db3d9419a2188387a9a96",
+  "axis": "+X east, +Z south, +Y up; degrees clockwise from model north, not a surveyed compass",
+  "wgs84": "model conversion via getWgs; coordinates are not a physical camera survey",
+  "sources": [
+    {
+      "path": "data/visit-vianok-fountain.json",
+      "bytes": 14730,
+      "sha256": "fd0d709398cc02000079878c382a512469e6d8c1e5e391dee71bc858c16772c3"
+    },
+    {
+      "path": "src/additions/vianok-layout.js",
+      "bytes": 3564,
+      "sha256": "42a0bfc4aa6859a9275de714df21df75f8447a54713ca99f44793bacb5fd956c"
+    },
+    {
+      "path": "docs/proof-77/measurements-r3.json",
+      "bytes": 4785,
+      "sha256": "b4539541cffadaafd6a949b8cb23a7d629ba57041033daef2d3e0729b105e9a9"
+    },
+    {
+      "path": "docs/proof-77/r3/capture-manifest-r3.json",
+      "bytes": 15735,
+      "sha256": "7c93d1e8c3a03ae919b82be84b3426c151e47eb43d70cd7c9fdbfc4dd575783e"
+    },
+    {
+      "path": "docs/proof-77/build-receipt.json",
+      "bytes": 554,
+      "sha256": "b9b9d32ffb2e85d581613b569cf82afea38226800c08531f6930d9ec1efe8d56"
+    },
+    {
+      "path": "docs/proof-77/r3/frame-pairs.json",
+      "bytes": 3523,
+      "sha256": "13eb795bdd54519df6f965534c2d518a529981b3357a790eb23158d6449f0176"
+    }
+  ],
+  "views": [
+    {
+      "angle": 1,
+      "title": "Ось от памятника",
+      "xz": [
+        637.3,
+        73.3
+      ],
+      "wgs84": [
+        53.9063414195867,
+        27.566700152207
+      ],
+      "eyeHeightAboveTerrain_m": 1.65,
+      "absoluteEyeY_m": 6.734582,
+      "targetXZ": [
+        639.9,
+        39.85
+      ],
+      "targetHeightAboveTerrain_m": 1.31,
+      "targetWGS84": [
+        53.90664195867026,
+        27.566739726027397
+      ],
+      "azimuthDeg": 4.444547207894232,
+      "match": "public/photos/vianok-basin-full.jpg"
+    },
+    {
+      "angle": 2,
+      "title": "У борта",
+      "xz": [
+        630.7,
+        48.9
+      ],
+      "wgs84": [
+        53.90656064690027,
+        27.566599695585996
+      ],
+      "eyeHeightAboveTerrain_m": 1.07,
+      "absoluteEyeY_m": 5.8068,
+      "targetXZ": [
+        638.1,
+        38.45
+      ],
+      "targetHeightAboveTerrain_m": 0.67,
+      "targetWGS84": [
+        53.906654537286606,
+        27.56671232876712
+      ],
+      "azimuthDeg": 35.303606458860884,
+      "match": "public/gallery/vianok-jets.jpg"
+    },
+    {
+      "angle": 3,
+      "title": "Слева от фигур",
+      "xz": [
+        624.7,
+        32.1
+      ],
+      "wgs84": [
+        53.906711590296496,
+        27.566508371385083
+      ],
+      "eyeHeightAboveTerrain_m": 1.65,
+      "absoluteEyeY_m": 6.159837,
+      "targetXZ": [
+        635.2,
+        36.2
+      ],
+      "targetHeightAboveTerrain_m": 1.62,
+      "targetWGS84": [
+        53.90667475292003,
+        27.56666818873668
+      ],
+      "azimuthDeg": 111.3294615152796,
+      "match": "public/photos/vianok-basin-full.jpg"
+    },
+    {
+      "angle": 4,
+      "title": "Другой бок",
+      "xz": [
+        645.2,
+        29.25
+      ],
+      "wgs84": [
+        53.9067371967655,
+        27.5668203957382
+      ],
+      "eyeHeightAboveTerrain_m": 1.65,
+      "absoluteEyeY_m": 6.366543999999999,
+      "targetXZ": [
+        635.56,
+        36.58
+      ],
+      "targetHeightAboveTerrain_m": 1.54,
+      "targetWGS84": [
+        53.906671338724166,
+        27.566673668188734
+      ],
+      "azimuthDeg": 232.75160560067008,
+      "match": "public/photos/vianok-basin-full.jpg"
+    },
+    {
+      "angle": 5,
+      "title": "Поднятый венок",
+      "xz": [
+        630.4,
+        34.3
+      ],
+      "wgs84": [
+        53.906691823899365,
+        27.56659512937595
+      ],
+      "eyeHeightAboveTerrain_m": 1.65,
+      "absoluteEyeY_m": 6.253059,
+      "targetXZ": [
+        635.28,
+        36.42
+      ],
+      "targetHeightAboveTerrain_m": 1.57,
+      "targetWGS84": [
+        53.90667277628032,
+        27.56666940639269
+      ],
+      "azimuthDeg": 113.48139068260775,
+      "match": "public/photos/vianok-basin-full.jpg"
+    },
+    {
+      "angle": 6,
+      "title": "Обратно к проспекту",
+      "xz": [
+        643.8,
+        25.5
+      ],
+      "wgs84": [
+        53.906770889487866,
+        27.56679908675799
+      ],
+      "eyeHeightAboveTerrain_m": 1.65,
+      "absoluteEyeY_m": 6.3064160000000005,
+      "targetXZ": [
+        633.4,
+        66
+      ],
+      "targetHeightAboveTerrain_m": 1.43,
+      "targetWGS84": [
+        53.90640700808625,
+        27.566640791476406
+      ],
+      "azimuthDeg": 194.40181482646466,
+      "match": "public/gallery/vianok-jets.jpg"
+    },
+    {
+      "angle": 7,
+      "title": "На аллею",
+      "xz": [
+        629.6,
+        52.3
+      ],
+      "wgs84": [
+        53.90653009883198,
+        27.56658295281583
+      ],
+      "eyeHeightAboveTerrain_m": 1.65,
+      "absoluteEyeY_m": 6.411970999999999,
+      "targetXZ": [
+        612,
+        70
+      ],
+      "targetHeightAboveTerrain_m": 1.55,
+      "targetWGS84": [
+        53.906371069182384,
+        27.56631506849315
+      ],
+      "azimuthDeg": 224.83768944406336,
+      "match": "public/gallery/vianok-allee.jpg"
+    }
+  ],
+  "profiles": [
+    {
+      "mode": "webgl",
+      "viewport": [
+        390,
+        844
+      ],
+      "source": {
+        "path": "docs/proof-77/r3/browser/browser-webgl-390.json",
+        "bytes": 17161,
+        "sha256": "38b283bc8dae087debd57e6c922db90fd5cf36005939ea3a7b31167e599fa763"
+      },
+      "browserBuildSHA256": "8037b1f02b868f2d8203edf66a7eb96665dce91d73009683f2b1998b8ae06a4d",
+      "returnPosition_m": 40.8417986603789,
+      "returnMatrixDelta": 0,
+      "cameras": [
+        {
+          "angle": 2,
+          "method": "Recorded live browser view matrix and absolute eye",
+          "actualEyeXYZ": [
+            630.7000020627864,
+            5.806800130134206,
+            48.90000255381929
+          ],
+          "capturedAzimuthDeg": 35.30360777975727,
+          "errors": {
+            "xz_m": 3.2828464303283157e-06,
+            "absEyeY_m": 1.3013420563368072e-07,
+            "azimuth_deg": 1.3208964446675964e-06
+          },
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/webgl-390-view-2-day.jpg",
+              "bytes": 56307,
+              "sha256": "6f39472c65960335a2beabc996deb74fe8fa0e796f38b4984420aa0439bfa9ee"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/webgl-390-view-2-night.jpg",
+              "bytes": 50763,
+              "sha256": "82a19fb780c72b5eb0627e3a9ccab115db0a65b76d8baaf7d70c2c5b2bdd233e"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/webgl-390-reference.jpg",
+              "bytes": 72413,
+              "sha256": "0091838f84fe402c09ec0d467fb8403192e8c2277f7d7b2b505d00939ef029de"
+            },
+            "embeddedPhoto": {
+              "path": "public/gallery/vianok-jets.jpg",
+              "bytes": 279460,
+              "sha256": "16b7cfd1a9655ba9a44b5999b438abd9449057914008119fb9fa8659cb661003"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-2.webp",
+              "bytes": 91890,
+              "sha256": "3a2d23aa66fd0031a3a39360aa16f6386daf21ef660379be78f3ab4c275fc0a7"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-2-night.webp",
+              "bytes": 65122,
+              "sha256": "7dd7a6e878ae357de7ec794d257dbf03ff004eef795edc699b1f78a196a17e19"
+            },
+            "afterRimPin": {
+              "path": "docs/proof-77/r3/browser/webgl-390-rim-after-pin.jpg",
+              "bytes": 56358,
+              "sha256": "bf9dbc88ebf1f13833b6eff63b6cf63bbfb4a620f766a89487372e1dc4035dc6"
+            },
+            "rimPhotoCaption": {
+              "path": "docs/proof-77/r3/browser/webgl-390-rim-photo-caption-below.jpg",
+              "bytes": 71811,
+              "sha256": "fcb1b1973fcfa7b67ca9dba5ea3b548a6d05df5174207f3ff3b6256532655493"
+            }
+          }
+        },
+        {
+          "angle": 4,
+          "method": "Recorded live browser view matrix and absolute eye",
+          "actualEyeXYZ": [
+            645.2000069219849,
+            6.3665438644153385,
+            29.249991267595583
+          ],
+          "capturedAzimuthDeg": 232.75160547093978,
+          "errors": {
+            "xz_m": 1.1143103774980603e-05,
+            "absEyeY_m": 1.3558466083196663e-07,
+            "azimuth_deg": 1.2973032426089048e-07
+          },
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/webgl-390-view-4-day.jpg",
+              "bytes": 57151,
+              "sha256": "356be362d8cc1ea62922307b4e49c65b9877364c548790f7d7dbd3eb2489fd57"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/webgl-390-view-4-night.jpg",
+              "bytes": 52127,
+              "sha256": "15c0c5de315159d8d94059486778b0308428f614777817aad81e105cc0ac003e"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/webgl-390-reference-4.jpg",
+              "bytes": 59551,
+              "sha256": "27ae9ca3e8eed719df631425a121278dc54bc8a9ab7e71326b2755a71a6e301b"
+            },
+            "embeddedPhoto": {
+              "path": "public/photos/vianok-basin-full.jpg",
+              "bytes": 672326,
+              "sha256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-4.webp",
+              "bytes": 85686,
+              "sha256": "510411862c42277573384e3e550de16c8c9c4f1c2890c0a981a68f3188fec5d4"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-4-night.webp",
+              "bytes": 58206,
+              "sha256": "cb530b1746fd4be44924060917e9b144e69022745773f6458d7dae7b1ce1f8fc"
+            }
+          }
+        },
+        {
+          "angle": 5,
+          "method": "Recorded live browser view matrix and absolute eye",
+          "actualEyeXYZ": [
+            630.4000127858715,
+            6.253059196656693,
+            34.3000114247317
+          ],
+          "capturedAzimuthDeg": 113.4813910163769,
+          "errors": {
+            "xz_m": 1.7146515805073138e-05,
+            "absEyeY_m": 1.9665669270807484e-07,
+            "azimuth_deg": 3.337690941407345e-07
+          },
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/webgl-390-view-5-day.jpg",
+              "bytes": 56758,
+              "sha256": "178e11f8bb27db5516500997d93a4efe864ecf411b2e25494b8092d9e59a2f9a"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/webgl-390-view-5-night.jpg",
+              "bytes": 52253,
+              "sha256": "2801db13c1c2d774a2a9bd91b187ba743d9df30ab6fed8933372a8e82ebcd0bd"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/webgl-390-reference-5.jpg",
+              "bytes": 60266,
+              "sha256": "9140a1d1c4511ab2b995009c5080b0dceddef168d2f26b9218ba867716bad518"
+            },
+            "embeddedPhoto": {
+              "path": "public/photos/vianok-basin-full.jpg",
+              "bytes": 672326,
+              "sha256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-5.webp",
+              "bytes": 82336,
+              "sha256": "f57083a04529cc869590e53f8268c34f7e68139a8d7e8ee22c1ac3d49db34685"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-5-night.webp",
+              "bytes": 63242,
+              "sha256": "f7da71bfbbaa5bcfed32ff1e7068c7284ede52e0edc1a863579ec6e37c7b9b6f"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "webgl",
+      "viewport": [
+        1350,
+        875
+      ],
+      "source": {
+        "path": "docs/proof-77/r3/browser/browser-webgl-1350.json",
+        "bytes": 17169,
+        "sha256": "48487cbb14fdd533d83e976e424b0a9169bfcb28accb7322f046b8a873584d91"
+      },
+      "browserBuildSHA256": "8037b1f02b868f2d8203edf66a7eb96665dce91d73009683f2b1998b8ae06a4d",
+      "returnPosition_m": 40.8417986603789,
+      "returnMatrixDelta": 0,
+      "cameras": [
+        {
+          "angle": 2,
+          "method": "Recorded live browser view matrix and absolute eye",
+          "actualEyeXYZ": [
+            630.7000020627864,
+            5.806800130134206,
+            48.90000255381929
+          ],
+          "capturedAzimuthDeg": 35.30360777975727,
+          "errors": {
+            "xz_m": 3.2828464303283157e-06,
+            "absEyeY_m": 1.3013420563368072e-07,
+            "azimuth_deg": 1.3208964446675964e-06
+          },
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/webgl-1350-view-2-day.jpg",
+              "bytes": 165665,
+              "sha256": "fd375d8f1219924b5ed47c5349b747a341174ab51bdca8a03f763d855db25020"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/webgl-1350-view-2-night.jpg",
+              "bytes": 138034,
+              "sha256": "1e975ba3d1fa4fd42589972053ca913e1014d6c0e3bbd7eb383cf22c0b5f945d"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/webgl-1350-reference.jpg",
+              "bytes": 252608,
+              "sha256": "78f1507806c6fe651f3d70c912a3025b1b089908f3b09f53e840cf6a6df0b5cd"
+            },
+            "embeddedPhoto": {
+              "path": "public/gallery/vianok-jets.jpg",
+              "bytes": 279460,
+              "sha256": "16b7cfd1a9655ba9a44b5999b438abd9449057914008119fb9fa8659cb661003"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-2.webp",
+              "bytes": 91890,
+              "sha256": "3a2d23aa66fd0031a3a39360aa16f6386daf21ef660379be78f3ab4c275fc0a7"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-2-night.webp",
+              "bytes": 65122,
+              "sha256": "7dd7a6e878ae357de7ec794d257dbf03ff004eef795edc699b1f78a196a17e19"
+            },
+            "afterRimPin": {
+              "path": "docs/proof-77/r3/browser/webgl-1350-rim-after-pin.jpg",
+              "bytes": 160731,
+              "sha256": "e2116bb6270df75dc26ee48aefc8d82839027bb9848c437f9a4c7c2e0ede62da"
+            },
+            "rimPhotoCaption": {
+              "path": "docs/proof-77/r3/browser/webgl-1350-rim-photo-caption-below.jpg",
+              "bytes": 252450,
+              "sha256": "03270378033e12b0f125d4c40ca0ea0833b75bd0c97e2703a65c690a291f854f"
+            }
+          }
+        },
+        {
+          "angle": 4,
+          "method": "Recorded live browser view matrix and absolute eye",
+          "actualEyeXYZ": [
+            645.2000069219849,
+            6.3665438644153385,
+            29.249991267595583
+          ],
+          "capturedAzimuthDeg": 232.75160547093978,
+          "errors": {
+            "xz_m": 1.1143103774980603e-05,
+            "absEyeY_m": 1.3558466083196663e-07,
+            "azimuth_deg": 1.2973032426089048e-07
+          },
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/webgl-1350-view-4-day.jpg",
+              "bytes": 152813,
+              "sha256": "7740a2d88d7d7317a8ec1d21429b9c94d28211bdf4de3e40b69493e1f7978955"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/webgl-1350-view-4-night.jpg",
+              "bytes": 135784,
+              "sha256": "a855ab4489ea6e2abe4b1b567e35e4281ae3e35898d08010543eab417abd3d5d"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/webgl-1350-reference-4.jpg",
+              "bytes": 223263,
+              "sha256": "ff01808ccc9785ee2dd13e5c6ea1145ed11d5960c0b3315264649817561ac017"
+            },
+            "embeddedPhoto": {
+              "path": "public/photos/vianok-basin-full.jpg",
+              "bytes": 672326,
+              "sha256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-4.webp",
+              "bytes": 85686,
+              "sha256": "510411862c42277573384e3e550de16c8c9c4f1c2890c0a981a68f3188fec5d4"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-4-night.webp",
+              "bytes": 58206,
+              "sha256": "cb530b1746fd4be44924060917e9b144e69022745773f6458d7dae7b1ce1f8fc"
+            }
+          }
+        },
+        {
+          "angle": 5,
+          "method": "Recorded live browser view matrix and absolute eye",
+          "actualEyeXYZ": [
+            630.4000127858715,
+            6.253059196656693,
+            34.3000114247317
+          ],
+          "capturedAzimuthDeg": 113.4813910163769,
+          "errors": {
+            "xz_m": 1.7146515805073138e-05,
+            "absEyeY_m": 1.9665669270807484e-07,
+            "azimuth_deg": 3.337690941407345e-07
+          },
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/webgl-1350-view-5-day.jpg",
+              "bytes": 148617,
+              "sha256": "04b4827120931de9921dada0ad3b6e11d34af1ea38845b8bac4b7e8480493518"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/webgl-1350-view-5-night.jpg",
+              "bytes": 136483,
+              "sha256": "1c8ea735a86fb31dfaead2e3a93c62354fb945549c00e717087176ab83ec9478"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/webgl-1350-reference-5.jpg",
+              "bytes": 222166,
+              "sha256": "80b13421c72d7f57e2bebb205a67d808a3019fd9458091fd88a717d8b36abecd"
+            },
+            "embeddedPhoto": {
+              "path": "public/photos/vianok-basin-full.jpg",
+              "bytes": 672326,
+              "sha256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-5.webp",
+              "bytes": 82336,
+              "sha256": "f57083a04529cc869590e53f8268c34f7e68139a8d7e8ee22c1ac3d49db34685"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-5-night.webp",
+              "bytes": 63242,
+              "sha256": "f7da71bfbbaa5bcfed32ff1e7068c7284ede52e0edc1a863579ec6e37c7b9b6f"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "fallback",
+      "viewport": [
+        390,
+        844
+      ],
+      "source": {
+        "path": "docs/proof-77/r3/browser/browser-fallback-390.json",
+        "bytes": 19023,
+        "sha256": "052ddddf47cb8e89543ed99a20a220550276afa57737256155f4372391a32b84"
+      },
+      "browserBuildSHA256": "8037b1f02b868f2d8203edf66a7eb96665dce91d73009683f2b1998b8ae06a4d",
+      "returnPosition_m": 40.8417986603789,
+      "returnMatrixDelta": null,
+      "cameras": [
+        {
+          "angle": 2,
+          "method": "Decoded static day/night posters and embedded photo; no independent live camera in Canvas",
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/fallback-390-view-2-day.jpg",
+              "bytes": 52938,
+              "sha256": "f2a14a3f05f1ccb42e64adf6a2f1852a5841b6962ff31101242d7c949a3d0033"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/fallback-390-view-2-night.jpg",
+              "bytes": 48017,
+              "sha256": "4fccf1c79b5d6ea76a0da7778e3a8eae098fd03574d28eef1a4236aaf5490a76"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/fallback-390-reference.jpg",
+              "bytes": 72128,
+              "sha256": "5a02b2531f55de90d2c88f41053e711eae97723217c75de63f3ca182eef9df3d"
+            },
+            "embeddedPhoto": {
+              "path": "public/gallery/vianok-jets.jpg",
+              "bytes": 279460,
+              "sha256": "16b7cfd1a9655ba9a44b5999b438abd9449057914008119fb9fa8659cb661003"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-2.webp",
+              "bytes": 91890,
+              "sha256": "3a2d23aa66fd0031a3a39360aa16f6386daf21ef660379be78f3ab4c275fc0a7"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-2-night.webp",
+              "bytes": 65122,
+              "sha256": "7dd7a6e878ae357de7ec794d257dbf03ff004eef795edc699b1f78a196a17e19"
+            },
+            "afterRimPin": {
+              "path": "docs/proof-77/r3/browser/fallback-390-rim-after-pin.jpg",
+              "bytes": 52756,
+              "sha256": "23bd63d8a423bd7fd314946ffc6d313a159ff5e303a1cf90c11c70a0d277ddfa"
+            },
+            "rimPhotoCaption": {
+              "path": "docs/proof-77/r3/browser/fallback-390-rim-photo-caption-below.jpg",
+              "bytes": 72103,
+              "sha256": "0873f35b5d585eefe9507e481a8897a0177268a6af25469fb044e36d5e83afd8"
+            }
+          }
+        },
+        {
+          "angle": 4,
+          "method": "Decoded static day/night posters and embedded photo; no independent live camera in Canvas",
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/fallback-390-view-4-day.jpg",
+              "bytes": 54927,
+              "sha256": "fa254a10550685ebc4109f1d79b0133ce5cbf421189e51468928924df4a935bd"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/fallback-390-view-4-night.jpg",
+              "bytes": 50608,
+              "sha256": "9194b93877156d570098814ce8f8f4f51ab73a4878fff8253daf5d388dbedb90"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/fallback-390-reference-4.jpg",
+              "bytes": 56821,
+              "sha256": "1c8a590bff87c77646e85d6849a6490a442c41c38ff5d70b8a4375802d3cf7c0"
+            },
+            "embeddedPhoto": {
+              "path": "public/photos/vianok-basin-full.jpg",
+              "bytes": 672326,
+              "sha256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-4.webp",
+              "bytes": 85686,
+              "sha256": "510411862c42277573384e3e550de16c8c9c4f1c2890c0a981a68f3188fec5d4"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-4-night.webp",
+              "bytes": 58206,
+              "sha256": "cb530b1746fd4be44924060917e9b144e69022745773f6458d7dae7b1ce1f8fc"
+            }
+          }
+        },
+        {
+          "angle": 5,
+          "method": "Decoded static day/night posters and embedded photo; no independent live camera in Canvas",
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/fallback-390-view-5-day.jpg",
+              "bytes": 53727,
+              "sha256": "da310b7fb022cb5b4d448087f3154c76b3c330a8779eaff27b3668734574bf9e"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/fallback-390-view-5-night.jpg",
+              "bytes": 50135,
+              "sha256": "8fe148b997e50f0331048684fe366fad083800bc66bfe38ea5a0ce912e69640d"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/fallback-390-reference-5.jpg",
+              "bytes": 57603,
+              "sha256": "e684983b3e34ec6eaa9300b4e7feb84753fb808e42d419f647c5e3a440165a84"
+            },
+            "embeddedPhoto": {
+              "path": "public/photos/vianok-basin-full.jpg",
+              "bytes": 672326,
+              "sha256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-5.webp",
+              "bytes": 82336,
+              "sha256": "f57083a04529cc869590e53f8268c34f7e68139a8d7e8ee22c1ac3d49db34685"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-5-night.webp",
+              "bytes": 63242,
+              "sha256": "f7da71bfbbaa5bcfed32ff1e7068c7284ede52e0edc1a863579ec6e37c7b9b6f"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "fallback",
+      "viewport": [
+        1350,
+        875
+      ],
+      "source": {
+        "path": "docs/proof-77/r3/browser/browser-fallback-1350.json",
+        "bytes": 19031,
+        "sha256": "f433c8170f41fb37c26907d028d9776a0be2e2fd89b5db056916cdbac544474e"
+      },
+      "browserBuildSHA256": "8037b1f02b868f2d8203edf66a7eb96665dce91d73009683f2b1998b8ae06a4d",
+      "returnPosition_m": 40.8417986603789,
+      "returnMatrixDelta": null,
+      "cameras": [
+        {
+          "angle": 2,
+          "method": "Decoded static day/night posters and embedded photo; no independent live camera in Canvas",
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/fallback-1350-view-2-day.jpg",
+              "bytes": 139963,
+              "sha256": "c84dd12fea0f95c57c36aada1affcc5932ffab7db45dfc0d3032eacbd77245c0"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/fallback-1350-view-2-night.jpg",
+              "bytes": 120982,
+              "sha256": "e056495600a4b79d3d48dd4f37c6999b86af56db57d1e116c209072bb5dda50b"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/fallback-1350-reference.jpg",
+              "bytes": 250343,
+              "sha256": "ddfdf263e25640c1c356827a720c00db39569e40aeeb4602d337875b800a1e61"
+            },
+            "embeddedPhoto": {
+              "path": "public/gallery/vianok-jets.jpg",
+              "bytes": 279460,
+              "sha256": "16b7cfd1a9655ba9a44b5999b438abd9449057914008119fb9fa8659cb661003"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-2.webp",
+              "bytes": 91890,
+              "sha256": "3a2d23aa66fd0031a3a39360aa16f6386daf21ef660379be78f3ab4c275fc0a7"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-2-night.webp",
+              "bytes": 65122,
+              "sha256": "7dd7a6e878ae357de7ec794d257dbf03ff004eef795edc699b1f78a196a17e19"
+            },
+            "afterRimPin": {
+              "path": "docs/proof-77/r3/browser/fallback-1350-rim-after-pin.jpg",
+              "bytes": 135998,
+              "sha256": "f0797725ac4936c8dac8d5637608647d0c73b9d4cbce1abc31e6b057725a17fe"
+            },
+            "rimPhotoCaption": {
+              "path": "docs/proof-77/r3/browser/fallback-1350-rim-photo-caption-below.jpg",
+              "bytes": 250236,
+              "sha256": "418ff3f8f5bd9b64f989b47964ad7d808c1f7cc0a63bbe54ceadd926a900e708"
+            }
+          }
+        },
+        {
+          "angle": 4,
+          "method": "Decoded static day/night posters and embedded photo; no independent live camera in Canvas",
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/fallback-1350-view-4-day.jpg",
+              "bytes": 141357,
+              "sha256": "eeb5b919495fa56c8070d95870262cdcd0979d0c3a79f4d33feaa8875cfbc982"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/fallback-1350-view-4-night.jpg",
+              "bytes": 126925,
+              "sha256": "1c2de1c7830bed65de0d75beeeb2208708ff5ebf33ce9dbd034b7d5c6c246944"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/fallback-1350-reference-4.jpg",
+              "bytes": 236940,
+              "sha256": "50b9044caaaea1ca43f0b01c01fdc9a189b2c97871a016091a9ab164ff62e19e"
+            },
+            "embeddedPhoto": {
+              "path": "public/photos/vianok-basin-full.jpg",
+              "bytes": 672326,
+              "sha256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-4.webp",
+              "bytes": 85686,
+              "sha256": "510411862c42277573384e3e550de16c8c9c4f1c2890c0a981a68f3188fec5d4"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-4-night.webp",
+              "bytes": 58206,
+              "sha256": "cb530b1746fd4be44924060917e9b144e69022745773f6458d7dae7b1ce1f8fc"
+            }
+          }
+        },
+        {
+          "angle": 5,
+          "method": "Decoded static day/night posters and embedded photo; no independent live camera in Canvas",
+          "currentFrames": {
+            "day": {
+              "path": "docs/proof-77/r3/browser/fallback-1350-view-5-day.jpg",
+              "bytes": 139310,
+              "sha256": "3cdb921949ee8edc63f6e6ccf52491c8a18645850d05aa2df1a1a1a0036628bf"
+            },
+            "night": {
+              "path": "docs/proof-77/r3/browser/fallback-1350-view-5-night.jpg",
+              "bytes": 128881,
+              "sha256": "1796f0aa40fdc0744eeb894aaefccddc3f2ec45ecbb44f3f0e80e71e13af738c"
+            },
+            "sameVisitPhoto": {
+              "path": "docs/proof-77/r3/browser/fallback-1350-reference-5.jpg",
+              "bytes": 235698,
+              "sha256": "58d6c10fee3529b5b70535ab843826cd4e0b1a2fd07f89dd534daa5b0b44837c"
+            },
+            "embeddedPhoto": {
+              "path": "public/photos/vianok-basin-full.jpg",
+              "bytes": 672326,
+              "sha256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39"
+            },
+            "staticDay": {
+              "path": "public/visits/vianok-fountain-5.webp",
+              "bytes": 82336,
+              "sha256": "f57083a04529cc869590e53f8268c34f7e68139a8d7e8ee22c1ac3d49db34685"
+            },
+            "staticNight": {
+              "path": "public/visits/vianok-fountain-5-night.webp",
+              "bytes": 63242,
+              "sha256": "f7da71bfbbaa5bcfed32ff1e7068c7284ede52e0edc1a863579ec6e37c7b9b6f"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "oldToNewView4": {
+    "documentedR2": {
+      "xz": [
+        640,
+        24.5
+      ],
+      "azimuthDeg": 202.306205
+    },
+    "change_m": 7.042904230500404,
+    "change_deg": 30.44540060067004,
+    "intentionallyHistoricalSameCameraGeometryAfter": {
+      "path": "docs/proof-77/r3/matched-profile-4-dry.webp",
+      "bytes": 78974,
+      "sha256": "34e11eb9fd216bd51df0b469d9b12f7970248b1ca22af6f120f4dd3314d2c22f"
+    }
+  },
+  "findIt": "External photo at similar overlap; its camera position and azimuth are unknown, and the embedded complete historical photo is not a georeferenced match.",
+  "scope": "Documentation and hash readback only. Browser images/receipts are existing R3 evidence; not recaptured for R4.",
+  "r4LocalReadback": {
+    "node": "v24.24.0",
+    "npm": "11.21.3",
+    "commands": [
+      "npm test",
+      "node tools/vianok-build-check.mjs (npm run build in scratch root)"
+    ],
+    "testCounts": {
+      "tests": 167,
+      "pass": 167,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "offlineOutput": {
+      "sha256": "8037b1f02b868f2d8203edf66a7eb96665dce91d73009683f2b1998b8ae06a4d",
+      "bytes": 52639965
+    },
+    "onlineOutput": {
+      "sha256": "f15d703f95af3a28eb72ac41bea114827442b5964f9161672399aa0623c07250",
+      "bytes": 5303597
+    },
+    "trackedIndex": {
+      "sha256": "9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778",
+      "bytes": 5258345
+    },
+    "sceneChanged": false,
+    "browserRerun": false
+  }
+}

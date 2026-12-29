@@ -1,0 +1,106 @@
+[
+  {
+    "view": 2,
+    "includesSameCamera": false,
+    "before": {
+      "path": "docs/proof-77/r3/before/rim.webp",
+      "sha256": "2b989f2d90c479f85009aba4d4a0ce5b027ad7eb0a915d1966434006c636d33b"
+    },
+    "after": {
+      "path": "public/visits/vianok-fountain-2.webp",
+      "sha256": "3a2d23aa66fd0031a3a39360aa16f6386daf21ef660379be78f3ab4c275fc0a7"
+    },
+    "states": [],
+    "canvas": "before-after-2.jpg"
+  },
+  {
+    "view": 3,
+    "includesSameCamera": true,
+    "before": {
+      "path": "docs/proof-77/r3/before/clean-3.webp",
+      "sha256": "609de3b21a27f46f778d85fa5ac77e954f8ebbef0a8319ff6856fbb267b174e2"
+    },
+    "after": {
+      "path": "public/visits/vianok-fountain-3-still.webp",
+      "sha256": "9e2195b9913332940ebed71fbe3694238b7f235d6749fd6627b75478bea6f5ff"
+    },
+    "states": [
+      {
+        "state": "без струй",
+        "path": "public/visits/vianok-fountain-3-still.webp",
+        "sha256": "9e2195b9913332940ebed71fbe3694238b7f235d6749fd6627b75478bea6f5ff"
+      },
+      {
+        "state": "со струями",
+        "path": "public/visits/vianok-fountain-3.webp",
+        "sha256": "c3eda81338fc395fb4aed0c829dcb47e5d029184d8a7f60555cc6569900e2ea6"
+      },
+      {
+        "state": "ночь",
+        "path": "public/visits/vianok-fountain-3-night.webp",
+        "sha256": "8f4837e104f9c61ae0dcdeef28ee409627481ed4c1ad9facea11f60d8a92e388"
+      }
+    ],
+    "canvas": "before-after-3.jpg"
+  },
+  {
+    "view": 4,
+    "includesSameCamera": true,
+    "before": {
+      "path": "docs/proof-77/r3/before/clean-4.webp",
+      "sha256": "70ae1788caa71c1af8818a2d079961f110e8c32e0c73b87446d5f834f62f3581"
+    },
+    "after": {
+      "path": "docs/proof-77/r3/matched-profile-4-dry.webp",
+      "sha256": "34e11eb9fd216bd51df0b469d9b12f7970248b1ca22af6f120f4dd3314d2c22f"
+    },
+    "states": [
+      {
+        "state": "без струй",
+        "path": "public/visits/vianok-fountain-4-still.webp",
+        "sha256": "05d81ead918829746b236273aa79560c60b76d9f956e7caa507919c89ae77cf1"
+      },
+      {
+        "state": "со струями",
+        "path": "public/visits/vianok-fountain-4.webp",
+        "sha256": "510411862c42277573384e3e550de16c8c9c4f1c2890c0a981a68f3188fec5d4"
+      },
+      {
+        "state": "ночь",
+        "path": "public/visits/vianok-fountain-4-night.webp",
+        "sha256": "cb530b1746fd4be44924060917e9b144e69022745773f6458d7dae7b1ce1f8fc"
+      }
+    ],
+    "canvas": "before-after-4.jpg"
+  },
+  {
+    "view": 5,
+    "includesSameCamera": true,
+    "before": {
+      "path": "docs/proof-77/r3/before/clean-5.webp",
+      "sha256": "7578a47c8f40ab8a5c48ae292592b789df714b32765d3eab4e20bf4bbf87ed85"
+    },
+    "after": {
+      "path": "docs/proof-77/r3/matched-profile-5-dry.webp",
+      "sha256": "31c287d138340ea0b9b21aebd18ab893dc0477107a815373f3f82da2b87c5acf"
+    },
+    "states": [
+      {
+        "state": "без струй",
+        "path": "public/visits/vianok-fountain-5-still.webp",
+        "sha256": "d04919020762d5f0d1713b4a4a6763b4c5b142696c94450d523f709d79443d7c"
+      },
+      {
+        "state": "со струями",
+        "path": "public/visits/vianok-fountain-5.webp",
+        "sha256": "f57083a04529cc869590e53f8268c34f7e68139a8d7e8ee22c1ac3d49db34685"
+      },
+      {
+        "state": "ночь",
+        "path": "public/visits/vianok-fountain-5-night.webp",
+        "sha256": "f7da71bfbbaa5bcfed32ff1e7068c7284ede52e0edc1a863579ec6e37c7b9b6f"
+      }
+    ],
+    "canvas": "before-after-5.jpg"
+  }
+]

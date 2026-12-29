@@ -1,0 +1,14 @@
+{
+  "publishedIndexBefore": "9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778",
+  "publishedIndexAfter": "9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778",
+  "offline": {
+    "bytes": 52639965,
+    "sha256": "8037b1f02b868f2d8203edf66a7eb96665dce91d73009683f2b1998b8ae06a4d"
+  },
+  "online": {
+    "bytes": 5303597,
+    "sha256": "f15d703f95af3a28eb72ac41bea114827442b5964f9161672399aa0623c07250"
+  },
+  "command": "npm run build",
+  "method": "isolated scratch root; identical data, assets, modules and build scripts"
+}

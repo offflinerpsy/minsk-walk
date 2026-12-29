@@ -1,0 +1,100 @@
+[
+  {
+    "width": 390,
+    "view": 1,
+    "actualDeg": 4.444547513320049,
+    "plannedDeg": 4.444547,
+    "absoluteDeltaDeg": 5.133200602358556e-07
+  },
+  {
+    "width": 390,
+    "view": 2,
+    "actualDeg": 38.01150992979556,
+    "plannedDeg": 38.01151,
+    "absoluteDeltaDeg": 7.020443604233151e-08
+  },
+  {
+    "width": 390,
+    "view": 3,
+    "actualDeg": 111.3294604093695,
+    "plannedDeg": 111.329462,
+    "absoluteDeltaDeg": 1.5906305179669289e-06
+  },
+  {
+    "width": 390,
+    "view": 4,
+    "actualDeg": 202.30620562200517,
+    "plannedDeg": 202.306205,
+    "absoluteDeltaDeg": 6.220051602667809e-07
+  },
+  {
+    "width": 390,
+    "view": 5,
+    "actualDeg": 111.80140948635182,
+    "plannedDeg": 111.801409,
+    "absoluteDeltaDeg": 4.863518086040131e-07
+  },
+  {
+    "width": 390,
+    "view": 6,
+    "actualDeg": 194.40181416286592,
+    "plannedDeg": 194.401815,
+    "absoluteDeltaDeg": 8.371340811663686e-07
+  },
+  {
+    "width": 390,
+    "view": 7,
+    "actualDeg": 224.83768990924662,
+    "plannedDeg": 224.837689,
+    "absoluteDeltaDeg": 9.092466086713102e-07
+  },
+  {
+    "width": 1350,
+    "view": 1,
+    "actualDeg": 4.444547513320049,
+    "plannedDeg": 4.444547,
+    "absoluteDeltaDeg": 5.133200602358556e-07
+  },
+  {
+    "width": 1350,
+    "view": 2,
+    "actualDeg": 38.01150992979556,
+    "plannedDeg": 38.01151,
+    "absoluteDeltaDeg": 7.020443604233151e-08
+  },
+  {
+    "width": 1350,
+    "view": 3,
+    "actualDeg": 111.3294604093695,
+    "plannedDeg": 111.329462,
+    "absoluteDeltaDeg": 1.5906305179669289e-06
+  },
+  {
+    "width": 1350,
+    "view": 4,
+    "actualDeg": 202.30620562200517,
+    "plannedDeg": 202.306205,
+    "absoluteDeltaDeg": 6.220051602667809e-07
+  },
+  {
+    "width": 1350,
+    "view": 5,
+    "actualDeg": 111.80140948635182,
+    "plannedDeg": 111.801409,
+    "absoluteDeltaDeg": 4.863518086040131e-07
+  },
+  {
+    "width": 1350,
+    "view": 6,
+    "actualDeg": 194.40181416286592,
+    "plannedDeg": 194.401815,
+    "absoluteDeltaDeg": 8.371340811663686e-07
+  },
+  {
+    "width": 1350,
+    "view": 7,
+    "actualDeg": 224.83768990924662,
+    "plannedDeg": 224.837689,
+    "absoluteDeltaDeg": 9.092466086713102e-07
+  }
+]

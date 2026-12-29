@@ -1,0 +1,289 @@
+[
+  {
+    "view": 1,
+    "reference": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+    "matchPhoto": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "author": "Natalia Semenova",
+    "date": "2014-08-13",
+    "photoSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
+    "render": {
+      "day": "46b8f9f2c4badbf5ea9921ca9eb41b7c3fbdae4852fabb6339510297b6a519c5",
+      "dusk": "61b3d7132f4fc8a2cba1a079bcbcf3bbd33c72cb60277ac8cb077c9dfd7c1ce9",
+      "night": "2f522f368c98043f2fb06dae25149fe4f667eb55101be5e890a8b23dae7ac070",
+      "off": "c92e0d7a950926b35a02fcfc8e5e3ae1bcc3809dbe398ad1f5b436d6579860b5"
+    },
+    "dayLumaMean": 134.88,
+    "duskLumaMean": 111.38,
+    "nightLumaMean": 51.93,
+    "offLumaMean": 134.38,
+    "dayWaterPixelsAbove8": 26124,
+    "dayWaterSourcePixels": 1024000,
+    "dayWaterMeanAbsRGB": [
+      1.8709,
+      1.7947,
+      2.1378
+    ],
+    "nightWaterPixelsAbove8": 18835,
+    "nightWaterSourcePixels": 1024000,
+    "nightWaterMeanAbsRGB": [
+      1.7551,
+      1.6766,
+      1.856
+    ],
+    "dayToNightPixelsAbove8": 1022536,
+    "dayToNightSourcePixels": 1024000,
+    "dayToNightMeanAbsRGB": [
+      82.2737,
+      85.8323,
+      70.1794
+    ],
+    "pair": "01.jpg"
+  },
+  {
+    "view": 2,
+    "reference": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B0%D0%BD%D1%82%D0%B0%D0%BD_%22%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%BB%D0%B5%22_-_panoramio.jpg",
+    "matchPhoto": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B0%D0%BD%D1%82%D0%B0%D0%BD_%22%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%BB%D0%B5%22_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Dima Sugonyaev",
+    "date": "2014-06-12",
+    "photoSHA256": "16b7cfd1a9655ba9a44b5999b438abd9449057914008119fb9fa8659cb661003",
+    "render": {
+      "day": "3a2d23aa66fd0031a3a39360aa16f6386daf21ef660379be78f3ab4c275fc0a7",
+      "dusk": "d97da7fa5e7132fd17c6f6f9df91483ac92213f5dcf1a4e458e3c853ddf1cec9",
+      "night": "7dd7a6e878ae357de7ec794d257dbf03ff004eef795edc699b1f78a196a17e19",
+      "off": "c9495005498dc6eeb93883e7ee57abbb8f8337132fe500d8db6cbf890d3af37f"
+    },
+    "dayLumaMean": 154.5,
+    "duskLumaMean": 109.12,
+    "nightLumaMean": 58.85,
+    "offLumaMean": 153.14,
+    "dayWaterPixelsAbove8": 56522,
+    "dayWaterSourcePixels": 1024000,
+    "dayWaterMeanAbsRGB": [
+      2.8252,
+      2.695,
+      3.1219
+    ],
+    "nightWaterPixelsAbove8": 67003,
+    "nightWaterSourcePixels": 1024000,
+    "nightWaterMeanAbsRGB": [
+      4.1583,
+      4.1203,
+      4.3019
+    ],
+    "dayToNightPixelsAbove8": 1019477,
+    "dayToNightSourcePixels": 1024000,
+    "dayToNightMeanAbsRGB": [
+      100.2101,
+      95.4792,
+      85.2299
+    ],
+    "pair": "02.jpg"
+  },
+  {
+    "view": 3,
+    "reference": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%BD%D1%83%D0%BC%D0%B5%D0%BD%D1%82_%D0%BD%D0%B5%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D1%8B%D0%BC_%D0%B4%D1%8D%D0%B2%D1%83%D1%88%D0%BA%D0%B0%D0%BC_-_panoramio.jpg",
+    "matchPhoto": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "author": "Natalia Semenova",
+    "date": "2014-08-13",
+    "photoSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
+    "render": {
+      "day": "c3eda81338fc395fb4aed0c829dcb47e5d029184d8a7f60555cc6569900e2ea6",
+      "dusk": "5ae1901e7f58ecd12f00d65d98909a0f614d93a07fd6e3681f4b6a04f78ad701",
+      "night": "8f4837e104f9c61ae0dcdeef28ee409627481ed4c1ad9facea11f60d8a92e388",
+      "off": "9e2195b9913332940ebed71fbe3694238b7f235d6749fd6627b75478bea6f5ff"
+    },
+    "dayLumaMean": 145.64,
+    "duskLumaMean": 115.03,
+    "nightLumaMean": 55.9,
+    "offLumaMean": 144.59,
+    "dayWaterPixelsAbove8": 57153,
+    "dayWaterSourcePixels": 1024000,
+    "dayWaterMeanAbsRGB": [
+      2.93,
+      2.8436,
+      3.3687
+    ],
+    "nightWaterPixelsAbove8": 39988,
+    "nightWaterSourcePixels": 1024000,
+    "nightWaterMeanAbsRGB": [
+      2.8738,
+      2.8034,
+      3.0578
+    ],
+    "dayToNightPixelsAbove8": 1021752,
+    "dayToNightSourcePixels": 1024000,
+    "dayToNightMeanAbsRGB": [
+      94.5152,
+      89.6487,
+      79.6809
+    ],
+    "pair": "03.jpg"
+  },
+  {
+    "view": 4,
+    "reference": "https://findit.city/belarus/minsk/leisure/tourism/sights/fontan-venok/photos",
+    "matchPhoto": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "author": "Natalia Semenova",
+    "date": "2014-08-13",
+    "photoSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
+    "render": {
+      "day": "510411862c42277573384e3e550de16c8c9c4f1c2890c0a981a68f3188fec5d4",
+      "dusk": "6a382610cdf95d87acc4e3f25b4e1c197d6e737f4b4411265c232d03911725af",
+      "night": "cb530b1746fd4be44924060917e9b144e69022745773f6458d7dae7b1ce1f8fc",
+      "off": "05d81ead918829746b236273aa79560c60b76d9f956e7caa507919c89ae77cf1"
+    },
+    "dayLumaMean": 118.12,
+    "duskLumaMean": 107.71,
+    "nightLumaMean": 56.99,
+    "offLumaMean": 116.24,
+    "dayWaterPixelsAbove8": 68106,
+    "dayWaterSourcePixels": 1024000,
+    "dayWaterMeanAbsRGB": [
+      3.512,
+      3.3745,
+      3.9348
+    ],
+    "nightWaterPixelsAbove8": 54457,
+    "nightWaterSourcePixels": 1024000,
+    "nightWaterMeanAbsRGB": [
+      3.7464,
+      3.6314,
+      3.922
+    ],
+    "dayToNightPixelsAbove8": 1013812,
+    "dayToNightSourcePixels": 1024000,
+    "dayToNightMeanAbsRGB": [
+      62.3882,
+      61.3878,
+      58.8679
+    ],
+    "pair": "04.jpg"
+  },
+  {
+    "view": 5,
+    "reference": "https://commons.wikimedia.org/wiki/File:Fountain_at_Kupala_Park_(19597839588).jpg",
+    "matchPhoto": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "author": "Natalia Semenova",
+    "date": "2014-08-13",
+    "photoSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
+    "render": {
+      "day": "f57083a04529cc869590e53f8268c34f7e68139a8d7e8ee22c1ac3d49db34685",
+      "dusk": "0216439fabd3dce67f2c5774a22279dfed345a9eb7356b2612db1bd36b6800a3",
+      "night": "f7da71bfbbaa5bcfed32ff1e7068c7284ede52e0edc1a863579ec6e37c7b9b6f",
+      "off": "d04919020762d5f0d1713b4a4a6763b4c5b142696c94450d523f709d79443d7c"
+    },
+    "dayLumaMean": 126.88,
+    "duskLumaMean": 110.79,
+    "nightLumaMean": 64.07,
+    "offLumaMean": 125.19,
+    "dayWaterPixelsAbove8": 58327,
+    "dayWaterSourcePixels": 1024000,
+    "dayWaterMeanAbsRGB": [
+      3.1546,
+      3.044,
+      3.8281
+    ],
+    "nightWaterPixelsAbove8": 58400,
+    "nightWaterSourcePixels": 1024000,
+    "nightWaterMeanAbsRGB": [
+      3.9584,
+      3.7911,
+      4.1661
+    ],
+    "dayToNightPixelsAbove8": 918138,
+    "dayToNightSourcePixels": 1024000,
+    "dayToNightMeanAbsRGB": [
+      63.3684,
+      64.156,
+      62.8088
+    ],
+    "pair": "05.jpg"
+  },
+  {
+    "view": 6,
+    "reference": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B0%D0%BD%D1%82%D0%B0%D0%BD_%22%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%BB%D0%B5%22_-_panoramio.jpg",
+    "matchPhoto": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B0%D0%BD%D1%82%D0%B0%D0%BD_%22%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%BB%D0%B5%22_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Dima Sugonyaev",
+    "date": "2014-06-12",
+    "photoSHA256": "16b7cfd1a9655ba9a44b5999b438abd9449057914008119fb9fa8659cb661003",
+    "render": {
+      "day": "ffdc7e595c816dfd1d7237ac5484b696bac6c6b3d12c11ceaebafd301345f8dc",
+      "dusk": "5e8f5f2a16b8767aac38663aa62fd8fea414808892d58bc6f6018c46d1a0e471",
+      "night": "a9335c10025cd0609c5bc2c0369e38f6b76f02a30780ab771c08f486ff383b17",
+      "off": "53f9cdad9f0fcfa70b631e7ac7abb98e2ee555371fb6df0b2174fe86f9080750"
+    },
+    "dayLumaMean": 125.82,
+    "duskLumaMean": 114.58,
+    "nightLumaMean": 56.94,
+    "offLumaMean": 124.1,
+    "dayWaterPixelsAbove8": 58524,
+    "dayWaterSourcePixels": 1024000,
+    "dayWaterMeanAbsRGB": [
+      3.188,
+      3.0766,
+      3.6122
+    ],
+    "nightWaterPixelsAbove8": 56026,
+    "nightWaterSourcePixels": 1024000,
+    "nightWaterMeanAbsRGB": [
+      3.6162,
+      3.5519,
+      3.746
+    ],
+    "dayToNightPixelsAbove8": 1020169,
+    "dayToNightSourcePixels": 1024000,
+    "dayToNightMeanAbsRGB": [
+      72.3765,
+      68.395,
+      64.3227
+    ],
+    "pair": "06.jpg"
+  },
+  {
+    "view": 7,
+    "reference": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%BB%D0%B5%D0%B8_%D0%BF%D0%B0%D1%80%D0%BA%D0%B0_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+    "matchPhoto": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%BB%D0%B5%D0%B8_%D0%BF%D0%B0%D1%80%D0%BA%D0%B0_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "author": "Natalia Semenova",
+    "date": "2014-08-13",
+    "photoSHA256": "2fa8a102affc0a2d7a6520379cc12df8830fea1c1e04a87f355b693401ff52b1",
+    "render": {
+      "day": "c5030156610a5b1bbda16e5f4ea79d4a1d55bab8797452d73ad4419b7238ab10",
+      "dusk": "a471748de36d4c9f05e20b1160c8d902caaa57f04aea54ade0412c30cc3d7734",
+      "night": "ed965d6aaae83110ffda8700ff5af3a720f47d416f8c4a099cf8e7250673035f",
+      "off": "c5030156610a5b1bbda16e5f4ea79d4a1d55bab8797452d73ad4419b7238ab10"
+    },
+    "dayLumaMean": 122.25,
+    "duskLumaMean": 97.29,
+    "nightLumaMean": 48.86,
+    "offLumaMean": 122.25,
+    "dayWaterPixelsAbove8": 0,
+    "dayWaterSourcePixels": 1024000,
+    "dayWaterMeanAbsRGB": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nightWaterPixelsAbove8": 0,
+    "nightWaterSourcePixels": 1024000,
+    "nightWaterMeanAbsRGB": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "dayToNightPixelsAbove8": 1023566,
+    "dayToNightSourcePixels": 1024000,
+    "dayToNightMeanAbsRGB": [
+      79.0506,
+      74.4173,
+      56.911
+    ],
+    "pair": "07.jpg"
+  }
+]

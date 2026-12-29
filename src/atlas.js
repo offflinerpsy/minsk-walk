@@ -32,6 +32,7 @@ export function atlas(select, jump) {
     }
     return b
   })
+  const routeLabels=[]
   function place(c, a, b, scale, w, h) {
     c.fillStyle = '#dbe4dd'
     c.fillRect(0, 0, w, h)
@@ -148,6 +149,45 @@ export function atlas(select, jump) {
       ctx.fillStyle = '#40565b'
       ctx.fillText(name, X, Z)
     }
+    if (trail?.track.exactReturn) {
+      for(const b of labels)b.hidden=true
+      while(routeLabels.length<stops.length){
+        const b=document.createElement('button'); routeLabels.push(b); buttons.append(b)
+      }
+      const occupied=[]
+      const avoid=[...modal.querySelectorAll('#atlasTop, #in, #out, #home')].map(e=>e.getBoundingClientRect())
+      const intersects=(a,b)=>a.left<b.right+4 && a.right>b.left-4 && a.top<b.bottom+4 && a.bottom>b.top-4
+      for(const [i,b] of routeLabels.entries()) {
+        const stop=stops[i]
+        b.hidden=!stop
+        if(!stop) continue
+        const pos=path[stop.index],cx=w/2+(pos[0]-x)*s,cy=h/2+(pos[1]-z)*s-6
+        const label=stop.label??stop.point.title
+        b.title=label;b.setAttribute('aria-label',label);b.dataset.routePosition=String(i+1)
+        b.classList.toggle('active',stop===trail.track.nearest(trail.position().d))
+        if(cx<0||cx>w||cy<5||cy>h){b.hidden=true;continue}
+        let selected
+        const candidates=[[0,0],[0,43],[0,-43],[-42,0],[42,0],[-45,43],[45,43],[-45,-43],[45,-43],[-84,0],[84,0],[0,86],[0,-86],[-120,0],[120,0]]
+        for(const full of i===0?[true,false]:[false]){
+          b.textContent=String(i+1)+(full?'  '+label:'')
+          const bw=b.offsetWidth,bh=b.offsetHeight
+          for(const [dx,dy] of candidates){
+            const X=cx+dx,Y=cy+dy,box={left:X-bw/2,right:X+bw/2,top:Y-bh,bottom:Y}
+            if(box.left<5||box.right>w-5||box.top<8||box.bottom>h-8)continue
+            if([...occupied,...avoid].some(ob=>intersects(box,ob)))continue
+            selected={X,Y,box};break
+          }
+          if(selected)break
+        }
+        if(!selected){b.hidden=true;continue}
+        const {X,Y,box}=selected
+        b.style.left=X+'px';b.style.top=Y+'px';occupied.push(box)
+        if(Math.hypot(X-cx,Y-cy)>8){ctx.strokeStyle='#174943';ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(X,Y-b.offsetHeight/2);ctx.lineTo(cx,cy+6);ctx.stroke()}
+        b.onclick=()=>{hide();trail.visit(stop)}
+      }
+      return
+    }
+    for(const b of routeLabels)b.hidden=true
     let taken = []
     const order = points
       .map((p, i) => i)
@@ -205,7 +245,7 @@ export function atlas(select, jump) {
           (innerHeight - 190) / (Math.max(...zs) - Math.min(...zs)),
         ),
         0.12,
-        3.4,
+        trail.track.exactReturn ? 10 : 3.4,
       )
     } else el('atlasTop').querySelector('b').textContent = 'Карта Минска'
     draw()

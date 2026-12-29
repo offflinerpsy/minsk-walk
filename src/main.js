@@ -210,7 +210,8 @@ function chooseWalk() {
     'С южной стороны проспекта через подземный переход к Красному костёлу',
     'Через Верхний город и набережную Свислочи к Троицкому предместью',
   ]
-  const covers = ['gum', 'red-church', 'trinity']
+  summaries.push('Круг с двух сторон чаши и возврат на аллею парка')
+  const covers = ['gum', 'red-church', 'trinity','vianok-fountain']
   const cards = tracks.map((track, i) => {
     const km =
       track.length < 1000
@@ -285,6 +286,7 @@ function story() {
   if (reel) setPlaying(false)
   trail.pause()
   const v = visitFor(place.id)
+  if (v && trail.active && trail.track.key==='vianok-fountain') return portal.open(v,{angle:trail.track.nearest(trail.position().d).angle})
   if (v && !trail.active && !reel) return portal.open(v)
   if (reel || hasGuide(place)) return catalogue()
   let p = place
@@ -357,6 +359,7 @@ const trail = walkPanel({
   map,
   getWorld: () => world,
   night: () => phase === 2,
+  getPhase: () => phase,
   before() {
     close()
     endSearch()
@@ -393,7 +396,8 @@ const portal = visitPanel({
         const { d, dir } = trail.position(),
           route = trail.track,
           origin = place.id
-        resumeVisit = () => trail.start(origin, dir === -1, d, route)
+        const exact=route.exactReturn?trail.viewState():null
+        resumeVisit = () => trail.start(origin, dir === -1, d, route,exact)
       } else if (reel) {
         const { idx, tour, ms } = reel
         resumeVisit = () => {
@@ -483,7 +487,7 @@ function card() {
     const base = (fly ? 'views/' : 'street/') + p.id
     const night = ASSETS['night/' + base + '.webp']
     $('time').hidden = !night
-    $('still').src = (phase === 2 && night) || ASSETS[base + '.jpg'] || ASSETS[p.photo]
+    $('still').src = (phase === 2 && night) || (phase === 1 && ASSETS['dusk/' + base + '.jpg']) || ASSETS[base + '.jpg'] || ASSETS[p.photo]
     $('still').alt = p.title
     map.update(a, b, Math.atan2(a - X, b - Z), p, true)
   }
@@ -560,7 +564,8 @@ function updateLight() {
     icon(['sun', 'dusk', 'night'][phase]) + '<span>' + ['День', 'Закат', 'Ночь'][phase] + '</span>'
 }
 $('time').onclick = () => {
-  phase = world ? (phase + 1) % 3 : phase === 2 ? 0 : 2
+  const threeStills = !!visitFor(place.id)?.staticDusk && !reel
+  phase = world || threeStills ? (phase + 1) % 3 : phase === 2 ? 0 : 2
   updateLight()
   if (!world) {
     if (trail.active) trail.still()
@@ -855,7 +860,7 @@ function stillMode() {
   $('walk').innerHTML = icon('walk') + 'С улицы'
   query.placeholder = 'Найти место'
   world = null
-  if (phase === 1) phase = 0
+  if (phase === 1 && ![place.id, launch.get('visit'), launch.get('walk')].some(id=>visitFor(id)?.staticDusk)) phase = 0
   updateLight()
   document.body.classList.remove('live')
   $('pins').hidden = true

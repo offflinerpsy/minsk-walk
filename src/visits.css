@@ -983,6 +983,7 @@ body.vWide {
   white-space: nowrap;
   box-shadow: 0 2px 12px #061c2544;
 }
+.vSpotAbove span { top: auto; bottom: calc(50% + 12px); }
 .vSpot:hover span,
 .vSpot:focus-visible span {
   background: #a13b28;
@@ -1123,3 +1124,27 @@ body.vWide {
     max-height: 22dvh;
   }
 }
+
+.vParkControls{display:grid;grid-template-columns:auto 1fr;gap:9px;align-items:center;margin:12px 0;font-size:.81rem}.vParkControls button{border-radius:9px;padding:8px;color:#fafbfd;background:#364a42;border:1px solid #a4bdab}.vParkControls label,.vParkControls output{color:inherit}.vParkControls input,.vParkControls output{grid-column:1/-1;width:100%}.vParkControls :focus-visible{outline:3px solid #c95029;outline-offset:2px}
+
+/* Marker lives in image coordinates, including contain letterboxing and zoom. */
+#vPhotoMark { position:absolute; width:17px; height:17px; transform:translate(-50%,-50%);
+  border:2px solid #fff; border-radius:50%; box-shadow:0 0 0 2px #153230;
+  pointer-events:none; }
+#vPhotoMark::before {content:'';position:absolute;height:34px;width:3px;top:-32px;left:calc(50% - 1px);
+  background:#fff;box-shadow:0 0 0 1px #153230; transform-origin:bottom;transform:rotate(-29deg)}
+.vPhotoGuide { border-left:3px solid #266259; padding-left:10px; }
+.vPhotoOriginals { display:grid!important; gap:9px!important; }
+
+#vCredit .vPhotoPrimary { margin:0 0 13px; }
+#vCredit .vPhotoPrimary a { display:inline-flex;gap:6px;align-items:center;min-height:42px;
+  background:#e8eee7;color:#174943; border-radius:10px;padding:7px 11px; font-weight:750; }
+
+
+/* Keep the basin itself in view: this shot labels the image from the panel. */
+.vRimView .vCaption { background:none; justify-content:flex-end; padding:0 var(--gap) 10px; }
+.vRimView .vCaption > div:first-child { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
+#vRimCaption { margin:0; padding:0 var(--gap) 11px; color:#23463f; font-size:.82rem; font-weight:750; }
+.vParkControls label[for=vRing] { grid-column:1/-1; }
+#vMarks { color:#243f36; background:#ecf2ed; border-color:#a0b1a7; }
+#vMarks[aria-pressed=false] { background:#e7d9ca; color:#3d352e; }

@@ -1,5 +1,6 @@
 // World metres, in walking order. Interpolate the position along the verified
 // pavement, never along a camera spline that could cut across a river bend.
+import { loop } from './additions/vianok-layout.js'
 import route from '../data/old-town-walk.json' with { type: 'json' }
 import { points, clamp, surface } from './geo.js'
 import { views } from './views.js'
@@ -12,7 +13,7 @@ function makeTrail(route) {
   const path = route.path ?? [...route.before, ...passage, ...route.after]
   const from = route.before?.length,
     to = from + passage.length - 1
-  const frame = (s) => 'trail/' + (key === 'plaza' ? 'plaza-' : '') + s.id
+  const frame = (s) => 'trail/' + (key === 'plaza' ? 'plaza-' : '') + (s.frame ?? s.id)
   const below = (d) => !!tunnel && d >= marks[from] && d <= marks[to]
   const floorAt = (d, x, z) => (below(d) ? underpassFloor(x, z) : surface(x, z))
 
@@ -121,6 +122,8 @@ function makeTrail(route) {
 
   return {
     key,
+    exactReturn:route.exactReturn,
+    staticDusk:route.staticDusk === true,
     name,
     ends,
     tunnel,
@@ -152,7 +155,16 @@ export const oldTown = makeTrail({
   ends: ['К Ратуше', 'К Острову слёз'],
 })
 export const [avenue, plaza] = walks.map(makeTrail)
-export const tracks = [avenue, plaza, oldTown]
+// Shared SW point is an actual common vertex, not a bridge through the bowl.
+export const vianokTrack=makeTrail({key:'vianok-fountain',name:'Вянок · круг у воды',ends:['К аллее у памятника','На основную аллею'],exactReturn:true,staticDusk:true,path:loop,
+  stops:[
+    [0,'Общая точка с парком',[638.5,39.7,1.34],0],
+    [6,'Ближняя фигура',[635.2,36.2,1.62],2],
+    [11,'За группой',[635.2,36.2,1.62],3],
+    [19,'Противоположная дуга',[636,38,1.75],5],
+    [25,'Возврат к исходной дорожке',[612,70,1.55],6]
+  ].map(([index,label,target,angle],i)=>({id:'vianok-fountain',frame:'vianok-loop-'+(i+1),index,label,target,angle,hint:['От узла с аллеей по западной дуге.','Ближе к двум разным силуэтам.','Посмотрите в промежуток между фигурами.','Дорожка огибает чашу, не заходя за борт.','Тот же узел; можно вернуться по кругу в обратную сторону.'][i]}))})
+export const tracks = [avenue, plaza, oldTown,vianokTrack]
 export const {
   path,
   marks,

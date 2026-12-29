@@ -5,7 +5,7 @@ import { oldTown } from './trail.js'
 const $ = (id) => document.getElementById(id)
 const metres = (n) => Math.round(n).toLocaleString('ru-RU') + ' м'
 const rates = [1, 2, 4, 8]
-export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before, after }) {
+export function walkPanel({ getWorld, map, openPhoto, changePlace, night, getPhase, before, after }) {
   const panel = $('trailPanel')
   let track = oldTown,
     { stops, nearest, ahead, length, sample, advance, trailView, upcoming } = track
@@ -35,6 +35,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       return active
     },
     position: () => ({ d, dir }),
+    viewState:()=>look?{...look}:null,
     start,
     leave,
     visit,
@@ -71,13 +72,13 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     for (const stop of stops) {
       const mark = document.createElement('button')
       mark.style.left = (100 * stop.at) / length + '%'
-      mark.title = stop.point.title
-      mark.setAttribute('aria-label', 'Остановка · ' + stop.point.title)
+      mark.title = stop.label ?? stop.point.title
+      mark.setAttribute('aria-label', 'Остановка · ' + (stop.label??stop.point.title))
       mark.onclick = () => visit(stop)
       $('trailMarks').append(mark)
     }
   }
-  function start(id, back = false, distance = null, next = oldTown) {
+  function start(id, back = false, distance = null, next = oldTown, restored=null) {
     if (active) leave()
     setTrack(next)
     before()
@@ -89,9 +90,10 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     speed.setAttribute('aria-label', 'Скорость · 1×')
     panel.hidden = false
     map.follow(player)
-    if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
+    if ((getWorld() || next.exactReturn) && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance, next.exactReturn)
     else visit(stops.find((s) => s.id === id) ?? stops[0])
-    if (d === forwardEnd()) dir *= -1
+    if(restored && getWorld()){look={...restored};getWorld().walkAt(look);map.update(look.x,look.z,look.heading,nearest(d).point,true)}
+    else if (d === forwardEnd() && !next.exactReturn) dir *= -1
     refresh(true)
     last = performance.now()
     raf = requestAnimationFrame(tick)
@@ -116,11 +118,11 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     if (!active) return
     playing = false
     const near = nearest(d)
-    d = near.at
-    atStop = near
+    if(!track.exactReturn || Math.abs(near.at-d)<.0001)d=near.at
+    atStop = Math.abs(near.at-d)<.0001?near:null
     const [x, z] = sample(d)
     const pose = trailView(d, dir, null, 0, near)
-    $('still').src = ASSETS[track.frame(near) + (night() ? '-night' : '') + '.webp']
+    $('still').src = ASSETS[track.frame(near) + (night() ? '-night' : track.staticDusk && getPhase?.() === 1 ? '-dusk' : '') + '.webp']
     $('still').alt = near.point.title
     $('softMat').hidden = false
     $('softMat').src = $('still').src
@@ -130,7 +132,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
   function visit(stop) {
     seek(stop.at)
   }
-  function seek(distance) {
+  function seek(distance,exact=false) {
     if (!active) return
     playing = false
     dwell = 0
@@ -139,7 +141,8 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     d = clamp(distance, 0, length)
     const near = nearest(d)
     atStop = Math.abs(near.at - d) < 3 || !getWorld() ? near : null
-    if (atStop) d = atStop.at
+    if(atStop && !exact)d=atStop.at
+    if(exact && atStop?.at!==d)atStop=null
     look = trailView(d, dir, null, 0, atStop)
     refresh(true)
     if (getWorld()) {
@@ -211,16 +214,16 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       topic = next
       const p = topic.point
       changePlace(p, atStop ? null : d, dir)
-      $('trailTitle').textContent = p.title
+      $('trailTitle').textContent = topic.label ?? p.title
       $('trailPhotoImg').src = ASSETS[p.photo]
-      $('trailPhoto').setAttribute('aria-label', 'Фото и история · ' + p.title)
+      $('trailPhoto').setAttribute('aria-label', 'Фото и история · ' + (topic.label??p.title))
 
       const live = !!getWorld()
       play.hidden = speed.hidden = bar.hidden = !live
       const name = playing ? 'Пауза' : d === forwardEnd() ? 'Обратно' : 'Идти'
       play.innerHTML = icon(playing ? 'pause' : 'walk') + name
       const idx = stops.indexOf(topic) + 1
-      $('trailReverse').hidden = !live
+      $('trailReverse').hidden = !live && !track.exactReturn
       panel.classList.toggle('inReverse', dir < 0)
       panel.classList.toggle('staticPath', !live)
       $('trailStage').textContent = (atStop ? 'Остановка ' : 'Впереди ') + idx + ' из ' + stops.length

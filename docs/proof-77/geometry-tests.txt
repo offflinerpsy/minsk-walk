@@ -1,0 +1,18 @@
+✔ avenue uses a continuous walking surface in both directions, including the stairs (430.846423ms)
+✔ avenue visits each stop at all speeds and has day and night posters (11.074807ms)
+✔ plaza uses a continuous walking surface in both directions, including the stairs (48.470118ms)
+✔ plaza visits each stop at all speeds and has day and night posters (11.75785ms)
+✔ The avenue album has documented local photographs and original viewpoints (64.241581ms)
+✔ park to bowl: exact captured road intersection; each direction and entire lip (76.932177ms)
+✔ every jet sample misses both bronzes and returns inside the bowl (26.30087ms)
+✔ stopping jets keeps the basin, poses, water and projected reflection in low-quality mode (63.000494ms)
+✔ top of the real final coping is front-facing all around; skirt is below terrain (209.114632ms)
+✔ RU/BE aliases and radius follow the independently retained OSM node geometry (17.503342ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1496.709647

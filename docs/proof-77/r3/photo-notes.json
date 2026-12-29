@@ -1,0 +1,75 @@
+{
+  "sources": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Монумент_неведомым_дэвушкам_-_panoramio.jpg",
+      "name": "west",
+      "publisherOrAuthor": "karel291",
+      "date": "2008-04-07",
+      "licenceAndUsage": "CC BY 3.0 для фотографии; крупный план в приложение не включён",
+      "visible": "У низкой фигуры корпус идёт по диагонали вверх от сложенных ног к шее, рука вытянута к низко расположенному венку; видны ленты волос, неровный кремневый силуэт опор.",
+      "bytes": 2485004,
+      "nativeSize": [
+        3264,
+        2448
+      ],
+      "SHA256": "585b16219161cdc11f0bec4f48cae61df6ded9cbde8e18777bf0c6d8a348761e"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Fountain_at_Kupala_Park_(19597839588).jpg",
+      "name": "sw",
+      "publisherOrAuthor": "Vlad Podvorny",
+      "date": "2013-09-16",
+      "licenceAndUsage": "CC BY 2.0 для фотографии; только внешняя ссылка",
+      "visible": "С юго-запада высокий венок справа, ниже слева другая фигура. Открытый силуэт венка удерживается двумя руками на разных уровнях. Вместе с кадром karel291 виден обратный порядок фигур.",
+      "bytes": 1295367,
+      "nativeSize": [
+        2000,
+        1500
+      ],
+      "SHA256": "a59244a7dcc7f048d166fe9f3c7c3313ceb9f426775e046097910ab58b054359"
+    },
+    {
+      "url": "https://findit.city/belarus/minsk/leisure/tourism/sights/fontan-venok/photos",
+      "name": "findit",
+      "publisherOrAuthor": "FindIt · IMG_5141",
+      "date": "не опубликована",
+      "licenceAndUsage": "Ссылка на оригинал, права не предполагаются",
+      "visible": "Подтверждено частичное перекрытие справа; положение камеры не известно.",
+      "bytes": 568848,
+      "nativeSize": [
+        1920,
+        1440
+      ],
+      "SHA256": "d7559ccaa8673e8f7445159f09a82b551f2158194bfa092ca1f02f60a69095b4"
+    },
+    {
+      "url": "https://autotravel.ru/phalbum/90211/145.jpg",
+      "name": "auto",
+      "publisherOrAuthor": "Autotravel",
+      "date": "EXIF 2008-04-30",
+      "licenceAndUsage": "Только внешний оригинал",
+      "visible": "Профиль подтверждает два колена, руки у воды, отдельные выступы на камнях; без геопривязки.",
+      "bytes": 297447,
+      "nativeSize": [
+        800,
+        536
+      ],
+      "SHA256": "13c2e4d705a897a07242b9892ed0f6d8060e8a1a13b679f8adb52c8b2b761274"
+    },
+    {
+      "url": "https://lvee.org/be/abstracts/39",
+      "name": "lvee",
+      "publisherOrAuthor": "LVEE Winter",
+      "date": "EXIF 2007-08-18",
+      "licenceAndUsage": "Только внешний оригинал",
+      "visible": "Архивный сравнительный силуэт; не подтверждает современное состояние.",
+      "bytes": 131682,
+      "nativeSize": [
+        375,
+        500
+      ],
+      "SHA256": "fbbb304c7d92653b5f09b9b4869432269089d4a82ccee6819f4b054ddfb91acd"
+    }
+  ],
+  "limits": "Actual triangles reinterpret the silhouettes, not scans. Hidden details, exact pose dimensions and material colour unknown. The north-northeast camera of view 4 is not assigned to FindIt. R2 cached video checks 02:35, 02:45, 03:12 in ../video-observations.json; licensed visual evidence only, no audio replay or extra copies."
+}

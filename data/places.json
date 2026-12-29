@@ -465,5 +465,33 @@
     "photoCollection": "https://commons.wikimedia.org/wiki/Category:Opera_and_Ballet_Theatre,_Minsk",
     "photoTitle": "Minsk ParizhskoyKommuny1 001 4213.jpg",
     "photoAlt": "Центральный вход, широкая лестница и ступенчатый силуэт Большого театра."
+  },
+  {
+    "id": "vianok-fountain",
+    "title": "Фонтан «Вянок»",
+    "lat": 53.90664196,
+    "lon": 27.56673973,
+    "address": "Парк имени Янки Купалы · у круглой чаши",
+    "district": "Парк Янки Купалы",
+    "text": "На аллее стоит круглая чаша. К венкам тянутся две бронзовые фигуры, а струи возвращаются от борта внутрь. Фонтан «Венок» не следует путать с представлением на самой Свислочи.",
+    "sources": [
+      "https://t.me/mjkx_by/6106",
+      "https://bsa.by/news/BUA/park-i-praspekt-ab-parku-mya-yank-kupalyi-kryihu-ab-praspektse-nezalejnasts"
+    ],
+    "photo": "photos/vianok-basin-full.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+    "photoCredit": "Natalia Semenova · CC BY 3.0",
+    "photoLicense": "https://creativecommons.org/licenses/by/3.0/",
+    "photoTitle": "Фонтан в парке Янки Купалы, 13.08.2014 · фрагмент без скульптуры",
+    "photoAlt": "Полная фотография Наталии Семёновой от 13.08.2014: чаша паркового фонтана, струи, две фигуры слева у кромки. Камера с юго-запада.",
+    "aliases": [
+      "Венок",
+      "Вянок",
+      "Фонтан Венок",
+      "Фантан Вянок",
+      "Купалле",
+      "Купалье",
+      "Vianok"
+    ]
   }
 ]
