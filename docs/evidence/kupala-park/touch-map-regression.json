@@ -1,0 +1,92 @@
+{
+  "scenario": "Actual Chromium, 390×844, touch and WebGL. Open each map dot once. Single tap from slot 8 to slot 9, then select the final slot. No retry or DOM activation of the pin.",
+  "before": {
+    "buildSHA256": "b1ce27d76b6a12566b23b0e4e354964aa31b447d332e44adfa6a2720a802138c",
+    "result": "Map closed on pointerup, changed correctly to 854.724655 m, but the follow-up click on compass reopened it. Next stop not reachable without closing the duplicate overlay.",
+    "observedEventsAtStop9": [
+      {
+        "type": "gotpointercapture",
+        "id": "bigmap",
+        "canvasOrButton": "CANVAS",
+        "x": 340,
+        "y": 569.4943237304688,
+        "mapHidden": false,
+        "routeMetres": "686.069479030144"
+      },
+      {
+        "type": "pointerup",
+        "id": "bigmap",
+        "canvasOrButton": "CANVAS",
+        "x": 340,
+        "y": 569.4943237304688,
+        "mapHidden": false,
+        "routeMetres": "686.069479030144"
+      },
+      {
+        "type": "lostpointercapture",
+        "id": "bigmap",
+        "canvasOrButton": "CANVAS",
+        "x": 340,
+        "y": 569.4943237304688,
+        "mapHidden": true,
+        "routeMetres": "854.724655099473"
+      },
+      {
+        "type": "touchend",
+        "id": "bigmap",
+        "canvasOrButton": "CANVAS",
+        "x": null,
+        "y": null,
+        "mapHidden": true,
+        "routeMetres": "854.724655099473"
+      },
+      {
+        "type": "click",
+        "id": "compass",
+        "canvasOrButton": "CANVAS",
+        "x": 340,
+        "y": 570,
+        "mapHidden": true,
+        "routeMetres": "854.724655099473"
+      }
+    ]
+  },
+  "after": {
+    "buildSHA256": "512c0651b3a75dbed764c11327dc3f0654c0ad339acdc7b4f2352a704ca0a6f1",
+    "stopsVisited": 10,
+    "positions": [
+      {
+        "stop": 8,
+        "screenXY": [
+          190.14,
+          464.48
+        ],
+        "target": "bigmap",
+        "metres": 686.069479030144,
+        "caption": "ОСТАНОВКА 8 ИЗ 10"
+      },
+      {
+        "stop": 9,
+        "screenXY": [
+          340.0,
+          569.49
+        ],
+        "target": "bigmap",
+        "metres": 854.724655099473,
+        "caption": "ОСТАНОВКА 9 ИЗ 10"
+      },
+      {
+        "stop": 10,
+        "screenXY": [
+          261.39,
+          616.3
+        ],
+        "target": "bigmap",
+        "metres": 929.757682394831,
+        "caption": "ОСТАНОВКА 10 ИЗ 10"
+      }
+    ],
+    "searchSelection": "Парк Янки Купалы",
+    "result": "All ten stops selectable once; overlay stayed closed, including stop 9. Search worked after selecting stop 10."
+  }
+}

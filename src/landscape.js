@@ -1,4 +1,5 @@
 import { installCurbs, roadHeight } from './curbs.js'
+import { lamps as parkFixtures, piers as parkPiers } from './kupalaParkLayout.js'
 import { cutStairs } from './underpassTerrain.js'
 import { installUnderpasses } from './underpassModel.js'
 import { promenade, spill, deckSpill } from './leafLight.js'
@@ -32,7 +33,7 @@ function terrain(scene, image, planted, night, wash) {
   lightMap.wrapS = lightMap.wrapT = T.ClampToEdgeWrapping
   wash.map = lightMap
   wash.anchor = anchor
-  const fixtures = [...city.lamps, ...promenade, ...spill]
+  const fixtures = [...city.lamps, ...promenade, ...spill, ...parkFixtures.map(([x,z])=>[x,z,9,.94]), ...parkPiers.map(([x,z])=>[x,z,7,.85])]
   material.onBeforeCompile = (s) => {
     s.uniforms.lampMap = { value: lightMap }
     s.uniforms.nightGlow = night
@@ -197,6 +198,7 @@ export function landscape(scene) {
     add(x, y + 0.85, z, 0.195, 0.075, 0.195, 0, iron)
   }
   for (let [x, z] of city.benches) {
+    if(x===598.1 && z===-2.2) continue
     const y = roadHeight(x, z)
     const street = Math.hypot(x - 169, z - 747) < 22
     const close = street || Math.hypot(x + 60, z - 385) < 48 || Math.hypot(x + 144, z + 131) < 62

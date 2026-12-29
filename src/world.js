@@ -1,3 +1,4 @@
+import { installKupalaPark } from './additions/kupala-park.js'
 import { stepMotion, strideSpeed } from './steps.js'
 import { installFountain } from './fountain.js'
 import * as T from 'three'
@@ -68,6 +69,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   scene.add(haze)
   let solarMode = 0
   const time = { value: 0 },
+    parkLight = installKupalaPark(scene),
     spray = installFountain(scene, time),
     groundLayer = landscape(scene),
     sunset = blocks(scene, skies, time),
@@ -96,6 +98,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     sky.color.set(night ? 0x849fdf : dusk ? 0xc7d5ff : 0xd4e7ff)
     sky.intensity = night ? 0.62 : dusk ? 1.08 : 1.44
     sky.groundColor.set(night ? 0x947f93 : 0xe3d1bc)
+    parkLight(mode)
     groundLayer.dusk(mode)
     sunset(mode)
     move.dusk?.(mode)

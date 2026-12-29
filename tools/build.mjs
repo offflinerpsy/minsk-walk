@@ -11,7 +11,7 @@ const inline = (p, type) => 'data:' + type + ';base64,' + read(p).toString('base
 const ASSETS = {}
 const visitAssets = visits.flatMap((v) => [
   ...v.photos.map((p) => p.photo),
-  ...v.views.flatMap((s, i) => [visitPoster(v.id, i), visitPoster(v.id, i, true)]),
+  ...v.views.flatMap((s, i) => [visitPoster(v.id, i), visitPoster(v.id, i, true), ...(v.dusk ? [visitPoster(v.id, i, 'dusk')] : [])]),
 ])
 for (const asset of visitAssets)
   if (!existsSync('public/' + asset)) throw Error('Missing visit asset ' + asset)
@@ -23,6 +23,7 @@ for (let f of [
   ...shots.flatMap((s) => [shotImage(s, false), shotImage(s, true)]),
   ...points.flatMap((p) => [p.photo, 'views/' + p.id + '.jpg', 'street/' + p.id + '.jpg']),
   ...points.flatMap((p) => ['night/views/' + p.id + '.webp', 'night/street/' + p.id + '.webp']),
+    ...['views','street'].map(k=>'dusk/'+k+'/kupala-park.jpg'),
   'sky.jpg',
   'evening.jpg',
 ])
@@ -75,7 +76,7 @@ const assemble = () =>
       ('const ASSETS=' + JSON.stringify(ASSETS) + ';' + js).replace(/<\/script/gi, '<\\/script'),
     )
 const online = assemble()
-write('index.html', online)
+if (process.env.PRESERVE_ROOT_INDEX !== '1') write('index.html', online)
 for (let f of Object.keys(ASSETS))
   ASSETS[f] = inline('public/' + f, f.endsWith('.webp') ? 'image/webp' : 'image/jpeg')
 const html = assemble()

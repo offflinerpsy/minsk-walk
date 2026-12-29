@@ -5,6 +5,7 @@ import { points, clamp, surface } from './geo.js'
 import { views } from './views.js'
 import walks from '../data/avenue-walk.json' with { type: 'json' }
 import { underpassFloor, underpassPaths } from './geo.js'
+import parkWalk from '../data/kupala-park-walk.json' with {type:'json'}
 function makeTrail(route) {
   const { key, name, ends, tunnel } = route
   const passage = tunnel ? [...underpassPaths[tunnel]] : []
@@ -12,7 +13,7 @@ function makeTrail(route) {
   const path = route.path ?? [...route.before, ...passage, ...route.after]
   const from = route.before?.length,
     to = from + passage.length - 1
-  const frame = (s) => 'trail/' + (key === 'plaza' ? 'plaza-' : '') + s.id
+  const frame = (s) => s.frame ? 'visits/' + key + '-' + s.frame.split('-').at(-1) : 'trail/' + (key === 'plaza' ? 'plaza-' : '') + s.id
   const below = (d) => !!tunnel && d >= marks[from] && d <= marks[to]
   const floorAt = (d, x, z) => (below(d) ? underpassFloor(x, z) : surface(x, z))
 
@@ -152,7 +153,7 @@ export const oldTown = makeTrail({
   ends: ['К Ратуше', 'К Острову слёз'],
 })
 export const [avenue, plaza] = walks.map(makeTrail)
-export const tracks = [avenue, plaza, oldTown]
+export const tracks = [avenue, plaza, oldTown, makeTrail(parkWalk)]
 export const {
   path,
   marks,

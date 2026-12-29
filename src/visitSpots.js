@@ -4,6 +4,17 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  'kupala-park': {
+    1: [{ label: 'Памятник впереди', to: 2, at: [624, 194, 2.4] }],
+    2: [{ label: 'Ближе к памятнику', to: 3, at: [628.3, 139.94, 2.8] }],
+    3: [{ label: 'Вокруг поэта', to: 4, at: [628.3, 139.94, 2.2] }],
+    4: [{ label: 'К «Венку»', to: 5, at: [628.3, 139.94, 2.65] }],
+    5: [{ label: 'За чашу', to: 6, at: [639.9, 39.8, 0.72] }],
+    6: [{ label: 'К берегу', to: 7, at: [598.1, -2.2, 0.64] }],
+    7: [{ label: 'От берега', to: 8, at: [538, -91, 0.4] }],
+    8: [{ label: 'Обратная аллея', to: 9, at: [548.1, 101.5, 3.0] }],
+    9: [{ label: 'К началу', to: 1, at: [640.95, 236.52, 1.77] }],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },
@@ -80,7 +91,22 @@ export function placeSpots(host, v, index, camera, choose) {
     if (used.some((p) => Math.abs(x - p.x) < 72 && Math.abs(y - p.y) < 50)) continue
     const b = document.createElement('button')
     b.className = 'vSpot'
-    b.style.left = x + 'px'
+    // A navigation control is not the object being described. The park's
+    // figure, bench, museum doorway and narrow rim must remain uncovered.
+    // Keep the real projected point, but stop a fine leader short of it.
+    let labelX = x
+    if (v.id === 'kupala-park') {
+      const reach = Math.min(108, Math.round(width * .204))
+      const safe = px => px >= 65 && px <= width - 90
+      labelX = safe(x - reach) ? x - reach : safe(x + reach) ? x + reach : x
+      b.dataset.subjectX = String(x)
+      b.dataset.subjectY = String(y)
+      if (labelX !== x) {
+        b.dataset.leader = labelX < x ? 'right' : 'left'
+        b.style.setProperty('--park-leader', (Math.abs(labelX - x) - 18) + 'px')
+      }
+    }
+    b.style.left = labelX + 'px'
     b.style.top = y + 'px'
     b.dataset.spot = s.to
     b.setAttribute('aria-label', s.label + ' · ' + v.views[s.to - 1].title)

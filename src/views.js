@@ -3,6 +3,7 @@ import { prospect } from './prospect.js'
 export const views = {
   ...Object.fromEntries(prospect.map((m) => [m.id, m.view])),
   'town-hall': [-108, 342, 35, -58, 383, 13, -98, 365, 11],
+  'kupala-park': [598,186,24,628.30,139.94,3.5,638.25,154.66,3.1],
   freedom: [-74, 464, 75, -46, 352, 10, -9, 363, 8],
   mary: [-92, 385, 40, -154, 432, 14, -104, 395, 15],
   'gostiny-dvor': [-144, 363, 47, -110, 312, 6, -146, 338, 6],
