@@ -200,6 +200,16 @@ main:has(header.find) #visitEntry {
   user-select: none;
   pointer-events: none;
 }
+#vPhotoLocator:not([hidden]) {
+  position: absolute;
+  translate: -50% -50%;
+  width: 24px;
+  height: 24px;
+  border: 2px solid #fff7da;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px #9c471c, inset 0 0 0 1px #9c471c;
+  pointer-events: none;
+}
 #vFrame:has(#vImage:not([hidden])) {
   background: #101c1e;
 }
@@ -1123,3 +1133,6 @@ body.vWide {
     max-height: 22dvh;
   }
 }
+
+.vCycle img { display:block; width:100%; height:auto; border-radius:6px }
+.vCycle button:focus-visible { outline:2px solid currentColor; outline-offset:3px }

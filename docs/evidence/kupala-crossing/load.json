@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "cpuConstructionMs": 6405,
+    "meshes": 285,
+    "triangles": 1672404,
+    "attributeBytes": 141420924,
+    "crossingGroups": 0
+  },
+  "candidate": {
+    "cpuConstructionMs": 6547,
+    "meshes": 398,
+    "triangles": 1735264,
+    "attributeBytes": 148185958,
+    "crossingGroups": 1
+  },
+  "context": "Same Chromium Google Chrome for Testing 159.0.8154.112 on the same Dot machine; CPU baked city buildings + local crossing models only; cold single samples under other CPU load; no FPS claim.",
+  "delta": {
+    "meshes": 113,
+    "triangles": 62860,
+    "attributeBytes": 6765034
+  }
+}

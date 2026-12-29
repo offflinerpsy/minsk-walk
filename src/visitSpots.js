@@ -4,6 +4,7 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  'kupala-crossing': {"1": [{"to": 2, "label": "Переход", "at": [642.447, 306.22, 1.0]}], "2": [{"to": 3, "label": "Бордюр", "at": [638.749, 302.135, 0.06]}], "3": [{"to": 4, "label": "Мощение", "at": [622.337, 284.038, 0.06]}], "4": [{"to": 5, "label": "Ступень", "at": [629.104, 261.856, 0.16]}], "5": [{"to": 6, "label": "Купол", "at": [710.51, 326.26, 18]}], "6": [{"to": 1, "label": "Аллея", "at": [622.856, 210.925, 1.5]}]},
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },

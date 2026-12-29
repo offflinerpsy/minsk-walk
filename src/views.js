@@ -1,6 +1,7 @@
-import { prospect } from './prospect.js'
+import { prospectScenery as prospect } from './prospect.js'
 // [aerial x,z and height, target x,z and height, pedestrian x,z and gaze height]
 export const views = {
+  'kupala-crossing':[579,225,47,632,295,1,642.447,306.22,.38],
   ...Object.fromEntries(prospect.map((m) => [m.id, m.view])),
   'town-hall': [-108, 342, 35, -58, 383, 13, -98, 365, 11],
   freedom: [-74, 464, 75, -46, 352, 10, -9, 363, 8],

@@ -1,0 +1,80 @@
+import map from '../../data/kupala-crossing-osm.json' with { type:'json' }
+export const path=map.routeNodeIDs.map(n=>map.nodes[n].xz), C=path[4],P=path[7];
+const roadLength=Math.hypot(P[0]-C[0],P[1]-C[1]);
+export const axis=[(P[0]-C[0])/roadLength,(P[1]-C[1])/roadLength], norm=[-axis[1],axis[0]],length=roadLength;
+export const at=(s,n=0)=>[C[0]+s*axis[0]+n*norm[0],C[1]+s*axis[1]+n*norm[1]];
+export const local=(x,z)=>[(x-C[0])*axis[0]+(z-C[1])*axis[1],(x-C[0])*norm[0]+(z-C[1])*norm[1]];
+export const period=80, mod=(x,n)=>((x%n)+n)%n, clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+// Model schedule, not municipal timing. The 30-second clearance after the
+// short invitation is long enough for a walker starting at the very end.
+export function signals(seconds){const t=mod(seconds,period);return {t,enter:t>=8&&t<12,clear:t>=12&&t<42,car:t>=44&&t<75,amber:t>=75&&t<78}}
+export const owns=(x,z,car)=>{const [s,n]=local(x,z);return car?s>-2&&s<length+2&&Math.abs(n)<62:s>-8&&s<length+6&&Math.abs(n)<3.4}
+export function actors(seconds){
+ const {t}=signals(seconds), walkers=[[-1,.95,8.25],[1,1.70,9.15]].map(([dir,v,start])=>{
+   const place=clamp((t-start)*v,0,length+2.4),s=dir>0?place-1.2:length+1.2-place
+   return {dir,walking:place>0&&place<length+2.4,s,p:at(s,dir*.55)}
+ });
+ const lanes=[local(...path[5])[0],local(...path[6])[0]];
+ const cars=lanes.map((a,i)=>{const dir=i? -1:1;
+   // A smooth braking and launch trajectory separated by a real dwell.
+   const n=t<8?(-7.1-30*(1-t/8)**2):t<44?-7.1:
+     t<49?(-7.1+.45*(t-44)**2):t<68?(4.15+(t-49)*4.5):(-80+(t-68)*3.575);
+   const p=at(a,dir*n);return {dir,p,s:a,n:n*dir,stop:t>=8&&t<=44,visible:t<64||t>=69}
+ });
+ return {walkers,cars}
+}
+// Refuse an automatic entry until an invitation. The caller keeps an actual
+// pedestrian occupying the carriageway protected if its simulation pauses.
+export function permittedDistance(d,next,dir,marks,seconds){
+ const end=dir>0?marks[4]-.9:marks[7]+.9;
+ return (dir>0?d<=end&&next>end:d>=end&&next<end)&&!signals(seconds).enter?end:next
+}
+export function edgeProfile(s,n){
+ const near=Math.abs(n),curb=.135*clamp((near-1.6)/2.2,0,1);
+ const c=s<=0&&s>=-2.1?(.015+curb)*clamp(-s/.75,0,1)*clamp((2.1+s)/.45,0,1):0;
+ const p=s>=length&&s<=length+2.1?curb*clamp((s-length)/.68,0,1)*clamp((length+2.1-s)/.45,0,1):0;
+ return near<=8?c+p:0
+}
+export function stepShape(x,z){
+ const lo=path[11],hi=path[10],len=Math.hypot(hi[0]-lo[0],hi[1]-lo[1]),u=(hi[0]-lo[0])/len,v=(hi[1]-lo[1])/len;
+ const along=(x-lo[0])*u+(z-lo[1])*v,cross=-(x-lo[0])*v+(z-lo[1])*u;
+ return Math.abs(cross)<1.08&&along>=len*.36&&along<2.35 ? .085*clamp((2.35-along)/.6,0,1) : 0
+}
+export function lift(x,z){if(x<614||x>650||z<254||z>311)return 0;return edgeProfile(...local(x,z))+stepShape(x,z)}
+
+export const motorSignalPositions=[[632.8,285.9],[634.8,324.7]];
+export const pedestrianSignalSupports=[[-.52,2.74,-1],[length+.52,-2.74,1]];
+export const poles=[...motorSignalPositions,...pedestrianSignalSupports.map(([s,n])=>at(s,n))];
+export function crossingBlocked(x,z){
+ if(x<615||x>646||z<277||z>326)return false;
+ return poles.some(([a,b])=>(x-a)**2+(z-b)**2<.32**2)
+}
+
+// Physically crossing a controlled kerb is different from moving along it.
+// Entry is gated in first-person and along the guided route; clearing the
+// carriageway is always possible. Authorised opening is in model metres.
+export function crossingStep(x,z,X,Z,t){
+ if(Math.abs(X-632)>57||Math.abs(Z-294)>61)return true;
+ const [s,n]=local(x,z),[a,b]=local(X,Z);
+ if(Math.abs(b)>46)return true;
+ const e=.001,fromCircus=s<=e&&a>e,fromPark=s>=length-e&&a<length-e;
+ if(fromCircus||fromPark)return Math.abs(b)<=2.08&&signals(t).enter;
+ // In the crossing itself, prevent drifting into the adjacent traffic lanes.
+ if(s>=0&&s<=length&&a>=0&&a<=length&&Math.abs(n)<=2.08&&Math.abs(b)>2.08)return false;
+ return true
+}
+// Interrupt the model at the all-red handover if a real visitor is still in
+// the crossing. Its clock resumes without teleporting a car when they leave.
+export function createSignalClock(){
+ let last=null,sim=0;
+ return (now,occupied,offline=false)=>{
+  if(offline){last=now;sim=now;return sim}
+  if(last===null||now<last||now-last>1.5){last=now;sim=now;
+   if(occupied&&(signals(sim).car||signals(sim).amber))sim=Math.floor(sim/period)*period+43;
+   return sim
+  }
+  const next=sim+now-last;last=now;const release=Math.floor(sim/period)*period+43;
+  if(occupied&&sim<=release&&next>=release)sim=release;else sim=next;
+  return sim
+ }
+}

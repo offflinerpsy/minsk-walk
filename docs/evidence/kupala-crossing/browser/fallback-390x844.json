@@ -1,0 +1,721 @@
+{
+  "width": 390,
+  "height": 844,
+  "mode": "fallback",
+  "success": true,
+  "profiles": [
+    [
+      "day",
+      "День"
+    ],
+    [
+      "dusk",
+      "Закат"
+    ],
+    [
+      "night",
+      "Ночь"
+    ]
+  ],
+  "buildSha256": "5d8571036556540508c24a76e55d7e67000dbabc521b37746026206d9922f88c",
+  "runs": [
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=kupala-crossing#kupala-crossing",
+      "title": "У цирка: тротуар рядом с проспектом",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "3960a913f97e0d3876fd6f504aef4c0c46c1a53004d5050a14527bcacac1de0a",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-1.jpg",
+        "sha256": "e75bbf1f7801ecff469b323b4aef81dc105c62b93f2089517428d5ba20bf43d2",
+        "size": 52063
+      },
+      "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=30s",
+      "photoLocator": {
+        "x": 214.5,
+        "y": 205.609375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "fallback-390x844-pair-photo-view-1.jpg",
+        "sha256": "35c498fa59d60299ce2df8794ee3d8e155aa162d23a213264a93e2e3f43470ab",
+        "size": 51999
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "w": 1350,
+        "h": 759
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=kupala-crossing&angle=2#kupala-crossing",
+      "title": "У пониженного бордюра",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "90995730b85ec62b313a21642187658c5a1fb119da3b6a821c65a10f97641529",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-2.jpg",
+        "sha256": "16623ec48ae7ccf7bd4927e268531239268c1e873d82b9c5acba7ef20223281e",
+        "size": 52957
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "photoLocator": {
+        "x": 195,
+        "y": 248.78125,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "fallback-390x844-pair-photo-view-2.jpg",
+        "sha256": "4933ebdd058d016aca081a085bf286b38b8473f1202ee6826c82451af06cce6c",
+        "size": 52787
+      },
+      "pin": 3,
+      "markerControl": {
+        "x": 174,
+        "y": 161,
+        "width": 42,
+        "height": 42,
+        "text": "Бордюр · У парка: стык с мощением"
+      },
+      "markerTouched": true,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "w": 1333,
+        "h": 1000
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=kupala-crossing&angle=3#kupala-crossing",
+      "title": "У парка: стык с мощением",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "1b27687ef54125d410f934f485a1c5830a0855859e6e4b5ef5d3bb240042eab4",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-3.jpg",
+        "sha256": "12026f5b79d97308f4803e7091f2f7ab0e89dfaedc4be21471c771edefbfa7e8",
+        "size": 52469
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "photoLocator": {
+        "x": 210.59375,
+        "y": 242.9375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "fallback-390x844-pair-photo-view-3.jpg",
+        "sha256": "18d4ca3af21962bb14c6b610b95735b4288b0886752eb288574965c362861361",
+        "size": 52744
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "w": 1333,
+        "h": 1000
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": true
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-crossing&angle=4#kupala-crossing",
+      "title": "Свет и торец ступени",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "88a7514475a7097fc3e207413ff36e9f289aec5fd2717912bae369edbf1fa2db",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-4.jpg",
+        "sha256": "3a7953f1d40e8f927de3d6c5077f5a10b45b19c66cfa5686b66384cfdaacee26",
+        "size": 53010
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoLocator": {
+        "x": 109.1875,
+        "y": 275.09375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "fallback-390x844-pair-photo-view-4.jpg",
+        "sha256": "06fa48984701be6ecdc2b380beebdba406708c7ce55bc58c020d1954df4d59b5",
+        "size": 60386
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=kupala-crossing&angle=5#kupala-crossing",
+      "title": "Просека к куполу цирка",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "43b8db259ffaafd97107b32abc74386bef0c5fa34a2def55466c8000e211d647",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-5.jpg",
+        "sha256": "3327f2ca54044ed168b1d632e4533a2443e7b5bfde37d15a1068893bf5083342",
+        "size": 51992
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=370s",
+      "photoLocator": {
+        "x": 226.1875,
+        "y": 108.34375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "fallback-390x844-pair-photo-view-5.jpg",
+        "sha256": "63e417c1ce3fe9fd77c0af74f47c0fd145c3f334cf183641106d604176320565",
+        "size": 53502
+      },
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
+        "w": 1333,
+        "h": 1000
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-crossing&angle=6#kupala-crossing",
+      "title": "В сторону аллей парка",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "8792928cbef36c14877d8e6017d1d3deaa454a8743cdade17f48810a204b420a",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-6.jpg",
+        "sha256": "3ac3f9b68976a9a06f3746b8c31e3b6c0b0b5445f53d41629c271b0ec7af4440",
+        "size": 50246
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoLocator": {
+        "x": 183.296875,
+        "y": 213.671875,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "fallback-390x844-pair-photo-view-6.jpg",
+        "sha256": "8c8edd70c6fc754734a7398b16cac6f25b730d13ea9a1a2d0c1bb516e346841d",
+        "size": 60173
+      },
+      "pin": 1,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=kupala-crossing&time=dusk#kupala-crossing",
+      "title": "У цирка: тротуар рядом с проспектом",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "83ea61e81d39cb5d7af1d2d44f2ff62fb01bbb6c04d00ec656bd4c94bf27d31f",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-1.jpg",
+        "sha256": "26fc07c66ac513d41ca8748b72b945afc3834ac384b2732af5f87cb459bf55d3",
+        "size": 50847
+      },
+      "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=30s",
+      "photoLocator": {
+        "x": 214.5,
+        "y": 205.609375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "w": 1350,
+        "h": 759
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=kupala-crossing&time=dusk&angle=2#kupala-crossing",
+      "title": "У пониженного бордюра",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "69cf5a191525f3ef6134e1cdd2eecca4d926ba98151d4067a134e3a30f07b5b2",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-2.jpg",
+        "sha256": "02b8121a42044c5174439143a0ed0a3b9adc0232fcfda79272a8fcb5c4a8f9c0",
+        "size": 50045
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "photoLocator": {
+        "x": 195,
+        "y": 248.78125,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 3,
+      "markerControl": {
+        "x": 174,
+        "y": 161,
+        "width": 42,
+        "height": 42,
+        "text": "Бордюр · У парка: стык с мощением"
+      },
+      "markerTouched": true,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "w": 1333,
+        "h": 1000
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=kupala-crossing&time=dusk&angle=3#kupala-crossing",
+      "title": "У парка: стык с мощением",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "f442579520c3a91267af8c96093e4ce9bf3d44b8b3db364ec70c36cbbf188207",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-3.jpg",
+        "sha256": "02391de43196e36b95888793623bc527c69d24ed28eb7418e812fae73ed4bbed",
+        "size": 49724
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "photoLocator": {
+        "x": 210.59375,
+        "y": 242.9375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "w": 1333,
+        "h": 1000
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-crossing&time=dusk&angle=4#kupala-crossing",
+      "title": "Свет и торец ступени",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "01783458f8d46ffc0531a8ad91dc16a49711b49c171f169268811e8c2d08b3db",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-4.jpg",
+        "sha256": "408f8637c876b4c84121e7a55816dfae8fb71e9f7bb91293593bd5e85cb1984d",
+        "size": 49846
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoLocator": {
+        "x": 109.1875,
+        "y": 275.09375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=kupala-crossing&time=dusk&angle=5#kupala-crossing",
+      "title": "Просека к куполу цирка",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "315642749ef92eec7fa17b63329b78454a3347f2fd21669e005aff50218fe365",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-5.jpg",
+        "sha256": "a804231367eb9b87a933231019d8114f42eaefe001b201e05450cf908c06497e",
+        "size": 48346
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=370s",
+      "photoLocator": {
+        "x": 226.1875,
+        "y": 108.34375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
+        "w": 1333,
+        "h": 1000
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-crossing&time=dusk&angle=6#kupala-crossing",
+      "title": "В сторону аллей парка",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "15dfbbd27233ba8b817221cfe25762a0fa2d35413758e134e66ada45bc451bd1",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-6.jpg",
+        "sha256": "1d2f49b6b2b0d05bee348253b7752b406bcd4965b04ca3847138657720ef8398",
+        "size": 47772
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoLocator": {
+        "x": 183.296875,
+        "y": 213.671875,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 1,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=kupala-crossing&time=night#kupala-crossing",
+      "title": "У цирка: тротуар рядом с проспектом",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "55be680cd9ba311f2c3b1d4624e91c872ec45d2bfad470d55ee295b797d48be6",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-1.jpg",
+        "sha256": "b29c7ed72e2b4c109978850f0e86bca12d53a0ffb951ff7cca1bbc00afe19afd",
+        "size": 48070
+      },
+      "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=30s",
+      "photoLocator": {
+        "x": 214.5,
+        "y": 205.609375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "w": 1350,
+        "h": 759
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=kupala-crossing&time=night&angle=2#kupala-crossing",
+      "title": "У пониженного бордюра",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "fdefd2e02823feadf010747343ed293ba1f9a8a3bee405582836c507de81723b",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-2.jpg",
+        "sha256": "bc6209a4858958d80e5a47cc67994df883435d03e372bfd20ef065243a6a58af",
+        "size": 47528
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "photoLocator": {
+        "x": 195,
+        "y": 248.78125,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 3,
+      "markerControl": {
+        "x": 174,
+        "y": 161,
+        "width": 42,
+        "height": 42,
+        "text": "Бордюр · У парка: стык с мощением"
+      },
+      "markerTouched": true,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "w": 1333,
+        "h": 1000
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=kupala-crossing&time=night&angle=3#kupala-crossing",
+      "title": "У парка: стык с мощением",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "b064ed2410edda106d7083c289a1e318b710aa7937849a6b9e4007930d499fe9",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-3.jpg",
+        "sha256": "1208566bc03994a2b7f647de7dc9abf1f5c2430ed6053b537de107ab63a1664f",
+        "size": 47472
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "photoLocator": {
+        "x": 210.59375,
+        "y": 242.9375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "w": 1333,
+        "h": 1000
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-crossing&time=night&angle=4#kupala-crossing",
+      "title": "Свет и торец ступени",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "e3f83186549c35c3a1f6cf1be867ff40ab4fba63515b3bd7515448f35a88ccfc",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-4.jpg",
+        "sha256": "5c10961c5c891973e10fa03e751b6a41186d0c8734478fc1187d0009e55d9872",
+        "size": 45887
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoLocator": {
+        "x": 109.1875,
+        "y": 275.09375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=kupala-crossing&time=night&angle=5#kupala-crossing",
+      "title": "Просека к куполу цирка",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "dc920ce92b7a26af3f0685999ddd6df28a60bd42c8856b64a11500713f6c3e6f",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-5.jpg",
+        "sha256": "3e2368c8c5fe600c725656411ca49ee98f3ccd2b5a3180c7c359aef330e222b2",
+        "size": 45196
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=370s",
+      "photoLocator": {
+        "x": 226.1875,
+        "y": 108.34375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
+        "w": 1333,
+        "h": 1000
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-crossing&time=night&angle=6#kupala-crossing",
+      "title": "В сторону аллей парка",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "51be70178ac454fa6466b81b89c8867393256dcf16053c2e6fafcdb877513993",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-6.jpg",
+        "sha256": "693be20a9df6961be85816e62cde98fa42b1b8b3b32d4c4244c31c314e675e52",
+        "size": 43310
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoLocator": {
+        "x": 183.296875,
+        "y": 213.671875,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 1,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    }
+  ],
+  "errors": [],
+  "untilRouteUsableMs": 2963.0,
+  "engine": "159.0.8154.112",
+  "renderer": null,
+  "routeBefore": {
+    "url": "?walk=kupala-crossing#kupala-crossing",
+    "d": 99.5900836605305,
+    "phase": null,
+    "step": "Остановка 3 из 5",
+    "matrix": null,
+    "tile": "1b27687ef54125d410f934f485a1c5830a0855859e6e4b5ef5d3bb240042eab4"
+  },
+  "rotatedAndRestored": true,
+  "metricReplayOpenedAndStoppedWithEnter": true,
+  "routeAfter": {
+    "url": "?walk=kupala-crossing#kupala-crossing",
+    "d": 99.5900836605305,
+    "phase": null,
+    "step": "Остановка 3 из 5",
+    "matrix": null,
+    "tile": "1b27687ef54125d410f934f485a1c5830a0855859e6e4b5ef5d3bb240042eab4"
+  },
+  "map": {
+    "title": "Пешком · 153 м",
+    "caption": "Выберите остановку",
+    "stops": 5,
+    "bitmap": [
+      390,
+      844
+    ],
+    "shown": 1
+  }
+}

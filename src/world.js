@@ -6,6 +6,9 @@ import { lighting, shadowWidth, shadowInterval, qualityWindow } from './lighting
 import { views } from './views.js'
 import { blocks } from './blocks.js'
 import { landscape } from './landscape.js'
+import {crossingStep} from './additions/kupala-crossing-logic.js'
+import { installKupala } from './additions/kupala-crossing.js'
+import { crossingBase } from './geo.js'
 import { addLife } from './life.js'
 const position = (x, z, h) => new T.Vector3(x, ground(x, z) + h, z)
 const eye = 1.77
@@ -71,7 +74,9 @@ export function startWorld(canvas, frame, ready, offline = false) {
     spray = installFountain(scene, time),
     groundLayer = landscape(scene),
     sunset = blocks(scene, skies, time),
-    move = addLife(scene, city, ground)
+    move = addLife(scene, city, ground),
+    crossingLife=installKupala(scene,crossingBase,offline)
+  let crossingSeconds=0
   let flying = true,
     trip = null,
     keys = {},
@@ -261,13 +266,14 @@ export function startWorld(canvas, frame, ready, offline = false) {
         let p = camera.position,
           u = p.x + (X - x) / count,
           v = p.z + (Z - z) / count
+        if (!crossingStep(p.x,p.z,u,v,crossingSeconds)) continue
         const floor = walkStep(p.x, p.z, p.y - eye, u, v)
         if (floor !== null) p.set(u, floor + eye, v)
         else {
           const stepX = walkStep(p.x, p.z, p.y - eye, u, p.z)
-          if (stepX !== null) p.set(u, stepX + eye, p.z)
+          if (stepX !== null && crossingStep(p.x,p.z,u,p.z,crossingSeconds)) p.set(u, stepX + eye, p.z)
           const stepZ = walkStep(p.x, p.z, p.y - eye, p.x, v)
-          if (stepZ !== null) p.set(p.x, stepZ + eye, v)
+          if (stepZ !== null && crossingStep(p.x,p.z,p.x,v,crossingSeconds)) p.set(p.x, stepZ + eye, v)
         }
       }
     }
@@ -331,6 +337,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     }
     haze.position.copy(cp)
     move(now / 1000, camera)
+    crossingSeconds=crossingLife(now/1000,cp)
     groundLayer.tick(now / 1000, cp, !!trip)
     if (
       now - shadowTime >=
@@ -374,7 +381,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
         for (const p of list) {
           if (p.pose) present(p.pose, p.air)
           else visit(p, true)
-          update(4200)
+          update(Number.isFinite(p.sceneSeconds) ? p.sceneSeconds * 1000 : 4200)
           console.log(
             'FRAME ' +
               p.id +
@@ -394,6 +401,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     present,
     walkAt,
     finishShot,
+    crossingClock:()=>crossingSeconds,
     jump,
     light,
     mode,

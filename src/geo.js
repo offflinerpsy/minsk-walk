@@ -1,3 +1,4 @@
+import { lift as crossingLift, crossingBlocked } from './additions/kupala-crossing-logic.js'
 import { createUnderpasses } from './underpasses.js'
 import city from '../data/city.json' with { type: 'json' }
 import levels from '../data/heights.json' with { type: 'json' }
@@ -78,9 +79,16 @@ export function onSpan(x, z) {
   const t = (u * dx + v * dz) / lengthOfSpan
   return t < 0 || t > 1 ? -1 : t
 }
+// Use the terrain triangle (rather than the bilinear DEM) for the small
+// walk patch; camera supports and painted kerbs then share the same datum.
+export function crossingBase(x,z){
+  const h=2*R/(samples-1),a=Math.floor(x/h)*h,b=Math.floor(z/h)*h,u=(x-a)/h,v=(z-b)/h;
+  return u+v<=1?ground(a,b)*(1-u-v)+ground(a+h,b)*u+ground(a,b+h)*v:
+    ground(a+h,b+h)*(u+v-1)+ground(a+h,b)*(1-v)+ground(a,b+h)*(1-u)
+}
 export function surface(x, z) {
   const t = onSpan(x, z)
-  return t < 0 ? ground(x, z) : deckAt(t)
+  return t < 0 ? (x>613&&x<650&&z>253&&z<312?crossingBase(x,z)+crossingLift(x,z):ground(x,z)) : deckAt(t)
 }
 function bridge(x, z) {
   if (onSpan(x, z) >= 0) return true
@@ -121,7 +129,7 @@ export function inRiver(x, z) {
   return c
 }
 export const wet = (x, z) => inRiver(x, z) && !bridge(x, z)
-export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z)
+export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z) && !crossingBlocked(x,z)
 export function landing(x, z) {
   x = clamp(x, -edge + 1, edge - 1)
   z = clamp(z, -edge + 1, edge - 1)

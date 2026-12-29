@@ -1,0 +1,7 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> minsk-walk@0.9.0 build
+> node tools/build.mjs
+
+Built offline HTML 49831874 bytes
+5d8571036556540508c24a76e55d7e67000dbabc521b37746026206d9922f88c  dist/index.html

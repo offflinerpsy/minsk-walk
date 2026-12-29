@@ -1,0 +1,54 @@
+[
+  {
+    "id": 13395050950,
+    "object": "circus",
+    "side": "surface, level 0",
+    "scope": "committed neighbouring source",
+    "file": "data/circus-walk.json",
+    "snapshotSHA256": "4de574c2ed0626deb5c2559ca7f8214144fdb6622edb6b2bc59fa1c5c061febf",
+    "neighbourCommittedHEAD": "87a84d76de1828803ccf72d7cb968cc0f599a623",
+    "wgs84": [
+      53.9046204,
+      27.5675423
+    ],
+    "our": [
+      692.62911,
+      264.84948
+    ],
+    "neighbour": [
+      692.629,
+      264.849
+    ],
+    "floor": 4.005989274472194,
+    "deltaXZmm": 0.4924428901162529,
+    "deltaFloorMm": 0.009458967797471018,
+    "forwardAndReverse": 1486,
+    "maximumStepM": 0.001376871214168851
+  },
+  {
+    "id": 378828710,
+    "object": "kupala-park",
+    "side": "surface, level 0",
+    "scope": "committed neighbouring source",
+    "file": "data/kupala-park-walk.json",
+    "snapshotSHA256": "4b2431f06cf754af45e3a8eac4e247b53316e0858155996391564d161716d090",
+    "neighbourCommittedHEAD": "da2f01130f2d87b74cacdd3a7a822ad09d9fd146",
+    "wgs84": [
+      53.9048603,
+      27.5664406
+    ],
+    "our": [
+      620.24742,
+      238.14861
+    ],
+    "neighbour": [
+      620.24742,
+      238.14861
+    ],
+    "floor": 6.702453805384849,
+    "deltaXZmm": 0,
+    "deltaFloorMm": 0,
+    "forwardAndReverse": 1598,
+    "maximumStepM": 0.0011490260163613542
+  }
+]

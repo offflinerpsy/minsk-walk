@@ -1,0 +1,49 @@
+"""Verify and index actual frozen build artifacts; fail instead of publishing an incomplete receipt."""
+from pathlib import Path
+from PIL import Image
+import json, hashlib, re, subprocess
+root=Path(__file__).resolve().parents[1]
+p=root/'docs/evidence/kupala-crossing'
+def j(path):return json.loads(path.read_text())
+def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+dist=root/'dist/index.html';digest=sha(dist);actual=[]
+render=j(p/'render-inputs.json')
+source_now=subprocess.check_output(['node','--input-type=module','-e',"import {fingerprint} from './tools/kupala-input-fingerprint.mjs';process.stdout.write(fingerprint().sha256)"],cwd=root,text=True)
+assert render['sourceSha256']==source_now and render['sceneFrames']==39 and render['allPhases']
+film=j(p/'cycles/two-cycles.json');assert film['sha256']==sha(p/'cycles/two-cycles.mp4') and int(film['nb_frames'])==321 and film['modelSeconds']==[0,160]
+for mode in ('webgl','fallback'):
+ for w,h in [(390,844),(1350,875)]:
+  f=p/'browser'/f'{mode}-{w}x{h}.json';r=j(f)
+  assert r['success'] and not r['errors'] and r['buildSha256']==digest
+  assert r['rotatedAndRestored'] and r['metricReplayOpenedAndStoppedWithEnter']
+  runs=r['runs'];assert len(runs)==18 and all(z['sameAngle'] and z['pin']>=1 for z in runs)
+  assert {z['shot']['file'].split('-')[2] for z in runs}=={'day','dusk','night'}
+  assert sum(z['exactUserViewRestoration'] for z in runs)==1
+  assert w!=390 or sum(bool(z.get('markerTouched')) for z in runs)==3
+  for z in runs:
+   im=p/'browser'/z['shot']['file']; assert sha(im)==z['shot']['sha256']
+   with Image.open(im) as pic: assert pic.size==(w,h)
+  if mode=='webgl':
+   assert r['renderer'] and all(z['posErr']<.022 and z['headingErr']<.003 for z in runs)
+   if w==1350:assert len(r['walkForward'])==len(r['walkReverse'])==9
+  else:assert all(z['image'] for z in runs)
+  actual.append({'mode':mode,'size':f'{w}×{h}','log':f.relative_to(p).as_posix(),'photoComparisons':len(runs),'renderedShots':len(runs),'tourReturn':1,'maxViewPositionErrorM':max(z['posErr'] for z in runs) if mode=='webgl' else None})
+s=(p/'npm-test.log').read_text();passed=int(re.search(r'(?m)^(?:#|ℹ) pass\s+(\d+)',s)[1]);assert re.search(r'(?m)^(?:#|ℹ) fail\s+0\b',s)
+assert digest in (p/'npm-build.log').read_text()
+base=int(re.search(r'Built offline HTML (\d+) bytes',(p/'baseline-build.log').read_text())[1]);size=dist.stat().st_size
+cycles=sorted((p/'cycles').glob('cycle-*.webp'));assert len(cycles)==8
+night=j(p/'night/visibility.json');assert len(night)==3
+v=j(root/'data/visit-kupala-crossing.json'); route=j(root/'data/kupala-crossing-walk.json')
+card=[]
+for suffix,dark in [('',False),('-dusk',False),('-night',True)]:
+ card.extend(root/'public/visits'/f'kupala-crossing-{i}{suffix}.webp' for i in range(1,1+len(v['views'])))
+ card.extend(root/'public/trail'/f"{s['frame']}{suffix}.webp" for s in route['stops'])
+ for k in ['street','views']:
+  prefix={'':'','-dusk':'dusk','-night':'night'}[suffix]
+  card.append(root/'public'/prefix/k/('kupala-crossing.'+('webp' if dark else 'jpg')))
+assert len(card)==len(set(card))==39
+for x in card:
+ with Image.open(x) as tile: assert tile.width>=900 and tile.height>=600
+out={'builtSha256':digest,'offlineBytes':size,'baselineBytes':base,'deltaBytes':size-base,'testsPassed':passed,'testsFailed':0,'profiles':actual,'geometryCards':len(card),'dayDuskNightScreenPairs':sum(r['photoComparisons'] for r in actual),'tourReturns':len(actual),'cycleSamples':len(cycles),'cardDigests':{x.relative_to(root).as_posix():sha(x) for x in card},'physicalDevices':False,'physicalTimings':False}
+(p/'release.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
+print('Build',digest, size, 'bytes;', passed,'tests;',out['dayDuskNightScreenPairs'],'comparisons;',out['tourReturns'],'tour returns.')

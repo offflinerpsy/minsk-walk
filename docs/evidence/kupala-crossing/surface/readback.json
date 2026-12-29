@@ -1,0 +1,150 @@
+[
+  {
+    "phase": "day",
+    "pose": "curb #2, oblique to asphalt/paving",
+    "worldTranslationMetres": [
+      0,
+      0,
+      0.006,
+      0.012
+    ],
+    "areas": {
+      "near_paving": {
+        "normalisedRect": [
+          0.14,
+          0.74,
+          0.29,
+          0.86
+        ],
+        "transitions": [
+          {
+            "pixels": 18432,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "fractionDeltaAbove32": 0.0
+          },
+          {
+            "pixels": 18432,
+            "p50": 1.333,
+            "p95": 9.333,
+            "p99": 39.667,
+            "fractionDeltaAbove32": 0.0198
+          },
+          {
+            "pixels": 18432,
+            "p50": 1.333,
+            "p95": 9.0,
+            "p99": 37.667,
+            "fractionDeltaAbove32": 0.01731
+          }
+        ]
+      },
+      "along_road": {
+        "normalisedRect": [
+          0.23,
+          0.35,
+          0.34,
+          0.42
+        ],
+        "transitions": [
+          {
+            "pixels": 7896,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "fractionDeltaAbove32": 0.0
+          },
+          {
+            "pixels": 7896,
+            "p50": 1.0,
+            "p95": 5.667,
+            "p99": 11.0,
+            "fractionDeltaAbove32": 0.0019
+          },
+          {
+            "pixels": 7896,
+            "p50": 1.0,
+            "p95": 5.667,
+            "p99": 10.333,
+            "fractionDeltaAbove32": 0.00266
+          }
+        ]
+      }
+    }
+  },
+  {
+    "phase": "dusk",
+    "pose": "curb #2, oblique to asphalt/paving",
+    "worldTranslationMetres": [
+      0,
+      0,
+      0.006,
+      0.012
+    ],
+    "areas": {
+      "near_paving": {
+        "normalisedRect": [
+          0.14,
+          0.74,
+          0.29,
+          0.86
+        ],
+        "transitions": [
+          {
+            "pixels": 18432,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "fractionDeltaAbove32": 0.0
+          },
+          {
+            "pixels": 18432,
+            "p50": 1.0,
+            "p95": 4.667,
+            "p99": 15.667,
+            "fractionDeltaAbove32": 0.0
+          },
+          {
+            "pixels": 18432,
+            "p50": 1.0,
+            "p95": 4.667,
+            "p99": 15.0,
+            "fractionDeltaAbove32": 0.0
+          }
+        ]
+      },
+      "along_road": {
+        "normalisedRect": [
+          0.23,
+          0.35,
+          0.34,
+          0.42
+        ],
+        "transitions": [
+          {
+            "pixels": 7896,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "fractionDeltaAbove32": 0.0
+          },
+          {
+            "pixels": 7896,
+            "p50": 0.0,
+            "p95": 4.0,
+            "p99": 8.0,
+            "fractionDeltaAbove32": 0.00063
+          },
+          {
+            "pixels": 7896,
+            "p50": 0.0,
+            "p95": 3.333,
+            "p99": 7.0,
+            "fractionDeltaAbove32": 0.00038
+          }
+        ]
+      }
+    }
+  }
+]

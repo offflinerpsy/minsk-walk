@@ -1,3 +1,4 @@
+import { owns as ownedByCrossing } from './additions/kupala-crossing-logic.js'
 import { pass, blockedSurface, city as map, islandSpan, spanWidth } from './geo.js'
 import { createBus } from './additions/maz203.js'
 import * as models from './lifeModels.js'
@@ -509,6 +510,7 @@ export function addLife(scene, city, ground) {
               z += u * step
             }
         }
+        if (city===map && x>564 && x<703 && z>234 && z<354 && ownedByCrossing(x,z,car)) continue
         const flat = (x - cx) ** 2 + (z - cz) ** 2
         if (flat > radius * radius) continue
         const y = ground(x, z) + 0.025
