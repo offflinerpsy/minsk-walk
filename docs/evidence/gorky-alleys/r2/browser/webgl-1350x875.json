@@ -1,0 +1,1652 @@
+{
+  "width": 1350,
+  "height": 875,
+  "mode": "webgl",
+  "success": true,
+  "profiles": [
+    [
+      "day",
+      "День"
+    ],
+    [
+      "dusk",
+      "Закат"
+    ],
+    [
+      "night",
+      "Ночь"
+    ]
+  ],
+  "buildSha256": "559624426be67903a1c66346b119febf521aa8e8d4a68461d5571b1f62cf0183",
+  "runs": [
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=gorky-alleys#gorky-alleys",
+      "title": "Вглубь от ворот",
+      "gl": true,
+      "look": [
+        -0.6077791452407837,
+        -0.04385850206017494,
+        0.7928940653800964,
+        0,
+        0,
+        0.9984736442565918,
+        0.055230025202035904,
+        0,
+        -0.794106125831604,
+        0.033567655831575394,
+        -0.6068514585494995,
+        0,
+        662.7885131835938,
+        39.511138916015625,
+        -782.6235961914062,
+        1
+      ],
+      "posErr": 5.0248922353859824e-05,
+      "headingErr": 1.2704363744465487e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-1.jpg",
+        "sha256": "52f485d4a43b3a415260b35f92f09ce8c393248b10c6da8d2224f06c05c6a979",
+        "size": 195246
+      },
+      "pin": {
+        "to": 2,
+        "action": "view",
+        "label": "По аллее к стыку · Шов и кромка с асфальта"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=gorky-alleys&angle=2#gorky-alleys",
+      "title": "Шов и кромка с асфальта",
+      "gl": true,
+      "look": [
+        -0.7510408759117126,
+        0.21729318797588348,
+        -0.6234751343727112,
+        0,
+        2.7755575615628914e-17,
+        0.9442934989929199,
+        0.32910457253456116,
+        0,
+        0.6602557301521301,
+        0.24717099964618683,
+        -0.7092030048370361,
+        0,
+        689.340576171875,
+        -223.603515625,
+        635.8866577148438,
+        1
+      ],
+      "posErr": 3.400397237992761e-05,
+      "headingErr": 2.7610309835457692e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-2.jpg",
+        "sha256": "41ba08f234729000d49d676ea7c6e1aa7d94c9c15762f122cb5192f8330d1eb8",
+        "size": 181822
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Мінск._Ад_пл._Незалежнасці_да_Залатой_Горкі_(64).jpg",
+      "pin": {
+        "to": 2,
+        "action": "compare",
+        "label": "Шов у кромки · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(64).jpg",
+        "sha": "7e20502d7ca9f7fc029fb81e5505b528b759f422c2ba54e589c2c27c107a48f6",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=gorky-alleys&angle=3#gorky-alleys",
+      "title": "Светлый просвет",
+      "gl": true,
+      "look": [
+        -0.6246950626373291,
+        -0.030931537970900536,
+        -0.7802559733390808,
+        0,
+        0,
+        0.9992151260375977,
+        -0.03961169719696045,
+        0,
+        0.7808688282966614,
+        -0.02474522963166237,
+        -0.6242047548294067,
+        0,
+        540.111328125,
+        30.687131881713867,
+        823.762939453125,
+        1
+      ],
+      "posErr": 3.447751415772212e-05,
+      "headingErr": 1.863198604624713e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-3.jpg",
+        "sha256": "192fca2134f261cb4ddd7690d25b792391eed62cf1ad197daf26a9561e4af46a",
+        "size": 191686
+      },
+      "pin": {
+        "to": 3,
+        "action": "compare",
+        "label": "Просвет в кронах · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p16.jpg",
+        "sha": "47fa1d806757b0438518fa81480549371a2f6b68819ee17163403ccf56d0e37e",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": true
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=gorky-alleys&angle=4#gorky-alleys",
+      "title": "Скамья у тени",
+      "gl": true,
+      "look": [
+        -0.5901349782943726,
+        0.3604539930820465,
+        -0.7223666906356812,
+        0,
+        5.551115123125783e-17,
+        0.8947882652282715,
+        0.44649067521095276,
+        0,
+        0.8073046207427979,
+        0.2634897530078888,
+        -0.5280458331108093,
+        0,
+        466.8638000488281,
+        -427.3489685058594,
+        843.3911743164062,
+        1
+      ],
+      "posErr": 3.4502327987691676e-05,
+      "headingErr": 5.975241806629439e-09,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-4.jpg",
+        "sha256": "67f540062dc2251792579c1a452d5adef695ff210882ee6dcc034f074613206b",
+        "size": 186366
+      },
+      "motionReference": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=510s",
+      "pin": {
+        "to": 4,
+        "action": "compare",
+        "label": "Деревянная скамья · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p03.jpg",
+        "sha": "fc96c0c4ab11a4c72ac050cd1907d188b95c5e2076482821092af1594cb5ee16",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=gorky-alleys&angle=5#gorky-alleys",
+      "title": "У вечернего фонаря",
+      "gl": true,
+      "look": [
+        -0.7730733752250671,
+        -0.03681724891066551,
+        -0.6332472562789917,
+        0,
+        -3.469446951953614e-18,
+        0.9983141422271729,
+        -0.058042384684085846,
+        0,
+        0.634316623210907,
+        -0.044871021062135696,
+        -0.7717700600624084,
+        0,
+        698.7889404296875,
+        40.90056228637695,
+        834.0802612304688,
+        1
+      ],
+      "posErr": 1.9400347288603624e-05,
+      "headingErr": 2.1303039905058855e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-5.jpg",
+        "sha256": "ece5e41105f42a712beb8dc77a87ada50368b78c280f9a6adfa7e7f3eb82e74e",
+        "size": 199372
+      },
+      "motionReference": "https://www.openstreetmap.org/node/11181082690/history",
+      "pin": {
+        "to": 5,
+        "action": "compare",
+        "label": "Фонарь · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=gorky-alleys&angle=6#gorky-alleys",
+      "title": "Поворот к планетарию",
+      "gl": true,
+      "look": [
+        -0.9598344564437866,
+        -0.005616841837763786,
+        -0.2805107533931732,
+        0,
+        0,
+        0.9997996091842651,
+        -0.020019609481096268,
+        0,
+        0.2805669903755188,
+        -0.01921551115810871,
+        -0.9596421122550964,
+        0,
+        968.159912109375,
+        1.281191110610962,
+        542.2949829101562,
+        1
+      ],
+      "posErr": 1.611304264991532e-05,
+      "headingErr": 1.7166597995361107e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-6.jpg",
+        "sha256": "528c83911ffa260403f992ae7ae68328a335c6696f305482da374206b7f8a910",
+        "size": 179008
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_04.png",
+      "pin": {
+        "to": 6,
+        "action": "compare",
+        "label": "Ветка планетария · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_04.png",
+        "sha": "5e89416e0488a922c790318b692be9c1ca48cca1574879ee33972a62cddf3cae",
+        "w": 825,
+        "h": 1100
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=gorky-alleys&angle=7#gorky-alleys",
+      "title": "Развилка перед подходом к колесу",
+      "gl": true,
+      "look": [
+        0.08698250353336334,
+        0.0722978487610817,
+        -0.9935829639434814,
+        0,
+        -2.6020852139652106e-18,
+        0.9973630905151367,
+        0.07257290929555893,
+        0,
+        0.9962098598480225,
+        -0.006312573328614235,
+        0.08675313740968704,
+        0,
+        -518.5184326171875,
+        -91.18753051757812,
+        1074.3997802734375,
+        1
+      ],
+      "posErr": 1.2715628891792852e-05,
+      "headingErr": 1.9771169614772304e-09,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-7.jpg",
+        "sha256": "2d577f3d676a070dc7f89e254c9d845d61ec99150999bdd6c604c8b0cde38986",
+        "size": 182190
+      },
+      "motionReference": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=500s",
+      "pin": {
+        "to": 7,
+        "action": "compare",
+        "label": "Ветка к колесу · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+        "sha": "ac89d64eca248dfde7fc8498409cab87d5759df14321dc2f51467d3c5eacfee6",
+        "w": 1152,
+        "h": 658
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-alleys&angle=8#gorky-alleys",
+      "title": "Обернуться к воротам",
+      "gl": true,
+      "look": [
+        0.6121981739997864,
+        -0.16169801354408264,
+        -0.7739942669868469,
+        0,
+        -1.3877787807814457e-17,
+        0.9788668155670166,
+        -0.20449870824813843,
+        0,
+        0.7907043695449829,
+        0.1251937299966812,
+        0.5992605090141296,
+        0,
+        -667.1481323242188,
+        155.79537963867188,
+        764.1927490234375,
+        1
+      ],
+      "posErr": 4.849809373066467e-05,
+      "headingErr": 2.2302639836711926e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-8.jpg",
+        "sha256": "b3b5d660aebbb24ea8d189adb19f3376f992e9f929aaea0088760f46d1903d3b",
+        "size": 145159
+      },
+      "pin": {
+        "to": 8,
+        "action": "compare",
+        "label": "Ворота из парка · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "5c32de73e3fc19a55784e336ef9ab8eed89d2e966d4f6a7385c149c886859e58",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=gorky-alleys&angle=9#gorky-alleys",
+      "title": "Шов и кромка с плитки",
+      "gl": true,
+      "look": [
+        0.9912590384483337,
+        -0.06920555233955383,
+        0.11232166737318039,
+        0,
+        0,
+        0.851372241973877,
+        0.5245620608329773,
+        0,
+        -0.1319301575422287,
+        -0.5199768543243408,
+        0.8439303636550903,
+        0,
+        -950.3046264648438,
+        95.15652465820312,
+        -158.08726501464844,
+        1
+      ],
+      "posErr": 3.5759413004671506e-05,
+      "headingErr": 3.120404148908872e-10,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-9.jpg",
+        "sha256": "aa19a42166b76989e8dcc01cd98b08714f439e5bc3851b941f333194789bb705",
+        "size": 157622
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Мінск._Ад_пл._Незалежнасці_да_Залатой_Горкі_(64).jpg",
+      "pin": {
+        "to": 2,
+        "action": "view",
+        "label": "Стык с другой стороны · Шов и кромка с асфальта"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(64).jpg",
+        "sha": "7e20502d7ca9f7fc029fb81e5505b528b759f422c2ba54e589c2c27c107a48f6",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=gorky-alleys&time=dusk#gorky-alleys",
+      "title": "Вглубь от ворот",
+      "gl": true,
+      "look": [
+        -0.6077791452407837,
+        -0.04385850206017494,
+        0.7928940653800964,
+        0,
+        0,
+        0.9984736442565918,
+        0.055230025202035904,
+        0,
+        -0.794106125831604,
+        0.033567655831575394,
+        -0.6068514585494995,
+        0,
+        662.7885131835938,
+        39.511138916015625,
+        -782.6235961914062,
+        1
+      ],
+      "posErr": 5.0248922353859824e-05,
+      "headingErr": 1.2704363744465487e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-dusk-view-1.jpg",
+        "sha256": "92d3093e56fa0398714b945d79dd4f90c4d51eb3648f57f0f63e148441bb531b",
+        "size": 182123
+      },
+      "pin": {
+        "to": 2,
+        "action": "view",
+        "label": "По аллее к стыку · Шов и кромка с асфальта"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=2#gorky-alleys",
+      "title": "Шов и кромка с асфальта",
+      "gl": true,
+      "look": [
+        -0.7510408759117126,
+        0.21729318797588348,
+        -0.6234751343727112,
+        0,
+        2.7755575615628914e-17,
+        0.9442934989929199,
+        0.32910457253456116,
+        0,
+        0.6602557301521301,
+        0.24717099964618683,
+        -0.7092030048370361,
+        0,
+        689.340576171875,
+        -223.603515625,
+        635.8866577148438,
+        1
+      ],
+      "posErr": 3.400397237992761e-05,
+      "headingErr": 2.7610309835457692e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-dusk-view-2.jpg",
+        "sha256": "b0285c157529ec7e800db0339de98c52fa0f847f2f5c3071a6726a85a941f198",
+        "size": 166475
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Мінск._Ад_пл._Незалежнасці_да_Залатой_Горкі_(64).jpg",
+      "pin": {
+        "to": 2,
+        "action": "compare",
+        "label": "Шов у кромки · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(64).jpg",
+        "sha": "7e20502d7ca9f7fc029fb81e5505b528b759f422c2ba54e589c2c27c107a48f6",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=3#gorky-alleys",
+      "title": "Светлый просвет",
+      "gl": true,
+      "look": [
+        -0.6246950626373291,
+        -0.030931537970900536,
+        -0.7802559733390808,
+        0,
+        0,
+        0.9992151260375977,
+        -0.03961169719696045,
+        0,
+        0.7808688282966614,
+        -0.02474522963166237,
+        -0.6242047548294067,
+        0,
+        540.111328125,
+        30.687131881713867,
+        823.762939453125,
+        1
+      ],
+      "posErr": 3.447751415772212e-05,
+      "headingErr": 1.863198604624713e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-dusk-view-3.jpg",
+        "sha256": "38198988da294be2f48bc6c83664b386c53e20e2c7117a51b5cea86dc81dda25",
+        "size": 175872
+      },
+      "pin": {
+        "to": 3,
+        "action": "compare",
+        "label": "Просвет в кронах · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p16.jpg",
+        "sha": "47fa1d806757b0438518fa81480549371a2f6b68819ee17163403ccf56d0e37e",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=4#gorky-alleys",
+      "title": "Скамья у тени",
+      "gl": true,
+      "look": [
+        -0.5901349782943726,
+        0.3604539930820465,
+        -0.7223666906356812,
+        0,
+        5.551115123125783e-17,
+        0.8947882652282715,
+        0.44649067521095276,
+        0,
+        0.8073046207427979,
+        0.2634897530078888,
+        -0.5280458331108093,
+        0,
+        466.8638000488281,
+        -427.3489685058594,
+        843.3911743164062,
+        1
+      ],
+      "posErr": 3.4502327987691676e-05,
+      "headingErr": 5.975241806629439e-09,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-dusk-view-4.jpg",
+        "sha256": "b7648967c8a1654c0eaacf53628a06ddf8287c1788e651eedb5b5ebf0e1339b5",
+        "size": 160921
+      },
+      "motionReference": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=510s",
+      "pin": {
+        "to": 4,
+        "action": "compare",
+        "label": "Деревянная скамья · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p03.jpg",
+        "sha": "fc96c0c4ab11a4c72ac050cd1907d188b95c5e2076482821092af1594cb5ee16",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=5#gorky-alleys",
+      "title": "У вечернего фонаря",
+      "gl": true,
+      "look": [
+        -0.7730733752250671,
+        -0.03681724891066551,
+        -0.6332472562789917,
+        0,
+        -3.469446951953614e-18,
+        0.9983141422271729,
+        -0.058042384684085846,
+        0,
+        0.634316623210907,
+        -0.044871021062135696,
+        -0.7717700600624084,
+        0,
+        698.7889404296875,
+        40.90056228637695,
+        834.0802612304688,
+        1
+      ],
+      "posErr": 1.9400347288603624e-05,
+      "headingErr": 2.1303039905058855e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-dusk-view-5.jpg",
+        "sha256": "585a525d0adc5d1b3bcec5584d9fe20fde8bc172270f579c69758cc58c4eead0",
+        "size": 183413
+      },
+      "motionReference": "https://www.openstreetmap.org/node/11181082690/history",
+      "pin": {
+        "to": 5,
+        "action": "compare",
+        "label": "Фонарь · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=6#gorky-alleys",
+      "title": "Поворот к планетарию",
+      "gl": true,
+      "look": [
+        -0.9598344564437866,
+        -0.005616841837763786,
+        -0.2805107533931732,
+        0,
+        0,
+        0.9997996091842651,
+        -0.020019609481096268,
+        0,
+        0.2805669903755188,
+        -0.01921551115810871,
+        -0.9596421122550964,
+        0,
+        968.159912109375,
+        1.281191110610962,
+        542.2949829101562,
+        1
+      ],
+      "posErr": 1.611304264991532e-05,
+      "headingErr": 1.7166597995361107e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-dusk-view-6.jpg",
+        "sha256": "995a91322f746809eb89ee1c727b4e29a8d6ecbc2a03119528d2c128f854ecb8",
+        "size": 162873
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_04.png",
+      "pin": {
+        "to": 6,
+        "action": "compare",
+        "label": "Ветка планетария · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_04.png",
+        "sha": "5e89416e0488a922c790318b692be9c1ca48cca1574879ee33972a62cddf3cae",
+        "w": 825,
+        "h": 1100
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=7#gorky-alleys",
+      "title": "Развилка перед подходом к колесу",
+      "gl": true,
+      "look": [
+        0.08698250353336334,
+        0.0722978487610817,
+        -0.9935829639434814,
+        0,
+        -2.6020852139652106e-18,
+        0.9973630905151367,
+        0.07257290929555893,
+        0,
+        0.9962098598480225,
+        -0.006312573328614235,
+        0.08675313740968704,
+        0,
+        -518.5184326171875,
+        -91.18753051757812,
+        1074.3997802734375,
+        1
+      ],
+      "posErr": 1.2715628891792852e-05,
+      "headingErr": 1.9771169614772304e-09,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-dusk-view-7.jpg",
+        "sha256": "0ab80a2edc2661ecfacde6ecbf59072f24e9f94ada457479575146f2c2a36878",
+        "size": 159335
+      },
+      "motionReference": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=500s",
+      "pin": {
+        "to": 7,
+        "action": "compare",
+        "label": "Ветка к колесу · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+        "sha": "ac89d64eca248dfde7fc8498409cab87d5759df14321dc2f51467d3c5eacfee6",
+        "w": 1152,
+        "h": 658
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=8#gorky-alleys",
+      "title": "Обернуться к воротам",
+      "gl": true,
+      "look": [
+        0.6121981739997864,
+        -0.16169801354408264,
+        -0.7739942669868469,
+        0,
+        -1.3877787807814457e-17,
+        0.9788668155670166,
+        -0.20449870824813843,
+        0,
+        0.7907043695449829,
+        0.1251937299966812,
+        0.5992605090141296,
+        0,
+        -667.1481323242188,
+        155.79537963867188,
+        764.1927490234375,
+        1
+      ],
+      "posErr": 4.849809373066467e-05,
+      "headingErr": 2.2302639836711926e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-dusk-view-8.jpg",
+        "sha256": "44ecffec7d18dc92450ec486d189265a288ea3e24105d9178ba3aae02df0b99f",
+        "size": 140114
+      },
+      "pin": {
+        "to": 8,
+        "action": "compare",
+        "label": "Ворота из парка · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "5c32de73e3fc19a55784e336ef9ab8eed89d2e966d4f6a7385c149c886859e58",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=9#gorky-alleys",
+      "title": "Шов и кромка с плитки",
+      "gl": true,
+      "look": [
+        0.9912590384483337,
+        -0.06920555233955383,
+        0.11232166737318039,
+        0,
+        0,
+        0.851372241973877,
+        0.5245620608329773,
+        0,
+        -0.1319301575422287,
+        -0.5199768543243408,
+        0.8439303636550903,
+        0,
+        -950.3046264648438,
+        95.15652465820312,
+        -158.08726501464844,
+        1
+      ],
+      "posErr": 3.5759413004671506e-05,
+      "headingErr": 3.120404148908872e-10,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-dusk-view-9.jpg",
+        "sha256": "132b13eca6af323283bb72e6c71be295f339fb599a8e600f7b7466273e1f681c",
+        "size": 149057
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Мінск._Ад_пл._Незалежнасці_да_Залатой_Горкі_(64).jpg",
+      "pin": {
+        "to": 2,
+        "action": "view",
+        "label": "Стык с другой стороны · Шов и кромка с асфальта"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(64).jpg",
+        "sha": "7e20502d7ca9f7fc029fb81e5505b528b759f422c2ba54e589c2c27c107a48f6",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=gorky-alleys&time=night#gorky-alleys",
+      "title": "Вглубь от ворот",
+      "gl": true,
+      "look": [
+        -0.6077791452407837,
+        -0.04385850206017494,
+        0.7928940653800964,
+        0,
+        0,
+        0.9984736442565918,
+        0.055230025202035904,
+        0,
+        -0.794106125831604,
+        0.033567655831575394,
+        -0.6068514585494995,
+        0,
+        662.7885131835938,
+        39.511138916015625,
+        -782.6235961914062,
+        1
+      ],
+      "posErr": 5.0248922353859824e-05,
+      "headingErr": 1.2704363744465487e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-1.jpg",
+        "sha256": "6e3fae7e33a86b10588e8e9ce80b55330025a1f826e29e28af8451ee265e482e",
+        "size": 140873
+      },
+      "pin": {
+        "to": 2,
+        "action": "view",
+        "label": "По аллее к стыку · Шов и кромка с асфальта"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=gorky-alleys&time=night&angle=2#gorky-alleys",
+      "title": "Шов и кромка с асфальта",
+      "gl": true,
+      "look": [
+        -0.7510408759117126,
+        0.21729318797588348,
+        -0.6234751343727112,
+        0,
+        2.7755575615628914e-17,
+        0.9442934989929199,
+        0.32910457253456116,
+        0,
+        0.6602557301521301,
+        0.24717099964618683,
+        -0.7092030048370361,
+        0,
+        689.340576171875,
+        -223.603515625,
+        635.8866577148438,
+        1
+      ],
+      "posErr": 3.400397237992761e-05,
+      "headingErr": 2.7610309835457692e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-2.jpg",
+        "sha256": "8ca75be2d1132f4907caaaa9ec0fa64bffe6ad2b1e476080551c75f9c061febb",
+        "size": 134457
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Мінск._Ад_пл._Незалежнасці_да_Залатой_Горкі_(64).jpg",
+      "pin": {
+        "to": 2,
+        "action": "compare",
+        "label": "Шов у кромки · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(64).jpg",
+        "sha": "7e20502d7ca9f7fc029fb81e5505b528b759f422c2ba54e589c2c27c107a48f6",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=gorky-alleys&time=night&angle=3#gorky-alleys",
+      "title": "Светлый просвет",
+      "gl": true,
+      "look": [
+        -0.6246950626373291,
+        -0.030931537970900536,
+        -0.7802559733390808,
+        0,
+        0,
+        0.9992151260375977,
+        -0.03961169719696045,
+        0,
+        0.7808688282966614,
+        -0.02474522963166237,
+        -0.6242047548294067,
+        0,
+        540.111328125,
+        30.687131881713867,
+        823.762939453125,
+        1
+      ],
+      "posErr": 3.447751415772212e-05,
+      "headingErr": 1.863198604624713e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-3.jpg",
+        "sha256": "166b8394af6a0d0acdbd68b49c7e5239e4a750194f53ed5149e5aaee2c9d3639",
+        "size": 136942
+      },
+      "pin": {
+        "to": 3,
+        "action": "compare",
+        "label": "Просвет в кронах · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p16.jpg",
+        "sha": "47fa1d806757b0438518fa81480549371a2f6b68819ee17163403ccf56d0e37e",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=gorky-alleys&time=night&angle=4#gorky-alleys",
+      "title": "Скамья у тени",
+      "gl": true,
+      "look": [
+        -0.5901349782943726,
+        0.3604539930820465,
+        -0.7223666906356812,
+        0,
+        5.551115123125783e-17,
+        0.8947882652282715,
+        0.44649067521095276,
+        0,
+        0.8073046207427979,
+        0.2634897530078888,
+        -0.5280458331108093,
+        0,
+        466.8638000488281,
+        -427.3489685058594,
+        843.3911743164062,
+        1
+      ],
+      "posErr": 3.4502327987691676e-05,
+      "headingErr": 5.975241806629439e-09,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-4.jpg",
+        "sha256": "e094da79e5b8799522d8baa039b2c962dd93d6bbc44a7477d998c229fe0bf75b",
+        "size": 136761
+      },
+      "motionReference": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=510s",
+      "pin": {
+        "to": 4,
+        "action": "compare",
+        "label": "Деревянная скамья · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p03.jpg",
+        "sha": "fc96c0c4ab11a4c72ac050cd1907d188b95c5e2076482821092af1594cb5ee16",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=gorky-alleys&time=night&angle=5#gorky-alleys",
+      "title": "У вечернего фонаря",
+      "gl": true,
+      "look": [
+        -0.7730733752250671,
+        -0.03681724891066551,
+        -0.6332472562789917,
+        0,
+        -3.469446951953614e-18,
+        0.9983141422271729,
+        -0.058042384684085846,
+        0,
+        0.634316623210907,
+        -0.044871021062135696,
+        -0.7717700600624084,
+        0,
+        698.7889404296875,
+        40.90056228637695,
+        834.0802612304688,
+        1
+      ],
+      "posErr": 1.9400347288603624e-05,
+      "headingErr": 2.1303039905058855e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-5.jpg",
+        "sha256": "b6f0baf06cc4cf54c55cac4272db9b5fdf3e206f2d3b87a04434bcda474b3fe1",
+        "size": 149907
+      },
+      "motionReference": "https://www.openstreetmap.org/node/11181082690/history",
+      "pin": {
+        "to": 5,
+        "action": "compare",
+        "label": "Фонарь · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=gorky-alleys&time=night&angle=6#gorky-alleys",
+      "title": "Поворот к планетарию",
+      "gl": true,
+      "look": [
+        -0.9598344564437866,
+        -0.005616841837763786,
+        -0.2805107533931732,
+        0,
+        0,
+        0.9997996091842651,
+        -0.020019609481096268,
+        0,
+        0.2805669903755188,
+        -0.01921551115810871,
+        -0.9596421122550964,
+        0,
+        968.159912109375,
+        1.281191110610962,
+        542.2949829101562,
+        1
+      ],
+      "posErr": 1.611304264991532e-05,
+      "headingErr": 1.7166597995361107e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-6.jpg",
+        "sha256": "f4808c6afe37d74f9ca8572bb51ce8b014df7495373c60c630da4e773555dc43",
+        "size": 133480
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_04.png",
+      "pin": {
+        "to": 6,
+        "action": "compare",
+        "label": "Ветка планетария · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_04.png",
+        "sha": "5e89416e0488a922c790318b692be9c1ca48cca1574879ee33972a62cddf3cae",
+        "w": 825,
+        "h": 1100
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=gorky-alleys&time=night&angle=7#gorky-alleys",
+      "title": "Развилка перед подходом к колесу",
+      "gl": true,
+      "look": [
+        0.08698250353336334,
+        0.0722978487610817,
+        -0.9935829639434814,
+        0,
+        -2.6020852139652106e-18,
+        0.9973630905151367,
+        0.07257290929555893,
+        0,
+        0.9962098598480225,
+        -0.006312573328614235,
+        0.08675313740968704,
+        0,
+        -518.5184326171875,
+        -91.18753051757812,
+        1074.3997802734375,
+        1
+      ],
+      "posErr": 1.2715628891792852e-05,
+      "headingErr": 1.9771169614772304e-09,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-7.jpg",
+        "sha256": "afe5b838f796379092aa0b611d99de9494e9423ee59f2a4cdcb32a42ebbf4487",
+        "size": 133560
+      },
+      "motionReference": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=500s",
+      "pin": {
+        "to": 7,
+        "action": "compare",
+        "label": "Ветка к колесу · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+        "sha": "ac89d64eca248dfde7fc8498409cab87d5759df14321dc2f51467d3c5eacfee6",
+        "w": 1152,
+        "h": 658
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-alleys&time=night&angle=8#gorky-alleys",
+      "title": "Обернуться к воротам",
+      "gl": true,
+      "look": [
+        0.6121981739997864,
+        -0.16169801354408264,
+        -0.7739942669868469,
+        0,
+        -1.3877787807814457e-17,
+        0.9788668155670166,
+        -0.20449870824813843,
+        0,
+        0.7907043695449829,
+        0.1251937299966812,
+        0.5992605090141296,
+        0,
+        -667.1481323242188,
+        155.79537963867188,
+        764.1927490234375,
+        1
+      ],
+      "posErr": 4.849809373066467e-05,
+      "headingErr": 2.2302639836711926e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-8.jpg",
+        "sha256": "8472077408d6b670c8ef5607a86a3be54bffde199278eef79c54398a62a817a0",
+        "size": 115115
+      },
+      "pin": {
+        "to": 8,
+        "action": "compare",
+        "label": "Ворота из парка · сравнить с источником"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "5c32de73e3fc19a55784e336ef9ab8eed89d2e966d4f6a7385c149c886859e58",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=gorky-alleys&time=night&angle=9#gorky-alleys",
+      "title": "Шов и кромка с плитки",
+      "gl": true,
+      "look": [
+        0.9912590384483337,
+        -0.06920555233955383,
+        0.11232166737318039,
+        0,
+        0,
+        0.851372241973877,
+        0.5245620608329773,
+        0,
+        -0.1319301575422287,
+        -0.5199768543243408,
+        0.8439303636550903,
+        0,
+        -950.3046264648438,
+        95.15652465820312,
+        -158.08726501464844,
+        1
+      ],
+      "posErr": 3.5759413004671506e-05,
+      "headingErr": 3.120404148908872e-10,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-9.jpg",
+        "sha256": "8fe7c4576c081eb3f9342823510093973635443d53600a1e83d86ac1e6cf8b40",
+        "size": 122698
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Мінск._Ад_пл._Незалежнасці_да_Залатой_Горкі_(64).jpg",
+      "pin": {
+        "to": 2,
+        "action": "view",
+        "label": "Стык с другой стороны · Шов и кромка с асфальта"
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(64).jpg",
+        "sha": "7e20502d7ca9f7fc029fb81e5505b528b759f422c2ba54e589c2c27c107a48f6",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    }
+  ],
+  "errors": [],
+  "method": "Frozen-build Chromium with real pointer/key events; WebGL frames stepped deterministically, not a hardware FPS benchmark.",
+  "engine": "158.0.8127.0",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "routeBefore": {
+    "url": "?walk=gorky-alleys&metres=135.5#gorky-alleys",
+    "d": 135.47,
+    "phase": null,
+    "step": "Впереди 3 из 7",
+    "matrix": [
+      -0.9583196640014648,
+      -0.0006773130153305829,
+      -0.285697340965271,
+      0,
+      2.168404344971009e-19,
+      0.9999971985816956,
+      -0.0023707293439656496,
+      0,
+      0.28569814562797546,
+      -0.0022719164844602346,
+      -0.95831698179245,
+      0,
+      912.3195190429688,
+      -1.0862301588058472,
+      358.14593505859375,
+      1
+    ]
+  },
+  "routeAfter": {
+    "url": "?walk=gorky-alleys&metres=135.5#gorky-alleys",
+    "d": 135.47,
+    "phase": null,
+    "step": "Впереди 3 из 7",
+    "matrix": [
+      -0.9583196640014648,
+      -0.0006773130153305829,
+      -0.285697340965271,
+      0,
+      2.168404344971009e-19,
+      0.9999971985816956,
+      -0.0023707293439656496,
+      0,
+      0.28569814562797546,
+      -0.0022719164844602346,
+      -0.95831698179245,
+      0,
+      912.3195190429688,
+      -1.0862301588058472,
+      358.14593505859375,
+      1
+    ]
+  },
+  "orientationRestored": true,
+  "forwardShadeToClearing": [
+    {
+      "url": "?walk=gorky-alleys&metres=5.0#gorky-alleys",
+      "d": 6.53240000000084,
+      "phase": null,
+      "step": "Впереди 2 из 7",
+      "matrix": [
+        -0.6074219942092896,
+        0.017527785152196884,
+        0.7941859364509583,
+        0,
+        5.204170427930421e-18,
+        0.9997565150260925,
+        -0.022064754739403725,
+        0,
+        -0.7943793535232544,
+        -0.013402617536485195,
+        -0.6072741150856018,
+        0,
+        662.4360961914062,
+        -20.715944290161133,
+        -777.799072265625,
+        1
+      ],
+      "reverse": false,
+      "time": "Время суток · День",
+      "scene": {
+        "file": "webgl-1350x875-day-moving-6.5.jpg",
+        "sha256": "2245bae4b8d46e45d6151a5cba2e4cd653d18a82ffd9c4cec1f1aa80e153dbd9",
+        "size": 204305
+      }
+    },
+    {
+      "url": "?walk=gorky-alleys&metres=5.0#gorky-alleys",
+      "d": 10.1024000000008,
+      "phase": null,
+      "step": "Впереди 2 из 7",
+      "matrix": [
+        -0.6074219942092896,
+        0.016556767746806145,
+        0.7942067980766296,
+        0,
+        -6.938893903907228e-18,
+        0.9997828006744385,
+        -0.02084239572286606,
+        0,
+        -0.7943793535232544,
+        -0.012660128995776176,
+        -0.6072900295257568,
+        0,
+        662.4360961914062,
+        -19.54300880432129,
+        -774.2576293945312,
+        1
+      ],
+      "reverse": false,
+      "time": "Время суток · День",
+      "scene": {
+        "file": "webgl-1350x875-day-moving-9.jpg",
+        "sha256": "928da350ff31425511195855b2ce563ece343df33d42d343b738a90a1eea17f4",
+        "size": 192757
+      }
+    },
+    {
+      "url": "?walk=gorky-alleys&metres=5.0#gorky-alleys",
+      "d": 12.9824000000008,
+      "phase": null,
+      "step": "Впереди 2 из 7",
+      "matrix": [
+        -0.6074219942092896,
+        0.016103344038128853,
+        0.7942160964012146,
+        0,
+        0,
+        0.9997944831848145,
+        -0.020271604880690575,
+        0,
+        -0.7943793535232544,
+        -0.012313418090343475,
+        -0.6072971820831299,
+        0,
+        662.4360961914062,
+        -18.91782569885254,
+        -771.3917846679688,
+        1
+      ],
+      "reverse": false,
+      "time": "Время суток · День",
+      "scene": {
+        "file": "webgl-1350x875-day-moving-12.jpg",
+        "sha256": "129e23f6e720c59528ed2404b8ad81d79ce5c5d2b4aae8e06e2d022fc9a42721",
+        "size": 199043
+      }
+    },
+    {
+      "url": "?walk=gorky-alleys&metres=5.0#gorky-alleys",
+      "d": 15.8624000000008,
+      "phase": null,
+      "step": "Впереди 2 из 7",
+      "matrix": [
+        -0.6074219942092896,
+        0.016959765926003456,
+        0.7941982746124268,
+        0,
+        0,
+        0.9997720718383789,
+        -0.021349705755710602,
+        0,
+        -0.7943793535232544,
+        -0.012968281283974648,
+        -0.6072835326194763,
+        0,
+        662.4360961914062,
+        -19.55826187133789,
+        -768.494384765625,
+        1
+      ],
+      "reverse": false,
+      "time": "Время суток · День",
+      "scene": {
+        "file": "webgl-1350x875-day-moving-15.5.jpg",
+        "sha256": "771438ae337dcb151997b0b534c250b39901f5f6fb372fdb0354992e767cd726",
+        "size": 200728
+      }
+    }
+  ],
+  "duskReverseGate": [
+    {
+      "url": "?time=dusk&walk=gorky-alleys&metres=15.9&back=1#gorky-alleys",
+      "d": 12.9638000000003,
+      "phase": null,
+      "step": "Впереди 1 из 7",
+      "matrix": [
+        0.6074219942092896,
+        -0.05820438265800476,
+        -0.7922441363334656,
+        0,
+        -6.938893903907228e-18,
+        0.9973121285438538,
+        -0.07327026128768921,
+        0,
+        0.7943793535232544,
+        0.04450596868991852,
+        0.605789303779602,
+        0,
+        -662.4360961914062,
+        53.229644775390625,
+        768.420654296875,
+        1
+      ],
+      "reverse": true,
+      "time": "Время суток · Закат",
+      "scene": {
+        "file": "webgl-1350x875-dusk-reverse-13.jpg",
+        "sha256": "74a48288c39f754b1120f89c3d3f57152c291857494544eb2e8413e08c02cc51",
+        "size": 169685
+      }
+    },
+    {
+      "url": "?time=dusk&walk=gorky-alleys&metres=15.9&back=1#gorky-alleys",
+      "d": 8.01380000000028,
+      "phase": null,
+      "step": "Впереди 1 из 7",
+      "matrix": [
+        0.6074219942092896,
+        -0.056771669536828995,
+        -0.7923480868339539,
+        0,
+        6.938893903907228e-18,
+        0.9974429607391357,
+        -0.07146669924259186,
+        0,
+        0.7943793535232544,
+        0.043410446494817734,
+        0.6058688163757324,
+        0,
+        -662.4360961914062,
+        51.97884750366211,
+        773.4683837890625,
+        1
+      ],
+      "reverse": true,
+      "time": "Время суток · Закат",
+      "scene": {
+        "file": "webgl-1350x875-dusk-reverse-9.jpg",
+        "sha256": "db5420f77803512ff217fa8aad208a4c528c09271387938018cbb1b432fab716",
+        "size": 129450
+      }
+    },
+    {
+      "url": "?time=dusk&walk=gorky-alleys&metres=15.9&back=1#gorky-alleys",
+      "d": 4.44380000000028,
+      "phase": null,
+      "step": "Впереди 1 из 7",
+      "matrix": [
+        0.6074219942092896,
+        -0.05571211501955986,
+        -0.7924233078956604,
+        0,
+        0,
+        0.9975376725196838,
+        -0.07013288885354996,
+        0,
+        0.7943793535232544,
+        0.04260025545954704,
+        0.6059263348579407,
+        0,
+        -662.4360961914062,
+        51.049259185791016,
+        777.108642578125,
+        1
+      ],
+      "reverse": true,
+      "time": "Время суток · Закат",
+      "scene": {
+        "file": "webgl-1350x875-dusk-reverse-5.jpg",
+        "sha256": "7700cd229e857a3a28175e29d5f97f80defeb2a626335f90028060e7bb856bab",
+        "size": 129027
+      }
+    },
+    {
+      "url": "?time=dusk&walk=gorky-alleys&back=1#gorky-alleys",
+      "d": 0,
+      "phase": null,
+      "step": "Остановка 1 из 7",
+      "matrix": [
+        0.6074219942092896,
+        -0.03978876769542694,
+        -0.7933822274208069,
+        0,
+        -1.0408340855860843e-17,
+        0.998744785785675,
+        -0.05008786916732788,
+        0,
+        0.7943793535232544,
+        0.03042447380721569,
+        0.6066595911979675,
+        0,
+        -662.4360961914062,
+        35.4952392578125,
+        783.0881958007812,
+        1
+      ],
+      "reverse": true,
+      "time": "Время суток · Закат",
+      "scene": {
+        "file": "webgl-1350x875-dusk-reverse-0.jpg",
+        "sha256": "9ec51254fdcae249e8e70d546314d843f2c7bff38d27b40f49fc71d78597b38e",
+        "size": 139231
+      }
+    }
+  ],
+  "mapShot": {
+    "file": "webgl-1350x875-walking-map.jpg",
+    "sha256": "b62886eb35ae2d29a0581a71bf6c04e2411b8445d40574f06f5b925c2d5dc74a",
+    "size": 98843
+  },
+  "mapSelected": [
+    6,
+    7,
+    1
+  ]
+}

@@ -1,4 +1,4 @@
-import { parkBench } from './parkAlleys.js'
+import { parkBench, seamKerb } from './parkAlleys.js'
 import { installCurbs, roadHeight } from './curbs.js'
 import { cutStairs } from './underpassTerrain.js'
 import { installUnderpasses } from './underpassModel.js'
@@ -141,6 +141,24 @@ function terrain(scene, image, planted, night, wash) {
     detail.needsUpdate = true
   }
 }
+function installParkKerb(scene){
+  const strip=seamKerb(), positions=[]
+  const at=([x,z],h)=>[x,ground(x,z)+h,z]
+  const quad=(a,b,c,d)=>positions.push(...a,...b,...c,...a,...c,...d)
+  for(let i=1;i<strip.length;i++){
+    const p=strip[i-1],q=strip[i]
+    const [a,b,c,d]=[p[0],p[1],q[1],q[0]].map((u,j)=>at(u,j===0||j===3?.042:.031))
+    quad(a,b,c,d)
+    quad(at(p[0],-.032),a,d,at(q[0],-.032))
+    quad(b,at(p[1],-.032),at(q[1],-.032),c)
+  }
+  const geometry = new T.BufferGeometry()
+  geometry.setAttribute('position',new T.Float32BufferAttribute(positions,3))
+  geometry.computeVertexNormals()
+  const curb = new T.Mesh(geometry,new T.MeshLambertMaterial({color:0xa59e8a,side:T.DoubleSide}))
+  curb.receiveShadow=true
+  scene.add(curb)
+}
 export function landscape(scene) {
   const night = { value: 0 },
     wash = { night },
@@ -233,6 +251,7 @@ export function landscape(scene) {
       for (const j of [-0.67, 0.67]) place(j, 0.22, 0, 0.1, 0.5, 0.44, iron)
     }
   }
+  installParkKerb(scene)
   installUnderpasses(scene, night)
   const glow = streetGlow(scene, globes)
   scene.add(deckSpill(buildSpan(), wash))

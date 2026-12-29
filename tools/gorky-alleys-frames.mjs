@@ -10,7 +10,7 @@ const include = (process.env.FRAMES ?? '').split(',').filter(Boolean)
 const dark = process.argv.includes('--night'),
   dusk = process.argv.includes('--dusk'),
   phase = dark ? 2 : dusk ? 1 : 0,
-  n = dark ? '-night' : dusk ? '-dusk' : '',
+  phases = process.argv.includes('--all') ? [0,1,2] : [phase],
   tmp = mkdtempSync(join(tmpdir(), 'gorky-alleys-draw-'))
 const out = await build({
   stdin: {
@@ -22,9 +22,14 @@ const w=startWorld(document.createElement('canvas'),()=>{},null,true),p=points.f
 const vframes=v.views.map((s,i)=>({id:'visit-'+(i+1),pose:s.pose,opticalZoom:s.opticalZoom,air:false}));
 
 const include=${JSON.stringify(include)};
-for(const f of vframes.filter(p=>!include.length||include.includes(p.id))){await w.renderFrames([f],true,phase);await new Promise(ok=>setTimeout(ok,50))}
-if(!include.length||include.includes("main"))await w.renderFrames([{...p,id:'gorky-alleys'}],false,phase);
-if(!include.length||include.includes("main"))await w.renderFrames([{...p,id:'gorky-alleys'}],true,phase);
+for(const phase of ${JSON.stringify(phases)}){
+  const stamp=f=>({...f,id:'p'+phase+'-'+f.id})
+  for(const f of vframes.filter(p=>!include.length||include.includes(p.id))){await w.renderFrames([stamp(f)],true,phase);await new Promise(ok=>setTimeout(ok,50))}
+  if(!include.length||include.includes('main')){
+    await w.renderFrames([stamp({...p,id:'gorky-alleys'})],false,phase)
+    await w.renderFrames([stamp({...p,id:'gorky-alleys'})],true,phase)
+  }
+}
 console.log('GORKY_COMPLETE');`,
   },
   bundle: true,
@@ -67,24 +72,26 @@ const proc = spawn(process.env.CHROME || 'chromium', [
   '--enable-logging=stderr',
   'file://' + join(tmp, 'draw.html'),
 ], {env})
-let p = 0,
+const simple = [0,0,0]
+let
   count = 0,
   done = false
 const timer = setTimeout(() => proc.kill(), Number(process.env.FRAME_TIMEOUT_MS) || 18 * 60 * 1000)
 for await (const line of createInterface({ input: proc.stderr })) {
-  const m = line.match(/FRAME ([a-z0-9-]+) data:image\/(?:jpeg|webp);base64,([a-zA-Z0-9+/=]+)/)
+  const m = line.match(/FRAME p([012])-([a-z0-9-]+) data:image\/(?:jpeg|webp);base64,([a-zA-Z0-9+/=]+)/)
   if (m) {
+    const eventPhase=Number(m[1]),id=m[2],n=['','-dusk','-night'][eventPhase]
     let file
-    if (m[1] === 'gorky-alleys') {
+    if (id === 'gorky-alleys') {
       file =
-        (dark ? 'night/' : '') +
-        (p++ === 0 ? 'views/' : 'street/') +
+        (eventPhase===2 ? 'night/' : '') +
+        (simple[eventPhase]++ === 0 ? 'views/' : 'street/') +
         'gorky-alleys.' +
-        (dark ? 'webp' : 'jpg')
-    } else if (m[1].startsWith('visit-')) file = 'visits/gorky-alleys-' + m[1].slice(6) + n + '.webp'
-    else file = 'trail/' + m[1] + n + '.webp'
-    const b = Buffer.from(m[2], 'base64')
-    if (dusk && m[1]==='gorky-alleys') { file='../docs/evidence/gorky-alleys/dusk/'+file.replaceAll('/','-'); mkdirSync('docs/evidence/gorky-alleys/dusk',{recursive:true}) }
+        (eventPhase===2 ? 'webp' : 'jpg')
+    } else if (id.startsWith('visit-')) file = 'visits/gorky-alleys-' + id.slice(6) + n + '.webp'
+    else file = 'trail/' + id + n + '.webp'
+    const b = Buffer.from(m[3], 'base64')
+    if (eventPhase===1 && id==='gorky-alleys') { file='../docs/evidence/gorky-alleys/dusk/'+file.replaceAll('/','-'); mkdirSync('docs/evidence/gorky-alleys/dusk',{recursive:true}) }
     writeFileSync('public/' + file, b)
     count++
     console.log(file, b.length)
@@ -96,4 +103,4 @@ for await (const line of createInterface({ input: proc.stderr })) {
 }
 clearTimeout(timer)
 rmSync(tmp, { recursive: true, force: true, maxRetries: 3 })
-if (!done || count !== (include.length ? include.length + Number(include.includes('main')) : visitPlan.views.length + 2)) throw Error('Incomplete actual render: ' + count)
+if (!done || count !== phases.length * (include.length ? include.length + Number(include.includes('main')) : visitPlan.views.length + 2)) throw Error('Incomplete actual render: ' + count)

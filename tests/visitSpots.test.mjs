@@ -11,7 +11,10 @@ for (const [id, scenes] of Object.entries(locations)) {
       const lens = stillLens(v.views[index - 1].pose)
       for (const spot of spots) {
         assert.ok(spot.label.length && v.views[spot.to - 1])
-        assert.notEqual(+index, spot.to)
+        if (spot.action === 'compare') {
+          assert.equal(spot.to, +index)
+          assert.ok(v.photos.some((photo) => photo.photo === v.views[index - 1].match))
+        } else assert.notEqual(+index, spot.to)
         const p = projectSpot(v, spot, lens)
         assert.ok(Math.abs(p.x) < 0.96 && Math.abs(p.y) < 0.94 && p.z > 0 && p.z < 1, spot.label)
         // Turning around must not place a clickable marker on the far side.

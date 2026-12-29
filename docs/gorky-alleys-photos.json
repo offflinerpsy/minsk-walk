@@ -130,27 +130,42 @@
     ]
   },
   {
-    "photo": "gallery/gorky-alleys-84143220.jpg",
-    "title": "Колесо между деревьями",
-    "caption": "Узнаваемое колесо за деревьями; фото показывает объект с юга. Не подтверждает видимость всей конструкции с точки развилки.",
-    "alt": "Узнаваемое колесо за деревьями; фото показывает объект с юга. Не подтверждает видимость всей конструкции с точки развилки.",
-    "source": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p13.jpg",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p13.jpg",
-    "credit": "Homoatrox",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "year": "2019-11-16",
-    "processing": "Ориентация EXIF, вписано в 1152×900 без обрезки, JPEG q87; без ретуши.",
-    "originalName": "File:Central childrens park (park Horkaha, Minsk) p13.jpg",
-    "coordinates": [
-      53.901709,
-      27.576826
-    ],
-    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p13.jpg/960px-Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p13.jpg",
-    "sha256": "3a4aaabaea2030c670e52b0ee52c04026ca53b17833feb3dcd7ecc7edac6751f",
+    "photo": "gallery/gorky-alleys-planetarium-orientir.jpg",
+    "title": "Ориентир: башня над деревьями",
+    "alt": "Ветки деревьев и верх обсерватории в парке Горького.",
+    "caption": "За ветвями в центре видна верхняя площадка обсерватории. Снято с другой дорожки, до модернизации; направление развилки устанавливает карта.",
+    "source": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_04.png",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "CC BY-SA 4.0",
+    "credit": "Andrej Hurynovič",
+    "year": "2021-04-04",
+    "processing": "Пропорционально уменьшено, JPEG; без дорисовки, кадрирования и удаления предметов.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/be/Minsk_Observatory_04.png",
+    "originalSha256": "2203988c3b8ae64fda79b4d6ccbb9f4b45c1ef9c9df20feb526d2bb78d6fd5df",
+    "derivativeSha256": "5e89416e0488a922c790318b692be9c1ca48cca1574879ee33972a62cddf3cae",
+    "sha256": "5e89416e0488a922c790318b692be9c1ca48cca1574879ee33972a62cddf3cae",
     "dimensions": [
-      960,
-      640
+      825,
+      1100
     ]
+  },
+  {
+    "photo": "gallery/gorky-alleys-wheel-orientir.jpg",
+    "title": "Колесо над кронами",
+    "caption": "Над деревьями слева поднимаются кабины и красно-жёлтый обод. Это вид самого колеса с другой, точно не установленной автором точки, а не фото развилки.",
+    "alt": "Колесо обозрения над зелёными кронами парка.",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ferris_wheel_in_Minsk.jpg",
+    "credit": "texx1978",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "year": "2013-06-01",
+    "processing": "Ориентация EXIF, уменьшение до 1152 px, JPEG q88; без кадрирования, подписей и ретуши.",
+    "dimensions": [
+      1152,
+      658
+    ],
+    "sha256": "ac89d64eca248dfde7fc8498409cab87d5759df14321dc2f51467d3c5eacfee6",
+    "originalSha256": "fdbbd5f60fbcb33d9ad7c541729aed4e4e597eb23d0f21c7a755b9c17d9ad90c"
   }
 ]

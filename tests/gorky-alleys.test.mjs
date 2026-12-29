@@ -6,7 +6,7 @@ import { examine } from '../tools/check-gorky-alleys-path.mjs'
 import {gorkyAlleys} from '../src/trail.js'
 import {visitFor,readVisit} from '../src/visitData.js'
 import {walkStep,surface} from '../src/geo.js'
-import {parkBench,alleyBlocked,rememberAlleyTrunks} from '../src/parkAlleys.js'
+import {parkBench,alleyBlocked,rememberAlleyTrunks,seamKerb,vergeTrees} from '../src/parkAlleys.js'
 const plan=visitFor('gorky-alleys')
 const evidence=JSON.parse(readFileSync(new URL('../docs/gorky-alleys-photos.json',import.meta.url)))
 test('All 34 real footway legs, including the asphalt and bench detours, pass in both directions',()=>{
@@ -17,7 +17,7 @@ test('All 34 real footway legs, including the asphalt and bench detours, pass in
 test('Both transfer points and the accepted gate comparison are independent of neighbouring PRs',()=>{
  assert.deepEqual(gorkyAlleys.path[0],[1025.09949,50.06185]);assert.deepEqual(gorkyAlleys.path[21],[1081.4,248.8]);assert.deepEqual(gorkyAlleys.path.at(-1),[1109.7,423.6])
  for(const j of examine().joins){assert.equal(j.cases,400);assert.equal(j.blocked,0)}
- assert.equal(plan.views.length,8);assert.equal(gorkyAlleys.stops.length,7)
+ assert.equal(plan.views.length,9);assert.equal(gorkyAlleys.stops.length,7)
 })
 test('Every camera is at eye level, opens by its own deep link and has rights information for its photo',()=>{
  for(const [i,v] of plan.views.entries()){
@@ -34,7 +34,7 @@ test('Park seats, lamp bases and the actual stable tree positions cannot be walk
  assert.equal(alleyBlocked(p[0]+1,p[1]+1),false);rememberAlleyTrunks([])
 })
 
-test('Dusk uses its own real independent WebP for all eight visitor cameras',()=>{
+test('Dusk uses its own real independent WebP for all nine visitor cameras',()=>{
  const all=new Set()
  for(const [i] of plan.views.entries())for(const phase of ['', '-dusk', '-night']){
   const b=readFileSync(new URL('../public/visits/gorky-alleys-'+(i+1)+phase+'.webp', import.meta.url))
@@ -42,5 +42,30 @@ test('Dusk uses its own real independent WebP for all eight visitor cameras',()=
   assert.ok(b.length>12000)
   const hash=createHash('sha256').update(b).digest('hex')
   assert.ok(!all.has(hash),'Duplicate postcard '+i+phase);all.add(hash)
+ }
+})
+
+test('The two views meet at the same low target without moving the survey axis',()=>{
+ const a=plan.views[1].pose,b=plan.views[8].pose
+ assert.deepEqual(a.slice(3),b.slice(3))
+ const ax=a[0]-a[3],az=a[1]-a[4],bx=b[0]-b[3],bz=b[1]-b[4]
+ const cosine=(ax*bx+az*bz)/Math.hypot(ax,az)/Math.hypot(bx,bz)
+ assert.ok(cosine<-.8)
+ const kerb=seamKerb()
+ assert.ok(kerb.length>65)
+ for(const [u,v] of kerb)assert.ok(Math.abs(Math.hypot(u[0]-v[0],u[1]-v[1])-.14)<1e-10)
+ const trees=vergeTrees()
+ assert.deepEqual(vergeTrees(),trees)
+ assert.ok(trees.length>=32)
+})
+
+test('The park markers compare their own evidence instead of skipping to the next landmark',async()=>{
+ const {locations}=await import('../src/visitSpots.js')
+ for(const n of [2,4,6,7,8]){
+  const [pin]=locations['gorky-alleys'][n]
+  assert.equal(pin.to,n)
+  assert.equal(pin.action,'compare')
+  assert.ok(plan.views[n-1].match)
+  if(n!==8)assert.ok(plan.views[n-1].reference?.url)
  }
 })

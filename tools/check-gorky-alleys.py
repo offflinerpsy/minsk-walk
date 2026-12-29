@@ -12,7 +12,7 @@ w=int(sys.argv[2]);h={390:844,1350:875}[w];live=sys.argv[3]=='webgl'
 dayonly='day-only' in sys.argv[4:]
 mesa=live and 'mesa' in sys.argv[4:]
 mode=sys.argv[3];phase_set=[('day','День')] if dayonly else [('day','День'),('dusk','Закат'),('night','Ночь')]
-dump=root/'docs/evidence/gorky-alleys/browser';dump.mkdir(exist_ok=True,parents=True)
+dump=root/os.environ.get('GORKY_EVIDENCE_DIR','docs/evidence/gorky-alleys/browser');dump.mkdir(exist_ok=True,parents=True)
 D={'width':w,'height':h,'mode':mode,'success':False,'profiles':phase_set,'buildSha256':hashlib.sha256(build.read_bytes()).hexdigest(),'runs':[],'errors':[]}
 data=json.loads((root/'data/visit-gorky-alleys.json').read_text());photos=json.loads((root/'docs/gorky-alleys-photos.json').read_text());by={i['photo']:i for i in photos}
 probe="""(()=>{const P=WebGL2RenderingContext.prototype,L=new WeakMap(),VP=new WeakMap(),g=P.getUniformLocation,z=P.viewport,m=P.uniformMatrix4fv;
@@ -137,11 +137,22 @@ def run():
      pin=pins.first;to=int(pin.get_attribute('data-spot'))
      hit=pin.evaluate("""e=>{const r=e.getBoundingClientRect();return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===e}""")
      assert hit,(phase,i,to)
+     action=pin.get_attribute('data-spot-action')
+     said=pin.get_attribute('aria-label')
+     def check_pin():
+      if action=='compare':
+       assert page.evaluate("Number(new URL(location.href).searchParams.get('angle')||1)")==to
+       assert to==i and page.evaluate("new URL(location.href).searchParams.get('tab')")=='photos',(i,said,page.url)
+       evidence=page.evaluate("""async()=>{let q=Q.k('vImage');await q.decode();return await Q.digest(q.src)}""")
+       assert evidence==sha(view['match']),(i,said,evidence)
+       actual_click('#vReturn')
+       assert page.evaluate('Q.angle()')==i
+      else:assert page.evaluate('Q.angle()')==to
      actual_click(pin)
-     assert page.evaluate('Q.angle()')==to
+     check_pin()
      page.evaluate("i=>Q.cam(i)",i);page.locator('#vSpots button').first.focus();page.keyboard.press('Enter')
-     assert page.evaluate('Q.angle()')==to
-     before_view['pin']=to
+     check_pin()
+     before_view['pin']={'to':to,'action':action,'label':said}
     D['runs'].append({**before_view,'photo':photo,'sameAngle':True,'exactUserViewRestoration':manual is not None})
     print(mode,w,phase,i,'ok',flush=True)
   page.evaluate("""()=>{for(let i=0;i<4&&!Q.k('vTime').title.includes('День');i++)Q.k('vTime').click()}""")
@@ -155,6 +166,45 @@ def run():
   D['orientationRestored']=True
   assert before['url']==after['url'] and abs(before['d']-after['d'])<1e-5 and before['step']==after['step'],(before,after)
   assert same(before['matrix'],after['matrix']) if live else before['tile']==after['tile']
+  # The forward and reverse samples use the visitor's play button, not a
+  # list of freestanding postcard cameras. Static mode exposes only stops.
+  if os.environ.get('GORKY_MOTION')=='1':
+   async_pose="""async()=>{await Q.frame();return{...Q.route(),reverse:Q.k('trailPanel').classList.contains('inReverse'),time:Q.k('time').getAttribute('aria-label')}}"""
+   if live:
+    def seek(d):
+     page.evaluate("""d=>{let s=Q.k('trailBar');s.value=d;s.dispatchEvent(new Event('input'))}""",d)
+     return page.evaluate(async_pose)
+    def loop(targets, direction, label):
+     readings=[];actual_click('#trailPlay')
+     for target in targets:
+      result=None
+      for _ in range(32):
+       result=page.evaluate("""async()=>{await window.__qaAdvance(115);return {...Q.route(),reverse:Q.k('trailPanel').classList.contains('inReverse'),time:Q.k('time').getAttribute('aria-label')}}""")
+       if (result['d']-target)*direction>=-0.005:break
+      assert (result['d']-target)*direction>=-0.005,(label,target,result)
+      if readings:assert (result['d']-readings[-1]['d'])*direction>0,(label,readings,result)
+      readings.append({**result,'scene':record(page,label+'-'+str(target))})
+     if targets[-1]!=0:actual_click('#trailPlay')
+     return readings
+    assert 3.75<seek(5)['d']<6
+    for _ in range(2):actual_click('#trailSpeed')
+    D['forwardShadeToClearing']=loop([6.5,9,12,15.5],1,'day-moving')
+    actual_click('#time')
+    actual_click('#trailReverse')
+    D['duskReverseGate']=loop([13,9,5,0],-1,'dusk-reverse')
+    assert all(r['reverse'] and 'Закат' in r['time'] for r in D['duskReverseGate'])
+    assert all(not r['reverse'] and 'День' in r['time'] for r in D['forwardShadeToClearing'])
+    assert abs(D['duskReverseGate'][-1]['d'])<.005
+   else:
+    actual_click('#time')
+    separate=[]
+    while not page.locator('#trailPrev').is_disabled():
+     actual_click('#trailPrev')
+     s=page.evaluate("""async()=>{let i=Q.k('still');await i.decode();return {...Q.route(),tile:await Q.digest(i.src),time:Q.k('time').getAttribute('aria-label')}}""")
+     assert 'Закат' in s['time']
+     separate.append({**s,'scene':record(page,'dusk-back-stop-'+str(len(separate)+1))})
+    assert separate and separate[-1]['d']==0
+    D['duskReverseStops']=separate
   actual_click('#trailMap')
   assert page.locator('#atlas').is_visible()
   assert page.locator('[data-park-stop]').count()==7

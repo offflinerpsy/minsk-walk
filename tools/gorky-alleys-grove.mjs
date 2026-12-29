@@ -9,7 +9,7 @@ const tmp=mkdtempSync(join(tmpdir(),'mw72-tree-'))
 const code=`
 import * as T from 'three';import{drawMap}from'./src/map.js';import{groves}from'./src/trees.js';import{gorkyAlleys as walk}from'./src/trail.js';import{alleyClear,alleyBlocked,inAlleySector}from'./src/parkAlleys.js';
 const {planted}=drawMap(true),scene=new T.Scene(),tick=groves(scene,planted),mat=new T.Matrix4();
-const centers=[[1038.79,181.05],[1069.9,202.3],[1081.4,248.8],[1109.7,423.6]];
+const centers=[[962.77,51.1],[981.1,93.2],[1038.79,181.05],[1069.9,202.3],[1081.4,248.8],[1109.7,423.6]];
 const samples=[];
 for(const [x,z] of centers){
  const p={x,z};tick(0,p);

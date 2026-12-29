@@ -151,7 +151,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       host.replaceChildren()
       return
     }
-    placeSpots(host, state.v, state.angle, getWorld()?.camera, selectAngle)
+    placeSpots(host, state.v, state.angle, getWorld()?.camera, selectAngle, () => $('vPair').click())
   }
   addEventListener('resize', () => {
     if (state) requestAnimationFrame(pin)

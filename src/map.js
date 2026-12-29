@@ -1,4 +1,4 @@
-import { paintAlleys, alleyClear, rememberAlleyTrunks } from './parkAlleys.js'
+import { paintAlleys, paintAlleyVerge, vergeTrees, alleyClear, rememberAlleyTrunks } from './parkAlleys.js'
 import { paintCurbs } from './curbs.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
@@ -154,7 +154,7 @@ function shadows(c, planted, x, z, r) {
   }
 }
 // One geographic drawing for the atlas, distant ground and a high-resolution moving patch.
-export function paint(c, x, z, r, detail, planted) {
+export function paint(c, x, z, r, detail, planted, parkVerge = true) {
   const close = !!planted,
     scale = c.canvas.width / (2 * r)
   const show = (p) => !close || visible(p, x, z, r + 25)
@@ -164,6 +164,7 @@ export function paint(c, x, z, r, detail, planted) {
   c.lineJoin = c.lineCap = 'round'
   for (const p of city.grass) if (show(p[0])) area(c, p, detail ? '#849951' : '#b3cda0')
   for (const p of city.paved) if (show(p[0])) area(c, p, detail ? '#beb6aa' : '#fcfaf6')
+  if (detail && parkVerge) paintAlleyVerge(c, x, z, r)
   for (const p of city.pools) if (show(p[0])) area(c, p, detail ? '#548892' : '#8cc5cf', '#ded6c4', 1)
   for (const p of city.water)
     if (show(p[0])) {
@@ -199,7 +200,7 @@ export function paint(c, x, z, r, detail, planted) {
     shadeStreet(c, x, z, r)
     lanes(c, paths, x, z, r + 14)
   }
-  if (close) paintAlleys(c, city.roads, stroke, x, z, r)
+  if (detail && parkVerge) paintAlleys(c, city.roads, stroke, x, z, r)
   if (detail) tracks(c, rails, close)
   for (const b of city.buildings)
     if (show(b[1][0])) {
@@ -247,7 +248,7 @@ function clearView(x, z) {
 }
 export function drawMap(detail = false) {
   const c = canvas(detail ? 4096 : 3072)
-  paint(c, 0, 0, R, detail)
+  paint(c, 0, 0, R, detail, null, false)
   if (!detail) return c.canvas
   const scale = c.canvas.width / (2 * R),
     r = rand(756)
@@ -283,6 +284,10 @@ export function drawMap(detail = false) {
     if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26)
       add(x, z, 5 + r() * 10)
   }
+  // Preserve the citywide PRNG sequence from the original import, then
+  // finish the local texture and add only explicit park-side trees.
+  paint(c, 0, 0, R, true)
+  for (const [x,z,h] of vergeTrees()) add(x,z,h)
   rememberAlleyTrunks(planted)
   shadows(c, planted, 0, 0, R)
   return { image: c.canvas, planted }

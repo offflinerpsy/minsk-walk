@@ -15,25 +15,81 @@ const closest = (x,z,t) => {
 }
 export const alleyClear = (x,z) => !inAlleySector(x,z) || legs.every(t=>closest(x,z,t)>1.16**2)
 export const parkBench = (x,z) => [[1040.5,182.3],[1037.8,185],[1111.9,231.9],[1141.9,217.5]].some(([a,b])=>Math.abs(x-a)<.05&&Math.abs(z-b)<.05)
-export function paintAlleys(ctx, roads, stroke, x, z, radius) {
-  if(x+radius<950||x-radius>1145||z+radius<42||z-radius>432)return
+// This is a local material interpretation, not a correction to the
+// imported footprints. At the park entrance paved[1001] overlaps the park
+// green landuse; keeping it above all vegetation made the whole wedge a plaza.
+export function paintAlleyVerge(ctx, x, z, radius) {
+  if (Math.hypot(Math.max(0,Math.abs(x-987)-radius),Math.max(0,Math.abs(z-78)-radius))>58)return
   ctx.save()
-  // Restrict to the selected walking corridor so long adjoining ways are not restyled.
   ctx.beginPath()
-  for(const {a,b,dx,dz,l} of legs){
-    const n=3/Math.sqrt(l),ox=dz*n,oz=-dx*n
-    ctx.moveTo(a+ox,b+oz);ctx.lineTo(a+dx+ox,b+dz+oz);ctx.lineTo(a+dx-ox,b+dz-oz);ctx.lineTo(a-ox,b-oz);ctx.closePath()
+  for (const ring of city.paved[1001]) {
+    ctx.moveTo(ring[0],ring[1])
+    for (let i=2;i<ring.length;i+=2) ctx.lineTo(ring[i],ring[i+1])
+    ctx.closePath()
   }
-  ctx.clip()
-  // Each area is painted directly into one terrain texel field. No raised,
-  // coplanar paving strip or geometric seam. Unknown surface remains as imported.
-  for(const i of paved){const [,w,,p]=roads[i];stroke(ctx,p,w+.26,'#9a9b8b');stroke(ctx,p,w,'#c6b79f')}
-  // Butt cap places the asphalt/material join on the exact OSM endpoint.
-  ctx.lineCap='butt'
-  for(const i of asphalt){const [,w,,p]=roads[i];stroke(ctx,p,w+.20,'#85877e');stroke(ctx,p,w,'#777b79')}
+  ctx.clip('evenodd')
+  const fade = ctx.createRadialGradient(987,78,34,987,78,58)
+  fade.addColorStop(0,'#849951')
+  fade.addColorStop(.36,'#849951f0')
+  fade.addColorStop(.7,'#84995166')
+  fade.addColorStop(1,'#84995100')
+  ctx.fillStyle = fade
+  ctx.fillRect(928,19,118,118)
   ctx.restore()
 }
 
+export function paintAlleys(ctx, roads, stroke, x, z, radius) {
+  if(x+radius<950||x-radius>1145||z+radius<30||z-radius>432)return
+  ctx.save()
+  // Use complete mapped axes; the earlier 6 m visit clip caused a square
+  // cutoff in the middle of the strand. The asphalt cap is at node 382892770.
+  for(const i of paved){const [,w,,p]=roads[i];stroke(ctx,p,w+.24,'#8c8e7f');stroke(ctx,p,w+.11,'#b1ada0');stroke(ctx,p,w,'#c6b79f')}
+  ctx.lineCap='butt'
+  for(const i of asphalt){const [,w,,p]=roads[i];stroke(ctx,p,w+.24,'#899180');stroke(ctx,p,w+.11,'#b5b2a4');stroke(ctx,p,w,'#777b79')}
+  ctx.restore()
+}
+
+// Documentary photographs show irregular trunks on both sides, not surveyed
+// positions. Place only local clusters, off the actual imported paved axes.
+const nearRoads = city.roads.flatMap(([kind,w,bridge,p])=>{
+  if(!p.some((x,i)=>!(i%2)&&x>943&&x<1048&&p[i+1]>33&&p[i+1]<147))return []
+  const lines=[]
+  for(let i=2;i<p.length;i+=2){
+    const [a,b,x,z]=p.slice(i-2,i+2);const dx=x-a,dz=z-b,l=dx*dx+dz*dz
+    if(l>0)lines.push({a,b,dx,dz,l,margin:w/2+1.05})
+  }
+  return lines
+})
+export function vergeTrees() {
+  const bands = [[[1020.3,53.7],[978.1,86]],[[960.4,48.4],[981.1,93.2]],[[984.6,96.1],[1018.1,122.8]]]
+  return bands.flatMap(([[a,b],[x,z]],band)=>{
+    const dx=x-a,dz=z-b,length=Math.hypot(dx,dz),n=Math.floor(length/5.1)
+    return [-1,1].flatMap(side=>Array.from({length:n},(_,i)=>{
+      const t=(i+.31+((i+band)%3)*.17)/n
+      const offset=side*(2.55+((i*7+band*3)%6)*.43)
+      return [a+t*dx-dz/length*offset,b+t*dz+dx/length*offset,
+        8.8+((band*7+i*3+(side+1))%9)*.57]
+    }))
+  }).filter(([x,z])=>alleyClear(x,z)&&nearRoads.every(e=>closest(x,z,e)>e.margin**2))
+}
+
+// Low model kerb where the river-side verge turns. Stop its other edges
+// short of mapped entrances, so no edging ever crosses a walkable branch.
+export const seamAxis = [[956.3,43.02],[965.5,55.1],[970.7,68.9],[973.1,74.45]]
+export function seamKerb(){
+  const out=[]
+  for(let i=1;i<seamAxis.length;i++){
+    const [x,z]=seamAxis[i-1], [a,b]=seamAxis[i]
+    const n=Math.ceil(Math.hypot(a-x,b-z)/.46)
+    for(let j=0;j<n;j++)out.push([x+(a-x)*j/n,z+(b-z)*j/n])
+  }
+  out.push(seamAxis.at(-1))
+  return out.map(([x,z],i)=>{
+    const [a,b]=out[Math.max(0,i-1)],[c,d]=out[Math.min(out.length-1,i+1)]
+    const n=Math.hypot(c-a,d-b),nx=(b-d)/n,nz=(c-a)/n
+    return [[x+nx*1.0,z+nz*1.0],[x+nx*1.14,z+nz*1.14]]
+  })
+}
 
 // Free walking also respects fixtures outside the walking centreline. Reproduce
 // the existing landscape.js bench orientation (one draw per imported bench)
