@@ -1,0 +1,50 @@
+{
+  "status": "matched-short-18",
+  "resultFromProcess": "benchmark-matched",
+  "exit": 0,
+  "scene": "?walk=old-town&time=day#bridge",
+  "devicePixelRatio": 1,
+  "cssSize": [
+    1350,
+    875
+  ],
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "cameraMaxMatrixElementDelta": 0.0,
+  "sourceSHA256": {
+    "base": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6",
+    "preview": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2"
+  },
+  "order": [
+    "preview",
+    "base"
+  ],
+  "timeBudgetSeconds": {
+    "perArm": 65,
+    "internalScenario": 245,
+    "shell": 265
+  },
+  "scoredIntervalsPerArm": 18,
+  "warmupCallbacks": 4,
+  "measurements": {
+    "preview": {
+      "samples": 18,
+      "p95NearestRankMillis": 7349.699999999997,
+      "medianMs": 2049.9000000000015,
+      "observedIntervalTotalMs": 33165.3,
+      "meanDraws": 218.11111111111111,
+      "heapBytesSingleSample": 321688573,
+      "firstControlMsSingleLaunch": 23907,
+      "contextLosses": 0
+    },
+    "base": {
+      "samples": 18,
+      "p95NearestRankMillis": 6749.799999999999,
+      "medianMs": 58.350000000000364,
+      "observedIntervalTotalMs": 21899.1,
+      "meanDraws": 174.05555555555554,
+      "heapBytesSingleSample": 291189904,
+      "firstControlMsSingleLaunch": 19157,
+      "contextLosses": 0
+    }
+  }
+}
