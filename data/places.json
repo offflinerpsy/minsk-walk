@@ -465,5 +465,30 @@
     "photoCollection": "https://commons.wikimedia.org/wiki/Category:Opera_and_Ballet_Theatre,_Minsk",
     "photoTitle": "Minsk ParizhskoyKommuny1 001 4213.jpg",
     "photoAlt": "Центральный вход, широкая лестница и ступенчатый силуэт Большого театра."
+  },
+  {
+    "id": "gorky-park-gates",
+    "title": "Ворота парка Горького",
+    "lat": 53.906714,
+    "lon": 27.572961,
+    "address": "Парк Горького, вход с улицы Фрунзе, 2",
+    "district": "Свислочь",
+    "aliases": [
+      "Парадные ворота парка Горького",
+      "Парадны ўваход у парк Горкага",
+      "Центральный детский парк имени Горького"
+    ],
+    "text": "От пешеходного мостика со стороны цирка пройдите по аллее в центральный пролёт. Посмотрите из прохода, как опоры стоят в два ряда, затем рассмотрите балюстраду и две отдельно стоящие ротонды с площадки.",
+    "sources": [
+      "https://citydog.io/post/zaden-rekonstrukciya-park/",
+      "https://www.openstreetmap.org/node/1595007677",
+      "https://www.openstreetmap.org/way/167533238"
+    ],
+    "photo": "photos/gorky-park-gates.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+    "photoCredit": "EwgeniyK · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoTitle": "Минск-Беларусь-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA 56mm F1.4 DC DN - Contemporary 018.jpg",
+    "photoAlt": "Палевая надпись, балюстрада в двух планах, фонари и деревья перед воротами."
   }
 ]

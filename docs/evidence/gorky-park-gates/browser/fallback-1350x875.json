@@ -1,0 +1,560 @@
+{
+  "width": 1350,
+  "height": 875,
+  "mode": "fallback",
+  "success": true,
+  "profiles": [
+    [
+      "day",
+      "День"
+    ],
+    [
+      "night",
+      "Ночь"
+    ]
+  ],
+  "buildSha256": "efe630087c3c4cb6e626fa9360a44980655439f15570b45d4e5e166fd994d0da",
+  "runs": [
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=gorky-park-gates#gorky-park-gates",
+      "title": "Перед мостом",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "66ba3ecc5319fed8ed310b8b1f48c78b8e3addeb88f91cab6555b04a53edad64",
+      "overflow": false,
+      "pins": 1,
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
+        "sha": "8d015b8d2fe307410bdfbb659673cf5764cb02f730865be470a8fe0837292090",
+        "w": 1440,
+        "h": 1003
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=gorky-park-gates&angle=2#gorky-park-gates",
+      "title": "Середина мостика, к парку",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "01d75f7d5d25148aa86e117b2584a085c66700a36406d0ce01fe894154781550",
+      "overflow": false,
+      "pins": 1,
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
+        "sha": "8d015b8d2fe307410bdfbb659673cf5764cb02f730865be470a8fe0837292090",
+        "w": 1440,
+        "h": 1003
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=gorky-park-gates&angle=3#gorky-park-gates",
+      "title": "С аллеи к воротам",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "816e5fbd60b2b18af50127d446370eafe7fb983b965157a2f393330bf2973705",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-3.jpg",
+        "sha256": "db2e688532fa9cc853e5f6598886e07dd53b036a3c978ad0f2a2e46c5f7d790c",
+        "size": 130207
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "5c32de73e3fc19a55784e336ef9ab8eed89d2e966d4f6a7385c149c886859e58",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": true
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=gorky-park-gates&angle=4#gorky-park-gates",
+      "title": "Основание со стороны парка",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "1327daac2efe0e40acf18e7a96c4f1ce8e204cb53396ed6abde584f80afb8834",
+      "overflow": false,
+      "pins": 1,
+      "portalLabelPx": {
+        "x": 187.671875,
+        "y": 571,
+        "width": 106.65625,
+        "height": 25
+      },
+      "shot": {
+        "file": "fallback-1350x875-day-view-4.jpg",
+        "sha256": "fcafbd7ff9e19dd78d8b1b90b8da5044f1a6eb73ae67b1a0499081defe10adc8",
+        "size": 126207
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Gorky_park_gates.jpg",
+        "sha": "8fd7739a32b7d713a1a74198e2e5988f78335ecb942d57563748ff5df625a9c7",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=gorky-park-gates&angle=5#gorky-park-gates",
+      "title": "Между рядами, к аллее",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "95fd1d47664a23b5d705b42df5280ba8ff0c462696209e83d7abba64af6540b9",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-5.jpg",
+        "sha256": "81bdd0c71752a04d5865e53a86b0fd5ffb2d6c65faacab93636917e07f947908",
+        "size": 104925
+      },
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "177e8c504b4fab7b7800fe9282790053ce4ffd6bccb6000cd11c046c35fa508c",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=gorky-park-gates&angle=6#gorky-park-gates",
+      "title": "Фасад с площадки",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "d2e08c0d4cf8a3bb942b83192a13c5b2b20319c1fa3c6b63704cae55c9a8fcf5",
+      "overflow": false,
+      "pins": 1,
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Gorki_park,_Minsk14.JPG",
+        "sha": "a9a4a8619efcd6a3bb660a0791a1628527154e8ef0815ab84e7791ee2200cb30",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=gorky-park-gates&angle=7#gorky-park-gates",
+      "title": "Вдоль колоннады",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "2bf96807adee74a20d64e3c650b30e90ff9442ead627c92f311b6575efac3168",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-7.jpg",
+        "sha256": "d9b0844232c00ca40e8a7b96fa9c184e6ae2c7e8e045462704191375dc0b2a24",
+        "size": 120157
+      },
+      "pin": 8,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p20.jpg",
+        "sha": "24e5e07aede1dd07e1abc5f9cac379f137cfe8d2196f89ae3f03d965786fb6d5",
+        "w": 330,
+        "h": 220
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-park-gates&angle=8#gorky-park-gates",
+      "title": "Юго-восточная ротонда",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "166d912808b3e3889615cdbd0f6062a6397a5d26ef7ba99d8248cc6347627d3d",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-8.jpg",
+        "sha256": "f46ae14be112d62f2c5a920a24e2ddc8666470eefe793a96e2c5e3db770adf97",
+        "size": 122637
+      },
+      "pin": 10,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
+        "sha": "07702592013fb3774a88a28c5c280adfd25dd11b52ee70b4d59f047771d9e625",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=gorky-park-gates&angle=9#gorky-park-gates",
+      "title": "Северо-западная ротонда",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "f5821af35e5e460de48cb4f88daaf448a0e96bd73697fcfbd25daa08bb21ebb6",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-9.jpg",
+        "sha256": "7ada203beec3ee26493d455821689a63c4b53cf07c80fb2788fba5078ea4353b",
+        "size": 131246
+      },
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg",
+        "sha": "832b3b7dc620cd0001c094a6600306f6e43334255aa53398abdd26089921792c",
+        "w": 330,
+        "h": 495
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 10,
+      "angle": 10,
+      "hash": "?visit=gorky-park-gates&angle=10#gorky-park-gates",
+      "title": "Верхняя балюстрада с проспекта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "c139b14ec51cc6f6b2352ebb27ac806d19edd8e8d9ce1084f31099302f22f75d",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-10.jpg",
+        "sha256": "420431f86c5be9559c4dd52e5b0b427375c67aba88296a9a044aeef314abd722",
+        "size": 119838
+      },
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "177e8c504b4fab7b7800fe9282790053ce4ffd6bccb6000cd11c046c35fa508c",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=gorky-park-gates&time=night#gorky-park-gates",
+      "title": "Перед мостом",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "3939a531bf739f0ce5524a2e38055fb1a27e62c33206db28497220d1d03f17da",
+      "overflow": false,
+      "pins": 1,
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
+        "sha": "8d015b8d2fe307410bdfbb659673cf5764cb02f730865be470a8fe0837292090",
+        "w": 1440,
+        "h": 1003
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=gorky-park-gates&time=night&angle=2#gorky-park-gates",
+      "title": "Середина мостика, к парку",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "a4f74f17993fe8048dbc3c2e40c157e56d40c0930b86dff9f2e2e32c4db19ff2",
+      "overflow": false,
+      "pins": 1,
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
+        "sha": "8d015b8d2fe307410bdfbb659673cf5764cb02f730865be470a8fe0837292090",
+        "w": 1440,
+        "h": 1003
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=gorky-park-gates&time=night&angle=3#gorky-park-gates",
+      "title": "С аллеи к воротам",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "e5f0f2fb7cbbaeba3aca9c92d2d8314dbd9b5a3ed3336ea02d0d96b0be263e93",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-3.jpg",
+        "sha256": "f0fd55521f2341030aeb2d1cbb47ec66dfbde39afc6476a05a793d93ef2567a2",
+        "size": 104454
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "5c32de73e3fc19a55784e336ef9ab8eed89d2e966d4f6a7385c149c886859e58",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=gorky-park-gates&time=night&angle=4#gorky-park-gates",
+      "title": "Основание со стороны парка",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "0bd2423f52707cc1d466b3c61a032f1d2ae9126794f4f58da2a020945abb3720",
+      "overflow": false,
+      "pins": 1,
+      "portalLabelPx": {
+        "x": 187.671875,
+        "y": 571,
+        "width": 106.65625,
+        "height": 25
+      },
+      "shot": {
+        "file": "fallback-1350x875-night-view-4.jpg",
+        "sha256": "12102481bf03497744c8cf5a154444c6e12fb6900a568b3f612442e05374e303",
+        "size": 105938
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Gorky_park_gates.jpg",
+        "sha": "8fd7739a32b7d713a1a74198e2e5988f78335ecb942d57563748ff5df625a9c7",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=gorky-park-gates&time=night&angle=5#gorky-park-gates",
+      "title": "Между рядами, к аллее",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "199607fde47183b14e2aee71407ff345bb7a4dc52ce6b5f214e27f7b2936a172",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-5.jpg",
+        "sha256": "14896c6128988646a9edf472a0541a273e3e91967415a06459852ce91d36158b",
+        "size": 95761
+      },
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "177e8c504b4fab7b7800fe9282790053ce4ffd6bccb6000cd11c046c35fa508c",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=gorky-park-gates&time=night&angle=6#gorky-park-gates",
+      "title": "Фасад с площадки",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "741e6a64d1418a38599b4fb703fce94fca488954ba113468906202a48b204c20",
+      "overflow": false,
+      "pins": 1,
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Gorki_park,_Minsk14.JPG",
+        "sha": "a9a4a8619efcd6a3bb660a0791a1628527154e8ef0815ab84e7791ee2200cb30",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=gorky-park-gates&time=night&angle=7#gorky-park-gates",
+      "title": "Вдоль колоннады",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "56b872d600b1f65a7c15d5747582127a8bcabf7146730ac72b6b79b45b22b684",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-7.jpg",
+        "sha256": "6ec167149aa0a70cbf46d1845940ba29e1b87b8387fd3c62eda04983bf221079",
+        "size": 101188
+      },
+      "pin": 8,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p20.jpg",
+        "sha": "24e5e07aede1dd07e1abc5f9cac379f137cfe8d2196f89ae3f03d965786fb6d5",
+        "w": 330,
+        "h": 220
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-park-gates&time=night&angle=8#gorky-park-gates",
+      "title": "Юго-восточная ротонда",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "06519827deffa2b9021adff870407997b0c64f37ed6761bd1d4e7aeb3388ad83",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-8.jpg",
+        "sha256": "9652a3d308857b2de69376ef8af8f382bd967180e70c1076251db60e8efa8c4e",
+        "size": 101359
+      },
+      "pin": 10,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
+        "sha": "07702592013fb3774a88a28c5c280adfd25dd11b52ee70b4d59f047771d9e625",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=gorky-park-gates&time=night&angle=9#gorky-park-gates",
+      "title": "Северо-западная ротонда",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "6b0599e6b835a3c5adfe2acbc0e19ef95d07cdb424f834858f568b1a0cab71fd",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-9.jpg",
+        "sha256": "80f18360f43305193d9f2506b9616eb5448db9fa6cc961d1041689d225c990e2",
+        "size": 109277
+      },
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg",
+        "sha": "832b3b7dc620cd0001c094a6600306f6e43334255aa53398abdd26089921792c",
+        "w": 330,
+        "h": 495
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 10,
+      "angle": 10,
+      "hash": "?visit=gorky-park-gates&time=night&angle=10#gorky-park-gates",
+      "title": "Верхняя балюстрада с проспекта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "b215023a4d6f94a8ec42d9a4bc0715e240ce957baec49227fb98b02730ed2e37",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-10.jpg",
+        "sha256": "3e60a5ccfd35abf60935f3bc68ff2566a67e611c177974f4e202c28219c88c9b",
+        "size": 104378
+      },
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "177e8c504b4fab7b7800fe9282790053ce4ffd6bccb6000cd11c046c35fa508c",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    }
+  ],
+  "errors": [],
+  "engine": "159.0.8154.112",
+  "renderer": null,
+  "routeBefore": {
+    "url": "?walk=gorky-park-gates#gorky-park-gates",
+    "d": 307.923300009589,
+    "phase": null,
+    "step": "Остановка 3 из 6",
+    "matrix": null,
+    "tile": "e3d70117dc082bffed839f3fcc1acf158c7d9c67334181056d7a6b1e25478301"
+  },
+  "routeAfter": {
+    "url": "?walk=gorky-park-gates#gorky-park-gates",
+    "d": 307.923300009589,
+    "phase": null,
+    "step": "Остановка 3 из 6",
+    "matrix": null,
+    "tile": "e3d70117dc082bffed839f3fcc1acf158c7d9c67334181056d7a6b1e25478301"
+  }
+}

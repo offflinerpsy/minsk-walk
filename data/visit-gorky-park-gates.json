@@ -1,0 +1,325 @@
+{
+  "id": "gorky-park-gates",
+  "intro": "Начните на общем с цирком пешеходном мостике. Из парка пройдите по аллее к воротам, сравните два ряда колонн, выйдите на площадку и отдельно рассмотрите обе ротонды.",
+  "sources": [
+    {
+      "title": "Минскстрой: реставрация парадного входа в 2022 году",
+      "url": "https://t.me/minskstroybelarus/2604"
+    },
+    {
+      "title": "Мастер работ Владимир Трифонов о штукатурке, лепнине и вывеске",
+      "url": "https://citydog.io/post/zaden-rekonstrukciya-park/"
+    },
+    {
+      "title": "Гай Пикарда: исторический путеводитель, с. 185",
+      "url": "https://files.knihi.com/Knihi/uploaded06/Guy_Picarda.Minsk_A_Historical_Guide_and_Short_Administrative_professional_and_Commercial_Directory.pdf#page=185"
+    },
+    {
+      "title": "OpenStreetMap: портал и узел 1595007677",
+      "url": "https://www.openstreetmap.org/node/1595007677"
+    },
+    {
+      "title": "OpenStreetMap: пешеходный мост 167533238",
+      "url": "https://www.openstreetmap.org/way/167533238"
+    },
+    {
+      "title": "Никита Майков, 25.06.2026: фасад и надпись (права закрыты, нужна сеть)",
+      "url": "https://lori.ru/58535269"
+    },
+    {
+      "title": "OpenStreetMap: ограда 80436490 и открытый центральный проход",
+      "url": "https://www.openstreetmap.org/way/80436490"
+    },
+    {
+      "title": "OpenStreetMap: северо-западная ротонда 1144853023",
+      "url": "https://www.openstreetmap.org/way/1144853023"
+    },
+    {
+      "title": "OpenStreetMap: юго-восточная ротонда 1144927252",
+      "url": "https://www.openstreetmap.org/way/1144927252"
+    },
+    {
+      "title": "OpenStreetMap: подход к основанию 1183491159",
+      "url": "https://www.openstreetmap.org/way/1183491159"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Мост со стороны цирка",
+      "text": "Узнайте металлический пешеходный мост по мощению и перилам. Встречная дорожка за мостом уводит на аллею; по транспортному мосту эта прогулка не идёт.",
+      "source": 4,
+      "illustration": "gallery/gorky-bridge.jpg",
+      "also": []
+    },
+    {
+      "title": "Архитектура входа",
+      "text": "Проект Белгоспроекта под руководством Георгия Заборского датируют 1952 годом; путеводитель Пикарда относит сооружение к 1954-му. Смотрите с площади на две линии по шесть колонн и на отдельно стоящие круглые павильоны.",
+      "source": 1,
+      "illustration": "gallery/gorky-old-front.jpg",
+      "also": [
+        2,
+        3,
+        7,
+        8
+      ]
+    },
+    {
+      "title": "Реставрация и современный вид",
+      "text": "При реставрации 2022 года вернули штукатурку и лепной декор, обновили металлические детали, а вывеску заменили с учётом исторической окраски. На открытых фото 2025 года видна светлая надпись со стороны улицы и тыльная сторона без неё.",
+      "source": 1,
+      "illustration": "photos/gorky-park-gates.jpg",
+      "also": [
+        5
+      ]
+    },
+    {
+      "title": "Пройти и обернуться",
+      "text": "Держитесь центральной оси там, где металлические панели ограничивают боковые пролёты. С аллеи хорошо читается ширина прохода и просвет до второй линии опор. Показ моделей ступеней и освещения не заменяет проверку фактического режима работы парка.",
+      "source": 6,
+      "illustration": "gallery/gorky-reverse-2025.jpg",
+      "also": [
+        3,
+        9
+      ]
+    }
+  ],
+  "views": [
+    {
+      "title": "Перед мостом",
+      "detail": "Идите по пешеходному мосту. В сторону цирка здесь не виден купол: обзор закрывают здания за набережной.",
+      "pose": [
+        891.80523,
+        284.07099,
+        1.77,
+        910.61514,
+        295.93557,
+        1.1
+      ],
+      "match": "gallery/gorky-bridge.jpg"
+    },
+    {
+      "title": "Середина мостика, к парку",
+      "detail": "Это та же точка, что в конце маршрута от цирка. Теперь направление меняется: справа берег и дорожка парка.",
+      "pose": [
+        901.21019,
+        290.00328,
+        1.77,
+        916.94205,
+        300.22062,
+        1.12
+      ],
+      "match": "gallery/gorky-bridge.jpg",
+      "referenceOnly": true
+    },
+    {
+      "title": "С аллеи к воротам",
+      "detail": "На оси дорожки видны два ряда опор. По мере приближения вазы перестают сливаться с деревьями.",
+      "pose": [
+        1025.09949,
+        50.06185,
+        1.77,
+        1049.9372,
+        30.8314,
+        6.7
+      ],
+      "match": "gallery/gorky-reverse-2025.jpg",
+      "referenceOnly": true
+    },
+    {
+      "title": "Основание со стороны парка",
+      "detail": "Посмотрите, где мощение подходит к лестнице. Между средними опорами можно пройти; в боковые пролёты ведёт ограда, а не второй сквозной маршрут.",
+      "pose": [
+        1042.9398,
+        36.3153,
+        1.77,
+        1048.8754,
+        31.6488,
+        2.75
+      ],
+      "match": "gallery/gorky-reverse.jpg"
+    },
+    {
+      "title": "Между рядами, к аллее",
+      "detail": "Повернитесь к парку. Капители передают нагрузку на стойки; шаг рядов различим из прохода. Узкие боковые пролёты перекрыты решёткой.",
+      "pose": [
+        1050.9674,
+        30.0384,
+        1.77,
+        1035.1669,
+        42.2018,
+        1.98
+      ],
+      "match": "photos/gorky-park-gates.jpg",
+      "referenceOnly": true
+    },
+    {
+      "title": "Фасад с площадки",
+      "detail": "Перед вами не сплошная арка: шесть опор в ряду, венчающая балюстрада и вазы. Цвет старой вывески не переносим в современный вид.",
+      "pose": [
+        1072.3344,
+        7.5323,
+        1.77,
+        1050.1031,
+        30.9813,
+        6.15
+      ],
+      "match": "gallery/gorky-old-front.jpg"
+    },
+    {
+      "title": "Вдоль колоннады",
+      "detail": "Если смотреть от юго-восточного края, виден широкий каменный пилон, кронштейны капителей и просвет до второго ряда.",
+      "pose": [
+        1076.9919,
+        40.7464,
+        1.77,
+        1052.1053,
+        30.6642,
+        5.9
+      ],
+      "match": "gallery/gorky-colonnade.jpg"
+    },
+    {
+      "title": "Юго-восточная ротонда",
+      "detail": "Отдельный павильон справа не соединён с портиком. Видна дуга металлического купола над шестью колоннами.",
+      "pose": [
+        1078.5312,
+        41.33682,
+        1.77,
+        1071.7115,
+        48.3953,
+        3.75
+      ],
+      "match": "gallery/gorky-east-rotunda.jpg"
+    },
+    {
+      "title": "Северо-западная ротонда",
+      "detail": "Отсюда видно всю северо-западную ротонду: от каменного основания до металлического купола. Сравните вынос карниза, отдельно стоящие опоры и линию ограды.",
+      "pose": [
+        1041.2549,
+        -6.0233,
+        1.77,
+        1037.3066,
+        7.9322,
+        3.19
+      ],
+      "match": "gallery/gorky-north-rotunda.jpg"
+    },
+    {
+      "title": "Верхняя балюстрада с проспекта",
+      "detail": "Вазы, балясины и светлая надпись различимы в современном косом кадре. Ночной вид показывает модель, а не заявленный режим подсветки в городе.",
+      "pose": [
+        1061.4283,
+        11.8896,
+        1.77,
+        1052.0331,
+        29.849,
+        9.25
+      ],
+      "match": "photos/gorky-park-gates.jpg"
+    }
+  ],
+  "photos": [
+    {
+      "photo": "gallery/gorky-bridge.jpg",
+      "alt": "Металлические перила и мощение настоящего пешеходного моста.",
+      "title": "На пешеходном мосту в парк",
+      "caption": "Металлические перила и мощение настоящего пешеходного моста.",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
+      "credit": "Bestalex",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "photo": "gallery/gorky-old-front.jpg",
+      "alt": "Портик целиком с двумя отдельно стоящими ротондами; цветная вывеска на старом фото.",
+      "title": "Общий вид с улицы до реставрации",
+      "caption": "Портик целиком с двумя отдельно стоящими ротондами; цветная вывеска на старом фото.",
+      "source": "https://commons.wikimedia.org/wiki/File:Gorki_park,_Minsk14.JPG",
+      "credit": "Gruszecki",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "photo": "gallery/gorky-reverse.jpg",
+      "alt": "Два боковых пилона; в ограде открыт промежуток посередине.",
+      "title": "Обратный вид из парка в феврале 2012 года",
+      "caption": "Два боковых пилона; в ограде открыт промежуток посередине.",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Gorky_park_gates.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "photo": "gallery/gorky-reverse-2025.jpg",
+      "alt": "Вазы и центральный пролёт за деревьями, тыльная сторона не несёт уличную вывеску.",
+      "title": "Обратный вид из парка 8 августа 2025 года",
+      "caption": "Вазы и центральный пролёт за деревьями, тыльная сторона не несёт уличную вывеску.",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+      "credit": "EwgeniyK",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "photo": "gallery/gorky-east-rotunda.jpg",
+      "alt": "Отдельный павильон: шесть опор, каменный карниз, купол из металла.",
+      "title": "Юго-восточная ротонда",
+      "caption": "Отдельный павильон: шесть опор, каменный карниз, купол из металла.",
+      "source": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "photo": "gallery/gorky-north-rotunda.jpg",
+      "alt": "Северо-западный павильон: нижний тяжёлый пояс и вынос крыши.",
+      "title": "Северо-западная ротонда",
+      "caption": "Северо-западный павильон: нижний тяжёлый пояс и вынос крыши.",
+      "source": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "photo": "gallery/gorky-colonnade.jpg",
+      "alt": "Косой вид на ближний пилон, базы, капители и следующий ряд.",
+      "title": "Колонны и глубина портика",
+      "caption": "Косой вид на ближний пилон, базы, капители и следующий ряд.",
+      "source": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p20.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "photo": "gallery/gorky-park-dusk-history.jpg",
+      "alt": "Тёплое освещение ворот и временные праздничные гирлянды в 2011 году.",
+      "title": "Ночное фото 2011 года",
+      "caption": "Тёплое освещение ворот и временные праздничные гирлянды в 2011 году.",
+      "source": "https://commons.wikimedia.org/wiki/File:Gorky_park_entrance_2011_winter_by_shakko.jpg",
+      "credit": "shakko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "photo": "gallery/gorky-park-riverwalk.jpg",
+      "alt": "Мощёная пешеходная дорожка слева и отдельная велополоса справа у Свислочи в 2015 году.",
+      "title": "Путеводный вид набережной",
+      "caption": "Мощёная пешеходная дорожка слева и отдельная велополоса справа у Свислочи в 2015 году.",
+      "source": "https://commons.wikimedia.org/wiki/File:Walking_and_cycling_paths,_Minsk_01.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Пешеходный мост через Свислочь, 04:50 · откроется в сети",
+      "publisher": "Walks for You · 26.07.2026 · сверена раскадровка",
+      "url": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=290s"
+    },
+    {
+      "title": "Ворота, 16:06 · отметка публикатора · откроется в сети",
+      "publisher": "Уютные дома · снято 10.10.2026 · опубликовано 03.11.2026",
+      "url": "https://rutube.ru/video/3f7a65df290f5883c248908c04b3b5bb/?t=966"
+    }
+  ]
+}

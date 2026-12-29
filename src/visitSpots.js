@@ -1,9 +1,23 @@
 import { PerspectiveCamera, Vector3 } from 'three'
-import { ground } from './geo.js'
+import { ground, surface } from './geo.js'
+import { gateAt } from './gorkyGround.js'
 
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
+const park = (u,v,h) => [...gateAt(u,v),h]
 export const locations = {
+  'gorky-park-gates': {
+    1: [{ label:'К середине моста',to:2,at:[906.23,293.14,.74] }],
+    2: [{ label:'К воротам',to:3,at:[916.94,300.22,1.27] }],
+    3: [{ label:'К основанию',to:4,at:park(0,-2.20,1.25) }],
+    4: [{ label:'Сквозь ворота',to:5,at:park(-2.55,-.65,1.11) }],
+    5: [{ label:'К аллее',to:3,at:park(0,-9.00,1.77) }],
+    6: [{ label:'Глубина портика',to:7,at:park(8.6,3.80,6.29) }],
+    7: [{ label:'Отдельная ротонда',to:8,at:park(18.4,7.28,4.70) }],
+    8: [{ label:'К балюстраде',to:10,at:park(29.22,9.83,1.35) }],
+    9: [{ label:'Общий фасад',to:6,at:park(-25.2,8.6,1.0) }],
+    10: [{ label:'Вдоль колонн',to:7,at:park(1.8,3.82,7.47) }],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },
@@ -45,25 +59,25 @@ export const locations = {
     ],
   },
 }
-const point = ([x, z, h]) => new Vector3(x, ground(x, z) + h, z)
-export function stillLens(pose) {
+const point = ([x, z, h], terrain = ground) => new Vector3(x, terrain(x, z) + h, z)
+export function stillLens(pose, terrain = ground) {
   // Match the postcards rendered by world.js, including the ground height
   // under each end of the sightline.
   const c = new PerspectiveCamera(55, 1.6, 0.18, 1370)
-  c.position.copy(point(pose))
-  c.lookAt(point(pose.slice(3)))
+  c.position.copy(point(pose, terrain))
+  c.lookAt(point(pose.slice(3), terrain))
   c.updateMatrixWorld()
   return c
 }
 export function projectSpot(v, spot, camera) {
-  return point(spot.at ?? v.views[(spot.via ?? spot.to) - 1].pose.slice(3)).project(camera)
+  return point(spot.at ?? v.views[(spot.via ?? spot.to) - 1].pose.slice(3), v.id === 'gorky-park-gates' ? surface : ground).project(camera)
 }
 
 export function placeSpots(host, v, index, camera, choose) {
   host.replaceChildren()
   const spots = locations[v.id]?.[index + 1]
   if (!spots) return
-  const lens = camera ?? stillLens(v.views[index].pose)
+  const lens = camera ?? stillLens(v.views[index].pose, v.id === 'gorky-park-gates' ? surface : ground)
   lens.updateMatrixWorld()
   const width = host.clientWidth,
     height = host.clientHeight

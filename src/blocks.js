@@ -6,6 +6,7 @@ import { avenueElevation } from './avenueBuildings.js'
 import { avenueLight, avenueWash } from './avenueDetail.js'
 import { prospect } from './prospect.js'
 import * as T from 'three'
+import { gorkyReplacementIds } from './gorkyGround.js'
 import { city, rand, ground } from './geo.js'
 import { bay, facadeMaterial } from './facades.js'
 import { landmark } from './landmarks.js'
@@ -725,7 +726,7 @@ export function blocks(scene, skies, clock = { value: 0 }) {
   const sets = new Map(),
     studies = new T.Group()
   for (const b of city.buildings) {
-    if (replaced.has(b[0])) continue
+    if (replaced.has(b[0]) || gorkyReplacementIds.has(b[0])) continue
     const id = b[0],
       cx = b.cx,
       cz = b.cz

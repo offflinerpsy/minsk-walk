@@ -1,0 +1,302 @@
+{
+  "routeLengthM": 371.79981417494696,
+  "routePoints": 21,
+  "cameraEye": 1.77,
+  "stairsHeightOsmTag": 0.75,
+  "countModelledStairRisers": 5,
+  "columnRows": [
+    [
+      3.10245,
+      3.19309,
+      3.17533,
+      3.12255,
+      3.15696
+    ],
+    [
+      3.13879,
+      3.20118,
+      3.08094,
+      3.12729,
+      3.14762
+    ]
+  ],
+  "rowSeparationM": [
+    3.48637,
+    3.48189,
+    3.48326,
+    3.45644,
+    3.46107,
+    3.32731
+  ],
+  "openClearWidthM": [
+    1.36533,
+    1.27094
+  ],
+  "sidePathSamples": 1452,
+  "urnsPerModeledRoofLine": 10,
+  "fixedIronBaySections": 2,
+  "throughRoutes": [
+    {
+      "dir": 1,
+      "lateralM": -0.34,
+      "steps": 6761,
+      "bridgeSteps": 404,
+      "maxStepM": 0.150817
+    },
+    {
+      "dir": -1,
+      "lateralM": -0.34,
+      "steps": 6761,
+      "bridgeSteps": 404,
+      "maxStepM": 0.150821
+    },
+    {
+      "dir": 1,
+      "lateralM": -0.2,
+      "steps": 6761,
+      "bridgeSteps": 404,
+      "maxStepM": 0.150907
+    },
+    {
+      "dir": -1,
+      "lateralM": -0.2,
+      "steps": 6761,
+      "bridgeSteps": 404,
+      "maxStepM": 0.150912
+    },
+    {
+      "dir": 1,
+      "lateralM": 0,
+      "steps": 6761,
+      "bridgeSteps": 404,
+      "maxStepM": 0.151037
+    },
+    {
+      "dir": -1,
+      "lateralM": 0,
+      "steps": 6761,
+      "bridgeSteps": 404,
+      "maxStepM": 0.151042
+    },
+    {
+      "dir": 1,
+      "lateralM": 0.2,
+      "steps": 6761,
+      "bridgeSteps": 404,
+      "maxStepM": 0.151166
+    },
+    {
+      "dir": -1,
+      "lateralM": 0.2,
+      "steps": 6761,
+      "bridgeSteps": 404,
+      "maxStepM": 0.151171
+    },
+    {
+      "dir": 1,
+      "lateralM": 0.34,
+      "steps": 6761,
+      "bridgeSteps": 405,
+      "maxStepM": 0.151257
+    },
+    {
+      "dir": -1,
+      "lateralM": 0.34,
+      "steps": 6761,
+      "bridgeSteps": 405,
+      "maxStepM": 0.151262
+    }
+  ],
+  "blockedSamples": 946,
+  "maxStepM": 0.151262,
+  "rays": 1767,
+  "maxSupportDeltaM": 0.016191,
+  "reach": [
+    {
+      "number": 1,
+      "camera": [
+        891.80523,
+        284.07099,
+        1.77
+      ],
+      "latlon": [
+        53.9044477,
+        27.5705739
+      ],
+      "direction": 122.242179,
+      "eyeAboveModel": 1.77,
+      "photo": "gallery/gorky-bridge.jpg",
+      "referenceOnly": false
+    },
+    {
+      "number": 2,
+      "camera": [
+        901.21019,
+        290.00328,
+        1.77
+      ],
+      "latlon": [
+        53.904394399999994,
+        27.5707170500761
+      ],
+      "direction": 123.002435,
+      "eyeAboveModel": 1.77,
+      "photo": "gallery/gorky-bridge.jpg",
+      "referenceOnly": true
+    },
+    {
+      "number": 3,
+      "camera": [
+        1025.09949,
+        50.06185,
+        1.77
+      ],
+      "latlon": [
+        53.9065502079964,
+        27.572602731963467
+      ],
+      "direction": 52.251384,
+      "eyeAboveModel": 1.77,
+      "photo": "gallery/gorky-reverse-2025.jpg",
+      "referenceOnly": true
+    },
+    {
+      "number": 4,
+      "camera": [
+        1042.9398,
+        36.3153,
+        1.77
+      ],
+      "latlon": [
+        53.90667371698113,
+        27.5728742739726
+      ],
+      "direction": 51.825981,
+      "eyeAboveModel": 1.77,
+      "photo": "gallery/gorky-reverse.jpg",
+      "referenceOnly": false
+    },
+    {
+      "number": 5,
+      "camera": [
+        1050.9674,
+        30.0384,
+        1.77
+      ],
+      "latlon": [
+        53.906730113207544,
+        27.572996459665145
+      ],
+      "direction": 232.410525,
+      "eyeAboveModel": 1.77,
+      "photo": "photos/gorky-park-gates.jpg",
+      "referenceOnly": true
+    },
+    {
+      "number": 6,
+      "camera": [
+        1072.3344,
+        7.5323,
+        1.77
+      ],
+      "latlon": [
+        53.9069323243486,
+        27.573321680365297
+      ],
+      "direction": 223.473028,
+      "eyeAboveModel": 1.77,
+      "photo": "gallery/gorky-old-front.jpg",
+      "referenceOnly": false
+    },
+    {
+      "number": 7,
+      "camera": [
+        1076.9919,
+        40.7464,
+        1.77
+      ],
+      "latlon": [
+        53.906633904761904,
+        27.573392570776253
+      ],
+      "direction": 292.054132,
+      "eyeAboveModel": 1.77,
+      "photo": "gallery/gorky-colonnade.jpg",
+      "referenceOnly": false
+    },
+    {
+      "number": 8,
+      "camera": [
+        1078.5312,
+        41.33682,
+        1.77
+      ],
+      "latlon": [
+        53.9066286,
+        27.573415999999998
+      ],
+      "direction": 224.014299,
+      "eyeAboveModel": 1.77,
+      "photo": "gallery/gorky-east-rotunda.jpg",
+      "referenceOnly": false
+    },
+    {
+      "number": 9,
+      "camera": [
+        1041.2549,
+        -6.0233,
+        1.77
+      ],
+      "latlon": [
+        53.90705411769991,
+        27.572848628614913
+      ],
+      "direction": 195.797307,
+      "eyeAboveModel": 1.77,
+      "photo": "gallery/gorky-north-rotunda.jpg",
+      "referenceOnly": false
+    },
+    {
+      "number": 10,
+      "camera": [
+        1061.4283,
+        11.8896,
+        1.77
+      ],
+      "latlon": [
+        53.90689317520215,
+        27.573155681887364
+      ],
+      "direction": 207.615664,
+      "eyeAboveModel": 1.77,
+      "photo": "photos/gorky-park-gates.jpg",
+      "referenceOnly": false
+    }
+  ],
+  "shared18": {
+    "xz": [
+      901.21019,
+      290.00328
+    ],
+    "latlon": [
+      53.904394399999994,
+      27.5707170500761
+    ],
+    "phaseIndependentHeight": 0.029707766664500923,
+    "axisBearing": 122.242179,
+    "gapXZFrom18M": 0.000745,
+    "bridgeLengthM": 22.239177,
+    "deltaSupportFrom18BaselineM": 0
+  },
+  "hero": {
+    "hero": "photos/gorky-park-gates.jpg",
+    "latitude": 53.906714,
+    "longitude": 27.572961
+  },
+  "geometry": {
+    "meshBatches": 23,
+    "triangles": 139478
+  },
+  "sourceGzipSHA256": "f21b1c392d700b52f1a4515640b10d5b41358699fbbf59bb273ccd984be56515",
+  "photos": 10
+}
