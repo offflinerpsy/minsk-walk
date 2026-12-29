@@ -1,0 +1,936 @@
+{
+  "scope": "Offline re-created geometric proof on verified source bytes; not a browser/live/build receipt or a new Git HEAD.",
+  "length": 1648.043096369146,
+  "vertices": 125,
+  "probes": 27836,
+  "swept": 27834,
+  "maxStepY": 0.021271199189640502,
+  "railDenied": 1060,
+  "sideWaterDenied": 184,
+  "water": 980,
+  "crossings": [
+    1428255315,
+    1428255316,
+    258255181
+  ],
+  "bad": [],
+  "stops": [
+    {
+      "id": "music",
+      "index": 0,
+      "hint": "Спуск к Зыбицкой. Ступени дома №3 остаются боковой деталью.",
+      "target": [
+        67.1,
+        266.5,
+        1.1
+      ],
+      "poster": 1,
+      "x": 58.5,
+      "z": 271.3,
+      "lat": 53.90456244384546,
+      "lon": 27.5578904109589,
+      "eye": 11.799472000000005,
+      "d": 0
+    },
+    {
+      "id": "zybitskaya",
+      "index": 40,
+      "hint": "К Свислочи и переправе у Немиги, не на Горбатый мост.",
+      "target": [
+        82,
+        114.8,
+        1.9
+      ],
+      "poster": 2,
+      "x": 77.2,
+      "z": 112.96,
+      "lat": 53.90598508535489,
+      "lon": 27.55817503805175,
+      "eye": 5.108879999999995,
+      "d": 553.0903647985177
+    },
+    {
+      "id": "trinity",
+      "index": 71,
+      "hint": "Нижняя набережная. К музею по улице, вокруг ограды.",
+      "target": [
+        -125,
+        -93,
+        2.7
+      ],
+      "poster": 2,
+      "x": -148.72,
+      "z": -75.24,
+      "lat": 53.90767601078167,
+      "lon": 27.55473637747336,
+      "eye": 1.9925966080000048,
+      "d": 992.4543052847786
+    },
+    {
+      "id": "bogdanovich",
+      "index": 95,
+      "hint": "Музей и двор, не утраченный дом рождения поэта.",
+      "target": [
+        -53,
+        -118.6,
+        2.7
+      ],
+      "poster": 5,
+      "x": -44.25,
+      "z": -113.72,
+      "lat": 53.908021743036834,
+      "lon": 27.556326484018264,
+      "eye": 6.473520000000004,
+      "d": 1257.0834399025116
+    },
+    {
+      "id": "bridge",
+      "index": 118,
+      "hint": "Горбатый мост: над водой идите по настилу на гребень.",
+      "target": [
+        -96.3,
+        -305.05,
+        2.45
+      ],
+      "poster": 2,
+      "x": -71.2,
+      "z": -296.7,
+      "lat": 53.90966576819407,
+      "lon": 27.555916286149163,
+      "eye": 2.3640256000000033,
+      "d": 1572.0819506141659
+    },
+    {
+      "id": "island",
+      "index": 124,
+      "hint": "Выход на дорожку острова; обратно по тому же мосту.",
+      "target": [
+        -151.79,
+        -321.57,
+        5.5
+      ],
+      "poster": 4,
+      "x": -140.38,
+      "z": -302.38,
+      "lat": 53.909716801437554,
+      "lon": 27.55486331811263,
+      "eye": 1.8930399999999996,
+      "d": 1648.043096369146
+    }
+  ],
+  "legs": [
+    {
+      "path": [
+        [
+          58.5,
+          271.3
+        ],
+        [
+          63.4,
+          271.6
+        ],
+        [
+          112.8,
+          258.2
+        ],
+        [
+          123.7,
+          252.1
+        ],
+        [
+          133,
+          245
+        ]
+      ],
+      "details": [
+        {
+          "osm": null,
+          "name": "Музыкальный переулок",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "Музыкальный переулок",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "Музыкальный переулок",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "Музыкальный переулок",
+          "bridge": null
+        }
+      ]
+    },
+    {
+      "path": [
+        [
+          133,
+          245
+        ],
+        [
+          133.41982129672502,
+          245.53257330213117
+        ],
+        [
+          154.9,
+          228.6
+        ],
+        [
+          155.9,
+          227.8
+        ],
+        [
+          156.9,
+          226.9
+        ],
+        [
+          177.7,
+          208.4
+        ],
+        [
+          180.1,
+          208.4
+        ],
+        [
+          190.4,
+          209.9
+        ],
+        [
+          193.8,
+          210
+        ],
+        [
+          194.1,
+          204.4
+        ]
+      ],
+      "details": [
+        {
+          "connector": "camera approach on exterior pavement"
+        },
+        {
+          "osm": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        }
+      ]
+    },
+    {
+      "path": [
+        [
+          194.1,
+          204.4
+        ],
+        [
+          193.8,
+          210
+        ],
+        [
+          190.4,
+          209.9
+        ],
+        [
+          180.1,
+          208.4
+        ],
+        [
+          177.7,
+          208.4
+        ],
+        [
+          156.9,
+          226.9
+        ],
+        [
+          155.9,
+          227.8
+        ],
+        [
+          154.9,
+          228.6
+        ],
+        [
+          133.41982129672502,
+          245.53257330213117
+        ],
+        [
+          133,
+          245
+        ],
+        [
+          123.7,
+          252.1
+        ],
+        [
+          122.1,
+          245.2
+        ],
+        [
+          123,
+          240.3
+        ],
+        [
+          122.2,
+          231.3
+        ],
+        [
+          128.8,
+          225.7
+        ],
+        [
+          127,
+          206.5
+        ],
+        [
+          143.2,
+          202.5
+        ],
+        [
+          156.8,
+          221.3
+        ],
+        [
+          157.9,
+          222.2
+        ],
+        [
+          169.6,
+          208.7
+        ],
+        [
+          175.5,
+          202.1
+        ],
+        [
+          179.1,
+          201.6
+        ],
+        [
+          181.1,
+          199.1
+        ],
+        [
+          204.9,
+          173.2
+        ],
+        [
+          115.1,
+          129
+        ],
+        [
+          81.5,
+          113.7
+        ],
+        [
+          77.20575272104685,
+          112.92800048917697
+        ],
+        [
+          77.2,
+          112.96
+        ]
+      ],
+      "details": [
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null
+        },
+        {
+          "connector": "camera approach on exterior pavement"
+        },
+        {
+          "osm": null,
+          "name": "Музыкальный переулок",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null
+        },
+        {
+          "connector": "camera approach on exterior pavement"
+        }
+      ]
+    },
+    {
+      "path": [
+        [
+          -148.72,
+          -75.24
+        ],
+        [
+          -148.7184049404967,
+          -75.24072093084895
+        ],
+        [
+          -148.7,
+          -75.2
+        ],
+        [
+          -139.5,
+          -58
+        ],
+        [
+          -128.2,
+          -40.4
+        ],
+        [
+          -121.8,
+          -33.7
+        ],
+        [
+          -118.45517988260521,
+          -29.805673720461783
+        ],
+        [
+          -118.52,
+          -29.75
+        ],
+        [
+          -118.5,
+          -29.8
+        ],
+        [
+          -113.4,
+          -33.7
+        ],
+        [
+          -129.4,
+          -58.6
+        ],
+        [
+          -127.6,
+          -60.5
+        ],
+        [
+          -109,
+          -38.2
+        ],
+        [
+          -93.2,
+          -26.5
+        ],
+        [
+          -77.1,
+          -57.5
+        ],
+        [
+          -69.7,
+          -71
+        ],
+        [
+          -68.3,
+          -73.9
+        ],
+        [
+          -66,
+          -80
+        ],
+        [
+          -67.9,
+          -81
+        ],
+        [
+          -72,
+          -83.1
+        ],
+        [
+          -75,
+          -84.7
+        ],
+        [
+          -67.6,
+          -99.6
+        ],
+        [
+          -40.4,
+          -113.3
+        ]
+      ],
+      "details": [
+        {
+          "connector": "camera approach on exterior pavement"
+        },
+        {
+          "osm": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null
+        },
+        {
+          "connector": "camera approach on exterior pavement"
+        },
+        {
+          "connector": "camera approach on exterior pavement"
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        }
+      ]
+    },
+    {
+      "path": [
+        [
+          -40.4,
+          -113.3
+        ],
+        [
+          -43.648,
+          -114.92399999999999
+        ],
+        [
+          -44.25,
+          -113.72
+        ]
+      ],
+      "details": [
+        {
+          "osm": null
+        },
+        {
+          "connector": "camera approach on exterior pavement"
+        }
+      ]
+    },
+    {
+      "path": [
+        [
+          -44.25,
+          -113.72
+        ],
+        [
+          -43.648,
+          -114.92399999999999
+        ],
+        [
+          -40.4,
+          -113.3
+        ],
+        [
+          -34.3,
+          -121.4
+        ],
+        [
+          -31.3,
+          -127.1
+        ],
+        [
+          -29.4,
+          -130.9
+        ],
+        [
+          -23.1,
+          -144.2
+        ],
+        [
+          -15.6,
+          -140.9
+        ],
+        [
+          -14.3,
+          -140.4
+        ],
+        [
+          -6.3,
+          -137.1
+        ],
+        [
+          28.4,
+          -210.7
+        ],
+        [
+          44.5,
+          -246.6
+        ],
+        [
+          42.6,
+          -248.7
+        ],
+        [
+          22.9,
+          -256.9
+        ],
+        [
+          9.2,
+          -264.3
+        ],
+        [
+          5.4,
+          -268.9
+        ],
+        [
+          -0.7,
+          -277.3
+        ],
+        [
+          -10.2,
+          -280.7
+        ],
+        [
+          -13.4,
+          -283.3
+        ],
+        [
+          -20.8,
+          -294
+        ],
+        [
+          -45.9,
+          -294.7
+        ],
+        [
+          -54.1,
+          -290.9
+        ],
+        [
+          -56.4,
+          -291.8
+        ],
+        [
+          -71.2,
+          -296.7
+        ]
+      ],
+      "details": [
+        {
+          "connector": "camera approach on exterior pavement"
+        },
+        {
+          "osm": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        },
+        {
+          "osm": null,
+          "name": "",
+          "bridge": null
+        }
+      ]
+    }
+  ]
+}

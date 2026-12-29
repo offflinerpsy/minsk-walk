@@ -1,0 +1,19 @@
+{
+  "mode": "webgl",
+  "CSS": "1350x875",
+  "steps": [],
+  "errors": [],
+  "sha": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+  "scope": "Limited real WebGL smoke; no matched baseline or stable p95, no claim for all 42 live frames.",
+  "preview": {
+    "sampledIntervals": 5,
+    "maxRafMs": 16.700000000000728,
+    "meanDrawCalls": 141.4,
+    "usedJSHeapSize": 645887685,
+    "activeWebGL": true,
+    "firstControlMs": 28426
+  },
+  "status": "blocked",
+  "failure": "Locator.click: Timeout 9000ms exceeded.\nCall log:\n  - waiting for locator(\"#trailPhoto\")\n    - locator resolved to <button id=\"trailPhoto\" title=\"О месте\" aria-label=\"Фото и история · Музыкальный переулок\">…</button>\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n    - element is visible, enabled and stable\n    - scrolling into view if needed\n    - done scrolling\n    - performing click action\n",
+  "url": "file:///workspace/scratch/11760c050629/mw84-stage-3/dist/index.html?mw84check=1968256508899&time=night#music"
+}

@@ -1,0 +1,1140 @@
+{
+  "scope": "Isolated source and staged camera data + static poster parity, not live GPU pixel parity",
+  "views": 42,
+  "records": [
+    {
+      "id": "music",
+      "angle": 1,
+      "href": "?visit=music&angle=1#music",
+      "title": "С Герцена: дом №1",
+      "cameraXZH": [
+        54.72,
+        269.98,
+        1.68
+      ],
+      "targetXZH": [
+        61.45,
+        266.2,
+        1.45
+      ],
+      "WGS84": [
+        53.90457430368373,
+        27.55783287671233
+      ],
+      "cardSha256": "35e9bdef57ef26a2bac10dd49e40b47be56a7256284e656571f88f873042edd9",
+      "comparedAssetsSha256": {
+        "gallery/music-corner.jpg": "0aa9154a0e9d0ac2467c80c3a892351833cf2bd1d2bf86f947015de2666e836b",
+        "visits/music-1-night.webp": "cfa81d7d895aae52f12a26f958015ecdd558f2046348e016cdecd652ff29f084",
+        "visits/music-1.webp": "05ae467f852c7da7a68fb73b3bc9a5a31405435052f93aead4b81cd85d93e9ad"
+      },
+      "documentary": false
+    },
+    {
+      "id": "music",
+      "angle": 2,
+      "href": "?visit=music&angle=2#music",
+      "title": "Вниз по Музыкальному",
+      "cameraXZH": [
+        123.42,
+        252.84,
+        1.72
+      ],
+      "targetXZH": [
+        145.86,
+        234.82,
+        2.61
+      ],
+      "WGS84": [
+        53.90472830188679,
+        27.558878538812785
+      ],
+      "cardSha256": "35e9bdef57ef26a2bac10dd49e40b47be56a7256284e656571f88f873042edd9",
+      "comparedAssetsSha256": {
+        "gallery/music-downhill.jpg": "7797350dd73dcd3cf3cad8972443ec26585af66b9cbbae4a41b05ee4527b75b3",
+        "visits/music-2-night.webp": "d49a338c91ddb1e2b2c7cc9c6b49405b1853b3267996e27a7eff63bb5dd0adcf",
+        "visits/music-2.webp": "6a9ae345fedb2b12c372715e3f01d76dd8296f94f32c1bd28cae4c039d272b9b"
+      },
+      "documentary": false
+    },
+    {
+      "id": "music",
+      "angle": 3,
+      "href": "?visit=music&angle=3#music",
+      "title": "№3: верхний вход",
+      "cameraXZH": [
+        130.29,
+        248.12,
+        1.7
+      ],
+      "targetXZH": [
+        134.51,
+        242.1,
+        1.05
+      ],
+      "WGS84": [
+        53.90477070979335,
+        27.55898310502283
+      ],
+      "cardSha256": "35e9bdef57ef26a2bac10dd49e40b47be56a7256284e656571f88f873042edd9",
+      "comparedAssetsSha256": {
+        "gallery/music-house3-03.jpg": "677b4a27f9339aa39d38a89f13c172547c6cc9592f1e3ba17c46fa3b161cc651",
+        "visits/music-3-night.webp": "c71e1a14e006523aba213de11f01f254116cda583c3a08edac88d0a1c2660369",
+        "visits/music-3.webp": "21a245fb97f8704e6fb220d885bf7f61662155e5e604b9dbffa70e55babe4058"
+      },
+      "documentary": false
+    },
+    {
+      "id": "music",
+      "angle": 4,
+      "href": "?visit=music&angle=4#music",
+      "title": "№5: угол и ограда",
+      "cameraXZH": [
+        188.5,
+        199.7,
+        1.72
+      ],
+      "targetXZH": [
+        169,
+        201.6,
+        5.69
+      ],
+      "WGS84": [
+        53.90520575022462,
+        27.55986910197869
+      ],
+      "cardSha256": "35e9bdef57ef26a2bac10dd49e40b47be56a7256284e656571f88f873042edd9",
+      "comparedAssetsSha256": {
+        "photos/music.jpg": "ccbfb6db75addfc630361c2195ec69fe60e536f4a4724d6c260b3611cadd117b",
+        "visits/music-4-night.webp": "832d78fd804d40e25e1037ecde7b1d04bcb00454585c0b580c57d320002e4333",
+        "visits/music-4.webp": "1058862631decc972cf8c49975e129c5e98ae228bc86a0f885b2f8ee45fe7281"
+      },
+      "documentary": false
+    },
+    {
+      "id": "music",
+      "angle": 5,
+      "href": "?visit=music&angle=5#music",
+      "title": "Прямо перед музеем",
+      "cameraXZH": [
+        174.94,
+        210.39,
+        1.68
+      ],
+      "targetXZH": [
+        168.86,
+        207.5,
+        2.55
+      ],
+      "WGS84": [
+        53.90510970350404,
+        27.559662709284627
+      ],
+      "cardSha256": "35e9bdef57ef26a2bac10dd49e40b47be56a7256284e656571f88f873042edd9",
+      "comparedAssetsSha256": {
+        "gallery/music-andy.jpg": "64433817bd6f78add299da20dc4a4bb90ff00db564b8094d35748bb01072d25b",
+        "visits/music-5-night.webp": "1857781d5944b0af580054109da2a27983b7591f3fc20e3bcbb3a3e11fdf68c8",
+        "visits/music-5.webp": "2ca5fbfeff43d0ded4c5c0f3d761586da55f5a0f53f6a7efd0c48981a6bbed82"
+      },
+      "documentary": false
+    },
+    {
+      "id": "music",
+      "angle": 6,
+      "href": "?visit=music&angle=6#music",
+      "title": "К двери на склоне",
+      "cameraXZH": [
+        172.55,
+        211.13,
+        1.69
+      ],
+      "targetXZH": [
+        168.88,
+        207.54,
+        1.72
+      ],
+      "WGS84": [
+        53.90510305480682,
+        27.559626331811263
+      ],
+      "cardSha256": "35e9bdef57ef26a2bac10dd49e40b47be56a7256284e656571f88f873042edd9",
+      "comparedAssetsSha256": {
+        "photos/music.jpg": "ccbfb6db75addfc630361c2195ec69fe60e536f4a4724d6c260b3611cadd117b",
+        "visits/music-6-night.webp": "7516b2672e99fe0fae883e30fdae313317cbabe4e344def7fb9bb88c9a44a2c2",
+        "visits/music-6.webp": "616f3df909214b543aa522776de46fb44dca8df1eb847a08d4a6366df49d0926"
+      },
+      "documentary": false
+    },
+    {
+      "id": "music",
+      "angle": 7,
+      "href": "?visit=music&angle=7#music",
+      "title": "Обратно, к Герцена",
+      "cameraXZH": [
+        179.7,
+        199.9,
+        1.72
+      ],
+      "targetXZH": [
+        157.3,
+        224.2,
+        2.19
+      ],
+      "WGS84": [
+        53.90520395327942,
+        27.55973515981735
+      ],
+      "cardSha256": "35e9bdef57ef26a2bac10dd49e40b47be56a7256284e656571f88f873042edd9",
+      "comparedAssetsSha256": {
+        "gallery/music-uphill.jpg": "47a9e773be8d1dd79cbeb36b13bd2dc6a11d7eacc03349ca7cf317fb89675415",
+        "visits/music-7-night.webp": "aa6650be20861419d4c101ef80eb3d77d206f8a571312a12b3547eeef21d677e",
+        "visits/music-7.webp": "bbfe38176ae3006764111321318b82520d619033ed83866b210e1a6c7c459434"
+      },
+      "documentary": false
+    },
+    {
+      "id": "music",
+      "angle": 8,
+      "href": "?visit=music&angle=8#music",
+      "title": "№3: второй вход",
+      "cameraXZH": [
+        145.26,
+        236.54,
+        1.7
+      ],
+      "targetXZH": [
+        148.58,
+        230.3,
+        1.03
+      ],
+      "WGS84": [
+        53.90487475292003,
+        27.559210958904107
+      ],
+      "cardSha256": "35e9bdef57ef26a2bac10dd49e40b47be56a7256284e656571f88f873042edd9",
+      "comparedAssetsSha256": {
+        "gallery/music-house3-04.jpg": "f98cc10a348b2c795788f9e5038e10de08caaa0938c8ba786a5b09cbd4b42bb0",
+        "visits/music-8-night.webp": "8e93608851d97b0577964f87e72cd232c2d6a1ef950b7b10fc5db1c6b806af22",
+        "visits/music-8.webp": "af40183d5af0faaaec7968fea793396d35f7b3938eb3c0199b83643750929c34"
+      },
+      "documentary": false
+    },
+    {
+      "id": "zybitskaya",
+      "angle": 1,
+      "href": "?visit=zybitskaya&angle=1#zybitskaya",
+      "title": "Выход из Музыкального",
+      "cameraXZH": [
+        189.99,
+        190,
+        1.68
+      ],
+      "targetXZH": [
+        216,
+        163,
+        3.85
+      ],
+      "WGS84": [
+        53.905292902066485,
+        27.559891780821918
+      ],
+      "cardSha256": "68fd8c841d0a9374d1814a658d4a48133231220111016c3912003c8680649b8f",
+      "comparedAssetsSha256": {
+        "gallery/zyb-music.jpg": "7797350dd73dcd3cf3cad8972443ec26585af66b9cbbae4a41b05ee4527b75b3",
+        "visits/zybitskaya-1-night.webp": "8bce46822a719aaa97355952cc3bb20696a90fcb377a93b1a5667f91ee399f57",
+        "visits/zybitskaya-1.webp": "740e6ac658f6e28bc8e179679187128e7b921a53921fb19dbcf97062f06e6f90"
+      },
+      "documentary": false
+    },
+    {
+      "id": "zybitskaya",
+      "angle": 2,
+      "href": "?visit=zybitskaya&angle=2#zybitskaya",
+      "title": "От запада к востоку",
+      "cameraXZH": [
+        10.19,
+        104.18,
+        1.68
+      ],
+      "targetXZH": [
+        103,
+        118.8,
+        3.55
+      ],
+      "WGS84": [
+        53.90606397124888,
+        27.55715509893455
+      ],
+      "cardSha256": "68fd8c841d0a9374d1814a658d4a48133231220111016c3912003c8680649b8f",
+      "comparedAssetsSha256": {
+        "photos/zybitskaya.jpg": "7d0f4149800cd5e2fffc42ce53f5812e18bc62fd6379d65fb93cb021e029a302",
+        "visits/zybitskaya-2-night.webp": "eb7e2a188a7186c8d18d7e666af5d1c7cf103377332d5414527158185586bf07",
+        "visits/zybitskaya-2.webp": "1d876e4e680ef307426c5809f10f514d70376d4f692bdca473567bb3311199b4"
+      },
+      "documentary": false
+    },
+    {
+      "id": "zybitskaya",
+      "angle": 3,
+      "href": "?visit=zybitskaya&angle=3#zybitskaya",
+      "title": "С востока обратно",
+      "cameraXZH": [
+        275,
+        197.9,
+        1.68
+      ],
+      "targetXZH": [
+        187,
+        160.0,
+        3.6
+      ],
+      "WGS84": [
+        53.90522192273135,
+        27.561185692541855
+      ],
+      "cardSha256": "68fd8c841d0a9374d1814a658d4a48133231220111016c3912003c8680649b8f",
+      "comparedAssetsSha256": {
+        "gallery/zyb-f1.jpg": "6a1f1df3ce7f4d81bf53663233ad28d9838c724748de74d7a68d9e5e0c692c26",
+        "visits/zybitskaya-3-night.webp": "bd5ae470b6c326cef196f8bc7c7ef6a278d55171e7f9d2bdaff1b6b4eabc46fb",
+        "visits/zybitskaya-3.webp": "8823623df828e34fc19c1c2dea6be103b20a0eaf245efcccadff07c46b82f18b"
+      },
+      "documentary": false
+    },
+    {
+      "id": "zybitskaya",
+      "angle": 4,
+      "href": "?visit=zybitskaya&angle=4#zybitskaya",
+      "title": "Светлый фасад прямо",
+      "cameraXZH": [
+        185.466,
+        158.732,
+        1.68
+      ],
+      "targetXZH": [
+        193.9,
+        139.5,
+        6.1
+      ],
+      "WGS84": [
+        53.905573836477984,
+        27.559822922374426
+      ],
+      "cardSha256": "68fd8c841d0a9374d1814a658d4a48133231220111016c3912003c8680649b8f",
+      "comparedAssetsSha256": {
+        "gallery/zyb-s08.jpg": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6",
+        "visits/zybitskaya-4-night.webp": "fbb3d322ebb0842525f672cce45922bce71e66ccaee2ae1caa291718c8684694",
+        "visits/zybitskaya-4.webp": "447c107b8a0436c44758758476790295cc0eaff7bfd832be2dabac5bdd5ea4cf"
+      },
+      "documentary": false
+    },
+    {
+      "id": "zybitskaya",
+      "angle": 5,
+      "href": "?visit=zybitskaya&angle=5#zybitskaya",
+      "title": "Ряд под углом",
+      "cameraXZH": [
+        225.5,
+        169.8,
+        1.68
+      ],
+      "targetXZH": [
+        194.5,
+        140.5,
+        5.4
+      ],
+      "WGS84": [
+        53.905474393530994,
+        27.56043226788432
+      ],
+      "cardSha256": "68fd8c841d0a9374d1814a658d4a48133231220111016c3912003c8680649b8f",
+      "comparedAssetsSha256": {
+        "gallery/zyb-s05.jpg": "decc1920b6f04a00d84fb374b1fb37c72ca16d6555d9efad1c87f57903f09698",
+        "visits/zybitskaya-5-night.webp": "482e245c6e89e38ac0ab77026484f3253c2cea10edbe405ec084a99ae22024cf",
+        "visits/zybitskaya-5.webp": "0382e86458e2e449ae0771ba42652479429e9d662b777c16954a788096449973"
+      },
+      "documentary": false
+    },
+    {
+      "id": "zybitskaya",
+      "angle": 6,
+      "href": "?visit=zybitskaya&angle=6#zybitskaya",
+      "title": "К витрине",
+      "cameraXZH": [
+        191.212,
+        146.128,
+        1.66
+      ],
+      "targetXZH": [
+        192.801,
+        139.018,
+        1.58
+      ],
+      "WGS84": [
+        53.90568707996406,
+        27.559910380517504
+      ],
+      "cardSha256": "68fd8c841d0a9374d1814a658d4a48133231220111016c3912003c8680649b8f",
+      "comparedAssetsSha256": {
+        "gallery/zyb-s08.jpg": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6",
+        "visits/zybitskaya-6-night.webp": "aed2b946bdedaf3b72e4d39e1fb0af16dfde5b6b274abd1a649679fd56c8157e",
+        "visits/zybitskaya-6.webp": "840e1b07158f4dd0ca8a88edb3c939fbc0f6e0e7c5c2d3034d584ed7b70d97f5"
+      },
+      "documentary": false
+    },
+    {
+      "id": "zybitskaya",
+      "angle": 7,
+      "href": "?visit=zybitskaya&angle=7#zybitskaya",
+      "title": "Дверь между навесами",
+      "cameraXZH": [
+        194.903,
+        146.874,
+        1.65
+      ],
+      "targetXZH": [
+        196.414,
+        140.242,
+        1.05
+      ],
+      "WGS84": [
+        53.905680377358486,
+        27.559966560121765
+      ],
+      "cardSha256": "68fd8c841d0a9374d1814a658d4a48133231220111016c3912003c8680649b8f",
+      "comparedAssetsSha256": {
+        "gallery/zyb-s08.jpg": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6",
+        "visits/zybitskaya-7-night.webp": "025fd024c5a690f32ad6a32b089ee1c12a6b50077f45d9f9b8b1629817cf528d",
+        "visits/zybitskaya-7.webp": "47e8a458a2e59fa16ccea84ef0a54ef4720841699ab347b2718d281fa9f5136c"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bridge",
+      "angle": 1,
+      "href": "?visit=bridge&angle=1#bridge",
+      "title": "Дуга над водой",
+      "cameraXZH": [
+        -102,
+        -276,
+        1.66
+      ],
+      "targetXZH": [
+        -97,
+        -305,
+        0
+      ],
+      "WGS84": [
+        53.909479784366575,
+        27.555447488584473
+      ],
+      "cardSha256": "4e90b24922b8183e969797c91db295ff896303820491604a75242aae0c525f35",
+      "comparedAssetsSha256": {
+        "gallery/bridge-bank-profile.jpg": "b5305ca11c520d4cb0f9bc22874c3d3c7edb53f727c9ad1e1372a771d727aa3c",
+        "visits/bridge-1-night.webp": "5aec846d2e529bc6c47840987f1976a881d011529edac69062aa7ca59089d3f9",
+        "visits/bridge-1.webp": "d58ee85fccb95639e084ff55926829272f4ee822f731ec1c550c7f87dad623b1"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bridge",
+      "angle": 2,
+      "href": "?visit=bridge&angle=2#bridge",
+      "title": "Со Сторожовской",
+      "cameraXZH": [
+        -63.2,
+        -294.6,
+        1.68
+      ],
+      "targetXZH": [
+        -88,
+        -302.4,
+        1.16
+      ],
+      "WGS84": [
+        53.909646900269536,
+        27.556038051750377
+      ],
+      "cardSha256": "4e90b24922b8183e969797c91db295ff896303820491604a75242aae0c525f35",
+      "comparedAssetsSha256": {
+        "gallery/bridge-mainland-axis.jpg": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+        "visits/bridge-2-night.webp": "b140025db37de0e105bcc847773109d955c80558ea90727d545a7387a9229147",
+        "visits/bridge-2.webp": "7b59a261c8f811de3de2022f4117b2f375767bc252924209f81febef686bf2c4"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bridge",
+      "angle": 3,
+      "href": "?visit=bridge&angle=3#bridge",
+      "title": "Начало подъёма",
+      "cameraXZH": [
+        -75.51,
+        -297.74,
+        1.68
+      ],
+      "targetXZH": [
+        -100.7,
+        -306.4,
+        1.18
+      ],
+      "WGS84": [
+        53.909675112309074,
+        27.555850684931507
+      ],
+      "cardSha256": "4e90b24922b8183e969797c91db295ff896303820491604a75242aae0c525f35",
+      "comparedAssetsSha256": {
+        "gallery/bridge-mainland-axis.jpg": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+        "visits/bridge-3-night.webp": "60ad3401cd071b156dfcde90aff8bb8e03385ae93f594854e1b35bfabb82e465",
+        "visits/bridge-3.webp": "76847c8f549cc8cd2b75bfc0d5783cb9136383a0b79522a8ead15c5aa2407361"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bridge",
+      "angle": 4,
+      "href": "?visit=bridge&angle=4#bridge",
+      "title": "У крепления ограды",
+      "cameraXZH": [
+        -86.63,
+        -301.77,
+        1.62
+      ],
+      "targetXZH": [
+        -91.9,
+        -301.45,
+        0.21
+      ],
+      "WGS84": [
+        53.90971132075472,
+        27.555681430745814
+      ],
+      "cardSha256": "4e90b24922b8183e969797c91db295ff896303820491604a75242aae0c525f35",
+      "comparedAssetsSha256": {
+        "gallery/bridge-mainland-axis.jpg": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+        "visits/bridge-4-night.webp": "25025fbd04c82b10195b15e5ba366a9a24c0804e502b0201f649cbb41d32f821",
+        "visits/bridge-4.webp": "a63a951ec120e2922d9a10b306968e7780c7a1c621798e735640e62dd7e1fce4"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bridge",
+      "angle": 5,
+      "href": "?visit=bridge&angle=5#bridge",
+      "title": "По касательной к перилам",
+      "cameraXZH": [
+        -76.96,
+        -304.73,
+        1.66
+      ],
+      "targetXZH": [
+        -92.12,
+        -306.03,
+        0.82
+      ],
+      "WGS84": [
+        53.90973791554357,
+        27.555828614916283
+      ],
+      "cardSha256": "4e90b24922b8183e969797c91db295ff896303820491604a75242aae0c525f35",
+      "comparedAssetsSha256": {
+        "gallery/bridge-low-entry.jpg": "609d61a2d15bf60b19638eefede75b7eaae2c11e361a237997279532f4158373",
+        "visits/bridge-5-night.webp": "08cdae4b34e6de15f6a691d0fb0a56d1a151266ae277aa7684dee56a34336877",
+        "visits/bridge-5.webp": "64b12338c72b05fb921320d2e67748ddae9ade4ac60ebe2a650533c57461127b"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bridge",
+      "angle": 6,
+      "href": "?visit=bridge&angle=6#bridge",
+      "title": "С вершины на часовню",
+      "cameraXZH": [
+        -96.3,
+        -305.05,
+        1.67
+      ],
+      "targetXZH": [
+        -151.79,
+        -321.57,
+        5.0
+      ],
+      "WGS84": [
+        53.90974079065588,
+        27.55553424657534
+      ],
+      "cardSha256": "4e90b24922b8183e969797c91db295ff896303820491604a75242aae0c525f35",
+      "comparedAssetsSha256": {
+        "gallery/island-landing-axis.jpg": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+        "visits/bridge-6-night.webp": "85d8f71056968328ce1edf1d2971207da2e15ea553960a9cab340366876b3732",
+        "visits/bridge-6.webp": "88741d3fef8aa5650ca61f65b9150cfcc528059f3946a85af9b7a9b6572de1a2"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bridge",
+      "angle": 7,
+      "href": "?visit=bridge&angle=7#bridge",
+      "title": "Спуск к острову",
+      "cameraXZH": [
+        -112.8,
+        -310.5,
+        1.67
+      ],
+      "targetXZH": [
+        -124.5,
+        -314.1,
+        0.29
+      ],
+      "WGS84": [
+        53.9097897574124,
+        27.55528310502283
+      ],
+      "cardSha256": "4e90b24922b8183e969797c91db295ff896303820491604a75242aae0c525f35",
+      "comparedAssetsSha256": {
+        "gallery/island-landing-axis.jpg": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+        "visits/bridge-7-night.webp": "a4f2968ea01a0a54098a20d76a15b8f861720ac2940007cd4f9794f92355548d",
+        "visits/bridge-7.webp": "f24cc4f5db1f44be275c052d7b39e256022f71f905dfa9cf5a5f82f239d393a2"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bridge",
+      "angle": 8,
+      "href": "?visit=bridge&angle=8#bridge",
+      "title": "В обратную сторону",
+      "cameraXZH": [
+        -129.6,
+        -316.6,
+        1.67
+      ],
+      "targetXZH": [
+        -76.4,
+        -298.35,
+        1.88
+      ],
+      "WGS84": [
+        53.909844564240785,
+        27.55502739726027
+      ],
+      "cardSha256": "4e90b24922b8183e969797c91db295ff896303820491604a75242aae0c525f35",
+      "comparedAssetsSha256": {
+        "photos/island.jpg": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+        "visits/bridge-8-night.webp": "d7ca402315cf88cb7b15a098592fa5f16b7c161571821557b3f08f6a9a91e167",
+        "visits/bridge-8.webp": "4709e26f8f53621538ac7abf92c50faae568ecee8adf5adfa7d6de1e77b23694"
+      },
+      "documentary": false
+    },
+    {
+      "id": "trinity",
+      "angle": 1,
+      "href": "?visit=trinity&angle=1#trinity",
+      "title": "С воды · три слуховых окна",
+      "cameraXZH": [
+        -270,
+        -120,
+        1.77
+      ],
+      "targetXZH": [
+        -122,
+        -95,
+        4.4
+      ],
+      "WGS84": [
+        53.908078167115896,
+        27.552890410958902
+      ],
+      "cardSha256": "013fef236618f7152de506b667d203f4899a7b4daa6097597b0b12a22dcea9f1",
+      "comparedAssetsSha256": {
+        "gallery/trinity-2-river.jpg": "d081cea11156cf44ba7fa242cec43cff4b4375743d485f32bf5a00b035760e6c",
+        "visits/trinity-1-night.webp": "42fe28ee1dac2d45de2a6f03995a9e11ed79faad7e75cbc626fabe4e51e2176d",
+        "visits/trinity-1.webp": "fa0bf44da47d17e2985cd2425e4468d38e8f848b88a73657534a8febfcd8ce3e"
+      },
+      "documentary": false
+    },
+    {
+      "id": "trinity",
+      "angle": 2,
+      "href": "?visit=trinity&angle=2#trinity",
+      "title": "От Немиги вдоль воды",
+      "cameraXZH": [
+        -116,
+        -71,
+        1.7
+      ],
+      "targetXZH": [
+        -120.9,
+        -85.8,
+        4.1
+      ],
+      "WGS84": [
+        53.907637915543575,
+        27.555234398782343
+      ],
+      "cardSha256": "013fef236618f7152de506b667d203f4899a7b4daa6097597b0b12a22dcea9f1",
+      "comparedAssetsSha256": {
+        "gallery/trinity-2-gable.jpg": "43eb7321ab3dd3a93bd1e1e73bfc98979c332a4d9059e365dc028d0b851e4986",
+        "visits/trinity-2-night.webp": "eefdb3e03ac2f74addfe55f44abdb0d4b8ccb265fff52b90f6cef590454101ec",
+        "visits/trinity-2.webp": "81ab7121ed10098b31b6b92da2e541f9bd4bd9b4cb794e527b2baaa1fedd016f"
+      },
+      "documentary": false
+    },
+    {
+      "id": "trinity",
+      "angle": 3,
+      "href": "?visit=trinity&angle=3#trinity",
+      "title": "За угол · Старовиленская, 2",
+      "cameraXZH": [
+        -130.05,
+        -115.36,
+        1.65
+      ],
+      "targetXZH": [
+        -120.7,
+        -98.9,
+        5
+      ],
+      "WGS84": [
+        53.908036477987416,
+        27.555020547945205
+      ],
+      "cardSha256": "013fef236618f7152de506b667d203f4899a7b4daa6097597b0b12a22dcea9f1",
+      "comparedAssetsSha256": {
+        "gallery/trinity-2-street.jpg": "e934b99d40cc2944a84a6e2ac769ed298679580df874f401c35c34dcf0ea5311",
+        "visits/trinity-3-night.webp": "af83fe95acd5c677392ced084a8103d9088a94a9f11182fcbe62af9e5e8d2219",
+        "visits/trinity-3.webp": "6539e9a0859eb41f21a25dad26532ab3bcd1bdd0df9133797d279ac0b8143666"
+      },
+      "documentary": false
+    },
+    {
+      "id": "trinity",
+      "angle": 4,
+      "href": "?visit=trinity&angle=4#trinity",
+      "title": "Двор · лестница над балконом",
+      "cameraXZH": [
+        -7.8,
+        -191.2,
+        1.64
+      ],
+      "targetXZH": [
+        3,
+        -191.1,
+        3.34
+      ],
+      "WGS84": [
+        53.908717879604666,
+        27.55688127853881
+      ],
+      "cardSha256": "013fef236618f7152de506b667d203f4899a7b4daa6097597b0b12a22dcea9f1",
+      "comparedAssetsSha256": {
+        "gallery/trinity-yard-p28.jpg": "04d8dce10da8fb523446da0ba1a5982cde00ceacf8e1873b71f567ed008d0c77",
+        "visits/trinity-4-night.webp": "3017765ab4479b7086a456580f027a8a7d68143bef4084c6df7024f528094fbb",
+        "visits/trinity-4.webp": "9cbf936aeae8bba37597dca73a2393bb95e45d8453b9207de4957b3c55983637"
+      },
+      "documentary": false
+    },
+    {
+      "id": "trinity",
+      "angle": 5,
+      "href": "?visit=trinity&angle=5#trinity",
+      "title": "К Горбатому мосту",
+      "cameraXZH": [
+        -82,
+        -273,
+        1.65
+      ],
+      "targetXZH": [
+        -94,
+        -303,
+        2.2
+      ],
+      "WGS84": [
+        53.90945283018868,
+        27.555751902587517
+      ],
+      "cardSha256": "013fef236618f7152de506b667d203f4899a7b4daa6097597b0b12a22dcea9f1",
+      "comparedAssetsSha256": {
+        "gallery/trinity-bridge.jpg": "570691bcece1a902a1729f302190f246ee64d01c498597851869fe23d9054043",
+        "visits/trinity-5-night.webp": "9363d7c7a7489dc38b77aaff6df894ed5a933af2a7c2f9f438da4407c7c12490",
+        "visits/trinity-5.webp": "8f55e64f096012b065504ee03b8469dbd99de624bdb378392ffa9ea8ae829f54"
+      },
+      "documentary": false
+    },
+    {
+      "id": "trinity",
+      "angle": 6,
+      "href": "?visit=trinity&angle=6#trinity",
+      "title": "Квартал с противоположного берега",
+      "cameraXZH": [
+        -306,
+        -180,
+        1.77
+      ],
+      "targetXZH": [
+        -90,
+        -163,
+        30.4
+      ],
+      "WGS84": [
+        53.90861725067385,
+        27.552342465753423
+      ],
+      "cardSha256": "013fef236618f7152de506b667d203f4899a7b4daa6097597b0b12a22dcea9f1",
+      "comparedAssetsSha256": {
+        "gallery/trinity-bank-low.jpg": "c45b9ece4303fa7c1c761588e227f5ec6d54f94f633225dbdc572e3986ae5f34",
+        "visits/trinity-6-night.webp": "94497aee25a6115cba63900189d321187c846c55f5d7b02e90f994bd1fd533c7",
+        "visits/trinity-6.webp": "7118b905ccb99acaa8603d00007c6969ff021175e8be74dfed18ee0214657b31"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bogdanovich",
+      "angle": 1,
+      "href": "?visit=bogdanovich&angle=1#bogdanovich",
+      "title": "С верхней улицы",
+      "cameraXZH": [
+        -15.56,
+        -148.1,
+        1.68
+      ],
+      "targetXZH": [
+        -38.8,
+        -142.1,
+        4.22
+      ],
+      "WGS84": [
+        53.90833063791554,
+        27.55676316590563
+      ],
+      "cardSha256": "d32f664e2ac3a0892686fffccbea6cd84c0224a88a89ecd5911cb7be29facc9e",
+      "comparedAssetsSha256": {
+        "gallery/bogdanovich-approach.jpg": "2f0a9dec0fa5ace1c81db100647e6d37851549b36f2a8ffe74f532dd70ae9ef9",
+        "visits/bogdanovich-1-night.webp": "e043f95a796afa8c51c7d8bce15330846c81dca115a78147b59f0cf515baeadd",
+        "visits/bogdanovich-1.webp": "f57c1c20f2d0c44c6fc388f2a8dda82ac6529ca2dcf156fb71bf24aea4e94dc6"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bogdanovich",
+      "angle": 2,
+      "href": "?visit=bogdanovich&angle=2#bogdanovich",
+      "title": "Поворот во двор",
+      "cameraXZH": [
+        -32.7,
+        -121.8,
+        1.68
+      ],
+      "targetXZH": [
+        -47.6,
+        -124.4,
+        4
+      ],
+      "WGS84": [
+        53.908094339622636,
+        27.556502283105022
+      ],
+      "cardSha256": "d32f664e2ac3a0892686fffccbea6cd84c0224a88a89ecd5911cb7be29facc9e",
+      "comparedAssetsSha256": {
+        "photos/bogdanovich.jpg": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9",
+        "visits/bogdanovich-2-night.webp": "9408276964f31fda64b8141fec7cef6fa656c3413146dc60637390d36e1e7eaa",
+        "visits/bogdanovich-2.webp": "bb6064801c99c55747a8443d2ccd6a89cf33c8b8fe74c8f60443930243156187"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bogdanovich",
+      "angle": 3,
+      "href": "?visit=bogdanovich&angle=3#bogdanovich",
+      "title": "Оба балкона",
+      "cameraXZH": [
+        -36.1,
+        -111.35,
+        1.67
+      ],
+      "targetXZH": [
+        -52.8,
+        -119.1,
+        5.35
+      ],
+      "WGS84": [
+        53.9080004492363,
+        27.556450532724504
+      ],
+      "cardSha256": "d32f664e2ac3a0892686fffccbea6cd84c0224a88a89ecd5911cb7be29facc9e",
+      "comparedAssetsSha256": {
+        "photos/bogdanovich.jpg": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9",
+        "visits/bogdanovich-3-night.webp": "a02796a6460b6fe7f7acde7110149eba80d947da98d7fb5bd989be7f862c6046",
+        "visits/bogdanovich-3.webp": "5535f430b42f05e2c49db3c23020fa2a83a935cca3e6ed9608b767e7775a6d10"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bogdanovich",
+      "angle": 4,
+      "href": "?visit=bogdanovich&angle=4#bogdanovich",
+      "title": "Вдоль фасада",
+      "cameraXZH": [
+        -42.1,
+        -123.8,
+        1.67
+      ],
+      "targetXZH": [
+        -53.0,
+        -119.15,
+        5.1
+      ],
+      "WGS84": [
+        53.90811230907457,
+        27.55635920852359
+      ],
+      "cardSha256": "d32f664e2ac3a0892686fffccbea6cd84c0224a88a89ecd5911cb7be29facc9e",
+      "comparedAssetsSha256": {
+        "gallery/bogdanovich-oblique.jpg": "d8ddc406ad0ea906875edb0f25f483599c8a26a202060c363d0e7b3026e3c29a",
+        "visits/bogdanovich-4-night.webp": "0b8409675a9609c85d94928b75e8879be12b8f3c46720d8bbb34e5c9da237fcd",
+        "visits/bogdanovich-4.webp": "7fedc506ae87d573bba5386caf0a1b7cb309909987e85fb54be696393e250899"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bogdanovich",
+      "angle": 5,
+      "href": "?visit=bogdanovich&angle=5#bogdanovich",
+      "title": "У ступеней",
+      "cameraXZH": [
+        -44.25,
+        -113.72,
+        1.67
+      ],
+      "targetXZH": [
+        -49.55,
+        -117.55,
+        1.6
+      ],
+      "WGS84": [
+        53.908021743036834,
+        27.556326484018264
+      ],
+      "cardSha256": "d32f664e2ac3a0892686fffccbea6cd84c0224a88a89ecd5911cb7be29facc9e",
+      "comparedAssetsSha256": {
+        "photos/bogdanovich.jpg": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9",
+        "visits/bogdanovich-5-night.webp": "cb9b29c655620902e9e438e9205bd44f33cda6c1e441327b3761af1f555137e4",
+        "visits/bogdanovich-5.webp": "1d8e75bc5753bd361884647935a81adad7eed1c91438676e91029304b2e39048"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bogdanovich",
+      "angle": 6,
+      "href": "?visit=bogdanovich&angle=6#bogdanovich",
+      "title": "Вывеска и дверь",
+      "cameraXZH": [
+        -47.965,
+        -116.823,
+        1.67
+      ],
+      "targetXZH": [
+        -52.65,
+        -119.03,
+        4.36
+      ],
+      "WGS84": [
+        53.90804962264151,
+        27.556269939117197
+      ],
+      "cardSha256": "d32f664e2ac3a0892686fffccbea6cd84c0224a88a89ecd5911cb7be29facc9e",
+      "comparedAssetsSha256": {
+        "gallery/bogdanovich-sign.jpg": "8ef7885158ef8754a50ca760fd81eef68d4489ed9294d327569799792d81a22b",
+        "visits/bogdanovich-6-night.webp": "a180c3a5710fe6ca8229016efc152aa15bf8cc91fbc1b141eca40b76422eb4b5",
+        "visits/bogdanovich-6.webp": "3ff0d759458e4443773b8b644c3505bc75dfb6751b2019572d0aaff4f2961b76"
+      },
+      "documentary": false
+    },
+    {
+      "id": "bogdanovich",
+      "angle": 7,
+      "href": "?visit=bogdanovich&angle=7#bogdanovich",
+      "title": "Обратно к дому 9А",
+      "cameraXZH": [
+        -34.21,
+        -113.98,
+        1.67
+      ],
+      "targetXZH": [
+        -41.4,
+        -134.4,
+        4.08
+      ],
+      "WGS84": [
+        53.908024079065584,
+        27.55647929984779
+      ],
+      "cardSha256": "d32f664e2ac3a0892686fffccbea6cd84c0224a88a89ecd5911cb7be29facc9e",
+      "comparedAssetsSha256": {
+        "gallery/bogdanovich-return.jpg": "0c269bd5917b2dda260ec056a9a7c30c0508a949ceacd927a2f7694533175855",
+        "visits/bogdanovich-7-night.webp": "86f6aa011b7ae39ec0f71ef19ea42ec79cadba54f9d369c8050829f62f7e063e",
+        "visits/bogdanovich-7.webp": "14d6885df4647220d33cfad8f77a199392a6e90c4126c945523f3db4cd9b6b9d"
+      },
+      "documentary": false
+    },
+    {
+      "id": "island",
+      "angle": 1,
+      "href": "?visit=island&angle=1#island",
+      "title": "Вход на мост",
+      "cameraXZH": [
+        -64.0,
+        -294.3,
+        1.72
+      ],
+      "targetXZH": [
+        -103,
+        -307.25,
+        2.6
+      ],
+      "WGS84": [
+        53.90964420485175,
+        27.556025875190258
+      ],
+      "cardSha256": "b3130e044ef9a2b6f803786f9bab45fdf8bf06373a77d3e90c7aafa29634e533",
+      "comparedAssetsSha256": {
+        "gallery/bridge-mainland-axis.jpg": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+        "visits/island-1-night.webp": "5b0a4169a83a7e5c91f07fe1021bde37fd166120f98852f8efdc03fef2d0416f",
+        "visits/island-1.webp": "8d5f59cba3cc43d0c3015f3d044f267eb85a15562e0303af02a4320ae32db94f"
+      },
+      "documentary": false
+    },
+    {
+      "id": "island",
+      "angle": 2,
+      "href": "?visit=island&angle=2#island",
+      "title": "Вершина пролёта",
+      "cameraXZH": [
+        -96.3,
+        -305.05,
+        1.72
+      ],
+      "targetXZH": [
+        -147.2,
+        -320.4,
+        1.65
+      ],
+      "WGS84": [
+        53.90974079065588,
+        27.55553424657534
+      ],
+      "cardSha256": "b3130e044ef9a2b6f803786f9bab45fdf8bf06373a77d3e90c7aafa29634e533",
+      "comparedAssetsSha256": {
+        "gallery/island-landing-axis.jpg": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+        "visits/island-2-night.webp": "4729d70a596c9c65ab81a38e0c2c3ce3efd76acfd403e7e2b808f5ac141664a6",
+        "visits/island-2.webp": "3947263eae78dd2960e22c959c13d02f810a6833eb967318af1d7098cf428196"
+      },
+      "documentary": false
+    },
+    {
+      "id": "island",
+      "angle": 3,
+      "href": "?visit=island&angle=3#island",
+      "title": "Сход и развилка",
+      "cameraXZH": [
+        -120.25,
+        -312.45,
+        1.72
+      ],
+      "targetXZH": [
+        -145.4,
+        -320.3,
+        2.55
+      ],
+      "WGS84": [
+        53.909807277628026,
+        27.555169710806695
+      ],
+      "cardSha256": "b3130e044ef9a2b6f803786f9bab45fdf8bf06373a77d3e90c7aafa29634e533",
+      "comparedAssetsSha256": {
+        "gallery/island-landing-shore.jpg": "2469b8fffbbf839094b025063a1c8dfa5b904c4776b92e08417372add1792b17",
+        "visits/island-3-night.webp": "617b3d29106b1e3b1c2e013674af61934b0b8b3e993dc6432a06a5787261f3c1",
+        "visits/island-3.webp": "6f1cbd5afa94079ac64aff444d20fc0220edd46762b790de95a5884a0b55ff7e"
+      },
+      "documentary": false
+    },
+    {
+      "id": "island",
+      "angle": 4,
+      "href": "?visit=island&angle=4#island",
+      "title": "Часовня у воды",
+      "cameraXZH": [
+        -130.7,
+        -309.7,
+        1.72
+      ],
+      "targetXZH": [
+        -151.79,
+        -321.57,
+        3.9
+      ],
+      "WGS84": [
+        53.90978256963162,
+        27.555010654490104
+      ],
+      "cardSha256": "b3130e044ef9a2b6f803786f9bab45fdf8bf06373a77d3e90c7aafa29634e533",
+      "comparedAssetsSha256": {
+        "gallery/island-waterline.jpg": "3596f1ced5cfb211460327e3499d5c5483a566e6cfcad6826490de8dbebb972b",
+        "visits/island-4-night.webp": "920679e9bc8a95b9ca96e335c3860593d8e48ed3bf8a83b95a3ad63033c16865",
+        "visits/island-4.webp": "3336a75ec1eddb5aa8766331a36df06ebbf1b7fe7ce05f59eea62cfb3365513c"
+      },
+      "documentary": false
+    },
+    {
+      "id": "island",
+      "angle": 5,
+      "href": "?visit=island&angle=5#island",
+      "title": "Памятный камень",
+      "cameraXZH": [
+        -139.4,
+        -322.1,
+        1.68
+      ],
+      "targetXZH": [
+        -134.78355,
+        -320.15445,
+        1.05
+      ],
+      "WGS84": [
+        53.9098939802336,
+        27.55487823439878
+      ],
+      "cardSha256": "b3130e044ef9a2b6f803786f9bab45fdf8bf06373a77d3e90c7aafa29634e533",
+      "comparedAssetsSha256": {
+        "photos/island.jpg": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+        "visits/island-5-night.webp": "12fe3abf81c590a1f9596efaef4f5e0b804151741b02a6d838eb88fe7d1c51a8",
+        "visits/island-5.webp": "c07265804bbb89ed4785962a1b0c3d9c0f2afb9c03071f86f31ab5483c49b09a"
+      },
+      "documentary": false
+    },
+    {
+      "id": "island",
+      "angle": 6,
+      "href": "?visit=island&angle=6#island",
+      "title": "Назад к Троицкому",
+      "cameraXZH": [
+        -133.9,
+        -313.7,
+        1.72
+      ],
+      "targetXZH": [
+        -73,
+        -297.2,
+        3.1
+      ],
+      "WGS84": [
+        53.90981850853549,
+        27.55496194824962
+      ],
+      "cardSha256": "b3130e044ef9a2b6f803786f9bab45fdf8bf06373a77d3e90c7aafa29634e533",
+      "comparedAssetsSha256": {
+        "photos/island.jpg": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+        "visits/island-6-night.webp": "fc966c3d32214f328cb72299c089f3a46eccc6ee4bec9f20a416af130f2a6310",
+        "visits/island-6.webp": "4be234ec844393fb655efbe4b826dd1e38441142a3e3f1d3d3c0a4d6e99b8f43"
+      },
+      "documentary": false
+    }
+  ]
+}

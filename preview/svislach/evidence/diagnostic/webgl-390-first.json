@@ -1,0 +1,19 @@
+{
+  "mode": "webgl",
+  "CSS": "390x844",
+  "steps": [],
+  "errors": [],
+  "sha": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+  "scope": "Limited real WebGL smoke; no matched baseline or stable p95, no claim for all 42 live frames.",
+  "preview": {
+    "sampledIntervals": 5,
+    "maxRafMs": 16.700000000000728,
+    "meanDrawCalls": 83,
+    "usedJSHeapSize": 550410709,
+    "activeWebGL": true,
+    "firstControlMs": 27241
+  },
+  "status": "blocked",
+  "failure": "('music', {'route': 'mw84check=1845452710087&time=night&walk=preview-svislach#music', 'position': '0', 'direction': '0', 'viewMatrix': [-0.31566065549850464, 0.09527640044689178, 0.944076657295227, 0, -3.039235529911366e-15, -0.9949461221694946, 0.10041015595197678, 0, 0.9488721489906311, 0.03169553726911545, 0.3140653371810913, 0, 259.0553283691406, 12.601934432983398, 160.76332092285156, 1], 'poster': None}, {'route': 'mw84check=1845452710087&time=night&walk=preview-svislach#music', 'position': '0', 'direction': '0', 'viewMatrix': [0.4873661696910858, 0.07196315377950668, -0.8702272772789001, 0, 0, 0.9965982437133789, 0.08241336047649384, 0, 0.8731976747512817, -0.040165480226278305, 0.4857082664966583, 0, -265.4094543457031, -5.072282314300537, -81.83678436279297, 1], 'poster': None})",
+  "url": "file:///workspace/scratch/11760c050629/mw84-stage-3/dist/index.html?mw84check=1845452710087&time=night&walk=preview-svislach#music"
+}
