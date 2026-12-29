@@ -125,8 +125,8 @@
       ],
       "direction": 122.242179,
       "eyeAboveModel": 1.77,
-      "photo": "gallery/gorky-bridge.jpg",
-      "referenceOnly": false
+      "photo": "gallery/gorky-bridge-forward-06.jpg",
+      "referenceOnly": true
     },
     {
       "number": 2,
@@ -141,7 +141,7 @@
       ],
       "direction": 123.002435,
       "eyeAboveModel": 1.77,
-      "photo": "gallery/gorky-bridge.jpg",
+      "photo": "gallery/gorky-bridge-forward-05.jpg",
       "referenceOnly": true
     },
     {
@@ -179,17 +179,17 @@
     {
       "number": 5,
       "camera": [
-        1050.9674,
-        30.0384,
+        1049.90599,
+        30.41376,
         1.77
       ],
       "latlon": [
-        53.906730113207544,
-        27.572996459665145
+        53.906726740700805,
+        27.572980304261794
       ],
-      "direction": 232.410525,
+      "direction": 152.076502,
       "eyeAboveModel": 1.77,
-      "photo": "photos/gorky-park-gates.jpg",
+      "photo": "gallery/gorky-reverse.jpg",
       "referenceOnly": true
     },
     {
@@ -211,18 +211,18 @@
     {
       "number": 7,
       "camera": [
-        1076.9919,
-        40.7464,
+        1061.8365,
+        30.84223,
         1.77
       ],
       "latlon": [
-        53.906633904761904,
-        27.573392570776253
+        53.90672289101527,
+        27.57316189497717
       ],
-      "direction": 292.054132,
+      "direction": 266.436306,
       "eyeAboveModel": 1.77,
       "photo": "gallery/gorky-colonnade.jpg",
-      "referenceOnly": false
+      "referenceOnly": true
     },
     {
       "number": 8,
@@ -271,6 +271,22 @@
       "eyeAboveModel": 1.77,
       "photo": "photos/gorky-park-gates.jpg",
       "referenceOnly": false
+    },
+    {
+      "number": 11,
+      "camera": [
+        1063.69023,
+        33.26779,
+        1.77
+      ],
+      "latlon": [
+        53.906701098023355,
+        27.573190110045662
+      ],
+      "direction": 277.559141,
+      "eyeAboveModel": 1.77,
+      "photo": "photos/gorky-park-gates.jpg",
+      "referenceOnly": true
     }
   ],
   "shared18": {
@@ -294,9 +310,9 @@
     "longitude": 27.572961
   },
   "geometry": {
-    "meshBatches": 23,
-    "triangles": 139478
+    "meshBatches": 24,
+    "triangles": 143010
   },
   "sourceGzipSHA256": "f21b1c392d700b52f1a4515640b10d5b41358699fbbf59bb273ccd984be56515",
-  "photos": 10
+  "photos": 11
 }

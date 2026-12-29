@@ -5,6 +5,7 @@ import { spawn } from 'node:child_process'
 import { createInterface } from 'node:readline'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import visitPlan from '../data/visit-gorky-park-gates.json' with { type: 'json' }
 const include = (process.env.FRAMES ?? '').split(',').filter(Boolean)
 const dark = process.argv.includes('--night'),
   phase = dark ? 2 : 0,
@@ -16,10 +17,11 @@ const out = await build({
     contents: `
 import{startWorld}from'./src/world.js';import{points}from'./src/geo.js';import{visitFor}from'./src/visitData.js';import{gorkyParkWalk as track}from'./src/trail.js';
 const w=startWorld(document.createElement('canvas'),()=>{},null,true),p=points.find(a=>a.id==='gorky-park-gates'),v=visitFor('gorky-park-gates');
+import sequence from './data/gorky-r2-sequence.json' with {type:'json'};
 const vframes=v.views.map((s,i)=>({id:'visit-'+(i+1),pose:s.pose,opticalZoom:s.opticalZoom,air:false}));
 const stops=track.stops.map(s=>({id:s.frame,pose:track.focus(s),air:false}));
 const include=${JSON.stringify(include)};
-for(const f of [...vframes,...stops].filter(p=>!include.length||include.includes(p.id))){await w.renderFrames([f],true,phase);await new Promise(ok=>setTimeout(ok,50))}
+for(const f of [...vframes,...stops,...(include.length?sequence.map(a=>({...a,air:false})):[])].filter(p=>!include.length||include.includes(p.id))){await w.renderFrames([f],true,phase);await new Promise(ok=>setTimeout(ok,50))}
 if(!include.length||include.includes("main"))await w.renderFrames([{...p,id:'gorky-park-gates'}],false,phase);
 if(!include.length||include.includes("main"))await w.renderFrames([{...p,id:'gorky-park-gates'}],true,phase);
 console.log('GORKY_COMPLETE');`,
@@ -79,8 +81,10 @@ for await (const line of createInterface({ input: proc.stderr })) {
         'gorky-park-gates.' +
         (dark ? 'webp' : 'jpg')
     } else if (m[1].startsWith('visit-')) file = 'visits/gorky-park-gates-' + m[1].slice(6) + n + '.webp'
+    else if (m[1].startsWith('sequence-')) file = '../docs/evidence/gorky-park-gates/sequence/' + m[1] + n + '.webp'
     else file = 'trail/' + m[1] + n + '.webp'
     const b = Buffer.from(m[2], 'base64')
+    if (m[1].startsWith('sequence-')) mkdirSync('docs/evidence/gorky-park-gates/sequence', {recursive:true})
     writeFileSync('public/' + file, b)
     count++
     console.log(file, b.length)
@@ -92,4 +96,4 @@ for await (const line of createInterface({ input: proc.stderr })) {
 }
 clearTimeout(timer)
 rmSync(tmp, { recursive: true, force: true, maxRetries: 3 })
-if (!done || count !== (include.length ? include.length + Number(include.includes('main')) : 18)) throw Error('Incomplete actual render: ' + count)
+if (!done || count !== (include.length ? include.length + Number(include.includes('main')) : visitPlan.views.length + 8)) throw Error('Incomplete actual render: ' + count)

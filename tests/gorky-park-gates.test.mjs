@@ -8,8 +8,8 @@ import { pass, surface, walkStep } from '../src/geo.js'
 import { visitFor } from '../src/visitData.js'
 import { locations, stillLens, projectSpot } from '../src/visitSpots.js'
 const v=visitFor('gorky-park-gates')
-test('Gorky #62 covers ten independent eye-height views with photo returns and anchors',()=>{
-  a.equal(v.views.length,10)
+test('Gorky #62 covers eleven independent eye-height views with photo returns and anchors',()=>{
+  a.equal(v.views.length,11)
   for (const [i,s] of v.views.entries()) {
     a.equal(s.pose[2],1.77)
     a.ok(pass(...s.pose.slice(0,2)))
@@ -47,4 +47,22 @@ test('Gorky #62 permits only middle portal, with five park-side risers and no hi
   }
   a.equal(stair.count,5);a.equal(stair.rise,.75)
   for(const g of gorky.pavilions){ a.equal(g.columns.length,6);a.equal(pass(...gateAt(...g.center)),false) }
+})
+test('Gorky #62 R2 separates the model, attributed frame and bridge direction',()=>{
+  for(const [i,t] of [[1,270],[2,280]]){
+    const view=v.views[i-1]
+    a.ok(view.referenceOnly&&view.comparisonNote)
+    a.equal(view.reference.url,'https://www.youtube.com/watch?v=aOnGLDloy5g&t='+t+'s')
+    a.match(view.reference.label,/нужна сеть/)
+  }
+  a.notEqual(v.views[0].match,v.views[1].match,'bridge comparison uses two originals facing the intended direction')
+  a.match(v.views[4].reference.url,/3tMb52QAyJk&t=45s/)
+  a.notEqual(v.views[4].match,v.views[9].match,'inside view must not use the facade hero')
+  a.notEqual(v.views[6].match,v.views[10].match,'street comparison must distinguish the two positions')
+  const r=JSON.parse(execFileSync(process.execPath,['tools/gorky-r2-proof.mjs'],{encoding:'utf8',timeout:30000}))
+  a.equal(Object.keys(r.views).length,3)
+  a.ok(r.closeMove.deltaPixels1280>14&&r.closeMove.osmAlignmentMaxM<.00002)
+  a.ok(r.pylonRelief.every(p=>p.insets.length===2&&p.disks.length===2))
+  a.equal(r.sequence.poses.length,8)
+  a.equal(r.sequence.traversals.length,6)
 })

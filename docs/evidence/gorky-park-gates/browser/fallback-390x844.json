@@ -13,7 +13,7 @@
       "Ночь"
     ]
   ],
-  "buildSha256": "efe630087c3c4cb6e626fa9360a44980655439f15570b45d4e5e166fd994d0da",
+  "buildSha256": "76e7c2191ffa5de06f7e7c45376ca018b6f26445fa582ef719b4681ae34f33c5",
   "runs": [
     {
       "i": 1,
@@ -24,15 +24,21 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "66ba3ecc5319fed8ed310b8b1f48c78b8e3addeb88f91cab6555b04a53edad64",
+      "image": "bf5a6fbd81fee0f7fde50fd072495efebd980478d5165303e94a65ed3f3cbf85",
       "overflow": false,
       "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-1.jpg",
+        "sha256": "bec4a6f5cfa23043d100b05af5e0040fa44714e1cbae6ae6ead6b126af68b30a",
+        "size": 56996
+      },
+      "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=270s",
       "pin": 2,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
-        "sha": "8d015b8d2fe307410bdfbb659673cf5764cb02f730865be470a8fe0837292090",
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9D%D0%B0%D0%B1%D1%8F%D1%80%D1%8D%D0%B6%D0%BD%D0%B0%D1%8F_%D0%A1%D0%B2%D1%96%D1%81%D0%BB%D0%B0%D1%87%D1%8B_%D1%9E_%D0%BF%D0%B0%D1%80%D0%BA%D1%83_%D0%93%D0%BE%D1%80%D0%BA%D0%B0%D0%B3%D0%B0_(06).jpg",
+        "sha": "83d06629e0e7c7babd0d095f5445f45d8495e6f504096566d88071db8d8b7a01",
         "w": 1440,
-        "h": 1003
+        "h": 1080
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -46,15 +52,21 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "01d75f7d5d25148aa86e117b2584a085c66700a36406d0ce01fe894154781550",
+      "image": "20319a063664c39d19ecd4563686c7f4c2abd7c3ad2e756797e39d09143d8e3d",
       "overflow": false,
       "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-2.jpg",
+        "sha256": "8ff28dc60770533e5c8ad213c5e68dc00fa23dc86c6ac1450543ea32d570e300",
+        "size": 58461
+      },
+      "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=280s",
       "pin": 3,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
-        "sha": "8d015b8d2fe307410bdfbb659673cf5764cb02f730865be470a8fe0837292090",
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9D%D0%B0%D0%B1%D1%8F%D1%80%D1%8D%D0%B6%D0%BD%D0%B0%D1%8F_%D0%A1%D0%B2%D1%96%D1%81%D0%BB%D0%B0%D1%87%D1%8B_%D1%9E_%D0%BF%D0%B0%D1%80%D0%BA%D1%83_%D0%93%D0%BE%D1%80%D0%BA%D0%B0%D0%B3%D0%B0_(05).jpg",
+        "sha": "37cb68467bdc17cde215fc6429dea7b1eca4bf3ac634179739ab436564d3b324",
         "w": 1440,
-        "h": 1003
+        "h": 1080
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -68,14 +80,9 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "816e5fbd60b2b18af50127d446370eafe7fb983b965157a2f393330bf2973705",
+      "image": "79d4e32ae1678fc82602820b42fc8f7282463c529ad9dbb8027fb4350065a0f8",
       "overflow": false,
       "pins": 1,
-      "shot": {
-        "file": "fallback-390x844-day-view-3.jpg",
-        "sha256": "37590d5785d0c9f366a4a549d58fa1b6e6fdb630b0da2830c370ae7aef841b09",
-        "size": 53465
-      },
       "pin": 4,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
@@ -95,7 +102,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "1327daac2efe0e40acf18e7a96c4f1ce8e204cb53396ed6abde584f80afb8834",
+      "image": "35fa1f618ba5407ca9313e8c78e824871716d27b8a5eeef57bd0d20f33919e16",
       "overflow": false,
       "pins": 1,
       "portalLabelPx": {
@@ -106,8 +113,8 @@
       },
       "shot": {
         "file": "fallback-390x844-day-view-4.jpg",
-        "sha256": "afbd1fb3f83eab6e37c5e27a9417feea49014118c66b679508df58b78b14f30e",
-        "size": 53669
+        "sha256": "d1c7bb9baa61072985e6cf519e6fd886a365c00886013fda1790f017625630ad",
+        "size": 53094
       },
       "pin": 5,
       "photo": {
@@ -123,25 +130,26 @@
       "i": 5,
       "angle": 5,
       "hash": "?visit=gorky-park-gates&angle=5#gorky-park-gates",
-      "title": "Между рядами, к аллее",
+      "title": "Между рядами: капители и перекрытие",
       "gl": false,
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "95fd1d47664a23b5d705b42df5280ba8ff0c462696209e83d7abba64af6540b9",
+      "image": "abd400f242ca2bea9b92aa1c75883335bc1ff56cabea2694af0f61a2c8f97b9d",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-5.jpg",
-        "sha256": "115caeb2ac7eb1018de8ee5e622c515b866b3b396262ad02c8ee066a9e2a82f7",
-        "size": 49366
+        "sha256": "5ccea213a7e88b838133d2675dbbb04ba29ff340cf8a8a7b0f3cc516c27cd4e7",
+        "size": 50032
       },
-      "pin": 3,
+      "motionReference": "https://www.youtube.com/watch?v=3tMb52QAyJk&t=45s",
+      "pin": 4,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
-        "sha": "177e8c504b4fab7b7800fe9282790053ce4ffd6bccb6000cd11c046c35fa508c",
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Gorky_park_gates.jpg",
+        "sha": "8fd7739a32b7d713a1a74198e2e5988f78335ecb942d57563748ff5df625a9c7",
         "w": 960,
-        "h": 640
+        "h": 720
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -155,7 +163,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "d2e08c0d4cf8a3bb942b83192a13c5b2b20319c1fa3c6b63704cae55c9a8fcf5",
+      "image": "9214ffb93edb3b3de2129f87765389599ab535793740ff0499a02dea4b34997b",
       "overflow": false,
       "pins": 1,
       "pin": 7,
@@ -172,20 +180,21 @@
       "i": 7,
       "angle": 7,
       "hash": "?visit=gorky-park-gates&angle=7#gorky-park-gates",
-      "title": "Вдоль колоннады",
+      "title": "Вдоль колоннады: ближняя точка",
       "gl": false,
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "2bf96807adee74a20d64e3c650b30e90ff9442ead627c92f311b6575efac3168",
+      "image": "23c7ea61d21414d3a1b7a8ed3a3356f393ccc463f3d4a540bf8220cf227c9f3c",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-7.jpg",
-        "sha256": "ff38a35234c51672550d072250177cd45a997fe2a89d3f1db53a3b487f660d64",
-        "size": 52067
+        "sha256": "e6e74551d4a5097937f501e7516ccbaa0099ae7c420a3c2c43d7784e10fbb4cc",
+        "size": 50225
       },
-      "pin": 8,
+      "motionReference": "https://lori.ru/58535269",
+      "pin": 11,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p20.jpg",
         "sha": "24e5e07aede1dd07e1abc5f9cac379f137cfe8d2196f89ae3f03d965786fb6d5",
@@ -204,14 +213,9 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "166d912808b3e3889615cdbd0f6062a6397a5d26ef7ba99d8248cc6347627d3d",
+      "image": "813c6978c58c656b963ee11feed0edd0f129158972a3223d0f4102090c102cee",
       "overflow": false,
       "pins": 1,
-      "shot": {
-        "file": "fallback-390x844-day-view-8.jpg",
-        "sha256": "d59e0801836187b93ceed8bbf315512459f4cd01c4e28cb0ead998528fcc3518",
-        "size": 52668
-      },
       "pin": 10,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
@@ -231,13 +235,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "f5821af35e5e460de48cb4f88daaf448a0e96bd73697fcfbd25daa08bb21ebb6",
+      "image": "d5a883d2cae19df8d335117471f811134f481dc5f3a1e0606e8a09e57e576dcc",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-9.jpg",
-        "sha256": "39d2fdff645bfe99c3ede54f01e14595ec5ab6a2bc9dc81c1a1b71e3608d1ed4",
-        "size": 53994
+        "sha256": "c30c6c174df9401ce8f9f50560eb056ace2d4a606582864cbaa7868c5eb0a308",
+        "size": 53392
       },
       "pin": 6,
       "photo": {
@@ -258,14 +262,37 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "c139b14ec51cc6f6b2352ebb27ac806d19edd8e8d9ce1084f31099302f22f75d",
+      "image": "ef8eaee32c66fbd6ece27d7de59ec581f7bbbbb926d03149492926bcea5478e6",
+      "overflow": false,
+      "pins": 1,
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "177e8c504b4fab7b7800fe9282790053ce4ffd6bccb6000cd11c046c35fa508c",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 11,
+      "angle": 11,
+      "hash": "?visit=gorky-park-gates&angle=11#gorky-park-gates",
+      "title": "Вдоль колоннады: после смещения",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "90c6e08b0c8fe2becb26342b7e731589b2dbb5454b62b2991dffb74f60fa9a1b",
       "overflow": false,
       "pins": 1,
       "shot": {
-        "file": "fallback-390x844-day-view-10.jpg",
-        "sha256": "1d6ab76f658f0f4cf4e861b2e84ebd2751fd34e33e58b2621b98613ae0691da4",
-        "size": 51076
+        "file": "fallback-390x844-day-view-11.jpg",
+        "sha256": "c7cd69eed40e8731bc2ecb07af54ec990140ff7ba0fd498b06b4af7526ad6566",
+        "size": 50885
       },
+      "motionReference": "https://stat2.city-dog.by/content/editor_images/2022/11_november/14_30676/4.jpg",
       "pin": 7,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
@@ -285,15 +312,21 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "3939a531bf739f0ce5524a2e38055fb1a27e62c33206db28497220d1d03f17da",
+      "image": "bee7f711d63e28f21530e3e09252bb348614f344cbf692401a1958553bc5f42e",
       "overflow": false,
       "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-1.jpg",
+        "sha256": "234db6df8278440d6e8585dfffa2cfc6436d442628679119f50036c361a59430",
+        "size": 49555
+      },
+      "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=270s",
       "pin": 2,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
-        "sha": "8d015b8d2fe307410bdfbb659673cf5764cb02f730865be470a8fe0837292090",
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9D%D0%B0%D0%B1%D1%8F%D1%80%D1%8D%D0%B6%D0%BD%D0%B0%D1%8F_%D0%A1%D0%B2%D1%96%D1%81%D0%BB%D0%B0%D1%87%D1%8B_%D1%9E_%D0%BF%D0%B0%D1%80%D0%BA%D1%83_%D0%93%D0%BE%D1%80%D0%BA%D0%B0%D0%B3%D0%B0_(06).jpg",
+        "sha": "83d06629e0e7c7babd0d095f5445f45d8495e6f504096566d88071db8d8b7a01",
         "w": 1440,
-        "h": 1003
+        "h": 1080
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -307,15 +340,21 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "a4f74f17993fe8048dbc3c2e40c157e56d40c0930b86dff9f2e2e32c4db19ff2",
+      "image": "cb0ece6f4ef4249a080f41510fea9c108ae6717f80eeebbccd73a92203048d63",
       "overflow": false,
       "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-2.jpg",
+        "sha256": "0c21451fd9423f3adc580886534107b11cd57c301d3a21827368ab70ed4eb46b",
+        "size": 51504
+      },
+      "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=280s",
       "pin": 3,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
-        "sha": "8d015b8d2fe307410bdfbb659673cf5764cb02f730865be470a8fe0837292090",
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9D%D0%B0%D0%B1%D1%8F%D1%80%D1%8D%D0%B6%D0%BD%D0%B0%D1%8F_%D0%A1%D0%B2%D1%96%D1%81%D0%BB%D0%B0%D1%87%D1%8B_%D1%9E_%D0%BF%D0%B0%D1%80%D0%BA%D1%83_%D0%93%D0%BE%D1%80%D0%BA%D0%B0%D0%B3%D0%B0_(05).jpg",
+        "sha": "37cb68467bdc17cde215fc6429dea7b1eca4bf3ac634179739ab436564d3b324",
         "w": 1440,
-        "h": 1003
+        "h": 1080
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -329,14 +368,9 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "e5f0f2fb7cbbaeba3aca9c92d2d8314dbd9b5a3ed3336ea02d0d96b0be263e93",
+      "image": "b0ff49a77282e47206721517a5ceb79a075709ab56b13516397428948ffe35bf",
       "overflow": false,
       "pins": 1,
-      "shot": {
-        "file": "fallback-390x844-night-view-3.jpg",
-        "sha256": "03e20c12c74b75ea665587cf3b644a644da51a4eac5118722a64eb0a675a9cf2",
-        "size": 47433
-      },
       "pin": 4,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
@@ -356,7 +390,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "0bd2423f52707cc1d466b3c61a032f1d2ae9126794f4f58da2a020945abb3720",
+      "image": "cc0116af781bf8f710f26279331122e42c794409480ac1feb1a8e1c7ffaa7e0d",
       "overflow": false,
       "pins": 1,
       "portalLabelPx": {
@@ -367,8 +401,8 @@
       },
       "shot": {
         "file": "fallback-390x844-night-view-4.jpg",
-        "sha256": "a636fc8d8f6532e4eb4c910697cca04ad1f2e6dc39ab2bb9295c631048853e46",
-        "size": 48318
+        "sha256": "2b757e7151e051c28844d071383639679c152ebfd140aea83770a11da9c5f78e",
+        "size": 48048
       },
       "pin": 5,
       "photo": {
@@ -384,25 +418,26 @@
       "i": 5,
       "angle": 5,
       "hash": "?visit=gorky-park-gates&time=night&angle=5#gorky-park-gates",
-      "title": "Между рядами, к аллее",
+      "title": "Между рядами: капители и перекрытие",
       "gl": false,
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "199607fde47183b14e2aee71407ff345bb7a4dc52ce6b5f214e27f7b2936a172",
+      "image": "69e237709027a9337620fd9e87405cad1e30ed2e8f3e8304e42606c939526c8a",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-5.jpg",
-        "sha256": "3b0d889963ffd9d0172c23640de094aded32d2b80affd8748ec7616d40b1b28b",
-        "size": 46909
+        "sha256": "ef27c8f4b039b2e3d20f3501322bd96d429696550c1b3adf846dbb5ac2bd1642",
+        "size": 46445
       },
-      "pin": 3,
+      "motionReference": "https://www.youtube.com/watch?v=3tMb52QAyJk&t=45s",
+      "pin": 4,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
-        "sha": "177e8c504b4fab7b7800fe9282790053ce4ffd6bccb6000cd11c046c35fa508c",
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Gorky_park_gates.jpg",
+        "sha": "8fd7739a32b7d713a1a74198e2e5988f78335ecb942d57563748ff5df625a9c7",
         "w": 960,
-        "h": 640
+        "h": 720
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -416,7 +451,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "741e6a64d1418a38599b4fb703fce94fca488954ba113468906202a48b204c20",
+      "image": "582998cd468e51ff8a7c194ab16706148b2a9af74a58c618f12a68384697c915",
       "overflow": false,
       "pins": 1,
       "pin": 7,
@@ -433,20 +468,21 @@
       "i": 7,
       "angle": 7,
       "hash": "?visit=gorky-park-gates&time=night&angle=7#gorky-park-gates",
-      "title": "Вдоль колоннады",
+      "title": "Вдоль колоннады: ближняя точка",
       "gl": false,
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "56b872d600b1f65a7c15d5747582127a8bcabf7146730ac72b6b79b45b22b684",
+      "image": "90f02e9429fbfcbd3c15dfa780212c8fe3820cb9057d12944c97570e7e536f23",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-7.jpg",
-        "sha256": "08bcb650ede12ea4fbc859aac56b60dbbab5a4224ce4c5cad43cdfd8ab0a5f51",
-        "size": 47815
+        "sha256": "d03c8cfb399103baa168e074d1076a6a25655c545096d8ad1d248601143a42a2",
+        "size": 46723
       },
-      "pin": 8,
+      "motionReference": "https://lori.ru/58535269",
+      "pin": 11,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p20.jpg",
         "sha": "24e5e07aede1dd07e1abc5f9cac379f137cfe8d2196f89ae3f03d965786fb6d5",
@@ -465,14 +501,9 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "06519827deffa2b9021adff870407997b0c64f37ed6761bd1d4e7aeb3388ad83",
+      "image": "5ac629b89c62ebfbe6bb8e8283b7ff5d05566ca61de7f019c6bc492fb780c0ce",
       "overflow": false,
       "pins": 1,
-      "shot": {
-        "file": "fallback-390x844-night-view-8.jpg",
-        "sha256": "dad4905c22534a4175d855898034787e2184977c6f2254f72a1d38360e16dc5a",
-        "size": 47380
-      },
       "pin": 10,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
@@ -492,13 +523,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "6b0599e6b835a3c5adfe2acbc0e19ef95d07cdb424f834858f568b1a0cab71fd",
+      "image": "b0be06175c839f710327b754cae29b31d647bd5c14c99ea5931f027ae67fbb63",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-9.jpg",
-        "sha256": "79e673ce4c3c88d7e464ba179b216d95b8334253c688525be7082f94a17fd916",
-        "size": 49089
+        "sha256": "c6d0afce46fd8be7f2189540b6a2fb7b915c14dcf8a0e236190783e96864d966",
+        "size": 48518
       },
       "pin": 6,
       "photo": {
@@ -519,14 +550,37 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "b215023a4d6f94a8ec42d9a4bc0715e240ce957baec49227fb98b02730ed2e37",
+      "image": "3aef45a05d791179dcbd2195d24e5bf8a316a4d02df0976e9406b97cca682a84",
+      "overflow": false,
+      "pins": 1,
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "177e8c504b4fab7b7800fe9282790053ce4ffd6bccb6000cd11c046c35fa508c",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 11,
+      "angle": 11,
+      "hash": "?visit=gorky-park-gates&time=night&angle=11#gorky-park-gates",
+      "title": "Вдоль колоннады: после смещения",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "46076313caf3995e378deae160dd2bdc80840d45eaf0280cd69d32b9322fbd51",
       "overflow": false,
       "pins": 1,
       "shot": {
-        "file": "fallback-390x844-night-view-10.jpg",
-        "sha256": "066e8657259671a9b87a675f5f69b42d6761642ad99dd33f959fd379aec87f04",
-        "size": 47687
+        "file": "fallback-390x844-night-view-11.jpg",
+        "sha256": "1d8ac62c1b3510ed86853dc70edbd980364f64572df371dd84b357acd3064f36",
+        "size": 47540
       },
+      "motionReference": "https://stat2.city-dog.by/content/editor_images/2022/11_november/14_30676/4.jpg",
       "pin": 7,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000516-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
@@ -547,7 +601,7 @@
     "phase": null,
     "step": "Остановка 3 из 6",
     "matrix": null,
-    "tile": "e3d70117dc082bffed839f3fcc1acf158c7d9c67334181056d7a6b1e25478301"
+    "tile": "c7ac7be1d5f2172472f8a99618b40f6edc502598333ce306a00c8f8b35bdb1c9"
   },
   "routeAfter": {
     "url": "?walk=gorky-park-gates#gorky-park-gates",
@@ -555,6 +609,6 @@
     "phase": null,
     "step": "Остановка 3 из 6",
     "matrix": null,
-    "tile": "e3d70117dc082bffed839f3fcc1acf158c7d9c67334181056d7a6b1e25478301"
+    "tile": "c7ac7be1d5f2172472f8a99618b40f6edc502598333ce306a00c8f8b35bdb1c9"
   }
 }

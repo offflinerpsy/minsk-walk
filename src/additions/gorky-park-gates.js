@@ -7,7 +7,7 @@ import {
 
 const tan = 0xb3aa96, stone = 0xd4c9b1, bright = 0xe6d9bf, worn = 0xa59881,
   recess = 0x756858, paving = 0xa19b91, zinc = 0x87949b, zincSeam = 0x5e6b6e,
-  iron = 0x3b3b37, plinth = 0x837b6b, plaster = 0xc5baa5
+  iron = 0x3b3b37, plinth = 0x837b6b, plaster = 0xc5baa5, lampShade = 0xffeac7
 export const gorkyUrns = [-15.6,-12.48,-10.86,-6.23,-1.73,2.88,7.39,11.78,13.46,16.32]
 const point = (u,y,v) => { const [x,z] = gateAt(u,v); return new T.Vector3(x,y,z) }
 const gY = (ground, u, v) => ground(...gateAt(u,v))
@@ -61,7 +61,8 @@ function surfaces(group) {
   function done() {
     for(const [c,gs] of stack) {
       const out=mergeGeometries(gs,false)
-      const material=new T.MeshLambertMaterial({color:c,side:T.DoubleSide})
+      const material=new T.MeshLambertMaterial({color:c,side:T.DoubleSide,
+        ...(c===lampShade?{emissive:0xffe5b5,emissiveIntensity:.19}:{})})
       const m=new T.Mesh(out,material)
       m.castShadow=c!==paving
       m.receiveShadow=true
@@ -71,29 +72,55 @@ function surfaces(group) {
   }
   return {placed,box,ring,cyl,rod,link,poly,done}
 }
-function deco(m, u, y, v, width, sign) {
-  const band=(c,h,d)=>m.box(c,u,y+h,v+d*sign,width-0.08,.125,.10)
-  band(bright,.61,.072);band(worn,.46,.061);band(stone,-.41,.067)
-  // Repeated running drops on band above three festoons.
-  for(let i=0;i<21;i++) {
-    const x=u + width*((i+.5)/21-.5)
-    m.link(bright,x,y+.49,v+sign*.12,x,y+.26,v+sign*.152,.062,6,.033)
+// Common relief pattern visible in dated street photos. Count the photographed
+// swags instead of fitting the old generic triplets; keep the unreadable motifs coarse.
+function deco(m, u, y, v, width, face) {
+  const z=(t)=>v+face*t
+  const band=(c,h,d)=>m.box(c,u,y+h,z(d),width-.08,.112,.10)
+  band(bright,.65,.07);band(worn,.46,.06);band(stone,-.51,.065)
+  const arc=(cx,span,baseline,sag,r,n,first,last)=>{
+    let prev=null
+    for(let i=0;i<=n;i++){
+      const t=i/n, xx=cx+(t-.5)*span,h=y+baseline-Math.sin(Math.PI*t)*sag
+      if(prev)m.link(i%2?first:last,prev[0],prev[1],z(.125),xx,h,z(.125),r,7)
+      if(i%2&&r>.047)m.box(bright,xx,h-.027,z(.165),.058,.104,.070)
+      prev=[xx,h]
+    }
   }
-  for(let s=-1;s<=1;s++){
-    const x=u+s*width*.3, width2=width*.278
-    let prev
-    for(let i=0;i<=15;i++){
-      const t=i/15,a=(t-.5)*width2, h= -.13 - Math.sin(Math.PI*t)*.34
-      if (prev) m.link(i%2?bright:stone,x+prev[0],y+prev[1],v+sign*.115,x+a,y+h,v+sign*.143,.053,6)
-      m.box(bright,x+a,y+h-.021,v+sign*.106,.029,.109,.077)
-      prev=[a,h]
-    }
-    for(let i=0;i<=10;i++){
-      const t=i/10, dx=(t-.5)*width2*.66,h=.23-Math.sin(Math.PI*t)*.22
-      const s=t+.1
-      if(i<10) m.link(worn,x+dx,y+h,v+sign*.104,x+(s-.5)*width2*.66,y+.23-Math.sin(Math.PI*s)*.22,v+sign*.104,.030,6)
-    }
-    m.cyl(bright,x,v+sign*.132,y+.022,y+.18,.12,.11,8)
+  for(let s=-2;s<=2;s++){
+    const x=u+s*width*.178
+    arc(x,width*.168,.41,.16,.038,9,bright,stone)
+    m.box(stone,x,y+.385,z(.149),.15,.105,.076)
+  }
+  for(const s of [-1,1]){
+    const x=u+s*width*.221
+    arc(x,width*.42,.025,.46,.061,22,bright,stone)
+    // Axis of this shallow disk is horizontal, perpendicular to the pylon face.
+    const medallion=new T.CylinderGeometry(.139,.139,.045,14).rotateX(Math.PI/2)
+    m.placed(bright,medallion,x,y+.065,z(.147))
+    const rim=new T.TorusGeometry(.142,.024,5,12)
+    m.placed(stone,rim,x,y+.065,z(.165))
+  }
+  for(const x of [u-width*.44,u,u+width*.44]){
+    m.link(bright,x,y+.11,z(.14),x,y-.359,z(.152),.043,7,.060)
+  }
+}
+function streetPylonBand(m,u,y,v,width) {
+  // Vent-like insets are sculpted as blind pockets; no walkable opening is inferred.
+  const h=1.50, span=width*.116, offset=width*.131, max=width*.5+.095
+  for(const [left,right] of [[-max,-offset-span/2],[-offset+span/2,offset-span/2],[offset+span/2,max]])
+    m.box(bright,u+(left+right)/2,y+h,v+.052,right-left,.69,.174)
+  m.box(bright,u,y+h+.356,v+.075,width+.24,.148,.206)
+  m.box(stone,u,y+h-.371,v+.079,width+.26,.151,.218)
+  for(const d of [-offset,offset]){
+    m.box(recess,u+d,y+h,v+.024,span,.54,.056)
+    for(const s of [-1,1])
+      m.box(plaster,u+d+s*span*.437,y+h,v+.094,.068,.563,.090)
+  }
+  for(let i=0;i<18;i++){
+    const a=-max+.14+(width+.095)*i/17
+    if(Math.abs(Math.abs(a)-offset)<span/2+.02)continue
+    m.box(stone,u+a,y+h-.19,v+.154,.091,.057,.033,0)
   }
 }
 function ion(m,u,v,base,head,pavilion=false) {
@@ -155,6 +182,7 @@ function mainGate(m,ground) {
     m.box(stone,u,foot+1.28,v,w+.35,.17,d+.35)
     for(const [top,h,out,c] of [[6.32,.17,.12,worn],[7.61,.15,.18,bright],[8.10,.17,.23,bright],[8.45,.33,.32,stone]]) m.box(c,u,y(top),v,w+out,h,d+out)
     deco(m,u,y(7.05),v0,w,-1);deco(m,u,y(7.05),v1,w,1)
+    streetPylonBand(m,u,foot,v1,w)
     // The two flank faces are closed; relief and frames only, no fictitious entry.
     for(const s of [-1,1]) {
       const x = s<0?u0:u1
@@ -164,6 +192,18 @@ function mainGate(m,ground) {
     }
   }
   m.box(recess,.23,y(8.56),1.67,32.14,.28,6.83)
+  // Night street→park film at 00:45 confirms rectangular soffit frames
+  // and their compact luminaires. Three central bays are indicated, not surveyed.
+  const openings=[...gorky.columns].filter(c=>c.center[1]<1).map(c=>c.center[0]).sort((a,b)=>a-b)
+  for(let i=1;i<=3;i++){
+    const u0=openings[i],u1=openings[i+1],u=(u0+u1)/2,W=u1-u0-.42
+    for(const [k,c] of [[0,stone],[1,worn]]){
+      const width=W-.20*k, front=-.67+.10*k, back=3.99-.10*k, depth=back-front
+      for(const x of [u-width/2,u+width/2])m.box(c,x,y(8.407-.026*k),1.66,.089,.057,depth)
+      for(const z of [front,back])m.box(c,u,y(8.407-.026*k),z,width,.057,.09)
+    }
+    m.cyl(lampShade,u,1.66,y(8.381),y(8.432),.115,.115,12)
+  }
   m.box(stone,.18,y(8.83),1.68,32.45,.47,7.28)
   m.box(tan,.22,y(9.57),1.69,31.96,1.22,7.04)
   m.box(stone,.23,y(10.25),1.68,32.31,.19,7.34)
@@ -287,6 +327,10 @@ function footbridge(m,ground) {
     for(let i=0;i<11;i++){
       const s=L*i/10
       m.rod(iron,at(s,edge,.012),at(s,edge,1.12),.050,8)
+      const finial=new T.SphereGeometry(.074,8,5)
+      const [fx,fy,fz]=at(s,edge,1.155)
+      const [u,v]=gateLocal(fx,fz)
+      m.placed(iron,finial,u,fy,v)
     }
   }
 }

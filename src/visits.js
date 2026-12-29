@@ -184,6 +184,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       <div class="vActions">${inside >= 0 ? '<button id="vInside"></button>' : ''}<button id="vPair">${icon('camera')}Сравнить с фото</button></div>
       ${v.walk ? '<p><button id="vWalk" class="vMore">' + icon('walk') + 'Пройти весь маршрут' + icon('right') + '</button></p>' : ''}
       <p id="vHintMobile"></p>
+      <p id="vViewReference" class="vNote" hidden></p>
       <p class="vIntro">${esc(v.intro)}</p>
       ${
         opposite
@@ -289,6 +290,13 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     $('vTitle').textContent = current.title
     if (current.interior) $('vCounter').textContent = 'Реконструкция · ' + count(angle, v.views.length)
     if ($('vHintMobile')) $('vHintMobile').textContent = current.detail
+    const reference = (s) =>
+      s?.reference ? link(s.reference.url, esc(s.reference.label)) + ' ' + esc(s.reference.note) : ''
+    const viewSource = $('vViewReference')
+    if (viewSource) {
+      viewSource.hidden = !current.reference
+      viewSource.innerHTML = reference(current)
+    }
     if ($('vPair')) $('vPair').innerHTML = icon('camera') + (current.referenceOnly ? 'Сравнить с ориентиром' : 'Сравнить с фото')
     if ($('vInside'))
       $('vInside').innerHTML = icon('museum') + (current.interior ? 'К фасаду' : 'Войти внутрь')
@@ -313,7 +321,11 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       for (const b of shell.querySelectorAll('[data-photo]'))
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
       $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
-        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>${state.compare && v.views[state.compare.angle].referenceOnly ? '<p class="vNote">Открытый снимок показывает эту деталь, но сделан с другой точки. Не используется как обмер.</p>' : ''}`
+        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>${state.compare && v.views[state.compare.angle].referenceOnly
+          ? '<p class="vNote">' + esc(v.views[state.compare.angle].comparisonNote ||
+              'Открытый снимок показывает эту деталь, но сделан с другой точки. Не используется как обмер.') + '</p>'
+          : ''}
+        ${state.compare && v.views[state.compare.angle].reference ? '<p class="vNote">' + reference(v.views[state.compare.angle]) + '</p>' : ''}`
       if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {

@@ -1,5 +1,5 @@
 """Local real-input verification. Arguments: chromium, width, webgl|fallback, [day-only].
-Full SHA and results are saved under docs/evidence/gorky-park-gates/browser.
+Exact assembly hash and results are saved under docs/evidence/gorky-park-gates/browser. Append mesa for native software Mesa WebGL2.
 """
 import sys, json, hashlib, base64, os
 from urllib.parse import unquote
@@ -92,7 +92,7 @@ def run():
      frame=page.locator('#vFrame').bounding_box()
      before_view['portalLabelPx']=label
      assert label and label['x']+label['width']<frame['width']*.44,(label,frame)
-    if i in (3,4,5,7,8,9,10):before_view['shot']=record(page,phase+'-view-'+str(i))
+    if i in (1,2,4,5,7,9,11):before_view['shot']=record(page,phase+'-view-'+str(i))
     manual=None
     if i==3 and phase=='day':
      if live:
@@ -103,6 +103,11 @@ def run():
       page.locator('#vPlus').click()
       manual=page.locator('#vImage').evaluate('(e)=>e.style.transform')
       assert '1.38' in manual,manual
+    if view.get('reference'):
+     ref=page.locator('#vViewReference a')
+     assert ref.count()==1 and ('нужна сеть' in ref.inner_text())
+     assert ref.get_attribute('href')==view['reference']['url']
+     before_view['motionReference']=ref.get_attribute('href')
     # Click the actual button (with touch-sized layout at 390 px), read the
     # displayed image checksum and credited original, then hit the return.
     page.locator('#vPair').click()
