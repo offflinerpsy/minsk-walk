@@ -1,0 +1,58 @@
+[
+  {
+    "profile": "after-390-fallback",
+    "crop": [
+      78,
+      127,
+      292,
+      422
+    ],
+    "lumaDay": 115.14,
+    "lumaNight": 90.44,
+    "percentDifferenceAbove10": 56.54,
+    "daySHA256": "9c6b460c34c122d315038cb4d25d0bec3b9dedcb108cb908ad541464ca57c7e9",
+    "nightSHA256": "244a60c2ae709b7e3509a4330a9a474c3e0e95854754d138da5231496ebff86d"
+  },
+  {
+    "profile": "after-390-webgl",
+    "crop": [
+      78,
+      127,
+      292,
+      422
+    ],
+    "lumaDay": 123.05,
+    "lumaNight": 95.6,
+    "percentDifferenceAbove10": 74.27,
+    "daySHA256": "8fe75462d6c724fb8f3530f28f1b8900204cadd602d62c5be2528fababefbbaf",
+    "nightSHA256": "83360c0e283f23b27e0a66425a7fc40335a8373c92400643d171fb9f9151a6b7"
+  },
+  {
+    "profile": "after-1350-fallback",
+    "crop": [
+      270,
+      131,
+      1012,
+      438
+    ],
+    "lumaDay": 172.82,
+    "lumaNight": 99.95,
+    "percentDifferenceAbove10": 81.27,
+    "daySHA256": "ef6be082618baeb74d4457a4da18afe33fe68db0ed756ff46ac96ef9a443a7b6",
+    "nightSHA256": "36d357e66bf09cd91789aca63c2a74fb7d0655745fd16115fe343871859e24d4"
+  },
+  {
+    "profile": "after-1350-webgl",
+    "crop": [
+      270,
+      131,
+      1012,
+      438
+    ],
+    "lumaDay": 179.76,
+    "lumaNight": 103.02,
+    "percentDifferenceAbove10": 86.66,
+    "daySHA256": "c9d8906a2d75b196bcaa959650550775459fae70070969cb78850eff894d46cb",
+    "nightSHA256": "5db330e1fe1a27e5711f4ea18cdfa591187908f6716ec5f66fe9a43022c46961"
+  }
+]

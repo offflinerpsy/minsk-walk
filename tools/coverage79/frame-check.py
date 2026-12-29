@@ -2,7 +2,7 @@
 import hashlib,itertools,json,sys
 from pathlib import Path
 from PIL import Image,ImageChops,ImageStat
-p=Path('docs/coverage79/proof')
+p=Path('docs/coverage79/r2-proof')
 pairs=[]
 for size,kind in itertools.product((390,1350),('fallback','webgl')):
  tag=f'after-{size}-{kind}'

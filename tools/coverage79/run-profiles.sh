@@ -6,10 +6,10 @@ set -eu
 for W in 390 1350; do
   for MODE in base after; do
     printf '%s · GL=%s W=%s MODE=%s\n' "$(date -u +%FT%TZ)" "$GL" "$W" "$MODE"
-    W="$W" MODE="$MODE" GL="$GL" python tools/coverage79/browser.py >"$INPUT_DIR/profile-$MODE-$W-gl$GL.log" 2>&1 || {
-      tail -35 "$INPUT_DIR/profile-$MODE-$W-gl$GL.log"
+    W="$W" MODE="$MODE" GL="$GL" python tools/coverage79/browser.py >"$INPUT_DIR/r2-profile-$MODE-$W-gl$GL.log" 2>&1 || {
+      tail -35 "$INPUT_DIR/r2-profile-$MODE-$W-gl$GL.log"
       exit 1
     }
-    tail -1 "$INPUT_DIR/profile-$MODE-$W-gl$GL.log"
+    tail -1 "$INPUT_DIR/r2-profile-$MODE-$W-gl$GL.log"
   done
 done

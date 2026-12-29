@@ -51,6 +51,7 @@ export function createCityCoverage(openVisit){
  }
  function info(r){selected=r;const [lon,lat]=coord(r);const ds=manifest.districts.filter((_,i)=>r[2]&(1<<i)).map(d=>d.ru||d.native)
  ui.detail.replaceChildren(element('strong',title(r)),element('span',ds.join(' · ')+' | '+kinds[r[1]]),element('span',statuses[state(r)]+(r[9]?' ('+r[9]+')':'')),element('span',(inScene([lon,lat])?'В пределах сцены, проходимость отдельно':'Вне 3D-прогулки')+' · камера не перемещена'),element('small',lat.toFixed(5)+', '+lon.toFixed(5)+' · '+r[0]+(r[7]&&r[7]!==title(r)?' · '+r[7]:'')))
+ if(state(r)==='accepted'){const id=r[0].slice(6);ui.detail.append(element('small','Принятая версия PR №'+manifest.accepted[id]+' · '+manifest.acceptedHeads[id]))}
  const loc=new URL(location.href);loc.searchParams.set('cityObject',r[0]);const share=element('a','Ссылка на эту точку');share.href=loc;ui.detail.append(share)
  if(state(r)==='published'){const a=element('a','Открыть проверенный визит');const url=new URL(location.href);url.search='';url.hash='';url.searchParams.set('visit',r[0].slice(6));a.href=url;a.onclick=(e)=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();dlg.close();openVisit(r[0].slice(6))};ui.detail.append(a)}
  view=[r[3],r[4],5200,4100];zoom=1;schedule()
@@ -63,8 +64,9 @@ export function createCityCoverage(openVisit){
  ui.list.replaceChildren();for(const r of list.slice(offset,offset+24)){const b=element('button');b.type='button';b.append(element('strong',title(r)),element('small',kinds[r[1]]+' · '+statuses[state(r)]));b.dataset.id=r[0];b.onclick=()=>info(r);ui.list.append(b)}
  ui.prev.disabled=offset===0;ui.next.disabled=offset+24>=list.length
  const slots=rows.filter(r=>r[0].startsWith('visit:')&&(d<0||r[2]&(1<<d))).length
- if(d<0)ui.stats.textContent='9 районов · '+manifest.totalStreetKeys.toLocaleString('ru')+' уникальных названий улиц на карте · срез 26.12.2026. Указатель не гарантирует проходимость.'
- else{const a=manifest.districts[d].stats;ui.stats.textContent=a.streets+' названий улиц из '+manifest.totalStreetKeys+' городских; маршруты модели, проверенные в обе стороны: '+km(a.walkM)+' км (прочие участки не проверены). Пешеходная сеть OSM: '+km(a.footM)+' км (не вся пройдена). Совпали переходы модели и пройденной линии: '+a.crossProof+' из '+a.osmFeatures[2]+'. Принятые черновики: '+a.accepted.length+'/'+slots+' известных остановок; визиты публичной сборки: '+a.open.length+'/'+slots+'. Координата по OSM не подтверждает доступ.'}
+ const visitCounts=(accepted,published)=>'Принятые неопубликованные визиты: '+accepted+'/'+slots+'; визиты публичной сборки: '+published+'/'+slots+'.'
+ if(d<0)ui.stats.textContent='9 районов · '+manifest.totalStreetKeys.toLocaleString('ru')+' уникальных названий улиц на карте · срез 26.12.2026. '+visitCounts(Object.keys(manifest.accepted).length,manifest.visits.length)+' Указатель не гарантирует проходимость.'
+ else{const a=manifest.districts[d].stats;ui.stats.textContent=a.streets+' названий улиц из '+manifest.totalStreetKeys+' городских; маршруты модели, проверенные в обе стороны: '+km(a.walkM)+' км (прочие участки не проверены). Пешеходная сеть OSM: '+km(a.footM)+' км (не вся пройдена). Совпали переходы модели и пройденной линии: '+a.crossProof+' из '+a.osmFeatures[2]+'. '+visitCounts(a.accepted.length,a.open.length)+' Координата по OSM не подтверждает доступ.'}
  schedule()
  }
  ui.prev.onclick=()=>{offset=Math.max(0,offset-24);results(false)};ui.next.onclick=()=>{offset+=24;results(false)}

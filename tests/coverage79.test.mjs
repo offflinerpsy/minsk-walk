@@ -16,3 +16,34 @@ test('per-district street numbers are distinct name keys, not way or street-segm
 test('bidirectional walks evidence is measured separately from nominal footway lengths',()=>{for(const t of m.walks){assert(t.checks.every(v=>v>300));assert.equal(t.maxReturn,0)}assert(m.districts.some(d=>d.stats.walkM===0&&d.stats.footM>1000));assert(m.districts.every(d=>d.stats.crossProof<=d.stats.osmFeatures[2]));const found=m.districts.reduce((s,d)=>s+d.stats.walkM,0);assert(found>2800&&found<3200)})
 test('source heritage conflicts and compound reference are not inferred from an untagged record',()=>{assert.deepEqual(m.heritageRefs['713Г000275'],['w25327619']);assert(m.heritageRefs['713Г000381'].includes('w100418249'));assert(!Object.hasOwn(m.heritageRefs,'712Г000381'));assert(Object.values(m.heritageRefs).some(v=>v.length>1))})
 test('unquoted airport search finds official name with guillemets',()=>{const a=rows.find(r=>r[0]==='w168118478');assert(matches(a,normalize('Национальный аэропорт Минск'),0,5,''))})
+
+test('six owner-approved revisions match the separate external readback and are not public',()=>{
+ const receipt=readFileSync(new URL('../docs/coverage79/r2-owner-receipt.md',import.meta.url),'utf8')
+ assert(receipt.includes('issuecomment-8196141915'))
+ const confirmed=[...receipt.matchAll(/^- №(\d+) · visit:([a-z-]+) · PR #(\d+) · `([0-9a-f]{40})`$/gm)]
+ assert.deepEqual(confirmed.map(x=>+x[1]).sort((a,b)=>a-b),[25,26,27,28,29,37])
+ for(const [_,n,id,pr,sha] of confirmed){
+  const r=rows.find(x=>x[0]==='visit:'+id)
+  assert.equal(r[2],32,'Central: #'+n)
+  assert.equal(m.accepted[id],+pr)
+  assert.equal(m.acceptedHeads[id],sha)
+  assert.equal(state(r),'accepted')
+  assert(matches(r,normalize(r[0]),-1,-1,'accepted'))
+  assert(matches(r,normalize(r[0]),5,5,'accepted'))
+  assert(!matches(r,normalize(r[0]),5,5,'published'))
+ }
+})
+test('city and district counters agree with separate accepted and public rows',()=>{
+ const known=rows.filter(r=>r[0].startsWith('visit:')), draft=known.filter(r=>state(r)==='accepted'),live=known.filter(r=>state(r)==='published')
+ assert.equal(known.length,27)
+ assert.equal(draft.length,22)
+ assert.deepEqual(live.map(r=>r[0]).sort(),['visit:gates','visit:opera','visit:red-church','visit:station','visit:town-hall'])
+ assert.deepEqual(Object.keys(m.accepted).sort(),Object.keys(m.acceptedHeads).sort())
+ assert.equal(m.districts[5].stats.accepted.length,15)
+ assert.equal(m.districts[5].stats.open.length,2)
+ for(const [i,d] of m.districts.entries()){
+  const at=(group)=>group.filter(r=>r[2]&(1<<i)).map(r=>r[0].slice(6)).sort()
+  assert.deepEqual(at(draft),[...d.stats.accepted].sort())
+  assert.deepEqual(at(live),[...d.stats.open].sort())
+ }
+})
