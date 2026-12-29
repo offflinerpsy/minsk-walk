@@ -1,0 +1,73 @@
+{
+  "method": "Minimum real palm/finger-vertex distance to matching wreath triangles, in the local mesh coordinate frame; artistic contact, not a field measurement.",
+  "hands": [
+    {
+      "figure": "raised",
+      "which": "left-hand",
+      "wreathFaces": 2160,
+      "handFaces": 494,
+      "nearestVertexToSurfaceMetres": 0.000025753393658873127,
+      "pointXYZ": [
+        -3.828901767730713,
+        2.912904739379883,
+        -4.0530686378479
+      ],
+      "surfaceXYZ": [
+        -3.828888532385002,
+        2.9128826488904163,
+        -4.053068367322507
+      ]
+    },
+    {
+      "figure": "raised",
+      "which": "right-hand",
+      "wreathFaces": 2160,
+      "handFaces": 494,
+      "nearestVertexToSurfaceMetres": 0.00139554160148474,
+      "pointXYZ": [
+        -3.3853816986083984,
+        3.030001640319824,
+        -4.436288833618164
+      ],
+      "surfaceXYZ": [
+        -3.3840852972585345,
+        3.030222771600997,
+        -4.435821949416212
+      ]
+    },
+    {
+      "figure": "lower",
+      "which": "extended-hand",
+      "wreathFaces": 2160,
+      "handFaces": 494,
+      "nearestVertexToSurfaceMetres": 0.000025658574938470714,
+      "pointXYZ": [
+        -4.111964702606201,
+        0.48908355832099915,
+        -0.8062918186187744
+      ],
+      "surfaceXYZ": [
+        -4.11197260086484,
+        0.4890903318371027,
+        -0.806315272817928
+      ]
+    },
+    {
+      "figure": "lower",
+      "which": "inner-hand",
+      "wreathFaces": 2160,
+      "handFaces": 494,
+      "nearestVertexToSurfaceMetres": 0.0018251131271780695,
+      "pointXYZ": [
+        -3.8847126960754395,
+        0.4788622260093689,
+        -1.1369448900222778
+      ],
+      "surfaceXYZ": [
+        -3.8838222240084486,
+        0.4790390794004871,
+        -1.135361595892005
+      ]
+    }
+  ]
+}

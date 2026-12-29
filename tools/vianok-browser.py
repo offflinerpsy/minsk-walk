@@ -5,7 +5,7 @@ import os, sys, json, hashlib, time, statistics, base64
 from PIL import Image
 from io import BytesIO
 root=Path(__file__).resolve().parents[1]
-out=root/'docs/proof-77/r2';out.mkdir(exist_ok=True,parents=True)
+out=root/'docs/proof-77/r3/browser';out.mkdir(exist_ok=True,parents=True)
 chrome=os.environ.get('CHROME','/usr/bin/chromium')
 mode=sys.argv[1]; gl=mode=='webgl'; widths=[int(x) for x in sys.argv[2:]] or [390,1350]
 build=root/'dist/index.html';buildhash=hashlib.sha256(build.read_bytes()).hexdigest();good=lambda b:hashlib.sha256(b).hexdigest()
@@ -137,6 +137,41 @@ with sync_playwright() as pw:
   rec['wreathToPairScreenshot']=shot('wreath-to-pair')
   k('vReturn');assert gotAngle(4);assert p.locator('#vPhotoMark').count()==0
   rec['wreathToPairAndBack']=True
+  # Reproduce the exact reported path: axis pin -> close foreground granite
+  # -> normal comparison. The caption must be panel text, not on top of stone.
+  def choose_real(sel):
+   b=p.locator(sel)
+   if width==390:mouseEvent(b)
+   else:b.focus();p.keyboard.press('Enter')
+  p.locator('[data-camera="0"]').evaluate('e=>e.click()');frame(1)
+  choose_real('#vSpots button[data-spot="2"]');frame(2)
+  assert gotAngle(1) and p.locator('#vRimCaption').is_visible()
+  def verify_rim_layout():
+   return p.evaluate("""()=>{const f=document.querySelector('#vStage').getBoundingClientRect(),n=document.getElementById('vRimCaption'),r=n.getBoundingClientRect(),c=document.getElementById('vTitle'),s=getComputedStyle(c.parentElement);return {panelCaption:n.innerText,titleNotOnStone:s.clipPath==='inset(50%)',independent:r.left>=f.right-1||r.top>=f.bottom-1,stage:[f.width,f.height]}}""")
+  rec['rimCheck']={'scene':verify_rim_layout(),'sceneScreenshot':shot('rim-after-pin')}
+  assert rec['rimCheck']['scene']['titleNotOnStone'] and rec['rimCheck']['scene']['independent'],rec['rimCheck']
+  k('vPair');p.locator('#vImage').evaluate('e=>e.decode()')
+  rec['rimCheck']['photo']=verify_rim_layout();rec['rimCheck']['photoScreenshot']=shot('rim-photo-caption-below')
+  assert rec['rimCheck']['photo']['titleNotOnStone'] and rec['rimCheck']['photo']['independent'],rec['rimCheck']
+  k('vReturn');assert gotAngle(1)
+  k('vMarks');assert p.locator('#vMarks').get_attribute('aria-pressed')=='false'
+  rec['cleanSculptures']=[]
+  for jets in [False,True]:
+   if (p.locator('#vWater').get_attribute('aria-pressed')=='true')!=jets:k('vWater')
+   for i in [2,3,4]:
+    p.locator(f'[data-camera="{i}"]').evaluate('e=>e.click()');frame(1)
+    assert gotAngle(i) and p.locator('#vSpots button').count()==0
+    if not gl:
+     p.locator('#vImage').evaluate('e=>e.decode()')
+     m=p.locator('#vImage').get_attribute('src').split(',')[1]
+     assert good(base64.b64decode(m))==good((root/'public/visits'/f"vianok-fountain-{i+1}{'' if jets else '-still'}.webp").read_bytes())
+    rec['cleanSculptures'].append({'view':i+1,'jets':jets,'screenshot':shot(f"clean-{i+1}-{'wet' if jets else 'dry'}")})
+  p.locator('[data-camera="4"]').evaluate('e=>e.click()')
+  k('vTime');frame(1);k('vTime');frame(1);assert phase().endswith('Ночь')
+  rec['cleanNight']=shot('clean-5-night')
+  k('vTime');frame(1);assert phase().endswith('День')
+  k('vMarks');assert p.locator('#vMarks').get_attribute('aria-pressed')=='true'
+  print('rim and clean views pass',mode,width,flush=True)
   if not gl:
    # All 42 fallback files are decoded by the real gallery, including the three light modes with no jets.
    results=p.evaluate("""async()=>{const q=id=>document.getElementById(id),v=[];for(const jets of [true,false]){

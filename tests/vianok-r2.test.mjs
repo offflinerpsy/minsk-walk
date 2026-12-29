@@ -7,7 +7,7 @@ import { visitFor } from '../src/visitData.js'
 test('Five sightlines meet the correct first rendered surfaces',()=>{
  const a=JSON.parse(execFileSync(process.execPath,['tools/vianok-anchor-rays.mjs']))
  assert.deepEqual(a.receipts.map(x=>x.target),['wreath','coping','lower-figure','wreath','lower-figure'])
- assert.deepEqual(a,JSON.parse(readFileSync('docs/proof-77/anchor-rays-r2.json')))
+ assert.deepEqual(a,JSON.parse(readFileSync('docs/proof-77/anchor-rays-r3.json')))
 })
 test('Detail guides point to the complete open photograph and link externally to the actual publisher',()=>{
  const j=visitFor('vianok-fountain'),p='public/photos/vianok-basin-full.jpg'

@@ -11,9 +11,14 @@ export const atBasin = (x, z) =>
   Math.hypot(x - center[0], z - center[1]) < radius + 0.26
 // Local axes: u along the two kneeling figures; v points outward on their side of the bowl.
 export const bronze = (u, v) => [-4.65 + 0.62 * u - 0.785 * v, -3.65 - 0.785 * u - 0.62 * v]
-export const figures = [-1.12, 1.12].map((u) => bronze(u, 0))
+// Both geotagged references invert the old left/right arrangement. Retain
+// the cluster footprint; distinguish the longer, low lean from the high pose.
+export const sculptureCentres={raised:1.18,lower:-1.18}
+export const figures=[sculptureCentres.raised,sculptureCentres.lower].map(u=>bronze(u,0))
+const swept=[...figures,...[.52,.87,1.24,1.61,2.04,2.42].map(b=>bronze(sculptureCentres.lower-.47,-b))]
+
 export const nearFigures = (x, z, gap = 1.43) =>
-  figures.some(([a, b]) => Math.hypot(x - a, z - b) < gap)
+  swept.some(([a, b],i) => Math.hypot(x - a, z - b) < (i<2?gap:gap*.69))
 export const jet = (angle, t, delta = 0) => {
   const r = 8.52 - 5.36 * t,
     a = angle + delta * t
@@ -28,10 +33,10 @@ export const jetAngles = Array.from({ length: 72 }, (_, i) => (i * Math.PI) / 36
 )
 export const cameraViews = [
   ['Ось от памятника', [637.3, 73.3, 1.65, 639.9, 39.85, 1.31]],
-  ['На кромке', [632.8, 46.2, 1.06, 639.6, 37.5, 0.95]],
+  ['На кромке', [630.7, 48.9, 1.07, 638.1, 38.45, 0.67]],
   ['Слева от фигур', [624.7, 32.1, 1.65, 635.2, 36.2, 1.62]],
-  ['С другой стороны', [640, 24.5, 1.65, 635.2, 36.2, 1.62]],
-  ['Над венком', [631.3, 34.7, 1.65, 635.3, 36.3, 1.9]],
+  ['С другой стороны', [645.2, 29.25, 1.65, 635.56, 36.58, 1.54]],
+  ['Над венком', [630.4, 34.3, 1.65, 635.28, 36.42, 1.57]],
   ['К проспекту', [643.8, 25.5, 1.65, 633.4, 66, 1.43]],
   ['Возврат на аллею', [629.6, 52.3, 1.65, 612, 70, 1.55]],
 ]

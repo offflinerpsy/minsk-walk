@@ -8,35 +8,35 @@
     "date": "2014-08-13",
     "photoSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
     "render": {
-      "day": "f47bbbaae89bed6a5363e8ad91688f194126db791c2736c7111506b9633d92dc",
-      "dusk": "9120396a71653fc5aa44855f3afd24650211d7da326a01463f959422b2aa1ab3",
-      "night": "e0fee59710d706a3b58bbcd1a869048221b319960a0d60cce17d8da08e82b706",
-      "off": "934d46e41eeb8785ce3d6efff5cb5289eabcee876d86ac077d1322d0e0953638"
+      "day": "46b8f9f2c4badbf5ea9921ca9eb41b7c3fbdae4852fabb6339510297b6a519c5",
+      "dusk": "61b3d7132f4fc8a2cba1a079bcbcf3bbd33c72cb60277ac8cb077c9dfd7c1ce9",
+      "night": "2f522f368c98043f2fb06dae25149fe4f667eb55101be5e890a8b23dae7ac070",
+      "off": "c92e0d7a950926b35a02fcfc8e5e3ae1bcc3809dbe398ad1f5b436d6579860b5"
     },
-    "dayLumaMean": 134.86,
-    "duskLumaMean": 111.4,
-    "nightLumaMean": 51.95,
-    "offLumaMean": 134.36,
-    "dayWaterPixelsAbove8": 35402,
+    "dayLumaMean": 134.88,
+    "duskLumaMean": 111.38,
+    "nightLumaMean": 51.93,
+    "offLumaMean": 134.38,
+    "dayWaterPixelsAbove8": 26124,
     "dayWaterSourcePixels": 1024000,
     "dayWaterMeanAbsRGB": [
-      2.1154,
-      2.066,
-      2.4054
+      1.8709,
+      1.7947,
+      2.1378
     ],
-    "nightWaterPixelsAbove8": 19540,
+    "nightWaterPixelsAbove8": 18835,
     "nightWaterSourcePixels": 1024000,
     "nightWaterMeanAbsRGB": [
-      1.8394,
-      1.7574,
-      1.9217
+      1.7551,
+      1.6766,
+      1.856
     ],
-    "dayToNightPixelsAbove8": 1022474,
+    "dayToNightPixelsAbove8": 1022536,
     "dayToNightSourcePixels": 1024000,
     "dayToNightMeanAbsRGB": [
-      82.2025,
-      85.832,
-      70.0042
+      82.2737,
+      85.8323,
+      70.1794
     ],
     "pair": "01.jpg"
   },
@@ -49,35 +49,35 @@
     "date": "2014-06-12",
     "photoSHA256": "16b7cfd1a9655ba9a44b5999b438abd9449057914008119fb9fa8659cb661003",
     "render": {
-      "day": "2b989f2d90c479f85009aba4d4a0ce5b027ad7eb0a915d1966434006c636d33b",
-      "dusk": "dddd408317153410b88ad7022897dd77501f1da9f662f4377ee001f3e26cf3ef",
-      "night": "7a02da408afd9415b61333892bda200faaef2d899eaac5f9fb2a9a926633320e",
-      "off": "7ab6b87c82057c8d892799ef0f357f20e5ac63e7315937515409345f11f3a0d8"
+      "day": "3a2d23aa66fd0031a3a39360aa16f6386daf21ef660379be78f3ab4c275fc0a7",
+      "dusk": "d97da7fa5e7132fd17c6f6f9df91483ac92213f5dcf1a4e458e3c853ddf1cec9",
+      "night": "7dd7a6e878ae357de7ec794d257dbf03ff004eef795edc699b1f78a196a17e19",
+      "off": "c9495005498dc6eeb93883e7ee57abbb8f8337132fe500d8db6cbf890d3af37f"
     },
-    "dayLumaMean": 136.23,
-    "duskLumaMean": 117.29,
-    "nightLumaMean": 73.19,
-    "offLumaMean": 134.63,
-    "dayWaterPixelsAbove8": 57723,
+    "dayLumaMean": 154.5,
+    "duskLumaMean": 109.12,
+    "nightLumaMean": 58.85,
+    "offLumaMean": 153.14,
+    "dayWaterPixelsAbove8": 56522,
     "dayWaterSourcePixels": 1024000,
     "dayWaterMeanAbsRGB": [
-      2.9191,
-      2.7461,
-      3.2412
+      2.8252,
+      2.695,
+      3.1219
     ],
-    "nightWaterPixelsAbove8": 79134,
+    "nightWaterPixelsAbove8": 67003,
     "nightWaterSourcePixels": 1024000,
     "nightWaterMeanAbsRGB": [
-      4.9084,
-      4.7937,
-      5.0679
+      4.1583,
+      4.1203,
+      4.3019
     ],
-    "dayToNightPixelsAbove8": 912806,
+    "dayToNightPixelsAbove8": 1019477,
     "dayToNightSourcePixels": 1024000,
     "dayToNightMeanAbsRGB": [
-      58.6948,
-      65.8637,
-      66.183
+      100.2101,
+      95.4792,
+      85.2299
     ],
     "pair": "02.jpg"
   },
@@ -90,35 +90,35 @@
     "date": "2014-08-13",
     "photoSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
     "render": {
-      "day": "df9b426e848652f1ffb8fe3ce3fb97a4261fa48ba73066884c35532c61838ad9",
-      "dusk": "1bbba9873fa1e9dec5bbdcb671e6d34532076a4dc3e8b27b59e93fc76992455a",
-      "night": "3865173dc576c24f793a828b32ddd7df050c83e6ad9b2db34607ab7ed6c0fc9e",
-      "off": "609de3b21a27f46f778d85fa5ac77e954f8ebbef0a8319ff6856fbb267b174e2"
+      "day": "c3eda81338fc395fb4aed0c829dcb47e5d029184d8a7f60555cc6569900e2ea6",
+      "dusk": "5ae1901e7f58ecd12f00d65d98909a0f614d93a07fd6e3681f4b6a04f78ad701",
+      "night": "8f4837e104f9c61ae0dcdeef28ee409627481ed4c1ad9facea11f60d8a92e388",
+      "off": "9e2195b9913332940ebed71fbe3694238b7f235d6749fd6627b75478bea6f5ff"
     },
-    "dayLumaMean": 145.42,
-    "duskLumaMean": 114.83,
-    "nightLumaMean": 55.91,
-    "offLumaMean": 144.3,
-    "dayWaterPixelsAbove8": 48100,
+    "dayLumaMean": 145.64,
+    "duskLumaMean": 115.03,
+    "nightLumaMean": 55.9,
+    "offLumaMean": 144.59,
+    "dayWaterPixelsAbove8": 57153,
     "dayWaterSourcePixels": 1024000,
     "dayWaterMeanAbsRGB": [
-      2.6109,
-      2.5105,
-      2.9837
+      2.93,
+      2.8436,
+      3.3687
     ],
-    "nightWaterPixelsAbove8": 42654,
+    "nightWaterPixelsAbove8": 39988,
     "nightWaterSourcePixels": 1024000,
     "nightWaterMeanAbsRGB": [
-      2.8959,
-      2.8483,
-      3.0472
+      2.8738,
+      2.8034,
+      3.0578
     ],
-    "dayToNightPixelsAbove8": 1021739,
+    "dayToNightPixelsAbove8": 1021752,
     "dayToNightSourcePixels": 1024000,
     "dayToNightMeanAbsRGB": [
-      94.2784,
-      89.4059,
-      79.537
+      94.5152,
+      89.6487,
+      79.6809
     ],
     "pair": "03.jpg"
   },
@@ -131,35 +131,35 @@
     "date": "2014-08-13",
     "photoSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
     "render": {
-      "day": "4bb8477b080816f9022867260820159a418e78d5744dfef65c6c16a09055cbcd",
-      "dusk": "0a2a394876cab1f266ef252e5382c5f9c2c72a9d604a8155d03fd3feed6f0638",
-      "night": "0d511ff95d4fc0af56440b2478581b7fb2195eeb35ddded27ea231c9558efe61",
-      "off": "70ae1788caa71c1af8818a2d079961f110e8c32e0c73b87446d5f834f62f3581"
+      "day": "510411862c42277573384e3e550de16c8c9c4f1c2890c0a981a68f3188fec5d4",
+      "dusk": "6a382610cdf95d87acc4e3f25b4e1c197d6e737f4b4411265c232d03911725af",
+      "night": "cb530b1746fd4be44924060917e9b144e69022745773f6458d7dae7b1ce1f8fc",
+      "off": "05d81ead918829746b236273aa79560c60b76d9f956e7caa507919c89ae77cf1"
     },
-    "dayLumaMean": 128.25,
-    "duskLumaMean": 114.61,
-    "nightLumaMean": 56.53,
-    "offLumaMean": 126.87,
-    "dayWaterPixelsAbove8": 49744,
+    "dayLumaMean": 118.12,
+    "duskLumaMean": 107.71,
+    "nightLumaMean": 56.99,
+    "offLumaMean": 116.24,
+    "dayWaterPixelsAbove8": 68106,
     "dayWaterSourcePixels": 1024000,
     "dayWaterMeanAbsRGB": [
-      2.8118,
-      2.7348,
-      3.2336
+      3.512,
+      3.3745,
+      3.9348
     ],
-    "nightWaterPixelsAbove8": 45673,
+    "nightWaterPixelsAbove8": 54457,
     "nightWaterSourcePixels": 1024000,
     "nightWaterMeanAbsRGB": [
-      3.0553,
-      3.0014,
-      3.2037
+      3.7464,
+      3.6314,
+      3.922
     ],
-    "dayToNightPixelsAbove8": 1021368,
+    "dayToNightPixelsAbove8": 1013812,
     "dayToNightSourcePixels": 1024000,
     "dayToNightMeanAbsRGB": [
-      76.097,
-      71.2234,
-      65.0899
+      62.3882,
+      61.3878,
+      58.8679
     ],
     "pair": "04.jpg"
   },
@@ -172,35 +172,35 @@
     "date": "2014-08-13",
     "photoSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
     "render": {
-      "day": "2bc60c55caadac8b182ca8107d31ebbd860fee4e91bf31a9b96bff0a07ee5ad0",
-      "dusk": "0ae9e85cd050b6499e2b2dd203b40fa7da22309a24c5d34597bbb9e51196469e",
-      "night": "4fa039aa3d7cc1a07d0fb8373c9cf46db4a74c6257dc2a940e718718aa2c3443",
-      "off": "7578a47c8f40ab8a5c48ae292592b789df714b32765d3eab4e20bf4bbf87ed85"
+      "day": "f57083a04529cc869590e53f8268c34f7e68139a8d7e8ee22c1ac3d49db34685",
+      "dusk": "0216439fabd3dce67f2c5774a22279dfed345a9eb7356b2612db1bd36b6800a3",
+      "night": "f7da71bfbbaa5bcfed32ff1e7068c7284ede52e0edc1a863579ec6e37c7b9b6f",
+      "off": "d04919020762d5f0d1713b4a4a6763b4c5b142696c94450d523f709d79443d7c"
     },
-    "dayLumaMean": 126.36,
-    "duskLumaMean": 108.93,
-    "nightLumaMean": 61.77,
-    "offLumaMean": 124.54,
-    "dayWaterPixelsAbove8": 64023,
+    "dayLumaMean": 126.88,
+    "duskLumaMean": 110.79,
+    "nightLumaMean": 64.07,
+    "offLumaMean": 125.19,
+    "dayWaterPixelsAbove8": 58327,
     "dayWaterSourcePixels": 1024000,
     "dayWaterMeanAbsRGB": [
-      3.2875,
-      3.1623,
-      3.8368
+      3.1546,
+      3.044,
+      3.8281
     ],
-    "nightWaterPixelsAbove8": 64302,
+    "nightWaterPixelsAbove8": 58400,
     "nightWaterSourcePixels": 1024000,
     "nightWaterMeanAbsRGB": [
-      4.1363,
-      3.9976,
-      4.3264
+      3.9584,
+      3.7911,
+      4.1661
     ],
-    "dayToNightPixelsAbove8": 942169,
+    "dayToNightPixelsAbove8": 918138,
     "dayToNightSourcePixels": 1024000,
     "dayToNightMeanAbsRGB": [
-      62.2278,
-      66.6241,
-      67.6629
+      63.3684,
+      64.156,
+      62.8088
     ],
     "pair": "05.jpg"
   },
@@ -213,35 +213,35 @@
     "date": "2014-06-12",
     "photoSHA256": "16b7cfd1a9655ba9a44b5999b438abd9449057914008119fb9fa8659cb661003",
     "render": {
-      "day": "79213e60ddc90840c46f02c88c8aa18e59800c607b79cfa603c1dc4f0801c465",
-      "dusk": "3b66412a39543918ebe45b6a6ef9e8f0d78ae766aa3966ef6af8b7e2596c63fa",
-      "night": "0116acb4fc5c57bbdf861124185b5ec872cca1ef7da857c77acb067472e7788b",
-      "off": "22327008a472a0b932a3f770364596601fc9c42e397d18897eb8e1cd2286a718"
+      "day": "ffdc7e595c816dfd1d7237ac5484b696bac6c6b3d12c11ceaebafd301345f8dc",
+      "dusk": "5e8f5f2a16b8767aac38663aa62fd8fea414808892d58bc6f6018c46d1a0e471",
+      "night": "a9335c10025cd0609c5bc2c0369e38f6b76f02a30780ab771c08f486ff383b17",
+      "off": "53f9cdad9f0fcfa70b631e7ac7abb98e2ee555371fb6df0b2174fe86f9080750"
     },
-    "dayLumaMean": 125.85,
-    "duskLumaMean": 114.59,
-    "nightLumaMean": 56.98,
+    "dayLumaMean": 125.82,
+    "duskLumaMean": 114.58,
+    "nightLumaMean": 56.94,
     "offLumaMean": 124.1,
-    "dayWaterPixelsAbove8": 59803,
+    "dayWaterPixelsAbove8": 58524,
     "dayWaterSourcePixels": 1024000,
     "dayWaterMeanAbsRGB": [
-      3.2116,
-      3.1121,
-      3.644
+      3.188,
+      3.0766,
+      3.6122
     ],
-    "nightWaterPixelsAbove8": 57836,
+    "nightWaterPixelsAbove8": 56026,
     "nightWaterSourcePixels": 1024000,
     "nightWaterMeanAbsRGB": [
-      3.6954,
-      3.6408,
-      3.8379
+      3.6162,
+      3.5519,
+      3.746
     ],
-    "dayToNightPixelsAbove8": 1019901,
+    "dayToNightPixelsAbove8": 1020169,
     "dayToNightSourcePixels": 1024000,
     "dayToNightMeanAbsRGB": [
-      72.3371,
-      68.3668,
-      64.316
+      72.3765,
+      68.395,
+      64.3227
     ],
     "pair": "06.jpg"
   },
@@ -254,15 +254,15 @@
     "date": "2014-08-13",
     "photoSHA256": "2fa8a102affc0a2d7a6520379cc12df8830fea1c1e04a87f355b693401ff52b1",
     "render": {
-      "day": "844361521b11751ccd5d59c6d34e37b3a0fcd96e3693da2ef60c6525af4488b6",
-      "dusk": "f540b3a9ae7bc68606adbe3ddc7e49b491115d5eb162d5ef08df84ca5d6f22fc",
-      "night": "0bb9e3a30a0e86f10790a01f03b0e61d020b94eb0179de3998cfabcdd1871dae",
-      "off": "844361521b11751ccd5d59c6d34e37b3a0fcd96e3693da2ef60c6525af4488b6"
+      "day": "c5030156610a5b1bbda16e5f4ea79d4a1d55bab8797452d73ad4419b7238ab10",
+      "dusk": "a471748de36d4c9f05e20b1160c8d902caaa57f04aea54ade0412c30cc3d7734",
+      "night": "ed965d6aaae83110ffda8700ff5af3a720f47d416f8c4a099cf8e7250673035f",
+      "off": "c5030156610a5b1bbda16e5f4ea79d4a1d55bab8797452d73ad4419b7238ab10"
     },
-    "dayLumaMean": 122.24,
+    "dayLumaMean": 122.25,
     "duskLumaMean": 97.29,
     "nightLumaMean": 48.86,
-    "offLumaMean": 122.24,
+    "offLumaMean": 122.25,
     "dayWaterPixelsAbove8": 0,
     "dayWaterSourcePixels": 1024000,
     "dayWaterMeanAbsRGB": [
@@ -277,12 +277,12 @@
       0.0,
       0.0
     ],
-    "dayToNightPixelsAbove8": 1023564,
+    "dayToNightPixelsAbove8": 1023566,
     "dayToNightSourcePixels": 1024000,
     "dayToNightMeanAbsRGB": [
-      79.0455,
-      74.4169,
-      56.9018
+      79.0506,
+      74.4173,
+      56.911
     ],
     "pair": "07.jpg"
   }

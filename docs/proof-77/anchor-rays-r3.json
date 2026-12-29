@@ -1,0 +1,130 @@
+{
+  "opaque": "First visible hit from each fixed camera on actual opaque geometry; components verified by merged face indices. Water states separately tested in browser.",
+  "receipts": [
+    {
+      "from": 1,
+      "to": 5,
+      "label": "Венок",
+      "target": "wreath",
+      "component": "raised-wreath",
+      "spotX_Z_Height": [
+        636.38451567,
+        35.46029863,
+        3.30519992
+      ],
+      "originXYZ": [
+        637.3,
+        6.734582399999999,
+        73.3
+      ],
+      "firstMesh": "bronze-poses",
+      "face": 6556,
+      "hitXYZ": [
+        636.38451567006,
+        7.978502271172225,
+        35.46029863247816
+      ],
+      "targetToHitMetres": 2.480222304268281e-9
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "label": "Борт",
+      "target": "coping",
+      "component": "coping",
+      "spotX_Z_Height": [
+        642.7510621,
+        48.4147863,
+        0.3866941
+      ],
+      "originXYZ": [
+        637.3,
+        6.734582399999999,
+        73.3
+      ],
+      "firstMesh": "coping",
+      "face": 70,
+      "hitXYZ": [
+        642.7510620826093,
+        5.2580293887107,
+        48.41478637939224
+      ],
+      "targetToHitMetres": 8.141101633389918e-8
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": "Низкая фигура",
+      "target": "lower-figure",
+      "component": "lower-head",
+      "spotX_Z_Height": [
+        635.44547421,
+        38.39844658,
+        1.66601819
+      ],
+      "originXYZ": [
+        630.7,
+        5.806800000000003,
+        48.9
+      ],
+      "firstMesh": "bronze-poses",
+      "face": 8874,
+      "hitXYZ": [
+        635.4454742168658,
+        6.356769557115693,
+        38.39844656480642
+      ],
+      "targetToHitMetres": 1.669181867343027e-8
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "label": "Верхний венок",
+      "target": "wreath",
+      "component": "raised-wreath",
+      "spotX_Z_Height": [
+        635.99286809,
+        35.62378098,
+        3.25016773
+      ],
+      "originXYZ": [
+        624.7,
+        6.159836800000001,
+        32.1
+      ],
+      "firstMesh": "patina-details",
+      "face": 1992,
+      "hitXYZ": [
+        635.9928680908456,
+        7.921291188576568,
+        35.623780980263845
+      ],
+      "targetToHitMetres": 8.955742854964506e-10
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "label": "Низкая фигура",
+      "target": "lower-figure",
+      "component": "lower-body",
+      "spotX_Z_Height": [
+        634.71650766,
+        37.29184264,
+        1.20228496
+      ],
+      "originXYZ": [
+        645.2,
+        6.366543999999999,
+        29.25
+      ],
+      "firstMesh": "bronze-poses",
+      "face": 7488,
+      "hitXYZ": [
+        634.7165076739406,
+        5.877980944222743,
+        37.29184262930633
+      ],
+      "targetToHitMetres": 1.75816482586435e-8
+    }
+  ]
+}

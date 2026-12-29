@@ -8,12 +8,12 @@ export const locations = {
     // Front-facing triangle hits for each fixed camera, measured on the real
     // merged meshes. Reproduce via node tools/vianok-anchor-rays.mjs.
     1: [
-      {label:'Венок',to:5,at:[634.9097631,37.1722112,3.3085145],labelAbove:true},
+      {label:'Венок',to:5,at:[636.38451567,35.46029863,3.30519992],labelAbove:true},
       {label:'Борт',to:2,at:[642.7510621,48.4147863,.3866941]},
     ],
-    2: [{label:'Низкая фигура',to:3,at:[636.1267609,35.9496279,1.7113288]}],
-    3: [{label:'Верхний венок',to:5,at:[635.0260512,37.0950155,3.2001309],labelAbove:true}],
-    4: [{label:'Низкая фигура',to:3,at:[636.208483,35.4000611,2.1830566]}],
+    2: [{label:'Низкая фигура',to:3,at:[635.44547421,38.39844658,1.66601819]}],
+    3: [{label:'Верхний венок',to:5,at:[635.99286809,35.62378098,3.25016773],labelAbove:true}],
+    4: [{label:'Низкая фигура',to:3,at:[634.71650766,37.29184264,1.20228496]}],
   },
   station: {
     1: [

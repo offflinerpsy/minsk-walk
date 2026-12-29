@@ -1,0 +1,215 @@
+{
+  "model": "metres, +X east +Z south, +Y up",
+  "base": "e9c43e75ee9b2eb7f4756a231c21072d0e93bb36",
+  "join": {
+    "id": "kupala-park",
+    "xz": [
+      629.6,
+      52.3
+    ],
+    "wgs84": [
+      53.90653009883198,
+      27.56658295281583
+    ],
+    "level": "surface",
+    "approach": "из парка по общей SW-дорожке; обратно в том же узле",
+    "mapRoadEnds": 2
+  },
+  "views": [
+    {
+      "title": "Ось от памятника",
+      "url": "?visit=vianok-fountain&angle=1#vianok-fountain",
+      "cameraXZ": [
+        637.3,
+        73.3
+      ],
+      "cameraWGS84": [
+        53.9063414195867,
+        27.566700152207
+      ],
+      "cameraHeight": 1.65,
+      "target": [
+        639.9,
+        39.85,
+        1.31
+      ],
+      "targetWGS84": [
+        53.90664195867026,
+        27.566739726027397
+      ],
+      "bearing_deg": 4.444547,
+      "floorY": 5.084582,
+      "level": "surface"
+    },
+    {
+      "title": "На кромке",
+      "url": "?visit=vianok-fountain&angle=2#vianok-fountain",
+      "cameraXZ": [
+        630.7,
+        48.9
+      ],
+      "cameraWGS84": [
+        53.90656064690027,
+        27.566599695585996
+      ],
+      "cameraHeight": 1.07,
+      "target": [
+        638.1,
+        38.45,
+        0.67
+      ],
+      "targetWGS84": [
+        53.906654537286606,
+        27.56671232876712
+      ],
+      "bearing_deg": 35.303606,
+      "floorY": 4.7368,
+      "level": "surface"
+    },
+    {
+      "title": "Слева от фигур",
+      "url": "?visit=vianok-fountain&angle=3#vianok-fountain",
+      "cameraXZ": [
+        624.7,
+        32.1
+      ],
+      "cameraWGS84": [
+        53.906711590296496,
+        27.566508371385083
+      ],
+      "cameraHeight": 1.65,
+      "target": [
+        635.2,
+        36.2,
+        1.62
+      ],
+      "targetWGS84": [
+        53.90667475292003,
+        27.56666818873668
+      ],
+      "bearing_deg": 111.329462,
+      "floorY": 4.509837,
+      "level": "surface"
+    },
+    {
+      "title": "С другой стороны",
+      "url": "?visit=vianok-fountain&angle=4#vianok-fountain",
+      "cameraXZ": [
+        645.2,
+        29.25
+      ],
+      "cameraWGS84": [
+        53.9067371967655,
+        27.5668203957382
+      ],
+      "cameraHeight": 1.65,
+      "target": [
+        635.56,
+        36.58,
+        1.54
+      ],
+      "targetWGS84": [
+        53.906671338724166,
+        27.566673668188734
+      ],
+      "bearing_deg": 232.751606,
+      "floorY": 4.716544,
+      "level": "surface"
+    },
+    {
+      "title": "Над венком",
+      "url": "?visit=vianok-fountain&angle=5#vianok-fountain",
+      "cameraXZ": [
+        630.4,
+        34.3
+      ],
+      "cameraWGS84": [
+        53.906691823899365,
+        27.56659512937595
+      ],
+      "cameraHeight": 1.65,
+      "target": [
+        635.28,
+        36.42,
+        1.57
+      ],
+      "targetWGS84": [
+        53.90667277628032,
+        27.56666940639269
+      ],
+      "bearing_deg": 113.481391,
+      "floorY": 4.603059,
+      "level": "surface"
+    },
+    {
+      "title": "К проспекту",
+      "url": "?visit=vianok-fountain&angle=6#vianok-fountain",
+      "cameraXZ": [
+        643.8,
+        25.5
+      ],
+      "cameraWGS84": [
+        53.906770889487866,
+        27.56679908675799
+      ],
+      "cameraHeight": 1.65,
+      "target": [
+        633.4,
+        66,
+        1.43
+      ],
+      "targetWGS84": [
+        53.90640700808625,
+        27.566640791476406
+      ],
+      "bearing_deg": 194.401815,
+      "floorY": 4.656416,
+      "level": "surface"
+    },
+    {
+      "title": "Возврат на аллею",
+      "url": "?visit=vianok-fountain&angle=7#vianok-fountain",
+      "cameraXZ": [
+        629.6,
+        52.3
+      ],
+      "cameraWGS84": [
+        53.90653009883198,
+        27.56658295281583
+      ],
+      "cameraHeight": 1.65,
+      "target": [
+        612,
+        70,
+        1.55
+      ],
+      "targetWGS84": [
+        53.906371069182384,
+        27.56631506849315
+      ],
+      "bearing_deg": 224.837689,
+      "floorY": 4.761971,
+      "level": "surface"
+    }
+  ],
+  "trials": {
+    "lapLength_m": 95.351362,
+    "sampledSteps": 4002,
+    "minWalkingClearance_m": 4.085087,
+    "maxFloorStep_m": 0.000965,
+    "lipRays": 720,
+    "lipStopped": 720,
+    "modeledPerimeterJets": 59,
+    "closestJetToFigureCenterXZ_m": 1.617339,
+    "clearanceRadiusAssumption_m": 1.5,
+    "trianglesIncludingProjection": 44604,
+    "meshBatches": 10,
+    "neighbourBranchImported": false,
+    "modelDimensionsNotSurveyed": true,
+    "actualCopingDownRays": 720,
+    "minimumLipHeightOverWater_m": 0.181176,
+    "minimumSkirtBurial_m": 0.161173,
+    "actualBronzeAndStoneJetRaySegmentsBothDirections": 5900,
+    "jetMeshIntersections": 0
+  }
+}

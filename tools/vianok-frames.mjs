@@ -15,7 +15,7 @@ import { createInterface } from 'node:readline'
 import { spawn, spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { vianokTrack } from '../src/trail.js'
-import { cameraViews, stillName } from '../src/additions/vianok-layout.js'
+import { cameraViews, stillName, ringPose, ringLength } from '../src/additions/vianok-layout.js'
 const work = mkdtempSync(join(tmpdir(), 'vianok-render-')),
   list = [],
   targets = new Map()
@@ -37,6 +37,21 @@ for (const jets of [true, false]) {
   list.push({ id, phase: 0, jets, tier: 2, pose: cameraViews[4][1], air: false })
   targets.set(id, 'docs/proof-77/' + id + '.webp')
 }
+// Repeat the old pose of view 5 with the new mesh, without moving the camera.
+for(const [view,pose] of [[4,[640,24.5,1.65,635.2,36.2,1.62]],[5,[631.3,34.7,1.65,635.3,36.3,1.9]]]) for (const jets of [false,true]) {
+  const id = 'matched-profile-'+view+'-' + (jets ? 'wet' : 'dry')
+  list.push({id,phase:0,jets,pose,air:false})
+  targets.set(id,'docs/proof-77/r3/'+id+'.webp')
+}
+// Ordered check points on the continuous eye-level ring; no jumps through the basin.
+for(let i=0;i<13;i++){
+  const id='walk-ring-'+String(i).padStart(2,'0')
+  list.push({id,phase:0,jets:true,pose:ringPose(i*ringLength/12),air:false})
+  targets.set(id,'docs/proof-77/r3/'+id+'.webp')
+}
+const early=['still-0-2','still-0-3','still-0-4','matched-profile-4-dry','matched-profile-5-dry','run-0-1','still-0-1','run-0-2','run-0-3','run-0-4']
+const priority=f=>early.indexOf(f.id)<0?999:early.indexOf(f.id)
+list.sort((a,b)=>priority(a)-priority(b))
 const job = await build({
   stdin: {
     resolveDir: process.cwd(),
@@ -117,7 +132,7 @@ const proc = spawn(process.env.CHROME || 'chromium', [
   '--user-data-dir=' + join(work, 'user'),
   'file://' + join(work, 'render.html'),
 ])
-const timer = setTimeout(() => proc.kill(), 12 * 60 * 1000)
+const timer = setTimeout(() => proc.kill(), 16 * 60 * 1000)
 let n = kept.length
 try {
   for await (const line of createInterface({ input: proc.stderr })) {

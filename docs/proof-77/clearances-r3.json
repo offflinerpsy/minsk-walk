@@ -1,0 +1,122 @@
+{
+  "method": "Actual first front triangle of near coping in 3 camera projections. Pixel band normalized from top. Minimum jet-to-triangle at 260 steps per arc via spatial lookup, conservative lower bound subtracts half longest sample interval. Source geometry model, not field dimensions.",
+  "beforePose": [
+    632.8,
+    46.2,
+    1.06,
+    639.6,
+    37.5,
+    0.95
+  ],
+  "afterPose": [
+    630.7,
+    48.9,
+    1.07,
+    638.1,
+    38.45,
+    0.67
+  ],
+  "cases": [
+    {
+      "display": "offline poster",
+      "before": {
+        "aspect": 1.6,
+        "fov": 55,
+        "nearFaceRayHits": 116,
+        "visibleAboveBottomControl": 0,
+        "visibleTopProfile": 0,
+        "visibleVerticalStone": 0,
+        "bandY": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "aspect": 1.6,
+        "fov": 55,
+        "nearFaceRayHits": 137,
+        "visibleAboveBottomControl": 93,
+        "visibleTopProfile": 50,
+        "visibleVerticalStone": 43,
+        "bandY": [
+          0.5343822679400138,
+          0.6691357586467765
+        ]
+      }
+    },
+    {
+      "display": "390×844 live",
+      "before": {
+        "aspect": 1.07465771118574,
+        "fov": 68.73947032607327,
+        "nearFaceRayHits": 116,
+        "visibleAboveBottomControl": 0,
+        "visibleTopProfile": 0,
+        "visibleVerticalStone": 0,
+        "bandY": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "aspect": 1.07465771118574,
+        "fov": 68.73947032607327,
+        "nearFaceRayHits": 137,
+        "visibleAboveBottomControl": 89,
+        "visibleTopProfile": 48,
+        "visibleVerticalStone": 41,
+        "bandY": [
+          0.5261694151281204,
+          0.6287344944422917
+        ]
+      }
+    },
+    {
+      "display": "1350×875 live",
+      "before": {
+        "aspect": 1.0491428571428572,
+        "fov": 70.02801139198174,
+        "nearFaceRayHits": 116,
+        "visibleAboveBottomControl": 0,
+        "visibleTopProfile": 0,
+        "visibleVerticalStone": 0,
+        "bandY": [
+          1,
+          0
+        ]
+      },
+      "after": {
+        "aspect": 1.0491428571428572,
+        "fov": 70.02801139198174,
+        "nearFaceRayHits": 137,
+        "visibleAboveBottomControl": 89,
+        "visibleTopProfile": 48,
+        "visibleVerticalStone": 41,
+        "bandY": [
+          0.5255480928220209,
+          0.625678040464629
+        ]
+      }
+    }
+  ],
+  "supports": [
+    {
+      "figure": "high",
+      "stoneTriangle": 146,
+      "verticalAtPelvisBase": -0.05607732828599288
+    },
+    {
+      "figure": "low",
+      "stoneTriangle": 311,
+      "verticalAtPelvisBase": -0.01292596652718736
+    }
+  ],
+  "jetClearance": {
+    "sampleCount": 15399,
+    "arcs": 59,
+    "maxSampleSpacingMetres": 0.051227098095504665,
+    "minBoundedPointSampleMetres": 0.55,
+    "continuousLowerBoundMetres": 0.5243864509522477,
+    "maxRadialMetres": 8.52
+  }
+}

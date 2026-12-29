@@ -1139,3 +1139,12 @@ body.vWide {
 #vCredit .vPhotoPrimary { margin:0 0 13px; }
 #vCredit .vPhotoPrimary a { display:inline-flex;gap:6px;align-items:center;min-height:42px;
   background:#e8eee7;color:#174943; border-radius:10px;padding:7px 11px; font-weight:750; }
+
+
+/* Keep the basin itself in view: this shot labels the image from the panel. */
+.vRimView .vCaption { background:none; justify-content:flex-end; padding:0 var(--gap) 10px; }
+.vRimView .vCaption > div:first-child { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
+#vRimCaption { margin:0; padding:0 var(--gap) 11px; color:#23463f; font-size:.82rem; font-weight:750; }
+.vParkControls label[for=vRing] { grid-column:1/-1; }
+#vMarks { color:#243f36; background:#ecf2ed; border-color:#a0b1a7; }
+#vMarks[aria-pressed=false] { background:#e7d9ca; color:#3d352e; }
