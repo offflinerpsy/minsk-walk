@@ -43,7 +43,7 @@ def run():
   elif live: flags+=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-gpu-watchdog']
   else:flags+=['--disable-gpu','--disable-webgl']
   b=pw.chromium.launch(executable_path=sys.argv[1],args=flags,env=env)
-  page=b.new_page(viewport={'width':w,'height':h},device_scale_factor=1,reduced_motion='reduce')
+  page=b.new_page(viewport={'width':w,'height':h},device_scale_factor=1,reduced_motion='reduce',has_touch=w==390)
   page.route('**/*',lambda r:r.abort() if r.request.url.startswith(('https:','http:')) and not r.request.url.startswith('http://127.0.0.1:') else r.continue_())
   if live:page.add_init_script(probe);page.add_init_script(pace)
   page.set_default_timeout(90000)
@@ -53,6 +53,11 @@ def run():
   page.evaluate(helpers)
   if live:page.evaluate('window.__qaHold=true')
   D['method']='Real offline build in Chromium. WebGL loop is stepped for deterministic input and GPU camera matrices, not device FPS.'
+  def pointer(e):
+   # Native browser input; a DOM click can pass even under an overlay.
+   x,y=e.evaluate("""el=>{el.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});const r=el.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;if(!el.contains(document.elementFromPoint(x,y)))throw Error('obstructed: '+el.outerHTML.slice(0,135));return [x,y]}""")
+   if w==390:page.touchscreen.tap(x,y)
+   else:page.mouse.click(x,y)
   def click(selector):
    e=page.locator(selector);assert e.is_visible() and e.is_enabled(),selector
    e.evaluate('(e)=>e.click()') if live else e.click()
@@ -116,7 +121,7 @@ def run():
     # displayed image checksum and credited original, then hit the return.
     click('#vPair')
     photo=page.evaluate("""async()=>{const j=Q.k('vImage');await j.decode();return{src:Q.k('vCredit').querySelector('a').href,sha:await Q.digest(j.src),w:j.naturalWidth,h:j.naturalHeight}}""")
-    assert unquote(photo['src'])==unquote(by[view['match']]['source']) and photo['sha']==sha(view['match']),photo
+    assert unquote(photo['src'])==unquote(by[view['match']]['source']) and photo['sha']==sha(view.get('locator',{}).get('photo',view['match'])),photo
     click('#vReturn')
     result=page.evaluate("async()=>{if(document.body.classList.contains('live'))await Q.frame();return {angle:Q.angle(),hash:location.search+location.hash,look:window.__view?.slice(),transform:Q.k('vImage').style.transform}}")
     assert result['angle']==i and result['hash']==before_view['hash'],result
@@ -131,12 +136,19 @@ def run():
      pin=pins.first;to=int(pin.get_attribute('data-spot'))
      hit=pin.evaluate("""e=>{const r=e.getBoundingClientRect();return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===e}""")
      assert hit,(phase,i,to)
-     if live:pin.evaluate('(e)=>e.click()')
-     else:pin.click()
+     pointer(pin)
      assert page.evaluate('Q.angle()')==to
      page.evaluate("i=>Q.cam(i)",i);page.locator('#vSpots button').first.evaluate('(e)=>e.focus()');page.keyboard.press('Enter')
      assert page.evaluate('Q.angle()')==to
      before_view['pin']=to
+     if i in (5,6,7,8,9):
+      # Exercise the actual on-screen destination, its *own* comparison and
+      # return. A target view number alone did not catch the original mistake.
+      expected=data['views'][to-1]; assert page.locator('#vTitle').inner_text()==expected['title']
+      pointer(page.locator('#vPair')); image_info=page.locator('#vImage').evaluate('async e=>{await e.decode(); return Q.digest(e.src)}')
+      assert image_info==sha(expected.get('locator',{}).get('photo',expected['match']))
+      pointer(page.locator('#vReturn'));assert page.evaluate('Q.angle()')==to
+      before_view['detailChain']={'pin':to,'title':expected['title'],'photo':expected.get('locator',{}).get('photo',expected['match']),'sha256':image_info,'input':'touch' if w==390 else 'mouse','returned':to}
     D['runs'].append({**before_view,'photo':photo,'sameAngle':True,'exactUserViewRestoration':manual is not None})
     (dump/f'{mode}-{w}x{h}.json').write_text(json.dumps(D,ensure_ascii=False,indent=2)+'\n')
     print(mode,w,phase,i,'ok',flush=True)
@@ -156,7 +168,7 @@ def run():
    direct=[]
    for key,sel,asset in [('visit=gorky-wheel&angle=4','#vImage','visits/gorky-wheel-4-dusk.webp'),('walk=gorky-wheel','#still','trail/wheel-walk-0-dusk.webp')]:
     for anchor in ['','#gorky-wheel']:
-     page=b.new_page(viewport={'width':w,'height':h},device_scale_factor=1,reduced_motion='reduce');page.route('http**://**/*',lambda r:r.abort());page.on('pageerror',lambda e:D['errors'].append(str(e)))
+     page=b.new_page(viewport={'width':w,'height':h},device_scale_factor=1,reduced_motion='reduce',has_touch=w==390);page.route('http**://**/*',lambda r:r.abort());page.on('pageerror',lambda e:D['errors'].append(str(e)))
      q='?'+key+'&time=dusk'+anchor;page.goto(build.as_uri()+q,wait_until='domcontentloaded',timeout=120000)
      page.locator('#loading').wait_for(state='hidden',timeout=180000);page.locator('#vCounter' if key.startswith('visit') else '#trailPanel').wait_for();page.evaluate(helpers)
      tag=page.locator('#time').get_attribute('aria-label');observed=page.locator(sel).evaluate('async e=>{await e.decode();return Q.digest(e.src)}')

@@ -275,7 +275,10 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     if (!state) return
     const w = getWorld(),
       { v, angle, photo: index } = state
-    const current = photo() ? v.photos[index] : v.views[angle]
+    // A comparison may annotate its genuine open photograph without adding a
+    // duplicate original to the gallery or changing other views of that image.
+    const locator=photo() && state.compare?.photo===index ? v.views[state.compare.angle].locator : null
+    const current = photo() ? {...v.photos[index], ...(locator || {})} : v.views[angle]
     const item = photo() ? index : angle
     const image = $('vImage')
     image.hidden = !photo() && !!w

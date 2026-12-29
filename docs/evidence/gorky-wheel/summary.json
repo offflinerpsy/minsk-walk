@@ -1,7 +1,7 @@
 {
-  "offlineBytes": 51065339,
-  "buildSHA256": "ea5d232840d1a5a685c9d2a016b2a79fd514ba19bfbaf18a67f86c42dd7fc3c2",
-  "visitorViews": 7,
+  "offlineBytes": 52431355,
+  "buildSHA256": "dcc04ec87800be75ccf85149e5d57f6d0ea5e2a6032aa64a521a509ba71f7eed",
+  "visitorViews": 9,
   "phaseNames": [
     "day",
     "dusk",
@@ -14,14 +14,16 @@
         844
       ],
       "mode": "fallback",
-      "browser": "158.0.8127.0",
+      "browser": "159.0.8154.112",
       "renderer": null,
       "data": "docs/evidence/gorky-wheel/browser/fallback-390x844.json",
-      "referenceChecks": 21,
-      "mouseMarkers": 21,
-      "enterMarkers": 21,
+      "referenceChecks": 27,
+      "pointerMarkers": 27,
+      "pointerType": "touch",
+      "enterMarkers": 27,
+      "semanticPhotoAndReturn": 15,
       "mapSelections": 5,
-      "screenshots": 16,
+      "screenshots": 20,
       "rotated": true,
       "searchByEnter": "Колесо обозрения",
       "manualViewRestored": 1,
@@ -37,20 +39,22 @@
         844
       ],
       "mode": "webgl",
-      "browser": "158.0.8127.0",
+      "browser": "159.0.8154.112",
       "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
       "data": "docs/evidence/gorky-wheel/browser/webgl-390x844.json",
-      "referenceChecks": 21,
-      "mouseMarkers": 21,
-      "enterMarkers": 21,
+      "referenceChecks": 27,
+      "pointerMarkers": 27,
+      "pointerType": "touch",
+      "enterMarkers": 27,
+      "semanticPhotoAndReturn": 15,
       "mapSelections": 5,
-      "screenshots": 16,
+      "screenshots": 20,
       "rotated": true,
       "searchByEnter": "Колесо обозрения",
       "manualViewRestored": 1,
       "routeReturnedMetres": 87.34,
       "exactMatrixOrImageMatch": true,
-      "maxPoseErrorM": 2.2302055522098615e-05,
+      "maxPoseErrorM": 6.245157260421433e-05,
       "maxHeadingErrorRad": 3.2807661557220326e-08,
       "fixedTimeDirectURLs": 0
     },
@@ -60,14 +64,16 @@
         875
       ],
       "mode": "fallback",
-      "browser": "158.0.8127.0",
+      "browser": "159.0.8154.112",
       "renderer": null,
       "data": "docs/evidence/gorky-wheel/browser/fallback-1350x875.json",
-      "referenceChecks": 21,
-      "mouseMarkers": 21,
-      "enterMarkers": 21,
+      "referenceChecks": 27,
+      "pointerMarkers": 27,
+      "pointerType": "mouse",
+      "enterMarkers": 27,
+      "semanticPhotoAndReturn": 15,
       "mapSelections": 5,
-      "screenshots": 16,
+      "screenshots": 20,
       "rotated": true,
       "searchByEnter": "Колесо обозрения",
       "manualViewRestored": 1,
@@ -83,20 +89,22 @@
         875
       ],
       "mode": "webgl",
-      "browser": "158.0.8127.0",
+      "browser": "159.0.8154.112",
       "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
       "data": "docs/evidence/gorky-wheel/browser/webgl-1350x875.json",
-      "referenceChecks": 21,
-      "mouseMarkers": 21,
-      "enterMarkers": 21,
+      "referenceChecks": 27,
+      "pointerMarkers": 27,
+      "pointerType": "mouse",
+      "enterMarkers": 27,
+      "semanticPhotoAndReturn": 15,
       "mapSelections": 5,
-      "screenshots": 16,
+      "screenshots": 20,
       "rotated": true,
       "searchByEnter": "Колесо обозрения",
       "manualViewRestored": 1,
       "routeReturnedMetres": 87.34,
       "exactMatrixOrImageMatch": true,
-      "maxPoseErrorM": 2.2302055522098615e-05,
+      "maxPoseErrorM": 6.245157260421433e-05,
       "maxHeadingErrorRad": 3.2807661557220326e-08,
       "fixedTimeDirectURLs": 0
     }
@@ -104,42 +112,51 @@
   "contactSheets": [
     {
       "path": "docs/evidence/gorky-wheel/pairs/01.jpg",
-      "SHA256": "634b27ea702648840858e4ed39838e15d8e8e0fb7aad4ca8f81056b95c295dae"
+      "SHA256": "6f95995105e4b193fa57a652f76e6e07db720e6971618aa93c80b64b09e46e52"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/02.jpg",
-      "SHA256": "fec40419c69616f51b58e6041a75d9333117f345ec5de11d5f8ac194946cc745"
+      "SHA256": "4c823f1e65243b8bdcc0a481674cd83ed9e2615e57d132ae2bf3c2bff78c09a4"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/03.jpg",
-      "SHA256": "a93d0026a81942d839c19384b7e3ddc1622733abe51fef9a1bdab020165d7213"
+      "SHA256": "784d7d411c1b61bf7efa6adc0f415acb6fa5e82e2c83452843fc3007403098c2"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/04.jpg",
-      "SHA256": "bb449832a9c9e044d00e4eda09401900835df025b4deb58a8ccff679cbccb65c"
+      "SHA256": "acee4d74498e0a93cb9a83656e590b2ccce751b7bca3326f44cf13195d631ba8"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/05.jpg",
-      "SHA256": "9fc7a2efb7951f8248604fab719dac3dd78ecbad012f27225984e9c1b838a6e3"
+      "SHA256": "839ab94828bd2cf4c99a03a7d1866f9eabd61ddc6af3b56c5c4176ceb52e748b"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/06.jpg",
-      "SHA256": "89e61d731e413770eedda74681d27ec3c361105b957fce863452a837d929a385"
+      "SHA256": "8b0cdee86db5502d0a57d62df5d59f6eda57725e17ebee3cfbc099c10c8fc10a"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/07.jpg",
-      "SHA256": "8697244a69704d2f5445df41daf71e7e406102e47e26fa734715e4234c071e9b"
+      "SHA256": "c6e3e000fa1634a020c0148e0951343e11e30ec6b9a43fa29fb8ab27a45e5afb"
+    },
+    {
+      "path": "docs/evidence/gorky-wheel/pairs/08.jpg",
+      "SHA256": "42513b6b8b32ae568fe01bea0228f1a196013699c920e3846eebf7ac70427ec7"
+    },
+    {
+      "path": "docs/evidence/gorky-wheel/pairs/09.jpg",
+      "SHA256": "345a8df26f779f3a4f7f84fce350e8695bc661ed7a0a9ad440e22e79ed98d4e6"
     }
   ],
-  "testsPassed": 168,
+  "testsPassed": 170,
   "sharedRegressionDetails": "docs/evidence/gorky-wheel/shared-map-regression.json",
-  "uniqueWorldFrames": 27,
+  "uniqueWorldFrames": 33,
   "totalChecks": {
-    "referenceChecks": 84,
-    "mouseMarkers": 84,
-    "enterMarkers": 84,
+    "referenceChecks": 108,
+    "pointerMarkers": 108,
+    "enterMarkers": 108,
+    "semanticPhotoAndReturn": 60,
     "mapSelections": 20,
-    "screenshots": 64,
+    "screenshots": 80,
     "manualViewRestored": 4,
     "fixedTimeDirectURLs": 8
   },

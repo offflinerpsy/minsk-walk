@@ -108,3 +108,29 @@ test('The red, horizontally oval 2026 front plate clears the central shaft; no u
  const model=wheel(),caps=model.children.filter(m=>m.name==='2026 front axle plaque');assert.equal(caps.length,1)
  const cap=caps[0];assert.equal(cap.material.color.getHex(),0xbd4b33);assert.ok(cap.scale.x>2*cap.scale.z&&cap.position.z-cap.scale.y/2>5)
 })
+
+test('Ground fence route retains the northeast canopy as a distinct stop and uses real photo variants',async()=>{
+ const {visitFor,pairedView}=await import('../src/visitData.js'), {locations}=await import('../src/visitSpots.js')
+ const v=visitFor('gorky-wheel'),L=locations[v.id]
+ assert.equal(L[5][0].to,8);assert.equal(v.views[5].pose[5],30)
+ for(const n of [8,9]){const s=v.views[n-1],i=v.photos.findIndex(p=>p.photo===s.match)
+  assert.ok(s.pose[5]<=1.18&&pass(...s.pose.slice(0,2)));assert.ok(i>=0&&s.locator.photo.endsWith('-fence.jpg'))
+  assert.equal(pairedView(v,i,n-1),n-1);assert.match(s.reference.url,/belnovosti/)}
+ assert.notEqual(v.views[1].match,v.views[3].match);assert.ok(v.views[6].locator.photo.endsWith('-hub.jpg'))
+ for(const j of [1,6,7]){const i=v.photos.findIndex(p=>p.photo===v.views[j].match);assert.ok(i>=0);assert.equal(pairedView(v,i,j),j)}
+ const fans=g.children.filter(o=>o.name==='public-facing fence fan');assert.equal(fans.length,4*Math.ceil(guard[0]*2/1.8))
+ assert.ok(fans.every(o=>Math.abs(o.position.z-guard[1])<1e-8));assert.ok(g.children.find(o=>o.name==='front boundary-panel'))
+})
+
+test('Both approach views arrive along the mapped public path, face the actual front rail from opposite angles',async()=>{
+ const {localAt}=await import('../src/wheelGround.js'),{visitFor}=await import('../src/visitData.js')
+ const v=visitFor('gorky-wheel'),ret=[]
+ for(const i of [7,8]){
+  const [x,z,h,tx,tz,th]=v.views[i].pose, [cu,cv]=localAt(x,z),[tu,tv]=localAt(tx,tz)
+  const [a,b]=[track.path[6],track.path[7]],dx=b[0]-a[0],dz=b[1]-a[1],k=((x-a[0])*dx+(z-a[1])*dz)/(dx*dx+dz*dz)
+  const e=Math.hypot(x-a[0]-k*dx,z-a[1]-k*dz);assert.ok(e<.001&&k>=0&&k<=1.00001)
+  assert.ok(Math.abs(tv-guard[1])<.006&&Math.abs(tu)<guard[0]&&cv>guard[1]&&!wheelYard(x,z))
+  assert.ok(th>=1&&th<=1.18&&h===1.77);ret.push({view:i+1,alongOffsetM:cu-tu,normalClearanceM:cv-tv,routingAxisErrorM:e})
+ }
+ assert.ok(ret[0].alongOffsetM*ret[1].alongOffsetM<0);console.log(JSON.stringify({fenceApproaches:ret}))
+})

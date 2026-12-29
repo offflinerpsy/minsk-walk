@@ -11,6 +11,7 @@ const inline = (p, type) => 'data:' + type + ';base64,' + read(p).toString('base
 const ASSETS = {}
 const visitAssets = visits.flatMap((v) => [
   ...v.photos.map((p) => p.photo),
+  ...v.views.flatMap(s => s.locator ? [s.locator.photo] : []),
   ...v.views.flatMap((s, i) => [visitPoster(v.id, i), visitPoster(v.id, i, true), ...(v.dusk ? [visitPoster(v.id,i,'dusk')] : [])]),
 ])
 for (const asset of visitAssets)

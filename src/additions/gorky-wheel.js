@@ -66,8 +66,19 @@ export function wheel(){
   let u=a[0]+(b[0]-a[0])*k/n,v=a[1]+(b[1]-a[1])*k/n,u2=u+(b[0]-a[0])/n,v2=v+(b[1]-a[1])/n
   rod(g,blue,[u,y(u,v)-.08,v],[u,y(u,v)+1.18,v],.052)
   for(const h of [.23,1.06])rod(g,blue,[u,y(u,v)+h,v],[u2,y(u2,v2)+h,v2],.043)
-  for(let f of [.25,.5,.75]){const u3=u+(u2-u)*f,v3=v+(v2-v)*f;rod(g,blue,[u3,y(u3,v3)+.23,v3],[u3,y(u3,v3)+1.06,v3],.027)}
+  // Reference: Gruszecki (2010) and Vitaly Kisterny (published 2021): on
+  // the front, groups of diagonal rods meet low on each panel. Only the
+  // documented front is restyled; the rear design is not documented.
+  if(j===2){
+   for(let f of [0,.25,.75,1]){
+    const top=u+(u2-u)*f,bot=(u+u2)/2
+    rod(g,blue,[bot,y(bot,v)+.23,v],[top,y(top,v)+1.06,v],.031).name='public-facing fence fan'
+   }
+  }else for(let f of [.25,.5,.75]){const u3=u+(u2-u)*f,v3=v+(v2-v)*f;rod(g,blue,[u3,y(u3,v3)+.23,v3],[u3,y(u3,v3)+1.06,v3],.027)}
  }}
+ // The photographed central coloured panel is a landmark, not an entrance.
+ const panel=mesh(g,cube,red,0,y(0,V)+.78,V+.06,2.65,1.55,.10,'front boundary-panel')
+ mesh(g,cube,yellow,0,panel.position.y+.37,V+.119,2.2,.18,.019,'boundary panel colour band')
  return g
 }
 export const gorkyWheel={id:'gorky-wheel',skip:[],make:wheel,view:[1190,448,62,...center,23,1159.2,397.7,28]}
