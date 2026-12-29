@@ -171,6 +171,32 @@
     ]
   },
   {
+    "id": "alexander-square",
+    "title": "Александровский сквер",
+    "lat": 53.9014533,
+    "lon": 27.5630547,
+    "address": "Между проспектом Независимости, Энгельса и Купаловским театром",
+    "district": "Александровский сквер",
+    "aliases": [
+      "Мальчик с лебедем",
+      "Паниковка",
+      "Аляксандраўскі сквер",
+      "Хлопчык з лебедзем"
+    ],
+    "text": "От проспекта пройдите по аллее и вокруг гранитной чаши; затем продолжайте к Купаловскому театру. Фонтан появился в 1874 году в связи с запуском минского водопровода.",
+    "sources": [
+      "https://t.me/s/minskvodokanal_news/1060",
+      "https://bsa.by/news/BUA/skulptura-minska-vchera-segodnya-zavtra",
+      "https://www.openstreetmap.org/way/33173929"
+    ],
+    "photo": "photos/alexander-square.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80_%D1%83_%D1%87%D1%8D%D1%80%D0%B2%D0%B5%D0%BD%D1%96_2020_(01).jpg",
+    "photoCredit": "Чаховіч Уладзіслаў · CC BY-SA 3.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0",
+    "photoTitle": "Чаша и круговая площадка",
+    "photoAlt": "Сквер и весь гранитный круг, июнь 2020."
+  },
+  {
     "id": "victory",
     "title": "Площадь Победы",
     "lat": 53.908673,

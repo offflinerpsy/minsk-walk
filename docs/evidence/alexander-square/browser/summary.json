@@ -1,0 +1,138 @@
+{
+  "artifactSha256": "4ad0a67f66d4d3c46b2cdcc5f0bef4158ecb62af6959bb00c1abdaa1ad3da236",
+  "artifactBytes": 51683108,
+  "program": "Chromium headless (emulated sizes, not physical devices)",
+  "anglePhotoPairs": 64,
+  "mouseAndKeyboardPinTransitions": 128,
+  "routeReturns": 4,
+  "additionalRotatedOrZoomedViewRestorations": 4,
+  "routeSteps": 31416,
+  "routeBlocked": 0,
+  "blockedAttemptsAtBasin": 1440,
+  "profiles": [
+    {
+      "browser": "159.0.8154.112",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "webgl",
+      "comparisons": 16,
+      "activePinViews": 16,
+      "routeStop": "Впереди 4 из 6",
+      "routeDirection": "?walk=alexander-square&metres=135.5#alexander-square",
+      "routeDistanceM": 135.47,
+      "routeViewMatrixMaxDelta": 0.0,
+      "routeFallbackTileShaUnchanged": null,
+      "rimLabelBounds": [
+        {
+          "x": 28.21875,
+          "y": 229,
+          "width": 83.5625,
+          "height": 21
+        },
+        {
+          "x": 28.21875,
+          "y": 229,
+          "width": 83.5625,
+          "height": 21
+        }
+      ],
+      "fullEvidence": "webgl-390x844.json"
+    },
+    {
+      "browser": "159.0.8154.112",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+      "viewport": [
+        1350,
+        875
+      ],
+      "mode": "webgl",
+      "comparisons": 16,
+      "activePinViews": 16,
+      "routeStop": "Впереди 4 из 6",
+      "routeDirection": "?walk=alexander-square&metres=135.5#alexander-square",
+      "routeDistanceM": 135.47,
+      "routeViewMatrixMaxDelta": 0.0,
+      "routeFallbackTileShaUnchanged": null,
+      "rimLabelBounds": [
+        {
+          "x": 117.21875,
+          "y": 533,
+          "width": 93.5625,
+          "height": 25
+        },
+        {
+          "x": 117.21875,
+          "y": 533,
+          "width": 93.5625,
+          "height": 25
+        }
+      ],
+      "fullEvidence": "webgl-1350x875.json"
+    },
+    {
+      "browser": "159.0.8154.112",
+      "renderer": null,
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "fallback",
+      "comparisons": 16,
+      "activePinViews": 16,
+      "routeStop": "Остановка 3 из 6",
+      "routeDirection": "?walk=alexander-square#alexander-square",
+      "routeDistanceM": 122.373084931598,
+      "routeViewMatrixMaxDelta": null,
+      "routeFallbackTileShaUnchanged": true,
+      "rimLabelBounds": [
+        {
+          "x": 42.21875,
+          "y": 225,
+          "width": 83.5625,
+          "height": 21
+        },
+        {
+          "x": 42.21875,
+          "y": 225,
+          "width": 83.5625,
+          "height": 21
+        }
+      ],
+      "fullEvidence": "fallback-390x844.json"
+    },
+    {
+      "browser": "159.0.8154.112",
+      "renderer": null,
+      "viewport": [
+        1350,
+        875
+      ],
+      "mode": "fallback",
+      "comparisons": 16,
+      "activePinViews": 16,
+      "routeStop": "Остановка 3 из 6",
+      "routeDirection": "?walk=alexander-square#alexander-square",
+      "routeDistanceM": 122.373084931598,
+      "routeViewMatrixMaxDelta": null,
+      "routeFallbackTileShaUnchanged": true,
+      "rimLabelBounds": [
+        {
+          "x": 151.21875,
+          "y": 523,
+          "width": 93.5625,
+          "height": 25
+        },
+        {
+          "x": 151.21875,
+          "y": 523,
+          "width": 93.5625,
+          "height": 25
+        }
+      ],
+      "fullEvidence": "fallback-1350x875.json"
+    }
+  ]
+}

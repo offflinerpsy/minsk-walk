@@ -1,6 +1,7 @@
 import { prospect } from './prospect.js'
 // [aerial x,z and height, target x,z and height, pedestrian x,z and gaze height]
 export const views = {
+  'alexander-square': [366.0, 583.5, 22.8, 397.7938, 617.3477, 1.15, 384.892, 615.355, 1.25],
   ...Object.fromEntries(prospect.map((m) => [m.id, m.view])),
   'town-hall': [-108, 342, 35, -58, 383, 13, -98, 365, 11],
   freedom: [-74, 464, 75, -46, 352, 10, -9, 363, 8],

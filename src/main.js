@@ -209,8 +209,9 @@ function chooseWalk() {
     'Дом правительства, Красный костёл, Главпочтамт, ГУМ и Октябрьская площадь',
     'С южной стороны проспекта через подземный переход к Красному костёлу',
     'Через Верхний город и набережную Свислочи к Троицкому предместью',
+    'От проспекта вокруг фонтана и к Купаловскому театру',
   ]
-  const covers = ['gum', 'red-church', 'trinity']
+  const covers = ['gum', 'red-church', 'trinity', 'alexander-square']
   const cards = tracks.map((track, i) => {
     const km =
       track.length < 1000
@@ -385,15 +386,16 @@ const portal = visitPanel({
   getPhase: () => phase,
   changeTime: () => $('time').click(),
   playSquare: () => enterShot(0, !reduceMotion.matches, tours[0]),
+  startWalk: (key) => trail.start(null, false, null, tracks.find((t) => t.key === key)),
   popup,
   esc,
   prepare(id) {
     if (!portal.active) {
       if (trail.active) {
-        const { d, dir } = trail.position(),
+        const state = trail.snapshot(),
           route = trail.track,
           origin = place.id
-        resumeVisit = () => trail.start(origin, dir === -1, d, route)
+        resumeVisit = () => trail.start(origin, state.dir === -1, state.d, route, state)
       } else if (reel) {
         const { idx, tour, ms } = reel
         resumeVisit = () => {

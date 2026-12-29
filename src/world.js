@@ -1,5 +1,6 @@
 import { stepMotion, strideSpeed } from './steps.js'
 import { installFountain } from './fountain.js'
+import { installAlexanderSquare } from './additions/alexander-square.js'
 import * as T from 'three'
 import { surface as ground, city, edge, walkStep, landing, clamp, houseAt } from './geo.js'
 import { lighting, shadowWidth, shadowInterval, qualityWindow } from './lighting.js'
@@ -69,6 +70,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   let solarMode = 0
   const time = { value: 0 },
     spray = installFountain(scene, time),
+    alexander = installAlexanderSquare(scene, ground, innerWidth < 750),
     groundLayer = landscape(scene),
     sunset = blocks(scene, skies, time),
     move = addLife(scene, city, ground)
@@ -340,6 +342,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     if (renderer.shadowMap.needsUpdate) shadowTime = now
     time.value = now / 1000
     spray(camera, canvas.height, solarMode)
+    alexander(camera, time.value, solarMode, canvas.height)
     // Apply the step only to the view, never the collision or route position.
     const lift = stride(
       Math.hypot(cp.x - oldX, cp.z - oldZ),

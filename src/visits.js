@@ -9,7 +9,7 @@ const circle = (id, symbol, label) =>
 const link = (url, caption) =>
   `<a target="_blank" rel="noopener noreferrer" href="${url}">${caption}${icon('external')}</a>`
 
-export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, popup, esc, playSquare }) {
+export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, popup, esc, playSquare, startWalk }) {
   let state = null,
     zoom = 1,
     shiftX = 0,
@@ -182,6 +182,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       }
       panel.innerHTML = `<div class="vFilm">${v.views.map((s, i) => `<button data-camera="${i}" title="${esc(s.title)}" aria-label="${esc(s.title)}"><img src="${poster(i)}" alt=""><small>${i + 1}</small></button>`).join('')}</div>
       <div class="vActions">${inside >= 0 ? '<button id="vInside"></button>' : ''}<button id="vPair">${icon('camera')}Сравнить с фото</button></div>
+      ${v.walk ? '<p><button id="vWalk" class="vMore">' + icon('walk') + 'Пройти весь маршрут' + icon('right') + '</button></p>' : ''}
       <p id="vHintMobile"></p>
       <p class="vIntro">${esc(v.intro)}</p>
       ${
@@ -215,11 +216,15 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
           state.angle = v.views[state.angle].interior ? 0 : inside
           display()
         }
+      if ($('vWalk')) $('vWalk').onclick = () => { exit(true); startWalk(v.walk) }
       $('vPair').onclick = () => {
+        const camera = getWorld()?.camera
+        const before = { angle: state.angle, shiftX, shiftY, zoom, position: camera?.position.clone(), rotation: camera?.quaternion.clone() }
         state.photo = Math.max(
           0,
           v.photos.findIndex((p) => p.photo === v.views[state.angle].match),
         )
+        state.compare = { ...before, photo: state.photo }
         showTab('photos')
       }
       $('vRefs').onclick = () => showTab('sources')
@@ -231,9 +236,23 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
           display()
         }
       $('vReturn').onclick = () => {
+        const saved = state.compare?.photo === state.photo ? state.compare : null
+        state.compare = null
         const paired = pairedView(v, state.photo, state.angle)
-        if (paired !== -1) state.angle = paired
+        if (saved) state.angle = saved.angle
+        else if (paired !== -1) state.angle = paired
         showTab('story')
+        if (saved) {
+          const camera = getWorld()?.camera
+          if (camera && saved.position && saved.rotation) {
+            camera.position.copy(saved.position)
+            camera.quaternion.copy(saved.rotation)
+            camera.updateMatrixWorld()
+          }
+          shiftX = saved.shiftX
+          shiftY = saved.shiftY
+          magnify(saved.zoom)
+        }
       }
     } else if (key === 'video') {
       panel.innerHTML = `<div class="vVideos">${v.videos
@@ -269,6 +288,8 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       count(item, photo() ? v.photos.length : v.views.length)
     $('vTitle').textContent = current.title
     if (current.interior) $('vCounter').textContent = 'Реконструкция · ' + count(angle, v.views.length)
+    if ($('vPair')) $('vPair').innerHTML =
+      icon('camera') + (current.referenceOnly ? 'Справочное фото крыла' : 'Сравнить с фото')
     if ($('vHintMobile')) $('vHintMobile').textContent = current.detail
     if ($('vInside'))
       $('vInside').innerHTML = icon('museum') + (current.interior ? 'К фасаду' : 'Войти внутрь')

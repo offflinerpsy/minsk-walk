@@ -1,0 +1,298 @@
+{
+  "id": "alexander-square",
+  "intro": "Зайдите со стороны проспекта и пройдите вокруг чаши. Со стороны спины видны два крыла; с противоположной стороны между крылом и плечом открывается другое очертание. Выйти к театру можно, не заходя в здание.",
+  "chapters": [
+    {
+      "title": "Вода в городе",
+      "text": "Фонтан появился в 1874 году в связи с запуском городского водопровода. Сквер старше самой композиции. На старой открытке хорошо виден отдельный обсаженный деревьями круг.",
+      "source": 0,
+      "also": [
+        1
+      ],
+      "illustration": "gallery/alexander-postcard.jpg"
+    },
+    {
+      "title": "Крылья меняют очертание",
+      "text": "Первый вариант скульптурной группы связали с дворцовым садом Шарлоттенбурга. Нынешнюю минскую группу заново отлили из бронзы в 2015–2016 годах. Поза мальчика и шея птицы читаются по-разному с двух сторон.",
+      "source": 2,
+      "also": [
+        1
+      ],
+      "illustration": "gallery/alexander-profile.jpg"
+    },
+    {
+      "title": "Камень и дата",
+      "text": "На фотографии Ханны Зеленко 19 октября 2005 года на камне читается «1874». Современный боковой снимок показывает каменную кладку, но не эту сторону камня. Белорусский союз архитекторов подтверждает, что постамент с датой сохранили при реконструкции. Нынешняя форма шрифта в модели приблизительна.",
+      "source": 1,
+      "also": [
+        0
+      ],
+      "illustration": "gallery/alexander-date.jpg"
+    },
+    {
+      "title": "Шесть струй по периметру",
+      "text": "Гранитный бортик виден по касательной, а шесть фигур лягушек вернулись после реставрации 2016 года. Вода показана для тёплого сезона; точная схема подсветки фонтана не подтверждена.",
+      "source": 3,
+      "also": [
+        4
+      ],
+      "illustration": "gallery/alexander-ring.jpg"
+    },
+    {
+      "title": "Передать маршрут театру",
+      "text": "У конца покрытия дорога к театру идёт вдоль его крыла. В обоих визитах эту точку можно привязать к узлу открытой карты независимо от соседней ветки.",
+      "source": 5,
+      "also": [
+        6
+      ],
+      "illustration": "gallery/alexander-theatre.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Минскводоканал: 1874 год и первый фонтан",
+      "url": "https://t.me/s/minskvodokanal_news/1060"
+    },
+    {
+      "title": "БСА: Скульптура Минска, фонтан и Теодор Калиде",
+      "url": "https://bsa.by/news/BUA/skulptura-minska-vchera-segodnya-zavtra"
+    },
+    {
+      "title": "Баварское управление дворцов: исходная модель Теодора Калиде",
+      "url": "https://schloesserblog.bayern.de/hinter-den-kulissen/wieder-am-platz-zur-geschichte-und-restaurierung-einer-brunnenfigur-im-schlosspark-fantaisie"
+    },
+    {
+      "title": "Министерство ЖКХ: шесть лягушек и восстановление в 2016",
+      "url": "https://t.me/s/mjkx_by?before=2660"
+    },
+    {
+      "title": "OSM: чаша и дорожки",
+      "url": "https://www.openstreetmap.org/way/33173929"
+    },
+    {
+      "title": "OSM: общая точка с маршрутом театра",
+      "url": "https://www.openstreetmap.org/node/457364563"
+    },
+    {
+      "title": "Купаловский театр: история здания и реконструкция 2013 года",
+      "url": "https://kupalauski.by/teatr/gistoryya/"
+    }
+  ],
+  "videos": [
+    {
+      "title": "31:50 · Вода и отражение вечером",
+      "publisher": "Прогулки с Апрельским · 20.10.2021 · нужна сеть",
+      "url": "https://www.youtube.com/watch?v=Vsb7s3wHJms&t=1910s"
+    },
+    {
+      "title": "01:58 · Фонтан и подход от театра",
+      "publisher": "Уютные дома · съёмка 10.10.2026 · отметка автора · нужна сеть",
+      "url": "https://rutube.ru/video/3f7a65df290f5883c248908c04b3b5bb/?t=118"
+    }
+  ],
+  "photos": [
+    {
+      "id": "alexander-approach",
+      "photo": "gallery/alexander-approach.jpg",
+      "title": "С края аллеи",
+      "alt": "Мощение и вода на дальнем плане. Ракурс снят со стороны площадки, не ровно по оси модели.",
+      "caption": "Мощение и вода на дальнем плане. Ракурс снят со стороны площадки, не ровно по оси модели.",
+      "credit": "Чаховіч Уладзіслаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(03).jpg",
+      "year": "2018"
+    },
+    {
+      "id": "alexander-ring",
+      "photo": "gallery/alexander-ring.jpg",
+      "title": "Гранит и лягушки",
+      "alt": "Изогнутый гранитный борт и бронзовые насадки, июнь 2018.",
+      "caption": "Изогнутый гранитный борт и бронзовые насадки, июнь 2018.",
+      "credit": "Чаховіч Уладзіслаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(02).jpg",
+      "year": "2018"
+    },
+    {
+      "id": "alexander-date",
+      "photo": "gallery/alexander-date.jpg",
+      "title": "Цоколь с отметкой 1874",
+      "alt": "На снимке октября 2005 видны два крыла со стороны спины и отметка 1874. Чаша без воды; это не подтверждение сегодняшнего состояния отметки.",
+      "caption": "На снимке октября 2005 видны два крыла со стороны спины и отметка 1874. Чаша без воды; это не подтверждение сегодняшнего состояния отметки.",
+      "credit": "Hanna Zelenko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Boy_Playing_with_Swan_Sculpture-2.jpg",
+      "year": "2005"
+    },
+    {
+      "id": "alexander-profile",
+      "photo": "gallery/alexander-profile.jpg",
+      "title": "Профиль раскрытого крыла",
+      "alt": "В октябре 2023 года здесь видна фактура каменного основания, одно развёрнутое крыло и поднятый клюв.",
+      "caption": "В октябре 2023 года здесь видна фактура каменного основания, одно развёрнутое крыло и поднятый клюв.",
+      "credit": "Eugene Zelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Boy_Playing_with_Swan_Sculpture-5.jpg",
+      "year": "2023"
+    },
+    {
+      "id": "alexander-water",
+      "photo": "gallery/alexander-water.jpg",
+      "title": "Отражение и работающая вода",
+      "alt": "Снимок 2006 года с работающей водой и отражением; бортик до восстановления лягушек.",
+      "caption": "Снимок 2006 года с работающей водой и отражением; бортик до восстановления лягушек.",
+      "credit": "Hanna Zelenko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Boy_Playing_with_Swan_Sculpture-4.jpg",
+      "year": "2006"
+    },
+    {
+      "id": "alexander-eastern",
+      "photo": "gallery/alexander-eastern.jpg",
+      "title": "Круг на просвет",
+      "alt": "Чаша на фоне аллей; широкий снимок подтверждает плоское мощение.",
+      "caption": "Чаша на фоне аллей; широкий снимок подтверждает плоское мощение.",
+      "credit": "Чаховіч Уладзіслаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(04).jpg",
+      "year": "2018"
+    },
+    {
+      "id": "alexander-theatre",
+      "photo": "gallery/alexander-theatre.jpg",
+      "title": "Театр со стороны сквера",
+      "alt": "Скверная сторона крыла, ноябрь 2019. Камера автора западнее общего узла; это ориентир по крылу, не совпадающий пиксель в пиксель.",
+      "caption": "Скверная сторона крыла, ноябрь 2019. Камера автора западнее общего узла; это ориентир по крылу, не совпадающий пиксель в пиксель.",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kupalauski_theatre_(Minsk)_%E2%80%94_side_view.jpg",
+      "year": "2019"
+    },
+    {
+      "id": "alexander-postcard",
+      "photo": "gallery/alexander-postcard.jpg",
+      "title": "Сквер около 1901 года",
+      "alt": "Историческая открытка; на обороте почтовый штемпель от 8 марта 1902, автор кадра неизвестен.",
+      "caption": "Историческая открытка; на обороте почтовый штемпель от 8 марта 1902, автор кадра неизвестен.",
+      "credit": "Неизвестный автор",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Miensk,_Novaje_Miesta._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA,_%D0%9D%D0%BE%D0%B2%D0%B0%D0%B5_%D0%9C%D0%B5%D1%81%D1%82%D0%B0_(1901)_(4).jpg",
+      "year": "до марта 1902"
+    }
+  ],
+  "views": [
+    {
+      "title": "Аллея от проспекта",
+      "detail": "Подойдите от тротуара к круглой площадке. Здесь сначала виден фонтан целиком.",
+      "pose": [
+        367.5,
+        577.5,
+        1.77,
+        397.7938,
+        617.3477,
+        1.4
+      ],
+      "match": "gallery/alexander-approach.jpg"
+    },
+    {
+      "title": "Вся чаша",
+      "detail": "На щебёночном основании видна фигура; за фонтаном открывается продолжение аллеи. Борт оставляет воду внутри.",
+      "pose": [
+        384.892,
+        615.355,
+        1.77,
+        397.7938,
+        617.3477,
+        1.25
+      ],
+      "match": "photos/alexander-square.jpg"
+    },
+    {
+      "title": "Обе стороны крыльев",
+      "detail": "Западный близкий вид. Отметка «1874» видна на снимке 2005 года и подтверждена как сохранённая при реставрации; форма букв в модели приближённая.",
+      "pose": [
+        390.9,
+        615.9,
+        1.77,
+        397.7938,
+        617.3477,
+        1.71
+      ],
+      "match": "gallery/alexander-date.jpg"
+    },
+    {
+      "title": "Вдоль борта",
+      "detail": "Снизу различимы профиль гранита, лягушка и просвет до воды. Не спускайтесь в чашу.",
+      "pose": [
+        394.0,
+        612.7,
+        1.77,
+        399.4,
+        613.69,
+        0.39
+      ],
+      "match": "gallery/alexander-ring.jpg"
+    },
+    {
+      "title": "Клюв и раскрытое крыло",
+      "detail": "С другой стороны видны S-образная шея и поднятая рука. Сквозь силуэт заметна дальняя часть бассейна.",
+      "pose": [
+        404.62,
+        618.4,
+        1.77,
+        397.9,
+        617.32,
+        2.24
+      ],
+      "match": "gallery/alexander-profile.jpg"
+    },
+    {
+      "title": "Отражение в воде",
+      "detail": "Со стороны театра видны струи и поднятый над водой цоколь. Для сравнения взят документальный снимок до восстановления лягушек.",
+      "pose": [
+        398.8,
+        625.19,
+        1.77,
+        397.7,
+        617.35,
+        1.32
+      ],
+      "match": "gallery/alexander-water.jpg"
+    },
+    {
+      "title": "Выход к театру",
+      "detail": "Точка стыка с подходом к театру. Здесь показан общий контур здания; фото снято с другой стороны скверного крыла.",
+      "pose": [
+        409.2716,
+        657.4936,
+        1.77,
+        394.3,
+        682.6,
+        6.45
+      ],
+      "match": "gallery/alexander-theatre.jpg",
+      "referenceOnly": true
+    },
+    {
+      "title": "Обратный взгляд на сквер",
+      "detail": "От театра можно тем же путём вернуться вдоль зелёных полос к чаше.",
+      "pose": [
+        409.2716,
+        657.4936,
+        1.77,
+        397.7938,
+        617.3477,
+        1.4
+      ],
+      "match": "gallery/alexander-eastern.jpg"
+    }
+  ]
+}
