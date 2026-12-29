@@ -1,0 +1,32 @@
+1350-webgl waiting for test lane
+1350-webgl baseline {'firstUsable_ms': 60038.39999999991, 'frame_ms': [9.700000000186265, 12.699999999720603, 19.300000000279397, 18.699999999720603, 5.300000000279397, 14.399999999906868, 5493.5, 156.70000000018626, 1856.1999999997206, 1697.5, 13181.80000000028, 3818.0999999996275], 'draws': [98, 98, 128, 98, 98, 98, 129, 127, 126, 128, 125, 127], 'p95_ms': 13181.80000000028, 'medianLike_drawsMean': 115, 'jsHeapUsed_bytes': 80741780, 'offlineBytes': 44538666, 'sha256': '44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6'}
+1350-webgl combined {'firstUsable_ms': 57438.5, 'frame_ms': [8.799999999813735, 27.399999999906868, 11.300000000279397, 52.6999999997206, 13, 12.600000000093132, 194.10000000009313, 2694.6999999997206, 4211, 12401.30000000028, 13758, 5840.899999999907], 'draws': [432, 432, 462, 432, 432, 432, 462, 462, 462, 461, 461, 462], 'p95_ms': 13758, 'medianLike_drawsMean': 449.3333333333333, 'jsHeapUsed_bytes': 108726984, 'offlineBytes': 68861409, 'sha256': '3828322fe9ecb492c5d9967b02082c325a6b7967b654ae1b041563ab04c2273c'}
+paced manual tour frames
+Nine routes accessible
+map visible square-theatre
+searching square-theatre
+checking square-theatre alexander-square
+checking square-theatre kupala-theatre
+Traceback (most recent call last):
+  File "preview/center/browser.py", line 80, in <module>
+    angle=p.evaluate("location.search+location.hash");click('vPair');p.locator('#vImage').evaluate('e=>e.decode()');credit=p.locator('#vCredit a').first.get_attribute('href');click('vReturn');assert p.evaluate("location.search+location.hash")==angle
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "site-packages/playwright/sync_api/_generated.py", line 18092, in evaluate
+    self._sync(
+  File "site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "site-packages/playwright/_impl/_locator.py", line 195, in evaluate
+    return await self._with_element(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "site-packages/playwright/_impl/_locator.py", line 118, in _with_element
+    return await task(
+           ^^^^^^^^^^^
+  File "site-packages/playwright/_impl/_js_handle.py", line 72, in evaluate
+    await self._channel.send(
+  File "site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Locator.evaluate: Target crashed

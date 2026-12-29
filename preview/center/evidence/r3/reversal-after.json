@@ -1,0 +1,1432 @@
+{
+  "version": "R3 fix",
+  "cases": 46,
+  "observations": [
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4430784772136724,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4430784772136724,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.16799999999998239,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07400000000000029,
+      "samples": 33
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "paused",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4430784772136724,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4430784772136724,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.16799999999998239,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07400000000000029,
+      "samples": 40
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "repeated",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4430784772136724,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4430784772136724,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.16799999999998239,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 34
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 5,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.436818155801512,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.436818155801512,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 33
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 5,
+      "cadence_ms": 40,
+      "kind": "paused",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.436818155801512,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.436818155801512,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 40
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 5,
+      "cadence_ms": 40,
+      "kind": "repeated",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.436818155801512,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.436818155801512,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 34
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 10,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -2.434109536103461,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -2.434109536103461,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 33
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 10,
+      "cadence_ms": 40,
+      "kind": "paused",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -2.434109536103461,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -2.434109536103461,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 40
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 10,
+      "cadence_ms": 40,
+      "kind": "repeated",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -2.434109536103461,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -2.434109536103461,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 34
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 4,
+      "cadence_ms": 40,
+      "kind": "arrival",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 54.27880745306938,
+        "route_m": 54.83580745306938,
+        "heading": 0.930651736545977,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 54.27880745306938,
+        "route_m": 54.83580745306938,
+        "heading": 0.930651736545977,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 12
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 3,
+      "cadence_ms": 40,
+      "kind": "motionless",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 55.625807453069385,
+        "route_m": 55.625807453069385,
+        "heading": 0.7086602363164624,
+        "foot": [
+          692.8478611169967,
+          305.6501990255225
+        ]
+      },
+      "after": {
+        "camera_m": 55.625807453069385,
+        "route_m": 55.625807453069385,
+        "heading": 0.7086602363164624,
+        "foot": [
+          692.8478611169967,
+          305.6501990255225
+        ]
+      },
+      "firstDraw_m": 0,
+      "maxStep_m": 0.060000000000068145,
+      "maxYawStep_rad": 2.374166568230862e-06,
+      "samples": 8
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "simultaneous",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.08633200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4458311457323396,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.08633200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4458311457323396,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07400000000000029,
+      "samples": 34
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 5,
+      "cadence_ms": 8,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4430783986166023,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4430783986166023,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.03359999999997798,
+      "maxStep_m": 0.03360000000005196,
+      "maxYawStep_rad": 0.014800000000000148,
+      "samples": 146
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 2,
+      "cadence_ms": 250,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 52.18633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -2.4335842292324745,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 52.18633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -2.4335842292324745,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 1.0499999999999807,
+      "maxStep_m": 1.050000000000024,
+      "maxYawStep_rad": 0.4624999999999999,
+      "samples": 9
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": 1,
+      "delayFrames": 48,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 55.97580745306942,
+        "route_m": 55.97580745306942,
+        "heading": -4.727160854710494,
+        "foot": [
+          692.6200780675648,
+          305.3844644165768
+        ]
+      },
+      "after": {
+        "camera_m": 55.97580745306942,
+        "route_m": 55.97580745306942,
+        "heading": -4.727160854710494,
+        "foot": [
+          692.6200780675648,
+          305.3844644165768
+        ]
+      },
+      "firstDraw_m": 0,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07400000000000029,
+      "samples": 53
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.5198311457323395,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.5198311457323395,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.16799999999998239,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 33
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "paused",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.5198311457323395,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.5198311457323395,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.16799999999998239,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 40
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "repeated",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.5198311457323395,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.5198311457323395,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.16799999999998239,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07400000000000029,
+      "samples": 34
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 5,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.815831145732339,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.815831145732339,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 33
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 5,
+      "cadence_ms": 40,
+      "kind": "paused",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.815831145732339,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.815831145732339,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 40
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 5,
+      "cadence_ms": 40,
+      "kind": "repeated",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.815831145732339,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.926332008349185,
+        "route_m": 54.83580745306938,
+        "heading": -2.815831145732339,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07400000000000029,
+      "samples": 34
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 10,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -3.185831145732338,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -3.185831145732338,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 33
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 10,
+      "cadence_ms": 40,
+      "kind": "paused",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -3.185831145732338,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -3.185831145732338,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 40
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 10,
+      "cadence_ms": 40,
+      "kind": "repeated",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -3.185831145732338,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 51.76633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -3.185831145732338,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07400000000000029,
+      "samples": 34
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 4,
+      "cadence_ms": 40,
+      "kind": "arrival",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 54.38480745306938,
+        "route_m": 54.83580745306938,
+        "heading": 0.930651736545977,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 54.38480745306938,
+        "route_m": 54.83580745306938,
+        "heading": 0.930651736545977,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.1680000000000132,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 11
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 3,
+      "cadence_ms": 40,
+      "kind": "motionless",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 55.26580745306937,
+        "route_m": 55.26580745306937,
+        "heading": 0.7086491094346953,
+        "foot": [
+          693.0821522535551,
+          305.9235260518667
+        ]
+      },
+      "after": {
+        "camera_m": 55.26580745306937,
+        "route_m": 55.26580745306937,
+        "heading": 0.7086491094346953,
+        "foot": [
+          693.0821522535551,
+          305.9235260518667
+        ]
+      },
+      "firstDraw_m": 0,
+      "maxStep_m": 0.060000000000068145,
+      "maxYawStep_rad": 1.9383652841709065e-06,
+      "samples": 8
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "simultaneous",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.08633200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4458311457323396,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.08633200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.4458311457323396,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.1680000000000132,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 34
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 5,
+      "cadence_ms": 8,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.5198311457323403,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 50.25433200834919,
+        "route_m": 54.83580745306938,
+        "heading": -2.5198311457323403,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 0.03359999999997798,
+      "maxStep_m": 0.03360000000005196,
+      "maxYawStep_rad": 0.014800000000000148,
+      "samples": 146
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 2,
+      "cadence_ms": 250,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 52.18633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -3.3708311457323394,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "after": {
+        "camera_m": 52.18633200834918,
+        "route_m": 54.83580745306938,
+        "heading": -3.3708311457323394,
+        "foot": [
+          693.362,
+          306.25
+        ]
+      },
+      "firstDraw_m": 1.0499999999999807,
+      "maxStep_m": 1.050000000000024,
+      "maxYawStep_rad": 0.46250000000000036,
+      "samples": 9
+    },
+    {
+      "key": "circus-gates",
+      "index": 8,
+      "direction": -1,
+      "delayFrames": 48,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 53.695807453069335,
+        "route_m": 53.695807453069335,
+        "heading": -5.5457934363728105,
+        "foot": [
+          692.6200780675648,
+          305.3844644165768
+        ]
+      },
+      "after": {
+        "camera_m": 53.695807453069335,
+        "route_m": 53.695807453069335,
+        "heading": -5.5457934363728105,
+        "foot": [
+          692.6200780675648,
+          305.3844644165768
+        ]
+      },
+      "firstDraw_m": 0,
+      "maxStep_m": 0.16800000000005638,
+      "maxYawStep_rad": 0.07400000000000029,
+      "samples": 53
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": 1,
+      "delayFrames": 5,
+      "cadence_ms": 40,
+      "kind": "arrival",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 358.4047700952523,
+        "route_m": 359.1297700952523,
+        "heading": -0.20881120809123377,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 358.4047700952523,
+        "route_m": 359.1297700952523,
+        "heading": -0.20881120809123377,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.16800000000007445,
+      "maxStep_m": 0.1680000000000747,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 14
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 351.0977700952523,
+        "route_m": 359.1297700952523,
+        "heading": -0.21228047914316442,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 351.0977700952523,
+        "route_m": 359.1297700952523,
+        "heading": -0.21228047914316442,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.168,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 53
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "paused",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 351.0977700952523,
+        "route_m": 359.1297700952523,
+        "heading": -0.21228047914316442,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 351.0977700952523,
+        "route_m": 359.1297700952523,
+        "heading": -0.21228047914316442,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.168,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 60
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "repeated",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 351.0977700952523,
+        "route_m": 359.1297700952523,
+        "heading": -0.21228047914316442,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 351.0977700952523,
+        "route_m": 359.1297700952523,
+        "heading": -0.21228047914316442,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.168,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 54
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 5,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 351.76977009525234,
+        "route_m": 359.1297700952523,
+        "heading": -0.5082804791431645,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 351.76977009525234,
+        "route_m": 359.1297700952523,
+        "heading": -0.5082804791431645,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.16799999999999937,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 53
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 5,
+      "cadence_ms": 40,
+      "kind": "paused",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 351.76977009525234,
+        "route_m": 359.1297700952523,
+        "heading": -0.5082804791431645,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 351.76977009525234,
+        "route_m": 359.1297700952523,
+        "heading": -0.5082804791431645,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.16799999999999937,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 60
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 5,
+      "cadence_ms": 40,
+      "kind": "repeated",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 351.76977009525234,
+        "route_m": 359.1297700952523,
+        "heading": -0.5082804791431645,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 351.76977009525234,
+        "route_m": 359.1297700952523,
+        "heading": -0.5082804791431645,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.16799999999999937,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 54
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 10,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 352.6097700952524,
+        "route_m": 359.1297700952523,
+        "heading": -0.8782804791431649,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 352.6097700952524,
+        "route_m": 359.1297700952523,
+        "heading": -0.8782804791431649,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.168,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 53
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 10,
+      "cadence_ms": 40,
+      "kind": "paused",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 352.6097700952524,
+        "route_m": 359.1297700952523,
+        "heading": -0.8782804791431649,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 352.6097700952524,
+        "route_m": 359.1297700952523,
+        "heading": -0.8782804791431649,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.168,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 60
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 10,
+      "cadence_ms": 40,
+      "kind": "repeated",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 352.6097700952524,
+        "route_m": 359.1297700952523,
+        "heading": -0.8782804791431649,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 352.6097700952524,
+        "route_m": 359.1297700952523,
+        "heading": -0.8782804791431649,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.168,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 54
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 4,
+      "cadence_ms": 40,
+      "kind": "arrival",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 351.60177009525233,
+        "route_m": 359.1297700952523,
+        "heading": -0.4342804791431645,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 351.60177009525233,
+        "route_m": 359.1297700952523,
+        "heading": -0.4342804791431645,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.168,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 53
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 3,
+      "cadence_ms": 40,
+      "kind": "motionless",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 358.7597700952523,
+        "route_m": 358.7597700952523,
+        "heading": 2.931688754999057,
+        "foot": [
+          375.83225085534707,
+          719.8342775161849
+        ]
+      },
+      "after": {
+        "camera_m": 358.7597700952523,
+        "route_m": 358.7597700952523,
+        "heading": 2.931688754999057,
+        "foot": [
+          375.83225085534707,
+          719.8342775161849
+        ]
+      },
+      "firstDraw_m": 0,
+      "maxStep_m": 0.0600000000000885,
+      "maxYawStep_rad": 0.07399999999999983,
+      "samples": 8
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 1,
+      "cadence_ms": 40,
+      "kind": "simultaneous",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 350.9297700952523,
+        "route_m": 359.1297700952523,
+        "heading": -0.1382804791431644,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 350.9297700952523,
+        "route_m": 359.1297700952523,
+        "heading": -0.1382804791431644,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.16800000000011367,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 54
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 5,
+      "cadence_ms": 8,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 351.0977700952522,
+        "route_m": 359.1297700952523,
+        "heading": -0.21228047914316445,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 351.0977700952522,
+        "route_m": 359.1297700952523,
+        "heading": -0.21228047914316445,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.033599999999909175,
+      "maxStep_m": 0.033600000000064106,
+      "maxYawStep_rad": 0.014800000000000148,
+      "samples": 249
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 2,
+      "cadence_ms": 250,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 353.02977009525233,
+        "route_m": 359.1297700952523,
+        "heading": -1.0632804791431645,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 353.02977009525233,
+        "route_m": 359.1297700952523,
+        "heading": -1.0632804791431645,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 1.0452225058424685,
+      "maxStep_m": 1.0500000000000562,
+      "maxYawStep_rad": 0.4625,
+      "samples": 12
+    },
+    {
+      "key": "square-theatre",
+      "index": 62,
+      "direction": -1,
+      "delayFrames": 48,
+      "cadence_ms": 40,
+      "kind": "normal",
+      "handlerJump_m": 0,
+      "before": {
+        "camera_m": 358.9937700952526,
+        "route_m": 359.1297700952523,
+        "heading": -3.3047545773412,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "after": {
+        "camera_m": 358.9937700952526,
+        "route_m": 359.1297700952523,
+        "heading": -3.3047545773412,
+        "foot": [
+          375.90954,
+          719.47244
+        ]
+      },
+      "firstDraw_m": 0.13599999999972337,
+      "maxStep_m": 0.16800000000011367,
+      "maxYawStep_rad": 0.07400000000000005,
+      "samples": 53
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+test_missing_resource (__main__.InputErrors.test_missing_resource) ... ok
+test_modified_resource (__main__.InputErrors.test_modified_resource) ... ok
+test_same_id_twice (__main__.InputErrors.test_same_id_twice) ... ok
+test_wrong_revision (__main__.InputErrors.test_wrong_revision) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+OK

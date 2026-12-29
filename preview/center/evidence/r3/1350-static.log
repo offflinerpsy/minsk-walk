@@ -1,0 +1,11 @@
+1350-static baseline {'firstUsable_ms': 2553.79999999993, 'frame_ms': [16.900000000023283, 16.599999999976717, 25.699999999953434, 7.599999999976717, 16.800000000046566, 17.5, 16.300000000046566, 17.699999999953434, 16.099999999976717, 15.70000000006985, 20.29999999993015, 13.400000000023283], 'draws': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'p95_ms': 25.699999999953434, 'medianLike_drawsMean': 0, 'jsHeapUsed_bytes': 83860832, 'offlineBytes': 68862362, 'sha256': 'bb3e625667cd2e773473f1ec49525ff83502cd5e05b1f1e7bd488824b402b3e0'}
+1350-static combined {'firstUsable_ms': 2270.3000000000466, 'frame_ms': [9.100000000093132, 16.599999999976717, 16.400000000023283, 16.5, 17, 16.29999999993015, 17.599999999976717, 16, 16.800000000046566, 17, 16.599999999976717, 16], 'draws': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'p95_ms': 17.599999999976717, 'medianLike_drawsMean': 0, 'jsHeapUsed_bytes': 89530228, 'offlineBytes': 68862413, 'sha256': '7f20818051518f70f4e6615ebfd04a721f8201e0fd8a802f18d27de2009f4a28'}
+Nine routes accessible
+map visible square-theatre
+searching square-theatre
+checking square-theatre alexander-square
+checking square-theatre kupala-theatre
+map visible circus-gates
+searching circus-gates
+checking circus-gates circus
+checking circus-gates gorky-park-gates

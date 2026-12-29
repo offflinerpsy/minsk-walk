@@ -1,0 +1,13 @@
+chapter loaded
+square-theatre crossed 1
+square-theatre crossed -1
+square-theatre kupala-theatre same frame matrix on return 0.0
+square-theatre alexander-square same frame matrix on return 0.0
+circus-gates crossed 1
+circus-gates crossed -1
+circus-gates gorky-park-gates same frame matrix on return 0.0
+circus-gates circus same frame matrix on return 0.0
+circus-gates direction reversal 0.0 0.1680025689794094
+circus-gates direction reversal 0.0 0.1680399650930075
+square-theatre direction reversal 0.0 0.16796911285767363
+PASS: both joins both ways and all four exact photo round trips in one document

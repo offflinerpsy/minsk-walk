@@ -1,0 +1,66 @@
+{
+  "slug": "circus",
+  "variant": "Loopback companion from the same npm build; every payload, all code, markup and styles identical except asset URL table. New Chromium process for this exhibit.",
+  "parity": "9fe462caecd5e2868f684ec0e8f135c6797471360138a6a19e82b7004578c3ba",
+  "errors": [],
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "mapMarkerCount": 13,
+  "search": "Белорусский государственный цирк\nпр. Независимости, 32",
+  "visit": {
+    "slug": "circus",
+    "before": [
+      "?walk=circus-gates&metres=0.0#circus",
+      0,
+      "Белорусский государственный цирк"
+    ],
+    "after": [
+      "?walk=circus-gates&metres=0.0#circus",
+      0,
+      "Белорусский государственный цирк"
+    ],
+    "renderedRouteBefore": [
+      -0.7767922878265381,
+      -0.00932429637759924,
+      -0.6296878457069397,
+      0,
+      0,
+      0.9998903870582581,
+      -0.01480618491768837,
+      0,
+      0.6297568678855896,
+      -0.011501329950988293,
+      -0.776707112789154,
+      0,
+      371.2383728027344,
+      3.7290284633636475,
+      641.9357299804688,
+      1
+    ],
+    "renderedRouteAfter": [
+      -0.7767922878265381,
+      -0.00932429637759924,
+      -0.6296878457069397,
+      0,
+      0,
+      0.9998903870582581,
+      -0.01480618491768837,
+      0,
+      0.6297568678855896,
+      -0.011501329950988293,
+      -0.776707112789154,
+      0,
+      371.2383728027344,
+      3.7290284633636475,
+      641.9357299804688,
+      1
+    ],
+    "poseDelta": 0.0,
+    "markerTarget": "3",
+    "photo": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%86%D0%B8%D1%80%D0%BA_-_panoramio.jpg",
+    "decodedPixels": [
+      1350,
+      945
+    ],
+    "directLink": "?visit=circus&angle=3#circus"
+  }
+}
