@@ -1,0 +1,102 @@
+{
+  "checked": "2026-12-29",
+  "records": [
+    {
+      "view": 2,
+      "status": "external-detail-visually-confirmed",
+      "provider": "Яндекс Карты",
+      "authorCredit": "© Яндекс; отдельный автор не указан",
+      "captureDate": "2026 (год в самом просмотрщике; точный день не показан)",
+      "rights": "Внешняя ссылка. Открытой лицензии на перепубликацию не подтверждено; кадры, тайлы и снимки экрана в проект не включены.",
+      "providerTerms": "https://yandex.by/legal/maps_termsofuse/",
+      "url": "https://yandex.by/maps/157/minsk/?ll=27.566779%2C53.904249&panorama%5Bdirection%5D=138.000000%2C-17.998250&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=27.566674%2C53.904307&panorama%5Bspan%5D=97.017601%2C60.000000&z=19",
+      "observation": "В центре нижней половины виден участок с красноватой плиткой, подходящей к низким камням между двумя поднятыми примыканиями. Это обратный взгляд с проезжей части в сторону цирка, не съёмка с подхода и не промер высоты.",
+      "photoCameraWGS84": [
+        53.904307,
+        27.566674
+      ],
+      "photoBearingDegrees": 138.0,
+      "requestedModelWGS84": [
+        53.9042487,
+        27.5667785
+      ],
+      "requestedModelBearingDegrees": 317.84,
+      "locator": "указатель на точке модели и текстовый ориентир для сетевой панорамы",
+      "offlineOrientation": "photos/kupala-crossing.jpg",
+      "offlineOrientationIsEvidenceOfKerb": false
+    },
+    {
+      "view": 3,
+      "status": "external-detail-visually-confirmed",
+      "provider": "Яндекс Карты",
+      "authorCredit": "© Яндекс; отдельный автор не указан",
+      "captureDate": "2026 (год в самом просмотрщике; точный день не показан)",
+      "rights": "Внешняя ссылка. Открытой лицензии на перепубликацию не подтверждено; кадры, тайлы и снимки экрана в проект не включены.",
+      "providerTerms": "https://yandex.by/legal/maps_termsofuse/",
+      "url": "https://yandex.by/maps/157/minsk/?ll=27.566557%2C53.904393&panorama%5Bdirection%5D=293.267597%2C-17.998250&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=27.566650%2C53.904443&panorama%5Bspan%5D=97.017601%2C60.000000&z=19",
+      "observation": "Целевой стык слева от белого основания большого светофора по продолжению пунктирной линии. Высокий борт под цепями справа находится вне прохода. Снято с проспекта под углом; точная высота не измерялась.",
+      "photoCameraWGS84": [
+        53.904443,
+        27.56665
+      ],
+      "photoBearingDegrees": 293.267597,
+      "requestedModelWGS84": [
+        53.9044783,
+        27.5664259
+      ],
+      "requestedModelBearingDegrees": 137.83,
+      "locator": "указатель на точке модели и текстовый ориентир для сетевой панорамы",
+      "offlineOrientation": "gallery/kupala-crossing-oblique.jpg",
+      "offlineOrientationIsEvidenceOfKerb": false
+    },
+    {
+      "view": 4,
+      "status": "missing-photograph-of-riser",
+      "requestedModelWGS84": [
+        53.9046795,
+        27.5665282
+      ],
+      "requestedModelBearingDegrees": 138.06,
+      "target": "Снять торец ступени по всей ширине с внутренней дорожки парка, чтобы одновременно читались низ, кромка и Белгосцирк за ней. Глаза ~1,77 м. Не снимать с тротуара на верхнюю плоскость.",
+      "openDocumentation": "https://www.openstreetmap.org/way/689916468",
+      "panoramaSnapWGS84": [
+        53.904533,
+        27.566829
+      ],
+      "panoramaLimitation": "В точке в парке Яндекс автоматически перескакивает на полосу проспекта; торец не виден с требуемой стороны.",
+      "rutubeCandidate": "https://rutube.ru/video/3f7a65df290f5883c248908c04b3b5bb/",
+      "rutubePublisher": "Уютные дома",
+      "rutubeDates": "Снято 10.10.2026 (описание публикатора), опубликовано 03.11.2026.",
+      "rutubeLimitation": "Карточка, главы 06:45 и 07:47 и публичный мастер-манифест проверены. Не проверено чтение торца в этих главах; как фотодоказательство не используется.",
+      "offlineOrientation": "gallery/kupala-crossing-kupala1.jpg",
+      "offlineOrientationShows": "за переходом виден фасад цирка, торца ступени нет",
+      "otherPublicSearch": {
+        "commonsGeoSearchWGS84": [
+          53.904656,
+          27.56658
+        ],
+        "radiusM": 60,
+        "geocodedCandidatesReturned": 36,
+        "closestCandidatesSelected": 14,
+        "visuallyChecked": 10,
+        "examples": [
+          {
+            "commonsPage": 57139519,
+            "artist": "Vlad Podvorny",
+            "date": "2013-09-16",
+            "license": "CC BY-SA 3.0",
+            "observed": "Цирк в кадре, торца нет."
+          },
+          {
+            "commonsPage": 92503916,
+            "artist": "Чаховіч Уладзіслаў",
+            "date": "2020-04-07",
+            "license": "CC BY-SA 4.0",
+            "observed": "Открытый оригинал в 9,3 м — крупный план скульптуры, не ступень."
+          }
+        ],
+        "kartaview": "Публичный запрос ближайших фотографий вернул 503; не заключаем, что там нет кадров."
+      }
+    }
+  ]
+}

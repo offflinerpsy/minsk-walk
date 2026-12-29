@@ -16,11 +16,3 @@ webgl 1350 night 3 ok
 webgl 1350 night 4 ok
 webgl 1350 night 5 ok
 webgl 1350 night 6 ok
-Traceback (most recent call last):
-  File "/workspace/scratch/11760c050629/mw75-r2/tools/check-kupala-crossing.py", line 284, in <module>
-    try:run()
-        ^^^^^
-  File "/workspace/scratch/11760c050629/mw75-r2/tools/check-kupala-crossing.py", line 282, in run
-    D['success']=not D.get('pinMiss');b.close()
-                                      ^^^^^^^
-AttributeError: 'dict' object has no attribute 'close'

@@ -85,6 +85,7 @@ export function placeSpots(host, v, index, camera, choose, compare) {
     b.style.top = y + 'px'
     b.dataset.spot = s.to
     if(s.compare)b.dataset.spotAction='compare'
+    if (s.labelSide === 'above') b.dataset.labelSide = 'above'
     b.setAttribute('aria-label', s.label + ' · ' + (s.compare ? 'показать деталь и фото' : v.views[s.to - 1].title))
     const label = document.createElement('span')
     label.textContent = s.label

@@ -37,20 +37,28 @@ for mode in ('webgl','fallback'):
    im=p/'browser'/z['shot']['file']; assert sha(im)==z['shot']['sha256']
    with Image.open(im) as pic: assert pic.size==(w,h)
   assert all(z.get('pinnedPhoto',{}).get('sha')==z['photo']['sha'] and z['pin']==z['i'] for z in runs)
+  risers=[z['riserFrameProof'] for z in runs if z['i']==4]
+  assert len(risers)==3 and all(len(q)==6 and all(v['inside'] and v['noCaption'] and not v['inTag'] for v in q) for q in risers)
   if mode=='webgl':
    assert r['renderer'] and all(z['posErr']<.022 and z['headingErr']<.003 for z in runs)
    assert len(r['scrubUI'])==8 and r['deepLink']['actualDistance']>65
    if w==1350:assert len(r['walkForward'])==len(r['walkReverse'])==9
   else:assert r['staticScrubHidden'] and len(r['staticBothWays'])==5 and all(z['image'] for z in runs)
-  actual.append({'mode':mode,'size':f'{w}×{h}','log':f.relative_to(p).as_posix(),'photoComparisons':len(runs),'renderedShots':len(runs),'tourReturn':1,'postAssertionCleanupError':cleanup,'separateTeardownReplay':'teardown-check.json' if cleanup else None,'maxViewPositionErrorM':max(z['posErr'] for z in runs) if mode=='webgl' else None})
+  actual.append({'mode':mode,'size':f'{w}×{h}','log':f.relative_to(p).as_posix(),'photoComparisons':len(runs),'renderedShots':len(runs),'tourReturn':1,'postAssertionCleanupError':cleanup,'riserScreenSamples':sum(len(q) for q in risers),'minLabelToSamplePx':round(min(v['aboveGap'] for q in risers for v in q),2),'minRiserSampleSpanPx':round(min(max(v['x'] for v in q)-min(v['x'] for v in q) for q in risers),2),'separateTeardownReplay':'teardown-check.json' if cleanup else None,'maxViewPositionErrorM':max(z['posErr'] for z in runs) if mode=='webgl' else None})
 sweep=j(p/'scrub-r2.json');assert len(sweep['extra'])==47
 assert all(r['minimumClearanceM']>=3 and r['collisionFrames']==0 for r in sweep['log'])
 assert sum(r['visibleBoxComparisons'] for r in sweep['log'])==72000
 assert len(j(p/'pin-first-hit.json'))==4
+riser=j(p/'riser-visibility-r3.json');assert riser['old']['riserFirstHits']==0 and riser['parkApproach']['riserFirstHits']==133 and riser['spotFirstMaterialIndex']==1
+verify_refs=j(p/'street-photos-r3.json')['records'];assert [r['status'] for r in verify_refs]==['external-detail-visually-confirmed','external-detail-visually-confirmed','missing-photograph-of-riser']
+assert verify_refs[0]['url']!=verify_refs[1]['url']
+short=j(p/'material-walk/check.json');assert short['noTitles'] and short['noAudio'] and short['uninterrupted'] and short['fingerprint']['sha256']==source_now
+assert int(short['probe']['nb_frames'])==65 and sha(p/'material-walk/asphalt-to-park.mp4')==short['sha256']
+
 cityHits=j(p/'pin-full-city.json')['rays'];assert len(cityHits)==20 and max(r['firstHitErrorM'] for r in cityHits)<.02
 scroll=j(p/'scroll-detail.json');assert scroll['sourceBuildSHA256']==digest and len(scroll['views'])==5
 assert all(sha(p/'browser'/item['file'])==item['sha256'] for item in scroll['views'].values())
-gum=(p/'gum-regression-r2.log').read_text()
+gum=(p/'gum-regression-r3.log').read_text()
 assert re.search(r'(?m)^(?:#|ℹ) pass\s+9\b',gum) and re.search(r'(?m)^(?:#|ℹ) fail\s+0\b',gum)
 s=(p/'npm-test.log').read_text();passed=int(re.search(r'(?m)^(?:#|ℹ) pass\s+(\d+)',s)[1]);assert re.search(r'(?m)^(?:#|ℹ) fail\s+0\b',s)
 assert digest in (p/'npm-build.log').read_text()
@@ -68,6 +76,6 @@ for suffix,dark in [('',False),('-dusk',False),('-night',True)]:
 assert len(card)==len(set(card))==39
 for x in card:
  with Image.open(x) as tile: assert tile.width>=900 and tile.height>=600
-out={'builtSha256':digest,'offlineBytes':size,'baselineBytes':base,'deltaBytes':size-base,'testsPassed':passed,'testsFailed':0,'profiles':actual,'geometryCards':len(card),'dayDuskNightScreenPairs':sum(r['photoComparisons'] for r in actual),'tourReturns':len(actual),'cycleSamples':len(cycles),'cardDigests':{x.relative_to(root).as_posix():sha(x) for x in card},'guardedLandingSweep':'scrub-r2.json','scenePinRays':'pin-first-hit.json','scenePinFullCity':'pin-full-city.json','mobileDetails':'scroll-detail.json','gumRegression':'gum-regression-r2.log','physicalDevices':False,'physicalTimings':False}
+out={'builtSha256':digest,'offlineBytes':size,'baselineBytes':base,'deltaBytes':size-base,'testsPassed':passed,'testsFailed':0,'profiles':actual,'geometryCards':len(card),'dayDuskNightScreenPairs':sum(r['photoComparisons'] for r in actual),'tourReturns':len(actual),'cycleSamples':len(cycles),'cardDigests':{x.relative_to(root).as_posix():sha(x) for x in card},'guardedLandingSweep':'scrub-r2.json','scenePinRays':'pin-first-hit.json','scenePinFullCity':'pin-full-city.json','mobileDetails':'scroll-detail.json','gumRegression':'gum-regression-r3.log','riserEvidence':'riser-visibility-r3.json','streetPhotoEvidence':'street-photos-r3.json','materialWalk':'material-walk/check.json','physicalDevices':False,'physicalTimings':False}
 (p/'release.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 print('Build',digest, size, 'bytes;', passed,'tests;',out['dayDuskNightScreenPairs'],'comparisons;',out['tourReturns'],'tour returns.')

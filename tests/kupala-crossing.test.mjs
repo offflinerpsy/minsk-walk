@@ -63,3 +63,19 @@ test('clock suspension, backward timestamp and resumption do not move the queue 
  assert.ok(Math.abs(clock(112,false)-47.085)<1e-8);
  assert.ok(Math.abs(clock(112.02,false)-47.105)<1e-8);
 })
+
+
+import { readFileSync } from 'node:fs'
+test('the park eye sees the riser without moving route stop 4 or reusing the wrong evidence',()=>{
+ const v=JSON.parse(readFileSync('data/visit-kupala-crossing.json','utf8')).views;
+ const r=JSON.parse(readFileSync('docs/evidence/kupala-crossing/riser-visibility-r3.json','utf8'));
+ assert.deepEqual(v[3].pose.slice(0,3),[626,258.270,1.77]);
+ assert.equal(r.old.riserFirstHits,0);assert.equal(r.parkApproach.riserFirstHits,133);
+ assert.equal(r.spotFirstMaterialIndex,1);assert.deepEqual(v[3].spot.at,r.spot);
+ assert.equal(v[3].spot.labelSide,'above');
+ assert.deepEqual(crossingWalk.focus(crossingWalk.stops[3]).slice(0,3),[633.0195,266.55237,1.77]);
+ assert.notEqual(v[1].reference.url,v[2].reference.url);
+ assert.notEqual(v[1].match,v[2].match);
+ assert.notEqual(v[3].match,v[5].match);
+ for(const i of [1,2,3])assert.equal(v[i].photoFocus,undefined);
+})

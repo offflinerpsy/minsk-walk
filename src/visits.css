@@ -993,6 +993,13 @@ body.vWide {
   white-space: nowrap;
   box-shadow: 0 2px 12px #061c2544;
 }
+/* Move a riser label above its pinpoint; keep the stone edge readable. */
+.vSpot[data-label-side="above"] span {
+  top: auto;
+  bottom: calc(50% + 14px);
+  left: 50%;
+  transform: translateX(-50%);
+}
 .vSpot:hover span,
 .vSpot:focus-visible span {
   background: #a13b28;

@@ -17,7 +17,7 @@
       "Ночь"
     ]
   ],
-  "buildSha256": "4af79a30e00ce5150818333548a43c4c6585c3ef9cc657137d6b82356148552b",
+  "buildSha256": "6194c9690bcf8d8a204b4bc0b19a44991f43759dba53442a2d8d59d121f95264",
   "runs": [
     {
       "i": 1,
@@ -50,8 +50,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-1.jpg",
-        "sha256": "a76e2f2285e8ef1bd28c0309933f50f1407fa5034da08194a614b10c6fdb9a1b",
-        "size": 51985
+        "sha256": "6149181f6985b84f365e8565c26a21445722d2a87bac115fd208583c7d66b015",
+        "size": 52211
       },
       "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=30s",
       "photoLocator": {
@@ -62,13 +62,13 @@
       },
       "pairShot": {
         "file": "webgl-390x844-pair-photo-view-1.jpg",
-        "sha256": "4d372f4c7515dda922a46be8f731a079ad85f2b01fc736259f0f5157b5ae09d4",
-        "size": 51135
+        "sha256": "c09758bfe99635b7b24e7fb374844a886b75e70a6c380435286d211ad9d6e68e",
+        "size": 50728
       },
       "pinShot": {
         "file": "webgl-390x844-pin-detail-view-1.jpg",
-        "sha256": "6bd9488e01fb00f88faa51a54d7f2bb9af0f9b1c8aa91a86428d3a4b3ba1e372",
-        "size": 50657
+        "sha256": "a6badb33d765774e1f1cea113eb9ba807e857f59754d306330618737a88066a6",
+        "size": 50697
       },
       "pinnedPhoto": {
         "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
@@ -119,10 +119,10 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-2.jpg",
-        "sha256": "31d770a4078fc69231be77ab0a82d84451b4166b84ee3b279aae33ea48fa680b",
-        "size": 54671
+        "sha256": "9b79528ba097120d688a278f03885a1543dd3a67a8d831e6ca159f746d4df227",
+        "size": 54580
       },
-      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "motionReference": "https://yandex.by/maps/157/minsk/?ll=27.566779%2C53.904249&panorama%5Bdirection%5D=138.000000%2C-17.998250&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=27.566674%2C53.904307&panorama%5Bspan%5D=97.017601%2C60.000000&z=19",
       "pinShot": {
         "file": "webgl-390x844-pin-detail-view-2.jpg",
         "sha256": "35a48b5c06e235b30877fb8f7eb669b2ed98e3d98d4ece93a0dd386794712ab1",
@@ -177,27 +177,27 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-3.jpg",
-        "sha256": "4ffcc346d49177525df17001b6f614478599a56a3098e2d6d1fa45b051c2ba5e",
-        "size": 54490
+        "sha256": "2d0d245aa873e802fd9c961e3b224191f5a40324e3b6a8b7d0e141130b24a9c0",
+        "size": 54358
       },
-      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "motionReference": "https://yandex.by/maps/157/minsk/?ll=27.566557%2C53.904393&panorama%5Bdirection%5D=293.267597%2C-17.998250&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=27.566650%2C53.904443&panorama%5Bspan%5D=97.017601%2C60.000000&z=19",
       "pinShot": {
         "file": "webgl-390x844-pin-detail-view-3.jpg",
-        "sha256": "dd1f32aa5e2fbd229cf3de2829d61bf1317f2bdd0d995e3ce0fd63177618ac77",
-        "size": 51381
+        "sha256": "057ea5428ca590ed22ad8da5213abeaf6818a5c5c0f7cada2608d8b86dcc83c8",
+        "size": 51396
       },
       "pinnedPhoto": {
-        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
-        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
-        "title": "Улица Янки Купалы: переход к парку",
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "title": "Купол под углом",
         "model": "К модели · У парка: стык с мощением"
       },
       "pin": 3,
       "pinLabel": "Мощение",
       "markerTouched": true,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
-        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
         "w": 1333,
         "h": 1000
       },
@@ -208,56 +208,106 @@
       "i": 4,
       "angle": 4,
       "hash": "?visit=kupala-crossing&angle=4#kupala-crossing",
-      "title": "Свет и торец ступени",
+      "title": "Торец ступени со стороны парка",
       "gl": true,
       "look": [
-        0.7680717706680298,
-        -0.14879274368286133,
-        0.6228374242782593,
+        -0.7438175082206726,
+        0.16767500340938568,
+        -0.6470089554786682,
         0,
-        -4.163336342344337e-17,
-        0.9726306796073914,
-        0.23235659301280975,
+        -5.551115123125783e-17,
+        0.9680216312408447,
+        0.25086674094200134,
         0,
-        -0.6403637528419495,
-        -0.1784665435552597,
-        0.7470501661300659,
+        0.6683827638626099,
+        0.18659907579421997,
+        -0.7200314402580261,
         0,
-        -315.5139465332031,
-        133.70042419433594,
-        -595.3214721679688,
+        293.0065612792969,
+        -161.43826293945312,
+        588.8441162109375,
         1
       ],
-      "posErr": 7.664294547093386e-06,
-      "headingErr": 1.1564450655515385e-08,
+      "posErr": 2.9951598239814463e-05,
+      "headingErr": 6.74320728117673e-09,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-4.jpg",
-        "sha256": "67493dca322dfc3b063fbbfc982e52cc8f3900d397087f518651aabb61691387",
-        "size": 56226
+        "sha256": "6695eca45cdd478e045e25a5264f0cd659fdf34710a75809b94e32001a5ee0ab",
+        "size": 58306
       },
       "motionReference": "https://www.openstreetmap.org/way/689916468",
+      "riserFrameProof": [
+        {
+          "x": 149.07555277479295,
+          "y": 210.5395648661105,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 19.53956486611051,
+          "inTag": false
+        },
+        {
+          "x": 148.91479972610165,
+          "y": 207.05882782897757,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 16.05882782897757,
+          "inTag": false
+        },
+        {
+          "x": 199.65481015592457,
+          "y": 208.6169656406826,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 17.616965640682594,
+          "inTag": false
+        },
+        {
+          "x": 199.67143278434386,
+          "y": 205.05907550573951,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 14.059075505739514,
+          "inTag": false
+        },
+        {
+          "x": 250.84709932927495,
+          "y": 206.56788455802266,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 15.567884558022655,
+          "inTag": false
+        },
+        {
+          "x": 251.0452298658144,
+          "y": 203.0259715787628,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 12.025971578762807,
+          "inTag": false
+        }
+      ],
       "pinShot": {
         "file": "webgl-390x844-pin-detail-view-4.jpg",
-        "sha256": "30308c683a941cb1a7540e71d4fced6bd211b0070923d6895bf8fcba12a4327b",
-        "size": 58611
+        "sha256": "71500342c1185b9e58ac3a1840b9ad15745b6b9cbb37b4267ec241d478a7b615",
+        "size": 50799
       },
       "pinnedPhoto": {
-        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
-        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
-        "title": "Свет и тень в аллее",
-        "model": "К модели · Свет и торец ступени"
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "title": "Площадка у цирка",
+        "model": "К модели · Торец ступени со стороны парка"
       },
       "pin": 4,
       "pinLabel": "Ступень",
       "markerTouched": true,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
-        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
-        "w": 640,
-        "h": 480
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "w": 1350,
+        "h": 759
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -293,8 +343,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-5.jpg",
-        "sha256": "893c43c64e8d3eadda05c105dab3054bd996d453eb3d77db8f22ab962f5e8211",
-        "size": 54267
+        "sha256": "7e40b9484055d8a1cd5ce08dfce0a9bc82fe7850a518d8bad555ce6ebb6a02ca",
+        "size": 54283
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=370s",
       "photoLocator": {
@@ -305,13 +355,13 @@
       },
       "pairShot": {
         "file": "webgl-390x844-pair-photo-view-5.jpg",
-        "sha256": "32d81833c1e99afe8ef8596e031560b89b4463537ca5af6537e0cb701569b267",
-        "size": 52544
+        "sha256": "998c9e07177304a56475a3efa9a3dbfcc1ab6e4a9c39b688d0f90e7ce0c23923",
+        "size": 52326
       },
       "pinShot": {
         "file": "webgl-390x844-pin-detail-view-5.jpg",
-        "sha256": "7dd5020ed2b897f0d63fcead8f3f3f7d541a4cb2bbe139294a62a555a6efd340",
-        "size": 52345
+        "sha256": "8b862ed2d041d6cb4c82a8d198bc27f17470f69e74cd78e2e380a7da541dac18",
+        "size": 52350
       },
       "pinnedPhoto": {
         "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
@@ -362,8 +412,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-6.jpg",
-        "sha256": "aeb9580f88f0dadfc27a7b196961b2283b457ac2079aa7d23099c3c4910a4adc",
-        "size": 54575
+        "sha256": "dbfcee115a4574068df851952789f70d3d8c49c27f4c47271181a42d2a405491",
+        "size": 54783
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
       "photoLocator": {
@@ -374,13 +424,13 @@
       },
       "pairShot": {
         "file": "webgl-390x844-pair-photo-view-6.jpg",
-        "sha256": "9e992cd9337fb902b735c6a2585bed116fe448c981fa5c4b5fe244ecd5712bd4",
-        "size": 58870
+        "sha256": "babdd73a99f2654eb0edd0079be24a7ad6cf59a75795d10c77da18f68ecc1b21",
+        "size": 58881
       },
       "pinShot": {
         "file": "webgl-390x844-pin-detail-view-6.jpg",
-        "sha256": "bdd8d0e128a8ab052dd3076fe59ca9de951b6e6f1eba75dc3cd9f6673ac0e5cd",
-        "size": 58788
+        "sha256": "d6821af2c285093afc896904bbc8462e0c418b0eddaa1ab760cb85e82fee67c2",
+        "size": 58770
       },
       "pinnedPhoto": {
         "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
@@ -431,8 +481,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-1.jpg",
-        "sha256": "6b8a0ecbc206d5dabc1a1b2d61c4bea769ab88787fe0f2364673f395ce157046",
-        "size": 51455
+        "sha256": "796b4ea985f02d7668e3fcb7554156bfe2b81b32042dc88e2c3033cfa28f30b8",
+        "size": 51429
       },
       "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=30s",
       "photoLocator": {
@@ -489,10 +539,10 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-2.jpg",
-        "sha256": "2e8caf805e480e559b476aa23c5aee8083de0fb412fae9fe0f49668a0ac1bd5c",
-        "size": 52186
+        "sha256": "c811bc5e610a4f0d2a2ac2cb805d4f0fb7729d605192edd78cc74778ad2f8481",
+        "size": 52196
       },
-      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "motionReference": "https://yandex.by/maps/157/minsk/?ll=27.566779%2C53.904249&panorama%5Bdirection%5D=138.000000%2C-17.998250&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=27.566674%2C53.904307&panorama%5Bspan%5D=97.017601%2C60.000000&z=19",
       "pinnedPhoto": {
         "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
         "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
@@ -541,21 +591,21 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-3.jpg",
-        "sha256": "8d774c541282afc045c4e179d08356dce969674053d4613921e1caa2325955f4",
-        "size": 51485
+        "sha256": "96e4ea0cec67a0480b674b544c174e8b492753cab01b8f969598c4cb03cbe4e5",
+        "size": 51459
       },
-      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "motionReference": "https://yandex.by/maps/157/minsk/?ll=27.566557%2C53.904393&panorama%5Bdirection%5D=293.267597%2C-17.998250&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=27.566650%2C53.904443&panorama%5Bspan%5D=97.017601%2C60.000000&z=19",
       "pinnedPhoto": {
-        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
-        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
-        "title": "Улица Янки Купалы: переход к парку",
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "title": "Купол под углом",
         "model": "К модели · У парка: стык с мощением"
       },
       "pin": 3,
       "pinLabel": "Мощение",
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
-        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
         "w": 1333,
         "h": 1000
       },
@@ -566,50 +616,100 @@
       "i": 4,
       "angle": 4,
       "hash": "?visit=kupala-crossing&time=dusk&angle=4#kupala-crossing",
-      "title": "Свет и торец ступени",
+      "title": "Торец ступени со стороны парка",
       "gl": true,
       "look": [
-        0.7680717706680298,
-        -0.14879274368286133,
-        0.6228374242782593,
+        -0.7438175082206726,
+        0.16767500340938568,
+        -0.6470089554786682,
         0,
-        -4.163336342344337e-17,
-        0.9726306796073914,
-        0.23235659301280975,
+        -5.551115123125783e-17,
+        0.9680216312408447,
+        0.25086674094200134,
         0,
-        -0.6403637528419495,
-        -0.1784665435552597,
-        0.7470501661300659,
+        0.6683827638626099,
+        0.18659907579421997,
+        -0.7200314402580261,
         0,
-        -315.5139465332031,
-        133.70042419433594,
-        -595.3214721679688,
+        293.0065612792969,
+        -161.43826293945312,
+        588.8441162109375,
         1
       ],
-      "posErr": 7.664294547093386e-06,
-      "headingErr": 1.1564450655515385e-08,
+      "posErr": 2.9951598239814463e-05,
+      "headingErr": 6.74320728117673e-09,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-4.jpg",
-        "sha256": "bd60d8d7c2f72e87ad09efde493f89d23861231cf89e869a6884b6980e566ea1",
-        "size": 52784
+        "sha256": "3946fb2f5e2ee8a65777a68c4eb13b1b126d6a525a2e45616124c6ceb604bdff",
+        "size": 54881
       },
       "motionReference": "https://www.openstreetmap.org/way/689916468",
+      "riserFrameProof": [
+        {
+          "x": 149.07555277479295,
+          "y": 210.5395648661105,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 19.53956486611051,
+          "inTag": false
+        },
+        {
+          "x": 148.91479972610165,
+          "y": 207.05882782897757,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 16.05882782897757,
+          "inTag": false
+        },
+        {
+          "x": 199.65481015592457,
+          "y": 208.6169656406826,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 17.616965640682594,
+          "inTag": false
+        },
+        {
+          "x": 199.67143278434386,
+          "y": 205.05907550573951,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 14.059075505739514,
+          "inTag": false
+        },
+        {
+          "x": 250.84709932927495,
+          "y": 206.56788455802266,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 15.567884558022655,
+          "inTag": false
+        },
+        {
+          "x": 251.0452298658144,
+          "y": 203.0259715787628,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 12.025971578762807,
+          "inTag": false
+        }
+      ],
       "pinnedPhoto": {
-        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
-        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
-        "title": "Свет и тень в аллее",
-        "model": "К модели · Свет и торец ступени"
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "title": "Площадка у цирка",
+        "model": "К модели · Торец ступени со стороны парка"
       },
       "pin": 4,
       "pinLabel": "Ступень",
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
-        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
-        "w": 640,
-        "h": 480
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "w": 1350,
+        "h": 759
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -645,8 +745,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-5.jpg",
-        "sha256": "256f9e546305aafd60129a52756d14f3741c11328788dec0b157bad05907aced",
-        "size": 50460
+        "sha256": "370ced648e86bf3b9238608ae3d24ecf00133d89c4c41c4fe6f3808ecefbb9d5",
+        "size": 50441
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=370s",
       "photoLocator": {
@@ -703,8 +803,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-6.jpg",
-        "sha256": "8c4fbb99abb5fcea1f17b1840ff41c01dd9eb03b1988160a9bde7dcea9838a96",
-        "size": 51679
+        "sha256": "56ba08b7ec6d543574c7f32432b4ded6f8fc0f7afaceda63265d53cb9deadf45",
+        "size": 51726
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
       "photoLocator": {
@@ -761,8 +861,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-1.jpg",
-        "sha256": "a3d8859dcad11cd9ee237086a4ad88158f6fdd4a2e49743579b299aefd08bfae",
-        "size": 48443
+        "sha256": "84f31d9ef5fe2931b36427de6a8d53175f0c6a434d6c694dd01a53b01a5db277",
+        "size": 48398
       },
       "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=30s",
       "photoLocator": {
@@ -819,10 +919,10 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-2.jpg",
-        "sha256": "358f634ed157d08f48d7ec118add3546a8e6920a11a534b63ec7387a4d5fd8c9",
-        "size": 48650
+        "sha256": "9d813b1a6408fa44253e13157c02c97c95b75296a9b77b6272f1354dcd3b1b38",
+        "size": 48305
       },
-      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "motionReference": "https://yandex.by/maps/157/minsk/?ll=27.566779%2C53.904249&panorama%5Bdirection%5D=138.000000%2C-17.998250&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=27.566674%2C53.904307&panorama%5Bspan%5D=97.017601%2C60.000000&z=19",
       "pinnedPhoto": {
         "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
         "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
@@ -871,21 +971,21 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-3.jpg",
-        "sha256": "9cc934bef18e8e2d97ca3f1a4562b4239c76f2a54a91b12a2ad73bb3fe4ee78d",
-        "size": 48279
+        "sha256": "9413d0b391ec259b00690dec47817bbf776a166f5605a697bd8d5e4c3501e3d1",
+        "size": 48232
       },
-      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
+      "motionReference": "https://yandex.by/maps/157/minsk/?ll=27.566557%2C53.904393&panorama%5Bdirection%5D=293.267597%2C-17.998250&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=27.566650%2C53.904443&panorama%5Bspan%5D=97.017601%2C60.000000&z=19",
       "pinnedPhoto": {
-        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
-        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
-        "title": "Улица Янки Купалы: переход к парку",
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "title": "Купол под углом",
         "model": "К модели · У парка: стык с мощением"
       },
       "pin": 3,
       "pinLabel": "Мощение",
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
-        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
         "w": 1333,
         "h": 1000
       },
@@ -896,50 +996,100 @@
       "i": 4,
       "angle": 4,
       "hash": "?visit=kupala-crossing&time=night&angle=4#kupala-crossing",
-      "title": "Свет и торец ступени",
+      "title": "Торец ступени со стороны парка",
       "gl": true,
       "look": [
-        0.7680717706680298,
-        -0.14879274368286133,
-        0.6228374242782593,
+        -0.7438175082206726,
+        0.16767500340938568,
+        -0.6470089554786682,
         0,
-        -4.163336342344337e-17,
-        0.9726306796073914,
-        0.23235659301280975,
+        -5.551115123125783e-17,
+        0.9680216312408447,
+        0.25086674094200134,
         0,
-        -0.6403637528419495,
-        -0.1784665435552597,
-        0.7470501661300659,
+        0.6683827638626099,
+        0.18659907579421997,
+        -0.7200314402580261,
         0,
-        -315.5139465332031,
-        133.70042419433594,
-        -595.3214721679688,
+        293.0065612792969,
+        -161.43826293945312,
+        588.8441162109375,
         1
       ],
-      "posErr": 7.664294547093386e-06,
-      "headingErr": 1.1564450655515385e-08,
+      "posErr": 2.9951598239814463e-05,
+      "headingErr": 6.74320728117673e-09,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-4.jpg",
-        "sha256": "552883031ed86bf808321b2dd3127c31bc40df73b29e706822107c1fe7faf06d",
-        "size": 47499
+        "sha256": "50f83798877c473607b7509a6063d1a932a60c8c259e123e528aa52adf427bca",
+        "size": 51137
       },
       "motionReference": "https://www.openstreetmap.org/way/689916468",
+      "riserFrameProof": [
+        {
+          "x": 149.07555277479295,
+          "y": 210.5395648661105,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 19.53956486611051,
+          "inTag": false
+        },
+        {
+          "x": 148.91479972610165,
+          "y": 207.05882782897757,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 16.05882782897757,
+          "inTag": false
+        },
+        {
+          "x": 199.65481015592457,
+          "y": 208.6169656406826,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 17.616965640682594,
+          "inTag": false
+        },
+        {
+          "x": 199.67143278434386,
+          "y": 205.05907550573951,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 14.059075505739514,
+          "inTag": false
+        },
+        {
+          "x": 250.84709932927495,
+          "y": 206.56788455802266,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 15.567884558022655,
+          "inTag": false
+        },
+        {
+          "x": 251.0452298658144,
+          "y": 203.0259715787628,
+          "inside": true,
+          "noCaption": true,
+          "aboveGap": 12.025971578762807,
+          "inTag": false
+        }
+      ],
       "pinnedPhoto": {
-        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
-        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
-        "title": "Свет и тень в аллее",
-        "model": "К модели · Свет и торец ступени"
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "title": "Площадка у цирка",
+        "model": "К модели · Торец ступени со стороны парка"
       },
       "pin": 4,
       "pinLabel": "Ступень",
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
-        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
-        "w": 640,
-        "h": 480
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "w": 1350,
+        "h": 759
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -975,8 +1125,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-5.jpg",
-        "sha256": "ada3467d0ac58f888380aeffd7079d635d73adde1b77048a1c879c18a539cb10",
-        "size": 46075
+        "sha256": "8e0c3817d49296666d1a32c1db866d70d354d8b4c14aaa70ba298add350512ff",
+        "size": 46054
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=370s",
       "photoLocator": {
@@ -1033,8 +1183,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-6.jpg",
-        "sha256": "a18019e452b19042255e5406e1b5512c58a5622982d38e4907458a4004d1821e",
-        "size": 45470
+        "sha256": "422f358f8cafcad99a8647a5f80d7ca3ed75f539e89b0d149a175dbf3e04cfb2",
+        "size": 45286
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
       "photoLocator": {
@@ -1062,7 +1212,7 @@
     }
   ],
   "errors": [],
-  "untilRouteUsableMs": 48430.2,
+  "untilRouteUsableMs": 25059.8,
   "deepLink": {
     "urlQuery": "&metres=74",
     "actualDistance": 69.7088541207182

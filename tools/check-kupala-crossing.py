@@ -23,6 +23,7 @@ if not source_receipt.exists():raise RuntimeError('Final render input receipt is
 scene=json.loads(source_receipt.read_text())
 assert scene['sourceSha256']==subprocess.check_output(['node','--input-type=module','-e',"import {fingerprint} from './tools/kupala-input-fingerprint.mjs';process.stdout.write(fingerprint().sha256)"],cwd=root,text=True)
 D={'width':w,'height':h,'mode':mode,'success':False,'profiles':phase_set,'buildSha256':hashlib.sha256(build.read_bytes()).hexdigest(),'runs':[],'errors':[]}
+riser=json.loads((root/'docs/evidence/kupala-crossing/riser-visibility-r3.json').read_text())
 data=json.loads((root/'data/visit-kupala-crossing.json').read_text());photos=json.loads((root/'docs/kupala-crossing-photos.json').read_text());by={i['photo']:i for i in photos}
 # Tests submit real WebGL draw calls on demand; no screenshot or matrix is mocked.
 probe="(()=>{const P=WebGL2RenderingContext.prototype,L=new WeakMap(),VP=new WeakMap(),g=P.getUniformLocation,z=P.viewport,m=P.uniformMatrix4fv;\n P.getUniformLocation=function(a,n){let o=g.call(this,a,n);if(o&&(n==='viewMatrix'||n==='projectionMatrix'))L.set(o,n);return o};\n P.viewport=function(x,y,w,h){VP.set(this,[w,h]);return z.call(this,x,y,w,h)};\n P.uniformMatrix4fv=function(...a){const n=L.get(a[0]),v=VP.get(this);if(n&&this.canvas.id==='world'&&v&&v[0]===this.canvas.width&&v[1]===this.canvas.height&&v[0]!==v[1]){\n const q=a[2];if(n==='projectionMatrix'&&Math.abs(q[15])<.001&&Math.abs(q[11]+1)<.001)window.__projection=Array.from(q);if(n==='viewMatrix'&&(Math.abs(q[12])+Math.abs(q[14])>5)&&Math.abs(q[15]-1)<.001){const b=window.__view;if(!b||q[12]!==b[12]||q[13]!==b[13]||q[14]!==b[14]||q[2]!==b[2]||q[6]!==b[6]||q[10]!==b[10])window.__view=Array.from(q);window.__vp=v;window.__seq=(window.__seq||0)+1}}return m.apply(this,a)};})()"
@@ -169,6 +170,23 @@ def run():
      name=view['spot']['label']
      hit=pins.evaluate("""e=>{const r=e.getBoundingClientRect();return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===e}""")
      assert hit and pins.inner_text()==name,(phase,i,name)
+     if i==4:
+      edge=page.evaluate("""([live,samples])=>{
+       const bounds=Q.k('vSpots').getBoundingClientRect(),cap=document.querySelector('.vCaption').getBoundingClientRect();
+       const label=Q.k('vSpots').querySelector('[data-label-side="above"] span'),tag=label.getBoundingClientRect();
+       const m=window.__view,v=window.__projection;
+       const mul=(a,b)=>[0,1,2,3].map(i=>a[i]*b[0]+a[4+i]*b[1]+a[8+i]*b[2]+a[12+i]*b[3]);
+       const w=live?bounds.width:Math.min(bounds.width,bounds.height*1.6),h=live?bounds.height:w/1.6;
+       return samples.map(row=>{
+        let [u,k]=row.postcardNdc;
+        if(live){if(!m||!v)throw Error('camera projection missing');const a=mul(v,mul(m,[...row.world,1]));[u,k]=[a[0]/a[3],a[1]/a[3]]}
+        const x=bounds.left+(bounds.width+u*w)/2,y=bounds.top+(bounds.height-k*h)/2;
+        return {x,y,inside:x>bounds.left&&x<bounds.right&&y>bounds.top&&y<bounds.bottom,
+                noCaption:y<cap.top,aboveGap:y-tag.bottom,inTag:x>=tag.left&&x<=tag.right&&y>=tag.top&&y<=tag.bottom};
+       });
+      }""",[live,riser['screenTargets']])
+      assert len(edge)==6 and all(q['inside'] and q['noCaption'] and not q['inTag'] for q in edge),(mode,w,phase,edge)
+      before_view['riserFrameProof']=edge
      def verify_detail(input_method):
       c=page.locator('#vSpotDetail')
       assert c.locator('strong').inner_text()==name and view['detail'] in c.inner_text()

@@ -27,9 +27,9 @@
 ### Точки: [X,Z, высота глаз] → [X,Z, высота цели]; +X восток, +Z юг
 
 - [Вид 1 · У цирка: тротуар рядом с проспектом](http://127.0.0.1:4175/dist/index.html?visit=kupala-crossing&angle=1): 53.9046204 N, 27.5675423 E; `692.62911, 264.84948, 1.77 → 642.447, 306.22, 1.0`. Азимут 230.5°. [Сверка](../public/gallery/kupala-crossing-kupala1.jpg) · [день](../public/visits/kupala-crossing-1.webp) · [сумерки](../public/visits/kupala-crossing-1-dusk.webp) · [ночь](../public/visits/kupala-crossing-1-night.webp).
-- [Вид 2 · У пониженного бордюра](http://127.0.0.1:4175/dist/index.html?visit=kupala-crossing&angle=2): 53.9042487 N, 27.5667785 E; `642.44745, 306.21969, 1.77 → 638.749, 302.135, 0.06`. Азимут 317.8°. [Сверка](../public/photos/kupala-crossing.jpg) · [день](../public/visits/kupala-crossing-2.webp) · [сумерки](../public/visits/kupala-crossing-2-dusk.webp) · [ночь](../public/visits/kupala-crossing-2-night.webp).
-- [Вид 3 · У парка: стык с мощением](http://127.0.0.1:4175/dist/index.html?visit=kupala-crossing&angle=3): 53.9044783 N, 27.5664259 E; `619.28163, 280.66521, 1.77 → 622.337, 284.038, 0.06`. Азимут 137.8°. [Сверка](../public/photos/kupala-crossing.jpg) · [день](../public/visits/kupala-crossing-3.webp) · [сумерки](../public/visits/kupala-crossing-3-dusk.webp) · [ночь](../public/visits/kupala-crossing-3-night.webp).
-- [Вид 4 · Свет и торец ступени](http://127.0.0.1:4175/dist/index.html?visit=kupala-crossing&angle=4): 53.9046051 N, 27.5666350 E; `633.0195, 266.55237, 1.77 → 629.104, 261.856, 0.16`. Азимут 320.2°. [Сверка](../public/gallery/kupala-crossing-park-path.jpg) · [день](../public/visits/kupala-crossing-4.webp) · [сумерки](../public/visits/kupala-crossing-4-dusk.webp) · [ночь](../public/visits/kupala-crossing-4-night.webp).
+- [Вид 2 · У пониженного бордюра](http://127.0.0.1:4175/dist/index.html?visit=kupala-crossing&angle=2): 53.9042487 N, 27.5667785 E; `642.44745, 306.21969, 1.77 → 638.749, 302.135, 0.06`. Азимут 317.8°. [Открытый ориентир](../public/photos/kupala-crossing.jpg) · [Сетевая кромка, Яндекс 2026](https://yandex.by/maps/157/minsk/?ll=27.566779%2C53.904249&panorama%5Bdirection%5D=138.000000%2C-17.998250&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=27.566674%2C53.904307&panorama%5Bspan%5D=97.017601%2C60.000000&z=19) · [день](../public/visits/kupala-crossing-2.webp) · [сумерки](../public/visits/kupala-crossing-2-dusk.webp) · [ночь](../public/visits/kupala-crossing-2-night.webp).
+- [Вид 3 · У парка: стык с мощением](http://127.0.0.1:4175/dist/index.html?visit=kupala-crossing&angle=3): 53.9044783 N, 27.5664259 E; `619.28163, 280.66521, 1.77 → 622.337, 284.038, 0.06`. Азимут 137.8°. [Открытый ориентир](../public/gallery/kupala-crossing-oblique.jpg) · [Сетевой стык, Яндекс 2026](https://yandex.by/maps/157/minsk/?ll=27.566557%2C53.904393&panorama%5Bdirection%5D=293.267597%2C-17.998250&panorama%5Bfull%5D=true&panorama%5Bpoint%5D=27.566650%2C53.904443&panorama%5Bspan%5D=97.017601%2C60.000000&z=19) · [день](../public/visits/kupala-crossing-3.webp) · [сумерки](../public/visits/kupala-crossing-3-dusk.webp) · [ночь](../public/visits/kupala-crossing-3-night.webp).
+- [Вид 4 · Торец ступени со стороны парка](http://127.0.0.1:4175/dist/index.html?visit=kupala-crossing&angle=4): 53.9046795 N, 27.5665282 E; `626.000, 258.270, 1.77 → 629.491, 262.155, 0.47`. Азимут 138.06°. [Ориентир по цирку](../public/gallery/kupala-crossing-kupala1.jpg) · [день](../public/visits/kupala-crossing-4.webp) · [сумерки](../public/visits/kupala-crossing-4-dusk.webp) · [ночь](../public/visits/kupala-crossing-4-night.webp).
 - [Вид 5 · Просека к куполу цирка](http://127.0.0.1:4175/dist/index.html?visit=kupala-crossing&angle=5): 53.9048603 N, 27.5664406 E; `620.24742, 238.14861, 1.77 → 710.51, 326.26, 18`. Азимут 134.3°. [Сверка](../public/gallery/kupala-crossing-oblique.jpg) · [день](../public/visits/kupala-crossing-5.webp) · [сумерки](../public/visits/kupala-crossing-5-dusk.webp) · [ночь](../public/visits/kupala-crossing-5-night.webp).
 - [Вид 6 · В сторону аллей парка](http://127.0.0.1:4175/dist/index.html?visit=kupala-crossing&angle=6): 53.9048603 N, 27.5664406 E; `620.24742, 238.14861, 1.77 → 622.856, 210.925, 1.5`. Азимут 5.5°. [Сверка](../public/gallery/kupala-crossing-park-path.jpg) · [день](../public/visits/kupala-crossing-6.webp) · [сумерки](../public/visits/kupala-crossing-6-dusk.webp) · [ночь](../public/visits/kupala-crossing-6-night.webp).
 
@@ -60,7 +60,7 @@
 
 ### Итог по проверенной сборке R2
 
-[Сводная квитанция и хеши снимков](evidence/kupala-crossing/release.json). Прошли 166/166 тестов и сборка. Автономный HTML: 49 832 894 байт, SHA-256 `4af79a30e00ce5150818333548a43c4c6585c3ef9cc657137d6b82356148552b`; относительно основной ветки +5 294 228 байт. Сборочный HTML не публиковался.
+[Историческая квитанция R2](https://github.com/offflinerpsy/minsk-walk/blob/390fd54e81183ba46220e7ed422c41ebd8b8426e/docs/evidence/kupala-crossing/release.json). Прошли 166/166 тестов и сборка. Автономный HTML: 49 832 894 байт, SHA-256 `4af79a30e00ce5150818333548a43c4c6585c3ef9cc657137d6b82356148552b`; относительно основной ветки +5 294 228 байт. Сборочный HTML не публиковался.
 
 | Профиль | Сравнений модели с фото | Возврат к своей точке и взгляду |
 |---|---:|---:|
@@ -79,3 +79,24 @@
 - Свежий октябрьский ролик не использован как доказательство конкретного кадра: карточка издателя доступна, видеопоток вернул 403. Модельные тайминги и положение кромок не заменяют натурную съёмку.
 
 Широкий браузерный прогон дошёл до всех проверок приложения; в исходном журнале сохранено исключение уже на закрытии Chromium: локальное имя браузера было затенено словарём. Снимки, SHA, карта и матрица возврата перепроверены по записанным данным; коллизия имени устранена в скрипте.
+
+### Доработка R3: обратный взгляд со стороны парка
+
+Изнутри парка видно то, что было скрыто со стороны тротуара: [0/133 → 133/133 первых попаданий](evidence/kupala-crossing/riser-visibility-r3.json) в надземный торец. Направление подъёма, ступень, транспорт и пешеходные стыки не менялись. Метка смещена к правой части самой вертикальной грани, а подпись поднята над ней. У прогулки осталась исходная точка №4 на реальной дорожке; обратная камера только у музейного вида.
+
+[Два визуально проверенных источника кромок и точный пробел по торцу](evidence/kupala-crossing/street-photos-r3.json). На 2026 год панорамы показывают разные места и углы. Камеры снимали с проспекта, поэтому не выдаём их за съёмку с тротуара и не измеряем по ним высоту. Панорамы Яндекса открываются по ссылке; в репозитории только открытые фото-ориентиры, не кадры панорам. Нужный кадр торца со стороны парка не найден. Отдельное задание для съёмки: 53.9046795, 27.5665282, курс 138°, глаза около 1,77 м, весь торец и верхняя кромка с цирком на заднем плане.
+
+[Короткий непрерывный проход 5,42 с без подписей и звука](evidence/kupala-crossing/material-walk/asphalt-to-park.mp4) снят из той же модели: тротуар, понижение, асфальт и штрихи перехода, стык с парковой плиткой, швы и трава. Это 65 кадров из автономного 3D-рендера, не натурное видео и не доказательство вида ступени. [Камера и журнал видео](evidence/kupala-crossing/material-walk/check.json).
+
+### Проверенная сборка R3
+
+[Квитанция, ссылки на журналы и SHA кадров](evidence/kupala-crossing/release.json). 167/167 тестов, + 9/9 независимых проверок ГУМа. Автономная сборка: 49 830 963 байта, SHA-256 `6194c9690bcf8d8a204b4bc0b19a44991f43759dba53442a2d8d59d121f95264`. Изменений опубликованного файла или ветки main нет.
+
+| Профиль | Фотосравнения | Возврат | Минимум от подписи до торца |
+|---|---:|---:|---:|
+| [webgl · 390×844](evidence/kupala-crossing/browser/webgl-390x844.json) | 18 | 1 | 12.0 px |
+| [webgl · 1350×875](evidence/kupala-crossing/browser/webgl-1350x875.json) | 18 | 1 | 8.3 px |
+| [fallback · 390×844](evidence/kupala-crossing/browser/fallback-390x844.json) | 18 | 1 | 15.5 px |
+| [fallback · 1350×875](evidence/kupala-crossing/browser/fallback-1350x875.json) | 18 | 1 | 18.3 px |
+
+Во всех четырёх профилях проверены дневной, сумеречный и ночной края торца без перекрытия подписью. Нажатие, клавиатура, касание на 390×844, ссылки к источникам и точный возврат прошли. Аппаратные телефоны не проверялись.

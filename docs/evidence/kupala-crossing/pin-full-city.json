@@ -135,66 +135,66 @@
       "view": 4,
       "modelSeconds": 6,
       "target": [
-        629.490991,
-        262.155079,
-        0.092968
+        628.8124072,
+        262.5756812,
+        0.0514574
       ],
-      "distanceM": 5.841346950658189,
-      "firstHitErrorM": 1.1685734326970163e-06,
+      "distanceM": 5.452042160991562,
+      "firstHitErrorM": 2.00150587383716e-08,
       "object": "single-park-step",
-      "cityOpaqueMeshes": 554
+      "cityOpaqueMeshes": 550
     },
     {
       "view": 4,
       "modelSeconds": 11,
       "target": [
-        629.490991,
-        262.155079,
-        0.092968
+        628.8124072,
+        262.5756812,
+        0.0514574
       ],
-      "distanceM": 5.841346950658189,
-      "firstHitErrorM": 1.1685734326970163e-06,
+      "distanceM": 5.452042160991562,
+      "firstHitErrorM": 2.00150587383716e-08,
       "object": "single-park-step",
-      "cityOpaqueMeshes": 552
+      "cityOpaqueMeshes": 540
     },
     {
       "view": 4,
       "modelSeconds": 22,
       "target": [
-        629.490991,
-        262.155079,
-        0.092968
+        628.8124072,
+        262.5756812,
+        0.0514574
       ],
-      "distanceM": 5.841346950658189,
-      "firstHitErrorM": 1.1685734326970163e-06,
+      "distanceM": 5.452042160991562,
+      "firstHitErrorM": 2.00150587383716e-08,
       "object": "single-park-step",
-      "cityOpaqueMeshes": 551
+      "cityOpaqueMeshes": 550
     },
     {
       "view": 4,
       "modelSeconds": 47.967,
       "target": [
-        629.490991,
-        262.155079,
-        0.092968
+        628.8124072,
+        262.5756812,
+        0.0514574
       ],
-      "distanceM": 5.841346950658189,
-      "firstHitErrorM": 1.1685734326970163e-06,
+      "distanceM": 5.452042160991562,
+      "firstHitErrorM": 2.00150587383716e-08,
       "object": "single-park-step",
-      "cityOpaqueMeshes": 560
+      "cityOpaqueMeshes": 555
     },
     {
       "view": 4,
       "modelSeconds": 71,
       "target": [
-        629.490991,
-        262.155079,
-        0.092968
+        628.8124072,
+        262.5756812,
+        0.0514574
       ],
-      "distanceM": 5.841346950658189,
-      "firstHitErrorM": 1.1685734326970163e-06,
+      "distanceM": 5.452042160991562,
+      "firstHitErrorM": 2.00150587383716e-08,
       "object": "single-park-step",
-      "cityOpaqueMeshes": 559
+      "cityOpaqueMeshes": 556
     },
     {
       "view": 5,

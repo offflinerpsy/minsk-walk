@@ -22,8 +22,9 @@ const w=startWorld(document.createElement('canvas'),()=>{},null,true),p=points.f
 
 const vframes=v.views.map((s,i)=>({id:'visit-'+(i+1),pose:s.pose,opticalZoom:s.opticalZoom,air:false}));
 const stops=track.stops.map(s=>({id:s.frame,pose:track.focus(s),air:false}));
+const separate=stops.filter(stop=>!vframes.some(v=>JSON.stringify(v.pose)===JSON.stringify(stop.pose)));
 const include=${JSON.stringify(include)};let passes=${JSON.stringify(process.argv.includes('--all')?[0,1,2]:[phase])};for(const phase of passes){console.log('KUPALA_PHASE '+phase);
-const desired=[...vframes,...(include.length?stops:[])].filter(p=>!include.length||include.includes(p.id));if(desired.length)await w.renderFrames(desired,true,phase);
+const desired=[...vframes,...(include.length?stops:separate)].filter(p=>!include.length||include.includes(p.id));if(desired.length)await w.renderFrames(desired,true,phase);
 if(!include.length||include.includes("main"))await w.renderFrames([{...p,id:'kupala-crossing'}],false,phase);
 if(!include.length||include.includes("main"))await w.renderFrames([{...p,id:'kupala-crossing'}],true,phase);
 if(!include.length&&phase===0){const sequence=[0,10,22,51,80,90,102,131].map(t=>({id:'cycle-'+t,pose:[617.6,288.4,1.77,638,301,1.45],sceneSeconds:t,air:false}));await w.renderFrames(sequence,true,phase)}
@@ -98,7 +99,7 @@ for await (const line of createInterface({ input: proc.stderr })) {
   const dark=current===2,dusk=current===1,n=dark?'-night':dusk?'-dusk':''
   if(end&&!include.length){
     const route=JSON.parse(readFileSync('data/kupala-crossing-walk.json'));for(const stop of route.stops){
-      const pose=[...route.path[stop.index],1.77,...stop.target],i=visitPlan.views.findIndex(v=>JSON.stringify(v.pose)===JSON.stringify(pose));if(i<0)throw Error('Stop lacks matching camera '+stop.frame)
+      const pose=[...route.path[stop.index],1.77,...stop.target],i=visitPlan.views.findIndex(v=>JSON.stringify(v.pose)===JSON.stringify(pose));if(i<0)continue; // Its actual route camera was rendered separately.
       copyFileSync('public/visits/kupala-crossing-'+(i+1)+n+'.webp','public/trail/'+stop.frame+n+'.webp');count++
     }
     if(end && deferredNightFile){copyFileSync(join(tmp,'last-night.webp'),'public/'+deferredNightFile);deferredNightFile=null}

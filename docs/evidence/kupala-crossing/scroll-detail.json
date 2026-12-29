@@ -1,5 +1,5 @@
 {
-  "sourceBuildSHA256": "4af79a30e00ce5150818333548a43c4c6585c3ef9cc657137d6b82356148552b",
+  "sourceBuildSHA256": "6194c9690bcf8d8a204b4bc0b19a44991f43759dba53442a2d8d59d121f95264",
   "views": {
     "2": {
       "label": "Бордюр",
@@ -8,25 +8,25 @@
       "original": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
       "visiblePhotoMarker": false,
       "file": "fallback-390x844-scroll-detail-2.jpg",
-      "sha256": "791302c23f6b51c0b59d120a3b16d194d0aede722cad6b0e693d3d12a075b5dc"
+      "sha256": "53a33c2680f8acd0cca947421f7ad6cefc492b4fcc29c4316c348a316c9bc186"
     },
     "3": {
       "label": "Мощение",
       "detail": "Мощение · С этого края OSM указывает стык вровень. Сравните ширину покрытия, не принимайте приблизительные цвета и орнамент за обмер.",
-      "image": "Улица Янки Купалы: переход к парку",
-      "original": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+      "image": "Купол под углом",
+      "original": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
       "visiblePhotoMarker": false,
       "file": "fallback-390x844-scroll-detail-3.jpg",
-      "sha256": "755fe2f0e8180089fa72effa07b9c6824d507a1c92a2d01bc1fe39a39ebdfc6d"
+      "sha256": "1563928a9fa37ce54c1ef1c2ccbe58e12fcf0e08769c296e01f8e94b4ad17be4"
     },
     "4": {
       "label": "Ступень",
-      "detail": "Ступень · С тротуара в парк ведёт отдельная связка: одна ступень без пандуса. Не принимаем её за понижение у самой проезжей части.",
-      "image": "Свет и тень в аллее",
-      "original": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+      "detail": "Ступень · Обернитесь к цирку: под каменной кромкой виден вертикальный торец одной ступени. Маршрут поднимается с тротуара; камера смотрит на него обратно, со стороны парка.",
+      "image": "Площадка у цирка",
+      "original": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
       "visiblePhotoMarker": false,
       "file": "fallback-390x844-scroll-detail-4.jpg",
-      "sha256": "50374437d530eb8106ff01efec95ea294e17581669cd2913b70ff0768938926b"
+      "sha256": "52a29e413e490ba07b4d93fec603b16529cddf99ce3b604812b487de03a03446"
     },
     "5": {
       "label": "Купол",
