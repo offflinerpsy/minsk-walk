@@ -1,0 +1,175 @@
+{
+  "appSha256": "a3d386c54e4832110468e09a8d02150275049d2c9cdd62706da09b593ec0e554",
+  "centreSha256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6",
+  "centreBytes": 44538666,
+  "extendedLocalModeBytes": 1348824,
+  "extendedFiles": [
+    {
+      "name": "academy.webp",
+      "bytes": 86492
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 16303
+    },
+    {
+      "name": "surface-0.png",
+      "bytes": 119343
+    },
+    {
+      "name": "surface-1.png",
+      "bytes": 82647
+    },
+    {
+      "name": "surface-2.png",
+      "bytes": 103465
+    },
+    {
+      "name": "tile-0.json",
+      "bytes": 142371
+    },
+    {
+      "name": "tile-1.json",
+      "bytes": 126201
+    },
+    {
+      "name": "tile-2.json",
+      "bytes": 154769
+    }
+  ],
+  "comparisons": [
+    {
+      "profile": "390-webgl",
+      "build": "baseline",
+      "firstControlMs": 44543.3,
+      "p95Ms": 4862.3,
+      "calls": 58.5,
+      "heapMiB": [
+        289.92,
+        289.92
+      ],
+      "frames": 0,
+      "rotations": 0,
+      "decodedBytes": [],
+      "log": "390-webgl-baseline.json"
+    },
+    {
+      "profile": "390-webgl",
+      "build": "route",
+      "firstControlMs": 2673.2,
+      "p95Ms": 20.1,
+      "calls": 4,
+      "heapMiB": [
+        132.56,
+        132.56
+      ],
+      "frames": 564,
+      "rotations": 8,
+      "decodedBytes": [
+        126201,
+        154769
+      ],
+      "log": "390-webgl-route.json"
+    },
+    {
+      "profile": "390-fallback",
+      "build": "baseline",
+      "firstControlMs": 3346,
+      "p95Ms": 21.5,
+      "calls": null,
+      "heapMiB": [
+        103.95,
+        103.95
+      ],
+      "frames": 0,
+      "rotations": 0,
+      "decodedBytes": [],
+      "log": "390-fallback-baseline.json"
+    },
+    {
+      "profile": "390-fallback",
+      "build": "route",
+      "firstControlMs": 417.7,
+      "p95Ms": 37.7,
+      "calls": null,
+      "heapMiB": [
+        117.3,
+        117.3
+      ],
+      "frames": 564,
+      "rotations": 8,
+      "decodedBytes": [
+        126201,
+        154769
+      ],
+      "log": "390-fallback-route.json"
+    },
+    {
+      "profile": "1350-webgl",
+      "build": "baseline",
+      "firstControlMs": 43828.9,
+      "p95Ms": 11519.6,
+      "calls": 76.2,
+      "heapMiB": [
+        289.92,
+        289.92
+      ],
+      "frames": 0,
+      "rotations": 0,
+      "decodedBytes": [],
+      "log": "1350-webgl-baseline.json"
+    },
+    {
+      "profile": "1350-webgl",
+      "build": "route",
+      "firstControlMs": 528.2,
+      "p95Ms": 471.2,
+      "calls": 4,
+      "heapMiB": [
+        159.26,
+        159.26
+      ],
+      "frames": 564,
+      "rotations": 8,
+      "decodedBytes": [
+        126201,
+        154769
+      ],
+      "log": "1350-webgl-route.json"
+    },
+    {
+      "profile": "1350-fallback",
+      "build": "baseline",
+      "firstControlMs": 2389.6,
+      "p95Ms": 21,
+      "calls": null,
+      "heapMiB": [
+        110.63,
+        110.63
+      ],
+      "frames": 0,
+      "rotations": 0,
+      "decodedBytes": [],
+      "log": "1350-fallback-baseline.json"
+    },
+    {
+      "profile": "1350-fallback",
+      "build": "route",
+      "firstControlMs": 594.6,
+      "p95Ms": 113.9,
+      "calls": null,
+      "heapMiB": [
+        256.54,
+        256.54
+      ],
+      "frames": 564,
+      "rotations": 8,
+      "decodedBytes": [
+        126201,
+        154769
+      ],
+      "log": "1350-fallback-route.json"
+    }
+  ],
+  "sourceVersion": "2026-12-26.1"
+}

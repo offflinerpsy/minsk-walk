@@ -1,0 +1,98 @@
+{
+  "tileVersion": "2026-12-26.1",
+  "seams": [
+    {
+      "atX": 2400,
+      "rasterRowsEqual": 2941,
+      "differentRGB": 0,
+      "sourceHeightNodes": 99,
+      "differentHeights": 0,
+      "identicalSharedFeatures": 63,
+      "sharedLampIds": [],
+      "OSM-crossing-footway": 42991370
+    },
+    {
+      "atX": 2680,
+      "rasterRowsEqual": 2941,
+      "differentRGB": 0,
+      "sourceHeightNodes": 99,
+      "differentHeights": 0,
+      "identicalSharedFeatures": 62,
+      "sharedLampIds": [],
+      "OSM-crossing-footway": 413192382
+    }
+  ],
+  "files": [
+    {
+      "id": 0,
+      "file": "tile-0.json",
+      "sha256": "5857f890dea2462538edbe8d979611ee05317a8beae7e8b100fb1db4ce2324ff",
+      "box": [
+        2000,
+        -2110,
+        2400,
+        -1130
+      ],
+      "bytes": 142371,
+      "objects": 573,
+      "surface": {
+        "file": "surface-0.png",
+        "sha256": "809adafb06caad591c9112123867800a1e2def03e5c3bdab511e61ebdbc631b2",
+        "bytes": 119343,
+        "scale": 3
+      },
+      "geometryShaVerified": true
+    },
+    {
+      "id": 1,
+      "file": "tile-1.json",
+      "sha256": "7f4daf860c80e802e8d9fdd1c266d655ae18adb8092f83dd99d54a62d37db86e",
+      "box": [
+        2400,
+        -2110,
+        2680,
+        -1130
+      ],
+      "bytes": 126201,
+      "objects": 486,
+      "surface": {
+        "file": "surface-1.png",
+        "sha256": "54d368559bbbdd3583e0aeaa0ff17a0832d63a9946f87e5c4c88b86197b3af9f",
+        "bytes": 82647,
+        "scale": 3
+      },
+      "geometryShaVerified": true
+    },
+    {
+      "id": 2,
+      "file": "tile-2.json",
+      "sha256": "4ce438951dffa08100f25df2c20193a77e6a2763c6bb8374a960a2ebe56ea092",
+      "box": [
+        2680,
+        -2110,
+        3080,
+        -1130
+      ],
+      "bytes": 154769,
+      "objects": 607,
+      "surface": {
+        "file": "surface-2.png",
+        "sha256": "82398cf1b3687d660a13143e7e8af86e757b0135b6bf632eebc8a96b55d924bf",
+        "bytes": 103465,
+        "scale": 3
+      },
+      "geometryShaVerified": true
+    }
+  ],
+  "skylineFeatures": 23,
+  "sourceChainNodes": 23,
+  "sourceWays": [
+    1556748314,
+    1556748313,
+    42991370,
+    413192382,
+    1441498575,
+    264006371,
+    457089087
+  ]
+}
