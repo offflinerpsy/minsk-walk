@@ -1,0 +1,290 @@
+[
+  {
+    "camera": "gum-109372948-ascent",
+    "pixelsDifferentByMoreThan8InAnyChannel": 596256,
+    "day": {
+      "bytes": 65892,
+      "sha256": "81712db499d6d49acaae59d56353da9884dd9126474356b6e7b6ac252d66396c",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 54338,
+      "sha256": "bcd1618ebedacea829e41423d67d5c408b9272f806ca58d46676f02c213f3ea3",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-109372948-landing",
+    "pixelsDifferentByMoreThan8InAnyChannel": 347887,
+    "day": {
+      "bytes": 55254,
+      "sha256": "6de1d4f91fb1362bea51399552c538161983e3511755ce8d9e106c9a7a427072",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 51170,
+      "sha256": "33f7c69a401afae24f29d31d21eb5906f319e80e2cf25ff2c1bf32d93021ef22",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-109372948-mouth",
+    "pixelsDifferentByMoreThan8InAnyChannel": 926662,
+    "day": {
+      "bytes": 81522,
+      "sha256": "d64981d94ad52ee9218a4611c6c9ffbf1302a9e5a42b8a96e731a8a95dcc464a",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 51378,
+      "sha256": "f414e08974d7cf43271cff644eaec4e604cae825e2882ffef66a43354a5b9dba",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-1454668464-ascent",
+    "pixelsDifferentByMoreThan8InAnyChannel": 612931,
+    "day": {
+      "bytes": 57886,
+      "sha256": "1cdc8688b36f78bc3b48b19358fc330424d52b5a462af58f70339213e453fd15",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 49602,
+      "sha256": "2029606a09d30b5fc41c641c20126006577a7a1356f4f76460b7c2992ef7ab02",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-1454668464-landing",
+    "pixelsDifferentByMoreThan8InAnyChannel": 666715,
+    "day": {
+      "bytes": 52818,
+      "sha256": "fee3b1adcc5bb7efc0b94329f0f71ce30526de36b32827ca227f8017b4f32d16",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 37820,
+      "sha256": "1c6fbaed9ebe29ecd09ba28d43047ff50fff8eda16ff0e7abf994e88116c3bf0",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-1454668464-mouth",
+    "pixelsDifferentByMoreThan8InAnyChannel": 957219,
+    "day": {
+      "bytes": 63382,
+      "sha256": "74adb7cc657ea0262705e0604452b74aee2c96e5afa671aabfb931987ab647b5",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 44534,
+      "sha256": "5df381d8663722aeca5bdd7acc574afefa1d4e4b20397bedf95cee4224818d07",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-25444973-ascent",
+    "pixelsDifferentByMoreThan8InAnyChannel": 584165,
+    "day": {
+      "bytes": 63926,
+      "sha256": "629a5b608969e6d8ce41e2b496d47d7b2dc8d84cc8a9a436d079f8a072e6c7a6",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 52342,
+      "sha256": "672abc5927cba56e0f8b118d19cb91bfad9c1d69428b5e1f37b986aad24beea8",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-25444973-landing",
+    "pixelsDifferentByMoreThan8InAnyChannel": 505359,
+    "day": {
+      "bytes": 54122,
+      "sha256": "e768c6d4a3d8801096b3917fa40a36eb873778056d4b6fb17df0f92eabb82109",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 46848,
+      "sha256": "e72160ae0ab8ae4f16634cd04448d3fb0835ef413f2acff4768eb7b8c994e740",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-25444973-mouth",
+    "pixelsDifferentByMoreThan8InAnyChannel": 944991,
+    "day": {
+      "bytes": 80210,
+      "sha256": "54f0009a1389ad416ddb41d0f8974cd42b9a2266d1135cc560783105e10ee514",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 54514,
+      "sha256": "d2d8e4f6727b27e7342fd8531075490478798deff031f2ddaae8746f3c9bf556",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-281771022-ascent",
+    "pixelsDifferentByMoreThan8InAnyChannel": 621751,
+    "day": {
+      "bytes": 57262,
+      "sha256": "1056fa15ae89dc91c05d0abc66dddf0f38c66918b8aa53e2cffa84ca232e297d",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 47644,
+      "sha256": "1cb9ac5eb2ca5c03c5e65b7027308d685cb1a4c2c2f73927fb8a247b5af9dc94",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-281771022-landing",
+    "pixelsDifferentByMoreThan8InAnyChannel": 621461,
+    "day": {
+      "bytes": 54792,
+      "sha256": "b10fa0b37f83202c79b6c64136463b2a536da26690f8debdda688f9de4bbfd9a",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 42890,
+      "sha256": "15925fdb19b76a5749368710af600730289e4ddb47bad68f6805d0794fee3572",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-281771022-mouth",
+    "pixelsDifferentByMoreThan8InAnyChannel": 944926,
+    "day": {
+      "bytes": 70002,
+      "sha256": "52d95701d217a6b1d5477fd0178600022029fc604001e87e2e2080199bbd9ad3",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 47424,
+      "sha256": "0c5dd0d517399aeb0e2d46bd877e86c14df3c4985712a36b92b11ad1226ccb9a",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-28473428-ascent",
+    "pixelsDifferentByMoreThan8InAnyChannel": 612101,
+    "day": {
+      "bytes": 62592,
+      "sha256": "37a48a1e2d8d433f53dafeb4e7e57dc1770bee816bfe6660d4bc7fcbb4531036",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 51760,
+      "sha256": "ec3475e407f420a642c09bdc04dc340faf1be23a9f744ce992252d8259e03c08",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-28473428-landing",
+    "pixelsDifferentByMoreThan8InAnyChannel": 603232,
+    "day": {
+      "bytes": 55584,
+      "sha256": "20d0f06175ac38d60cfcb1b9095721f8a084d3bd7d83085e1acd77583654edff",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 44702,
+      "sha256": "81cc5065962275a0e5e3f615d13e7ded0a91e1862af28e08d76da714fabfb717",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-28473428-mouth",
+    "pixelsDifferentByMoreThan8InAnyChannel": 951245,
+    "day": {
+      "bytes": 83144,
+      "sha256": "0dbc1ee52dea4f31e0d8467263d0b58d36db4840e992ae6c3400b0dca1ba40c4",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 60746,
+      "sha256": "f7d462138bc7647dd67fb5c350b6a13ee035df03f51c20ec5812bed155de4cf2",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-53039877-ascent",
+    "pixelsDifferentByMoreThan8InAnyChannel": 624332,
+    "day": {
+      "bytes": 62254,
+      "sha256": "cb95b4dd7a22adf66b3c053d1aa1afaf8ce9de54dee196afc116e76b7ff7a6f3",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 52408,
+      "sha256": "1520e6e1448791449be0a86872548ce7559de1017ddc70d937785809d65cea90",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-53039877-landing",
+    "pixelsDifferentByMoreThan8InAnyChannel": 623536,
+    "day": {
+      "bytes": 57114,
+      "sha256": "981e092d1cff0599d934f4c174994b3d6de3e14d97a48905b94837b3b0e81222",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 44284,
+      "sha256": "641661f308ac9bb7572231004aebf07661f81213897db41554b84d72eb164102",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "camera": "gum-53039877-mouth",
+    "pixelsDifferentByMoreThan8InAnyChannel": 948500,
+    "day": {
+      "bytes": 79194,
+      "sha256": "56ca6ec24e60246b57288c481a9871eea06b7eae13714160170e8b75a3512131",
+      "width": 1280,
+      "height": 800
+    },
+    "night": {
+      "bytes": 53024,
+      "sha256": "37e517188f12a739d594696aa3d6bc95ca8ef9b546b85a0b848f3f8f336b4369",
+      "width": 1280,
+      "height": 800
+    }
+  }
+]

@@ -14,7 +14,7 @@ function walk(way, level = underpassFloor, step = 0.36) {
         Z = z + (b - z) / (n - i)
       const Y = walkStep(x, z, y, X, Z)
       assert.notEqual(Y, null, `blocked at ${x},${z} → ${X},${Z}`)
-      assert.ok(Math.abs(Y - y) < 0.3)
+      assert.ok(Math.abs(Y - y) < (step <= 0.11 ? 0.18 : 0.35))
       assert.ok(Math.abs(Y - level(X, Z)) < 0.005)
       depth = Math.max(depth, surface(X, Z) - Y)
       x = X

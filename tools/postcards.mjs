@@ -8,6 +8,7 @@ import { join } from 'node:path'
 import { shots as stationShots, poseAt } from '../src/square.js'
 import { prospectShots } from '../src/prospectShots.js'
 import { streetShots } from '../src/streetShots.js'
+import { inspectionViews } from '../src/gumUnderpass.js'
 import { visits } from '../src/visitData.js'
 const shots =
   {
@@ -20,9 +21,10 @@ const track = tracks.find((t) => t.key === process.env.TRAIL) ?? oldTown
 const trail = !!process.env.TRAIL
 const square = !!process.env.SQUARE
 const visit = process.env.VISIT
+const underpass = process.env.UNDERPASS === 'gum'
 const monuments = visits.filter((v) => visit === 'all' || v.id === visit)
 if (visit && !monuments.length) throw Error('Unknown visit')
-const views = visit
+const views = underpass ? inspectionViews : visit
   ? monuments.flatMap(({ id, views }) =>
       views.map((s, i) => ({
         id: id + '-' + (i + 1),
@@ -43,7 +45,12 @@ const source = await build({
 import {startWorld} from './src/world.js';
 import {points} from './src/geo.js';
 console.log('geometry');const scene=startWorld(document.createElement('canvas'),()=>{},null,true);
-console.log('drawing');await scene.renderFrames((${JSON.stringify(views)} || points).filter(p=>chosen.includes(p.id)),street,phase);
+console.log('drawing');const selected = (${JSON.stringify(views)} || points).filter(p=>chosen.includes(p.id));
+if (!${underpass}) await scene.renderFrames(selected,street,phase);
+else for (const view of selected) {
+  await scene.renderFrames([view],street,phase);
+  await new Promise(resolve => setTimeout(resolve, 45));
+}
 `,
   },
   bundle: true,
@@ -60,7 +67,7 @@ const chosen = process.argv.length > 2 ? process.argv.slice(2) : ids,
   phase = Number(process.env.PHASE || 0)
 const out =
   process.env.FRAMES ||
-  (visit
+  (underpass ? 'docs/evidence/gum-underpass/frames' : visit
     ? 'public/visits'
     : trail
       ? 'public/trail'
@@ -111,7 +118,7 @@ for await (const line of createInterface({ input: proc.stderr })) {
     join(
       out,
       result[1] +
-        (square || trail || visit
+        (square || trail || visit || underpass
           ? phase === 2
             ? '-night.webp'
             : '.webp'

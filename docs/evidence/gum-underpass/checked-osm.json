@@ -1,0 +1,262 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=27.55740,53.89970,27.56030,53.90112",
+  "rawSHA256": "385ab19e2c31035b2d1e211a5f4e91b93018aba567dfac7802ed5edc74b7a41e",
+  "readDateUTC": "2026-12-28",
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "licence": "https://www.openstreetmap.org/copyright",
+  "ways": {
+    "53039877": {
+      "revision": 7,
+      "editUTC": "2022-10-29T07:17:26Z",
+      "refs": [
+        "671707051",
+        "277476862"
+      ],
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "lit": "yes",
+        "ramp": "yes",
+        "ramp:stroller": "yes",
+        "step_count": "31",
+        "surface": "paving_stones"
+      },
+      "latlon": [
+        [
+          53.9005164,
+          27.5585371
+        ],
+        [
+          53.9005864,
+          27.5586785
+        ]
+      ]
+    },
+    "28473428": {
+      "revision": 8,
+      "editUTC": "2026-05-28T07:45:39Z",
+      "refs": [
+        "277476859",
+        "671707055"
+      ],
+      "tags": {
+        "foot": "yes",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "yes",
+        "ramp:stroller": "yes",
+        "step_count": "30",
+        "surface": "paving_stones"
+      },
+      "latlon": [
+        [
+          53.9007705,
+          27.5590443
+        ],
+        [
+          53.9008393,
+          27.5591833
+        ]
+      ]
+    },
+    "109372948": {
+      "revision": 5,
+      "editUTC": "2023-06-18T12:45:24Z",
+      "refs": [
+        "1252269451",
+        "277476861"
+      ],
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "ramp": "yes",
+        "ramp:stroller": "yes",
+        "surface": "paving_stones"
+      },
+      "latlon": [
+        [
+          53.9003026,
+          27.5588593
+        ],
+        [
+          53.9003526,
+          27.5589625
+        ]
+      ]
+    },
+    "25444973": {
+      "revision": 16,
+      "editUTC": "2023-06-18T12:45:32Z",
+      "refs": [
+        "277476860",
+        "767264779"
+      ],
+      "tags": {
+        "foot": "yes",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "yes",
+        "ramp:stroller": "yes",
+        "surface": "paving_stones"
+      },
+      "latlon": [
+        [
+          53.9005541,
+          27.5593732
+        ],
+        [
+          53.9006148,
+          27.5594959
+        ]
+      ]
+    },
+    "281771022": {
+      "revision": 6,
+      "editUTC": "2023-12-29T13:35:49Z",
+      "refs": [
+        "2857565816",
+        "767264782"
+      ],
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "no",
+        "step_count": "28",
+        "surface": "paving_stones"
+      },
+      "latlon": [
+        [
+          53.9006755,
+          27.5586748
+        ],
+        [
+          53.9007585,
+          27.5585557
+        ]
+      ]
+    },
+    "1454668464": {
+      "revision": 1,
+      "editUTC": "2025-11-29T14:34:34Z",
+      "refs": [
+        "13340475029",
+        "13340475032"
+      ],
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "surface": "paving_stones"
+      },
+      "latlon": [
+        [
+          53.9002569,
+          27.55925
+        ],
+        [
+          53.9003493,
+          27.5591239
+        ]
+      ]
+    },
+    "25463791": {
+      "revision": 7,
+      "editUTC": "2023-01-09T22:53:28Z",
+      "refs": [
+        "277476862",
+        "767264786",
+        "277476859"
+      ],
+      "tags": {
+        "highway": "footway",
+        "layer": "-1",
+        "smoothness": "excellent",
+        "surface": "paving_stones",
+        "tunnel": "yes"
+      },
+      "latlon": [
+        [
+          53.9005864,
+          27.5586785
+        ],
+        [
+          53.9006217,
+          27.5587491
+        ],
+        [
+          53.9007705,
+          27.5590443
+        ]
+      ]
+    },
+    "61479446": {
+      "revision": 4,
+      "editUTC": "2023-06-18T12:45:30Z",
+      "refs": [
+        "277476860",
+        "767264789",
+        "277476861"
+      ],
+      "tags": {
+        "highway": "footway",
+        "layer": "-1",
+        "lit": "yes",
+        "surface": "paving_stones",
+        "tunnel": "yes"
+      },
+      "latlon": [
+        [
+          53.9005541,
+          27.5593732
+        ],
+        [
+          53.9003979,
+          27.5590545
+        ],
+        [
+          53.9003526,
+          27.5589625
+        ]
+      ]
+    },
+    "61479447": {
+      "revision": 8,
+      "editUTC": "2025-11-29T14:34:34Z",
+      "refs": [
+        "13340475032",
+        "767264789",
+        "767264786",
+        "2857565816"
+      ],
+      "tags": {
+        "highway": "footway",
+        "layer": "-1",
+        "surface": "paving_stones",
+        "tunnel": "yes"
+      },
+      "latlon": [
+        [
+          53.9003493,
+          27.5591239
+        ],
+        [
+          53.9003979,
+          27.5590545
+        ],
+        [
+          53.9006217,
+          27.5587491
+        ],
+        [
+          53.9006755,
+          27.5586748
+        ]
+      ]
+    }
+  }
+}

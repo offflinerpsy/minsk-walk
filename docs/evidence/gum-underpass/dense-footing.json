@@ -1,0 +1,260 @@
+{
+  "matrices": 854,
+  "method": "barycentric actual instanced triangles and exact terrain cut, edge-biased, min vertical clearance from toe-height outward; walkStep follows each width lane at browser capped stride",
+  "scenarios": [
+    {
+      "id": "53039877",
+      "count": 169375,
+      "gapOver12mm": 0,
+      "intrusionOver12mm": 0,
+      "headBelow50cm": 0,
+      "strongHeadInModel": 0,
+      "maxGap": {
+        "t": 9.811090629800304,
+        "r": 1.7673999999999999,
+        "loss": -6.572520305780927e-14,
+        "head": null,
+        "ob": "gum#146",
+        "x": 109.50732722680064,
+        "z": 716.5313568904088,
+        "floor": 12.212037405315261
+      },
+      "maxIntrusion": {
+        "t": 3.886205837173579,
+        "r": 1.5729,
+        "loss": 6.039613253960852e-14,
+        "head": null,
+        "ob": "gum#129",
+        "x": 104.77123380148423,
+        "z": 720.0966772298136,
+        "floor": 14.098875626460675
+      },
+      "minHead": {
+        "t": 12.054715821812595,
+        "r": 1.2,
+        "loss": 7.105427357601002e-15,
+        "head": 1.1944180592356424,
+        "ob": "gum#143",
+        "roof": "gum#99",
+        "x": 110.89863860123569,
+        "z": 714.6820193274962,
+        "floor": 11.280581940764357
+      },
+      "blockedAlongValidWidth": [],
+      "crossings": 750,
+      "worstVerticalStep": 0.2601015097911077
+    },
+    {
+      "id": "28473428",
+      "count": 164125,
+      "gapOver12mm": 0,
+      "intrusionOver12mm": 0,
+      "headBelow50cm": 0,
+      "strongHeadInModel": 0,
+      "maxGap": {
+        "t": 6.825666666666667,
+        "r": -1.2076,
+        "loss": -5.1514348342607263e-14,
+        "head": null,
+        "ob": "gum#253",
+        "x": 137.96860421234763,
+        "z": 689.7847217820769,
+        "floor": 13.43031983258126
+      },
+      "maxIntrusion": {
+        "t": 0.12265666666666668,
+        "r": -1.7470999999999999,
+        "loss": 7.460698725481052e-14,
+        "head": null,
+        "ob": "gum#240",
+        "x": 142.8502208549357,
+        "z": 685.1596572133484,
+        "floor": 15.693173290411762
+      },
+      "minHead": {
+        "t": 11.873992063492063,
+        "r": -1.2000000000000002,
+        "loss": -1.7763568394002505e-14,
+        "head": 1.190763547733448,
+        "ob": "gum#253",
+        "roof": "gum#231",
+        "x": 134.04192371715084,
+        "z": 692.9575481814994,
+        "floor": 11.284236452266551
+      },
+      "blockedAlongValidWidth": [],
+      "crossings": 750,
+      "worstVerticalStep": 0.25818194059420563
+    },
+    {
+      "id": "109372948",
+      "count": 164125,
+      "gapOver12mm": 0,
+      "intrusionOver12mm": 0,
+      "headBelow50cm": 0,
+      "strongHeadInModel": 0,
+      "maxGap": {
+        "t": 4.013714285714285,
+        "r": 1.0129000000000001,
+        "loss": -9.059419880941277e-14,
+        "head": null,
+        "ob": "lenina#122",
+        "x": 125.72122800812645,
+        "z": 743.5736966683543,
+        "floor": 13.878424761611605
+      },
+      "maxIntrusion": {
+        "t": 3.944031746031746,
+        "r": 1.76,
+        "loss": 5.3290705182007514e-14,
+        "head": null,
+        "ob": "lenina#126",
+        "x": 126.13563147167167,
+        "z": 744.199223514891,
+        "floor": 13.91655844832231
+      },
+      "minHead": {
+        "t": 8.734706349206348,
+        "r": 1.2,
+        "loss": -2.4868995751603507e-14,
+        "head": 1.1801323825683894,
+        "ob": "lenina#131",
+        "roof": "lenina#99",
+        "x": 129.51513238158455,
+        "z": 740.7578376380385,
+        "floor": 11.29486761743161
+      },
+      "blockedAlongValidWidth": [],
+      "crossings": 750,
+      "worstVerticalStep": 0.328322964720428
+    },
+    {
+      "id": "25444973",
+      "count": 164125,
+      "gapOver12mm": 0,
+      "intrusionOver12mm": 0,
+      "headBelow50cm": 0,
+      "strongHeadInModel": 0,
+      "maxGap": {
+        "t": 0.07600000000000001,
+        "r": -1.5471,
+        "loss": -8.171241461241152e-14,
+        "head": null,
+        "ob": "lenina#225",
+        "x": 163.15489530955222,
+        "z": 710.1324093402311,
+        "floor": 16.15143498609858
+      },
+      "maxIntrusion": {
+        "t": 6.038990000000001,
+        "r": -0.9926000000000001,
+        "loss": 7.815970093361102e-14,
+        "head": null,
+        "ob": "lenina#238",
+        "x": 158.85898850520377,
+        "z": 714.3049271314997,
+        "floor": 13.678815329277107
+      },
+      "minHead": {
+        "t": 10.45295238095238,
+        "r": -1.2000000000000002,
+        "loss": -2.1316282072803006e-14,
+        "head": 1.177609682230647,
+        "ob": "lenina#239",
+        "roof": "lenina#217",
+        "x": 155.2914528676437,
+        "z": 716.9123718835896,
+        "floor": 11.297390317769352
+      },
+      "blockedAlongValidWidth": [],
+      "crossings": 750,
+      "worstVerticalStep": 0.3360288618132472
+    },
+    {
+      "id": "281771022",
+      "count": 153625,
+      "gapOver12mm": 0,
+      "intrusionOver12mm": 0,
+      "headBelow50cm": 0,
+      "strongHeadInModel": 0,
+      "maxGap": {
+        "t": 0.0045578231292517,
+        "r": 0,
+        "loss": 0,
+        "head": null,
+        "ob": "avenue#42",
+        "x": 102.62969023189946,
+        "z": 694.6525858453218,
+        "floor": 15.278206850290298
+      },
+      "maxIntrusion": {
+        "t": 12.095442176870748,
+        "r": 0,
+        "loss": 0.006000004708766937,
+        "head": 1.3439999702572822,
+        "ob": "avenue#0",
+        "roof": "avenue#1",
+        "x": 110.21452539665154,
+        "z": 704.0685170249286,
+        "floor": 11.12
+      },
+      "minHead": {
+        "t": 12.095442176870748,
+        "r": 0,
+        "loss": 0.006000004708766937,
+        "head": 1.3439999702572822,
+        "ob": "avenue#0",
+        "roof": "avenue#1",
+        "x": 110.21452539665154,
+        "z": 704.0685170249286,
+        "floor": 11.12
+      },
+      "blockedAlongValidWidth": [],
+      "crossings": 750,
+      "worstVerticalStep": 0.15650742035359144
+    },
+    {
+      "id": "1454668464",
+      "count": 164125,
+      "gapOver12mm": 0,
+      "intrusionOver12mm": 0,
+      "headBelow50cm": 0,
+      "strongHeadInModel": 0,
+      "maxGap": {
+        "t": 0.004690476190476191,
+        "r": 0,
+        "loss": 0,
+        "head": null,
+        "ob": "avenue#152",
+        "x": 147.68752993232764,
+        "z": 750.5880819379192,
+        "floor": 16.00946762681007
+      },
+      "maxIntrusion": {
+        "t": 13.195309523809524,
+        "r": 0,
+        "loss": 0.006000004708766937,
+        "head": 1.3439999702572822,
+        "ob": "avenue#0",
+        "roof": "avenue#1",
+        "x": 139.41281087372792,
+        "z": 740.3157182683125,
+        "floor": 11.12
+      },
+      "minHead": {
+        "t": 13.195309523809524,
+        "r": 0,
+        "loss": 0.006000004708766937,
+        "head": 1.3439999702572822,
+        "ob": "avenue#0",
+        "roof": "avenue#1",
+        "x": 139.41281087372792,
+        "z": 740.3157182683125,
+        "floor": 11.12
+      },
+      "blockedAlongValidWidth": [],
+      "crossings": 750,
+      "worstVerticalStep": 0.18192649604085354
+    }
+  ]
+}

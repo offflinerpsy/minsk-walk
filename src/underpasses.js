@@ -2,6 +2,55 @@
 // d follows the passage, r points right when facing increasing d in the x/z map.
 export const halfWidth = 2.16
 const margin = 0.29
+const gumCorridors = new Set(['gum', 'lenina', 'avenue'])
+// Use one tread boundary for the mesh and walking support, including the
+// exact middle landing. The original square segment keeps its smooth profile.
+export function treadBounds(stair, i) {
+  const { count, depth, run, tread } = stair
+  return [i === 0 ? 0 : depth(i) - tread / 2, i === count ? run : depth(i + 1) - tread / 2]
+}
+// Box descriptors are shared verbatim with the rendered InstancedMesh. WebGL
+// stores matrices in Float32; evaluating the same footprint matters at the
+// thin rims of the stroller rails and the terminal half treads.
+export function treadSolids(s, i, h=halfWidth) {
+  const [a, b] = treadBounds(s, i)
+  const at = (t) => s.edge + s.sign * t
+  const y = s.rise * (1 - i / s.count)
+  const boxes = [[at((a + b) / 2), y - 0.15, 0, b - a + 0.001, 0.3, h * 2 + 0.02]]
+  if (i < s.count) boxes.push([at(b - 0.029), y + 0.002, 0, 0.048, 0.012, 2 * h - 0.08])
+  return boxes
+}
+export function railDeckSolids(s, a, b, side) {
+  const ya = s.height(a) - s.floor, yb = s.height(b) - s.floor
+  const d = s.edge + s.sign * ((a + b) / 2)
+  const slope = s.sign * (yb - ya), y = (ya + yb) / 2 + s.rise / (2 * s.count)
+  const result = []
+  for (const axis of [1.1, 1.66]) {
+    result.push([d, y + 0.012, side * axis, b - a, 0.035, 0.215, slope])
+    for (const rim of [-0.1, 0.1]) result.push([d, y + 0.038, side * (axis + rim), b - a, 0.064, 0.026, slope])
+  }
+  return result
+}
+function stairSupportSolids(s) {
+  const solids = []
+  for (let i=0;i<=s.count;i++) solids.push(...treadSolids(s,i))
+  if (s.ramp) {
+    const { depth, split, run, tread } = s
+    const cuts = [0, depth(split), depth(split + 1) - tread, run]
+    for (let i=0;i<3;i++) if(cuts[i+1]-cuts[i]>=0.01)
+      solids.push(...railDeckSolids(s,cuts[i],cuts[i+1],s.sign))
+  }
+  return solids.map((b) => (b.length===6?[...b,0]:b).map(Math.fround))
+}
+function supportTop(solids, d, r) {
+  let top = -Infinity
+  for (const [x,y,z,l,h,w,slope] of solids) {
+    const k = (d - x) / l
+    if (Math.abs(k) <= 0.5 + 1e-9 && Math.abs((r - z) / w) <= 0.5 + 1e-9)
+      top = Math.max(top,y+0.5*h+k*slope)
+  }
+  return top
+}
 // Step counts and paired stroller rails where the mapped ways specify them.
 // Arrays follow increasing d, regardless of the OSM way direction.
 const mapped = {
@@ -26,7 +75,7 @@ function frame([x, z], [X, Z]) {
     b = (Z - z) / l
   return (d, r = 0) => [x + a * d - b * r, z + b * d + a * r]
 }
-export function createUnderpasses(surface, pass) {
+export function createUnderpasses(surface, pass, terrainTop = surface) {
   const passages = []
   function corridor(name, start, end, down, up, floor, gaps = [], caps = []) {
     const xy = frame(start, end),
@@ -53,12 +102,23 @@ export function createUnderpasses(surface, pass) {
       const depth = (i) => tread * i + (i > split ? pause : 0)
       const height = (t) =>
         floor + rise * (1 - (Math.min(t, landing) + Math.max(0, t - landing - pause)) / (run - pause))
-      stairs.push({ run, sign, edge, count, tread, rise, depth, height, way, ramp, split })
+      const s = { run, sign, edge, count, tread, rise, depth, height, way, ramp, split, floor }
+      if (gumCorridors.has(name)) s.support = stairSupportSolids(s)
+      stairs.push(s)
     }
-    function y(d) {
+    function y(d, r, X, Z) {
       for (const s of stairs) {
         const t = (d - s.edge) * s.sign
-        if (t < s.run) return s.height(Math.max(0, t))
+        if (!s.support) {
+          if (t < s.run) return s.height(Math.max(0,t))
+          continue
+        }
+        if (t < -.00001 || t > s.run + .00001) continue
+        const top = floor + supportTop(s.support,d,r)
+        // The street triangle can sit above the first tread at the cut line.
+        // Allow a microband for clipped terrain's Float32 world vertices.
+        if (Math.abs(t) < 0.20) return Math.max(floor,top,terrainTop(X,Z,{local},s))
+        return Math.max(floor,top)
       }
       return floor
     }
@@ -123,11 +183,26 @@ export function createUnderpasses(surface, pass) {
     if (nearby(x, z))
       for (const c of passages) {
         const [d, r] = c.local(x, z)
-        if (c.inside(d, r)) return c.y(d)
+        if (c.inside(d, r)) return c.y(d, r, x, z)
       }
     return null
   }
-  const underpassFloor = (x, z) => lower(x, z) ?? surface(x, z)
+  function streetFloor(x,z) {
+    if (nearby(x,z)) for (const c of passages) {
+      if (!gumCorridors.has(c.name)) continue
+      const [d,r]=c.local(x,z)
+      if (Math.abs(r)>h-margin) continue
+      for (const s of c.stairs) {
+        const t=(d-s.edge)*s.sign
+        if (t<0 && t>-.20) {
+          const top=Math.max(c.floor+supportTop(s.support,d,r),terrainTop(x,z,c,s))
+          if(Number.isFinite(top))return top
+        }
+      }
+    }
+    return surface(x,z)
+  }
+  const underpassFloor = (x, z) => lower(x, z) ?? streetFloor(x, z)
   function blockedSurface(x, z) {
     if (nearby(x, z))
       for (const c of passages) {
@@ -143,7 +218,7 @@ export function createUnderpasses(surface, pass) {
   // A short step retains its level. The only shared points of street and
   // tunnel are the two-metre-wide half-spans at the top of each staircase.
   function walkStep(x, z, floorY, X, Z) {
-    const nextSurface = () => (pass(X, Z) ? surface(X, Z) : null)
+    const nextSurface = () => (pass(X, Z) ? streetFloor(X, Z) : null)
     if (!nearby(X, Z)) return nextSurface()
     const at = lower(x, z),
       to = lower(X, Z)
