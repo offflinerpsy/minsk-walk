@@ -19,7 +19,7 @@ for n,id in targets.items():
   camera=v['pose'];ref=v['match']
   # Documentary camera intentionally falls back to the same licensed source.
   modes=[ref] if v.get('documentary') else [f'visits/{id}-{idx}.webp', f'visits/{id}-{idx}-night.webp']
-  evidence={p:check('public/'+p) for p in sorted(set([ref,*modes]))}
+  evidence={p:check('public/'+p) for p in sorted(set([ref,v.get('compareCrop',ref),*modes]))}
   W=(53.907-camera[1]/111300,27.557+camera[0]/65700)
   result.append({'id':id,'angle':idx,'href':link,'title':v['title'],'cameraXZH':camera[:3],'targetXZH':camera[3:],
     'WGS84':W,'cardSha256':sig,'comparedAssetsSha256':evidence,'documentary':bool(v.get('documentary'))})

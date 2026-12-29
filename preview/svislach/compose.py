@@ -52,6 +52,14 @@ def compose(path, base, v):
   s=rep(s,"    placeSpots(",added+"    placeSpots(")
   anchor='>' + chr(36) + '{esc(v.title)}</h1>';old=cut(s,anchor,'</div>')
   s=rep(s,old,old+'<span id="vDetailSlot"></span>')
+  # A pair may be a specific fragment of a shared original; select it by
+  # *current view + matching photo*, never by gallery ordinal alone.
+  s=rep(s,"    const item = photo() ? index : angle",
+        "    const crop = photo() && v.views[angle].match === current.photo && v.views[angle].compareCrop\n    const item = photo() ? index : angle")
+  s=rep(s,"(photo() ? 'Фото' : doc()", "(photo() ? (crop ? 'Фрагмент фото' : 'Фото') : doc()")
+  s=rep(s,"${esc(current.caption)}</p>", "${crop ? esc(v.views[angle].compareAlt) + ' Фрагмент оригинала, не другая точка съёмки. ' : ''}${esc(current.caption)}</p>")
+  s=rep(s,"image.alt = current.alt ?? current.title","image.alt = crop ? v.views[angle].compareAlt : (current.alt ?? current.title)")
+  s=rep(s,"photo() ? ASSETS[current.photo] : poster(angle)","photo() ? ASSETS[crop || current.photo] : poster(angle)")
   return rep(s,"'visit', current.lens)","'visit', !!v.quiet, current.minFov || 0, current.lens)")
 def wire(repo):
  def edit(p,pairs):
@@ -62,3 +70,5 @@ def wire(repo):
   q.write_text(s)
  edit('src/trail.js',[("import route from ", "import svislach from '../data/svislach-walk.json' with { type: 'json' }\nimport route from "),('const frame = (s) =>', "const frame = (s) => key === 'preview-svislach' ? 'visits/' + s.id + '-' + s.poster :"),('export const tracks = [avenue, plaza, oldTown]', 'export const tracks = [avenue, plaza, oldTown, makeTrail(svislach)]')])
  edit('src/main.js',[("'Через Верхний город и набережную Свислочи к Троицкому предместью',","'Через Верхний город и набережную Свислочи к Троицкому предместью',\n    'От Музыкального через музей и Горбатый мост к Острову слёз',"),("['gum', 'red-church', 'trinity']","['gum', 'red-church', 'trinity', 'bridge']"),('openPhoto: story,',"openPhoto: (p) => (trail.track.key === 'preview-svislach' && visitFor(p.id) ? portal.open(visitFor(p.id)) : story(p)),")])
+ # The mandatory resource loop will now fail the build for a missing crop.
+ edit('tools/build.mjs',[("  ...v.photos.map((p) => p.photo),","  ...v.photos.map((p) => p.photo),\n  ...v.views.map((s) => s.compareCrop).filter(Boolean),")])

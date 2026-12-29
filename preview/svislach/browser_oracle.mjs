@@ -20,7 +20,7 @@ const scenarios=known.map(id=>{
    assert.ok(target && target.credit && target.source)
    return {ordinal:i+1,title:q.title,documentary:!!q.documentary,
     eyes:camera.position.toArray(),viewMatrix:camera.matrixWorldInverse.toArray(),
-    photo:target.photo,photoSha256:hash(target.photo),
+    originalPhoto:target.photo, photo:q.compareCrop || target.photo,photoSha256:hash(q.compareCrop || target.photo),
     dayPoster:hash(q.documentary?q.match:'visits/'+id+'-'+(i+1)+'.webp'),
     nightPoster:hash(q.documentary?q.match:'visits/'+id+'-'+(i+1)+'-night.webp')}
  })}

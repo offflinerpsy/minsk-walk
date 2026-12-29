@@ -1,0 +1,13 @@
+{
+  "scope": "Authenticated pinned source compared in isolation; no bundler/browser claims",
+  "files": {
+    "src/visits.js": {
+      "before": "bc72ba17b985ed1a37ff88015491432d4958b0df4293acbff286cb2abc9d3ac7",
+      "after": "7eb19582200c81e59f4a3153f2a2200aa5f43513aaef4889a5c59115ec1cf15b"
+    },
+    "tools/build.mjs": {
+      "before": "de9858777fa878832e77eb9e5c387d54a650abd6c07dae335be767cd4bded670",
+      "after": "e21f8e9ef00d536a77177a5b63a505653b3e2ea187b7920abbe0345c487b099a"
+    }
+  }
+}

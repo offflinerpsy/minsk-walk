@@ -1,0 +1,75 @@
+{
+  "source": "after",
+  "scope": "Actual stage display and pack-list logic in a small fixture; not rendering",
+  "paired": [
+    {
+      "id": "music",
+      "view": 5,
+      "resource": "gallery/music-andy-portal.jpg",
+      "cropCaption": true
+    },
+    {
+      "id": "music",
+      "view": 6,
+      "resource": "gallery/music-door-crop.jpg",
+      "cropCaption": true
+    },
+    {
+      "id": "zybitskaya",
+      "view": 6,
+      "resource": "gallery/zyb-shop-detail.jpg",
+      "cropCaption": true
+    },
+    {
+      "id": "zybitskaya",
+      "view": 7,
+      "resource": "gallery/zyb-door-detail.jpg",
+      "cropCaption": true
+    },
+    {
+      "id": "bridge",
+      "view": 4,
+      "resource": "gallery/bridge-rail-foot-detail.jpg",
+      "cropCaption": true
+    }
+  ],
+  "unpaired": [
+    {
+      "id": "music",
+      "view": 5,
+      "resource": "photos/music.jpg",
+      "cropCaption": false
+    },
+    {
+      "id": "music",
+      "view": 6,
+      "resource": "gallery/music-andy.jpg",
+      "cropCaption": false
+    },
+    {
+      "id": "zybitskaya",
+      "view": 6,
+      "resource": "gallery/music-andy.jpg",
+      "cropCaption": false
+    },
+    {
+      "id": "zybitskaya",
+      "view": 7,
+      "resource": "gallery/music-andy.jpg",
+      "cropCaption": false
+    },
+    {
+      "id": "bridge",
+      "view": 4,
+      "resource": "gallery/music-andy.jpg",
+      "cropCaption": false
+    }
+  ],
+  "excludedFileBuildErrors": [
+    "Missing visit asset gallery/music-andy-portal.jpg",
+    "Missing visit asset gallery/music-door-crop.jpg",
+    "Missing visit asset gallery/zyb-shop-detail.jpg",
+    "Missing visit asset gallery/zyb-door-detail.jpg",
+    "Missing visit asset gallery/bridge-rail-foot-detail.jpg"
+  ]
+}
