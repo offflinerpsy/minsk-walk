@@ -1,0 +1,62 @@
+/* CHROME=/path/to/chrome PORT=8180 MODE=fallback|gl SIZE=mobile|desktop node tools/minsk-tiles/check-browser.cjs
+   Requires Playwright available to Node; output is local. Never posts screenshots or metrics. */
+const {chromium}=require('playwright'),{writeFileSync,mkdirSync}=require('fs'),{gzipSync}=require('zlib'),assert=require('node:assert/strict');
+const dir='docs/minsk-tiles/evidence';mkdirSync(dir,{recursive:true});
+const gl=process.env.MODE==='gl',mobile=process.env.SIZE==='mobile',id=(mobile?'390':'1350')+'-'+(gl?'webgl':'fallback'),
+ url='http://127.0.0.1:'+(process.env.PORT||8180)+'/minsk-tiles/index.html',extra=gl?'':'nogl=1',screen=mobile?{width:390,height:844}:{width:1350,height:875},tag=process.env.PHASE||'route';
+async function go(){
+ const server=require('node:child_process').spawn(process.execPath,['tools/minsk-tiles/serve.mjs'],{env:{...process.env,PORT:process.env.PORT||'8180'},stdio:['ignore','pipe','pipe']});await Promise.race([new Promise(r=>server.stdout.once('data',r)),new Promise((_,r)=>server.once('exit',c=>r(Error('Local server did not start: '+c))))]);const browser=await chromium.launch({executablePath:process.env.CHROME,headless:true,args:gl?['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage']:['--disable-webgl','--disable-gpu','--disable-dev-shm-usage']});
+ const errors=[],net=[],notes=[];const ctx=await browser.newContext({viewport:screen,deviceScaleFactor:1,isMobile:mobile,hasTouch:mobile});await ctx.route('**/*',r=>{if(!r.request().url().startsWith('http://127.0.0.1:')&&!r.request().url().startsWith('data:')){net.push(r.request().url());return r.abort();}return r.continue();});
+ const page=await ctx.newPage();page.setDefaultTimeout(100000);page.on('pageerror',e=>errors.push(String(e)));page.on('console',msg=>{if(msg.type()==='error')errors.push(msg.text());});const qs=(s='')=>url+'?'+extra+'&'+s;
+ const pose=()=>page.evaluate(()=>window.tileDemo.w.pose()),init=async(s='')=>{await page.goto(qs(s),{waitUntil:'domcontentloaded',timeout:100000});await page.waitForFunction(()=>!!window.tileDemo);};
+ const snap=async(name)=>page.screenshot({path:dir+'/'+id+'-'+name+'.jpg',type:'jpeg',quality:76,timeout:120000});
+ const hashFile=f=>require('node:crypto').createHash('sha256').update(require('node:fs').readFileSync(f)).digest('hex');const out={id,artifacts:{app:hashFile('dist/minsk-tiles/app.js'),manifest:hashFile('dist/minsk-tiles/data/manifest.json'),standalone:hashFile('dist/index.html')},chromium:browser.version(),utc:new Date().toISOString(),platform:process.platform,gl,softwareGL:gl,screen,phase:tag,notes,errors,externalBlocked:net};
+ try{
+ if(tag==='route'){
+ await init();out.renderer=await page.evaluate(()=>[window.tileDemo.view.canvas2d,window.tileDemo.view.renderer?.getContext().getParameter(0x1f02)??null]);assert.equal(out.renderer[0],!gl);
+ out.firstReadyMs=await page.evaluate(()=>window.tileDemo.readyMs);const before=await pose();
+ if(mobile){const b=await page.locator('[data-key="w"]').boundingBox(),session=await ctx.newCDPSession(page);await session.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:b.x+b.width/2,y:b.y+b.height/2}]});await page.waitForTimeout(500);await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});}
+ else{await page.keyboard.down('w');await page.waitForTimeout(520);await page.keyboard.up('w');}assert((await pose()).s>before.s);notes.push('genuine touch or keyboard moves visitor');
+ await page.evaluate(()=>{window.tileDemo.stop();});await page.waitForTimeout(80);
+ // Direct links are metric distance + yaw (no world reset). Two optional repeat visits exercise both seams.
+ const tour=await page.evaluate(async()=>{const d=window.tileDemo,w=d.w;w.s=0;w.offset=0;w.yaw=0;w.schedule();await w.settle();
+ const frames=[],stats=[],add=(event)=>{const p=w.pose();frames.push([+performance.now().toFixed(3),event,+p.s.toFixed(3),+p.x.toFixed(4),+p.y.toFixed(4),+p.z.toFixed(4),+p.heading.toFixed(3),w.tileAt(p.x)]);};
+ const raf=()=>new Promise(r=>requestAnimationFrame(r));let maxGap=0,steps=0;
+ for(const dir of [1,-1,1,-1]){w.yaw=dir===1?0:180;w.schedule(dir);await w.settle();let count=0;
+ while(dir>0?w.s<w.line.length-.00001:w.s>.00001){const old=w.pose();w.schedule(dir);await w.settle();
+ for(let k=0;k<16;k++){w.schedule(dir);await w.settle();const last=w.pose();if(!w.step(.4*dir))throw Error('blocked '+JSON.stringify(w.pose())+' '+w.barrier);
+ const now=w.pose();maxGap=Math.max(maxGap,Math.hypot(now.x-last.x,now.y-last.y,now.z-last.z));steps++;}
+ const now=w.pose();if(w.tileAt(now.x)!==w.tileAt(old.x)){const sx=Math.max(w.tileAt(now.x),w.tileAt(old.x))===1?2400:2680,q=w.line.seg.find(q=>(q.a[0]-sx)*(q.b[0]-sx)<=0),seamS=q.s+(sx-q.a[0])/q.u,remaining=w.s-seamS;if(Math.abs(remaining)>7)throw Error('seam sample drift');
+   for(let k=0;k<4;k++)if(Math.abs(w.s-seamS)>.000001){w.schedule(Math.sign(seamS-w.s));await w.settle();if(!w.step(Math.max(-2,Math.min(2,seamS-w.s))))throw Error('seam unavailable');}const prior=w.yaw;w.yaw+=90;d.render();await raf();add('turn-at-seam');w.yaw=prior+180;d.render();await raf();add('reverse-at-exact-seam');w.yaw=prior;await raf();add('pause-at-seam');for(let k=0;k<4;k++)if(Math.abs(w.s-now.s)>.000001){w.schedule(dir);await w.settle();if(!w.step(Math.max(-2,Math.min(2,now.s-w.s))))throw Error('resume seam');}}
+ d.render();await raf();add('render');if(++count>2000)throw Error('route loop');}
+ stats.push([dir,count]);}return {frames,stats,maxGap,steps,events:w.events,final:w.pose()};});writeFileSync(dir+'/'+id+'-frames.json.gz',gzipSync(JSON.stringify(tour.frames)));out.tour={frames:tour.frames.length,legs:tour.stats,maxStep3D:tour.maxGap,microsteps:tour.steps,events:tour.events,final:tour.final};
+ const poses=[];for(const [n,s,angle] of [['west',62,0],['first-seam',310,0],['curb',500,12],['academy',650,110],['east',830,180]]){await init('s='+s+'&yaw='+angle);let pn=await pose();poses.push({n,pose:pn,url:qs('s='+s+'&yaw='+angle)});for(const day of ['day','night']){await page.evaluate(day=>{window.tileDemo.w.day=day==='day';window.tileDemo.render();},day);await snap(n+'-'+day);}}
+ out.camera=poses;
+ await init('s=643.874&yaw=0');await page.evaluate(async()=>{const w=window.tileDemo.w;w.schedule(1);await w.settle()});await page.locator('#map').click();assert(await page.locator('dialog[open] svg polyline').count()>1);
+ out.seamMap=await page.evaluate(()=>{const w=window.tileDemo.w,f=w.features().get('w25528665'),str=f.p.map(p=>(p[0]-1980).toFixed(1)+','+(p[1]+2090).toFixed(1)).join(' ');return {loaded:[...w.loaded.keys()],polylines:[...document.querySelectorAll('dialog svg polyline')].filter(n=>n.getAttribute('points')===str).length,osm:f.id};});assert.equal(out.seamMap.polylines,1);assert(out.seamMap.loaded.includes(1)&&out.seamMap.loaded.includes(2));await page.locator('#close').click();
+ const pairStart=await pose();await page.locator('#bearing').click();await page.locator('dialog img').evaluate(e=>e.decode());await snap('photo');await page.locator('#close').click();assert.deepEqual(await pose(),pairStart);notes.push('local photo decoded; same viewport, yaw, offset, XYZ, distance restored');
+ await page.locator('#help').click();const saved=await page.locator('#same').getAttribute('href');await page.locator('#close').click();await page.goto(new URL(saved,url).href);await page.waitForFunction(()=>!!window.tileDemo);assert(Math.abs((await pose()).s-pairStart.s)<.001);
+ await page.evaluate(()=>{window.tileDemo.stop()});await page.waitForTimeout(100);
+ out.perf=await page.evaluate(async()=>{const d=window.tileDemo,w=d.w;w.schedule(-1);await w.settle();const samples=[],calls=[],heap=[];for(let n=0;n<60;n++){const t=performance.now();w.step(-.09);d.render();await new Promise(r=>requestAnimationFrame(r));samples.push(performance.now()-t);calls.push(d.view.calls);if(performance.memory)heap.push(performance.memory.usedJSHeapSize);}const sorted=[...samples].sort((a,b)=>a-b);return {samples,p95Ms:sorted[Math.ceil(sorted.length*.95)-1],calls,heapSamples:heap,triangles:d.view.tri.length,readyMs:d.readyMs,reads:d.hist};});
+ for(const mode of ['missing','corrupt','delay']){await init('s=308&tile=1&'+(mode==='delay'?'delay=1300':'fault='+mode));out[mode]=await page.evaluate(async mode=>{const d=window.tileDemo,w=d.w;d.stop();w.s=0;w.schedule();await w.settle();
+ while(w.at().x<2399.4){w.step(.4);if(w.barrier)break;}
+ const t=performance.now();for(let i=0;i<6;i++)w.step(.4);if(mode!=='delay'){await w.settle();w.step(.4);}const barrier={p:w.pose(),note:w.barrier,why:[...w.errors.values()]};for(let j=0;j<330;j++)w.step(-.4);await w.settle();return {barrier,back:w.pose(),events:w.events,tookMs:performance.now()-t};},mode);
+ assert(out[mode].back.x<out[mode].barrier.p.x-90);assert(out[mode].barrier.p.x<2400);}
+ }else{
+ // Baseline is the unchanged centre. Use identical Chromium, dimensions and same input interval;
+ // content and start scene differ, so do not interpret the comparison as a city-wide speedup.
+ await ctx.addInitScript(()=>{window.__c80=0;for(const P of [window.WebGLRenderingContext?.prototype,window.WebGL2RenderingContext?.prototype])if(P)for(const n of ['drawArrays','drawElements','drawArraysInstanced','drawElementsInstanced']){let orig=P[n];if(typeof orig==='function')P[n]=function(...args){window.__c80++;return orig.apply(this,args);};}});
+ await page.goto(url.replace('/minsk-tiles/index.html','/index.html')+'?visit=station&angle=1#station',{waitUntil:'domcontentloaded'});
+ await page.waitForFunction(()=>document.getElementById('loading')?.hidden===true);out.firstReadyMs=await page.evaluate(()=>performance.now());out.activeMode=await page.evaluate(()=>document.body.classList.contains('live'));assert.equal(out.activeMode,gl);
+ const spot=page.locator('#vSpots [data-spot]').first();if(await spot.count()){const num=await spot.getAttribute('data-spot');await spot.evaluate(e=>e.click());assert.equal(new URL(page.url()).searchParams.get('angle'),num);out.centreMarker=num;}else throw Error('no original station marker');
+ const initial=await page.locator('#vCounter').textContent();await page.locator('#vPair').click();await page.locator('#vReturn').click();assert.equal(await page.locator('#vCounter').textContent(),initial);assert.equal(new URL(page.url()).searchParams.get('angle')||'1',out.centreMarker);notes.push('centre station deep link, photo pair and return');
+ await page.locator('#vClose').click();await page.locator('#walk').evaluate(e=>e.click());out.baseline=await page.evaluate(async()=>{const samples=[],calls=[],heaps=[];for(let i=0;i<60;i++){const prev=window.__c80,t=performance.now();document.dispatchEvent(new KeyboardEvent('keydown',{key:'w',code:'KeyW',bubbles:true}));await new Promise(r=>requestAnimationFrame(r));samples.push(performance.now()-t);calls.push(window.__c80-prev);heaps.push(performance.memory?.usedJSHeapSize??null);}document.dispatchEvent(new KeyboardEvent('keyup',{key:'w',code:'KeyW',bubbles:true}));return {samples,p95Ms:[...samples].sort((a,b)=>a-b)[56],calls,heapSamples:heaps};});
+ await page.locator('#map').evaluate(e=>e.click());await page.waitForFunction(()=>!document.getElementById('atlas').hidden);await page.keyboard.press('Escape');
+ const search=await page.locator('#query').evaluate(e=>{e.focus();e.value='вокзал';e.dispatchEvent(new Event('input',{bubbles:true}));const q=document.querySelector('#results button');const title=q?.textContent;q?.click();return title;});assert(search);notes.push('centre plan opened; real result selected: '+search);
+ out.currentRoutes=await page.evaluate(()=>{const route=[];const e=id=>document.getElementById(id);if(e('article')?.open)e('article').close();e('trailEntry').click();const ids=[...document.querySelectorAll('.routeCard')].map(b=>b.id);
+ for(let n=0;n<ids.length;n++){if(n)e('trailEntry').click();e(ids[n]).click();if(e('trailPanel').hidden)throw Error('existing route did not open');const from=e('trailTitle').textContent;e('trailNext').click();const to=e('trailTitle').textContent;if(from===to)throw Error('route next did not advance');route.push([ids[n],from,to]);e('trailExit').click();}return route;});assert(out.currentRoutes.length>=2);
+ }
+ assert.equal(net.length,0);assert.equal(errors.length,0);out.pass=true;
+ }catch(err){out.error=err.stack;throw err;}finally{writeFileSync(dir+'/'+id+'-'+tag+'.json',JSON.stringify(out,null,2));await browser.close();server.kill();}
+}
+go().catch(e=>{console.error(e);process.exitCode=1});
