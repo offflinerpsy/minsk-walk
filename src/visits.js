@@ -269,6 +269,8 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     const w = getWorld(),
       { v, angle, photo: index } = state
     const current = photo() ? v.photos[index] : v.views[angle]
+    const detail = photo() && current.photo === v.views[angle].match && v.views[angle].compareCrop
+      ? v.views[angle] : null
     const item = photo() ? index : angle
     const image = $('vImage')
     image.hidden = !photo() && !!w
@@ -277,10 +279,10 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     $('vTime').title = 'Время суток · ' + ['День', 'Закат', 'Ночь'][getPhase()]
     $('vTime').setAttribute('aria-label', $('vTime').title)
     $('vCounter').textContent =
-      (photo() ? 'Фото' : w ? 'Осмотр в 3D' : 'Вид из модели') +
+      (photo() ? (detail ? 'Фотоориентир · вырезка' : 'Фото') : w ? 'Осмотр в 3D' : 'Вид из модели') +
       '  ·  ' +
       count(item, photo() ? v.photos.length : v.views.length)
-    $('vTitle').textContent = current.title
+    $('vTitle').textContent = detail?.compareCropTitle ?? current.title
     if (current.interior) $('vCounter').textContent = 'Реконструкция · ' + count(angle, v.views.length)
     if ($('vHintMobile')) $('vHintMobile').textContent = current.detail
     if ($('vInside'))
@@ -306,14 +308,14 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       for (const b of shell.querySelectorAll('[data-photo]'))
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
       $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
-        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>`
+        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(detail?.compareCropNote ?? current.caption)}</p>${detail?.fieldOriginal ? `<p class="compareSource">${link(detail.fieldOriginal, 'Оригинал в полном размере · нужна сеть')}</p>` : ''}`
       if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {
-      image.alt = current.alt ?? current.title
-      image.src = photo() ? ASSETS[current.photo] : poster(angle)
+      image.alt = detail?.compareCropAlt ?? current.alt ?? current.title
+      image.src = photo() ? ASSETS[detail?.compareCrop ?? current.photo] : poster(angle)
     } else if (reset) {
-      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit')
+      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit', current.trafficMs ?? null)
     }
     if (reset) {
       shiftX = shiftY = 0

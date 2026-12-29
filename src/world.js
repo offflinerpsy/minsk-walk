@@ -108,7 +108,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
   const quality = qualityWindow()
   let covered = false
   let tier = 0,
-    shotId = null
+    shotId = null,
+    sampleTrafficMs = null, trafficEpoch = null
   function fitLens() {
     // Preserve both towers when the phone is held vertically.
     const wide = shotId === 'arrival' || shotId === 'skyline' || shotId === 'return'
@@ -125,6 +126,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     }
   }
   function finishShot() {
+    sampleTrafficMs = trafficEpoch = null
     shotId = null
     fitLens()
   }
@@ -171,6 +173,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     }
   }
   function visit(p, immediate = false) {
+    sampleTrafficMs = trafficEpoch = null
     let [x, z, h, a, b, t, u, v, k] = views[p.id] || [
       p.x - 55,
       p.z + 60,
@@ -190,7 +193,11 @@ export function startWorld(canvas, frame, ready, offline = false) {
     let [xx, zz] = landing(u, v)
     go(flying ? position(x, z, h) : position(xx, zz, eye), position(a, b, flying ? t : k), immediate)
   }
-  function present([x, z, h, a, b, t], air, id = null) {
+  function present([x, z, h, a, b, t], air, id = null, trafficMs = null) {
+    // A scheduled opening frame is a real phase on the existing traffic
+    // trajectories. Thereafter the exact same simulation keeps travelling at 1×.
+    sampleTrafficMs = trafficMs
+    trafficEpoch = null
     if (shotId !== id) {
       shotId = id
       fitLens()
@@ -199,6 +206,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     go(position(x, z, h), position(a, b, t), true)
   }
   function walkAt({ x, z, heading, pitch, floor }) {
+    sampleTrafficMs = trafficEpoch = null
     flying = false
     trip = null
     camera.position.set(x, (floor ?? ground(x, z)) + eye, z)
@@ -330,7 +338,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
       shadowPos.y = cp.y
     }
     haze.position.copy(cp)
-    move(now / 1000, camera)
+    if (sampleTrafficMs != null && trafficEpoch === null) trafficEpoch = now - sampleTrafficMs
+    move((now - (trafficEpoch ?? 0)) / 1000, camera)
     groundLayer.tick(now / 1000, cp, !!trip)
     if (
       now - shadowTime >=

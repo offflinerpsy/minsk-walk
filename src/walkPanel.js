@@ -23,6 +23,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     topic,
     previousMeter,
     focused = 0
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
   const speed = $('trailSpeed'),
     play = $('trailPlay'),
     bar = $('trailBar')
@@ -93,7 +94,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     if ((getWorld() || next.exactReturn) && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance, !!restored)
     else visit(stops.find((s) => s.id === id) ?? stops[0])
     if (restored && getWorld()) {
-      look = {...restored}; getWorld().walkAt(look); map.update(look.x, look.z, look.heading, nearest(d).point, true)
+      look = {...restored}; getWorld().walkAt(look); map.update(...sample(d), look.heading, nearest(d).point, true)
     } else if (!next.exactReturn && d === forwardEnd()) dir *= -1
     refresh(true)
     last = performance.now()
@@ -148,16 +149,22 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     refresh(true)
     if (getWorld()) {
       getWorld().walkAt(look)
-      map.update(look.x, look.z, look.heading, topic.point, true)
+      map.update(...sample(d), look.heading, topic.point, true)
     } else still()
   }
   function reverse() {
     dir = -dir
     pause()
     pan = false
-    if (!atStop) look = trailView(d, dir, null, 0, null)
+    if (atStop?.cameraRetreat_m != null && getWorld()) {
+      // Reverse turns back from the true end, not from the observation point.
+      atStop = null
+      if (reducedMotion.matches) look = trailView(d, dir, null, 0, null)
+      else focused = 2.7
+      refresh(true)
+    } else if (!atStop) look = trailView(d, dir, null, 0, null)
     if (getWorld()) getWorld().walkAt(look)
-    map.update(look.x, look.z, look.heading, topic.point, true)
+    map.update(...sample(d), look.heading, topic.point, true)
   }
   function step(n) {
     visit(ahead(d, n * dir))
@@ -176,6 +183,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     pan = false
     focused = 0
     atStop = null
+    if (look?.overviewMotion && reducedMotion.matches) look = trailView(d, dir, null, 0, null)
     playing = true
     last = performance.now()
     refresh(true)
@@ -267,7 +275,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
           atStop = null
           refresh(true)
         }
-      } else if (playing) {
+      } else if (playing && !(look?.overviewMotion && Math.abs(look.cameraMetres - d) > 1e-5)) {
         const move = advance(d, dir, dt, rates[rate])
         d = move.d
         if (move.arrived) {
@@ -280,7 +288,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
         refresh(!!move.arrived)
       }
       if (!pan) {
-        look = trailView(d, dir, look, dt, atStop)
+        look = trailView(d, dir, reducedMotion.matches && (atStop?.cameraRetreat_m != null || look?.overviewMotion) ? null : look, dt, atStop)
         world.walkAt(look)
       }
       if (focused) focused = Math.max(0, focused - dt)

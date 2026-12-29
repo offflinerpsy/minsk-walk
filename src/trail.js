@@ -57,7 +57,7 @@ function makeTrail(route) {
     return { d: d + dir * step, arrived: null }
   }
   function focus(s) {
-    const [x, z] = path[s.index]
+    const [x, z] = s.cameraRetreat_m ? sample(s.at - s.cameraRetreat_m) : path[s.index]
     if (s.target) return [x, z, 1.77, ...s.target]
     const [, , , a, b, , , , t] = views[s.id]
     return [x, z, 1.77, a, b, s.id === 'town-hall' ? 13.8 : s.id === 'holy-spirit' ? 13 : t]
@@ -78,7 +78,16 @@ function makeTrail(route) {
     return from + clamp(difference * (1 - Math.exp(-dt * 6)), -dt * 1.85, dt * 1.85)
   }
   function trailView(d, dir, look, dt, stop) {
-    const view = forward(d, dir)
+    // The model has a physical route distance. At the closed theatre door a
+    // separate eye-level viewpoint glides *along* the verified approach, so an
+    // outer step behind the traveller can actually be seen in a normal lens.
+    const targetD = stop?.cameraRetreat_m ? stop.at - stop.cameraRetreat_m : d
+    const canGlide = look && (stop?.cameraRetreat_m != null || look.overviewMotion)
+    const cameraMetres = canGlide
+      ? look.cameraMetres + clamp(targetD - look.cameraMetres, -4.2 * dt, 4.2 * dt)
+      : targetD
+    const overviewMotion = stop?.cameraRetreat_m != null || Math.abs(cameraMetres - d) > 1e-5
+    const view = forward(cameraMetres, dir)
     let { x, z, heading, pitch } = view
     if (stop) {
       const [, , , a, b, t] = focus(stop)
@@ -89,7 +98,7 @@ function makeTrail(route) {
       heading = rotate(look.heading, heading, dt)
       pitch = rotate(look.pitch, pitch, dt)
     }
-    return { x, z, heading, pitch, floor: floorAt(d, x, z) }
+    return { x, z, heading, pitch, floor: floorAt(cameraMetres, x, z), cameraMetres, overviewMotion }
   }
 
   // Bearing change across 4 m on each side avoids sub-metre OSM wiggles.

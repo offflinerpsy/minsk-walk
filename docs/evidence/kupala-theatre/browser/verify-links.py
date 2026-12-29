@@ -15,7 +15,7 @@ with sync_playwright() as p:
    ph=pg.evaluate("""async()=>{let e=document.getElementById('vImage');await e.decode();let u=new URL(location.href);let id=u.searchParams.get('visit'),view=+document.querySelector('[data-camera][aria-pressed=true]').dataset.camera+1;let links=[...document.querySelectorAll('#visitShell a')].map(a=>({href:a.href,label:a.textContent}));return {asset:e.naturalWidth,view,slug:id,links}}""")
    assert ph['asset']>0 and ph['slug']==slug and int(ph['view'])==i
    if q.get('fieldOriginal'):
-    pg.locator('#vPair').click(); pg.locator('#vImage').wait_for(); e=pg.locator('#tradeOriginal'); assert e.is_visible();e.focus(); assert pg.evaluate('document.activeElement.id')=='tradeOriginal' and 'сет' in e.inner_text().lower(); assert e.get_attribute('href')==q['fieldOriginal']
+    pg.locator('#vPair').click(); pg.locator('#vImage').wait_for(); e=pg.locator('#tradeOriginal, #vCredit .compareSource a'); assert e.is_visible();e.focus(); assert e.evaluate('(node)=>document.activeElement===node') and 'сет' in e.inner_text().lower(); assert e.get_attribute('href')==q['fieldOriginal']
    rows.append(dict(width=w,height=h,direct=f'?visit={slug}&angle={i}#{slug}',view=i,title=q['title'],observedURLAfterCheckingLinks=pg.url.split('index.html',1)[1],photoWidth=ph['asset'],field=q.get('fieldOriginal'),focusedOriginal=bool(q.get('fieldOriginal'))))
   assert not err,err;pg.close()
  b.close()

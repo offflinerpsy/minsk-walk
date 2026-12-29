@@ -814,7 +814,9 @@ function frame(cam, seq, travel) {
       card()
     }
   }
-  map.update(x, z, cam.rotation.y, place)
+  const mapPosition = trail.active && trail.track.key === 'kupala-theatre'
+    ? trail.track.sample(trail.position().d) : [x, z]
+  map.update(...mapPosition, cam.rotation.y, place)
   if (trail.active || reel || performance.now() - lastPin < 80) return
   lastPin = performance.now()
   let used = []

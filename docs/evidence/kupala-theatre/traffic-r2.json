@@ -1,0 +1,502 @@
+[
+  {
+    "foregroundLimitM": 7,
+    "view": 4,
+    "portalRays": 529,
+    "past": {
+      "ms": 17180,
+      "hits": 529,
+      "busHits": 529,
+      "foregroundBoxes": 0,
+      "buses": 1,
+      "cars": 21,
+      "centres": [
+        [
+          "car",
+          389.8,
+          729.33
+        ],
+        [
+          "bus",
+          370.36,
+          737.7
+        ]
+      ]
+    },
+    "recommend": 40250,
+    "clearSampleWindow": [
+      40000,
+      41750
+    ],
+    "clearWindowProbeCount": 8,
+    "samplesChecked": 177,
+    "current": [
+      {
+        "ms": 40250,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 20,
+        "centres": [
+          [
+            "car",
+            378.77,
+            738.38
+          ],
+          [
+            "car",
+            355.09,
+            719.23
+          ]
+        ]
+      },
+      {
+        "ms": 40375,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 20,
+        "centres": [
+          [
+            "car",
+            377.97,
+            739.04
+          ],
+          [
+            "car",
+            354.37,
+            718.33
+          ]
+        ]
+      },
+      {
+        "ms": 40500,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 20,
+        "centres": [
+          [
+            "car",
+            377.17,
+            739.69
+          ],
+          [
+            "car",
+            353.65,
+            717.43
+          ]
+        ]
+      },
+      {
+        "ms": 40625,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 19,
+        "centres": [
+          [
+            "car",
+            352.94,
+            716.53
+          ]
+        ]
+      },
+      {
+        "ms": 40750,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 19,
+        "centres": [
+          [
+            "car",
+            352.22,
+            715.63
+          ]
+        ]
+      },
+      {
+        "ms": 40875,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 19,
+        "centres": [
+          [
+            "car",
+            351.5,
+            714.73
+          ]
+        ]
+      },
+      {
+        "ms": 41000,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 19,
+        "centres": [
+          [
+            "car",
+            350.78,
+            713.83
+          ]
+        ]
+      },
+      {
+        "ms": 41125,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 20,
+        "centres": [
+          [
+            "car",
+            373.02,
+            740.33
+          ],
+          [
+            "car",
+            386,
+            736.33
+          ]
+        ]
+      },
+      {
+        "ms": 41250,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 20,
+        "centres": [
+          [
+            "car",
+            372.2,
+            739.52
+          ],
+          [
+            "car",
+            386.8,
+            735.68
+          ]
+        ]
+      },
+      {
+        "ms": 41375,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 20,
+        "centres": [
+          [
+            "car",
+            371.38,
+            738.71
+          ],
+          [
+            "car",
+            387.59,
+            735.02
+          ]
+        ]
+      }
+    ],
+    "vehiclesContinue": true
+  },
+  {
+    "foregroundLimitM": 7,
+    "view": 5,
+    "portalRays": 529,
+    "past": {
+      "ms": 19450,
+      "hits": 88,
+      "busHits": 0,
+      "foregroundBoxes": 0,
+      "buses": 2,
+      "cars": 21,
+      "centres": [
+        [
+          "car",
+          375.3,
+          741.22
+        ],
+        [
+          "car",
+          357.68,
+          733.54
+        ],
+        [
+          "car",
+          390.73,
+          732.44
+        ],
+        [
+          "bus",
+          357.39,
+          722.12
+        ]
+      ]
+    },
+    "recommend": 42250,
+    "clearSampleWindow": [
+      42000,
+      44250
+    ],
+    "clearWindowProbeCount": 10,
+    "samplesChecked": 177,
+    "current": [
+      {
+        "ms": 42000,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 31,
+        "centres": [
+          [
+            "car",
+            367.6,
+            734.92
+          ],
+          [
+            "car",
+            391.59,
+            731.74
+          ]
+        ]
+      },
+      {
+        "ms": 42125,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 30,
+        "centres": [
+          [
+            "car",
+            367.01,
+            734.18
+          ],
+          [
+            "car",
+            392.39,
+            731.09
+          ]
+        ]
+      },
+      {
+        "ms": 42250,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 30,
+        "centres": [
+          [
+            "car",
+            350.39,
+            729.94
+          ],
+          [
+            "car",
+            366.3,
+            733.28
+          ],
+          [
+            "car",
+            393.18,
+            730.43
+          ]
+        ]
+      },
+      {
+        "ms": 42375,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 29,
+        "centres": [
+          [
+            "car",
+            351.11,
+            730.84
+          ],
+          [
+            "car",
+            365.58,
+            732.38
+          ],
+          [
+            "car",
+            393.98,
+            729.78
+          ]
+        ]
+      },
+      {
+        "ms": 42500,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 28,
+        "centres": [
+          [
+            "car",
+            351.83,
+            731.74
+          ],
+          [
+            "car",
+            364.86,
+            731.48
+          ],
+          [
+            "car",
+            394.78,
+            729.12
+          ]
+        ]
+      },
+      {
+        "ms": 42625,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 28,
+        "centres": [
+          [
+            "car",
+            352.55,
+            732.64
+          ],
+          [
+            "car",
+            364.15,
+            730.58
+          ],
+          [
+            "car",
+            395.58,
+            728.47
+          ]
+        ]
+      },
+      {
+        "ms": 42750,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 28,
+        "centres": [
+          [
+            "car",
+            353.27,
+            733.54
+          ],
+          [
+            "car",
+            363.43,
+            729.68
+          ],
+          [
+            "car",
+            396.38,
+            727.81
+          ]
+        ]
+      },
+      {
+        "ms": 42875,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 28,
+        "centres": [
+          [
+            "car",
+            353.98,
+            734.44
+          ],
+          [
+            "car",
+            362.71,
+            728.78
+          ],
+          [
+            "car",
+            397.18,
+            727.16
+          ]
+        ]
+      },
+      {
+        "ms": 43000,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 28,
+        "centres": [
+          [
+            "car",
+            354.7,
+            735.34
+          ],
+          [
+            "car",
+            361.99,
+            727.88
+          ],
+          [
+            "car",
+            397.98,
+            726.5
+          ]
+        ]
+      },
+      {
+        "ms": 43125,
+        "hits": 0,
+        "busHits": 0,
+        "foregroundBoxes": 0,
+        "buses": 0,
+        "cars": 29,
+        "centres": [
+          [
+            "car",
+            355.42,
+            736.24
+          ],
+          [
+            "car",
+            361.27,
+            726.98
+          ],
+          [
+            "car",
+            398.78,
+            725.85
+          ]
+        ]
+      }
+    ],
+    "vehiclesContinue": true
+  }
+]

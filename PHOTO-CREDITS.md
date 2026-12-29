@@ -117,3 +117,5 @@
 - [`gallery/kupala-east-wing.jpg`](https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_01.jpg) · Bladyniec · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · 2016-09-08 18:57:16.
 
 [Оригиналы, дата, размеры и обработка](docs/kupala-theatre-photos.json).
+
+- [`gallery/kupala-east-wing-detail.jpg`](https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_01.jpg) · Bladyniec (Tomasz Bladyniec) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 2016-09-08 18:57:16 · восточный фотоориентир, вырезка x=1695, y=682, w=813, h=1000 с двумя поясняющими указателями; [метаданные и оригинал](docs/evidence/kupala-theatre/east-wing-detail.json).
