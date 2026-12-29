@@ -1,0 +1,62 @@
+{
+  "profile": [
+    390,
+    844,
+    "webgl"
+  ],
+  "buildSHA256": "c9e239b00fb47f62afded9ce40839f96dd5dc065722adb29573d61f2e415781e",
+  "stops": [
+    {
+      "stop": 1,
+      "screenXY": [
+        77.19,
+        475.55
+      ],
+      "target": "bigmap",
+      "metres": 0.0,
+      "caption": "ОСТАНОВКА 1 ИЗ 5"
+    },
+    {
+      "stop": 2,
+      "screenXY": [
+        178.85,
+        536.07
+      ],
+      "target": "bigmap",
+      "metres": 43.9881226941331,
+      "caption": "ОСТАНОВКА 2 ИЗ 5"
+    },
+    {
+      "stop": 3,
+      "screenXY": [
+        312.81,
+        473.41
+      ],
+      "target": "bigmap",
+      "metres": 112.08022043659,
+      "caption": "ОСТАНОВКА 3 ИЗ 5"
+    },
+    {
+      "stop": 4,
+      "screenXY": [
+        245.49,
+        387.49
+      ],
+      "target": "bigmap",
+      "metres": 157.672519250509,
+      "caption": "ОСТАНОВКА 4 ИЗ 5"
+    },
+    {
+      "stop": 5,
+      "screenXY": [
+        298.19,
+        307.93
+      ],
+      "target": "bigmap",
+      "metres": 185.740472506847,
+      "caption": "ОСТАНОВКА 5 ИЗ 5"
+    }
+  ],
+  "searchSelection": "Колесо обозрения",
+  "routeAfterSearch": "#gorky-wheel"
+}

@@ -1,0 +1,70 @@
+{
+  "neighborLocalHEAD": "a776f6f9fac7f69002714f4becc753a497a97e5f",
+  "neighborRouteSHA256": "39e11c605a327a78c6643d2c25102f3e92af3b4e83c56b431c80ebc9f09c60cd",
+  "seamXZ": [
+    1109.7,
+    423.6
+  ],
+  "sharedLengthMetres": 22.98717033477574,
+  "samples": 3006,
+  "projectionMaxDeltaMetres": 2.3437142008433856e-13,
+  "maxEyeHeightDeltaMetres": 0,
+  "blocked": 0,
+  "perDirection": [
+    {
+      "sign": 1,
+      "maxSurfaceAndRouteFloorDeltaMetres": 0
+    },
+    {
+      "sign": -1,
+      "maxSurfaceAndRouteFloorDeltaMetres": 0
+    }
+  ],
+  "seam": {
+    "ground": 10.966399999999993,
+    "surface": 10.966399999999993,
+    "eye": 12.736399999999993,
+    "walkEyeOffset": 1.77
+  },
+  "apiMode": {
+    "alleyWalkingBackOntoSharedAxis": {
+      "x": 1109.7,
+      "z": 423.6,
+      "heading": -1.4836811273868036,
+      "pitch": 0.06229089236351901,
+      "floor": 10.966399999999993
+    },
+    "wheelWalkingOnSharedAxis": {
+      "x": 1109.7,
+      "z": 423.6,
+      "heading": -1.4836811273868036,
+      "pitch": 0.06229089236351901,
+      "floor": 10.966399999999993
+    },
+    "alleyStopLookingAlongSharedAxis": {
+      "x": 1109.7,
+      "z": 423.6,
+      "heading": -1.4836811273867991,
+      "pitch": 0.019121380131763403,
+      "floor": 10.966399999999993
+    },
+    "wheelStopLookingAtHub": {
+      "x": 1109.7,
+      "z": 423.6,
+      "heading": -0.9130887680591796,
+      "pitch": 0.6312305883425959,
+      "floor": 10.966399999999993
+    },
+    "matchingWalkingModeYawDeltaRad": 0,
+    "matchingWalkingModePitchDeltaRad": 0,
+    "independentMuseumFocusYawDeltaRad": 0.5705923593276195
+  },
+  "isolatedCarry": {
+    "method": "Pass the actual #72 endpoint view to #74 trailView(...,dt=0,stop=null), then use both normal API integration calls at 30 Hz. Standalone Draft PRs do not install a cross-page transfer.",
+    "firstYawDeltaRad": 0,
+    "firstPitchDeltaRad": 0,
+    "frames": 360,
+    "maxYawPerFrameRad": 0.0003523669297407217,
+    "maxPitchPerFrameRad": 0.007823897398160137
+  }
+}

@@ -1,0 +1,20 @@
+{"groundSamples":9290,"stepMetres":0.04,"worstStepMetres":0.0010398844073709057,"routeLengthMetres":185.74047250684703,"perimeterProbes":720,"sharedStart":[1109.7,423.6]}
+{"sampleCount":251,"oldFenceHalfExtent":[13.2,9],"previousBlockedSamples":38,"previousFirst":[1124.4604,406.91200000000003],"previousLast":[1126.4288,410.464],"newFenceHalfExtent":[10.5,7.8],"amendedBlockedWithRadius035":0}
+{"framesAt30fps":7432,"stopsHitBothDirections":8,"maxDisplacementM":0.050016893389685776,"maxTurnDegrees":3.5332397366401196}
+{"parkedCabinVertices":19712,"sideSupportVertices":400,"minimumVertexAboveTerrainMetres":0.2101383534225878,"cabinToSideSupportSeparationLowerBoundMetres":2.970679304063773}
+✔ OSM 3588199861 matches axis; parked 36 cabin bowls hang upright with constant pitch (82.872967ms)
+✔ Every 4 cm through mapped public path in both directions; wheel boundary blocks direct and diagonal approach (595.051505ms)
+✔ Isolated #72 handoff: shared point and common street segment in both directions, no transfer displacement (8.263423ms)
+✔ Regression: empirical pre-fix perimeter overlaps #72 on its last diagonal; amended public edge is free with radius 35cm (1.091422ms)
+✔ Walk controls integrate a normal 1.5 m/s route in both directions, eye and segment length remain continuous (13.383786ms)
+✔ The synthetic tree exclusion covers the mechanical volume, not the mapped city trees or surrounding park (7.526789ms)
+✔ Parked cars clear the ground mesh at all their vertices and are separated from the side legs and cross braces (20.007499ms)
+✔ The red, horizontally oval 2026 front plate clears the central shaft; no unsupported rear copy (6.829784ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1636.041559

@@ -86,3 +86,11 @@
 **Видео**
 
 - [Ворота Минска · белорусские башни-близнецы](<https://www.youtube.com/watch?v=IyZkAa9t_qk>) · Андрей Захаренко · 2025
+
+## Колесо обозрения
+- [OpenStreetMap · точка колеса, версия 12 (08.11.2024), высота 54 м](https://www.openstreetmap.org/node/3588199861/history/12)
+- [Фотографии колеса, а не виды из кабин · Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Ferris_wheel_in_Minsk)
+- [УП «Минскзеленстрой» о благоустройстве парка · интервью Руслана Косевича, 15.04.2026](https://sputnik.by/20260415/novoe-koleso-obozreniya-poyavitsya-v-parke-chelyuskintsev-1106228810.html)
+- [Запись посетителя · описание 32 закрытых и 4 открытых кабин](https://www.youtube.com/watch?v=cIqVBSwpbnw)
+
+№74 · [Ответ оператора о 54-метровом колесе](https://minsknews.by/kabinki-kolesa-obozreniya-v-parke-gorkogo-ne-rabotayut-iz-za-pogody-minskzelenstroj-obyasnil/), Наталия Семёнова, июнь 2026; [кабины с земли](https://www.pexels.com/ru-ru/photo/40060369/), Hanna Sen, 30.09.2026. Внешние ссылки; фотографии не включены в сборку.

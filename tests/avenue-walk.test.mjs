@@ -66,7 +66,8 @@ test('The avenue album has documented local photographs and original viewpoints'
   assert.equal(album.shots.length, 10)
   assert.equal(album.photos.length, 8)
   assert.equal(new Set(album.photos.map((f) => f.source)).size, album.photos.length)
-  assert.equal(new Set(tracks.map((t) => t.key)).size, 3)
+  assert.equal(new Set(tracks.map((t) => t.key)).size, 4)
+  assert.deepEqual(tracks.map(t=>t.key), ['avenue','plaza','old-town','gorky-wheel'])
   for (const f of album.photos) {
     assert.equal(readFileSync('public/' + f.photo).readUInt16BE(0), 0xffd8)
     assert.ok(f.source.startsWith('https://commons.wikimedia.org/wiki/File:'))

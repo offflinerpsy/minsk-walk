@@ -1,0 +1,166 @@
+{
+  "repro": "Open Old Town map, physically click 2, reopen via its button, move the pointer and click 3. Before the fix pointermove pans the map as if the previous button were held. Both clicks target the canvas (not a separate DOM label).",
+  "profiles": [
+    {
+      "label": "BASE",
+      "width": 390,
+      "sha256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6",
+      "selection": [
+        {
+          "clicked": 2,
+          "xy": [
+            126.8,
+            592.02
+          ],
+          "stage": "ОСТАНОВКА 2 ИЗ 6",
+          "metres": 259.798049623846,
+          "mapClosed": true
+        },
+        {
+          "clicked": 3,
+          "xy": [
+            302.6,
+            501.23
+          ],
+          "stage": "ОСТАНОВКА 2 ИЗ 6",
+          "metres": 259.798049623846,
+          "mapClosed": true
+        }
+      ]
+    },
+    {
+      "label": "fixed",
+      "width": 390,
+      "sha256": "ea5d232840d1a5a685c9d2a016b2a79fd514ba19bfbaf18a67f86c42dd7fc3c2",
+      "selection": [
+        {
+          "clicked": 2,
+          "xy": [
+            126.8,
+            592.02
+          ],
+          "stage": "ОСТАНОВКА 2 ИЗ 6",
+          "metres": 259.798049623846,
+          "mapClosed": true
+        },
+        {
+          "clicked": 3,
+          "xy": [
+            302.6,
+            501.23
+          ],
+          "stage": "ОСТАНОВКА 3 ИЗ 6",
+          "metres": 562.185718489657,
+          "mapClosed": true
+        }
+      ]
+    },
+    {
+      "label": "BASE",
+      "width": 1350,
+      "sha256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6",
+      "selection": [
+        {
+          "clicked": 2,
+          "xy": [
+            603.57,
+            615.58
+          ],
+          "stage": "ОСТАНОВКА 2 ИЗ 6",
+          "metres": 259.798049623846,
+          "mapClosed": true
+        },
+        {
+          "clicked": 3,
+          "xy": [
+            787.7,
+            520.48
+          ],
+          "stage": "ОСТАНОВКА 2 ИЗ 6",
+          "metres": 259.798049623846,
+          "mapClosed": true
+        }
+      ]
+    },
+    {
+      "label": "fixed",
+      "width": 1350,
+      "sha256": "ea5d232840d1a5a685c9d2a016b2a79fd514ba19bfbaf18a67f86c42dd7fc3c2",
+      "selection": [
+        {
+          "clicked": 2,
+          "xy": [
+            603.57,
+            615.58
+          ],
+          "stage": "ОСТАНОВКА 2 ИЗ 6",
+          "metres": 259.798049623846,
+          "mapClosed": true
+        },
+        {
+          "clicked": 3,
+          "xy": [
+            787.7,
+            520.48
+          ],
+          "stage": "ОСТАНОВКА 3 ИЗ 6",
+          "metres": 562.185718489657,
+          "mapClosed": true
+        }
+      ]
+    }
+  ],
+  "originalVisits": [
+    {
+      "id": "station",
+      "before": "Со стороны Бобруйской",
+      "nextAndReturned": "Под козырьком",
+      "photoPixels": [
+        720,
+        436
+      ],
+      "credit": "https://commons.wikimedia.org/wiki/File:UvahodNaVakzal_MienskPasajirski.jpg"
+    },
+    {
+      "id": "gates",
+      "before": "Город начинается здесь",
+      "nextAndReturned": "На высоте часов",
+      "photoPixels": [
+        960,
+        720
+      ],
+      "credit": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%92%D0%B0%D1%80%D0%BE%D1%82%D1%8B_%D0%9C%D1%96%D0%BD%D1%81%D0%BA%D0%B0_%D0%B3%D0%B0%D0%B4%D0%B7%D1%96%D0%BD%D0%BD%D1%96%D0%BA.jpg"
+    },
+    {
+      "id": "town-hall",
+      "before": "С площади Свободы",
+      "nextAndReturned": "Перед входом",
+      "photoPixels": [
+        651,
+        869
+      ],
+      "credit": "https://commons.wikimedia.org/wiki/File:City_Hall,_Minsk2024.jpg"
+    },
+    {
+      "id": "red-church",
+      "before": "Со стороны площади",
+      "nextAndReturned": "Перед порталом",
+      "photoPixels": [
+        960,
+        640
+      ],
+      "credit": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_the_Church_of_Saints_Simon_and_Helena,_Minsk.jpg"
+    },
+    {
+      "id": "opera",
+      "before": "Из сквера",
+      "nextAndReturned": "У ступеней",
+      "photoPixels": [
+        1600,
+        1200
+      ],
+      "credit": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%86%D1%8B%D1%8F%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B_%D0%B0%D0%BA%D0%B0%D0%B4%D1%8D%D0%BC%D1%96%D1%87%D0%BD%D1%8B_%D0%92%D1%8F%D0%BB%D1%96%D0%BA%D1%96_%D1%82%D1%8D%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D1%96_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0.jpg"
+    }
+  ],
+  "browser": "158.0.8127.0"
+}

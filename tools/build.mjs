@@ -11,13 +11,16 @@ const inline = (p, type) => 'data:' + type + ';base64,' + read(p).toString('base
 const ASSETS = {}
 const visitAssets = visits.flatMap((v) => [
   ...v.photos.map((p) => p.photo),
-  ...v.views.flatMap((s, i) => [visitPoster(v.id, i), visitPoster(v.id, i, true)]),
+  ...v.views.flatMap(s => s.locator ? [s.locator.photo] : []),
+  ...v.views.flatMap((s, i) => [visitPoster(v.id, i), visitPoster(v.id, i, true), ...(v.dusk ? [visitPoster(v.id,i,'dusk')] : [])]),
 ])
 for (const asset of visitAssets)
   if (!existsSync('public/' + asset)) throw Error('Missing visit asset ' + asset)
 
 for (let f of [
   ...visitAssets,
+  ...tracks.filter(t=>t.key==='gorky-wheel').flatMap(t=>t.stops.map(s=>t.frame(s)+'-dusk.webp')),
+  'dusk/street/gorky-wheel.jpg','dusk/views/gorky-wheel.jpg',
   ...tracks.flatMap((t) => t.stops.flatMap((s) => [t.frame(s) + '.webp', t.frame(s) + '-night.webp'])),
   ...gallery.map((p) => p.photo),
   ...shots.flatMap((s) => [shotImage(s, false), shotImage(s, true)]),

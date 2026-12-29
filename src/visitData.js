@@ -1,3 +1,4 @@
+import wheel from '../data/visit-gorky-wheel.json' with {type:'json'}
 import opera from '../data/visit-opera.json' with { type: 'json' }
 import hall from '../data/visit-town-hall.json' with { type: 'json' }
 import church from '../data/visit-red-church.json' with { type: 'json' }
@@ -9,7 +10,7 @@ import street from '../data/street-gallery.json' with { type: 'json' }
 import places from '../data/places.json' with { type: 'json' }
 
 export const visitPoster = (id, index, night = false) =>
-  'visits/' + id + '-' + (index + 1) + (night ? '-night' : '') + '.webp'
+  'visits/' + id + '-' + (index + 1) + (night === 'dusk' ? '-dusk' : night ? '-night' : '') + '.webp'
 const extras = {
   station: terminal.filter((f) =>
     ['vilenski-station', 'station-hall', 'station-evening'].includes(f.id),
@@ -54,7 +55,7 @@ function prepare(raw) {
       p.lon,
   }
 }
-export const visits = [station, gates, church, hall, opera].map(prepare)
+export const visits = [station, gates, church, hall, opera, wheel].map(prepare)
 export const visitFor = (id) => visits.find((v) => v.id === id)
 export function pairedView(v, photo, angle) {
   const file = v.photos[photo].photo

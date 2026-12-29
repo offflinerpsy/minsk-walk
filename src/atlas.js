@@ -242,7 +242,9 @@ export function atlas(select, jump) {
     }
   }
   canvas.onpointerup = (e) => {
-    if (drag && Math.hypot(e.clientX - drag.u, e.clientY - drag.v) < 6) {
+    const press = drag
+    drag = null // A route-stop selection returns early; a subsequent hover must not pan the reopened map.
+    if (press && Math.hypot(e.clientX - press.u, e.clientY - press.v) < 6) {
       let xx = x + (e.clientX - innerWidth / 2) / s,
         zz = z + (e.clientY - innerHeight / 2) / s
       if (Math.abs(xx) > edge || Math.abs(zz) > edge) {
@@ -264,7 +266,6 @@ export function atlas(select, jump) {
         else jump(xx, zz)
       }
     }
-    drag = null
   }
   canvas.onpointercancel = () => (drag = null)
   canvas.onwheel = (e) => {

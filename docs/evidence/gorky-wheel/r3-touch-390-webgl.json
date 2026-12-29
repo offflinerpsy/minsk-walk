@@ -1,0 +1,109 @@
+{
+  "digest": "ca894e63f53866c7336607d8adc6156df1277aa309ade103d27421c38696aefc",
+  "browser": "159.0.8154.112",
+  "controls": "Touch CDP / mouse coordinates before pointer click followed by independent Enter, not physical phone",
+  "cases": [
+    {
+      "phase": "day",
+      "view": 2,
+      "nativeSpot": {
+        "x": 221,
+        "y": 148,
+        "label": "Лицевая сторона оси · Передняя плоскость"
+      },
+      "chain": {
+        "pin": 3,
+        "title": "Передняя плоскость",
+        "photo": "photos/gorky-wheel.jpg",
+        "sha256": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "input": "touch",
+        "returned": 3
+      }
+    },
+    {
+      "phase": "day",
+      "view": 5,
+      "nativeSpot": {
+        "x": 260,
+        "y": 257,
+        "label": "Ограда с аллеи · Секции ограды перед основанием"
+      },
+      "chain": {
+        "pin": 8,
+        "title": "Секции ограды перед основанием",
+        "photo": "gallery/gorky-wheel-fence.jpg",
+        "sha256": "4ca4ee3dccdf60191fd4f331266abfc65d278703be1798b4b30abf395fe531f7",
+        "input": "touch",
+        "returned": 8
+      }
+    },
+    {
+      "phase": "dusk",
+      "view": 2,
+      "nativeSpot": {
+        "x": 221,
+        "y": 148,
+        "label": "Лицевая сторона оси · Передняя плоскость"
+      },
+      "chain": {
+        "pin": 3,
+        "title": "Передняя плоскость",
+        "photo": "photos/gorky-wheel.jpg",
+        "sha256": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "input": "touch",
+        "returned": 3
+      }
+    },
+    {
+      "phase": "dusk",
+      "view": 5,
+      "nativeSpot": {
+        "x": 260,
+        "y": 257,
+        "label": "Ограда с аллеи · Секции ограды перед основанием"
+      },
+      "chain": {
+        "pin": 8,
+        "title": "Секции ограды перед основанием",
+        "photo": "gallery/gorky-wheel-fence.jpg",
+        "sha256": "4ca4ee3dccdf60191fd4f331266abfc65d278703be1798b4b30abf395fe531f7",
+        "input": "touch",
+        "returned": 8
+      }
+    },
+    {
+      "phase": "night",
+      "view": 2,
+      "nativeSpot": {
+        "x": 221,
+        "y": 148,
+        "label": "Лицевая сторона оси · Передняя плоскость"
+      },
+      "chain": {
+        "pin": 3,
+        "title": "Передняя плоскость",
+        "photo": "photos/gorky-wheel.jpg",
+        "sha256": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "input": "touch",
+        "returned": 3
+      }
+    },
+    {
+      "phase": "night",
+      "view": 5,
+      "nativeSpot": {
+        "x": 260,
+        "y": 257,
+        "label": "Ограда с аллеи · Секции ограды перед основанием"
+      },
+      "chain": {
+        "pin": 8,
+        "title": "Секции ограды перед основанием",
+        "photo": "gallery/gorky-wheel-fence.jpg",
+        "sha256": "4ca4ee3dccdf60191fd4f331266abfc65d278703be1798b4b30abf395fe531f7",
+        "input": "touch",
+        "returned": 8
+      }
+    }
+  ]
+}

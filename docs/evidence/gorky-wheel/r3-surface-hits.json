@@ -1,0 +1,205 @@
+{
+  "units": "m",
+  "code": "Unsubstituted meshes from branch; camera and projection use the same ground as public viewpoints. Geo measurements describe the model only.",
+  "maxSurfaceErrorM": 1.0863753822048569e-8,
+  "original": [
+    {
+      "view": 2,
+      "target": 3,
+      "aim": [
+        1138.96,
+        402.24,
+        27
+      ],
+      "camera": [
+        1139.6,
+        12.884041599999998,
+        441.4
+      ],
+      "anchorDistanceM": 47.00635694271901,
+      "hit": null,
+      "nDC": [
+        0.024067106950241002,
+        0.1542144412268336
+      ],
+      "expected": "2026 front axle plaque"
+    },
+    {
+      "view": 5,
+      "target": 8,
+      "aim": [
+        1147.35,
+        401.31,
+        1.1
+      ],
+      "camera": [
+        1159.2,
+        13.922057599999999,
+        397.7
+      ],
+      "anchorDistanceM": 12.417216532942273,
+      "hit": {
+        "name": "",
+        "travelM": 31.542884294190703,
+        "xyz": [
+          1129.097989787443,
+          11.747703389345313,
+          406.87031703521905
+        ],
+        "normalOffsetToAnchorM": 19.12566776124843,
+        "meshLocalCenter": [
+          -9,
+          0.0018118498699198071,
+          -6.075
+        ]
+      },
+      "nDC": [
+        -0.23637018421742156,
+        -0.4634772078882045
+      ],
+      "expected": "public-facing fence post"
+    }
+  ],
+  "corrected": [
+    {
+      "view": 2,
+      "target": 3,
+      "aim": [
+        1142.58949185,
+        404.33235,
+        27.99211235
+      ],
+      "camera": [
+        1139.6,
+        12.884041599999998,
+        441.4
+      ],
+      "anchorDistanceM": 45.95216141998098,
+      "hit": {
+        "name": "2026 front axle plaque",
+        "travelM": 45.95216143084474,
+        "xyz": [
+          1142.589491850701,
+          39.87762234559207,
+          404.3323499912362
+        ],
+        "normalOffsetToAnchorM": 1.0863753822048569e-8,
+        "meshLocalCenter": [
+          0,
+          28,
+          5.11
+        ]
+      },
+      "nDC": [
+        0.11857574772957932,
+        0.24213773899694077
+      ],
+      "expected": "2026 front axle plaque"
+    },
+    {
+      "view": 5,
+      "target": 8,
+      "aim": [
+        1150.14485147,
+        396.54980345,
+        0.91428896
+      ],
+      "camera": [
+        1159.2,
+        13.922057599999999,
+        397.7
+      ],
+      "anchorDistanceM": 9.180167872778584,
+      "hit": {
+        "name": "public-facing fence post",
+        "travelM": 9.180167872416012,
+        "xyz": [
+          1150.1448514703577,
+          12.943888305691715,
+          396.54980345004526
+        ],
+        "normalOffsetToAnchorM": 3.6257317590166e-10,
+        "meshLocalCenter": [
+          10.5,
+          0.7014013051160478,
+          7.8
+        ]
+      },
+      "nDC": [
+        0.29370822388448387,
+        -0.5444669954247733
+      ],
+      "expected": "public-facing fence post"
+    },
+    {
+      "view": 8,
+      "target": 9,
+      "aim": [
+        1147.51985147,
+        401.07769378,
+        0.91348836
+      ],
+      "camera": [
+        1159.2,
+        13.922057599999999,
+        397.7
+      ],
+      "anchorDistanceM": 12.203018935332334,
+      "hit": {
+        "name": "public-facing fence post",
+        "travelM": 12.203018935110626,
+        "xyz": [
+          1147.5198514702122,
+          12.883315003526686,
+          401.07769377993844
+        ],
+        "normalOffsetToAnchorM": 2.217083042365046e-10,
+        "meshLocalCenter": [
+          5.25,
+          0.6416877444012236,
+          7.8
+        ]
+      },
+      "nDC": [
+        0.016996826813113323,
+        -0.023493876793519934
+      ],
+      "expected": "public-facing fence post"
+    },
+    {
+      "view": 9,
+      "target": 8,
+      "aim": [
+        1147.50086948,
+        401.12767589,
+        0.91267374
+      ],
+      "camera": [
+        1155.975,
+        13.709885599999991,
+        413.15
+      ],
+      "anchorDistanceM": 14.732033080981543,
+      "hit": {
+        "name": "public-facing fence post",
+        "travelM": 14.732033083360111,
+        "xyz": [
+          1147.5008694786327,
+          12.881855634676898,
+          401.1276758880582
+        ],
+        "normalOffsetToAnchorM": 2.3785696956307037e-9,
+        "meshLocalCenter": [
+          5.25,
+          0.6416877444012236,
+          7.8
+        ]
+      },
+      "nDC": [
+        0.17729562076663116,
+        -0.010135007482949572
+      ],
+      "expected": "public-facing fence post"
+    }
+  ]
+}

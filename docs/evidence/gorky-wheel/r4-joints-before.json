@@ -1,0 +1,676 @@
+{
+  "baseline": true,
+  "units": "model metres, not field measurements",
+  "ties": 72,
+  "tiePlanes": [
+    -1.15,
+    1.15
+  ],
+  "tiesSeated": 0,
+  "capVertices": 1440,
+  "capInteriorMinM": null,
+  "missingGapMinM": 1.8549999999999904,
+  "central": [],
+  "external": [
+    {
+      "planeZ": -4.5,
+      "overlapProbes": 72,
+      "minimumInteriorBothM": 0.07631396353244785
+    },
+    {
+      "planeZ": 4.5,
+      "overlapProbes": 72,
+      "minimumInteriorBothM": 0.07631396353244785
+    }
+  ],
+  "rows": [
+    {
+      "index": 0,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898651,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999989,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 1,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898651,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999989,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 2,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898647,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999904,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 3,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898647,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999904,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 4,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898644,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999998,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 5,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898644,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999998,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 6,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986504,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999975,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 7,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986504,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999975,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 8,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986437,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999989,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 9,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986437,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999989,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 10,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898649,
+      "wholeCapShaftGapLowerBoundM": 1.855000000000005,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 11,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898649,
+      "wholeCapShaftGapLowerBoundM": 1.855000000000005,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 12,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986517,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000046,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 13,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986517,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000046,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 14,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898645,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999962,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 15,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898645,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999962,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 16,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898647,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999958,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 17,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898647,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999958,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 18,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986473,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999967,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 19,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986473,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999967,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 20,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986477,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999998,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 21,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986477,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999998,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 22,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898649,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999998,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 23,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898649,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999998,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 24,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986464,
+      "wholeCapShaftGapLowerBoundM": 1.854999999999997,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 25,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986464,
+      "wholeCapShaftGapLowerBoundM": 1.854999999999997,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 26,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898648,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999909,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 27,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898648,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999909,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 28,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898648,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000015,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 29,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898648,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000015,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 30,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898649,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999989,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 31,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898649,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999989,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 32,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986495,
+      "wholeCapShaftGapLowerBoundM": 1.855000000000002,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 33,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986495,
+      "wholeCapShaftGapLowerBoundM": 1.855000000000002,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 34,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986477,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999998,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 35,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986477,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999998,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 36,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898648,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999935,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 37,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898648,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999935,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 38,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898648,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999927,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 39,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898648,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999927,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 40,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986517,
+      "wholeCapShaftGapLowerBoundM": 1.854999999999993,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 41,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986517,
+      "wholeCapShaftGapLowerBoundM": 1.854999999999993,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 42,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.48430899289865,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999975,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 43,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.48430899289865,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999975,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 44,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986464,
+      "wholeCapShaftGapLowerBoundM": 1.855000000000002,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 45,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986464,
+      "wholeCapShaftGapLowerBoundM": 1.855000000000002,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 46,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986477,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999989,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 47,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986477,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999989,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 48,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986495,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000006,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 49,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986495,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000006,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 50,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898651,
+      "wholeCapShaftGapLowerBoundM": 1.855000000000001,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 51,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898651,
+      "wholeCapShaftGapLowerBoundM": 1.855000000000001,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 52,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986495,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999958,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 53,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986495,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999958,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 54,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898647,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999967,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 55,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898647,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999967,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 56,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986495,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000002,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 57,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986495,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000002,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 58,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.48430899289865,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000015,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 59,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.48430899289865,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000015,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 60,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986464,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999958,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 61,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986464,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999958,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 62,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986464,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999944,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 63,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986464,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999944,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 64,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898649,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000046,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 65,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898649,
+      "wholeCapShaftGapLowerBoundM": 1.8550000000000046,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 66,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898646,
+      "wholeCapShaftGapLowerBoundM": 1.854999999999993,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 67,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.484308992898646,
+      "wholeCapShaftGapLowerBoundM": 1.854999999999993,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 68,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986517,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999989,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 69,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986517,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999989,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 70,
+      "planeZ": -1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986513,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999998,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    },
+    {
+      "index": 71,
+      "planeZ": 1.15,
+      "tipVertices": 20,
+      "closestTipVertexRadiusM": 2.4843089928986513,
+      "wholeCapShaftGapLowerBoundM": 1.8549999999999998,
+      "outerHubAxialSeparationM": 2.98,
+      "minimumCapInteriorM": null
+    }
+  ]
+}
