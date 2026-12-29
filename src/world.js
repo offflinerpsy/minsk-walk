@@ -198,6 +198,12 @@ export function startWorld(canvas, frame, ready, offline = false) {
     flying = !!air
     go(position(x, z, h), position(a, b, t), true)
   }
+  let bridgeWalkDetail = false
+  function setBridgeWalkDetail(active) {
+    if (active === bridgeWalkDetail) return
+    bridgeWalkDetail = active
+    renderer.shadowMap.needsUpdate = true
+  }
   function walkAt({ x, z, heading, pitch, floor }) {
     flying = false
     trip = null
@@ -331,7 +337,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     }
     haze.position.copy(cp)
     move(now / 1000, camera)
-    groundLayer.tick(now / 1000, cp, !!trip)
+    groundLayer.tick(now / 1000, cp, !!trip, bridgeWalkDetail)
     if (
       now - shadowTime >=
       shadowInterval(tier, innerWidth < 750, solarMode, flying || !!trip || offline)
@@ -403,6 +409,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     turn,
     reset,
     camera,
+    setBridgeWalkDetail,
     get flying() {
       return flying
     },

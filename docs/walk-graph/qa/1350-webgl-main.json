@@ -1,0 +1,23 @@
+{
+  "key": "1350-webgl-main",
+  "checks": [
+    "exact viewport at DPR 1",
+    "actual rendering mode",
+    "no page exception"
+  ],
+  "errors": [],
+  "navigator": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.112 Safari/537.36",
+  "viewport": [
+    1350,
+    875,
+    1
+  ],
+  "firstControlMs": 29561.800000000047,
+  "metrics": {
+    "samples": 30,
+    "p95Ms": 10266.300000000003,
+    "meanDrawCalls": 86.76666666666667,
+    "heapBytes": 289496672
+  },
+  "status": "pass"
+}

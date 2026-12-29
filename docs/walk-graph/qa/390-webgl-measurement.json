@@ -1,0 +1,29 @@
+{
+  "key": "390-webgl",
+  "checks": [
+    "exact viewport at DPR 1",
+    "actual rendering mode",
+    "select endpoints station / gates",
+    "share link station",
+    "3D progress on station"
+  ],
+  "errors": [],
+  "navigator": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.112 Safari/537.36",
+  "viewport": [
+    390,
+    844,
+    1
+  ],
+  "firstControlMs": 69580,
+  "metrics": {
+    "samples": 30,
+    "p95Ms": 8666.300000000017,
+    "meanDrawCalls": 61.266666666666666,
+    "heapBytes": 290503891
+  },
+  "samples": [],
+  "status": "fail",
+  "message": "Error: SyntaxError: Identifier 'bar' has already been declared",
+  "buildSha256": "123abb5d132e5601495adcc8c38d082db529001f1b1ac137bb5cb7c4e079f9d6",
+  "note": "Frame sample completed before the browser-check script raised an assertion-context error. Preserve original error. Functional rerun is separate and verifies this same build SHA."
+}

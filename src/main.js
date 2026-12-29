@@ -1,5 +1,6 @@
 import { visitPanel } from './visits.js'
 import { readVisit, visitFor, visitPoster } from './visitData.js'
+import { planner, readPlan } from './routePlanner.js'
 import { tracks } from './trail.js'
 import { walkPanel } from './walkPanel.js'
 import { hasGuide, showGuide } from './guide.js'
@@ -78,6 +79,7 @@ function address(view, position, dir) {
     url.hash = place.id
     for (const key of ['visit', 'angle', 'tab', 'image']) url.searchParams.delete(key)
     url.searchParams.delete('walk')
+    url.searchParams.delete('rgx');url.searchParams.delete('rgz')
     url.searchParams.delete('view')
     url.searchParams.delete('photos')
     if (view) url.searchParams.set('view', view)
@@ -85,6 +87,7 @@ function address(view, position, dir) {
     url.searchParams.delete('back')
     if (trail.active) {
       url.searchParams.set('walk', trail.track.key)
+      const resume=trail.track.planner?.resume;if(resume){url.searchParams.set('rgx',resume[0]);url.searchParams.set('rgz',resume[1])}
       if (Number.isFinite(position)) url.searchParams.set('metres', position.toFixed(1))
       if (dir === -1) url.searchParams.set('back', '1')
     }
@@ -204,6 +207,8 @@ function exitShot() {
   address()
 }
 $('playSquare').onclick = () => enterShot(0, !reduceMotion.matches)
+let lastPlan=null
+function graphCoords() {const q=trail.position(), pose=trail.gaze();if(!pose)return;const c=world?.camera;const x=c?.position.x??pose.x,z=c?.position.z??pose.z,y=c?.position.y??(pose.floor+1.77),heading=c?.rotation.y??pose.heading,pitch=c?.rotation.x??pose.pitch;popup('<section><h2>Моя точка на линии</h2><output id="rgPose">'+[x,y,z,heading,pitch,q.d,q.dir].map(v=>Number(v).toFixed(5)).join(' / ')+'</output><p>X / Y / Z (метры), поворот / наклон (радианы), пройдено (метры), направление. Север сверху на карте.</p></section>','routes')}
 function chooseWalk() {
   const summaries = [
     'Дом правительства, Красный костёл, Главпочтамт, ГУМ и Октябрьская площадь',
@@ -237,7 +242,7 @@ function chooseWalk() {
     )
   })
   popup(
-    '<section><h2>Маршруты пешком</h2>' +
+    '<section><h2>Маршруты пешком</h2><button id="buildOwnRoute">Свой маршрут: выбрать начало и конец</button>' +
       cards.join('') +
       '<button id="showStreet">' +
       icon('play') +
@@ -247,6 +252,7 @@ function chooseWalk() {
       'Проспект за 1 мин 40 с</button></section>',
     'routes',
   )
+  $('buildOwnRoute').onclick=()=>planner({popup,previous:lastPlan,position:world&&!world.flying?[world.camera.position.x,world.camera.position.z]:null,start(track){lastPlan=track.planner;trail.start(null,false,null,track)}})
   $('showStreet').onclick = () => enterShot(0, !reduceMotion.matches, streetTour)
   $('showArchitecture').onclick = () =>
     enterShot(
@@ -379,6 +385,7 @@ const trail = walkPanel({
     address()
   },
 })
+$('rgWhere').onclick=()=>{trail.pause();graphCoords()}
 let resumeVisit = null
 const portal = visitPanel({
   getWorld: () => world,
@@ -393,7 +400,8 @@ const portal = visitPanel({
         const { d, dir } = trail.position(),
           route = trail.track,
           origin = place.id
-        resumeVisit = () => trail.start(origin, dir === -1, d, route)
+        const gaze = trail.gaze()
+        resumeVisit = () => { trail.start(origin, dir === -1, d, route);trail.restoreGaze(gaze) }
       } else if (reel) {
         const { idx, tour, ms } = reel
         resumeVisit = () => {
@@ -902,7 +910,8 @@ $('still').onpointerup = (e) => {
 card()
 // Show the actual point of arrival during the initial geometry build.
 const initialVisit = readVisit(launch)
-const initialTrack = tracks.find((t) => t.key === launch.get('walk'))
+const initialTrack = readPlan(launch) ?? tracks.find((t) => t.key === launch.get('walk'))
+if(initialTrack?.planner)lastPlan=initialTrack.planner
 const streetTour = tours.find((t) => t.key === 'street')
 const firstShot =
   tours.flatMap((t) => t.shots).find((s) => s.id === launch.get('view')) ??
@@ -913,7 +922,7 @@ const poster =
   (firstShot && ASSETS[shotImage(firstShot, phase === 2)]) ||
   (initialTrack &&
     ASSETS[
-      initialTrack.frame(initialTrack.stops.find((s) => s.id === place.id) ?? initialTrack.stops[0]) +
+      initialTrack.staticPhoto ? initialTrack.staticPhoto(initialTrack.stops.find((s)=>s.id===place.id)??initialTrack.stops[0],phase===2) : initialTrack.frame(initialTrack.stops.find((s) => s.id === place.id) ?? initialTrack.stops[0]) +
         (phase === 2 ? '-night' : '') +
         '.webp'
     ]) ||
