@@ -1,0 +1,14 @@
+[1228/204738.700621:INFO:CONSOLE:4700] "geometry", source: local-preview/frames.html (4700)
+[1228/204743.558670:INFO:CONSOLE:4700] "drawing", source: local-preview/frames.html (4700)
+[1228/204745.160501:ERROR:gpu/command_buffer/service/gl_utils.cc:488] [.WebGL-0xe84003a1e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+soles-r3-down-inner 67236
+[1228/204750.903898:ERROR:gpu/command_buffer/service/gl_utils.cc:488] [.WebGL-0xe84003a1e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+soles-r3-down-inner-night 44274
+[1228/204754.177814:ERROR:gpu/command_buffer/service/gl_utils.cc:488] [.WebGL-0xe84003a1e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+soles-r3-down-outer 56944
+[1228/204757.799922:ERROR:gpu/command_buffer/service/gl_utils.cc:488] [.WebGL-0xe84003a1e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+soles-r3-down-outer-night 42506
+soles-r3-up-inner 51000
+soles-r3-up-inner-night 35344
+soles-r3-up-outer 63714
+soles-r3-up-outer-night 44750

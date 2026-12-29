@@ -1,6 +1,7 @@
 import * as T from 'three'
 import { passages, surface } from './geo.js'
 import { halfWidth as h } from './underpasses.js'
+import { stairTreadBlocks } from './underpassTreads.js'
 
 const height = 3.12
 const wall = 0,
@@ -145,17 +146,8 @@ function buildCorridor(c, night, labels) {
   for (const s of stairs) {
     const { count, run, edge, sign, rise, depth, split } = s
     const d = (t) => edge + sign * t
-    // Centre each riser on the smooth walking profile. Half treads
-    // meet the pavement and the hall floor flush at either end.
-    for (let i = 0; i <= count; i++) {
-      const t = i === 0 ? 0 : depth(i) - s.tread / 2,
-        end = i === count ? run : depth(i + 1) - s.tread / 2,
-        y = rise * (1 - i / count)
-      box(d((t + end) / 2), y - 0.15, 0, end - t + 0.001, 0.3, h * 2 + 0.02, 0xa39a92, stone)
-      if (i === count) break
-      const warn = i === 0 || i === count - 1 || i === split
-      box(d(end - 0.029), y + 0.002, 0, 0.048, 0.012, 2 * h - 0.08, warn ? 0xe4be6b : 0x696966)
-    }
+    for (const b of stairTreadBlocks(s))
+      box(b.d, b.y, 0, b.length, b.height, b.width, b.color, b.material === 'stone' ? stone : metal)
     const lip = surface(...xy(d(run))) - floor + 0.81
     box(d(run + 0.148), (height + lip) / 2, 0, 0.315, lip - height, h * 2 + 0.62, 0x89746a, stone)
     box(d(run + 0.148), lip + 0.043, 0, 0.4, 0.09, h * 2 + 0.76, 0xb3a99d, stone)

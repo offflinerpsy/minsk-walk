@@ -1,0 +1,71 @@
+{
+  "buildSHA256": "c9eef756883c15fcc7ccf4e0b74a8ffa429909cc56e1f5f677de86bcbc37b5d7",
+  "screen": [
+    1350,
+    875
+  ],
+  "mode": "fallback",
+  "shots": [
+    {
+      "location": "#gum",
+      "phase": "Время суток · День",
+      "street": false,
+      "top": true,
+      "mode": false,
+      "focus": "",
+      "poster": [
+        1280,
+        800
+      ],
+      "posterSHA256": "14ab637a35154768e9c0213dccf59d2536a38acee1bc8e2aa4a906b56e02c720",
+      "file": "fallback-1350-top-day.jpg",
+      "screenshotSHA256": "8036e9b776fe2fbfc03d913ef8dbd3f1e2356df88cdc21232e6d3906d86c5427"
+    },
+    {
+      "location": "#gum",
+      "phase": "Время суток · Ночь",
+      "street": false,
+      "top": true,
+      "mode": false,
+      "focus": "",
+      "poster": [
+        1280,
+        800
+      ],
+      "posterSHA256": "e31772703ef207d0e027b29a4608be716652719b99bd3af98fa4ad67d42da196",
+      "file": "fallback-1350-top-night.jpg",
+      "screenshotSHA256": "c4b5947df301a2841fdcf6e8e4cc1ce1d47cb917de93e197b87189f8541eec57"
+    },
+    {
+      "location": "#gum",
+      "phase": "Время суток · День",
+      "street": true,
+      "top": false,
+      "mode": false,
+      "focus": "",
+      "poster": [
+        1280,
+        800
+      ],
+      "posterSHA256": "d913a8b726e7ff6001920cf9d5d0ed385dd0ffc2bc15f34d75b6bf95499282b0",
+      "file": "fallback-1350-street-day.jpg",
+      "screenshotSHA256": "fc5723280836f5e36e0bbb7f70105f7e89d593aa6a5137d00352023d91d46c39"
+    },
+    {
+      "location": "#gum",
+      "phase": "Время суток · Ночь",
+      "street": true,
+      "top": false,
+      "mode": false,
+      "focus": "",
+      "poster": [
+        1280,
+        800
+      ],
+      "posterSHA256": "60111df18e088af1afe03b017063374582a15c77460bae2bc6adefdaf07403cd",
+      "file": "fallback-1350-street-night.jpg",
+      "screenshotSHA256": "b04879e86bfa028d409b37a54eb0e69dd45fef32ef293e8c1f9e58f6f01bea02"
+    }
+  ],
+  "exceptions": []
+}

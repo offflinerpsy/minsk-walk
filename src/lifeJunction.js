@@ -1,3 +1,5 @@
+import { createJunctionReplay, phaseAt } from './junctionControl.js'
+
 // Local traffic model at Nezavisimosti × Lenina. The four OSM signal nodes
 // are on the carriageways. Signal poles belong at the right kerb instead.
 // [incoming edge start, signal, axis, modelled pole beside stair opening] in metres, x east and z south.
@@ -13,8 +15,7 @@ const cycle = 36,
 const wrap = (value, period) => value - Math.floor(value / period) * period
 
 export function gumSignal(seconds, axis) {
-  const t = wrap(seconds - (axis * cycle) / 2, cycle)
-  return t < 14 ? 'green' : t < 17 ? 'amber' : 'red'
+  return phaseAt(seconds, axis)
 }
 
 // Integrate one acceleration ramp, cruise, braking and dwell. A lap is
@@ -106,6 +107,7 @@ export function gumStreams(paths) {
             ...actor,
             dir: 1,
             lap,
+            axis, stream: index, channel: i, line: lineAt, half,
             length: line.len,
             speed: line.len / (lap - hold - ramp),
             release: (axis * cycle) / 2 + wave * cycle + row * 0.92 + actor.phase * 0.43,
@@ -120,4 +122,21 @@ export function gumStreams(paths) {
     }
     return { axis, x: px, z: pz, yaw: Math.atan2(-u, -v) }
   })
+}
+
+
+// Reuse the published geometry, lane offsets and deterministic initial pose;
+// subsequent acceleration, braking and entry use each vehicle's actual state.
+export function gumTraffic(paths, speedFactor=1) {
+  const cars=paths.filter(p=>p.controlled).flatMap(p=>p.actors)
+  const seed=cars.map((a,slot)=>{
+    a.junctionSlot=slot
+    return {...a,slot,d:gumDistance(0,a),speed:Math.max(0,(gumDistance(0.01,a)-gumDistance(0,a))*100),limit:a.speed*speedFactor}
+  })
+  let clock=createJunctionReplay(seed),last=-1
+  return seconds=>{
+    if(seconds<last)clock=createJunctionReplay(seed)
+    last=seconds
+    return clock.sample(seconds)
+  }
 }
