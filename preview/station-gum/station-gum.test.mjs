@@ -69,3 +69,17 @@ test('the composed Three scene opens both MAZ door leaves and retains the exact 
  actor.update(0,camera,true,false)
  assert.equal(domain.visible,true);assert.deepEqual(actor.clock.read(),open)
 })
+
+test('the two accepted GUM detail crops retain their exact source and view-specific caption',async()=>{
+ const {createHash}=await import('node:crypto')
+ const v=visitFor('gum')
+ for(const [i,name,sha] of [
+  [4,'entry','51c4d569dd8d202ec65f2fb4a04d9a77a76f6249522136ea2a7e4f33bd7eaa01'],
+  [5,'oculi','d9024373a4c8b5675c508173b3b0e8867ae178cac648a389ea5c82edef14ddc9'],
+ ]){
+  const shot=v.views[i], key='gallery/gum-'+name+'-crop.jpg'
+  assert.equal(shot.compareCrop,key)
+  assert.ok(shot.compareAlt&&v.photos.some(photo=>photo.photo===shot.match))
+  assert.equal(createHash('sha256').update(fs.readFileSync('public/'+key)).digest('hex'),sha)
+ }
+})

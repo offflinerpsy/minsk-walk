@@ -26,6 +26,12 @@ put('data/station-gum-route.json',{key:'preview-station-gum',name:'От вокз
 for(const [a,b] of [['station',2],['gates',6]])for(const shift of ['', '-night']){
  if(!existsSync('public/visits/'+a+'-'+b+shift+'.webp'))throw new Error('missing fallback '+a)
 }
+// Mirror the visit player's actual compareCrop lookup in the offline manifest;
+// the existing visitAssets check must also fail a build if a declared crop is missing.
+ch('tools/build.mjs',s=>sub(s,'  ...v.photos.map((p) => p.photo),',
+  '  ...v.photos.map((p) => p.photo),\n  ...v.views.flatMap((view) => view.compareCrop ? [view.compareCrop] : []),'))
+// A cropped detail needs its own caption; the full-photo caption may say "uncropped".
+ch('src/visits.js',s=>sub(s,'${esc(current.caption)}${crop ?', '${esc(crop ? v.views[angle].compareAlt : current.caption)}${crop ?'))
 copyFileSync('actor.mjs','src/previewTransit.js')
 ch('src/trail.js',s=>{
  s="import preview85 from '../data/station-gum-route.json' with {type:'json'}\n"+s

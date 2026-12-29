@@ -10,7 +10,7 @@ fs.mkdirSync(out,{recursive:true})
 const profile=fs.mkdtempSync(path.join(os.tmpdir(),'mw85-qa-'))
 const mesa=mode==='webgl'&&process.env.MW85_GL==='mesa'
 const glFlags=mesa?['--use-gl=angle','--use-angle=gl-egl','--ignore-gpu-blocklist','--disable-vulkan','--disable-gpu-watchdog']:['--use-angle=swiftshader','--enable-unsafe-swiftshader']
-const b=spawn(chrome,['--no-first-run','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--disable-extensions','--remote-debugging-port=0','--mute-audio','--user-data-dir='+profile,
+const b=spawn(chrome,[...(process.env.MW85_HEADLESS==='1'?['--headless=new']:[]),'--no-first-run','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--disable-extensions','--remote-debugging-port=0','--mute-audio','--user-data-dir='+profile,
  '--window-size='+w+','+h,...(mode==='webgl'?glFlags:['--disable-webgl']),'about:blank'],{stdio:['ignore','ignore','ignore'],env:mesa?{...process.env,LIBGL_ALWAYS_SOFTWARE:'1',GALLIUM_DRIVER:'llvmpipe',EGL_PLATFORM:'surfaceless',LP_NUM_THREADS:'3'}:process.env})
 const sleep=ms=>new Promise(r=>setTimeout(r,ms))
 const assert=(x,msg)=>{if(!x)throw Error(msg)}
@@ -60,6 +60,43 @@ try{
     requestAnimationFrame(cb)
   })`)
   stats.liveCounters=await js("window.__stationGumStats??null")
+ }else if(baseline==='gum-details'){
+  await navigate('?previewStats=1&walk=preview-station-gum#station')
+  await wait("!document.getElementById('trailPanel').hidden",90000)
+  if(mode==='webgl')await wait("document.body.classList.contains('live')&&!!window.__stationGumStats",120000)
+  else assert(!await js("document.body.classList.contains('live')"),'unexpected WebGL')
+  assert(await js("[innerWidth,innerHeight].join('x')")===[w,h].join('x'),'wrong viewport')
+  const state=()=>js("({hash:location.hash,dir:new URLSearchParams(location.search).get('back')==='1'?-1:1,metres:+document.getElementById('trailBar').value,camera:window.__stationGumStats?.camera??null})")
+  await c('#trailMarks button:nth-child(6)');await oneFrame()
+  stats.comparisons=[]; stats.frameMs=[]
+  const photos=[
+   [5,'Перед входом','51c4d569dd8d202ec65f2fb4a04d9a77a76f6249522136ea2a7e4f33bd7eaa01',991,1000,'Svetlov Artem','CC BY 3.0','Увеличенный фрагмент: три арки видны под углом, часть порога закрывают прохожие.'],
+   [6,'Взгляд вверх: круглые окна','d9024373a4c8b5675c508173b3b0e8867ae178cac648a389ea5c82edef14ddc9',940,605,'Homoatrox','CC BY-SA 3.0','Фрагмент верхнего яруса: круглый проём, фигурное обрамление и выступы карниза.']
+  ]
+  for(const [angle,title,sha,pw,ph,credit,lic,caption] of photos){
+   if(angle===6){await c('#trailReverse');await oneFrame()}
+   const before=await state();assert(before.hash==='#gum'&&Math.abs(before.metres-3534.405)<.001,'not at last route stop')
+   await c('#trailPhoto');await wait("!!document.getElementById('openVisit')");await c('#openVisit')
+   await wait("location.search.includes('visit=gum')");await c('[data-camera="'+(angle-1)+'"]')
+   await wait("document.querySelector('#vTitle').textContent==="+JSON.stringify(title))
+   await c('#vPair');await wait("!!document.getElementById('vCredit')&&!document.getElementById('vImage').hidden")
+   const receipt=await js(`(async()=>{const i=document.getElementById('vImage');await i.decode();const uri=i.currentSrc||i.src;
+    if(!uri.startsWith('data:image/jpeg;base64,'))throw Error('crop is not an embedded JPEG');
+    const bytes=Uint8Array.from(atob(uri.slice(uri.indexOf(',')+1)),x=>x.charCodeAt(0)), hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
+    return {srcKind:'data:image/jpeg;base64',w:i.naturalWidth,h:i.naturalHeight,bytes:bytes.length,sha:Array.from(hash,x=>x.toString(16).padStart(2,'0')).join(''),alt:i.alt,caption:document.getElementById('vCredit').innerText,links:[...document.querySelectorAll('#vCredit a')].map(a=>[a.textContent,a.href])}})()`)
+   assert(receipt.sha===sha&&receipt.w===pw&&receipt.h===ph,'decoded crop does not match accepted photograph')
+   assert(receipt.alt===caption&&receipt.caption.includes(caption)&&receipt.caption.includes(credit)&&receipt.caption.includes(lic)&&receipt.caption.includes('Фрагмент оригинала'),'incorrect crop caption or credit')
+   await scr('gum-crop-'+angle+'-'+mode+'-'+width)
+   await c('#vReturn');await wait("document.querySelector('#vTitle').textContent==="+JSON.stringify(title))
+   assert(await js("new URLSearchParams(location.search).get('angle')")===String(angle),'wrong restored comparison angle')
+   await c('#vClose');await wait("!document.querySelector('#trailPanel').hidden");await oneFrame()
+   const after=await state()
+   assert(after.dir===before.dir&&after.hash===before.hash&&after.metres===before.metres,'route return drift')
+   const drift=before.camera&&after.camera?Math.max(...after.camera.map((v,j)=>Math.abs(v-before.camera[j]))):null
+   assert(mode==='static'?drift===null:drift!==null&&drift<.025,'incorrect live/static camera or drift')
+   stats.comparisons.push({angle,title,before,photo:receipt,after,drift})
+  }
+  assert(stats.comparisons[0].before.dir!==stats.comparisons[1].before.dir,'second test must exercise reversed direction')
  }else if(matched){
   await navigate('?previewStats=1&visit=station&angle=2')
   await wait("document.getElementById('vCounter')?.textContent.includes('02 /')",90000)
