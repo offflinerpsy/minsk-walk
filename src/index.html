@@ -63,9 +63,13 @@
 <div id="zoom" class="glass"><button id="up" aria-label="Подняться" data-icon="plus"></button><button id="down" aria-label="Опуститься" data-icon="minus"></button></div>
 <div id="fallback" hidden>Режим видовых точек · WebGL 2 недоступен</div>
 <a id="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© Участники OpenStreetMap</a>
-<section id="atlas" hidden><canvas id="bigmap"></canvas><div id="labels"></div><div id="atlasTop" class="glass"><b>Карта Минска</b><span>Выберите место</span><button class="circle" id="closeMap" aria-label="Закрыть карту" data-icon="x"></button></div>
+<section id="atlas" hidden><canvas id="bigmap"></canvas><div id="labels"></div><div id="atlasTop" class="glass"><b>Карта Минска</b><span>Выберите место</span><button id="openCity79" type="button">Весь Минск</button><button class="circle" id="closeMap" aria-label="Закрыть карту" data-icon="x"></button></div>
 <div id="mapControls" class="glass"><button id="in" aria-label="Приблизить" data-icon="plus"></button><button id="out" aria-label="Отдалить" data-icon="minus"></button><button id="home" aria-label="К моему положению" data-icon="locate"></button></div>
 </section>
+<dialog id="city79" aria-labelledby="city79heading"><header class="c79-head"><div><small>АТЛАС · ОФЛАЙН</small><h2 id="city79heading">Весь Минск</h2></div><button data-c="close" aria-label="Закрыть атлас">Закрыть</button></header>
+<div class="c79-content"><section class="c79-chart"><canvas aria-label="Границы девяти районов и положение выбранного объекта"></canvas><div class="c79-maptools"><button data-c="minus" aria-label="Отдалить">−</button><button data-c="overview">Весь район</button><button data-c="plus" aria-label="Приблизить">+</button></div><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a></section>
+<section class="c79-tools"><label>Поиск по месту или OSM ID<input data-c="query" type="search" placeholder="Улица, парк, ориентир"></label><div class="c79-filters"><label>Район<select data-c="district"></select></label><label>Объекты<select data-c="kind"></select></label><label>Готовность<select data-c="state"></select></label></div>
+<p data-c="stats"></p><section data-c="detail" aria-live="polite"></section><p data-c="count" role="status"></p><div data-c="list"></div><div class="c79-pages"><button data-c="prev">Назад</button><button data-c="next">Ещё</button></div></section></div></dialog>
 <dialog id="dialog"><button id="close" class="circle glass" aria-label="Закрыть" data-icon="x"></button><article id="article"></article></dialog>
 <div id="loading"><b>Мінск</b><span>Собираем город…</span></div>
 </main>

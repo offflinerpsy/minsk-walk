@@ -54,7 +54,7 @@ let fonts = ['latin', 'cyrillic']
   .join('')
 const credits = ['licenses/three.txt', 'licenses/manrope.txt'].map((p) => read(p, 'utf8')).join('\n')
 const css = await transform(
-  read('src/style.css', 'utf8') +
+  read('src/coverage79.css', 'utf8') + '\n' + read('src/style.css', 'utf8') +
     '\n' +
     read('src/guide.css', 'utf8') +
     '\n' +

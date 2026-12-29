@@ -252,6 +252,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     const world = getWorld()
     const blocked =
       document.hidden ||
+      $('city79')?.open ||
       $('dialog').open ||
       !$('atlas').hidden ||
       !$('results').hidden ||

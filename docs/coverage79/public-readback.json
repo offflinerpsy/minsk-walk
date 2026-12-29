@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-29",
+  "base": "https://offflinerpsy.github.io/minsk-walk/",
+  "checks": [
+    {
+      "resource": "index.html",
+      "http": 200,
+      "bytes": 5258345,
+      "SHA256": "9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/visits/station-1.webp",
+      "http": 200,
+      "bytes": 63950,
+      "SHA256": "a87efe277012d7a6c270da215c98108a044ac1a2c013c467904bddc9ab237804",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/visits/station-1-night.webp",
+      "http": 200,
+      "bytes": 41134,
+      "SHA256": "94bde54d893871dea1f7e2e3383fee8d3b46dbe0ac75079cf7689c004a1550bc",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/gallery/station-entrance.jpg",
+      "http": 200,
+      "bytes": 149557,
+      "SHA256": "6ef621885f2363fed4e7cc8debc897c30543a0573a35ba22813ad05474d3dd6e",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/visits/gates-1.webp",
+      "http": 200,
+      "bytes": 85852,
+      "SHA256": "91451a20c51fd40e38c07b7a285faf96935e545210f2f2db71efef7d4259506f",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/visits/gates-1-night.webp",
+      "http": 200,
+      "bytes": 71708,
+      "SHA256": "46238c2b6765fff9bc1d13cc14bd6b6ae68eab416feaa797817a0c0f77a89ec3",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/gallery/gates-emblem.jpg",
+      "http": 200,
+      "bytes": 295062,
+      "SHA256": "4c2e2aed9cb2a38918c9683f623d85286d4c19ab42e3afffebcc0d5ee55fdf6f",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/visits/red-church-1.webp",
+      "http": 200,
+      "bytes": 99854,
+      "SHA256": "007e3508846903b6271af5b932d2867b5094d9ceac59f92701dba401876647f8",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/visits/red-church-1-night.webp",
+      "http": 200,
+      "bytes": 54554,
+      "SHA256": "0480c11f20efd57c508d740a00d0315eb6043cd08517f263bb9ef345e395f450",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/gallery/red-nave.jpg",
+      "http": 200,
+      "bytes": 300245,
+      "SHA256": "a2b7b1ad6cfab5c6481811d03a599eee4c2732972ddd7fa5d3a7ebf13ede744a",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/visits/town-hall-1.webp",
+      "http": 200,
+      "bytes": 50038,
+      "SHA256": "c75c9c9956d20377a04bf7eb6e0d94865b138c6ad7b4d20d121fc61cecb8d6c4",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/visits/town-hall-1-night.webp",
+      "http": 200,
+      "bytes": 42430,
+      "SHA256": "508ae5a98cf803cbeea96be83351e4fb5f73e0a22c089128f1051c4a83514c5a",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/gallery/hall-kramer.jpg",
+      "http": 200,
+      "bytes": 194841,
+      "SHA256": "aa8a3f04a0684c9b67cbec3e5f8f2741ca8afb052e97bbd0ceba0cde9dc984fd",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/visits/opera-1.webp",
+      "http": 200,
+      "bytes": 78882,
+      "SHA256": "a341ce09a18671622f8e45fdad844eb5a9de929ddf00ec7dfde7e6f5c37d6195",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/visits/opera-1-night.webp",
+      "http": 200,
+      "bytes": 34970,
+      "SHA256": "34e5d4d0178233339eb31e9e41ef4110a613cf6292399fd3d54b464b823edd1b",
+      "matchesMainFile": true
+    },
+    {
+      "resource": "public/gallery/opera-portico.jpg",
+      "http": 200,
+      "bytes": 297682,
+      "SHA256": "d1707488788889cfe48112585e35fee737c78ceb427b8391712c7cc1bac88051",
+      "matchesMainFile": true
+    }
+  ]
+}
