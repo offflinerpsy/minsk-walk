@@ -1,0 +1,1982 @@
+{
+  "parent": "c32caa267b9b1d6ec0c94998ecca82ed67899af0",
+  "appSHA256": "f29a5b1bbf952b8aeb9cec41c81601153ce2abacaa5cf1447cbe672f6a2de8c0",
+  "standaloneSHA256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6",
+  "tests": 165,
+  "numericChecks": 180,
+  "oldRepro": "repro-before.json",
+  "profiles": {
+    "390-fallback": {
+      "scenarioCount": 10,
+      "noNeighborRetry": true,
+      "healthyAcademyFeatures": 1031,
+      "frames": {
+        "demo": {
+          "file": "390-fallback-demo-650-missing.jpg",
+          "sha": "9a4a90089040232c55a186e7437d19532805b7407e75e787a86c1e3641f0b1a4"
+        },
+        "healthy": [
+          {
+            "file": "390-fallback-academy650-approach.jpg",
+            "sha": "889e8abe3650c427b866a8d337a3aaa6a0798d65432dc15a1045287ecc3a1774"
+          },
+          {
+            "file": "390-fallback-academy650-direct.jpg",
+            "sha": "b2e3162a7d343c94d5628fcfb79dd3094cd2cfda67a85590cb75638a6878f4d4"
+          }
+        ],
+        "cases": [
+          {
+            "s": 306,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 311.64454278945925,
+              "offset": 0.65,
+              "x": 2400.2924578944644,
+              "z": -1467.884703767556,
+              "dir": 1,
+              "tile": 1,
+              "seam": 2400.0000000578216
+            },
+            "restored": {
+              "s": 306,
+              "x": 2395.5759128286268,
+              "z": -1464.7838867874743,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": 0.65,
+              "way": 42991370,
+              "heading": 79.67772140362808,
+              "y": 12.42697441502464
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-fallback-306-healthy.jpg",
+                "sha": "39a3f1210402813500563867b451427c9b460e5dedba286e6f79ffcee12147f6"
+              },
+              "missingFrame": {
+                "file": "390-fallback-306-404-blocked.jpg",
+                "sha": "cf13d80a2c21f6e2d0edcbf2a2dc3952a318d13977d9adddc139a4916e5c617c"
+              },
+              "parkedFrame": {
+                "file": "390-fallback-306-404-returned-to-boundary.jpg",
+                "sha": "406cef56da244d29d6fa51e9e654f4183242ac267b8bfe46e1d49df5e26abb9b"
+              },
+              "recoveredFrame": {
+                "file": "390-fallback-306-404-restored.jpg",
+                "sha": "39a3f1210402813500563867b451427c9b460e5dedba286e6f79ffcee12147f6"
+              }
+            }
+          },
+          {
+            "s": 306,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 311.64454278945925,
+              "offset": 0.65,
+              "x": 2400.2924578944644,
+              "z": -1467.884703767556,
+              "dir": 1,
+              "tile": 1,
+              "seam": 2400.0000000578216
+            },
+            "restored": {
+              "s": 306,
+              "x": 2395.5759128286268,
+              "z": -1464.7838867874743,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": 0.65,
+              "way": 42991370,
+              "heading": 79.67772140362808,
+              "y": 12.42697441502464
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-fallback-306-healthy.jpg",
+                "sha": "39a3f1210402813500563867b451427c9b460e5dedba286e6f79ffcee12147f6"
+              },
+              "missingFrame": {
+                "file": "390-fallback-306-json-blocked.jpg",
+                "sha": "78717cb792b5c83f0c3bc816dc07033864bf0ccfbae1574153c0e7aef2c2339e"
+              },
+              "parkedFrame": {
+                "file": "390-fallback-306-json-returned-to-boundary.jpg",
+                "sha": "6a6bbe48606696bdbbdc77d253f01dc0de33ecc573ea08b8c5e30b408cf116c7"
+              },
+              "recoveredFrame": {
+                "file": "390-fallback-306-json-restored.jpg",
+                "sha": "39a3f1210402813500563867b451427c9b460e5dedba286e6f79ffcee12147f6"
+              }
+            }
+          },
+          {
+            "s": 324,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              0
+            ],
+            "available": {
+              "s": 311.7663349151611,
+              "offset": -0.6,
+              "x": 2399.7075419324965,
+              "z": -1468.9961022736368,
+              "dir": -1,
+              "tile": 0,
+              "seam": 2399.9999997691393
+            },
+            "restored": {
+              "s": 324,
+              "x": 2409.9299168608527,
+              "z": -1475.716638876626,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": -0.6,
+              "way": 42991370,
+              "heading": 304.6777214036281,
+              "y": 12.605834521835089
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-fallback-324-healthy.jpg",
+                "sha": "858b9ef90319bc9dbfbde2c4eb4c6ea3748bf8cc265e1393c7a4bc2e4e71ff26"
+              },
+              "missingFrame": {
+                "file": "390-fallback-324-404-blocked.jpg",
+                "sha": "abae5fe406bf98628e5ced3c41b8351b865f14a2c9141a3a9ceb7c2c9bddf337"
+              },
+              "parkedFrame": {
+                "file": "390-fallback-324-404-returned-to-boundary.jpg",
+                "sha": "bf0b69f03d567bcfac61cf6c39ad2dbba7a1f41ba35c61f68fe4b3e4490efd94"
+              },
+              "recoveredFrame": {
+                "file": "390-fallback-324-404-restored.jpg",
+                "sha": "858b9ef90319bc9dbfbde2c4eb4c6ea3748bf8cc265e1393c7a4bc2e4e71ff26"
+              }
+            }
+          },
+          {
+            "s": 324,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              0
+            ],
+            "available": {
+              "s": 311.7663349151611,
+              "offset": -0.6,
+              "x": 2399.7075419324965,
+              "z": -1468.9961022736368,
+              "dir": -1,
+              "tile": 0,
+              "seam": 2399.9999997691393
+            },
+            "restored": {
+              "s": 324,
+              "x": 2409.9299168608527,
+              "z": -1475.716638876626,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": -0.6,
+              "way": 42991370,
+              "heading": 304.6777214036281,
+              "y": 12.605834521835089
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-fallback-324-healthy.jpg",
+                "sha": "858b9ef90319bc9dbfbde2c4eb4c6ea3748bf8cc265e1393c7a4bc2e4e71ff26"
+              },
+              "missingFrame": {
+                "file": "390-fallback-324-json-blocked.jpg",
+                "sha": "77f52dd1633f2e7336c52de56bbc2f3b7df9fad1c65b82fd54ed23ad54f5c933"
+              },
+              "parkedFrame": {
+                "file": "390-fallback-324-json-returned-to-boundary.jpg",
+                "sha": "40c1e0fd59b30743b1dc4214b2c476b2810c2bd85d136da6b6d4bba6516d961c"
+              },
+              "recoveredFrame": {
+                "file": "390-fallback-324-json-restored.jpg",
+                "sha": "858b9ef90319bc9dbfbde2c4eb4c6ea3748bf8cc265e1393c7a4bc2e4e71ff26"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-fallback-630-healthy.jpg",
+                "sha": "7863bf750e9c09bb9b6c41e9715bd18ccd1032929b10f8d8621829c430f058c2"
+              },
+              "missingFrame": {
+                "file": "390-fallback-630-404-blocked.jpg",
+                "sha": "2d242cdc1f83aa195b891025fb9816b4299f88cfe663607d89327a7fa81ea0c7"
+              },
+              "parkedFrame": {
+                "file": "390-fallback-630-404-returned-to-boundary.jpg",
+                "sha": "5ad1e65891aab7a3ab9989ef31e94b532e833c9c11beea0d3629a1c4cbf5c6f7"
+              },
+              "recoveredFrame": {
+                "file": "390-fallback-630-404-restored.jpg",
+                "sha": "7863bf750e9c09bb9b6c41e9715bd18ccd1032929b10f8d8621829c430f058c2"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-fallback-630-healthy.jpg",
+                "sha": "7863bf750e9c09bb9b6c41e9715bd18ccd1032929b10f8d8621829c430f058c2"
+              },
+              "missingFrame": {
+                "file": "390-fallback-630-json-blocked.jpg",
+                "sha": "b8a6f2634417a62f92e0c89564854b144e49269ead42d64ae68cdf6622a1aab5"
+              },
+              "parkedFrame": {
+                "file": "390-fallback-630-json-returned-to-boundary.jpg",
+                "sha": "c196fac5a0f02282039fc9907ae512c2054eabb3821c6654b383c52819bc5078"
+              },
+              "recoveredFrame": {
+                "file": "390-fallback-630-json-restored.jpg",
+                "sha": "7863bf750e9c09bb9b6c41e9715bd18ccd1032929b10f8d8621829c430f058c2"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "png",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-fallback-630-healthy.jpg",
+                "sha": "7863bf750e9c09bb9b6c41e9715bd18ccd1032929b10f8d8621829c430f058c2"
+              },
+              "missingFrame": {
+                "file": "390-fallback-630-png-blocked.jpg",
+                "sha": "7f19506c34f097499c36b4149f0af7e4e171b4378e5855496b70046eb090803c"
+              },
+              "parkedFrame": {
+                "file": "390-fallback-630-png-returned-to-boundary.jpg",
+                "sha": "72f79cdc389377a7d2bb99b03f57304f1d37d2c4171f263f4269f6063b017852"
+              },
+              "recoveredFrame": {
+                "file": "390-fallback-630-png-restored.jpg",
+                "sha": "7863bf750e9c09bb9b6c41e9715bd18ccd1032929b10f8d8621829c430f058c2"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-fallback-650-healthy.jpg",
+                "sha": "619f322191f44c1cdb557d29e184b41a9f6167d0356c5ee184474198b4d53137"
+              },
+              "missingFrame": {
+                "file": "390-fallback-650-404-blocked.jpg",
+                "sha": "99f332162fb5574cbfec5579a9655521adb7653ba9a19b2a56f0ec5437495f95"
+              },
+              "parkedFrame": {
+                "file": "390-fallback-650-404-returned-to-boundary.jpg",
+                "sha": "d7709dd191a21fb0a9e8937452b72d3455ada2016be08cf7b5ec11ec7658b462"
+              },
+              "recoveredFrame": {
+                "file": "390-fallback-650-404-restored.jpg",
+                "sha": "619f322191f44c1cdb557d29e184b41a9f6167d0356c5ee184474198b4d53137"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-fallback-650-healthy.jpg",
+                "sha": "619f322191f44c1cdb557d29e184b41a9f6167d0356c5ee184474198b4d53137"
+              },
+              "missingFrame": {
+                "file": "390-fallback-650-json-blocked.jpg",
+                "sha": "25ea1b07c12b79232ce842f17b4b5bb064a2f7c6d01b8f8adb00021becf00ce6"
+              },
+              "parkedFrame": {
+                "file": "390-fallback-650-json-returned-to-boundary.jpg",
+                "sha": "ca86e8d382eb1ea14f7c57f5bc8f95737b3dba0131300a7207e5f9cd97cea869"
+              },
+              "recoveredFrame": {
+                "file": "390-fallback-650-json-restored.jpg",
+                "sha": "619f322191f44c1cdb557d29e184b41a9f6167d0356c5ee184474198b4d53137"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "png",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-fallback-650-healthy.jpg",
+                "sha": "619f322191f44c1cdb557d29e184b41a9f6167d0356c5ee184474198b4d53137"
+              },
+              "missingFrame": {
+                "file": "390-fallback-650-png-blocked.jpg",
+                "sha": "33eb745d1990dda597df192ed9a1075ffdf49855f20e4182f4758f58459fefa4"
+              },
+              "parkedFrame": {
+                "file": "390-fallback-650-png-returned-to-boundary.jpg",
+                "sha": "3b090c325a8f7bb9f308820797f9bbd2789cb79c358f2b3495f9456882d706b1"
+              },
+              "recoveredFrame": {
+                "file": "390-fallback-650-png-restored.jpg",
+                "sha": "619f322191f44c1cdb557d29e184b41a9f6167d0356c5ee184474198b4d53137"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "1350-fallback": {
+      "scenarioCount": 10,
+      "noNeighborRetry": true,
+      "healthyAcademyFeatures": 1031,
+      "frames": {
+        "demo": {
+          "file": "1350-fallback-demo-650-missing.jpg",
+          "sha": "6b0e847bd640b6edf291d3d71ca008ae492f8ce5ed184e1b0c554a3beb529251"
+        },
+        "healthy": [
+          {
+            "file": "1350-fallback-academy650-approach.jpg",
+            "sha": "6b6d4101b1cf994fc7af9aa336dac271ac0b489da5279906a9028c3cd95729fd"
+          },
+          {
+            "file": "1350-fallback-academy650-direct.jpg",
+            "sha": "a150714c559bbb8a9d8d2eb50ab67be378480548cf86e7717d8555612e79f753"
+          }
+        ],
+        "cases": [
+          {
+            "s": 306,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 311.64454278945925,
+              "offset": 0.65,
+              "x": 2400.2924578944644,
+              "z": -1467.884703767556,
+              "dir": 1,
+              "tile": 1,
+              "seam": 2400.0000000578216
+            },
+            "restored": {
+              "s": 306,
+              "x": 2395.5759128286268,
+              "z": -1464.7838867874743,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": 0.65,
+              "way": 42991370,
+              "heading": 79.67772140362808,
+              "y": 12.42697441502464
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-fallback-306-healthy.jpg",
+                "sha": "bd15bdad11cce23a7c268d724fa6bf280957101971634d484ef9ea32b441933a"
+              },
+              "missingFrame": {
+                "file": "1350-fallback-306-404-blocked.jpg",
+                "sha": "353ed24f573f4e8b4a540b3f57a86a795c5aa44c8663f16736f47300ea9a9b1d"
+              },
+              "parkedFrame": {
+                "file": "1350-fallback-306-404-returned-to-boundary.jpg",
+                "sha": "180fec147e89f79affc72190f02f9b0fda9cd60125a10cbaf82eaf2817e99978"
+              },
+              "recoveredFrame": {
+                "file": "1350-fallback-306-404-restored.jpg",
+                "sha": "def6b6cba8df17200111fe0e004c51f05e947dfd6b8897aebfe7530f392ab037"
+              }
+            }
+          },
+          {
+            "s": 306,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 311.64454278945925,
+              "offset": 0.65,
+              "x": 2400.2924578944644,
+              "z": -1467.884703767556,
+              "dir": 1,
+              "tile": 1,
+              "seam": 2400.0000000578216
+            },
+            "restored": {
+              "s": 306,
+              "x": 2395.5759128286268,
+              "z": -1464.7838867874743,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": 0.65,
+              "way": 42991370,
+              "heading": 79.67772140362808,
+              "y": 12.42697441502464
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-fallback-306-healthy.jpg",
+                "sha": "bd15bdad11cce23a7c268d724fa6bf280957101971634d484ef9ea32b441933a"
+              },
+              "missingFrame": {
+                "file": "1350-fallback-306-json-blocked.jpg",
+                "sha": "9fa0c85a3440672aee450631e25e5835ea172b8960aface6f95496fa44396f23"
+              },
+              "parkedFrame": {
+                "file": "1350-fallback-306-json-returned-to-boundary.jpg",
+                "sha": "6ecb87d8488f7018592f9e6f73460d40d1e0970d82a899330de8f0f56c4d6ed5"
+              },
+              "recoveredFrame": {
+                "file": "1350-fallback-306-json-restored.jpg",
+                "sha": "bd15bdad11cce23a7c268d724fa6bf280957101971634d484ef9ea32b441933a"
+              }
+            }
+          },
+          {
+            "s": 324,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              0
+            ],
+            "available": {
+              "s": 311.7663349151611,
+              "offset": -0.6,
+              "x": 2399.7075419324965,
+              "z": -1468.9961022736368,
+              "dir": -1,
+              "tile": 0,
+              "seam": 2399.9999997691393
+            },
+            "restored": {
+              "s": 324,
+              "x": 2409.9299168608527,
+              "z": -1475.716638876626,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": -0.6,
+              "way": 42991370,
+              "heading": 304.6777214036281,
+              "y": 12.605834521835089
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-fallback-324-healthy.jpg",
+                "sha": "489dce66adb6f776d3d34313946af007ce36a15bc42cc959184c39fe32877c25"
+              },
+              "missingFrame": {
+                "file": "1350-fallback-324-404-blocked.jpg",
+                "sha": "bd92530d5eb2cc873f38caf2952120b82fd5cb071eedb7f7bc2d46b9ff6f4929"
+              },
+              "parkedFrame": {
+                "file": "1350-fallback-324-404-returned-to-boundary.jpg",
+                "sha": "cf6450efe423c04074d2c1a6485a617a2fb6b654f2a93ce9b1de9e68d3bf899c"
+              },
+              "recoveredFrame": {
+                "file": "1350-fallback-324-404-restored.jpg",
+                "sha": "8a3cf6de95071e54309f3c890eac111a4765707eb6a4a243de27120e6ea45d03"
+              }
+            }
+          },
+          {
+            "s": 324,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              0
+            ],
+            "available": {
+              "s": 311.7663349151611,
+              "offset": -0.6,
+              "x": 2399.7075419324965,
+              "z": -1468.9961022736368,
+              "dir": -1,
+              "tile": 0,
+              "seam": 2399.9999997691393
+            },
+            "restored": {
+              "s": 324,
+              "x": 2409.9299168608527,
+              "z": -1475.716638876626,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": -0.6,
+              "way": 42991370,
+              "heading": 304.6777214036281,
+              "y": 12.605834521835089
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-fallback-324-healthy.jpg",
+                "sha": "489dce66adb6f776d3d34313946af007ce36a15bc42cc959184c39fe32877c25"
+              },
+              "missingFrame": {
+                "file": "1350-fallback-324-json-blocked.jpg",
+                "sha": "1de2d43031de12e55a28bf8b71b4cea615b98b97249221bd96eef1fc7fc21f34"
+              },
+              "parkedFrame": {
+                "file": "1350-fallback-324-json-returned-to-boundary.jpg",
+                "sha": "7f19c0f6acdf6352bfdf9f1a5fe2b505b960d04512ed42f1792c58c2c2c8ff35"
+              },
+              "recoveredFrame": {
+                "file": "1350-fallback-324-json-restored.jpg",
+                "sha": "489dce66adb6f776d3d34313946af007ce36a15bc42cc959184c39fe32877c25"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-fallback-630-healthy.jpg",
+                "sha": "9653b5251c9c24b5faf7dd0f7e474bf8d71e94f32d18517ffa1e9a32795ab1db"
+              },
+              "missingFrame": {
+                "file": "1350-fallback-630-404-blocked.jpg",
+                "sha": "5d51b4235c28ab810b4fa1d372c19dfcac3641a449f88896bfe1807114e725a4"
+              },
+              "parkedFrame": {
+                "file": "1350-fallback-630-404-returned-to-boundary.jpg",
+                "sha": "e6f158fd98694aeb26f8d0a4bb6874abb6044ca6ad740f39ae2a7572d8192596"
+              },
+              "recoveredFrame": {
+                "file": "1350-fallback-630-404-restored.jpg",
+                "sha": "08c0c1abcbb74e19fd65208c58969ad6d3a29512fc43ada8092d253fd8113d5a"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-fallback-630-healthy.jpg",
+                "sha": "9653b5251c9c24b5faf7dd0f7e474bf8d71e94f32d18517ffa1e9a32795ab1db"
+              },
+              "missingFrame": {
+                "file": "1350-fallback-630-json-blocked.jpg",
+                "sha": "208e440cccaaf8294cd05c39669fd2cd678eb5a3264a2838a54a7d7522988f7b"
+              },
+              "parkedFrame": {
+                "file": "1350-fallback-630-json-returned-to-boundary.jpg",
+                "sha": "c6eb05e6b3936b9f7bb588527484f62ed4aa0c4741a03ce910d53ed59f4c81c5"
+              },
+              "recoveredFrame": {
+                "file": "1350-fallback-630-json-restored.jpg",
+                "sha": "9653b5251c9c24b5faf7dd0f7e474bf8d71e94f32d18517ffa1e9a32795ab1db"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "png",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-fallback-630-healthy.jpg",
+                "sha": "9653b5251c9c24b5faf7dd0f7e474bf8d71e94f32d18517ffa1e9a32795ab1db"
+              },
+              "missingFrame": {
+                "file": "1350-fallback-630-png-blocked.jpg",
+                "sha": "02a137c1e03a352d348e6588df19d17b15971e4273309eec3ae6222bac0e59e5"
+              },
+              "parkedFrame": {
+                "file": "1350-fallback-630-png-returned-to-boundary.jpg",
+                "sha": "2bb323fca9e75fce384c5f833cf1c15157554158eedf80ccbaf7ea86f54769c9"
+              },
+              "recoveredFrame": {
+                "file": "1350-fallback-630-png-restored.jpg",
+                "sha": "9653b5251c9c24b5faf7dd0f7e474bf8d71e94f32d18517ffa1e9a32795ab1db"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-fallback-650-healthy.jpg",
+                "sha": "31452171a3e5d5539849f72eba71aade3087c7ffae92311fbba3323fba8fcd8c"
+              },
+              "missingFrame": {
+                "file": "1350-fallback-650-404-blocked.jpg",
+                "sha": "579fb043019ae6c1f2abdc11bfb5c2d219a36fb1265b8168f845ecf68227b821"
+              },
+              "parkedFrame": {
+                "file": "1350-fallback-650-404-returned-to-boundary.jpg",
+                "sha": "bcc8f36ee15fb5374f478d0e276601e233e36b952370bf7f333669350bfe5553"
+              },
+              "recoveredFrame": {
+                "file": "1350-fallback-650-404-restored.jpg",
+                "sha": "68c8048e713b1b2d1ec78d47db972cd6c8b91b08a2ebcafaf518fe10155f0885"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-fallback-650-healthy.jpg",
+                "sha": "31452171a3e5d5539849f72eba71aade3087c7ffae92311fbba3323fba8fcd8c"
+              },
+              "missingFrame": {
+                "file": "1350-fallback-650-json-blocked.jpg",
+                "sha": "6497dd118a7fabedfd5b123cb91fc55334596c49759ed7f528fd76a2993a7d36"
+              },
+              "parkedFrame": {
+                "file": "1350-fallback-650-json-returned-to-boundary.jpg",
+                "sha": "113a42bef4a7857316cffbd163ce00f2b9b7b959a38b7dce9b1b223d091b3b66"
+              },
+              "recoveredFrame": {
+                "file": "1350-fallback-650-json-restored.jpg",
+                "sha": "31452171a3e5d5539849f72eba71aade3087c7ffae92311fbba3323fba8fcd8c"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "png",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-fallback-650-healthy.jpg",
+                "sha": "31452171a3e5d5539849f72eba71aade3087c7ffae92311fbba3323fba8fcd8c"
+              },
+              "missingFrame": {
+                "file": "1350-fallback-650-png-blocked.jpg",
+                "sha": "cc0e1fbd8cea6d94e5faced5f18dd9dd44ef95e1c5dc8bc18c6ba187c3627a48"
+              },
+              "parkedFrame": {
+                "file": "1350-fallback-650-png-returned-to-boundary.jpg",
+                "sha": "d6e8590bebc1b1a83ce1b89f78f0f8093d653fa06c5fd6dbea69c35bf81fc76c"
+              },
+              "recoveredFrame": {
+                "file": "1350-fallback-650-png-restored.jpg",
+                "sha": "31452171a3e5d5539849f72eba71aade3087c7ffae92311fbba3323fba8fcd8c"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "390-webgl": {
+      "scenarioCount": 10,
+      "noNeighborRetry": true,
+      "healthyAcademyFeatures": 1031,
+      "frames": {
+        "demo": {
+          "file": "390-webgl-demo-650-missing.jpg",
+          "sha": "9d42c2e971f3d9239f8c970cff9a3a636c56c86eda6aec381c8e4e66735b7f77"
+        },
+        "healthy": [
+          {
+            "file": "390-webgl-academy650-approach.jpg",
+            "sha": "3f91e84cb95779a819a6c183888df35cd1fed24fdf2cc5698210cb877b8d0161"
+          },
+          {
+            "file": "390-webgl-academy650-direct.jpg",
+            "sha": "3f91e84cb95779a819a6c183888df35cd1fed24fdf2cc5698210cb877b8d0161"
+          }
+        ],
+        "cases": [
+          {
+            "s": 306,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 311.64454278945925,
+              "offset": 0.65,
+              "x": 2400.2924578944644,
+              "z": -1467.884703767556,
+              "dir": 1,
+              "tile": 1,
+              "seam": 2400.0000000578216
+            },
+            "restored": {
+              "s": 306,
+              "x": 2395.5759128286268,
+              "z": -1464.7838867874743,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": 0.65,
+              "way": 42991370,
+              "heading": 79.67772140362808,
+              "y": 12.42697441502464
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-webgl-306-healthy.jpg",
+                "sha": "3685b10e18579a0258ce86b7f0aaf077b7af9b9f35850945fcb5c29ef97886a7"
+              },
+              "missingFrame": {
+                "file": "390-webgl-306-404-blocked.jpg",
+                "sha": "59460b0b7e0b6e92fd44b473e23792fd4872aeb240f0f02bf773b5b7d65814e6"
+              },
+              "parkedFrame": {
+                "file": "390-webgl-306-404-returned-to-boundary.jpg",
+                "sha": "5f9a47cc9abdfbc398696ea770f6e7fe802a1cac896cacc0e614f80172a7b27f"
+              },
+              "recoveredFrame": {
+                "file": "390-webgl-306-404-restored.jpg",
+                "sha": "3685b10e18579a0258ce86b7f0aaf077b7af9b9f35850945fcb5c29ef97886a7"
+              }
+            }
+          },
+          {
+            "s": 306,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 311.64454278945925,
+              "offset": 0.65,
+              "x": 2400.2924578944644,
+              "z": -1467.884703767556,
+              "dir": 1,
+              "tile": 1,
+              "seam": 2400.0000000578216
+            },
+            "restored": {
+              "s": 306,
+              "x": 2395.5759128286268,
+              "z": -1464.7838867874743,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": 0.65,
+              "way": 42991370,
+              "heading": 79.67772140362808,
+              "y": 12.42697441502464
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-webgl-306-healthy.jpg",
+                "sha": "3685b10e18579a0258ce86b7f0aaf077b7af9b9f35850945fcb5c29ef97886a7"
+              },
+              "missingFrame": {
+                "file": "390-webgl-306-json-blocked.jpg",
+                "sha": "6c9f648cdeda9b71a33e707710d3d023299aa9e1b2a0ee567f3330908272d6ea"
+              },
+              "parkedFrame": {
+                "file": "390-webgl-306-json-returned-to-boundary.jpg",
+                "sha": "8930313af3a38e876950ca6ae55a63e3409cc66177e180e0e72a2642ef824688"
+              },
+              "recoveredFrame": {
+                "file": "390-webgl-306-json-restored.jpg",
+                "sha": "3685b10e18579a0258ce86b7f0aaf077b7af9b9f35850945fcb5c29ef97886a7"
+              }
+            }
+          },
+          {
+            "s": 324,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              0
+            ],
+            "available": {
+              "s": 311.7663349151611,
+              "offset": -0.6,
+              "x": 2399.7075419324965,
+              "z": -1468.9961022736368,
+              "dir": -1,
+              "tile": 0,
+              "seam": 2399.9999997691393
+            },
+            "restored": {
+              "s": 324,
+              "x": 2409.9299168608527,
+              "z": -1475.716638876626,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": -0.6,
+              "way": 42991370,
+              "heading": 304.6777214036281,
+              "y": 12.605834521835089
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-webgl-324-healthy.jpg",
+                "sha": "857951f964161acd8807c3d24b6d73cd6af0071517b2c6035402e4e1ba58df3a"
+              },
+              "missingFrame": {
+                "file": "390-webgl-324-404-blocked.jpg",
+                "sha": "5fbcc6b860975b1d772255b6f76e06229b29a97452e8000d65146b3912959055"
+              },
+              "parkedFrame": {
+                "file": "390-webgl-324-404-returned-to-boundary.jpg",
+                "sha": "89c519881e29426c223d0878786ea77db889cd5d945dd9c71249d2bd158ea26a"
+              },
+              "recoveredFrame": {
+                "file": "390-webgl-324-404-restored.jpg",
+                "sha": "857951f964161acd8807c3d24b6d73cd6af0071517b2c6035402e4e1ba58df3a"
+              }
+            }
+          },
+          {
+            "s": 324,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              0
+            ],
+            "available": {
+              "s": 311.7663349151611,
+              "offset": -0.6,
+              "x": 2399.7075419324965,
+              "z": -1468.9961022736368,
+              "dir": -1,
+              "tile": 0,
+              "seam": 2399.9999997691393
+            },
+            "restored": {
+              "s": 324,
+              "x": 2409.9299168608527,
+              "z": -1475.716638876626,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": -0.6,
+              "way": 42991370,
+              "heading": 304.6777214036281,
+              "y": 12.605834521835089
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-webgl-324-healthy.jpg",
+                "sha": "857951f964161acd8807c3d24b6d73cd6af0071517b2c6035402e4e1ba58df3a"
+              },
+              "missingFrame": {
+                "file": "390-webgl-324-json-blocked.jpg",
+                "sha": "60868c71958b8855d66f9634c7a2b23eb80e90ecc0e76c509741abaa2facde7f"
+              },
+              "parkedFrame": {
+                "file": "390-webgl-324-json-returned-to-boundary.jpg",
+                "sha": "ad2a379cdbeab457e44b91df64d6bd9bae9ddfee4183b2a36c22fcae5c111e9b"
+              },
+              "recoveredFrame": {
+                "file": "390-webgl-324-json-restored.jpg",
+                "sha": "857951f964161acd8807c3d24b6d73cd6af0071517b2c6035402e4e1ba58df3a"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-webgl-630-healthy.jpg",
+                "sha": "28b2a61cceaded1b2b210f6273eb55e2006b46454a6b45abd1aeff46a1b27a07"
+              },
+              "missingFrame": {
+                "file": "390-webgl-630-404-blocked.jpg",
+                "sha": "a41e5932c48ca0484bd3559e3693c67311548385d3e9f7cc7127eb578faf0490"
+              },
+              "parkedFrame": {
+                "file": "390-webgl-630-404-returned-to-boundary.jpg",
+                "sha": "c97ea92a5e4bb23f05324ae0c150ed33ecc3910e3046cf4443e889ef00b67792"
+              },
+              "recoveredFrame": {
+                "file": "390-webgl-630-404-restored.jpg",
+                "sha": "28b2a61cceaded1b2b210f6273eb55e2006b46454a6b45abd1aeff46a1b27a07"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-webgl-630-healthy.jpg",
+                "sha": "28b2a61cceaded1b2b210f6273eb55e2006b46454a6b45abd1aeff46a1b27a07"
+              },
+              "missingFrame": {
+                "file": "390-webgl-630-json-blocked.jpg",
+                "sha": "665f456e772aad13fa7a77d9eb0321d772442bca6495c07520c8456bc4e2e6e2"
+              },
+              "parkedFrame": {
+                "file": "390-webgl-630-json-returned-to-boundary.jpg",
+                "sha": "c01bba75398b381b351c8324f3ad4d508f274650e3f956686def51df79d748e3"
+              },
+              "recoveredFrame": {
+                "file": "390-webgl-630-json-restored.jpg",
+                "sha": "28b2a61cceaded1b2b210f6273eb55e2006b46454a6b45abd1aeff46a1b27a07"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "png",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-webgl-630-healthy.jpg",
+                "sha": "28b2a61cceaded1b2b210f6273eb55e2006b46454a6b45abd1aeff46a1b27a07"
+              },
+              "missingFrame": {
+                "file": "390-webgl-630-png-blocked.jpg",
+                "sha": "37fcb800da7249bb262024189b5ae7a4af948fd28cab080a966a3ead60a37f2d"
+              },
+              "parkedFrame": {
+                "file": "390-webgl-630-png-returned-to-boundary.jpg",
+                "sha": "e6e145340578cf7cf9acdb97d15e7dff125e7ef0bbf704da8781377d3022d5e1"
+              },
+              "recoveredFrame": {
+                "file": "390-webgl-630-png-restored.jpg",
+                "sha": "28b2a61cceaded1b2b210f6273eb55e2006b46454a6b45abd1aeff46a1b27a07"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-webgl-650-healthy.jpg",
+                "sha": "56961d04dd578676c4e4adb1796265d68080d4a505548b1ed468f59e8617609b"
+              },
+              "missingFrame": {
+                "file": "390-webgl-650-404-blocked.jpg",
+                "sha": "f254ee0de3ce513987db5b7bad37e7421468f14b3bb067953ab3401929a9178f"
+              },
+              "parkedFrame": {
+                "file": "390-webgl-650-404-returned-to-boundary.jpg",
+                "sha": "470230e630c90fe10df9345baf8de5c62e49829e58c348fed133ec414cbe67fe"
+              },
+              "recoveredFrame": {
+                "file": "390-webgl-650-404-restored.jpg",
+                "sha": "56961d04dd578676c4e4adb1796265d68080d4a505548b1ed468f59e8617609b"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-webgl-650-healthy.jpg",
+                "sha": "56961d04dd578676c4e4adb1796265d68080d4a505548b1ed468f59e8617609b"
+              },
+              "missingFrame": {
+                "file": "390-webgl-650-json-blocked.jpg",
+                "sha": "c171ca69feaea0ebceb18f9e61795b5d0ad189d4d07e1ddd5391bda320ea2da7"
+              },
+              "parkedFrame": {
+                "file": "390-webgl-650-json-returned-to-boundary.jpg",
+                "sha": "8639a8ab79bba8fe3366ba8d10fd6ee8fcef2fdeea21f118370eaad22452ab1c"
+              },
+              "recoveredFrame": {
+                "file": "390-webgl-650-json-restored.jpg",
+                "sha": "56961d04dd578676c4e4adb1796265d68080d4a505548b1ed468f59e8617609b"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "png",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "390-webgl-650-healthy.jpg",
+                "sha": "56961d04dd578676c4e4adb1796265d68080d4a505548b1ed468f59e8617609b"
+              },
+              "missingFrame": {
+                "file": "390-webgl-650-png-blocked.jpg",
+                "sha": "b4d37e6ac0c5287229c35e87acad6c59fad3813b098181226eca5b18923b6834"
+              },
+              "parkedFrame": {
+                "file": "390-webgl-650-png-returned-to-boundary.jpg",
+                "sha": "17c1bf60341d6b0b5d1bb335a4e98c5281cae9877cfe89606fa6cdc42e5268d8"
+              },
+              "recoveredFrame": {
+                "file": "390-webgl-650-png-restored.jpg",
+                "sha": "56961d04dd578676c4e4adb1796265d68080d4a505548b1ed468f59e8617609b"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "1350-webgl": {
+      "scenarioCount": 10,
+      "noNeighborRetry": true,
+      "healthyAcademyFeatures": 1031,
+      "frames": {
+        "demo": {
+          "file": "1350-webgl-demo-650-missing.jpg",
+          "sha": "4da73ccd80d866510439aeb7c539b524537602322121a19480c5ffc555429a62"
+        },
+        "healthy": [
+          {
+            "file": "1350-webgl-academy650-approach.jpg",
+            "sha": "287bc20b6d5d55f219fb9f3caa1ebf169ef735cf0b0dbec5614936d38713ef7a"
+          },
+          {
+            "file": "1350-webgl-academy650-direct.jpg",
+            "sha": "287bc20b6d5d55f219fb9f3caa1ebf169ef735cf0b0dbec5614936d38713ef7a"
+          }
+        ],
+        "cases": [
+          {
+            "s": 306,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 311.64454278945925,
+              "offset": 0.65,
+              "x": 2400.2924578944644,
+              "z": -1467.884703767556,
+              "dir": 1,
+              "tile": 1,
+              "seam": 2400.0000000578216
+            },
+            "restored": {
+              "s": 306,
+              "x": 2395.5759128286268,
+              "z": -1464.7838867874743,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": 0.65,
+              "way": 42991370,
+              "heading": 79.67772140362808,
+              "y": 12.42697441502464
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-webgl-306-healthy.jpg",
+                "sha": "8e670eaedc40b12de7fa9fc086e1c755ca0573c4dc80a0e05173663e8512df05"
+              },
+              "missingFrame": {
+                "file": "1350-webgl-306-404-blocked.jpg",
+                "sha": "a1088a5fbd7e9ffc5bc89228f6b4bb17bd03b6c4cda63ce3c0a6aa3ed102dd03"
+              },
+              "parkedFrame": {
+                "file": "1350-webgl-306-404-returned-to-boundary.jpg",
+                "sha": "9e2eefb75f7a35981121ddd06510420d0809c55ae193ded8188298fd0822fe2b"
+              },
+              "recoveredFrame": {
+                "file": "1350-webgl-306-404-restored.jpg",
+                "sha": "965c6b1034fd89c935d7bd01be15a4f909c842404ca272389704b837fbc310bd"
+              }
+            }
+          },
+          {
+            "s": 306,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 311.64454278945925,
+              "offset": 0.65,
+              "x": 2400.2924578944644,
+              "z": -1467.884703767556,
+              "dir": 1,
+              "tile": 1,
+              "seam": 2400.0000000578216
+            },
+            "restored": {
+              "s": 306,
+              "x": 2395.5759128286268,
+              "z": -1464.7838867874743,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": 0.65,
+              "way": 42991370,
+              "heading": 79.67772140362808,
+              "y": 12.42697441502464
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-webgl-306-healthy.jpg",
+                "sha": "8e670eaedc40b12de7fa9fc086e1c755ca0573c4dc80a0e05173663e8512df05"
+              },
+              "missingFrame": {
+                "file": "1350-webgl-306-json-blocked.jpg",
+                "sha": "2e8526788607279a0445ee62659e5331735e5c3b54817a0854575e9ed0b79d15"
+              },
+              "parkedFrame": {
+                "file": "1350-webgl-306-json-returned-to-boundary.jpg",
+                "sha": "7bfbf40ce5ffcb028a007f0dd7d699bfdabbd69545545c78455d0dfa9a2aac6b"
+              },
+              "recoveredFrame": {
+                "file": "1350-webgl-306-json-restored.jpg",
+                "sha": "8e670eaedc40b12de7fa9fc086e1c755ca0573c4dc80a0e05173663e8512df05"
+              }
+            }
+          },
+          {
+            "s": 324,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              0
+            ],
+            "available": {
+              "s": 311.7663349151611,
+              "offset": -0.6,
+              "x": 2399.7075419324965,
+              "z": -1468.9961022736368,
+              "dir": -1,
+              "tile": 0,
+              "seam": 2399.9999997691393
+            },
+            "restored": {
+              "s": 324,
+              "x": 2409.9299168608527,
+              "z": -1475.716638876626,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": -0.6,
+              "way": 42991370,
+              "heading": 304.6777214036281,
+              "y": 12.605834521835089
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-webgl-324-healthy.jpg",
+                "sha": "bccde060a504c23a36596a28e480b81255b3fb3a350e9a19af6ce55807387900"
+              },
+              "missingFrame": {
+                "file": "1350-webgl-324-404-blocked.jpg",
+                "sha": "35d2182dbbb0d507d01b05fb56dafdc3bd5a87a56387869c52c1df1dbdf6b7c7"
+              },
+              "parkedFrame": {
+                "file": "1350-webgl-324-404-returned-to-boundary.jpg",
+                "sha": "6bba41d44536d1ff585e3b08345622565389d99abc5bf837350c3580e724bf6e"
+              },
+              "recoveredFrame": {
+                "file": "1350-webgl-324-404-restored.jpg",
+                "sha": "bb3f65db3fb50f3fc4cd06d2aae104a7de47b6a42b236467bf3f8052911d7943"
+              }
+            }
+          },
+          {
+            "s": 324,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              0
+            ],
+            "available": {
+              "s": 311.7663349151611,
+              "offset": -0.6,
+              "x": 2399.7075419324965,
+              "z": -1468.9961022736368,
+              "dir": -1,
+              "tile": 0,
+              "seam": 2399.9999997691393
+            },
+            "restored": {
+              "s": 324,
+              "x": 2409.9299168608527,
+              "z": -1475.716638876626,
+              "u": 0.8355938189794773,
+              "v": -0.5493477675237177,
+              "offset": -0.6,
+              "way": 42991370,
+              "heading": 304.6777214036281,
+              "y": 12.605834521835089
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-webgl-324-healthy.jpg",
+                "sha": "bccde060a504c23a36596a28e480b81255b3fb3a350e9a19af6ce55807387900"
+              },
+              "missingFrame": {
+                "file": "1350-webgl-324-json-blocked.jpg",
+                "sha": "7aa4b6ae433cdc0e1bd3e5e1c4fca5febef028bdf7dad4dbdb3a83a1b1c41510"
+              },
+              "parkedFrame": {
+                "file": "1350-webgl-324-json-returned-to-boundary.jpg",
+                "sha": "cf9f5562a1890789bb34a928f7f1d936a515b4542e60a974efe3e83a340ec77c"
+              },
+              "recoveredFrame": {
+                "file": "1350-webgl-324-json-restored.jpg",
+                "sha": "bccde060a504c23a36596a28e480b81255b3fb3a350e9a19af6ce55807387900"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-webgl-630-healthy.jpg",
+                "sha": "e8660bfaa6b217ca833a3cf68fc940fb02293f4a564a72218814f7a1b3eaf3ae"
+              },
+              "missingFrame": {
+                "file": "1350-webgl-630-404-blocked.jpg",
+                "sha": "033d8e27e8938e82a32dbe192aaa77dca31060697eedaf1823b3bc4f1e7652aa"
+              },
+              "parkedFrame": {
+                "file": "1350-webgl-630-404-returned-to-boundary.jpg",
+                "sha": "3eaa1997e9f30a2385517c0d4d90c5b7e5b054a0251247c516a91b1cd5165cf4"
+              },
+              "recoveredFrame": {
+                "file": "1350-webgl-630-404-restored.jpg",
+                "sha": "aebdc6fc224035852552fa45a26b568df8ee516ada266dbb87b671a5b5f74d4a"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-webgl-630-healthy.jpg",
+                "sha": "e8660bfaa6b217ca833a3cf68fc940fb02293f4a564a72218814f7a1b3eaf3ae"
+              },
+              "missingFrame": {
+                "file": "1350-webgl-630-json-blocked.jpg",
+                "sha": "f09f5ebd5eee914557d9b23de228c505635e822d2a4aaaefde09cfc516566e73"
+              },
+              "parkedFrame": {
+                "file": "1350-webgl-630-json-returned-to-boundary.jpg",
+                "sha": "148add93de1ee9d501c33b7da327f23e80c9971998c5705990c0bf03d08006ca"
+              },
+              "recoveredFrame": {
+                "file": "1350-webgl-630-json-restored.jpg",
+                "sha": "e8660bfaa6b217ca833a3cf68fc940fb02293f4a564a72218814f7a1b3eaf3ae"
+              }
+            }
+          },
+          {
+            "s": 630,
+            "kind": "png",
+            "tilesWhileBlocked": [
+              2
+            ],
+            "available": {
+              "s": 643.8905654907227,
+              "offset": 0.68,
+              "x": 2680.3142211756267,
+              "z": -1645.7351592008292,
+              "dir": 1,
+              "tile": 2,
+              "seam": 2680.0000003613113
+            },
+            "restored": {
+              "s": 630,
+              "x": 2667.8436360333667,
+              "z": -1639.6169637265327,
+              "u": 0.8977737551857669,
+              "v": -0.4404569042479033,
+              "offset": 0.68,
+              "way": 413192382,
+              "heading": 134.8669629437993,
+              "y": 14.610242169895367
+            },
+            "light": "day",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-webgl-630-healthy.jpg",
+                "sha": "e8660bfaa6b217ca833a3cf68fc940fb02293f4a564a72218814f7a1b3eaf3ae"
+              },
+              "missingFrame": {
+                "file": "1350-webgl-630-png-blocked.jpg",
+                "sha": "5b37129628240aa99a108b6a198f8b32f749967dfc4f3ee9ea025ff953fc86e1"
+              },
+              "parkedFrame": {
+                "file": "1350-webgl-630-png-returned-to-boundary.jpg",
+                "sha": "308d67553a58b3a850eb10ab8728f452b231fcb48aa79518ce9c3cf38144e6c6"
+              },
+              "recoveredFrame": {
+                "file": "1350-webgl-630-png-restored.jpg",
+                "sha": "e8660bfaa6b217ca833a3cf68fc940fb02293f4a564a72218814f7a1b3eaf3ae"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "404",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-webgl-650-healthy.jpg",
+                "sha": "0913b2fc146915c54896fcbe0145d1b69976036d768c769c098e7c81f8427ead"
+              },
+              "missingFrame": {
+                "file": "1350-webgl-650-404-blocked.jpg",
+                "sha": "94e0ca5a97132a0c8e7063f8301a6fc258b4bfb496a47b98ec4f872ac15bc0d7"
+              },
+              "parkedFrame": {
+                "file": "1350-webgl-650-404-returned-to-boundary.jpg",
+                "sha": "5502e4697f7de1f50877be7409aa7e19d17341717ebba08fa8c9713494141a81"
+              },
+              "recoveredFrame": {
+                "file": "1350-webgl-650-404-restored.jpg",
+                "sha": "efcd671737908ed1165efd2e2baa3c1eeb9fe2b02a288e836b2d1a6571aebb54"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "json",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-webgl-650-healthy.jpg",
+                "sha": "0913b2fc146915c54896fcbe0145d1b69976036d768c769c098e7c81f8427ead"
+              },
+              "missingFrame": {
+                "file": "1350-webgl-650-json-blocked.jpg",
+                "sha": "6e1f0abd74f1ab4b06439b294f3fcea3d2fcd315af1ddfc71d2248a131a8f91f"
+              },
+              "parkedFrame": {
+                "file": "1350-webgl-650-json-returned-to-boundary.jpg",
+                "sha": "211ccfffabf7437f4d637ff030bfaa6d2056d56a3340f828ba8e6c415703d794"
+              },
+              "recoveredFrame": {
+                "file": "1350-webgl-650-json-restored.jpg",
+                "sha": "0913b2fc146915c54896fcbe0145d1b69976036d768c769c098e7c81f8427ead"
+              }
+            }
+          },
+          {
+            "s": 650,
+            "kind": "png",
+            "tilesWhileBlocked": [
+              1
+            ],
+            "available": {
+              "s": 643.8676070213318,
+              "offset": -0.7,
+              "x": 2679.6857791364855,
+              "z": -1646.9639747666315,
+              "dir": -1,
+              "tile": 1,
+              "seam": 2679.999999950801
+            },
+            "restored": {
+              "s": 650,
+              "x": 2685.2200670800685,
+              "z": -1649.6621315054142,
+              "u": 0.9129239720931409,
+              "v": -0.4081296622124915,
+              "offset": -0.7,
+              "way": 1441498575,
+              "heading": 175.91260286042757,
+              "y": 15.74902579741717
+            },
+            "light": "night",
+            "sceneOutsideHudIdentical": true,
+            "frames": {
+              "good": {
+                "file": "1350-webgl-650-healthy.jpg",
+                "sha": "0913b2fc146915c54896fcbe0145d1b69976036d768c769c098e7c81f8427ead"
+              },
+              "missingFrame": {
+                "file": "1350-webgl-650-png-blocked.jpg",
+                "sha": "851cc969c879e18972524d257ec7289e4b2abb7b360db7fd5b4ef39846fd350a"
+              },
+              "parkedFrame": {
+                "file": "1350-webgl-650-png-returned-to-boundary.jpg",
+                "sha": "b59a07e73dcff9cf13af9f3142e41372f17a927ea4f2fd09f7a228154648b28d"
+              },
+              "recoveredFrame": {
+                "file": "1350-webgl-650-png-restored.jpg",
+                "sha": "0913b2fc146915c54896fcbe0145d1b69976036d768c769c098e7c81f8427ead"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

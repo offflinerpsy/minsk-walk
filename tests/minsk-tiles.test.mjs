@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createHash} from 'node:crypto';
-import {TileWalk,heightOf,validate,insidePoly,restoreView,shareView} from '../src/minsk-tiles/core.js';
+import {TileWalk,heightOf,validate,insidePoly,restoreView,shareView,viewState} from '../src/minsk-tiles/core.js';
 const root=new URL('../data/minsk-tiles/',import.meta.url),load=name=>fs.readFileSync(new URL(name,root)),m=JSON.parse(load('manifest.json'));
 const tiles=m.tiles.map(r=>JSON.parse(load(r.file))),boot=async(read=r=>Promise.resolve(tiles[r.id]))=>{const w=new TileWalk(m,read);w.schedule();await w.settle();return w;};
 test('3 disjoint boxes, fixed OSM/DEM, actual shared OSM node chain, no remote tiles',()=>{assert.equal(m.tiles.length,3);assert.equal(m.tiles[0].box[2],m.tiles[1].box[0]);assert.equal(m.tiles[1].box[2],m.tiles[2].box[0]);
@@ -56,4 +56,47 @@ test('forward and lateral movement share the view direction and can retreat on b
   w.yaw+=180;assert(w.move(.22));assert((w.s-p.s)*Math.sign(before)>0);
   assert(Math.abs(w.s-p.s-.22*Math.sign(before))<1e-8);
  }
+});
+
+test('a missing current strip retains the exact saved link and offers only a verified explicit boundary',async()=>{
+ for(const [s,tile,neighbor,dir,offset] of [[306,0,1,1,1.6],[324,1,0,-1,-1.6],[630,1,2,1,.7],[650,2,1,-1,-.7]])for(const kind of ['404','invalid']){
+  let ok=false;
+  const w=new TileWalk(m,r=>{
+   if(r.id!==tile||ok)return tiles[r.id];
+   if(kind==='404')throw Error('HTTP 404');
+   return {...tiles[r.id],v:'wrong'};
+  });
+  const q=new URLSearchParams({s,offset,yaw:110,light:'night'});
+  restoreView(w,q);w.schedule();await w.settle();
+  const original=viewState(w),saved=w.preserveLink(),blocked=w.pose();
+  assert.equal(saved.tile,tile);assert.deepEqual([...w.loaded.keys()],[neighbor]);assert.equal(blocked.y,null);assert.equal(w.usable(),false);
+  assert.equal(w.step(dir*4),false);assert.equal(w.move(2,.1),false);assert.deepEqual(w.pose(),blocked);
+  const boundary=w.availableBoundary();assert.equal(boundary.dir,dir);assert.equal(boundary.tile,neighbor);
+  assert.equal(w.goToAvailable(),true);assert.equal(w.usable(),true);assert.equal(w.tileAt(w.pose().x),neighbor);
+  assert.equal(w.pose().s,boundary.s);assert.equal(w.day,false);assert(Math.abs(w.pose().x-boundary.seam)<4);
+  assert.equal(w.goToAvailable(),false);const boundaryS=w.s;
+  assert(w.move(1.1));assert((w.s-boundaryS)*dir>1.09);const last=viewState(w);
+  assert.equal(await w.retrySaved(),false);assert.deepEqual(viewState(w),last);assert(w.usable());assert.equal(w.savedFailure,saved);
+  ok=true;assert.equal(await w.retrySaved(),true);assert.deepEqual(viewState(w),original);assert.equal(w.savedFailure,null);
+  const ref=await boot();restoreView(ref,q);ref.schedule();await ref.settle();
+  assert.deepEqual(w.pose(),ref.pose());assert.deepEqual([...w.features().keys()],[...ref.features().keys()]);
+ }
+});
+test('saved view with no adjacent readable strip provides no artificial movement or boundary',async()=>{
+ let allowed=false;const w=new TileWalk(m,r=>{if(allowed)return tiles[r.id];throw Error('HTTP 404');});
+ restoreView(w,new URLSearchParams('s=650&offset=-0.8&yaw=110'));w.schedule();await w.settle();
+ w.preserveLink();const a=viewState(w);assert.equal(w.availableBoundary(),null);assert.equal(w.goToAvailable(),false);
+ assert.equal(await w.retrySaved(),false);assert.deepEqual(viewState(w),a);assert.equal(w.usable(),false);
+ allowed=true;assert.equal(await w.retrySaved(),true);assert.equal(w.usable(),true);assert.deepEqual(viewState(w),a);assert.equal(w.features().size,1031);
+});
+test('explicit retry does not expose already read target before its transaction settles',async()=>{
+ let allowed=false,release;const w=new TileWalk(m,r=>{
+  if(!allowed)throw Error('HTTP 404');if(r.id===2)return tiles[r.id];
+  return new Promise(ok=>{release=()=>ok(tiles[r.id]);});
+ });
+ restoreView(w,new URLSearchParams('s=650&offset=0.7&yaw=110&light=night'));w.schedule();await w.settle();
+ w.preserveLink();allowed=true;const ready=w.retrySaved();
+ for(let i=0;i<50&&!w.support();i++)await Promise.resolve();
+ assert(w.support());assert(!w.usable());assert(w.restoring);assert.equal(w.goToAvailable(),false);
+ release();assert(await ready);assert(w.usable());assert(!w.restoring);assert.equal(w.offset,.7);assert(!w.day);
 });

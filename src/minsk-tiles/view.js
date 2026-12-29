@@ -26,7 +26,7 @@ export class View{
    geometry.setAttribute('position',new BufferAttribute(new Float32Array(pos),3));geometry.setAttribute('color',new BufferAttribute(new Float32Array(col),3));geometry.setAttribute('uv',new BufferAttribute(new Float32Array(uv),2));this.mesh=new Mesh(geometry,mats);this.scene.add(this.mesh);}
 
  }
- render(){const p=this.walk.pose();if(p.y===null)return;this.bake();const day=this.walk.day,key=[p.x.toFixed(2),p.z.toFixed(2),p.y.toFixed(2),p.heading.toFixed(2),day,this.gen,this.w,this.h].join(':');if(this.key===key)return;this.key=key;
+ render(){if(!this.walk.usable())return;const p=this.walk.pose();if(p.y===null)return;this.bake();const day=this.walk.day,key=[p.x.toFixed(2),p.z.toFixed(2),p.y.toFixed(2),p.heading.toFixed(2),day,this.gen,this.w,this.h].join(':');if(this.key===key)return;this.key=key;
   const rad=p.heading*Math.PI/180,sn=Math.sin(rad),cs=Math.cos(rad),night=!day;
   if(this.renderer){const sky=day?0xb8d8df:0x223349;this.scene.background=new Color(sky);this.scene.fog=new Fog(sky,120,700);for(const m of this.mesh.material)m.color.set(day?0xffffff:0x849cbb);
    this.cam.position.set(p.x,p.y,p.z);this.cam.lookAt(p.x+sn*40,p.y-2.1,p.z-cs*40);this.renderer.render(this.scene,this.cam);this.calls=this.renderer.info.render.calls;return;}

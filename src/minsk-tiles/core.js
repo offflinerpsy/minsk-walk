@@ -4,9 +4,12 @@ export const mix=(a,b,t)=>a+(b-a)*t;
 export const degrees=(r)=>(r*180/Math.PI+360)%360;
 const number=(q,k)=>{const n=Number(q.get(k));return Number.isFinite(n)?n:0;};
 const angle=y=>((y%360)+360)%360;
+export function viewState(w){return {s:w.s,offset:w.offset,yaw:angle(w.yaw),day:w.day};}
+function applyView(w,v){
+ const a=w.at(v.s,v.offset);w.s=a.s;w.offset=a.offset;w.yaw=angle(v.yaw);w.day=v.day;
+}
 export function restoreView(w,p){
- const a=w.at(number(p,'s'),number(p,'offset'));
- w.s=a.s;w.offset=a.offset;w.yaw=angle(number(p,'yaw'));w.day=p.get('light')!=='night';
+ applyView(w,{s:number(p,'s'),offset:number(p,'offset'),yaw:number(p,'yaw'),day:p.get('light')!=='night'});
 }
 export function shareView(w,fallback){
  const q=new URLSearchParams({s:String(w.s),yaw:String(angle(w.yaw)),offset:String(w.offset)});
@@ -39,19 +42,22 @@ export function insidePoly(x,z,p){let inside=false;for(let i=0,j=p.length-1;i<p.
  const [a,b]=p[i],[c,d]=p[j];if((b>z)!==(d>z)&&x<(c-a)*(z-b)/(d-b)+a)inside=!inside;
 }return inside;}
 export class TileWalk{
- constructor(manifest,read){this.m=manifest;this.read=read;this.line=routeLine(manifest.route);this.loaded=new Map();this.pending=new Map();this.errors=new Map();this.wanted=new Set();this.events=[];this.s=0;this.offset=0;this.yaw=0;this.day=true;this.dir=1;this.version=0;}
+ constructor(manifest,read){this.m=manifest;this.read=read;this.line=routeLine(manifest.route);this.loaded=new Map();this.pending=new Map();this.errors=new Map();this.wanted=new Set();this.events=[];this.s=0;this.offset=0;this.yaw=0;this.day=true;this.dir=1;this.version=0;this.savedFailure=null;this.probe=new Set();this.restoring=false;this.parked=false;}
  tileAt(x){return this.m.tiles.find(t=>x>=t.box[0]&&(x<t.box[2]||t===this.m.tiles.at(-1)&&x<=t.box[2]))?.id;}
  at(s=this.s,off=this.offset){return this.line.at(s,off);}
  floor(x,z){let t=this.loaded.get(this.tileAt(x));if(!t){t=[...this.loaded.values()].find(t=>x>=t.box[0]&&x<=t.box[2]);}return t?heightOf(t,x,z):null;}
  pose(){const a=this.at();const floor=this.floor(a.x,a.z);return {...a,y:floor===null?null:floor+1.68,heading:(a.heading+this.yaw+720)%360};}
+ support(a=this.at()){return this.loaded.has(this.tileAt(a.x));}
+ usable(){return this.support()&&(!this.savedFailure||this.parked);}
+ needed(s=this.s,offset=this.offset){
+  // Keep R2 parity: ordinary residency depends only on the pose, not approach or facing.
+  const {x}=this.at(s,offset),cur=this.tileAt(x),before=this.at(s-100,offset).x,after=this.at(s+100,offset).x;
+  const lo=Math.min(x-80,before,after),hi=Math.max(x+80,before,after);
+  return new Set([cur,...this.m.tiles.filter(t=>t.box[0]<=hi&&t.box[2]>=lo).map(t=>t.id)].filter(id=>id!==undefined));
+ }
  schedule(dir=this.dir){
   this.dir=Math.sign(dir)||this.dir;
-  // Tile residency depends on the pose, not on the previous route, read order or facing.
-  // Cover both approaches and the local side view before the camera reaches a seam.
-  const {x}=this.at(),cur=this.tileAt(x),before=this.at(this.s-100).x,after=this.at(this.s+100).x;
-  const lo=Math.min(x-80,before,after),hi=Math.max(x+80,before,after);
-  const wanted=new Set([cur,...this.m.tiles.filter(t=>t.box[0]<=hi&&t.box[2]>=lo).map(t=>t.id)]);
-  wanted.delete(undefined);this.wanted=wanted;
+  const wanted=new Set([...this.needed(),...this.probe]);this.wanted=wanted;
   for(const id of [...this.loaded.keys()])if(!wanted.has(id)){this.loaded.delete(id);this.events.push(['evict',id]);this.version++;}
   for(const id of wanted)if(!this.loaded.has(id)&&!this.pending.has(id)&&!this.errors.has(id)){
    this.events.push(['read',id]);const row=this.m.tiles[id];
@@ -64,13 +70,70 @@ export class TileWalk{
  }
  async settle(){await Promise.all([...this.pending.values()]);}
  retry(){this.errors.clear();this.schedule();}
+ preserveLink(){
+  if(!this.support()&&!this.savedFailure){
+   const v=viewState(this);this.savedFailure={...v,tile:this.tileAt(this.at().x),heading:this.pose().heading};
+  }
+  return this.savedFailure;
+ }
+ availableBoundary(){
+  const target=this.savedFailure;if(!target)return null;
+  if(this.boundaryCache?.saved===target&&this.boundaryCache.version===this.version)return this.boundaryCache.result;
+  const out=[],{s,offset,tile}=target;
+  for(const dir of [-1,1]){
+   let last=s;
+   for(let q=0.5;q<=this.line.length+0.5;q+=0.5){
+    const next=clamp(s+q*dir,0,this.line.length);
+    if(next===last)break;
+    const id=this.tileAt(this.at(next,offset).x);
+    if(id===tile){last=next;continue;}
+    if(!this.loaded.has(id))break; // There is no verified path past another missing strip.
+    let inside=next,outside=last;
+    for(let k=0;k<20;k++){
+     const m=(inside+outside)/2;
+     if(this.tileAt(this.at(m,offset).x)===id)inside=m;else outside=m;
+    }
+    for(let q=0.35;q<=4;q+=0.25){
+     const a=this.at(inside+dir*q,offset);
+     if(this.tileAt(a.x)===id&&this.support(a)&&!this.blocked(a.x,a.z)){
+      out.push({s:a.s,offset:a.offset,x:a.x,z:a.z,dir,tile:id,seam:this.at(inside,offset).x});break;
+     }
+    }
+    break;
+   }
+  }
+  out.sort((a,b)=>Math.abs(a.s-s)-Math.abs(b.s-s));
+  const result=out[0]??null;this.boundaryCache={saved:target,version:this.version,result};
+  return result;
+ }
+ goToAvailable(){
+  const a=this.availableBoundary();
+  if(this.restoring||this.parked||!a||!this.support(a)||this.blocked(a.x,a.z))return false;
+  applyView(this,{...a,yaw:a.dir<0?180:0,day:this.day});this.parked=true;this.barrier='';this.schedule(a.dir);return true;
+ }
+ async retrySaved(){
+  const v=this.savedFailure;if(!v||this.restoring)return false;
+  this.restoring=true;this.probe=this.needed(v.s,v.offset);
+  for(const id of this.probe)this.errors.delete(id);
+  this.schedule();
+  try{
+   await this.settle();const a=this.at(v.s,v.offset);
+   if(!this.support(a)||this.blocked(a.x,a.z)){
+    if(this.support(a))this.errors.set(v.tile,'Сохранённая точка занята препятствием');
+    return false;
+   }
+   applyView(this,v);this.savedFailure=null;this.parked=false;this.barrier='';return true;
+  }finally{
+   this.restoring=false;this.probe.clear();this.schedule(this.facing());
+  }
+ }
  *residentTiles(){for(const row of this.m.tiles)if(this.loaded.has(row.id))yield this.loaded.get(row.id);}
  features(){const unique=new Map();for(const t of this.residentTiles())for(const f of t.features)if(!unique.has(f.id))unique.set(f.id,f);return unique;}
  blocked(x,z){const seen=new Set();for(const t of this.residentTiles())for(const f of t.features){if(seen.has(f.id))continue;seen.add(f.id);if(f.k==='building'&&(!f.minH||f.minH<2.1)&&insidePoly(x,z,f.p))return f.id;if(f.k==='lamp'&&Math.hypot(x-f.p[0],z-f.p[1])<.28)return f.id;}return false;}
  facing(){return Math.cos(this.yaw*Math.PI/180)>=0?1:-1;}
  move(forward,side=0){const s=this.facing();return this.step(forward*s,side*s);}
  step(delta,lateral=0){
-  if(!Number.isFinite(delta)||Math.abs(delta)>4||!Number.isFinite(lateral)||Math.abs(lateral)>2)return false;
+  if(!Number.isFinite(delta)||Math.abs(delta)>4||!Number.isFinite(lateral)||Math.abs(lateral)>2||this.restoring||!this.usable())return false;
   if(delta)this.schedule(Math.sign(delta));
   const a=this.at(this.s+delta,this.offset+lateral),t=this.tileAt(a.x);
   if(!this.loaded.has(t)){this.barrier=this.errors.has(t)?'Данные участка недоступны. Можно вернуться.':'Следующий участок ещё читается. Можно вернуться.';return false;}
