@@ -17,7 +17,7 @@
       "Ночь"
     ]
   ],
-  "buildSha256": "ca894e63f53866c7336607d8adc6156df1277aa309ade103d27421c38696aefc",
+  "buildSha256": "f49e5f0bebdd4ae9f5e881b67ab5ac9bce27331f8846b301bf9a57b1df85be3e",
   "runs": [
     {
       "i": 1,
@@ -28,19 +28,19 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "fd63095e2e19ff4372c8b18a29647fda68d22eb9fc8e7bf4bd1ce6099191c843",
+      "image": "8d6ba2ababa466591920c78a1868159158721dd9b459e2ceac4397687ea2b2e0",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-1.jpg",
-        "sha256": "3a0d79efa12bd85fb11aa62aebc5456cb323f4a23ae1b980abd64e7dd0f67f02",
-        "size": 49825
+        "sha256": "ca15b8d531b3f6ea2d0fa60400da3baae4b021e911091c256999ee7cad9ebb45",
+        "size": 49814
       },
       "motionReference": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
       "referenceShot": {
         "file": "fallback-390x844-day-reference-1.jpg",
-        "sha256": "d1e27266d5f7f7432caf39eddf8bd982bb90d7a088da293b23d5d447e49fc2ac",
-        "size": 43763
+        "sha256": "4dde2b788384a48a1e9e70427fd8140b9e11f1198fb9d61f374ce1963dd3bec0",
+        "size": 43738
       },
       "pin": 2,
       "photo": {
@@ -61,13 +61,18 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "390de6f66684c1d33a3cd09f595bde8512d1c9c607593426c4be9af60f5480fd",
+      "image": "1ee606376775361b5e19be5f5b734386417fd58ff7afea8c175a3fed96fe49da",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-2.jpg",
-        "sha256": "71120bcaeb96133520e8a982828b00be634f9feb6ba020c11d5d4f7590d889a8",
-        "size": 48388
+        "sha256": "9bfa0d0630473c31513b9f9a2f86a6e3cc7e959755cb645be3eb36da3c0432a1",
+        "size": 48387
+      },
+      "withoutMarkers": {
+        "file": "fallback-390x844-day-no-markers-2.jpg",
+        "sha256": "a276dae24981741edd0a9d8ac86a5a1ac1d61822221b866b2c54aba6ddcfc334",
+        "size": 47641
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
       "nativeSpot": {
@@ -102,13 +107,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "f8f2c02a1f4674c021285ea7327b28a2cba9ddf3733fc6e105b3da49dfa095b2",
+      "image": "216039e37e5f897594bed764604f80e7a4a086feb49d5ccee1b6241a59c529ae",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-3.jpg",
-        "sha256": "bda60f956f6d38e0888181d66eb097a4fcbf7592d965288060620cb147dd8708",
-        "size": 49205
+        "sha256": "bb65b15418bb7ca925aa98291f7ae989eebdcad9de47c87e57d52008f8d2a182",
+        "size": 49367
       },
       "pin": 4,
       "photo": {
@@ -129,13 +134,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "14bed9ad2d2518d121f48a86aff6be4a3cce688ae9833bbf05a227405db3da08",
+      "image": "db689ca1dd2c92e77cb3cd53fa724dc9bb3d904a7569764e7b446b266dddda25",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-4.jpg",
-        "sha256": "fd97f052e4825751e1ceeff4e8009957f25f47d3afd6a87986da38b1fb4cfb3f",
-        "size": 47954
+        "sha256": "ef9e6296743b8437af0261fc0588f2a1de193adabe93ff10a29dd8919ebc01e3",
+        "size": 47859
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
       "pin": 5,
@@ -157,13 +162,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "2bc9f6034fe0650a3d9c04fb46d25a91a4e225f019b508cbede4065ea59f1aeb",
+      "image": "0e2d8056535e9a639d8ddcad15162b50f629e399801721817107a9d937a49a05",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-5.jpg",
-        "sha256": "20f82e3743b761f35a180b2b7607a16afe6041cab404c64abddbd47ebf6b3ca7",
-        "size": 49779
+        "sha256": "44918f310914831f833aa3a74a0145ec93c6d79d6d81c7c23e8903226abe240d",
+        "size": 49746
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
       "nativeSpot": {
@@ -198,19 +203,24 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "64eb34966f496fad087ac6cc9610f729a6cdb9932f5a5cb89f30047a8277b74e",
+      "image": "c4d923fb61eac30c87db47fae9909a7dc779cdffa15cde93ef81e476cce90f95",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-6.jpg",
-        "sha256": "3a5867ed30c06ef990a8236c9f8370fb8eaa1edad504dd0449907dce20a16903",
-        "size": 47921
+        "sha256": "4573e06558c254a9abc4221b5144750ae249fdd62b989ec8256bbe09f4c0d2b8",
+        "size": 47908
+      },
+      "withoutMarkers": {
+        "file": "fallback-390x844-day-no-markers-6.jpg",
+        "sha256": "665413fdd78739a99fb7c6a12576e8551929a0f6b85cb802083d125b44305a7b",
+        "size": 47718
       },
       "motionReference": "https://kartin.papik.pro/uploads/posts/2023-07/1689151579_kartin-papik-pro-p-kartinki-park-gorkogo-minsk-15.jpg",
       "referenceShot": {
         "file": "fallback-390x844-day-reference-6.jpg",
-        "sha256": "0a6fbaf742d9b8b753c6a2b269e761a66b0ec513ce85bedd153eb459b5eb5ed7",
-        "size": 45988
+        "sha256": "96ba4d08549bfad84dfa2939cd6357699a36dceda1857251b08b1ece71f5ace5",
+        "size": 45943
       },
       "pin": 7,
       "detailChain": {
@@ -239,13 +249,18 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "27d2467a1b56026c25dea71325f74fe5d8de9c8b6c11ca7024a0a091d362c82b",
+      "image": "21e0892f89c380e7970afcebc80a4334325b69ffeef9aa1b3253a1c200067e9e",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-7.jpg",
-        "sha256": "abab9d20ce2eaa96385b121cce28bf9748cdc1383c987b4faaae827f56b86fea",
-        "size": 47592
+        "sha256": "4d4ff478df2d20aa3269e980df1f60051790d3f3db62b81b8c164865c60da631",
+        "size": 47451
+      },
+      "withoutMarkers": {
+        "file": "fallback-390x844-day-no-markers-7.jpg",
+        "sha256": "db8497c8ac21dc60a656ad7b7ac5f6948eac6971f4149ba3289a504d18a44def",
+        "size": 47090
       },
       "motionReference": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=320s",
       "pin": 3,
@@ -275,13 +290,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "90033958459e0a76ae37f433d91d79480f6ae8ca1002babdc990d2b2f02e9478",
+      "image": "05c331218e2fd438aa3ed9d4c4a1bab324e3cff28618ecd913d067d9fbab9889",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-8.jpg",
-        "sha256": "a7115f932f957049ad107415bf0991e262581d7a68e03f4934cdd39568089e5e",
-        "size": 49546
+        "sha256": "b1885403ca5228f6a5c9e0c1fa4777e8a631bb88eafbe1dcb2efef6eb2815857",
+        "size": 49542
       },
       "motionReference": "https://www.belnovosti.by/sites/default/files/2021-06/koleso.jpg",
       "pin": 9,
@@ -311,13 +326,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "7fc053505427e525c4d1caec3b8c24a5a7064cf52ad48d865d4b5744ad6fd4f0",
+      "image": "f189cb8930cec0edf8c9dc0d7411ba9cdf731833e4589c29434d521ebca7d55b",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-9.jpg",
-        "sha256": "f4c496d7349c8c61fa54519c99292700504c8867487aa28143dfe539bcce03fe",
-        "size": 48798
+        "sha256": "02b0b5f27d34981ed78a9c129de7c53b9e4eed0077e03ea34729d41a36714a80",
+        "size": 48757
       },
       "motionReference": "https://www.belnovosti.by/sites/default/files/2021-06/koleso.jpg",
       "pin": 8,
@@ -347,13 +362,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "f5bb58c3d101af1540d07dc91bcb3c5b836d065f2c11da3f5b169816ff22871f",
+      "image": "4cd4282033e049d0031d21e105f8edef2d59b60914eaf69546b2f4c33be83418",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-dusk-view-1.jpg",
-        "sha256": "410bfbf7f06fb433dceb03ed4be677ac53e41f5e47a701bf67559c51393dfa5f",
-        "size": 47104
+        "sha256": "865da2f1dd42983a5ac32ae4f1bd924c3ea604ab64ec38522ed2c10e3f2c402f",
+        "size": 47074
       },
       "motionReference": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
       "pin": 2,
@@ -375,7 +390,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "f5320f955b7e4f8f61814753466742eaf0b0d937ee21182ca6524c9a15422a5c",
+      "image": "a1c67a05d9119da760c81de1f667ce6d8fb2bb56927e62f11b5f852510c05301",
       "overflow": false,
       "pins": 1,
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
@@ -411,7 +426,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "3b2e7d311f9248e4b331a746a40b109e11911d2d98889b124eb044c6c45f17d6",
+      "image": "82713ad1705315afc7a7d8abe4980f1ff48cccbcbe63ff4baad49ce2e2b1f0f2",
       "overflow": false,
       "pins": 1,
       "pin": 4,
@@ -433,7 +448,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "b303147c9fe010ea703c48a608ce8d7b0e99a0052adfaf80602ede82f8bd2786",
+      "image": "cfc18031c85f494fb005f3a609012fb78e8916408e290f53960c91101e757a51",
       "overflow": false,
       "pins": 1,
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
@@ -456,13 +471,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "420e8d71104168dc5a2b7cb65a3e2e3c0ddcbb0b9f9ce09637620995432be701",
+      "image": "6728525d29c99b84f4d830e9cbcbb09142aaf81d4c16bdb8c69cf0fabe3c6d87",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-dusk-view-5.jpg",
-        "sha256": "f6e234113bad244dbaa221df624afddf3fa9076ae3ad37fcdd3aa91562895bf6",
-        "size": 47766
+        "sha256": "543bbd0d0f85f62c8423cdf62c2a9c882bb4c42169fdc7fade03adee8eaeb995",
+        "size": 47743
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
       "nativeSpot": {
@@ -497,7 +512,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "ebc22d2f6367d8ecea228c2aa2ab0775cf5e8da0fdac2cbfec42c72216c011d3",
+      "image": "fa3702c9ff13471d6149e6f73e32d06b5ff32a15f3cc91892ff77ac658a7eac4",
       "overflow": false,
       "pins": 1,
       "motionReference": "https://kartin.papik.pro/uploads/posts/2023-07/1689151579_kartin-papik-pro-p-kartinki-park-gorkogo-minsk-15.jpg",
@@ -528,7 +543,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "19e51d4afacfdf2fee75853dc86bac7f3fd1310613e9f8ba34b301037ef0ce44",
+      "image": "71efb217de7cf310434a07f7198781df8ba244b62a0e3de85035e474373070ad",
       "overflow": false,
       "pins": 1,
       "motionReference": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=320s",
@@ -621,19 +636,19 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "6428d7844fb0846e87af413786914f09bcf17a850c327f12480b0c58ca0cd1a5",
+      "image": "88ef9b1c80d3d90ca29bc6a0f6950f86fd5530cafb651eea657a612b2fcda811",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-1.jpg",
-        "sha256": "15bc06c1754ed6339af2b927c0e56040f287191109b6559b30eb09d8b8a8733f",
-        "size": 40408
+        "sha256": "de3bc651cbec5bb260f37b2b0f020e6c3d55e07f42a1298238b9188201c43514",
+        "size": 40378
       },
       "motionReference": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
       "referenceShot": {
         "file": "fallback-390x844-night-reference-1.jpg",
-        "sha256": "ba0c58f989cf58d576cdcbf7323d0d2eb3c892583c805ff6296c2d1697e8f7b0",
-        "size": 40079
+        "sha256": "725c5d04b6b250e4816550751ff7e899427b2d35ad25fb341c7c1c580b2244c3",
+        "size": 40088
       },
       "pin": 2,
       "photo": {
@@ -654,13 +669,18 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "807d2592a294549fba51595784e3bb362f6b25c196c0c07460ab0f50d5424ac4",
+      "image": "6b61aecd8000ea3df74cb3be3c8b016f714c36364d0111b900cfd7b9bf417fe1",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-2.jpg",
-        "sha256": "8fcce4773d1772833c290c234f0b0617f2fe9d308300c9079fc3ea7b6d826e52",
-        "size": 43422
+        "sha256": "17f190042d943bb27bf35933a7582ad98758e0b1cac5ee787ebc64d89c0c15e2",
+        "size": 43254
+      },
+      "withoutMarkers": {
+        "file": "fallback-390x844-night-no-markers-2.jpg",
+        "sha256": "6e5a32d597da1d98b65012aa1257f755c39fe59d3a8491e8d27bae007d02a42d",
+        "size": 42568
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
       "nativeSpot": {
@@ -695,13 +715,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "e0ab9c3541d5dc6d7e035a0edea9522bef10fd0e2fe2255ff5e784aa2143d978",
+      "image": "84c74abcaccc883d00ffde4fb7adeeba08d090f9626cc2bc90912b64df711e1d",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-3.jpg",
-        "sha256": "926ac7cc9c99208a052ba114c850597a971afb4f2fc534706087220e7f28234a",
-        "size": 41714
+        "sha256": "3c96e24e6304b9c45d250805522d174350ba04df67fab35755f26b048ad78685",
+        "size": 41569
       },
       "pin": 4,
       "photo": {
@@ -722,13 +742,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "eb1dcb98a9950030f2854815e08778a51b567692be99f594f6adc8f85e7de301",
+      "image": "ffb005ad695f0a28a633c1d258a58c25fb2ee60e1c4aa3de095e5463ef52b0f5",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-4.jpg",
-        "sha256": "d63cd858a4008c65776820bd2b58d403c79648b1c3f5b774a2f54cce95420192",
-        "size": 42225
+        "sha256": "37acff3a077c9bd2544240b3618337f58b448f759842d37447c9a4c9bf7cc77e",
+        "size": 42218
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
       "pin": 5,
@@ -750,13 +770,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "5c2e3ba403d28efa300d13f2553f08de019629e496bd5f526f440f29d466bb49",
+      "image": "25e29d05c977e322c6c85bfa81a7d6579bc5f102aef71f913d6bb8553762e68d",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-5.jpg",
-        "sha256": "1a02dea745334aab6cbd64f692ad505dc7299689303d4eb1ff38a3681f5d4810",
-        "size": 41350
+        "sha256": "b83faac7d487dec0761d76f7057265a8cf63b3d2e9fc70bfeec869c7257b1b15",
+        "size": 41244
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
       "nativeSpot": {
@@ -791,19 +811,24 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "b8f6243c61d8ea3f880b256bbd6233794d7fac07a7dd55ec4862b0c3a9a8e1cf",
+      "image": "aa933a384ba15da4ce6abf9b2a7c23a93ef231c9cf771e08c2532cca0b722ef8",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-6.jpg",
-        "sha256": "431e0dd9805f556867dc2eef74584977ba2f259394cbf4156fcebff663c03046",
-        "size": 40256
+        "sha256": "7dc3a37096f53a432525f877255028df469009de8f5daacbf6a7ab00d8539c0f",
+        "size": 40270
+      },
+      "withoutMarkers": {
+        "file": "fallback-390x844-night-no-markers-6.jpg",
+        "sha256": "2128407f0991f544a025f0d2e7e0e9c1424ef6f5559a144920f1e76d750c7f64",
+        "size": 39991
       },
       "motionReference": "https://kartin.papik.pro/uploads/posts/2023-07/1689151579_kartin-papik-pro-p-kartinki-park-gorkogo-minsk-15.jpg",
       "referenceShot": {
         "file": "fallback-390x844-night-reference-6.jpg",
-        "sha256": "cf74caca22e1b6978fe5e812f91cc805e4a9d92abd962b51f2c79000430286f1",
-        "size": 42904
+        "sha256": "f2c2f655cdd937907f3c5f6fc0dcb1f624a8ecc4edeafe0d40d71ee51068f2cf",
+        "size": 42899
       },
       "pin": 7,
       "detailChain": {
@@ -832,13 +857,18 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "46e182f7f17f45b6bc0da5e4b0052a873a017996c5e40f67f31ed5ffdbf54661",
+      "image": "a72f02071ca12b02c2b1646a8462a957aec97942346ce2ecf915cfde0624b6da",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-7.jpg",
-        "sha256": "1cdbd1a3ed5ad0a35b1a5dcb4ae004fd172a4b16b0abdb35affa65b6d71c7ecc",
-        "size": 38919
+        "sha256": "dc601603d0e4e766d8b74b4db0bd39e14e99aa5c23ec57b157c3a3b771a54040",
+        "size": 38743
+      },
+      "withoutMarkers": {
+        "file": "fallback-390x844-night-no-markers-7.jpg",
+        "sha256": "353e44ed9da667fb0c1e1f08b63d9784d62e30d3e9d8bb8afce06a7c546aa123",
+        "size": 38000
       },
       "motionReference": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=320s",
       "pin": 3,
@@ -868,13 +898,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "ba0ab152f1e556ce51fb84e9cdfe3ee13b147560f5863bbb6f04d9222d218316",
+      "image": "7b8eee0db672248f9daa25a047f13018e8753ff9bc44216b5083f64253842d86",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-8.jpg",
-        "sha256": "d4722f282ad2ee33f980fd7dee015f654dd1c2785273760b3c67794933cdfe09",
-        "size": 42581
+        "sha256": "aac0408b3c31717a0081836372abca916e04167f8b2afdc19ab46017f56b588b",
+        "size": 42614
       },
       "motionReference": "https://www.belnovosti.by/sites/default/files/2021-06/koleso.jpg",
       "pin": 9,
@@ -904,13 +934,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "ddd3d22fd7d8c3cbf6b3a3904f926da7e7258c8cc54685ef224b5e8f1e4ac057",
+      "image": "847937b163349ffd614149802515ae4623c0eeaeb01edfc09ff8b0b3ab62b8c0",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-9.jpg",
-        "sha256": "b6874afee991cb8ee25fafce4cc4e07ce2db5f01a4ec80a3709e7d2d7b6339d9",
-        "size": 42355
+        "sha256": "339dd0d6a185489c18bc85d15bd4a97521878fadad9d6d5a98aee2705cec42a9",
+        "size": 42306
       },
       "motionReference": "https://www.belnovosti.by/sites/default/files/2021-06/koleso.jpg",
       "pin": 8,
@@ -942,7 +972,19 @@
     "phase": null,
     "step": "Остановка 3 из 5",
     "matrix": null,
-    "tile": "f8f2c02a1f4674c021285ea7327b28a2cba9ddf3733fc6e105b3da49dfa095b2"
+    "tile": "216039e37e5f897594bed764604f80e7a4a086feb49d5ccee1b6241a59c529ae"
+  },
+  "r4NightRouteReturn": {
+    "url": "?time=night&walk=gorky-wheel&metres=112.1#gorky-wheel",
+    "d": 112.08022043659,
+    "phase": null,
+    "step": "Остановка 3 из 5",
+    "matrix": null,
+    "tile": "84c74abcaccc883d00ffde4fb7adeeba08d090f9626cc2bc90912b64df711e1d",
+    "time": "Время суток · Ночь",
+    "maxMatrixDelta": null,
+    "expectedTile": "trail/wheel-walk-5-night.webp",
+    "beforePhase": "day"
   },
   "routeAfter": {
     "url": "?walk=gorky-wheel&metres=112.1#gorky-wheel",
@@ -950,7 +992,7 @@
     "phase": null,
     "step": "Остановка 3 из 5",
     "matrix": null,
-    "tile": "f8f2c02a1f4674c021285ea7327b28a2cba9ddf3733fc6e105b3da49dfa095b2"
+    "tile": "216039e37e5f897594bed764604f80e7a4a086feb49d5ccee1b6241a59c529ae"
   },
   "rotatedAndReturned": true,
   "atlasAndSearch": {
@@ -959,7 +1001,7 @@
       844,
       "fallback"
     ],
-    "buildSHA256": "ca894e63f53866c7336607d8adc6156df1277aa309ade103d27421c38696aefc",
+    "buildSHA256": "f49e5f0bebdd4ae9f5e881b67ab5ac9bce27331f8846b301bf9a57b1df85be3e",
     "stops": [
       {
         "stop": 1,
@@ -1019,22 +1061,22 @@
     {
       "query": "?visit=gorky-wheel&angle=4&time=dusk",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "b303147c9fe010ea703c48a608ce8d7b0e99a0052adfaf80602ede82f8bd2786"
+      "imageSha256": "cfc18031c85f494fb005f3a609012fb78e8916408e290f53960c91101e757a51"
     },
     {
       "query": "?visit=gorky-wheel&angle=4&time=dusk#gorky-wheel",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "b303147c9fe010ea703c48a608ce8d7b0e99a0052adfaf80602ede82f8bd2786"
+      "imageSha256": "cfc18031c85f494fb005f3a609012fb78e8916408e290f53960c91101e757a51"
     },
     {
       "query": "?walk=gorky-wheel&time=dusk",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "f5bb58c3d101af1540d07dc91bcb3c5b836d065f2c11da3f5b169816ff22871f"
+      "imageSha256": "4cd4282033e049d0031d21e105f8edef2d59b60914eaf69546b2f4c33be83418"
     },
     {
       "query": "?walk=gorky-wheel&time=dusk#gorky-wheel",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "f5bb58c3d101af1540d07dc91bcb3c5b836d065f2c11da3f5b169816ff22871f"
+      "imageSha256": "4cd4282033e049d0031d21e105f8edef2d59b60914eaf69546b2f4c33be83418"
     }
   ]
 }

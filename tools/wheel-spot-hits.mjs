@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import { Raycaster, Vector3 } from 'three'
 import { wheel } from '../src/additions/gorky-wheel.js'
 import { center, guard, localAt } from '../src/wheelGround.js'
@@ -47,9 +48,13 @@ export function inspectWheelPins() {
  }
  assert.ok(localAt(...snapshot.views[4].pose.slice(0,2))[1]>guard[1])
  const oldHits=[measure(2,3,'2026 front axle plaque',[1138.96,402.24,27]),measure(5,8,'public-facing fence post',[1147.35,401.31,1.1])]
- assert.equal(oldHits[0].hit,null)
+ // The R3 snapshot records no hit on the retired ray. R4 added material at
+ // its destination, so replaying that obsolete ray may now hit a tie.
+ const historical=JSON.parse(readFileSync(new URL('../docs/evidence/gorky-wheel/r3-surface-hits.json',import.meta.url)))
+ assert.equal(historical.original[0].hit,null)
+ assert.ok(oldHits[0].hit===null||oldHits[0].hit.name.startsWith('rotor inner tie '))
  assert.ok(oldHits[1].hit.normalOffsetToAnchorM>19)
  return {units:'m', code:'Unsubstituted meshes from branch; camera and projection use the same ground as public viewpoints. Geo measurements describe the model only.',
-  maxSurfaceErrorM:Math.max(...newHits.map(x=>x.hit.normalOffsetToAnchorM)), original:oldHits, corrected:newHits}
+  maxSurfaceErrorM:Math.max(...newHits.map(x=>x.hit.normalOffsetToAnchorM)), original:historical.original, priorAnchorsReplayedOnCurrentMesh:oldHits, corrected:newHits}
 }
 if(process.argv[1]?.endsWith('/wheel-spot-hits.mjs')) console.log(JSON.stringify(inspectWheelPins(),null,2))

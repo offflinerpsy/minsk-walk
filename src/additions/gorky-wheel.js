@@ -17,19 +17,20 @@ function rod(g,C,a,b,r){
 }
 const lowerYellow=new T.CylinderGeometry(1.05,.55,.8,6,1,false,-Math.PI/2,Math.PI),lowerRed=new T.CylinderGeometry(1.05,.55,.8,6,1,false,Math.PI/2,Math.PI),roof=new T.CylinderGeometry(.42,1.07,.28,12)
 const hc=28,R=25.7,N=36
+const rotorPlanes=[-1.15,1.15],seatRadius=.46
 const at=(i,r,z)=>[Math.sin(i*2*Math.PI/N)*r,hc+Math.cos(i*2*Math.PI/N)*r,z]
 export function wheel(){
  const g=new T.Group();g.name='Gorky Wheel / parked';g.position.set(center[0],0,center[1]);g.rotation.y=yaw
  const base=ground(...center),y=(u,v)=>ground(...worldAt(u,v))-base
  // Twin outer rails, inward-spiked polygon ring and crossed radial ties.
  for(let i=0;i<N;i++){
-  for(const z of [-1.15,1.15]){
+  for(const z of rotorPlanes){
    rod(g,red,at(i,R,z),at(i+1,R,z),.13)
    rod(g,iv,at(i,R,z),at(i,15.4,z),.09)
    rod(g,iv,at(i,R,z),at(i+.5,22.5,z),.083)
    rod(g,iv,at(i+.5,22.5,z),at(i+1,R,z),.083)
    rod(g,yellow,at(i,15.4,z),at(i+1,15.4,z),.10)
-   rod(g,iv,at(i,15.4,z),at(i+(i%2?1:-1),2.5,z),.095)
+   rod(g,iv,at(i,15.4,z),at(i+(i%2?1:-1),seatRadius,z),.095).name='rotor inner tie '+i+' '+z
   }
   rod(g,red,at(i,R,-1.35),at(i,R,1.35),.13)
   rod(g,iv,at(i,R,-1.15),at(i+1,R,1.15),.075)
@@ -55,7 +56,15 @@ export function wheel(){
   }
   for(const h of [6.5,13,19]){const a=9*(1-h/hc),v=z*(1.35-.35*h/hc);rod(g,iv,[-a,h,v],[a,h,v],.22)}
  }
- rod(g,iron,[0,hc,-5],[0,hc,5],.55)
+ rod(g,iron,[0,hc,-5],[0,hc,5],.55).name='central shaft'
+ // botfor (from below) and the external oblique reference (view 6): the
+ // spokes close at the axis, with layered joins rather than floating ends.
+ // Two short connection cheeks are a silhouette approximation, not a survey.
+ // Keep the real-world bearing detail and drive unmodelled.
+ for(const z of rotorPlanes){
+  const cheek=mesh(g,drum,iv,0,hc,z,.88,.32,.88,'rotor connection cheek '+z)
+  cheek.rotation.x=Math.PI/2
+ }
  // 2026-08-08 publisher storyboard, 05:20 and 05:30: a red oval plaque on
  // the visible +Z front. The rear is not shown; do not mirror it or guess lettering.
  const cap=mesh(g,drum,red,0,hc,5.11,3.05,.16,1.23,'2026 front axle plaque');cap.rotation.x=Math.PI/2

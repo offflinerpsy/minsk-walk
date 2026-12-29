@@ -1,0 +1,282 @@
+{
+  "frameSource": "Three.js offline render 1280x800; identical visit cameras, 2x reading crops, model annotation only",
+  "baseline": "9377971695837d41c0b0221f934c7da115dd1330",
+  "views": [
+    {
+      "view": 2,
+      "title": "Толщина фермы",
+      "pose": [
+        1139.6,
+        441.4,
+        1.77,
+        1138,
+        401.74,
+        23
+      ],
+      "points": [
+        [
+          -1.15,
+          [
+            622,
+            336
+          ]
+        ],
+        [
+          1.15,
+          [
+            655,
+            325
+          ]
+        ]
+      ],
+      "witnesses": [
+        {
+          "z": -1.15,
+          "surfacePixel": [
+            622,
+            336
+          ],
+          "centerPixel": [
+            626,
+            335
+          ],
+          "firstHits": 34,
+          "vertexRays": 124
+        },
+        {
+          "z": 1.15,
+          "surfacePixel": [
+            655,
+            325
+          ],
+          "centerPixel": [
+            657,
+            324
+          ],
+          "firstHits": 60,
+          "vertexRays": 124
+        }
+      ],
+      "bounds": [
+        452,
+        203,
+        838,
+        454
+      ],
+      "images": {
+        "day": {
+          "source": "public/visits/gorky-wheel-2.webp",
+          "sourceSHA256": "1ee606376775361b5e19be5f5b734386417fd58ff7afea8c175a3fed96fe49da",
+          "before": [
+            "docs/evidence/gorky-wheel/r4-joint-views/2-before.webp",
+            "90ba7e4f7aaeff42d84919d61bccb061a76013fdeca3960c08f7b794f3bcd292"
+          ],
+          "plain": [
+            "docs/evidence/gorky-wheel/r4-joint-views/2-day-plain.webp",
+            "c4f2d7bca727075fd804b20aec149d0bf1c0fde7a2f38e0eecf80fbddc68e002"
+          ],
+          "marked": [
+            "docs/evidence/gorky-wheel/r4-joint-views/2-day-marked.webp",
+            "4a60a0d797be48b9e540580571563f22e5fd5013d1d99fec69ca9a175e0e20ed"
+          ]
+        },
+        "night": {
+          "source": "public/visits/gorky-wheel-2-night.webp",
+          "sourceSHA256": "6b61aecd8000ea3df74cb3be3c8b016f714c36364d0111b900cfd7b9bf417fe1",
+          "plain": [
+            "docs/evidence/gorky-wheel/r4-joint-views/2-night-plain.webp",
+            "b9cc8bd8efdc34e835dc9f6a0c85bb372cc6e88aaa0ba9ebfc63dcca4c62df7d"
+          ],
+          "marked": [
+            "docs/evidence/gorky-wheel/r4-joint-views/2-night-marked.webp",
+            "f5d64bfc153ea2d95c5c99bf87214291fde838ebd28101ac720e0b83e177d551"
+          ]
+        }
+      }
+    },
+    {
+      "view": 6,
+      "title": "Взгляд обратно с северо-востока",
+      "pose": [
+        1174.7,
+        374.3,
+        1.77,
+        1138,
+        401.74,
+        30
+      ],
+      "points": [
+        [
+          -1.15,
+          [
+            657,
+            428
+          ]
+        ],
+        [
+          1.15,
+          [
+            625,
+            422
+          ]
+        ]
+      ],
+      "witnesses": [
+        {
+          "z": -1.15,
+          "surfacePixel": [
+            657,
+            428
+          ],
+          "centerPixel": [
+            655,
+            428
+          ],
+          "firstHits": 54,
+          "vertexRays": 124
+        },
+        {
+          "z": 1.15,
+          "surfacePixel": [
+            625,
+            422
+          ],
+          "centerPixel": [
+            624,
+            421
+          ],
+          "firstHits": 60,
+          "vertexRays": 124
+        }
+      ],
+      "bounds": [
+        445,
+        309,
+        829,
+        539
+      ],
+      "images": {
+        "day": {
+          "source": "public/visits/gorky-wheel-6.webp",
+          "sourceSHA256": "c4d923fb61eac30c87db47fae9909a7dc779cdffa15cde93ef81e476cce90f95",
+          "before": [
+            "docs/evidence/gorky-wheel/r4-joint-views/6-before.webp",
+            "c5844173649f58fa15153ca31fe8c5464bd0106613a4514fb5e2e7ffd39b8dc4"
+          ],
+          "plain": [
+            "docs/evidence/gorky-wheel/r4-joint-views/6-day-plain.webp",
+            "45f8414dde36f25db92ffe05db729d69c1168ea367f271092c4a3304540add6b"
+          ],
+          "marked": [
+            "docs/evidence/gorky-wheel/r4-joint-views/6-day-marked.webp",
+            "dfa57664923726be0fcebcfb4ade23e1cb783bbc46ffe732e1aa20b170e1d83e"
+          ]
+        },
+        "night": {
+          "source": "public/visits/gorky-wheel-6-night.webp",
+          "sourceSHA256": "aa933a384ba15da4ce6abf9b2a7c23a93ef231c9cf771e08c2532cca0b722ef8",
+          "plain": [
+            "docs/evidence/gorky-wheel/r4-joint-views/6-night-plain.webp",
+            "e64914ae68139f36dcb106933ab9c518eb398f22b41dd9954487b9b993717f65"
+          ],
+          "marked": [
+            "docs/evidence/gorky-wheel/r4-joint-views/6-night-marked.webp",
+            "acfe9702fa5aa994b652a5b63bb91223936332dccd8346870187e50bb7f9e36f"
+          ]
+        }
+      }
+    },
+    {
+      "view": 7,
+      "title": "Узел оси снизу",
+      "pose": [
+        1159.2,
+        397.7,
+        1.77,
+        1138,
+        401.74,
+        28
+      ],
+      "points": [
+        [
+          -1.15,
+          [
+            659,
+            421
+          ]
+        ],
+        [
+          1.15,
+          [
+            625,
+            385
+          ]
+        ]
+      ],
+      "witnesses": [
+        {
+          "z": -1.15,
+          "surfacePixel": [
+            659,
+            421
+          ],
+          "centerPixel": [
+            657,
+            413
+          ],
+          "firstHits": 28,
+          "vertexRays": 124
+        },
+        {
+          "z": 1.15,
+          "surfacePixel": [
+            625,
+            385
+          ],
+          "centerPixel": [
+            622,
+            383
+          ],
+          "firstHits": 56,
+          "vertexRays": 124
+        }
+      ],
+      "bounds": [
+        434,
+        226,
+        834,
+        561
+      ],
+      "images": {
+        "day": {
+          "source": "public/visits/gorky-wheel-7.webp",
+          "sourceSHA256": "21e0892f89c380e7970afcebc80a4334325b69ffeef9aa1b3253a1c200067e9e",
+          "before": [
+            "docs/evidence/gorky-wheel/r4-joint-views/7-before.webp",
+            "4a80bb51ffc6659afc27ce2eb0b520745dc6256c8e764f23420e740f95d6c006"
+          ],
+          "plain": [
+            "docs/evidence/gorky-wheel/r4-joint-views/7-day-plain.webp",
+            "c190b39b5feab57e5b3ef6b231a2bed73afd50a666ff93b37cf0fff05d4f6665"
+          ],
+          "marked": [
+            "docs/evidence/gorky-wheel/r4-joint-views/7-day-marked.webp",
+            "5cb89d448ab3048b040f0cb5df85844866cf6e559c0dfae426181bc838ace2c7"
+          ]
+        },
+        "night": {
+          "source": "public/visits/gorky-wheel-7-night.webp",
+          "sourceSHA256": "a72f02071ca12b02c2b1646a8462a957aec97942346ce2ecf915cfde0624b6da",
+          "plain": [
+            "docs/evidence/gorky-wheel/r4-joint-views/7-night-plain.webp",
+            "cec2b81cc808a675937727b790011f9366dc403ce1db172f74ff830e5f7463d1"
+          ],
+          "marked": [
+            "docs/evidence/gorky-wheel/r4-joint-views/7-night-marked.webp",
+            "a769c6aa3b812b5bf25bef509ec0e3d97e52355fd2086f6ec3872f26512f1e4b"
+          ]
+        }
+      }
+    }
+  ]
+}

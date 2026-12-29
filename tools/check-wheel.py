@@ -11,6 +11,7 @@ root=Path(__file__).resolve().parents[1]
 build=root/os.environ.get("GORKY_BUILD","dist/index.html")
 w=int(sys.argv[2]);h={390:844,1350:875}[w];live=sys.argv[3]=='webgl'
 dayonly='day-only' in sys.argv[4:]
+r4=os.environ.get('GORKY_R4')=='1'
 mesa=live and 'mesa' in sys.argv[4:]
 mode=sys.argv[3];phase_set=[('day','День')] if dayonly else [('day','День'),('dusk','Закат'),('night','Ночь')]
 dump=root/'docs/evidence/gorky-wheel/browser';dump.mkdir(exist_ok=True,parents=True)
@@ -67,11 +68,12 @@ def run():
   D['renderer']=page.evaluate('''()=>{const c=document.getElementById('world'),g=c?.getContext('webgl2'),e=g?.getExtension('WEBGL_debug_renderer_info');return e ? g.getParameter(e.UNMASKED_RENDERER_WEBGL) : null}''') if live else None
   if live:
    D['firstRouteInteractiveMs']=page.evaluate('performance.now()')
-   page.evaluate("()=>{let s=Q.k('trailBar');s.value='87.34';s.dispatchEvent(new Event('input'))}")
+   seek=112.08022043659015 if r4 else 87.34
+   page.evaluate("d=>{let s=Q.k('trailBar');s.value=d;s.dispatchEvent(new Event('input'))}",seek)
    old=page.evaluate("async()=>{await Q.frame();return Q.route()}")
    drag(page,'world')
    before=page.evaluate("async()=>{await Q.frame();return Q.route()}")
-   assert not same(old['matrix'],before['matrix'],.001) and abs(before['d']-87.34)<1e-5,(old,before)
+   assert not same(old['matrix'],before['matrix'],.001) and abs(before['d']-seek)<1e-5,(old,before)
   else:
    page.locator('#trailNext').click();page.locator('#trailNext').click()
    before=page.evaluate("async()=>{const r=Q.route(),s=Q.k('still');await s.decode();return {...r,tile:await Q.digest(s.src)}}")
@@ -102,6 +104,11 @@ def run():
     if live: assert before_view['posErr']<.022 and before_view['headingErr']<.003,before_view
     else:assert before_view['image']==sha(f"visits/gorky-wheel-{i}{'-night' if phase=='night' else '-dusk' if phase=='dusk' else ''}.webp")
     if phase!='dusk' or i in (1,5):before_view['shot']=record(page,phase+'-view-'+str(i))
+    if r4 and i in (2,6,7) and phase in ('day','night'):
+     assert before_view['pins']>=1
+     page.locator('#vSpots').evaluate("(e)=>e.style.visibility='hidden'")
+     before_view['withoutMarkers']=record(page,phase+'-no-markers-'+str(i))
+     page.locator('#vSpots').evaluate("(e)=>e.style.removeProperty('visibility')")
     manual=None
     if i==3 and phase=='day':
      if live:
@@ -157,8 +164,18 @@ def run():
     D['runs'].append({**before_view,'photo':photo,'sameAngle':True,'exactUserViewRestoration':manual is not None})
     (dump/f'{mode}-{w}x{h}.json').write_text(json.dumps(D,ensure_ascii=False,indent=2)+'\n')
     print(mode,w,phase,i,'ok',flush=True)
-  page.evaluate("""()=>{for(let i=0;i<4&&!Q.k('vTime').title.includes('День');i++)Q.k('vTime').click()}""")
+  if not r4:
+   page.evaluate("""()=>{for(let i=0;i<4&&!Q.k('vTime').title.includes('День');i++)Q.k('vTime').click()}""")
   click('#vClose')
+  if r4:
+   resumed=page.evaluate("""async gl=>{const s=Q.k('still');if(gl)await Q.frame();else await s.decode();return {...Q.route(),tile: gl?null:await Q.digest(s.src),time:Q.k('time').getAttribute('aria-label')}}""",live)
+   expected_asset='trail/wheel-walk-5-night.webp'
+   assert 'Ночь' in resumed['time'] and abs(before['d']-112.08022043659)<1e-5 and resumed['d']==before['d'] and resumed['step']==before['step'],resumed
+   assert before['matrix']==resumed['matrix'] if live else resumed['tile']==sha(expected_asset) and before['tile']==sha('trail/wheel-walk-5.webp'),(before,resumed)
+   if live: delta=max(abs(x-y) for x,y in zip(before['matrix'],resumed['matrix']))
+   else: delta=None
+   D['r4NightRouteReturn']={**resumed,'maxMatrixDelta':delta,'expectedTile':None if live else expected_asset,'beforePhase':'day'}
+   page.evaluate("""()=>{for(let i=0;i<4&&!Q.k('time').getAttribute('aria-label').includes('День');i++)Q.k('time').click()}""")
   after=page.evaluate("""async gl=>{const r=Q.route(),s=Q.k('still');if(gl){await Q.frame();return Q.route()}await s.decode();return {...r,tile:await Q.digest(s.src)}}""",live)
   D['routeAfter']=after
   assert before['url']==after['url'] and abs(before['d']-after['d'])<1e-5 and before['step']==after['step'],(before,after)

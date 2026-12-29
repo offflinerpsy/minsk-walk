@@ -152,3 +152,12 @@ test('The separated north-east view clearly distinguishes an open locator from n
  assert.match(b.comparisonNote,/почти спереди/)
  assert.notEqual(a.reference.url,b.reference.url)
 })
+
+test('Both actual rotor planes seat all 72 tie caps into the axis node without enlarging the shaft',async()=>{
+ const {inspectWheelJoints}=await import('../tools/wheel-joints.mjs')
+ const a=inspectWheelJoints()
+ assert.equal(a.tiesSeated,72);assert.equal(a.central.length,2)
+ for(const z of a.tiePlanes)assert.equal(a.rows.filter(r=>r.planeZ===z&&r.minimumCapInteriorM>.06).length,36)
+ assert.equal(g.children.find(m=>m.name==='central shaft').scale.x,.55)
+ console.log(JSON.stringify({...a,rows:undefined}))
+})
