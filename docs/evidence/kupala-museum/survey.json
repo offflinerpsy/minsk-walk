@@ -1,0 +1,262 @@
+{
+  "units": "metres; WGS84 lat,lon; heading degrees clockwise from north",
+  "way": 25327481,
+  "sourceDate": "2026-12-26 BBBike project extract",
+  "join": {
+    "xz": [
+      564.1,
+      118.5
+    ],
+    "wgs84": [
+      53.90593531,
+      27.565586
+    ],
+    "osmLevel": 0,
+    "worldFloorY": 4.673599999999996,
+    "outboundBearing": 318.53741943,
+    "arriveBearing": 225.2878694,
+    "sameReturn": true,
+    "nextPark": "#76; same XZ/height; projects independent"
+  },
+  "length": 166.30622773,
+  "walk": {
+    "twoDirections": 16632,
+    "invalid": 0,
+    "maxRise": 0.165,
+    "maxEyeError": 0,
+    "eye": 1.77
+  },
+  "stairs": {
+    "photoComparison": "two perspectives. Estimated not surveyed",
+    "count": 5,
+    "width": 7.05,
+    "riser": 0.165,
+    "tread": 0.36,
+    "rayTests": 3652,
+    "maxGap": 0
+  },
+  "geometry": {
+    "triangles": 4256,
+    "meshes": 326
+  },
+  "views": [
+    {
+      "angle": 1,
+      "title": "С аллеи между стволами",
+      "url": "?visit=kupala-museum&angle=1#kupala-museum",
+      "eyeXZ": [
+        564.1,
+        118.5
+      ],
+      "wgs84": [
+        53.90593531,
+        27.565586
+      ],
+      "eye": 1.77,
+      "targetXZ": [
+        548.15,
+        101.53
+      ],
+      "bearing": 316.77469636,
+      "elevationTarget": 4.7,
+      "match": "photos/kupala-museum.jpg"
+    },
+    {
+      "angle": 2,
+      "title": "Ритм двух этажей",
+      "url": "?visit=kupala-museum&angle=2#kupala-museum",
+      "eyeXZ": [
+        567.203,
+        120.661
+      ],
+      "wgs84": [
+        53.90591589,
+        27.56563323
+      ],
+      "eye": 1.77,
+      "targetXZ": [
+        548.15,
+        101.53
+      ],
+      "bearing": 315.11704024,
+      "elevationTarget": 5.3,
+      "match": "gallery/kupala-museum-10.jpg"
+    },
+    {
+      "angle": 3,
+      "title": "К ступеням слева",
+      "url": "?visit=kupala-museum&angle=3#kupala-museum",
+      "eyeXZ": [
+        551.317,
+        108.961
+      ],
+      "wgs84": [
+        53.90602102,
+        27.56539143
+      ],
+      "eye": 1.77,
+      "targetXZ": [
+        549.209,
+        102.593
+      ],
+      "bearing": 341.6838995,
+      "elevationTarget": 1.4,
+      "match": "gallery/kupala-museum-7.jpg"
+    },
+    {
+      "angle": 4,
+      "title": "Дверь и порог",
+      "url": "?visit=kupala-museum&angle=4#kupala-museum",
+      "eyeXZ": [
+        552.666,
+        106.065
+      ],
+      "wgs84": [
+        53.90604704,
+        27.56541196
+      ],
+      "eye": 1.77,
+      "targetXZ": [
+        548.221,
+        101.601
+      ],
+      "bearing": 315.12219308,
+      "elevationTarget": 2.08,
+      "match": "gallery/kupala-museum-2.jpg"
+    },
+    {
+      "angle": 5,
+      "title": "Фонарь и таблички",
+      "url": "?visit=kupala-museum&angle=5#kupala-museum",
+      "eyeXZ": [
+        553.98,
+        103.345
+      ],
+      "wgs84": [
+        53.90607147,
+        27.56543196
+      ],
+      "eye": 1.77,
+      "targetXZ": [
+        549.198,
+        100.599
+      ],
+      "bearing": 299.86602474,
+      "elevationTarget": 3.83,
+      "match": "gallery/kupala-museum-7.jpg"
+    },
+    {
+      "angle": 6,
+      "title": "К верхнему карнизу",
+      "url": "?visit=kupala-museum&angle=6#kupala-museum",
+      "eyeXZ": [
+        562.499,
+        104.175
+      ],
+      "wgs84": [
+        53.90606402,
+        27.56556163
+      ],
+      "eye": 1.77,
+      "targetXZ": [
+        550.772,
+        98.919
+      ],
+      "bearing": 294.14175414,
+      "elevationTarget": 8.45,
+      "match": "gallery/kupala-museum-5.jpg"
+    },
+    {
+      "angle": 7,
+      "title": "Торец с разрешённой дорожки",
+      "url": "?visit=kupala-museum&angle=7#kupala-museum",
+      "eyeXZ": [
+        586.478,
+        72.772
+      ],
+      "wgs84": [
+        53.90634616,
+        27.56592661
+      ],
+      "eye": 1.77,
+      "targetXZ": [
+        554.117,
+        84.791
+      ],
+      "bearing": 249.62480949,
+      "elevationTarget": 5.1,
+      "match": "gallery/kupala-museum-6.jpg"
+    },
+    {
+      "angle": 8,
+      "title": "Обратно к аллее",
+      "url": "?visit=kupala-museum&angle=8#kupala-museum",
+      "eyeXZ": [
+        554.217,
+        129.334
+      ],
+      "wgs84": [
+        53.90583797,
+        27.56543557
+      ],
+      "eye": 1.77,
+      "targetXZ": [
+        546.024,
+        103.647
+      ],
+      "bearing": 342.30965143,
+      "elevationTarget": 5.1,
+      "match": "gallery/kupala-museum-5.jpg"
+    }
+  ],
+  "order": [
+    {
+      "feet": [
+        564.1,
+        118.5
+      ],
+      "metres": 0,
+      "frame": "kupala-tour-1"
+    },
+    {
+      "feet": [
+        550.159,
+        104.469
+      ],
+      "metres": 19.9075792,
+      "frame": "kupala-tour-2"
+    },
+    {
+      "feet": [
+        548.468,
+        101.849
+      ],
+      "metres": 23.24252556,
+      "frame": "kupala-tour-3"
+    },
+    {
+      "feet": [
+        568.531,
+        113.948
+      ],
+      "metres": 52.81345642,
+      "frame": "kupala-tour-4"
+    },
+    {
+      "feet": [
+        586.478,
+        72.772
+      ],
+      "metres": 106.38443778,
+      "frame": "kupala-tour-5"
+    },
+    {
+      "feet": [
+        564.1,
+        118.5
+      ],
+      "metres": 166.30622773,
+      "frame": "kupala-tour-6"
+    }
+  ]
+}

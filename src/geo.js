@@ -1,3 +1,4 @@
+import {museumRise,cheek,treeStem,cx as museumX,cz as museumZ} from './kupalaThreshold.js'
 import { createUnderpasses } from './underpasses.js'
 import city from '../data/city.json' with { type: 'json' }
 import levels from '../data/heights.json' with { type: 'json' }
@@ -79,6 +80,10 @@ export function onSpan(x, z) {
   return t < 0 || t > 1 ? -1 : t
 }
 export function surface(x, z) {
+  if (Math.abs(x-museumX)<7 && Math.abs(z-museumZ)<7) {
+    const rise = museumRise(x,z)
+    if (rise!==null) return ground(museumX,museumZ)+rise
+  }
   const t = onSpan(x, z)
   return t < 0 ? ground(x, z) : deckAt(t)
 }
@@ -121,7 +126,7 @@ export function inRiver(x, z) {
   return c
 }
 export const wet = (x, z) => inRiver(x, z) && !bridge(x, z)
-export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z)
+export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z) && !treeStem(x,z) && !(Math.abs(x-museumX)<7 && Math.abs(z-museumZ)<7 && cheek(x,z))
 export function landing(x, z) {
   x = clamp(x, -edge + 1, edge - 1)
   z = clamp(z, -edge + 1, edge - 1)

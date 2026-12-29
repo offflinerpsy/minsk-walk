@@ -860,3 +860,9 @@ article button {
     font-size: 24px;
   }
 }
+
+/* Two visits to the same physical junction must remain independently selectable. */
+#museumRouteStops{position:absolute;bottom:24px;left:14px;z-index:4;width:min(248px,65vw);max-height:44vh;overflow:auto;padding:9px 13px;background:#fffef7;color:#173e36;border:1px solid #50675a;border-radius:14px;box-shadow:0 2px 9px #152c3533}
+#museumRouteStops summary{cursor:pointer;min-height:26px;font-weight:700}
+#museumRouteStops button{display:block;width:100%;min-height:32px;text-align:left;background:transparent;color:inherit;border:0;cursor:pointer}
+#museumRouteStops button:focus-visible{outline:3px solid #167d6c}

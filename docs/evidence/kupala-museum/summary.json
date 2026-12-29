@@ -1,0 +1,102 @@
+{
+  "localBase": "e9c43e75ee9b2eb7f4756a231c21072d0e93bb36",
+  "build": {
+    "sha256": "ba07774fe7d43ab8a71fac0b7c42e242e507c54359816451d27d16ec75c2cdc9",
+    "bytes": 49759252
+  },
+  "testsPassed": 165,
+  "actualFrames": {
+    "visits": 24,
+    "route": 18,
+    "stop": 6
+  },
+  "browser": [
+    {
+      "profile": "390x844/fallback",
+      "comparisons": 24,
+      "detailChains": 12,
+      "maxCameraDeltaOnReturn": null,
+      "distanceBefore": 23.2425255598826,
+      "distanceAfter": 23.2425255598826,
+      "sameOrientationOrImage": true,
+      "markerPointerAndKeyboard": 24,
+      "maxCameraPositionErrorMetres": 0,
+      "maxBearingErrorRadians": 0,
+      "atlasStops": 6,
+      "languages": 2,
+      "orientationRoundTrip": true,
+      "screens": 19,
+      "pan": "photo zoom"
+    },
+    {
+      "profile": "1350x875/fallback",
+      "comparisons": 24,
+      "detailChains": 12,
+      "maxCameraDeltaOnReturn": null,
+      "distanceBefore": 23.2425255598826,
+      "distanceAfter": 23.2425255598826,
+      "sameOrientationOrImage": true,
+      "markerPointerAndKeyboard": 24,
+      "maxCameraPositionErrorMetres": 0,
+      "maxBearingErrorRadians": 0,
+      "atlasStops": 6,
+      "languages": 2,
+      "orientationRoundTrip": true,
+      "screens": 19,
+      "pan": "photo zoom"
+    },
+    {
+      "profile": "390x844/webgl",
+      "comparisons": 24,
+      "detailChains": 12,
+      "maxCameraDeltaOnReturn": 0.0,
+      "distanceBefore": 45.34,
+      "distanceAfter": 45.34,
+      "sameOrientationOrImage": true,
+      "markerPointerAndKeyboard": 24,
+      "maxCameraPositionErrorMetres": 4.40188038240256e-05,
+      "maxBearingErrorRadians": 2.9294391288641673e-08,
+      "atlasStops": 6,
+      "languages": 2,
+      "orientationRoundTrip": true,
+      "screens": 19,
+      "pan": "single-finger touch"
+    },
+    {
+      "profile": "1350x875/webgl",
+      "comparisons": 24,
+      "detailChains": 12,
+      "maxCameraDeltaOnReturn": 0.0,
+      "distanceBefore": 45.34,
+      "distanceAfter": 45.34,
+      "sameOrientationOrImage": true,
+      "markerPointerAndKeyboard": 24,
+      "maxCameraPositionErrorMetres": 4.40188038240256e-05,
+      "maxBearingErrorRadians": 2.9294391288641673e-08,
+      "atlasStops": 6,
+      "languages": 2,
+      "orientationRoundTrip": true,
+      "screens": 19,
+      "pan": "mouse drag"
+    }
+  ],
+  "baselineSameDevice": {
+    "renderer": "WebGL disabled",
+    "base": {
+      "medianUsableMs": 2665.2,
+      "p95FrameMs": 25.9,
+      "medianHeapBytes": 64110550
+    },
+    "candidate": {
+      "medianUsableMs": 2956.8,
+      "p95FrameMs": 19,
+      "medianHeapBytes": 68900782
+    },
+    "note": "Same CPU and Chromium build, alternating fresh contexts. Wall clock includes other concurrent lanes and is not physical-device performance. 12 genuine rAF intervals; only identical common scene/route sampled."
+  },
+  "limitations": [
+    "Desktop headless Chromium emulation, not physical phones.",
+    "Material lights are simulated; field measurements, current yard access, and authentic night lighting not established.",
+    "3D restoration uses observed camera uniform; fallback restoration compares exact image bytes and manual pan/zoom."
+  ]
+}

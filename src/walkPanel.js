@@ -5,7 +5,7 @@ import { oldTown } from './trail.js'
 const $ = (id) => document.getElementById(id)
 const metres = (n) => Math.round(n).toLocaleString('ru-RU') + ' м'
 const rates = [1, 2, 4, 8]
-export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before, after }) {
+export function walkPanel({ getWorld, map, openPhoto, changePlace, night, dusk = () => false, before, after }) {
   const panel = $('trailPanel')
   let track = oldTown,
     { stops, nearest, ahead, length, sample, advance, trailView, upcoming } = track
@@ -35,6 +35,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       return active
     },
     position: () => ({ d, dir }),
+    snapshot: () => ({ d, dir, look: look && { ...look }, stopIndex: atStop ? stops.indexOf(atStop) : -1, pan }),
     start,
     leave,
     visit,
@@ -71,13 +72,13 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     for (const stop of stops) {
       const mark = document.createElement('button')
       mark.style.left = (100 * stop.at) / length + '%'
-      mark.title = stop.point.title
-      mark.setAttribute('aria-label', 'Остановка · ' + stop.point.title)
+      mark.title = stop.mapName ?? stop.point.title
+      mark.setAttribute('aria-label', 'Остановка · ' + mark.title)
       mark.onclick = () => visit(stop)
       $('trailMarks').append(mark)
     }
   }
-  function start(id, back = false, distance = null, next = oldTown) {
+  function start(id, back = false, distance = null, next = oldTown, snapshot = null) {
     if (active) leave()
     setTrack(next)
     before()
@@ -89,10 +90,20 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     speed.setAttribute('aria-label', 'Скорость · 1×')
     panel.hidden = false
     map.follow(player)
-    if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
-    else visit(stops.find((s) => s.id === id) ?? stops[0])
-    if (d === forwardEnd()) dir *= -1
+    if (snapshot) {
+      d = clamp(snapshot.d, 0, length)
+      atStop = stops[snapshot.stopIndex] ?? (!getWorld() ? nearest(d) : null)
+      look = snapshot.look || trailView(d, dir, null, 0, atStop)
+      pan = snapshot.pan
+      if (getWorld()) getWorld().walkAt(look)
+      else still()
+    } else {
+      if ((getWorld() || track.key === 'kupala-museum') && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
+      else visit(stops.find((s) => s.id === id) ?? stops[0])
+      if (d === forwardEnd()) dir *= -1
+    }
     refresh(true)
+    if (snapshot && getWorld()) map.update(look.x, look.z, look.heading, topic.point, true)
     last = performance.now()
     raf = requestAnimationFrame(tick)
   }
@@ -120,7 +131,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     atStop = near
     const [x, z] = sample(d)
     const pose = trailView(d, dir, null, 0, near)
-    $('still').src = ASSETS[track.frame(near) + (night() ? '-night' : '') + '.webp']
+    $('still').src = ASSETS[track.frame(near) + (night() ? '-night' : track.key === 'kupala-museum' && dusk() ? '-dusk' : '') + '.webp']
     $('still').alt = near.point.title
     $('softMat').hidden = false
     $('softMat').src = $('still').src
@@ -210,7 +221,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     if (topic !== next || force) {
       topic = next
       const p = topic.point
-      changePlace(p, atStop ? null : d, dir)
+      changePlace(p, atStop && track.key !== 'kupala-museum' ? null : d, dir)
       $('trailTitle').textContent = p.title
       $('trailPhotoImg').src = ASSETS[p.photo]
       $('trailPhoto').setAttribute('aria-label', 'Фото и история · ' + p.title)

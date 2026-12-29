@@ -1,0 +1,13 @@
+✔ One existing OSM museum footprint and bilingual search card; no invented backyard visit (2.11501ms)
+✔ Reciprocal join with park #76 on a way vertex; consistent coordinate roundtrip, support, bearings (0.886ms)
+✔ Both approaches and the side alley: supports pass in both directions and have no anomalous rise (85.715809ms)
+✔ Both feet on all five treads match final rendered geometry; cheeks block and doors stay closed (82.330181ms)
+✔ All eight eye points stand on land, have finite attitudes and their photopairs exist (6.207605ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1274.479488

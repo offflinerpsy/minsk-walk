@@ -1,0 +1,60 @@
+{
+  "method": "Interleaved fresh Node processes on this machine. All authored city additions created; same object list, excluding only the museum in baseline. Unmerged geometry cost, not GPU frame time or physical phone spec.",
+  "node": "v24.24.0",
+  "trials": [
+    {
+      "mode": "without",
+      "ms": 1057.306389,
+      "groups": 8,
+      "meshes": 21745,
+      "triangles": 359995,
+      "materials": 391,
+      "geometryBytes": 13649538
+    },
+    {
+      "mode": "with",
+      "ms": 1224.031101,
+      "groups": 9,
+      "meshes": 22071,
+      "triangles": 364251,
+      "materials": 408,
+      "geometryBytes": 13676394
+    },
+    {
+      "mode": "with",
+      "ms": 1411.752232,
+      "groups": 9,
+      "meshes": 22071,
+      "triangles": 364251,
+      "materials": 408,
+      "geometryBytes": 13676394
+    },
+    {
+      "mode": "without",
+      "ms": 800.237562,
+      "groups": 8,
+      "meshes": 21745,
+      "triangles": 359995,
+      "materials": 391,
+      "geometryBytes": 13649538
+    },
+    {
+      "mode": "without",
+      "ms": 1067.008488,
+      "groups": 8,
+      "meshes": 21745,
+      "triangles": 359995,
+      "materials": 391,
+      "geometryBytes": 13649538
+    },
+    {
+      "mode": "with",
+      "ms": 896.889985,
+      "groups": 9,
+      "meshes": 22071,
+      "triangles": 364251,
+      "materials": 408,
+      "geometryBytes": 13676394
+    }
+  ]
+}

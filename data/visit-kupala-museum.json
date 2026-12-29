@@ -1,0 +1,280 @@
+{
+  "id": "kupala-museum",
+  "dusk": true,
+  "walk": "kupala-museum",
+  "intro": "В этом визите остаёмся снаружи: сначала ищем дверь в просвете между деревьями, потом сравниваем фасад и торец. При возврате в парк видны те же части в другой последовательности.",
+  "chapters": [
+    {
+      "title": "Музей старше этого здания",
+      "text": "Музей был учреждён в 1944 году и открылся для посетителей в 1945-м. Лишь в 1959-м он переехал по этому адресу в парк. На довоенном снимке здесь деревянный дом семьи поэта, совсем не похожий на сегодняшние два ряда окон.",
+      "source": 0,
+      "also": [
+        2,
+        3
+      ]
+    },
+    {
+      "title": "От дорожки до двери",
+      "text": "С оси аллеи посмотрите на тёмные створки. Прежде чем подойти ближе, отступите влево: тогда боковая плоскость крыльца отделится от проступей. Высоту и ширину здесь восстанавливаем по пропорциям открытых фронтального и косого снимков, а не по обмерам.",
+      "source": 4,
+      "illustration": "gallery/kupala-museum-7.jpg"
+    },
+    {
+      "title": "Что видно снаружи",
+      "text": "У торца два верхних окна; по бокам от них уже не стекло, а неглубокое глухое поле. Изображение на табличке доступно отдельно в фотогалерее. Во двор и внутрь не ведём: у нас нет подтверждения сквозного публичного прохода.",
+      "source": 1,
+      "illustration": "gallery/kupala-museum-6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Государственный литературный музей Янки Купалы · историческая справка и адрес",
+      "url": "https://kupala-museum.by/muzej/gistarychnaya-davedka"
+    },
+    {
+      "title": "Официальные правила посещения музея",
+      "url": "https://kupala-museum.by/navedvalniku/pravily-navedvannya-muzeya"
+    },
+    {
+      "title": "Архивное фото утраченного деревянного дома · не современный фасад",
+      "url": "https://commons.wikimedia.org/wiki/File:Miensk,_Sadovaja,_%C5%81ucevi%C4%8D._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA,_%D0%A1%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D1%8F,_%D0%9B%D1%83%D1%86%D1%8D%D0%B2%D1%96%D1%87_(1920-41).jpg"
+    },
+    {
+      "title": "Городской портал Барановичей · о переезде музея в 1959 году",
+      "url": "https://baranovichi.by/poet-belorysskoi-zemli-k-140-letiu-so-dnia-rojdeniia-ianki-kypaly/"
+    },
+    {
+      "title": "OpenStreetMap · контур здания 25327481",
+      "url": "https://www.openstreetmap.org/way/25327481"
+    },
+    {
+      "title": "Крупно: Никита Майков, фотобанк Лори · нужна сеть, снимок не распространяется",
+      "url": "https://lori.ru/57846605"
+    }
+  ],
+  "videos": [
+    {
+      "title": "07.05.2026: из парка к музею · 00:00 парк, 01:57 музей (глава автора)",
+      "publisher": "Dr. Zucchini",
+      "url": "https://www.youtube.com/watch?v=ApWWvj_xXrQ&t=117s"
+    },
+    {
+      "title": "Парк Янкі Купалы · 00:00, начало прогулки (не доказательство прохода во двор)",
+      "publisher": "Ucioki z horada",
+      "url": "https://www.youtube.com/watch?v=Pd1jAGh51Ik&t=0s"
+    }
+  ],
+  "photos": [
+    {
+      "id": "kupala-museum-2",
+      "photo": "gallery/kupala-museum-2.jpg",
+      "title": "Прямо перед лестницей",
+      "caption": "Широкие ступени с боковыми тумбами ведут к двустворчатой двери: сверху выступает каменный козырёк. Фронтальный ракурс.",
+      "alt": "Прямо перед лестницей. Широкие ступени с боковыми тумбами ведут к двустворчатой двери: сверху выступает каменный козырёк. Фронтальный ракурс.",
+      "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "Gruszecki",
+      "year": 2010,
+      "date": "2010-06",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Museum_of_Kupala.JPG"
+    },
+    {
+      "id": "kupala-museum-3",
+      "photo": "gallery/kupala-museum-3.jpg",
+      "title": "Торец и длинная стена с дорожки",
+      "caption": "Зимний боковой вид через стволы. Состояние дорожек и доступ во двор сегодня снимок не подтверждает.",
+      "alt": "Торец и длинная стена с дорожки. Зимний боковой вид через стволы. Состояние дорожек и доступ во двор сегодня снимок не подтверждает.",
+      "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Homoatrox",
+      "year": 2012,
+      "date": "2012-03-01",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Museum_of_Yanka_Kupala_Minsk.jpg"
+    },
+    {
+      "id": "kupala-museum-5",
+      "photo": "gallery/kupala-museum-5.jpg",
+      "title": "Фасад с аллеи в октябре",
+      "caption": "Центральная ось между деревьями подводит к порталу. Листья частично перекрывают окна.",
+      "alt": "Фасад с аллеи в октябре. Центральная ось между деревьями подводит к порталу. Листья частично перекрывают окна.",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Argon by",
+      "year": 2011,
+      "date": "2011-10-29",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg"
+    },
+    {
+      "id": "kupala-museum-6",
+      "photo": "gallery/kupala-museum-6.jpg",
+      "title": "Два ряда боковых окон",
+      "caption": "Стена торца фактически имеет две оси остекления и глухие боковые поля. Снимок не доказывает проход за зданием.",
+      "alt": "Два ряда боковых окон. Стена торца фактически имеет две оси остекления и глухие боковые поля. Снимок не доказывает проход за зданием.",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_01.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Хомелка",
+      "year": 2013,
+      "date": "2013-06-06",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_01.JPG"
+    },
+    {
+      "id": "kupala-museum-7",
+      "photo": "gallery/kupala-museum-7.jpg",
+      "title": "Портал с косого подхода",
+      "caption": "На косом снимке боковые тумбы ограничивают пролёт, крыльцо выше мощения. Видны фонари и две таблички.",
+      "alt": "Портал с косого подхода. На косом снимке боковые тумбы ограничивают пролёт, крыльцо выше мощения. Видны фонари и две таблички.",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Хомелка",
+      "year": 2013,
+      "date": "2013-06-06",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG"
+    },
+    {
+      "id": "kupala-museum-8",
+      "photo": "gallery/kupala-museum-8.jpg",
+      "title": "Щит на стене",
+      "caption": "Щит на стене в 2013 году: историческое свидетельство, не точная модель шрифта или обещание наличия сегодня.",
+      "alt": "Щит на стене. Щит на стене в 2013 году: историческое свидетельство, не точная модель шрифта или обещание наличия сегодня.",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_03.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Хомелка",
+      "year": 2013,
+      "date": "2013-06-06",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_03.JPG"
+    },
+    {
+      "id": "kupala-museum-10",
+      "photo": "gallery/kupala-museum-10.jpg",
+      "title": "Вход с парковой оси",
+      "caption": "Летний общий вид: мощение и скамьи по бокам аллеи, затем лестница и деревянная дверь.",
+      "alt": "Вход с парковой оси. Летний общий вид: мощение и скамьи по бокам аллеи, затем лестница и деревянная дверь.",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Вікэнцыкляпэдыст",
+      "year": 2013,
+      "date": "2013-07-29",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/92/%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_%28%D0%9C%D0%B5%D0%BD%D1%81%D0%BA%29_2013_%D0%B3..JPG"
+    }
+  ],
+  "views": [
+    {
+      "title": "С аллеи между стволами",
+      "detail": "Сойдите с длинной аллеи №76 на ось дверей. Светлая вертикаль над входом видна между кронами.",
+      "pose": [
+        564.1,
+        118.5,
+        1.77,
+        548.15,
+        101.53,
+        4.7
+      ],
+      "match": "photos/kupala-museum.jpg"
+    },
+    {
+      "title": "Ритм двух этажей",
+      "detail": "С открытого мощения видны две группы окон по обе стороны центра. Простенки связывают этажи.",
+      "pose": [
+        567.203,
+        120.661,
+        1.77,
+        548.15,
+        101.53,
+        5.3
+      ],
+      "match": "gallery/kupala-museum-10.jpg"
+    },
+    {
+      "title": "К ступеням слева",
+      "detail": "С косого подхода сравните высоту боковой тумбы с подъёмом к порогу. Дальше пересекать стену нельзя.",
+      "pose": [
+        551.317,
+        108.961,
+        1.77,
+        549.209,
+        102.593,
+        1.4
+      ],
+      "match": "gallery/kupala-museum-7.jpg"
+    },
+    {
+      "title": "Дверь и порог",
+      "detail": "На одной вертикали: створки, глубокий прямоугольный откос и выступ карниза. Ширина крыльца и высота ступеней оценочные.",
+      "pose": [
+        552.666,
+        106.065,
+        1.77,
+        548.221,
+        101.601,
+        2.08
+      ],
+      "match": "gallery/kupala-museum-2.jpg"
+    },
+    {
+      "title": "Фонарь и таблички",
+      "detail": "По обе стороны двери видны тёмные таблички и фонари. Текст не восстанавливаем. На фото также показана охранная табличка.",
+      "pose": [
+        553.98,
+        103.345,
+        1.77,
+        549.198,
+        100.599,
+        3.83
+      ],
+      "match": "gallery/kupala-museum-7.jpg",
+      "reference": {
+        "url": "https://lori.ru/57846605",
+        "label": "Деталь портала · ссылка, нужна сеть.",
+        "note": "Фото коммерческого издателя не включено."
+      }
+    },
+    {
+      "title": "К верхнему карнизу",
+      "detail": "От края аллеи взгляд скользит вдоль деревянных переплётов к выступам под кровлей. Кровля и перепад глухих полей читаются снизу.",
+      "pose": [
+        562.499,
+        104.175,
+        1.77,
+        550.772,
+        98.919,
+        8.45
+      ],
+      "match": "gallery/kupala-museum-5.jpg"
+    },
+    {
+      "title": "Торец с разрешённой дорожки",
+      "detail": "От развилки пройдите по боковой дорожке к ракурсу на торец. Теперь видно две вертикальные оси остекления и глухие панели у углов. Во двор не заходим.",
+      "pose": [
+        586.478,
+        72.772,
+        1.77,
+        554.117,
+        84.791,
+        5.1
+      ],
+      "match": "gallery/kupala-museum-6.jpg",
+      "comparisonNote": "На снимке торец почти прямо; здесь он под углом с картографированной аллеи. Это сравнение деталей, не совпадение точек съёмки.",
+      "referenceOnly": true
+    },
+    {
+      "title": "Обратно к аллее",
+      "detail": "На возвратном повороте тот же фасад снова скрывают стволы. Вернитесь точно к стыку первого вида.",
+      "pose": [
+        554.217,
+        129.334,
+        1.77,
+        546.024,
+        103.647,
+        5.1
+      ],
+      "match": "gallery/kupala-museum-5.jpg"
+    }
+  ]
+}

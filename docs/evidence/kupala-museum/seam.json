@@ -1,0 +1,36 @@
+{
+  "own": "kupala-museum",
+  "sharedXZ": [
+    564.1,
+    118.5
+  ],
+  "wgs84": [
+    53.905935309973046,
+    27.565585996955857
+  ],
+  "worldY": 4.673599999999996,
+  "osmLevel": 0,
+  "publicRoads": [
+    {
+      "extractIndex": 448,
+      "encodedKind": 0,
+      "widthM": 2,
+      "vertices": 3
+    }
+  ],
+  "returnDeltaM": 0,
+  "ownOut": 318.5374194299876,
+  "ownBack": 225.2878694034741,
+  "snapshotNeighbor": {
+    "id": "kupala-park",
+    "sha256": "4b2431f06cf754af45e3a8eac4e247b53316e0858155996391564d161716d090",
+    "vertex": 41,
+    "xz": [
+      564.1,
+      118.5
+    ],
+    "deltaM": 0,
+    "arrive": 44.65763913557208,
+    "depart": 133.56579557064674
+  }
+}
