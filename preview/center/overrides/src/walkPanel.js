@@ -28,6 +28,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     play = $('trailPlay'),
     bar = $('trailBar')
   const forwardEnd = () => (dir === 1 ? length : 0)
+  const cameraReturning = () => look?.overviewMotion && Math.abs(look.cameraMetres - d) > 1e-5
   const player = {
     get track() {
       return track
@@ -156,13 +157,17 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     dir = -dir
     pause()
     pan = false
-    if ((atStop?.cameraIndex != null || atStop?.cameraRetreat_m != null) && getWorld()) {
-      // Reverse turns back from the true end, not from the observation point.
+    const world = getWorld()
+    const offsetStop = atStop?.cameraIndex != null || atStop?.cameraRetreat_m != null
+    if (world && (offsetStop || (track.exactReturn && !atStop))) {
+      // atStop is already null when walking has resumed, even if the eyes
+      // have not yet reached the traveller. Keep every component of the last
+      // applied pose, then turn/glide on the clock instead of teleporting.
       atStop = null
       focused = 2.7
       refresh(true)
     } else if (!atStop) look = trailView(d, dir, null, 0, null)
-    if (getWorld()) getWorld().walkAt(look)
+    if (world) world.walkAt(look)
     map.update(...sample(d), look.heading, topic.point, true)
   }
   function step(n) {
@@ -273,7 +278,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
           atStop = null
           refresh(true)
         }
-      } else if (playing && !(look?.overviewMotion && Math.abs(look.cameraMetres - d) > 1e-5)) {
+      } else if (playing && !cameraReturning()) {
         const move = advance(d, dir, dt, rates[rate])
         d = move.d
         if (move.arrived) {
@@ -289,7 +294,8 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
         look = trailView(d, dir, look, dt, atStop)
         world.walkAt(look)
       }
-      if (focused) focused = Math.max(0, focused - dt)
+      // Keep the settling phase active until the eyes reach the traveller.
+      if (focused && (atStop || !cameraReturning())) focused = Math.max(0, focused - dt)
     }
     raf = requestAnimationFrame(tick)
   }
