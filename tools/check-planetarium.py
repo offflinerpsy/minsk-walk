@@ -52,7 +52,7 @@ def run():
   elif live: flags+=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-gpu-watchdog']
   else:flags+=['--disable-gpu','--disable-webgl']
   b=pw.chromium.launch(executable_path=sys.argv[1],args=flags,env=env)
-  page=b.new_page(viewport={'width':w,'height':h},device_scale_factor=1,reduced_motion='reduce')
+  page=b.new_page(viewport={'width':w,'height':h},device_scale_factor=1,reduced_motion='reduce',has_touch=w==390)
   page.route('**/*',lambda r:r.abort() if r.request.url.startswith(('https:','http:')) and not r.request.url.startswith('http://127.0.0.1:') else r.continue_())
   if live:page.add_init_script(pace);page.add_init_script(probe)
   page.set_default_timeout(90000)
@@ -133,6 +133,13 @@ def run():
     click('#vPair')
     photo=page.evaluate("""async()=>{const j=Q.k('vImage');await j.decode();return{src:Q.k('vCredit').querySelector('a').href,sha:await Q.digest(j.src),w:j.naturalWidth,h:j.naturalHeight}}""")
     assert unquote(photo['src'])==unquote(by[view['match']]['source']) and photo['sha']==sha(view['match']),photo
+    if view.get('photoFocus'):
+     marker=page.locator('#vPhotoLocator')
+     marker.wait_for(state='visible')
+     point=marker.evaluate('e=>{const r=e.getBoundingClientRect(),f=Q.k("vFrame").getBoundingClientRect();return {x:r.left+r.width/2-f.left,y:r.top+r.height/2-f.top,w:f.width,h:f.height}}')
+     assert 0<point['x']<point['w'] and 0<point['y']<point['h'],point
+     before_view['photoLocator']=point
+     if phase=='day':before_view['pairShot']=record(page,'pair-photo-view-'+str(i))
     click('#vReturn')
     result=page.evaluate("async()=>{if(document.body.classList.contains('live'))await Q.frame();return {angle:Q.angle(),hash:location.search+location.hash,look:window.__view?.slice(),transform:Q.k('vImage').style.transform}}")
     assert result['angle']==i and result['hash']==before_view['hash'],result
@@ -152,6 +159,16 @@ def run():
      page.evaluate("i=>Q.cam(i)",i);page.locator('#vSpots button').first.focus();page.keyboard.press('Enter')
      assert page.evaluate('Q.angle()')==to
      before_view['pin']=to
+     if i==8:
+      page.evaluate("i=>Q.cam(i)",i)
+      dome=page.locator('#vSpots button[aria-label^="Купол"]')
+      box=dome.bounding_box()
+      assert box and box['width']>=22 and box['height']>=22,(w,phase,box)
+      before_view['domeControl']={**box,'text':dome.get_attribute('aria-label')}
+      if w==390:
+       page.touchscreen.tap(box['x']+box['width']/2,box['y']+box['height']/2)
+       assert page.evaluate('Q.angle()')==to
+       before_view['domeTouched']=True
     D['runs'].append({**before_view,'photo':photo,'sameAngle':True,'exactUserViewRestoration':manual is not None})
     # Checkpoint only; success remains false until the exact tour is restored.
     (dump/f'{mode}-{w}x{h}{suffix}.json').write_text(json.dumps(D,ensure_ascii=False,indent=2)+'\n')
@@ -162,6 +179,33 @@ def run():
   D['routeAfter']=after
   assert before['url']==after['url'] and abs(before['d']-after['d'])<1e-5 and before['step']==after['step'],(before,after)
   assert same(before['matrix'],after['matrix']) if live else before['tile']==after['tile']
+  if live and w==1350:
+   # Sample both directions via the actual tour controls and renderer, not
+   # a fake camera. Collision continuity between these browser samples is
+   # covered separately by the 10 cm mesh/footprint sweep.
+   click('#trailReverse')
+   D['walkReverse']=page.evaluate("""async()=>{
+    const s=Q.k('trailBar'),limit=Number(s.max),visited=[];
+    for(let i=8;i>=0;i--){
+      s.value=String(limit*i/8);s.dispatchEvent(new Event('input'));await Q.frame();
+      let m=window.__view;visited.push({d:Number(s.value),x:-(m[0]*m[12]+m[1]*m[13]+m[2]*m[14]),z:-(m[8]*m[12]+m[9]*m[13]+m[10]*m[14]),heading:Math.atan2(-m[2],m[10])});
+    }
+    return visited
+   }""")
+   click('#trailReverse')
+   D['walkForward']=page.evaluate("""async()=>{
+    const s=Q.k('trailBar'),limit=Number(s.max),visited=[];
+    for(let i=0;i<=8;i++){
+      s.value=String(limit*i/8);s.dispatchEvent(new Event('input'));await Q.frame();
+      let m=window.__view;visited.push({d:Number(s.value),x:-(m[0]*m[12]+m[1]*m[13]+m[2]*m[14]),z:-(m[8]*m[12]+m[9]*m[13]+m[10]*m[14]),heading:Math.atan2(-m[2],m[10])});
+    }
+    return visited
+   }""")
+   from math import hypot
+   assert abs(D['walkForward'][0]['d'])<.001 and D['walkForward'][-1]['d']>115
+   assert hypot(D['walkForward'][0]['x']-1081.4,D['walkForward'][0]['z']-248.8)<.05
+   assert hypot(D['walkForward'][-1]['x']-1100.6,D['walkForward'][-1]['z']-310.7)<.05
+   assert all(abs(a['d']-b['d'])<1e-6 and hypot(a['x']-b['x'],a['z']-b['z'])<.05 for a,b in zip(D['walkForward'],reversed(D['walkReverse'])))
   click('#trailMap')
   assert page.locator('#atlas').is_visible()
   atlas=page.evaluate("""()=>({title:document.querySelector('#atlasTop b').textContent,caption:document.querySelector('#atlasTop span').textContent,stops:document.querySelectorAll('#trailMarks button').length,bitmap:[Q.k('bigmap').width,Q.k('bigmap').height],shown:document.querySelectorAll('#labels button:not([hidden])').length})""")

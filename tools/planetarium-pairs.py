@@ -15,7 +15,12 @@ for sheet in range((len(visit["views"])+2)//3):
   paths=[ref]+[base/'public/visits'/('minsk-planetarium-'+str(i)+s+'.webp') for s in ('','-dusk','-night')]
   for j,path in enumerate(paths):
    im=ImageOps.contain(Image.open(path).convert('RGB'),(312,192));x=j*320+(320-im.width)//2
-   canvas.paste(im,(x,y+17+(192-im.height)//2))
+   top=y+17+(192-im.height)//2
+   canvas.paste(im,(x,top))
+   if j==0 and row.get('photoFocus'):
+    u,v=row['photoFocus'];px=x+im.width*u;py=top+im.height*v
+    dr.ellipse((px-9,py-9,px+9,py+9),outline='#9c471c',width=3)
+    dr.ellipse((px-6,py-6,px+6,py+6),outline='#fff7da',width=2)
    dr.text((j*320+9,y),['Фото / архив','День','Сумерки','Ночь'][j],font=font,fill='#d9ddd9')
   dr.text((9,y+212),str(i)+'. '+row['title'],font=font,fill='white')
  canvas.save(out/f'pairs-{sheet+1}.jpg',quality=86,optimize=True)

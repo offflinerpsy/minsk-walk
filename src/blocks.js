@@ -654,6 +654,17 @@ function bake(scene, g, stonework, panes) {
     mat = new T.Matrix3()
   g.traverse((o) => {
     if (!o.isMesh) return
+    // Explicit model opt-in: a glazing panel cannot be flattened into the
+    // opaque stone batch, where it would hide the steps and cast a wall shadow.
+    if (o.userData.preserveAlpha && o.material.transparent) {
+      const pane = new T.Mesh(o.geometry, o.material)
+      pane.name = o.name
+      pane.matrixAutoUpdate = false
+      pane.matrix.copy(o.matrixWorld)
+      pane.matrixWorldNeedsUpdate = true
+      scene.add(pane)
+      return
+    }
     let geo = o.geometry,
       { position, normal } = geo.attributes
     mat.getNormalMatrix(o.matrixWorld)

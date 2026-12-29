@@ -17,7 +17,7 @@
       "Ночь"
     ]
   ],
-  "buildSha256": "eb2ab3f1349f93cfa52c868b7002b1a0a2e7c4d63bb73f1f4d426657de8b5795",
+  "buildSha256": "cd0fe8c61485292f584e582c2a85140347409cea3ae6b6e4d6758283cb28f0eb",
   "runs": [
     {
       "i": 1,
@@ -50,8 +50,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-1.jpg",
-        "sha256": "ea80a66b4fd11fb328ff0882a75debdae113fd39ea4a3f495666dda6ce7a1ad7",
-        "size": 57560
+        "sha256": "bb631220e61af1c403c6b4c614857b36b706e2884e4d4e85737d8d89d02c8772",
+        "size": 43418
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
       "pin": 10,
@@ -95,8 +95,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-2.jpg",
-        "sha256": "78b99719bfc1605fc47dbe1aae5da8958a0528c19e6e87330fc512a7c7d3245f",
-        "size": 58239
+        "sha256": "32ee835c2c866cfb2396e9d08da320c081d8482620a5a5a40d42d91d5109a508",
+        "size": 58258
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya12-kopiya.jpg",
       "pin": 8,
@@ -140,16 +140,27 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-3.jpg",
-        "sha256": "6831b35d5cba4736293a852ec70837328fc9fead96c11891b0106a08f391ec0e",
-        "size": 52033
+        "sha256": "56f237d390fe9773643dfb0e222686df58a499b17698b4b7d6fe76103e20a0ec",
+        "size": 51970
       },
-      "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+      "motionReference": "https://nashaniva.com/photos/z_2025_12/7-1-43v9x.jpg",
+      "photoLocator": {
+        "x": 187.1875,
+        "y": 146.390625,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "webgl-390x844-pair-photo-view-3.jpg",
+        "sha256": "8d14ec7b28ff4a5b3179def5f0f0aa5c580da6827ef5569d2fba0fab97e93d5a",
+        "size": 56940
+      },
       "pin": 4,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_02.png",
-        "sha": "1af12c8acb3bf2f63e122c86bdc765b497991ca4d4f3ad566070ce5cfc09bc6d",
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_06.png",
+        "sha": "1f06f13da96c58b97f59961eae5ba39b1ef7c1b11b98c3598b43c27477495d62",
         "w": 1100,
-        "h": 594
+        "h": 825
       },
       "sameAngle": true,
       "exactUserViewRestoration": true
@@ -161,34 +172,45 @@
       "title": "К входу с севера",
       "gl": true,
       "look": [
-        -0.94333815574646,
-        -0.006050139665603638,
-        -0.33177781105041504,
+        -0.9541131258010864,
+        0.004011166747659445,
+        -0.2994195520877838,
         0,
         8.673617379884035e-19,
-        0.9998337626457214,
-        -0.01823248527944088,
+        0.999910295009613,
+        0.013395273126661777,
         0,
-        0.33183297514915466,
-        -0.017199398949742317,
-        -0.9431813359260559,
+        0.2994464337825775,
+        0.01278060581535101,
+        -0.954027533531189,
         0,
-        927.1619262695312,
-        0.5756015777587891,
-        622.3119506835938,
+        947.8563232421875,
+        -18.67591667175293,
+        590.01806640625,
         1
       ],
-      "posErr": 1.6593127159252165e-05,
-      "headingErr": 7.770933158413482e-10,
+      "posErr": 3.057555875934131e-05,
+      "headingErr": 1.1718125599618294e-08,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-4.jpg",
-        "sha256": "70f399478de0f71dd5f97ad998f0e6f735bebf7e594644dc820bd6318eaa6c34",
-        "size": 52608
+        "sha256": "10bf584c30ca11bf8f8e85dc5c454145941d9ec34f2d20c80581a4c44bffba7d",
+        "size": 51152
       },
-      "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+      "motionReference": "https://minsknews.by/wp-content/uploads/2026/10/photo_2026-10-28_11-45-23.jpg",
+      "photoLocator": {
+        "x": 218.390625,
+        "y": 125.921875,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "webgl-390x844-pair-photo-view-4.jpg",
+        "sha256": "d76bcdf366fdbc03ee9cd814e10c1340c57587e64af1c136d4f37d5bfca12eda",
+        "size": 58027
+      },
       "pin": 5,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_01.png",
@@ -206,34 +228,45 @@
       "title": "У входа",
       "gl": true,
       "look": [
-        -0.9783223867416382,
-        0.026303447782993317,
-        -0.20541049540042877,
+        -0.9904297590255737,
+        0.01729138009250164,
+        -0.13693037629127502,
         0,
-        -3.469446951953614e-18,
-        0.9919006824493408,
-        0.12701594829559326,
         0,
-        0.20708775520324707,
-        0.12426254153251648,
-        -0.9703986048698425,
+        0.9921209812164307,
+        0.12528367340564728,
         0,
-        1001.1279296875,
-        -74.60419464111328,
-        496.1371765136719,
+        0.13801781833171844,
+        0.12408468127250671,
+        -0.9826261401176453,
+        0,
+        1033.8182373046875,
+        -64.7934341430664,
+        425.4369812011719,
         1
       ],
-      "posErr": 6.091029258602582e-06,
-      "headingErr": 8.960901027322078e-09,
+      "posErr": 5.11616596236767e-05,
+      "headingErr": 2.68570843723558e-09,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-5.jpg",
-        "sha256": "4bab96fddd8ee9c7676102ae94dac18b5af932aad25e3710d7db82d52361be36",
-        "size": 49028
+        "sha256": "2f665f19f838a9c3754eb9ce23c1919feaded73ca512f95c209cda4fd9c3e51d",
+        "size": 49959
       },
       "motionReference": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=138s",
+      "photoLocator": {
+        "x": 265.1875,
+        "y": 213.671875,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "webgl-390x844-pair-photo-view-5.jpg",
+        "sha256": "c01090977d93abd984d4f159a650bfe6e2d1e28da4c670793b4a5e6ef0ece881",
+        "size": 55547
+      },
       "pin": 9,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_01.png",
@@ -275,16 +308,27 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-6.jpg",
-        "sha256": "afff11660b593aa698c9faf1827af763da31897989aa68ecc74317856ed3db37",
-        "size": 53170
+        "sha256": "a4473bc0b77870f6a23cda840cbb621d7ed3b4108043b09a3870564a631d6dce",
+        "size": 53324
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+      "photoLocator": {
+        "x": 257.390625,
+        "y": 199.359375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "webgl-390x844-pair-photo-view-6.jpg",
+        "sha256": "fea1829f5a8fecb96ded9c72d78188c64449c46aaf541a7a528b752388d785f3",
+        "size": 50857
+      },
       "pin": 5,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_02.png",
-        "sha": "1af12c8acb3bf2f63e122c86bdc765b497991ca4d4f3ad566070ce5cfc09bc6d",
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_04.png",
+        "sha": "20ddd9a7a267cf5bc4452aa2cd8ca5cdb0086d4ba43a921a1d47c4c77e371fcf",
         "w": 1100,
-        "h": 594
+        "h": 458
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -320,11 +364,22 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-7.jpg",
-        "sha256": "0f94820c4f4caabcc18b8f675fe3157168e9d35057faffd486139bb9e5702454",
-        "size": 57963
+        "sha256": "964870f8ff9573a167becffead99b414b53e5358f09bc15f33dc8671158a6545",
+        "size": 57619
       },
-      "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
-      "pin": 2,
+      "motionReference": "https://minsknews.by/wp-content/uploads/2026/10/photo_2026-10-28_11-45-34.jpg",
+      "photoLocator": {
+        "x": 116.40625,
+        "y": 170.609375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "webgl-390x844-pair-photo-view-7.jpg",
+        "sha256": "a4fd6a0794676575d7ea629019881ada6c8ddad91e1a687428589a5977b5b3b0",
+        "size": 59494
+      },
+      "pin": 8,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_01.png",
         "sha": "15db6eca8f2a0cbb057cfa219f10cee8fbde70cc362de8002a383bc1184fe4a8",
@@ -341,35 +396,54 @@
       "title": "Лестница и граница визита",
       "gl": true,
       "look": [
-        -0.49645906686782837,
-        -0.17398157715797424,
-        -0.8504462242126465,
+        -0.5068874955177307,
+        -0.3005472421646118,
+        -0.8079210519790649,
         0,
         2.7755575615628914e-17,
-        0.9797089099884033,
-        -0.20042571425437927,
+        0.9372501373291016,
+        -0.3486577570438385,
         0,
-        0.8680601119995117,
-        -0.09950315952301025,
-        -0.4863853454589844,
+        0.8620122075080872,
+        -0.17673026025295258,
+        -0.47508034110069275,
         0,
-        303.23541259765625,
-        203.3590545654297,
-        1044.0111083984375,
+        316.0349426269531,
+        360.14019775390625,
+        996.83837890625,
         1
       ],
-      "posErr": 7.196215095995003e-06,
-      "headingErr": 4.340720771149314e-09,
+      "posErr": 1.815715389303624e-05,
+      "headingErr": 3.860557750845778e-09,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-8.jpg",
-        "sha256": "dd0ceed3c0790266a6120d852364f957f24a34fd1a96a8455a4c06aadef47a2b",
-        "size": 59973
+        "sha256": "040c11a911e2c1b5af924c211067e101c984f6b9a8c75d4b40f052d35f4bf0b8",
+        "size": 59456
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya21-kopiya.jpg",
+      "photoLocator": {
+        "x": 202.25,
+        "y": 43.546875,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "webgl-390x844-pair-photo-view-8.jpg",
+        "sha256": "b1a13ca7392088ed1cea01aa0987a8fa960623d04c85e66e6272e7add240a6a9",
+        "size": 53308
+      },
       "pin": 7,
+      "domeControl": {
+        "x": 183,
+        "y": 92,
+        "width": 42,
+        "height": 42,
+        "text": "Купол · Обратный взгляд на башню"
+      },
+      "domeTouched": true,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_03.png",
         "sha": "0923f7c6164121452d700331ed1dc169b7c1930e922fac4b6878949bcbe54d8b",
@@ -386,34 +460,45 @@
       "title": "Обратная сторона входа",
       "gl": true,
       "look": [
-        0.5166725516319275,
-        -0.17761726677417755,
-        0.8375568985939026,
+        0.43765220046043396,
+        -0.1982511430978775,
+        0.877016007900238,
         0,
         0,
-        0.9782450795173645,
-        0.2074524462223053,
+        0.9753895401954651,
+        0.22048866748809814,
         0,
-        -0.8561830520629883,
-        -0.1071849912405014,
-        0.5054324269294739,
+        -0.8991443514823914,
+        -0.09649734944105148,
+        0.4268813729286194,
         0,
-        -313.0294494628906,
-        213.28631591796875,
-        -1060.8555908203125,
+        -214.54037475585938,
+        232.66102600097656,
+        -1081.0802001953125,
         1
       ],
-      "posErr": 2.468701585003001e-05,
-      "headingErr": 9.031629578508927e-09,
+      "posErr": 2.3707853509194085e-05,
+      "headingErr": 1.0219314186543312e-10,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-9.jpg",
-        "sha256": "53db5e75faaf8c5899ca6124f76738140ab2dc0e91a9cf0ca285f59bdfd09e6f",
-        "size": 50409
+        "sha256": "f6bd253b759a5c814fb2a9df9f5f6ce47ee1bba75ea59c089a685b615a1f55dd",
+        "size": 53332
       },
-      "motionReference": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=138s",
+      "motionReference": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/8a/c4/45/caption.jpg?h=1100&s=1&w=1100",
+      "photoLocator": {
+        "x": 245.6875,
+        "y": 231.09375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pairShot": {
+        "file": "webgl-390x844-pair-photo-view-9.jpg",
+        "sha256": "34248249634fdf9a543c4fe4a10bdda8c8abd6ecc5754465c034d389aead9bb3",
+        "size": 61667
+      },
       "pin": 6,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Planetarium.jpg",
@@ -455,8 +540,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-day-view-10.jpg",
-        "sha256": "096ce5cbfc2679a4f40543e520416beadd1ef3e258912bbcbbc2995566deae88",
-        "size": 57747
+        "sha256": "6abd091dffc95d0e0c5bcfd56b2929ed3525b78dc18ecfc416e7eeb9be24bf91",
+        "size": 57880
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
       "pin": 2,
@@ -500,8 +585,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-1.jpg",
-        "sha256": "20cc5b5fdaad46ef5531fbbef94e53f935e8c43428146ee36ef5865baf9e0866",
-        "size": 56015
+        "sha256": "4947e9f7cf548921978a374a0e9b8d4cd7d9609bfd4ab02e90831c3299592527",
+        "size": 55848
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
       "pin": 10,
@@ -545,8 +630,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-2.jpg",
-        "sha256": "31ade67f4c085e9f08222bed668f8595297b6fcd8c9edbca1cd70bfe3657f3e6",
-        "size": 55945
+        "sha256": "5e7dce378e4bf57d3fb729fd309e259f7121e1e09061802748dde274ab1e4354",
+        "size": 55878
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya12-kopiya.jpg",
       "pin": 8,
@@ -590,16 +675,22 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-3.jpg",
-        "sha256": "8a5bf386c3cd835e853a5f4a50ab1c7925d2f3d325fe4414b81ed449b2958a15",
-        "size": 50186
+        "sha256": "d3fc44175209167f28786533f49780888b963e7c11dd046610f4dae8af0cb83e",
+        "size": 50038
       },
-      "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+      "motionReference": "https://nashaniva.com/photos/z_2025_12/7-1-43v9x.jpg",
+      "photoLocator": {
+        "x": 187.1875,
+        "y": 146.390625,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 4,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_02.png",
-        "sha": "1af12c8acb3bf2f63e122c86bdc765b497991ca4d4f3ad566070ce5cfc09bc6d",
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_06.png",
+        "sha": "1f06f13da96c58b97f59961eae5ba39b1ef7c1b11b98c3598b43c27477495d62",
         "w": 1100,
-        "h": 594
+        "h": 825
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -611,34 +702,40 @@
       "title": "К входу с севера",
       "gl": true,
       "look": [
-        -0.94333815574646,
-        -0.006050139665603638,
-        -0.33177781105041504,
+        -0.9541131258010864,
+        0.004011166747659445,
+        -0.2994195520877838,
         0,
         8.673617379884035e-19,
-        0.9998337626457214,
-        -0.01823248527944088,
+        0.999910295009613,
+        0.013395273126661777,
         0,
-        0.33183297514915466,
-        -0.017199398949742317,
-        -0.9431813359260559,
+        0.2994464337825775,
+        0.01278060581535101,
+        -0.954027533531189,
         0,
-        927.1619262695312,
-        0.5756015777587891,
-        622.3119506835938,
+        947.8563232421875,
+        -18.67591667175293,
+        590.01806640625,
         1
       ],
-      "posErr": 1.6593127159252165e-05,
-      "headingErr": 7.770933158413482e-10,
+      "posErr": 3.057555875934131e-05,
+      "headingErr": 1.1718125599618294e-08,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-4.jpg",
-        "sha256": "f69706f131e262fd7f6fcea8a779d337aee6e6186f32acd6f50b0768531a8fda",
-        "size": 51348
+        "sha256": "6d434a597d1b709d026ff8958157b6a88afaaf03320720e82edcfaca161869bb",
+        "size": 49892
       },
-      "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+      "motionReference": "https://minsknews.by/wp-content/uploads/2026/10/photo_2026-10-28_11-45-23.jpg",
+      "photoLocator": {
+        "x": 218.390625,
+        "y": 125.921875,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 5,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_01.png",
@@ -656,34 +753,40 @@
       "title": "У входа",
       "gl": true,
       "look": [
-        -0.9783223867416382,
-        0.026303447782993317,
-        -0.20541049540042877,
+        -0.9904297590255737,
+        0.01729138009250164,
+        -0.13693037629127502,
         0,
-        -3.469446951953614e-18,
-        0.9919006824493408,
-        0.12701594829559326,
         0,
-        0.20708775520324707,
-        0.12426254153251648,
-        -0.9703986048698425,
+        0.9921209812164307,
+        0.12528367340564728,
         0,
-        1001.1279296875,
-        -74.60419464111328,
-        496.1371765136719,
+        0.13801781833171844,
+        0.12408468127250671,
+        -0.9826261401176453,
+        0,
+        1033.8182373046875,
+        -64.7934341430664,
+        425.4369812011719,
         1
       ],
-      "posErr": 6.091029258602582e-06,
-      "headingErr": 8.960901027322078e-09,
+      "posErr": 5.11616596236767e-05,
+      "headingErr": 2.68570843723558e-09,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-5.jpg",
-        "sha256": "4e9c8a1e8633c89af27ba0b2103c63a06f94bfa378850cd375dbe793253272ae",
-        "size": 47722
+        "sha256": "d8f2ed18ee585fb9eaddb4a73fc46f7f6fd6770b560f0194bce0ae1d2458d3dc",
+        "size": 48562
       },
       "motionReference": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=138s",
+      "photoLocator": {
+        "x": 265.1875,
+        "y": 213.671875,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 9,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_01.png",
@@ -725,16 +828,22 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-6.jpg",
-        "sha256": "3d5dc6a3771778cd5cb4d061c780d48434d3195bb559b376461d21a601a72b26",
-        "size": 51962
+        "sha256": "eca5c7c894f94a97c897decc1e5caa4b0cd9b7b394d8f14e358cd6b2f5e38314",
+        "size": 52507
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+      "photoLocator": {
+        "x": 257.390625,
+        "y": 199.359375,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 5,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_02.png",
-        "sha": "1af12c8acb3bf2f63e122c86bdc765b497991ca4d4f3ad566070ce5cfc09bc6d",
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_04.png",
+        "sha": "20ddd9a7a267cf5bc4452aa2cd8ca5cdb0086d4ba43a921a1d47c4c77e371fcf",
         "w": 1100,
-        "h": 594
+        "h": 458
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -770,11 +879,17 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-7.jpg",
-        "sha256": "d44bc2d56eed3371b725bb206e9c3387db06949195e95d277c5acb35298126ca",
-        "size": 57383
+        "sha256": "4b78a99c5bebc907af6ade62157f19959b5557cef30d7fbf3e7b211b2a3982f3",
+        "size": 57099
       },
-      "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
-      "pin": 2,
+      "motionReference": "https://minsknews.by/wp-content/uploads/2026/10/photo_2026-10-28_11-45-34.jpg",
+      "photoLocator": {
+        "x": 116.40625,
+        "y": 170.609375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 8,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_01.png",
         "sha": "15db6eca8f2a0cbb057cfa219f10cee8fbde70cc362de8002a383bc1184fe4a8",
@@ -791,35 +906,49 @@
       "title": "Лестница и граница визита",
       "gl": true,
       "look": [
-        -0.49645906686782837,
-        -0.17398157715797424,
-        -0.8504462242126465,
+        -0.5068874955177307,
+        -0.3005472421646118,
+        -0.8079210519790649,
         0,
         2.7755575615628914e-17,
-        0.9797089099884033,
-        -0.20042571425437927,
+        0.9372501373291016,
+        -0.3486577570438385,
         0,
-        0.8680601119995117,
-        -0.09950315952301025,
-        -0.4863853454589844,
+        0.8620122075080872,
+        -0.17673026025295258,
+        -0.47508034110069275,
         0,
-        303.23541259765625,
-        203.3590545654297,
-        1044.0111083984375,
+        316.0349426269531,
+        360.14019775390625,
+        996.83837890625,
         1
       ],
-      "posErr": 7.196215095995003e-06,
-      "headingErr": 4.340720771149314e-09,
+      "posErr": 1.815715389303624e-05,
+      "headingErr": 3.860557750845778e-09,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-8.jpg",
-        "sha256": "03e8e7c11f1a1cdf75bde5f576e777c9429719edcb03f18210f6c7012cec661a",
-        "size": 57995
+        "sha256": "9121a2b07ea4148b634c21885786524cf68c9abdbd5bb427565b6ab686fcba09",
+        "size": 57725
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya21-kopiya.jpg",
+      "photoLocator": {
+        "x": 202.25,
+        "y": 43.546875,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 7,
+      "domeControl": {
+        "x": 183,
+        "y": 92,
+        "width": 42,
+        "height": 42,
+        "text": "Купол · Обратный взгляд на башню"
+      },
+      "domeTouched": true,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_03.png",
         "sha": "0923f7c6164121452d700331ed1dc169b7c1930e922fac4b6878949bcbe54d8b",
@@ -836,34 +965,40 @@
       "title": "Обратная сторона входа",
       "gl": true,
       "look": [
-        0.5166725516319275,
-        -0.17761726677417755,
-        0.8375568985939026,
+        0.43765220046043396,
+        -0.1982511430978775,
+        0.877016007900238,
         0,
         0,
-        0.9782450795173645,
-        0.2074524462223053,
+        0.9753895401954651,
+        0.22048866748809814,
         0,
-        -0.8561830520629883,
-        -0.1071849912405014,
-        0.5054324269294739,
+        -0.8991443514823914,
+        -0.09649734944105148,
+        0.4268813729286194,
         0,
-        -313.0294494628906,
-        213.28631591796875,
-        -1060.8555908203125,
+        -214.54037475585938,
+        232.66102600097656,
+        -1081.0802001953125,
         1
       ],
-      "posErr": 2.468701585003001e-05,
-      "headingErr": 9.031629578508927e-09,
+      "posErr": 2.3707853509194085e-05,
+      "headingErr": 1.0219314186543312e-10,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-9.jpg",
-        "sha256": "4c306394b72efa6b5268c4f214557ac9d3e0dbcbf3ad56d9a9d175bc5c454262",
-        "size": 55853
+        "sha256": "2a8244f4f939085f6fb74b9a9bddcebd52d465c709f4131adb280e3e0077c809",
+        "size": 52160
       },
-      "motionReference": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=138s",
+      "motionReference": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/8a/c4/45/caption.jpg?h=1100&s=1&w=1100",
+      "photoLocator": {
+        "x": 245.6875,
+        "y": 231.09375,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 6,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Planetarium.jpg",
@@ -905,8 +1040,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-dusk-view-10.jpg",
-        "sha256": "e866ccf7f3e20d407fec49810e43aaef2bc83e06bfbf0f30a11fa0b308e81f36",
-        "size": 57604
+        "sha256": "45fc589724e7ad4cd9a1bc0400efe2b9f73e3ff1b505d0d093bddf84962a845d",
+        "size": 58000
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
       "pin": 2,
@@ -950,8 +1085,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-1.jpg",
-        "sha256": "8e6f97b270867add4b53a6263e0dfb86c6840a09d83cbbdc1115eaa1bb315423",
-        "size": 49348
+        "sha256": "5646513485542987f3cd6af9aa2c956cdbe1699e287253021ab352cf415b86f4",
+        "size": 49571
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
       "pin": 10,
@@ -995,8 +1130,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-2.jpg",
-        "sha256": "120f0d1657b9319573f05717854c060c8744a2650ec577b3fa9a9893f00b99aa",
-        "size": 49755
+        "sha256": "a22b4260be9b1ef3b5fca404986704029059d9cac1539c34e73144755ea3cd95",
+        "size": 49680
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya12-kopiya.jpg",
       "pin": 8,
@@ -1040,16 +1175,22 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-3.jpg",
-        "sha256": "01b1f53d456675082ce55646546ecd1f7484a6f2f0a5628e6cb6f062b53d0ec5",
-        "size": 45671
+        "sha256": "dce55529a3e9a8c41be01e701b858ce4f6834a4c0d29b7ea688bb0f912f96e7a",
+        "size": 45686
       },
-      "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+      "motionReference": "https://nashaniva.com/photos/z_2025_12/7-1-43v9x.jpg",
+      "photoLocator": {
+        "x": 187.1875,
+        "y": 146.390625,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 4,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_02.png",
-        "sha": "1af12c8acb3bf2f63e122c86bdc765b497991ca4d4f3ad566070ce5cfc09bc6d",
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_06.png",
+        "sha": "1f06f13da96c58b97f59961eae5ba39b1ef7c1b11b98c3598b43c27477495d62",
         "w": 1100,
-        "h": 594
+        "h": 825
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -1061,34 +1202,40 @@
       "title": "К входу с севера",
       "gl": true,
       "look": [
-        -0.94333815574646,
-        -0.006050139665603638,
-        -0.33177781105041504,
+        -0.9541131258010864,
+        0.004011166747659445,
+        -0.2994195520877838,
         0,
         8.673617379884035e-19,
-        0.9998337626457214,
-        -0.01823248527944088,
+        0.999910295009613,
+        0.013395273126661777,
         0,
-        0.33183297514915466,
-        -0.017199398949742317,
-        -0.9431813359260559,
+        0.2994464337825775,
+        0.01278060581535101,
+        -0.954027533531189,
         0,
-        927.1619262695312,
-        0.5756015777587891,
-        622.3119506835938,
+        947.8563232421875,
+        -18.67591667175293,
+        590.01806640625,
         1
       ],
-      "posErr": 1.6593127159252165e-05,
-      "headingErr": 7.770933158413482e-10,
+      "posErr": 3.057555875934131e-05,
+      "headingErr": 1.1718125599618294e-08,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-4.jpg",
-        "sha256": "5a45dd4b05c914c2825bf36a68cc8a071315a4b92e8205b8fc84fafab8404a7f",
-        "size": 47361
+        "sha256": "92f5760dd2566054f672cd740beebdf0c43f064e970937bda7722379c26eff43",
+        "size": 45655
       },
-      "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+      "motionReference": "https://minsknews.by/wp-content/uploads/2026/10/photo_2026-10-28_11-45-23.jpg",
+      "photoLocator": {
+        "x": 218.390625,
+        "y": 125.921875,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 5,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_01.png",
@@ -1106,34 +1253,40 @@
       "title": "У входа",
       "gl": true,
       "look": [
-        -0.9783223867416382,
-        0.026303447782993317,
-        -0.20541049540042877,
+        -0.9904297590255737,
+        0.01729138009250164,
+        -0.13693037629127502,
         0,
-        -3.469446951953614e-18,
-        0.9919006824493408,
-        0.12701594829559326,
         0,
-        0.20708775520324707,
-        0.12426254153251648,
-        -0.9703986048698425,
+        0.9921209812164307,
+        0.12528367340564728,
         0,
-        1001.1279296875,
-        -74.60419464111328,
-        496.1371765136719,
+        0.13801781833171844,
+        0.12408468127250671,
+        -0.9826261401176453,
+        0,
+        1033.8182373046875,
+        -64.7934341430664,
+        425.4369812011719,
         1
       ],
-      "posErr": 6.091029258602582e-06,
-      "headingErr": 8.960901027322078e-09,
+      "posErr": 5.11616596236767e-05,
+      "headingErr": 2.68570843723558e-09,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-5.jpg",
-        "sha256": "a5a8ef0a4202659a9967991c508e168b2a767d8d7d65d8159e7f86bf1fe1867b",
-        "size": 44925
+        "sha256": "8893f124a92ba0a58ea9459fd1711e3095f52072f1679f339cf1e937068a3687",
+        "size": 45863
       },
       "motionReference": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=138s",
+      "photoLocator": {
+        "x": 265.1875,
+        "y": 213.671875,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 9,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_01.png",
@@ -1175,16 +1328,22 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-6.jpg",
-        "sha256": "f55c2733eecec619cf05ab65995df9b1f6b1ed83efc2513d24b3e1af46a10659",
-        "size": 48155
+        "sha256": "96f0254f9c0537d05859f5f272cc7486ad9e34e6fd92845d34c284b30b664777",
+        "size": 48672
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+      "photoLocator": {
+        "x": 257.390625,
+        "y": 199.359375,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 5,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_02.png",
-        "sha": "1af12c8acb3bf2f63e122c86bdc765b497991ca4d4f3ad566070ce5cfc09bc6d",
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_04.png",
+        "sha": "20ddd9a7a267cf5bc4452aa2cd8ca5cdb0086d4ba43a921a1d47c4c77e371fcf",
         "w": 1100,
-        "h": 594
+        "h": 458
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -1220,11 +1379,17 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-7.jpg",
-        "sha256": "dac6418261fccf71916ae6a8cecf5f08f686e44d41c3fff6cf3fdfbcd2df279d",
-        "size": 51508
+        "sha256": "25140dba42133ab4ff9d870643aed067b4b183b4ca4d084097fbb63437da7d98",
+        "size": 50984
       },
-      "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
-      "pin": 2,
+      "motionReference": "https://minsknews.by/wp-content/uploads/2026/10/photo_2026-10-28_11-45-34.jpg",
+      "photoLocator": {
+        "x": 116.40625,
+        "y": 170.609375,
+        "w": 390,
+        "h": 362.90625
+      },
+      "pin": 8,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_01.png",
         "sha": "15db6eca8f2a0cbb057cfa219f10cee8fbde70cc362de8002a383bc1184fe4a8",
@@ -1241,35 +1406,49 @@
       "title": "Лестница и граница визита",
       "gl": true,
       "look": [
-        -0.49645906686782837,
-        -0.17398157715797424,
-        -0.8504462242126465,
+        -0.5068874955177307,
+        -0.3005472421646118,
+        -0.8079210519790649,
         0,
         2.7755575615628914e-17,
-        0.9797089099884033,
-        -0.20042571425437927,
+        0.9372501373291016,
+        -0.3486577570438385,
         0,
-        0.8680601119995117,
-        -0.09950315952301025,
-        -0.4863853454589844,
+        0.8620122075080872,
+        -0.17673026025295258,
+        -0.47508034110069275,
         0,
-        303.23541259765625,
-        203.3590545654297,
-        1044.0111083984375,
+        316.0349426269531,
+        360.14019775390625,
+        996.83837890625,
         1
       ],
-      "posErr": 7.196215095995003e-06,
-      "headingErr": 4.340720771149314e-09,
+      "posErr": 1.815715389303624e-05,
+      "headingErr": 3.860557750845778e-09,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-8.jpg",
-        "sha256": "984a2ef21c1456d5b9d7a2bd69df0b5a0df4a1bb5ab3378b0fde6e484db803a8",
-        "size": 51171
+        "sha256": "c4198cc2c74848f2fe6166b6e34e66010f64d0dded4f2af92100d75adf31ea2d",
+        "size": 50910
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya21-kopiya.jpg",
+      "photoLocator": {
+        "x": 202.25,
+        "y": 43.546875,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 7,
+      "domeControl": {
+        "x": 183,
+        "y": 92,
+        "width": 42,
+        "height": 42,
+        "text": "Купол · Обратный взгляд на башню"
+      },
+      "domeTouched": true,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_03.png",
         "sha": "0923f7c6164121452d700331ed1dc169b7c1930e922fac4b6878949bcbe54d8b",
@@ -1286,34 +1465,40 @@
       "title": "Обратная сторона входа",
       "gl": true,
       "look": [
-        0.5166725516319275,
-        -0.17761726677417755,
-        0.8375568985939026,
+        0.43765220046043396,
+        -0.1982511430978775,
+        0.877016007900238,
         0,
         0,
-        0.9782450795173645,
-        0.2074524462223053,
+        0.9753895401954651,
+        0.22048866748809814,
         0,
-        -0.8561830520629883,
-        -0.1071849912405014,
-        0.5054324269294739,
+        -0.8991443514823914,
+        -0.09649734944105148,
+        0.4268813729286194,
         0,
-        -313.0294494628906,
-        213.28631591796875,
-        -1060.8555908203125,
+        -214.54037475585938,
+        232.66102600097656,
+        -1081.0802001953125,
         1
       ],
-      "posErr": 2.468701585003001e-05,
-      "headingErr": 9.031629578508927e-09,
+      "posErr": 2.3707853509194085e-05,
+      "headingErr": 1.0219314186543312e-10,
       "image": null,
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-9.jpg",
-        "sha256": "b4635f9ca0354cfa685c19a6c6c305450666ffc0548ca7240419800e5f03fc23",
-        "size": 46676
+        "sha256": "728b24f694e9dacb6a147dae2299f22de2a393a2d1ee7f7a9e6d8c339767e57a",
+        "size": 49400
       },
-      "motionReference": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=138s",
+      "motionReference": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/8a/c4/45/caption.jpg?h=1100&s=1&w=1100",
+      "photoLocator": {
+        "x": 245.6875,
+        "y": 231.09375,
+        "w": 390,
+        "h": 362.90625
+      },
       "pin": 6,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Planetarium.jpg",
@@ -1355,8 +1540,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-390x844-night-view-10.jpg",
-        "sha256": "0f6abb96ab11adb7111361bdc3ecda54e08aaed25e483b653380f7e9e1b52bbd",
-        "size": 51545
+        "sha256": "59b2ada2e67ce7c6121ae690f182765c8fbe3419782781455dd40529c819f88a",
+        "size": 51658
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
       "pin": 2,
@@ -1371,7 +1556,7 @@
     }
   ],
   "errors": [],
-  "untilRouteUsableMs": 41425.5,
+  "untilRouteUsableMs": 58490.9,
   "renderSchedule": "Actual engine and shaders, on-demand RAF while actions run; no performance claim.",
   "engine": "158.0.8127.0",
   "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",

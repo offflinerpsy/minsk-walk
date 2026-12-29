@@ -97,5 +97,33 @@
     "original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Minsk_Planetarium_02.png",
     "originalSha256": "ac908511af93cdf67e1332d42fe03b2ca004cdf353075679877068a27188b24b",
     "derivativeSha256": "1af12c8acb3bf2f63e122c86bdc765b497991ca4d4f3ad566070ce5cfc09bc6d"
+  },
+  {
+    "photo": "gallery/minsk-planetarium-dome-detail.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_06.png",
+    "credit": "Andrej Hurynovič",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "year": "04.04.2021",
+    "processing": "Официальная пропорциональная миниатюра Wikimedia 1280 px, дополнительно уменьшена до ширины не более 1100 px, JPEG; без ретуши, обрезки и отметок в самом фотоснимке.",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Minsk_Planetarium_06.png/1280px-Minsk_Planetarium_06.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "downloadSha256": "8179cd12f30e23a6efac587858041048157310d1ec537214d5412180f770dbfa",
+    "derivativeSha256": "1f06f13da96c58b97f59961eae5ba39b1ef7c1b11b98c3598b43c27477495d62",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Minsk_Planetarium_06.png",
+    "originalNote": "Полноразмерный URL проверен по странице файла, но загрузка выдала HTTP 429; хеш относится к прочитанной официальной миниатюре, не к оригиналу."
+  },
+  {
+    "photo": "gallery/minsk-planetarium-side-wing.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_04.png",
+    "credit": "Andrej Hurynovič",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "year": "04.04.2021",
+    "processing": "Официальная пропорциональная миниатюра Wikimedia 1280 px, дополнительно уменьшена до ширины не более 1100 px, JPEG; без ретуши, обрезки и отметок в самом фотоснимке.",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Minsk_Planetarium_04.png/1280px-Minsk_Planetarium_04.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "downloadSha256": "35dcf1111ff21b46cae3d12abdb6fe6da711402bb572fcc1bef49b2ec1a8b0c8",
+    "derivativeSha256": "20ddd9a7a267cf5bc4452aa2cd8ca5cdb0086d4ba43a921a1d47c4c77e371fcf",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Minsk_Planetarium_04.png",
+    "originalNote": "Полноразмерный URL проверен по странице файла, но загрузка выдала HTTP 429; хеш относится к прочитанной официальной миниатюре, не к оригиналу."
   }
 ]

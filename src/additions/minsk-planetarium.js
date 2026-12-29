@@ -4,9 +4,22 @@ import * as T from 'three'
 import { ground } from '../geo.js'
 import { planetariumOrigin as origin, planetariumYaw as yaw, hallCircle } from './planetarium-footprint.js'
 const colors={porcelain:0xe5e5da, seam:0x9ba8a6, zinc:0xa8b2af,
-  glass:0x405a5e, reveal:0x3b4849, rail:0x737e7b, slab:0xa8a59a}
+  glass:0x405a5e, reveal:0x3b4849, rail:0x737e7b, slab:0xa8a59a, entranceFrame:0xa9adaa, entranceGlass:0x2e4349, threshold:0xc5bfb2, stairRail:0xb4bbbb}
 const palette=Object.fromEntries(Object.entries(colors).map(([k,color])=>[k,new T.MeshStandardMaterial({color})]))
 const unit=new T.BoxGeometry(), tau=Math.PI*2
+const guard = new T.MeshStandardMaterial({color:0xadc8cc, transparent:true, opacity:.20,
+  depthWrite:false, side:T.DoubleSide, roughness:.32})
+const sheet = new T.PlaneGeometry()
+function guardPane(g,x,y,z,width,height,yaw,grade=0){
+  const m=new T.Mesh(sheet,guard)
+  m.name='observatory-guard-glass'
+  m.userData.preserveAlpha=true
+  m.position.set(x,y,z)
+  m.scale.set(width,height,1)
+  m.rotation.set(0,yaw,grade,'YXZ')
+  g.add(m)
+  return m
+}
 function put(g,geo,mat,x,y,z,sx=1,sy=1,sz=1) {const m=new T.Mesh(geo,palette[mat]);m.scale.set(sx,sy,sz);m.position.set(x,y,z);g.add(m);return m}
 function box(g,mat,x,y,z,w,h,d){return put(g,unit,mat,x,y,z,w,h,d)}
 function cyl(g,mat,x,y,z,r,h,rt=r){return put(g,new T.CylinderGeometry(rt,r,h,40),mat,x,y,z)}
@@ -14,7 +27,15 @@ function rod(g,mat,a,b,r) {const v=new T.Vector3(...b).sub(new T.Vector3(...a));
 function dome(g,x,y,z,r,rise,mat){return put(g,new T.SphereGeometry(1,44,14,0,tau,0,Math.PI/2),mat,x,y,z,r,rise,r)}
 function starHall(g){
   // Convex round hall reaches beyond the low rectangular foyer on its west side.
-  box(g,'porcelain',0,1.35,16.8,9.7,3.4,33.6)
+  // A recessed front door is an exterior reading of the earlier photos and
+  // architect's concept. The finished sill could not be measured on site.
+  // The opaque hall remains sealed; this is not an invented interior.
+  const entry={left:4.10,right:7.30,wall:4.85,face:4.44}
+  box(g,'porcelain',-.42,1.35,16.8,8.86,3.4,33.6)
+  for(const [a,b] of [[0,entry.left],[entry.right,33.6]])
+    box(g,'porcelain',4.64,1.35,(a+b)/2,.42,3.4,b-a)
+  box(g,'reveal',4.02,1.35,5.70,.19,3.24,3.2)
+  box(g,'porcelain',4.64,2.92,5.70,.42,.26,3.2)
   box(g,'slab',0,-.39,16.8,9.86,1.45,33.8)
   box(g,'seam',0,3.15,16.8,10.23,.25,34.2)
   const {x:cx,z:cz,r}=hallCircle
@@ -46,9 +67,13 @@ function starHall(g){
   cyl(g,'reveal',cx,10.02,cz,1,.28);cyl(g,'zinc',cx,10.19,cz,1.18,.15,.76)
   // Glass at both sides of the vestibule; mullions stand proud of the pane.
   for(let j=0;j<15;j++){
-    let z=1.03+j*2.16;box(g,'glass',4.87,1.87,z,.075,2.4,2.04)
-    box(g,'reveal',4.93,2.19,z,.09,.07,2.05)
-    if(j<1||j>2)box(g,'rail',4.95,1.88,z+.99,.085,2.5,.055)
+    const z=1.03+j*2.16
+    for(const [a,b] of [[z-1.02,Math.min(entry.left,z+1.02)],[Math.max(entry.right,z-1.02),z+1.02]]){
+      if(b-a<.04)continue
+      box(g,'glass',4.87,1.87,(a+b)/2,.075,2.4,b-a)
+      box(g,'reveal',4.93,2.19,(a+b)/2,.09,.07,b-a)
+    }
+    if(z+.99<entry.left||z+.99>entry.right)box(g,'rail',4.95,1.88,z+.99,.085,2.5,.055)
   }
   box(g,'zinc',5.3,3.27,5.5,1.7,.17,11.5)
   // Cast in place: each tread reaches the *actual* sloping terrain. In
@@ -60,9 +85,28 @@ function starHall(g){
     const top=landing-i*.11
     const step=box(g,'slab',u,(top+bottom)/2,5.7,w,top-bottom,3.2);step.name='threshold-tread-'+i
   }
-  const curb=box(g,'reveal',5.015,landing+.014,5.7,.11,.028,3.2);curb.name='door-sill'
+  const floor=box(g,'slab',4.64,landing-.06,5.7,.65,.12,3.2);floor.name='door-recess-landing'
+  const curb=box(g,'threshold',4.57,landing+.014,5.7,.23,.028,2.34);curb.name='door-sill'
+  for(const z of [4.155,7.245]){
+    const side=box(g,'porcelain',4.66,landing+1.20,z,.50,2.4,.11);side.name='door-side-reveal'
+    box(g,'entranceFrame',4.935,landing+1.2,z,.07,2.4,.105)
+  }
+  box(g,'entranceFrame',4.935,landing+2.38,5.7,.07,.11,3.20)
+  const doorHeight=2.17,doorWidth=1.16,doorBottom=landing+.028
+  for(let j=0;j<2;j++){
+    const z=5.7+(j-.5)*doorWidth
+    const leaf=box(g,'entranceGlass',entry.face,doorBottom+doorHeight/2,z,.085,doorHeight,doorWidth-.034)
+    leaf.name='entrance-leaf-'+j
+    for(const zz of [z-doorWidth/2+.037,z+doorWidth/2-.037])
+      box(g,'entranceFrame',entry.face+.059,doorBottom+doorHeight/2,zz,.065,doorHeight,.055)
+    for(const yy of [doorBottom+.043,doorBottom+doorHeight-.039,doorBottom+1.54])
+      box(g,'entranceFrame',entry.face+.06,yy,z,.063,.069,doorWidth-.01)
+  }
+  // Flanking fixed glazing does not take the same face, so the actual pair
+  // of closed leaves stays legible from the two reciprocal approach views.
+  for(const z of [4.36,7.04])box(g,'entranceGlass',entry.face-.025,doorBottom+1.124,z,.065,2.25,.43)
   for(let j=0;j<4;j++)box(g,'glass',-3.52+2.3*j,1.83,-.041,2.19,2.45,.078)
-  for(let j=0;j<2;j++){box(g,'reveal',4.948,1.56,4.48+j*1.12,.09,2.8,1.07);box(g,'glass',5.008,1.83,4.48+j*1.12,.045,2.13,.92);box(g,'rail',5.06,1.25,4.81+j*.45,.054,.46,.044)}
+
 }
 // Open segments seen in Malinovskaya's exterior: not a full circular floor.
 // The first terrace starts on the last tread; the other rests on the shell,
@@ -80,13 +124,13 @@ function lookoutBay(g,name,t0,t1,level){
   if(i===0){face(A,lo(A),lo(B));face(A,lo(B),B)}
   if(i===segs-1){face(D,C,lo(C));face(D,lo(C),lo(D))}
   const end=radial(outer,b,level+.96)
-  if(i%3===0)rod(g,'rail',radial(outer,a,level),prev,.035)
-  rod(g,'rail',prev,end,.038)
+  if(i%3===0)rod(g,'stairRail',radial(outer,a,level),prev,.025)
+  rod(g,'stairRail',prev,end,.028)
   const chord=new T.Vector3(end[0]-prev[0],0,end[2]-prev[2])
-  const pane=box(g,'glass',(prev[0]+end[0])/2,level+.50,(prev[2]+end[2])/2,chord.length()-.02,.73,.031)
-  pane.rotation.y=-Math.atan2(chord.z,chord.x);prev=end
+  guardPane(g,(prev[0]+end[0])/2,level+.51,(prev[2]+end[2])/2,
+    chord.length()-.023,.77,-Math.atan2(chord.z,chord.x));prev=end
  }
- rod(g,'rail',radial(outer,t1,level),prev,.035)
+ rod(g,'stairRail',radial(outer,t1,level),prev,.025)
  const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(pts,3));geo.computeVertexNormals()
  const deck=put(g,geo,'slab',0,0,0);deck.name=name;deck.userData={t0,t1,level,inner,outer}
 }
@@ -96,12 +140,26 @@ function tower(g){
   cyl(g,'porcelain',0,7.72,0,r,3.12)
   for(let j=0;j<12;j++){let t=j*tau/12;const w=box(g,'glass',3.84*Math.sin(t),7.99,3.84*Math.cos(t),1.76,1.78,.09);w.rotation.y=t
     if(j%3!==0){const l=box(g,'glass',3.47*Math.sin(t),3.1,3.47*Math.cos(t),1.42,5.21,.11);l.rotation.y=t}}
-  cyl(g,'rail',0,9.34,0,4.56,.18);cyl(g,'seam',0,9.235,0,4.44,.07);dome(g,0,9.44,0,r,3.08,'zinc')
+  cyl(g,'rail',0,9.34,0,4.56,.18);cyl(g,'seam',0,9.235,0,4.44,.07);dome(g,0,9.44,0,r,3.08,'zinc').name='observatory-dome'
   for(let k=-1;k<=1;k+=2){let last;for(let j=0;j<=18;j++){let a=j*Math.PI/18,p=[k*.39,9.45+3.06*Math.sin(a),3.84*Math.cos(a)];if(last)rod(g,'seam',last,p,.085);last=p}}
   let last=null
-  for(let j=0;j<37;j++){let t=-1.7+j*.108,y=.18+j*.154;const x=4.045*Math.sin(t),z=4.045*Math.cos(t);const s=box(g,'slab',x,y,z,.50,.13,1.23);s.rotation.y=t;if(j===36)s.name='last-observatory-stair';let p=[4.63*Math.sin(t),y+.99,4.63*Math.cos(t)];if(j%3===0)rod(g,'rail',[p[0],y,p[2]],p,.038);if(last){rod(g,'rail',last,p,.041);const chord=new T.Vector3(p[0]-last[0],0,p[2]-last[2]);const panel=box(g,'glass',(p[0]+last[0])/2,(p[1]+last[1])/2-.47,(p[2]+last[2])/2,chord.length()-.037,.71,.037);panel.rotation.y=-Math.atan2(chord.z,chord.x)}last=p}
+  for(let j=0;j<37;j++){
+    const t=-1.7+j*.108,y=.18+j*.154,x=4.045*Math.sin(t),z=4.045*Math.cos(t)
+    const s=box(g,'slab',x,y,z,.50,.106,1.23);s.rotation.y=t
+    s.name=j===36?'last-observatory-stair':'observatory-tread-'+j
+    let p=[4.63*Math.sin(t),y+.99,4.63*Math.cos(t)]
+    if(j%2===0)rod(g,'stairRail',[p[0],y-.012,p[2]],p,.025).name='observatory-stair-post'
+    if(last){
+      rod(g,'stairRail',last,p,.030).name='observatory-stair-handrail'
+      const chord=new T.Vector3(p[0]-last[0],0,p[2]-last[2])
+      guardPane(g,(p[0]+last[0])/2,(p[1]+last[1])/2-.445,(p[2]+last[2])/2,
+        Math.hypot(chord.length(),p[1]-last[1])-.028,.70,
+        -Math.atan2(chord.z,chord.x),Math.atan2(p[1]-last[1],chord.length()))
+    }
+    last=p
+  }
   const lastAngle=-1.7+36*.108;
-  lookoutBay(g,'observatory-stair-landing',lastAngle,lastAngle+1.24,.18+36*.154+.065)
+  lookoutBay(g,'observatory-stair-landing',lastAngle,lastAngle+1.24,.18+36*.154+.053)
   lookoutBay(g,'observatory-upper-balcony',lastAngle+2.40,lastAngle+4.04,6.99)
 }
 export function createPlanetarium(){

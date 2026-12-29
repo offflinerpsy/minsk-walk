@@ -49,7 +49,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     body.remove('vWide')
     shell.hidden = false
     shell.innerHTML = `<div id="vStage">
-      <div id="vFrame" tabindex="0" aria-label="Осмотр достопримечательности"><img id="vImage" hidden draggable="false" alt=""></div>
+      <div id="vFrame" tabindex="0" aria-label="Осмотр достопримечательности"><img id="vImage" hidden draggable="false" alt=""><span id="vPhotoLocator" aria-hidden="true" hidden></span></div>
       <div id="vSpots"></div>
       <div class="vTop"><button id="vAll">${icon('grid')}Все места</button>
         <div>${circle('vTime', 'sun', 'Время суток')}${circle('vWide', 'full', 'Развернуть вид')}${circle('vClose', 'x', returnToRoute ? 'Вернуться на маршрут' : 'Вернуться в город')}</div>
@@ -96,6 +96,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     $('vCenter').onclick = () => display()
     for (const b of shell.querySelectorAll('[data-page]')) b.onclick = () => showTab(b.dataset.page)
     movement()
+    $('vImage').addEventListener('load', photoLocator)
     getWorld()?.resize()
     showTab(state.tab, true)
     $('vFrame').focus({ preventScroll: true })
@@ -136,8 +137,20 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     state.angle = i
     display()
   }
+  function photoLocator() {
+    if (!state) return
+    const marker = $('vPhotoLocator'), image = $('vImage')
+    const focus = photo() && state.compare ? state.v.views[state.compare.angle].photoFocus : null
+    marker.hidden = !focus || !image.naturalWidth || image.hidden
+    if (marker.hidden) return
+    const { clientWidth:w, clientHeight:h, naturalWidth:nw, naturalHeight:nh } = image
+    const k = Math.min(w/nw,h/nh)*zoom
+    marker.style.left = (w/2 + shiftX + (focus[0]-.5)*nw*k)+'px'
+    marker.style.top = (h/2 + shiftY + (focus[1]-.5)*nh*k)+'px'
+  }
   function pin() {
     if (!state) return
+    photoLocator()
     const host = $('vSpots')
     if (
       state.tab !== 'story' ||
@@ -359,6 +372,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       shiftX = clamp(shiftX, -x, x)
       shiftY = clamp(shiftY, -y, y)
       el.style.transform = 'translate(' + shiftX + 'px,' + shiftY + 'px) scale(' + zoom + ')'
+      photoLocator()
     }
     $('vMinus').disabled = zoom <= 1
     $('vPlus').disabled = zoom >= 4

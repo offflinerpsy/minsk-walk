@@ -4,6 +4,7 @@ import * as T from 'three'
 import { planetarium, createPlanetarium } from '../src/additions/minsk-planetarium.js'
 import { planetariumWalk as route } from '../src/trail.js'
 import { city, ground, pass } from '../src/geo.js'
+import { locations } from '../src/visitSpots.js'
 import plan from '../data/visit-minsk-planetarium.json' with {type:'json'}
 const shape=createPlanetarium();shape.position.y=ground(shape.position.x,shape.position.z);shape.updateMatrixWorld(true)
 const meshes=[];shape.traverse(o=>{if(o.isMesh)meshes.push({o,box:new T.Box3().setFromObject(o)})})
@@ -34,7 +35,7 @@ test('continuous park junction and camera directions are reproducible without ne
  assert.deepEqual(route.path[0],[1081.4,248.8])
  const d=Math.hypot(route.path[0][0]-1087.7,route.path[0][1]-244.1)
  assert.ok(d>7&&d<8)
- for(const s of plan.views){const [x,z,e,a,b,h]=s.pose;assert.ok(pass(x,z));assert.equal(e,1.77);assert.ok(Math.hypot(a-x,b-z)>3);assert.ok(Number.isFinite(h));}
+ for(const [i,s] of plan.views.entries()){const [x,z,e,a,b,h]=s.pose;assert.ok(pass(x,z));assert.equal(e,1.77);assert.ok(Math.hypot(a-x,b-z)>3);assert.ok(Number.isFinite(h));}
 })
 
 test('walkStep refuses diagonal and straight approaches through the hall or sealed tower', async()=>{
@@ -65,14 +66,14 @@ test('all three steps and the landing rest on ground across their full width',()
  }
  console.log(JSON.stringify({stepContacts:contacts,minVisibleTreadM:minClear,highestFoundationVsGroundM:maxHover}))
 })
-test('all ten lenses hit their intended built object; the three door shots actually see glass',()=>{
+test('all lenses hit their intended building; entrance sightlines reach a leaf or its separate frame',()=>{
  const sequence=[0,1,0,0,0,0,1,1,0,1]
  plan.views.forEach((v,i)=>{
   const [x,z,h,a,b,t]=v.pose,p=new T.Vector3(x,ground(x,z)+h,z),q=new T.Vector3(a,ground(a,b)+t,b)
   const ray=new T.Raycaster(p,q.sub(p).normalize()),hit=ray.intersectObjects(shape.children,true)[0]
   assert.ok(hit,'line of sight missed '+v.title);assert.equal(hit.object.parent,shape.children[sequence[i]],v.title)
   if(i===5)assert.equal(hit.object.material.color.getHex(),0xe5e5da,'Rounded drum must obscure the farther glass');
-  if([3,4,8].includes(i))assert.equal(hit.object.material.color.getHex(),0x405a5e,v.title)
+  if([3,4,8].includes(i))assert.ok(/^entrance-leaf-/.test(hit.object.name)||hit.object.material.color.getHex()===0xa9adaa,v.title)
  })
 })
 test('the entire walk tracks source footways and joins the perpendicular main alley',()=>{
@@ -92,4 +93,53 @@ test('the exposed last tread reaches a real two-sided lookout landing; second ba
   assert.ok(h);delta=Math.max(delta,Math.abs(h.point.y-(shape.position.y+tower.position.y+T0.position.y+T0.scale.y/2)))
  };assert.ok(delta<.00001);assert.ok(B.userData.level-E.level>1 && B.userData.t0>E.t1)
  console.log(JSON.stringify({exteriorLandingRays:15,maxLastTreadToLandingMetres:delta,bays:2,roofEaveRadiusM:4.56}))
+})
+
+test('the north and south door views show both leaves and an independent raised sill',()=>{
+ const [hall]=shape.children,sill=hall.getObjectByName('door-sill'),floor=hall.getObjectByName('door-recess-landing')
+ const platform=hall.getObjectByName('threshold-tread-0')
+ assert.ok(sill&&floor&&platform)
+ assert.ok(Math.abs(floor.position.y+floor.scale.y/2-(platform.position.y+platform.scale.y/2))<1e-7)
+ assert.ok(floor.position.x+floor.scale.x/2 >= platform.position.x-platform.scale.x/2)
+ const depth=4.935-hall.getObjectByName('entrance-leaf-0').position.x
+ const readings=[]
+ for(const i of [4,5,9]){
+  const [x,z,y]=plan.views[i-1].pose,eye=new T.Vector3(x,ground(x,z)+y,z)
+  const hits={}
+  for(const u of [4.48,4.50,4.57])for(let j=0;j<30;j++)for(let r=0;r<15;r++){
+   const end=hall.localToWorld(new T.Vector3(u,sill.position.y+r*.12,4.55+j*.075))
+   const hit=new T.Raycaster(eye,end.sub(eye).normalize()).intersectObjects(shape.children,true)[0]
+   const name=hit?.object.name
+   if(name)hits[name]=(hits[name]??0)+1
+  }
+  assert.ok(hits['entrance-leaf-1']>300 && hits['door-sill']>35)
+  if(i!==4) assert.ok(hits['entrance-leaf-0']>300)
+  readings.push({view:i,rays:1350,leaf0:hits['entrance-leaf-0']??0,leaf1:hits['entrance-leaf-1'],sill:hits['door-sill']})
+ }
+ console.log(JSON.stringify({representationalRecessM:depth,landingSeamM:0,readings}))
+})
+test('glass panel passes stay translucent and all stair treads have air between them',()=>{
+ const tower=shape.children[1],panes=tower.children.filter(o=>o.name==='observatory-guard-glass')
+ const stair=tower.children.filter(o=>o.name.startsWith('observatory-tread-')||o.name==='last-observatory-stair').sort((a,b)=>a.position.y-b.position.y)
+ assert.equal(panes.length,66);assert.equal(stair.length,37)
+ assert.ok(panes.every(o=>o.userData.preserveAlpha&&o.material.transparent&&o.material.opacity<=.20&&!o.material.depthWrite&&o.geometry.type==='PlaneGeometry'))
+ assert.equal(tower.children.filter(o=>o.name==='observatory-stair-post').length,19)
+ assert.equal(tower.children.filter(o=>o.name==='observatory-stair-handrail').length,36)
+ const minAir=Math.min(...stair.slice(1).map((o,i)=>o.position.y-o.scale.y/2-(stair[i].position.y+stair[i].scale.y/2)))
+ assert.ok(minAir>.047)
+ console.log(JSON.stringify({panes:panes.length,treads:stair.length,minRiseGapM:minAir,opacity:panes[0].material.opacity,stencilIsOpaque:false}))
+})
+test('the labelled ground-view pin actually intersects the observatory dome',()=>{
+ const spot=locations[plan.id][8].find(s=>s.label==='Купол'),[x,z,y]=plan.views[7].pose
+ const eye=new T.Vector3(x,ground(x,z)+y,z),target=new T.Vector3(spot.at[0],ground(...spot.at.slice(0,2))+spot.at[2],spot.at[1])
+ const sample=new T.Raycaster(eye,target.clone().sub(eye).normalize()).intersectObjects(shape.children,true)[0]
+ assert.equal(sample.object.name,'observatory-dome')
+ const error=sample.point.distanceTo(target)
+ assert.ok(error<.025);assert.ok(spot.at[2]>9.44)
+ console.log(JSON.stringify({domePin:spot.at,rayHit:sample.point.toArray(),pinRayErrorM:error}))
+})
+test('each changed view has its own corroboration, a documented archival marker and no construction claim',()=>{
+ const relevant=[3,4,5,6,7,8,9].map(n=>plan.views[n-1])
+ assert.equal(new Set(relevant.map(v=>v.reference.url)).size,relevant.length)
+ assert.ok(relevant.every(v=>v.referenceOnly&&v.comparisonNote&&v.photoFocus.every(n=>n>0&&n<1)&&v.reference.label.includes('нужна сеть')))
 })
