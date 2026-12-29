@@ -1,0 +1,19 @@
+{
+  "sourceSHA256": "bb3e625667cd2e773473f1ec49525ff83502cd5e05b1f1e7bd488824b402b3e0",
+  "pathIndex": 8,
+  "cameraIndex": 7,
+  "routeMetres": 54.8358074530694,
+  "renders": [
+    "1350-static-door-day.jpg",
+    "1350-static-door-night.jpg",
+    "1350-static-door-reference.jpg"
+  ],
+  "dataset": {
+    "naturalWidth": 1302,
+    "naturalHeight": 1000,
+    "title": "Двери под колоннадой",
+    "credit": "Двери под колоннадой\nSuicasmo · 2019 · CC BY-SA 4.0\n\nКадрирован сам вход: парадные двери стоят в глубине, под рядом верхних окон.",
+    "href": "https://commons.wikimedia.org/wiki/File:Belarus_State_Circus_20190502.jpg"
+  },
+  "returnedToMetres": 54.8358074530694
+}

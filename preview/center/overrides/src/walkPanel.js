@@ -156,11 +156,10 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     dir = -dir
     pause()
     pan = false
-    if (atStop?.cameraRetreat_m != null && getWorld()) {
+    if ((atStop?.cameraIndex != null || atStop?.cameraRetreat_m != null) && getWorld()) {
       // Reverse turns back from the true end, not from the observation point.
       atStop = null
-      if (reducedMotion.matches) look = trailView(d, dir, null, 0, null)
-      else focused = 2.7
+      focused = 2.7
       refresh(true)
     } else if (!atStop) look = trailView(d, dir, null, 0, null)
     if (getWorld()) getWorld().walkAt(look)
@@ -183,7 +182,6 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     pan = false
     focused = 0
     atStop = null
-    if (look?.overviewMotion && reducedMotion.matches) look = trailView(d, dir, null, 0, null)
     playing = true
     last = performance.now()
     refresh(true)
@@ -288,7 +286,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
         refresh(!!move.arrived)
       }
       if (!pan) {
-        look = trailView(d, dir, reducedMotion.matches && (atStop?.cameraRetreat_m != null || look?.overviewMotion) ? null : look, dt, atStop)
+        look = trailView(d, dir, look, dt, atStop)
         world.walkAt(look)
       }
       if (focused) focused = Math.max(0, focused - dt)

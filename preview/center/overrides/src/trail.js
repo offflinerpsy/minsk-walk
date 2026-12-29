@@ -85,11 +85,12 @@ function makeTrail(route) {
     // separate eye-level viewpoint glides *along* the verified approach, so an
     // outer step behind the traveller can actually be seen in a normal lens.
     const targetD = stop?.cameraIndex!=null ? marks[stop.cameraIndex] : stop?.cameraRetreat_m ? stop.at - stop.cameraRetreat_m : d
-    const canGlide = look && (stop?.cameraRetreat_m != null || look.overviewMotion)
+    const displacedStop = stop?.cameraIndex != null || stop?.cameraRetreat_m != null
+    const canGlide = look && (displacedStop || look.overviewMotion)
     const cameraMetres = canGlide
       ? look.cameraMetres + clamp(targetD - look.cameraMetres, -4.2 * dt, 4.2 * dt)
       : targetD
-    const overviewMotion = stop?.cameraRetreat_m != null || Math.abs(cameraMetres - d) > 1e-5
+    const overviewMotion = displacedStop || Math.abs(cameraMetres - d) > 1e-5
     const view = forward(cameraMetres, dir)
     let { x, z, heading, pitch } = view
     if (stop) {

@@ -1,3 +1,4 @@
+import { batchFountain } from './batchFountain.js'
 import { installAlexanderSquare } from './additions/alexander-square.js'
 import { installGorky } from './additions/gorky-park-gates.js'
 import { ground as terrainAt } from './geo.js'
@@ -86,6 +87,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     sun = new T.Vector3()
   installGorky(scene, terrainAt)
   const alexander=installAlexanderSquare(scene,ground,innerWidth<750)
+  batchFountain(scene.getObjectByName('Александровский сквер · Мальчик с лебедем'))
   function light(mode) {
     solarMode = mode
     const dusk = mode === 1,

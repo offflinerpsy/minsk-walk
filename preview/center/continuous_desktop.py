@@ -1,9 +1,10 @@
 """Evidence only: one Chromium page crosses both seams and checks four visit round trips."""
-import ast,functools,hashlib,http.server,json,math,os,sys,threading
+import base64,ast,functools,hashlib,http.server,json,math,os,sys,threading
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 root,out,parpth=map(lambda s:Path(s).resolve(),sys.argv[1:4]);variant=sys.argv[4] if len(sys.argv)>4 else 'loopback'
 assert variant in ['loopback','standalone']
+width=int(sys.argv[5]) if len(sys.argv)>5 else 1350;height={390:844,1350:875}[width]
 parity=json.loads(parpth.read_text());sha=lambda b:hashlib.sha256(b).hexdigest()
 file=root/'dist/index.html';assert parity['everyOtherByteIdentical'] and sha(file.read_bytes())==parity['offlinePackageSHA256'] and sha((root/'index.html').read_bytes())==parity['localWebPackageSHA256']
 assert parity['exactMatchingPublicImages']==465
@@ -14,24 +15,31 @@ srv=None;url=file.as_uri();prefix=None
 if variant=='loopback':
  srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root)));threading.Thread(target=srv.serve_forever,daemon=True).start()
  prefix=f'http://127.0.0.1:{srv.server_port}/';url=prefix+'index.html'
-report={'viewport':[1350,875],'variant':variant,'sha256Standalone':parity['offlinePackageSHA256'],'sha256LocalEntry':parity['localWebPackageSHA256'],'runs':[],'errors':[],'crashes':[],'singleSessionComplete':False,'viewportUsesDpr':1,'method':'Real WebGL drawing; animation advanced from the browser harness only to avoid queued frames, no application modifications. One Chromium process, one document, neither reloads nor programmatic camera edits.'}
+report={'viewport':[width,height],'variant':variant,'sha256Standalone':parity['offlinePackageSHA256'],'sha256LocalEntry':parity['localWebPackageSHA256'],'runs':[],'errors':[],'crashes':[],'singleSessionComplete':False,'viewportUsesDpr':1,'method':'Real WebGL drawing; animation advanced from the browser harness only to avoid queued frames, no application modifications. One Chromium process, one document, neither reloads nor programmatic camera edits.'}
 def flush():out.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
 with sync_playwright() as w:
  b=w.chromium.launch(executable_path=os.environ.get('CHROME','/tmp/chromium'),args=['--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--disable-gpu-watchdog','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-extensions','--js-flags=--max-old-space-size=2048','--disable-gpu-shader-disk-cache'])
- ctx=b.new_context(viewport={'width':1350,'height':875},device_scale_factor=1,reduced_motion='reduce')
+ ctx=b.new_context(viewport={'width':width,'height':height},device_scale_factor=1,reduced_motion='reduce')
  ctx.route('http**://**/*',lambda r:r.continue_() if prefix and r.request.url.startswith(prefix) else r.abort());p=ctx.new_page();p.set_default_timeout(90000)
  p.on('pageerror',lambda e:report['errors'].append(str(e)));p.on('crash',lambda _:report['crashes'].append('Chromium page crashed'))
  p.add_init_script(constants['pace']);p.add_init_script(constants['matrix_probe'])
  p.add_init_script("""window._oneRunNonce=String(performance.timeOrigin);const f=setInterval(()=>{const l=document.getElementById('loading');if(document.body?.classList.contains('live')&&l?.hidden){window.__qaHold=true;clearInterval(f)}},40)""")
  try:
-  p.goto(url+'?walk=square-theatre#alexander-square',wait_until='domcontentloaded',timeout=230000)
+  if width==390:p.add_init_script("""window._draws=0;const ready=()=>{const e=document.getElementById('trailNext');if(e?.getClientRects().length&&!e.disabled&&document.getElementById('loading')?.hidden){window._ready=performance.now();return}setTimeout(ready,25)};setTimeout(ready,0);for(const k of ['drawArrays','drawElements','drawArraysInstanced','drawElementsInstanced']){const impl=WebGL2RenderingContext.prototype[k];WebGL2RenderingContext.prototype[k]=function(...a){++window._draws;return impl.apply(this,a)}}""")
+  p.goto(url+('?walk=old-town#town-hall' if width==390 else '?walk=square-theatre#alexander-square'),wait_until='domcontentloaded',timeout=230000)
   p.wait_for_function('window.__qaHold',polling=80,timeout=230000)
-  assert p.evaluate("[innerWidth,innerHeight,document.body.classList.contains('live')]")==[1350,875,True]
+  assert p.evaluate("[innerWidth,innerHeight,document.body.classList.contains('live')]")==[width,height,True]
   report['document']=p.evaluate('window._oneRunNonce');report['chromium']=b.version
   report['gpu']=p.evaluate("()=>{const c=document.querySelector('#world').getContext('webgl2'),r=c.getExtension('WEBGL_debug_renderer_info');return c.getParameter(r.UNMASKED_RENDERER_WEBGL)}")
   print('chapter loaded',flush=True);flush()
+  if width==390:
+   obs=p.evaluate("""async()=>{window.__qaHold=false;let n=_draws,t=performance.now();const draws=[],ms=[];for(let i=0;i<13;i++){await new Promise(r=>requestAnimationFrame(r));const now=performance.now();if(i){draws.push(_draws-n);ms.push(now-t)}n=_draws;t=now}window.__qaHold=true;return {draws,ms,firstUsable_ms:window._ready}}""")
+   obs.update(meanDrawCalls=sum(obs['draws'])/len(obs['draws']),p95_ms=max(obs['ms']),jsHeapUsed_bytes=ctx.new_cdp_session(p).send('Runtime.getHeapUsage')['usedSize'],offlineBytes=file.stat().st_size);report['mobileOldTownProfile']=obs;flush()
   def click(id):p.evaluate("id=>{const e=document.getElementById(id);if(!e||e.disabled||!e.getClientRects().length)throw Error('button unavailable: '+id);e.click()}",id)
   def frame(ms=20):p.evaluate('ms=>window.__qaAdvance(ms)',ms)
+  cdp=ctx.new_cdp_session(p)
+  def snap(name):
+   target=out.parent/(str(width)+'-webgl-'+name+'.jpg');result=cdp.send('Page.captureScreenshot',{'format':'jpeg','quality':73,'captureBeyondViewport':False});target.write_bytes(base64.b64decode(result['data']));return target.name
   def state():
    return p.evaluate("""()=>{const m=window.__view?.slice()||[];if(m.length!==16)throw Error('no native view matrix');const [x,y,z]=[0,4,8].map(i=>-(m[i]*m[12]+m[i+1]*m[13]+m[i+2]*m[14]));return {matrix:m,drawFrame:window.__seq,d:+trailBar.value,x,y,z,heading:Math.atan2(m[2],m[10]),route:new URL(location.href).searchParams.get('walk'),query:location.search+location.hash,back:trailPanel.classList.contains('inReverse'),title:trailTitle.textContent,doc:window._oneRunNonce}}""")
   def seek(d):p.evaluate("v=>{trailBar.value=String(v);trailBar.dispatchEvent(new Event('input',{bubbles:true}))}",d)
@@ -40,8 +48,34 @@ with sync_playwright() as w:
   for i,(route,seam,center,unit,names) in enumerate([
     ('square-theatre',260.6945918059616,[409.2716,657.4936],[0,1],['alexander-square','kupala-theatre']),
     ('circus-gates',1176.9427482753706,[901.21,290.004],[0.8458,0.5334],['circus','gorky-park-gates'])]):
-   if i:click('trailExit');click('trailEntry');click('route-'+route)
+   if i or width==390:click('trailExit');click('trailEntry');click('route-'+route)
    rec={'route':route,'seam_m':seam,'seamXZ':center,'passes':[],'visits':[]};report['runs'].append(rec)
+   if width==390:
+    click('trailMap');assert p.locator('#atlas').is_visible();rec['mapMarkers']=p.locator('#labels [data-route-position]').count();assert rec['mapMarkers']>1;click('closeMap')
+    if p.locator('#mobileSearch').is_visible():click('mobileSearch')
+    needle='Купаловский театр' if not i else 'Белгосцирк'
+    rec['found']=p.evaluate("""text=>{query.focus();query.value=text;query.dispatchEvent(new Event('input',{bubbles:true}));const hit=document.querySelector('#results button');if(!hit?.getClientRects().length)throw Error('search');return hit.innerText}""",needle)
+    p.keyboard.press('Escape')
+   if width==390 and route=='circus-gates':
+    p.evaluate("document.querySelectorAll('#trailMarks button')[2].click()");frame()
+    door=state();assert abs(door['d']-54.835807453)<.001
+    snap('door-day');p.keyboard.press('t');p.keyboard.press('t');frame();assert 'Ночь' in p.locator('#time').get_attribute('aria-label');snap('door-night');p.keyboard.press('t');frame()
+    click('trailPhoto');assert p.evaluate("new URL(location.href).searchParams.get('angle')")=='4'
+    click('vPair');size=p.evaluate("async()=>{const i=document.getElementById('vImage');await i.decode();return [i.naturalWidth,i.naturalHeight]}")
+    assert min(size)>0;ref=p.locator('#vCredit a').first.get_attribute('href');snap('door-reference');click('vReturn');click('vClose');after=wait_pose()
+    assert max(abs(a-b) for a,b in zip(door['matrix'],after['matrix'])) < 1e-5
+    rec['doorPhoto']={'pose':door,'source':ref,'size':size,'return':after}
+   if width==1350 and route=='circus-gates':
+    for di in [1,-1]:
+     if di<0:click('trailReverse')
+     seek(54.83580745306938-di*3.2);frame();click('trailPlay')
+     for j in range(14):frame(250)
+     wait_pose();snap('door-approach-'+str(di))
+     for j in range(24):frame(250)
+     r=wait_pose();snap('door-dwell-'+str(di));rec.setdefault('door',[]).append(r)
+     for j in range(28):frame(250)
+     wait_pose();snap('door-leave-'+str(di));click('trailPlay')
+    click('trailReverse')
    for direction in [1,-1]:
     if direction==-1:click('trailReverse')
     seek(seam-direction*3.38)
@@ -66,7 +100,10 @@ with sync_playwright() as w:
     assert p.evaluate("new URL(location.href).searchParams.get('visit')")==slug
     p.evaluate("()=>document.querySelector('#vSpots button').click()");angle=p.evaluate("location.search+location.hash")
     click('vPair');size=p.evaluate("async()=>{const i=document.getElementById('vImage');await i.decode();return [i.naturalWidth,i.naturalHeight]}");assert min(size)>0
-    original=p.locator('#vCredit a').first.get_attribute('href');assert original.startswith('https://');click('vReturn')
+    original=p.locator('#vCredit a').first.get_attribute('href');assert original.startswith('https://');snap(slug+'-photo');click('vReturn')
+    for phase,label in [('День','day'),('Ночь','night'),('День',None)]:
+     p.evaluate("x=>{const b=document.getElementById('vTime');for(let i=0;i<4&&!b.title.includes(x);i++)b.click();if(!b.title.includes(x))throw Error('phase')}",phase);frame()
+     if label:snap(slug+'-'+label)
     assert p.evaluate("location.search+location.hash")==angle
     click('vClose');after=wait_pose();delta=max(abs(a-b) for a,b in zip(before['matrix'],after['matrix']))
     assert before['doc']==after['doc']==report['document'] and before['query']==after['query'] and before['d']==after['d'] and before['back']==after['back']==True and delta<1e-5, (slug,delta)

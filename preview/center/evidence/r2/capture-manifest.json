@@ -1,0 +1,355 @@
+{
+  "standalone": "bb3e625667cd2e773473f1ec49525ff83502cd5e05b1f1e7bd488824b402b3e0",
+  "walkCameraFramesPerVersion": 70624,
+  "allFourMapTracksUnchanged": true,
+  "profiles": {
+    "390-static": {
+      "returns": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lightChangeRGB": {
+        "kupala-theatre": 51.82925298179536,
+        "alexander-square": 60.115068642703136,
+        "circus": 54.00492917383116,
+        "gorky-park-gates": 37.81793717077431
+      }
+    },
+    "390-webgl": {
+      "returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lightChangeRGB": {
+        "kupala-theatre": 56.047015475313195,
+        "alexander-square": 63.30262288817926,
+        "circus": 56.495079014165235,
+        "gorky-park-gates": 42.36793034744398
+      }
+    },
+    "1350-static": {
+      "returns": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lightChangeRGB": {
+        "kupala-theatre": 84.23151495234966,
+        "alexander-square": 81.58807402538918,
+        "circus": 64.7652520660654,
+        "gorky-park-gates": 40.77223682769198
+      }
+    },
+    "1350-webgl": {
+      "returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lightChangeRGB": {
+        "kupala-theatre": 107.05519194021495,
+        "alexander-square": 98.96477191124744,
+        "circus": 79.85517307481652,
+        "gorky-park-gates": 50.94101063765047
+      }
+    }
+  },
+  "screenshots": [
+    {
+      "file": "1350-static-alexander-square-day.jpg",
+      "sha256": "ceea5c81ea627d3f046130aede17568faef177d35df028a35a4691ce769aedf0",
+      "bytes": 130522
+    },
+    {
+      "file": "1350-static-alexander-square-night.jpg",
+      "sha256": "b45642addcf066d37fd8a382fd9ec3b0e2fb604713ada3ea8b17186096be4b43",
+      "bytes": 100213
+    },
+    {
+      "file": "1350-static-circus-day.jpg",
+      "sha256": "63f4d68b81830ca65f05ffcc49c040a785ee1d741e74ef6222c2ba602160373e",
+      "bytes": 112276
+    },
+    {
+      "file": "1350-static-circus-night.jpg",
+      "sha256": "451b5d56dcbaec0f329f931a2c994d278300201159b222c6dfadb609683ce5f4",
+      "bytes": 98415
+    },
+    {
+      "file": "1350-static-door-day.jpg",
+      "sha256": "8d66ab66987a46f2a989e8cc6a8011e4cb112868df81174a59527ecf71fa6dc8",
+      "bytes": 75213
+    },
+    {
+      "file": "1350-static-door-night.jpg",
+      "sha256": "2ba70a6a76d922157bc3a80698e115127d876a213e6d16e08698d3505e72d637",
+      "bytes": 64442
+    },
+    {
+      "file": "1350-static-door-reference.jpg",
+      "sha256": "fd57bfe09ab8bdb5090981c3bc7c8a5d7de2a6691148fb3154756ffd84fc189b",
+      "bytes": 134989
+    },
+    {
+      "file": "1350-static-gorky-park-gates-day.jpg",
+      "sha256": "84e9fae823535c71c0559db686de2bfb64cc7c4115eb6d3c5200b06cab3f5a78",
+      "bytes": 110337
+    },
+    {
+      "file": "1350-static-gorky-park-gates-night.jpg",
+      "sha256": "a007b5fa7f25db95af29f6a67d6cd7983078589637b1e170cabf67c7efe76fef",
+      "bytes": 98474
+    },
+    {
+      "file": "1350-static-kupala-theatre-day.jpg",
+      "sha256": "6c12053ee1ad510331930693b60afabf70716ced238d0daf9acd3cb4f9a89f35",
+      "bytes": 127979
+    },
+    {
+      "file": "1350-static-kupala-theatre-night.jpg",
+      "sha256": "c3028a8807720e590541c608803b4ec8042b0e3a9613c831ca94714a7fbedfe1",
+      "bytes": 103655
+    },
+    {
+      "file": "1350-webgl-alexander-square-day.jpg",
+      "sha256": "d07236446a567ef11c3a586627cc07293a7e9e0e6f203af74ebb8a1e36d68668",
+      "bytes": 163703
+    },
+    {
+      "file": "1350-webgl-alexander-square-night.jpg",
+      "sha256": "16bd0757665a4525b9805c6a6bbdd7fb161633175fa200a0ddeedead0c82cec6",
+      "bytes": 123402
+    },
+    {
+      "file": "1350-webgl-alexander-square-photo.jpg",
+      "sha256": "484f3eb3a6b785e8faa90b16d677fb1f0dc08576f948c71d9b964a3ea1285c47",
+      "bytes": 248282
+    },
+    {
+      "file": "1350-webgl-circus-day.jpg",
+      "sha256": "99250e379bacd9b7990577aa965bbf1d28d8fcee8bdbfefe9c7b82a47fc3bff0",
+      "bytes": 136167
+    },
+    {
+      "file": "1350-webgl-circus-night.jpg",
+      "sha256": "93cc75005dc13e9e46b64811c7a0f0ba6143bcb9629191fddc2566f6f3aab4b7",
+      "bytes": 114622
+    },
+    {
+      "file": "1350-webgl-circus-photo.jpg",
+      "sha256": "e8008d473f84f67a2713987be42cf2ac92ad17970e4721ca8f1fad0910a3651a",
+      "bytes": 134151
+    },
+    {
+      "file": "1350-webgl-door-approach--1.jpg",
+      "sha256": "c99faabbd2f38430cb0c6b69c3cbe2659782e536b0be50d862e2f21c1a7fb523",
+      "bytes": 91011
+    },
+    {
+      "file": "1350-webgl-door-approach-1.jpg",
+      "sha256": "e43ce733395d08c0d5cbed5aaab7556fd5d918f183262a75847d0b658cc47167",
+      "bytes": 90581
+    },
+    {
+      "file": "1350-webgl-door-day.jpg",
+      "sha256": "9bc91df0829b787d0ea66e18a1e88292bffbbff2e4930dc3a766bf7cfe906756",
+      "bytes": 93973
+    },
+    {
+      "file": "1350-webgl-door-dwell--1.jpg",
+      "sha256": "695a6737fa6b9c26cb59e1c047a263c72c4025519fd93b497fd6dc80a721065d",
+      "bytes": 88073
+    },
+    {
+      "file": "1350-webgl-door-dwell-1.jpg",
+      "sha256": "c5da45014faec0f7de6f3e62dc330656c05a226798a384f641d58b3cc27863ae",
+      "bytes": 81721
+    },
+    {
+      "file": "1350-webgl-door-leave--1.jpg",
+      "sha256": "d4e11657aea103cfef2f2467031ac89d3bc0f4f515413595088a77cc62ac22c0",
+      "bytes": 143348
+    },
+    {
+      "file": "1350-webgl-door-leave-1.jpg",
+      "sha256": "dd3cd36e68bdfe69d4fae862f9bdec37700eca654e65f3fdc3e8620f4a965f5d",
+      "bytes": 144114
+    },
+    {
+      "file": "1350-webgl-door-night.jpg",
+      "sha256": "63e05d016962c27b16b0a0b1226d36cc8b7355c7094c27b55a042af9e638f7b8",
+      "bytes": 69736
+    },
+    {
+      "file": "1350-webgl-door-reference.jpg",
+      "sha256": "17bcc0012915e4d33341a3f764e3a46720aa35175552a3a2b968f3fc25440112",
+      "bytes": 137926
+    },
+    {
+      "file": "1350-webgl-gorky-park-gates-day.jpg",
+      "sha256": "5c15d13ec7bd6c10cbd990bea771c00defec0608746c0fe357054557ad10dec0",
+      "bytes": 132854
+    },
+    {
+      "file": "1350-webgl-gorky-park-gates-night.jpg",
+      "sha256": "eee21102ccc26ea1c800ec2fb2242f2bb57684663d632273a6903b0f1d8d4d5e",
+      "bytes": 115510
+    },
+    {
+      "file": "1350-webgl-gorky-park-gates-photo.jpg",
+      "sha256": "3de5bdcd65efabc25e17efe912cb8b24e07929a392b515af10bf8c0257469310",
+      "bytes": 133018
+    },
+    {
+      "file": "1350-webgl-kupala-theatre-day.jpg",
+      "sha256": "719748c0e50002b6acb2ac957b4e0127fd51e4c459a764174b7102292672becc",
+      "bytes": 158455
+    },
+    {
+      "file": "1350-webgl-kupala-theatre-night.jpg",
+      "sha256": "7cfde1f4ddff0c2ceb9ff3745d42184a9730cae0f9b5679ed8fabde4041537e9",
+      "bytes": 121192
+    },
+    {
+      "file": "1350-webgl-kupala-theatre-photo.jpg",
+      "sha256": "e205ad9efdbacedab1a9ebc609169733ddea817ce3caadc64df1e7fb5e74443d",
+      "bytes": 186778
+    },
+    {
+      "file": "390-static-alexander-square-day.jpg",
+      "sha256": "961015c8ddf88eaa467a610174060dca3078bc2ab71d2b1f19448f09756efaf9",
+      "bytes": 48531
+    },
+    {
+      "file": "390-static-alexander-square-night.jpg",
+      "sha256": "534ddf42ad0f1012af696d76a674a1e5756377751773fb69a2d9f11226d57be8",
+      "bytes": 41930
+    },
+    {
+      "file": "390-static-circus-day.jpg",
+      "sha256": "284933493e86775c31cdf19f6b760dc86cbe8ef0bab5f2ea9c9fd3390db60a02",
+      "bytes": 47692
+    },
+    {
+      "file": "390-static-circus-night.jpg",
+      "sha256": "904e534349551f844fe9380bbe1e13bf4ba8c56672bbefb9ea2717f10abbfe4c",
+      "bytes": 44057
+    },
+    {
+      "file": "390-static-door-day.jpg",
+      "sha256": "d786f5d4dccbe0cd73aa222fc3a99c3559ae25e87409791f07706a7f8d8a57b5",
+      "bytes": 34514
+    },
+    {
+      "file": "390-static-door-night.jpg",
+      "sha256": "91983c15897296bb02ef1d774db76994186de24a9b8a71c93b44d84de1e7cee8",
+      "bytes": 32594
+    },
+    {
+      "file": "390-static-door-reference.jpg",
+      "sha256": "62baf4a57b5f93cd3b21c81f4671241fe61a28f8bb3bec76d7a1b2cef528fd3c",
+      "bytes": 47358
+    },
+    {
+      "file": "390-static-gorky-park-gates-day.jpg",
+      "sha256": "4871f02fc97cdffb1feceb8acf9955abcd8442f97848acb4b1f81909dcf3ae54",
+      "bytes": 46328
+    },
+    {
+      "file": "390-static-gorky-park-gates-night.jpg",
+      "sha256": "2e83fd768e89c5bc661118fda18e8e09dee9f82fe8b9d6caec7772a3eb09e54c",
+      "bytes": 43382
+    },
+    {
+      "file": "390-static-kupala-theatre-day.jpg",
+      "sha256": "d4688f2196f2d52b5bd97edcb3290d64445d95c2abbe543db1c8727abcc76211",
+      "bytes": 49668
+    },
+    {
+      "file": "390-static-kupala-theatre-night.jpg",
+      "sha256": "9fcfee804fb3138d010ccd3d6f060f332c837ee3c980580abcfda7c74de5fe9f",
+      "bytes": 43146
+    },
+    {
+      "file": "390-webgl-alexander-square-day.jpg",
+      "sha256": "35be6e452d23ff4755f4072baddb187c608066d989ee16fa74b5b5e80a1a05d0",
+      "bytes": 56208
+    },
+    {
+      "file": "390-webgl-alexander-square-night.jpg",
+      "sha256": "f654b07fa10ebc959eeb4e87b063886e4b78bcf6508aa0d7de2ce7272217edfd",
+      "bytes": 47906
+    },
+    {
+      "file": "390-webgl-alexander-square-photo.jpg",
+      "sha256": "3a7b2e43909e50668e4c4a65e2e40d5c587df526743fdb74816e88ece95b7901",
+      "bytes": 65564
+    },
+    {
+      "file": "390-webgl-circus-day.jpg",
+      "sha256": "162a28b78ca6a545e53c6a0e72832227d529f4841c7e26ff9b16cf266f6b6145",
+      "bytes": 52907
+    },
+    {
+      "file": "390-webgl-circus-night.jpg",
+      "sha256": "fbc99ec72594324156859221767eab6f6cd21103f2a16967863e5e9aa9a18e14",
+      "bytes": 48653
+    },
+    {
+      "file": "390-webgl-circus-photo.jpg",
+      "sha256": "9a83d5189892ed1de84c0bd3df3f57fa6076908491fbe1fdc27ee632cfaa89e9",
+      "bytes": 49374
+    },
+    {
+      "file": "390-webgl-door-day.jpg",
+      "sha256": "57d9193460d2ba340cd847e86934b48303ecd736e539fb8a588c87b61ddced69",
+      "bytes": 37548
+    },
+    {
+      "file": "390-webgl-door-night.jpg",
+      "sha256": "2043b975de66fc75b2890cbb873ce8848fb4b81790237c4d608d3142c9986283",
+      "bytes": 34442
+    },
+    {
+      "file": "390-webgl-door-reference.jpg",
+      "sha256": "da66c82231df4ec4ad2d90ae0e6ac6494c0a490f6efdc71fac68b6de3e840411",
+      "bytes": 45536
+    },
+    {
+      "file": "390-webgl-gorky-park-gates-day.jpg",
+      "sha256": "52739cdbd2438a5f5f60520f8b6706b14b57339d41c12942be1e9203c18eec28",
+      "bytes": 52084
+    },
+    {
+      "file": "390-webgl-gorky-park-gates-night.jpg",
+      "sha256": "b068790b9cb5826fec983a0b5ee545bfc414d191f40514e9a27f94a86dc5c990",
+      "bytes": 48689
+    },
+    {
+      "file": "390-webgl-gorky-park-gates-photo.jpg",
+      "sha256": "288d57e8e67421caada107d3b391c9497b3e5e0f0ae12396ad3fb9533951020a",
+      "bytes": 54129
+    },
+    {
+      "file": "390-webgl-kupala-theatre-day.jpg",
+      "sha256": "a02bf1bcef5d999a7baf4ec37c98eb95598bdbaa4f1b5167a0826500fe0df83f",
+      "bytes": 55838
+    },
+    {
+      "file": "390-webgl-kupala-theatre-night.jpg",
+      "sha256": "07be4bb1d9462ec4bb128941c3a39fcbba6e318cbc4ee000f8380d0ccf3c04e4",
+      "bytes": 47594
+    },
+    {
+      "file": "390-webgl-kupala-theatre-photo.jpg",
+      "sha256": "4f0b9f9ab3090bc6e103c1c22af05e31bdfe4e0e95ec40007d108b7e6755a66a",
+      "bytes": 59516
+    }
+  ]
+}
