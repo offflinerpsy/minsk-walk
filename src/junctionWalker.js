@@ -1,4 +1,5 @@
 import { passages, surface } from './geo.js'
+import { visibleStairTop } from './underpassTreads.js'
 
 export const demoMouths=[53039877,28473428]
 const demo=passages.find(c=>c.name==='gum')
@@ -11,20 +12,13 @@ export const gumPedestrianLegs=[
 ].map(([from,to,kind])=>({from,to,kind,span:(to-from)/pace[kind]}))
 export const gumCrossingDuration=gumPedestrianLegs.reduce((n,a)=>n+a.span,0)
 
-// Read the same riser dimensions as the visible blocks, including the
-// landing and the lip of the tactile strip. No edits to the #16 stair solver.
-export function stepSupport(c,d) {
-  if(d<0||d>c.length)return surface(...c.xy(d))
-  for(const s of c.stairs){
-    const q=(d-s.edge)*s.sign
-    if(q<0||q>=s.run)continue
-    for(let i=0;i<=s.count;i++){
-      const edge=i===s.count?s.run:s.depth(i+1)-s.tread/2
-      if(q>=edge&&i<s.count)continue
-      return c.floor+s.rise*(1-i/s.count)+(i<s.count&&q>=edge-.053&&q<=edge-.005?.008:0)
-    }
-  }
-  return c.floor
+// Walk on the highest actual top at this coordinate. On the tiny overlap
+// both blocks exist, so the lower block never takes precedence. At either
+// mouth the terrain remains available beyond the edge of the opening.
+export function stepSupport(c,d,r=0) {
+  const tread=visibleStairTop(c,d,r)
+  if(d<0||d>c.length)return Math.max(surface(...c.xy(d,r)),tread??-Infinity)
+  return tread??c.floor
 }
 
 // The current model allows only the existing pair of mouths. "Blocked" is an
@@ -47,9 +41,9 @@ export function gumWalker(seconds, { closedMouths=[], timeFactor=1 }={}) {
     s-=a.span
   }
   d=limit(d??(dir>0?demo.length+rim:-rim),-rim,demo.length+rim)
-  const [x,z]=demo.xy(d,.55*dir)
-  const floor=d<0||d>demo.length?surface(x,z):stepSupport(demo,d)
-  const grade=(stepSupport(demo,d+.32*dir)-stepSupport(demo,d-.32*dir))/.64
+  const r=.55*dir, [x,z]=demo.xy(d,r)
+  const floor=stepSupport(demo,d,r)
+  const grade=(stepSupport(demo,d+.32*dir,r)-stepSupport(demo,d-.32*dir,r))/.64
   return {x,y:floor+.012,z,u:demo.dx*dir,v:demo.dz*dir,dir,d,grade,kind,
     speed:pace[kind]*timeFactor,depth:surface(x,z)-floor,
     reveal:limit(Math.min(d+rim,demo.length+rim-d),0,1)}

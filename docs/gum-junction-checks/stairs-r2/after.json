@@ -1,0 +1,151 @@
+{
+  "purpose": "PR66 8170772574",
+  "timing": {
+    "samplesTotal": 20000,
+    "rangeSeconds": 208.49689143950263
+  },
+  "blocks": 124,
+  "boundsSource": "matrix attribute of the inspected rendered tread/strip boxes",
+  "offsetsMm": [
+    -1,
+    -0.5,
+    -0.25,
+    -0.001,
+    0.001,
+    0.25,
+    0.5,
+    1
+  ],
+  "instanceSHA256": "d4d59e61f8d741216002b9e3f6eaf389bdbf4d4ea8ddc249c993523756d80b72",
+  "timed": {
+    "samples": 9036,
+    "penetrations": 0,
+    "missing": 0,
+    "minClearanceMm": 12.000000000000455,
+    "maxClearanceMm": 12.000000000000455,
+    "maxErrorMm": 4.547473508864641e-13,
+    "failed": [],
+    "groups": {
+      "outbound": {
+        "samples": 4518,
+        "penetrations": 0
+      },
+      "inbound": {
+        "samples": 4518,
+        "penetrations": 0
+      }
+    }
+  },
+  "edges": {
+    "samples": 3912,
+    "penetrations": 0,
+    "missing": 0,
+    "minClearanceMm": 12.000000000000455,
+    "maxClearanceMm": 12.000000000000455,
+    "maxErrorMm": 4.547473508864641e-13,
+    "failed": [],
+    "groups": {
+      "53039877/tread/1": {
+        "samples": 498,
+        "penetrations": 0
+      },
+      "53039877/tread/-1": {
+        "samples": 498,
+        "penetrations": 0
+      },
+      "53039877/strip/1": {
+        "samples": 496,
+        "penetrations": 0
+      },
+      "53039877/strip/-1": {
+        "samples": 496,
+        "penetrations": 0
+      },
+      "28473428/tread/1": {
+        "samples": 482,
+        "penetrations": 0
+      },
+      "28473428/tread/-1": {
+        "samples": 482,
+        "penetrations": 0
+      },
+      "28473428/strip/1": {
+        "samples": 480,
+        "penetrations": 0
+      },
+      "28473428/strip/-1": {
+        "samples": 480,
+        "penetrations": 0
+      }
+    }
+  },
+  "joins": {
+    "samples": 48,
+    "penetrations": 0,
+    "missing": 0,
+    "minClearanceMm": 12.000000000000455,
+    "maxClearanceMm": 12.000000000000455,
+    "maxErrorMm": 4.547473508864641e-13,
+    "failed": [],
+    "groups": {
+      "53039877/street/1": {
+        "samples": 6,
+        "penetrations": 0
+      },
+      "53039877/street/-1": {
+        "samples": 6,
+        "penetrations": 0
+      },
+      "53039877/hall/1": {
+        "samples": 6,
+        "penetrations": 0
+      },
+      "53039877/hall/-1": {
+        "samples": 6,
+        "penetrations": 0
+      },
+      "28473428/street/1": {
+        "samples": 6,
+        "penetrations": 0
+      },
+      "28473428/street/-1": {
+        "samples": 6,
+        "penetrations": 0
+      },
+      "28473428/hall/1": {
+        "samples": 6,
+        "penetrations": 0
+      },
+      "28473428/hall/-1": {
+        "samples": 6,
+        "penetrations": 0
+      }
+    }
+  },
+  "reviewerTimes": [
+    {
+      "t": 11.45690418460067,
+      "dir": 1,
+      "x": 104.20038727276113,
+      "z": 719.2430188260527,
+      "d": 3.9771674756097513,
+      "y": 14.003275573968887,
+      "surface": 13.991275573968887,
+      "clearanceMm": 12.000000000000455,
+      "instance": 56,
+      "role": "stair"
+    },
+    {
+      "t": 130.93604782400766,
+      "dir": -1,
+      "x": 134.55027246861297,
+      "z": 693.3827141334931,
+      "d": 43.83517658536584,
+      "y": 11.28135461001005,
+      "surface": 11.26935461001005,
+      "clearanceMm": 12.000000000000455,
+      "instance": 226,
+      "role": "stair"
+    }
+  ]
+}

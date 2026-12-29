@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import {execFileSync} from 'node:child_process'
+import {fileURLToPath} from 'node:url'
 import * as T from 'three'
 import { addLife } from '../src/life.js'
 import { city,pass,blockedSurface,surface,passages } from '../src/geo.js'
@@ -173,4 +175,20 @@ test('The slow walker body has support and headroom on actual stair instances', 
   }
   assert.ok(rays>1700&&ceiling>800&&headroom>.62)
   t.diagnostic(JSON.stringify({rays,peakSupportResidual_mm:max*1000,headTests:ceiling,minFromHead_m:headroom}))
+})
+
+test('PR66: the visible upper tread still supports the walker across every sub-mm overlap', t => {
+  const script=fileURLToPath(new URL('../docs/gum-junction-checks/stairs-r2/scan.mjs',import.meta.url))
+  const proof=JSON.parse(execFileSync(process.execPath,[script,'--check'],{encoding:'utf8'}))
+  assert.equal(proof.blocks,124)
+  assert.equal(proof.timed.samples,9036)
+  assert.equal(proof.edges.samples,3912)
+  assert.equal(proof.joins.samples,48)
+  assert.equal(proof.timed.penetrations+proof.edges.penetrations+proof.joins.penetrations,0)
+  for(const snapshot of proof.reviewerTimes){
+    assert.ok(Math.abs(snapshot.clearanceMm-12)<.001)
+  }
+  t.diagnostic(JSON.stringify({timed:proof.timed.samples,edgeCases:proof.edges.samples,
+    joints:proof.joins.samples,maxClearanceError_mm:Math.max(proof.timed.maxErrorMm,
+      proof.edges.maxErrorMm,proof.joins.maxErrorMm),beforeMeshUnchanged:proof.instanceSHA256}))
 })
