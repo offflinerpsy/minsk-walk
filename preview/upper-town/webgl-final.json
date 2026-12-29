@@ -1,0 +1,373 @@
+{
+  "draftHead": "e11c414744cb7057c30a1074325f7dfdc14b1216",
+  "gitTree": "6b9b9cf129b3d8fdd0efc249040eaabc5502ccb5",
+  "baselineHead": "e9c43e75ee9b2eb7f4756a231c21072d0e93bb36",
+  "currentBuilds": {
+    "candidate": {
+      "sha256": "202c97caa3bcc864cba9d7ba792a7e1c31ffa18d7eb3d2171183ad04ab9633a1",
+      "bytes": 5393425
+    },
+    "baseline": {
+      "sha256": "9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778",
+      "bytes": 5258345
+    }
+  },
+  "previouslyVerified": {
+    "npmTests": "192/192",
+    "fallbackViewports": [
+      "390x844",
+      "1350x875"
+    ],
+    "repeated": false
+  },
+  "gallery": {
+    "verification": [
+      {
+        "profile": "390x844",
+        "views": 33,
+        "frameCount": 66,
+        "photoReturns": 33,
+        "primaryInputFallbacks": 0,
+        "maxViewMatrixDelta": 0.0,
+        "maxProjectionDelta": 0.0,
+        "maxEyeErrorMetres": 2.6963431831928783e-05,
+        "routeMetresBothReturns": 0.654,
+        "routeReversePreserved": true,
+        "identicalBuildSHA256": "202c97caa3bcc864cba9d7ba792a7e1c31ffa18d7eb3d2171183ad04ab9633a1",
+        "engine": "159.0.8154.112",
+        "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+      },
+      {
+        "profile": "1350x875",
+        "views": 33,
+        "frameCount": 66,
+        "photoReturns": 33,
+        "primaryInputFallbacks": 0,
+        "maxViewMatrixDelta": 0.0,
+        "maxProjectionDelta": 0.0,
+        "maxEyeErrorMetres": 2.6963431831928783e-05,
+        "routeMetresBothReturns": 0.65159999999986,
+        "routeReversePreserved": true,
+        "identicalBuildSHA256": "202c97caa3bcc864cba9d7ba792a7e1c31ffa18d7eb3d2171183ad04ab9633a1",
+        "engine": "159.0.8154.112",
+        "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+      }
+    ],
+    "totalFrames": 132,
+    "status": "all real scenes returned exactly; no physical mobile claim"
+  },
+  "galleryLibraryId": "libfile_fde3_f-4ca7900d06b08191b0cfd23909cbefc9_20d3d2a9e8b0819182c2daba2940435b",
+  "galleryArchiveSHA256": "a1d418b88f7b5a4dd83b76cb879641943bba0a83dace46d6a102d58c5760a1fc",
+  "nativeBenchmark": {
+    "allEightPassed": true,
+    "metrics": {
+      "method": "one local machine, same cold Chromium/Mesa, same #town-hall control and route, 30 consecutive native callbacks each after 5 warm-up callbacks, 2 per arm per viewport",
+      "rendererEngine": [
+        "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+        "159.0.8154.112"
+      ],
+      "rows": [
+        {
+          "width": 390,
+          "rawInOrder": [
+            {
+              "position": 1,
+              "arm": "baseline",
+              "startupMs": 30817.099999999627,
+              "p95RafMs": 1133.2000000000044,
+              "meanDrawCalls": 84.86666666666666,
+              "jsHeapBytes": 43750732,
+              "route": {
+                "metres": 0,
+                "reverse": false,
+                "title": "Минская ратуша"
+              },
+              "inputSHA256": "9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778"
+            },
+            {
+              "position": 2,
+              "arm": "candidate",
+              "startupMs": 28111.5,
+              "p95RafMs": 483.3000000000029,
+              "meanDrawCalls": 75.13333333333334,
+              "jsHeapBytes": 45566840,
+              "route": {
+                "metres": 0,
+                "reverse": false,
+                "title": "Минская ратуша"
+              },
+              "inputSHA256": "202c97caa3bcc864cba9d7ba792a7e1c31ffa18d7eb3d2171183ad04ab9633a1"
+            },
+            {
+              "position": 3,
+              "arm": "candidate",
+              "startupMs": 31453.599999999627,
+              "p95RafMs": 966.5999999999985,
+              "meanDrawCalls": 89.8,
+              "jsHeapBytes": 43892068,
+              "route": {
+                "metres": 0,
+                "reverse": false,
+                "title": "Минская ратуша"
+              },
+              "inputSHA256": "202c97caa3bcc864cba9d7ba792a7e1c31ffa18d7eb3d2171183ad04ab9633a1"
+            },
+            {
+              "position": 4,
+              "arm": "baseline",
+              "startupMs": 29150,
+              "p95RafMs": 749.8000000000029,
+              "meanDrawCalls": 89.8,
+              "jsHeapBytes": 43853416,
+              "route": {
+                "metres": 0,
+                "reverse": false,
+                "title": "Минская ратуша"
+              },
+              "inputSHA256": "9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778"
+            }
+          ],
+          "baseline": {
+            "startupMs": 29983.549999999814,
+            "p95RafMs": 941.5000000000036,
+            "meanDrawCalls": 87.33333333333333,
+            "jsHeapBytes": 43802074.0
+          },
+          "candidate": {
+            "startupMs": 29782.549999999814,
+            "p95RafMs": 724.9500000000007,
+            "meanDrawCalls": 82.46666666666667,
+            "jsHeapBytes": 44729454.0
+          }
+        },
+        {
+          "width": 1350,
+          "rawInOrder": [
+            {
+              "position": 1,
+              "arm": "candidate",
+              "startupMs": 33888.5,
+              "p95RafMs": 1983.199999999997,
+              "meanDrawCalls": 126.96666666666667,
+              "jsHeapBytes": 44697316,
+              "route": {
+                "metres": 0,
+                "reverse": false,
+                "title": "Минская ратуша"
+              },
+              "inputSHA256": "202c97caa3bcc864cba9d7ba792a7e1c31ffa18d7eb3d2171183ad04ab9633a1"
+            },
+            {
+              "position": 2,
+              "arm": "baseline",
+              "startupMs": 40884.700000000186,
+              "p95RafMs": 1100,
+              "meanDrawCalls": 128.16666666666666,
+              "jsHeapBytes": 43666108,
+              "route": {
+                "metres": 0,
+                "reverse": false,
+                "title": "Минская ратуша"
+              },
+              "inputSHA256": "9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778"
+            },
+            {
+              "position": 3,
+              "arm": "baseline",
+              "startupMs": 41754.39999999944,
+              "p95RafMs": 1633.199999999997,
+              "meanDrawCalls": 127.8,
+              "jsHeapBytes": 44161076,
+              "route": {
+                "metres": 0,
+                "reverse": false,
+                "title": "Минская ратуша"
+              },
+              "inputSHA256": "9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778"
+            },
+            {
+              "position": 4,
+              "arm": "candidate",
+              "startupMs": 40598.799999999814,
+              "p95RafMs": 1283.300000000003,
+              "meanDrawCalls": 127.06666666666666,
+              "jsHeapBytes": 44884476,
+              "route": {
+                "metres": 0,
+                "reverse": false,
+                "title": "Минская ратуша"
+              },
+              "inputSHA256": "202c97caa3bcc864cba9d7ba792a7e1c31ffa18d7eb3d2171183ad04ab9633a1"
+            }
+          ],
+          "baseline": {
+            "startupMs": 41319.549999999814,
+            "p95RafMs": 1366.5999999999985,
+            "meanDrawCalls": 127.98333333333332,
+            "jsHeapBytes": 43913592.0
+          },
+          "candidate": {
+            "startupMs": 37243.64999999991,
+            "p95RafMs": 1633.25,
+            "meanDrawCalls": 127.01666666666667,
+            "jsHeapBytes": 44790896.0
+          }
+        }
+      ],
+      "limitations": "rAF is not a presented-frame promise, JS heap excludes GPU; shared load and software rendering prevent inference about a physical phone."
+    },
+    "allRuns": [
+      {
+        "label": "timing-390-1-baseline",
+        "width": 390,
+        "build": "baseline",
+        "status": "pass",
+        "receipt": "outputs/timing-390-1-baseline/result.json",
+        "firstVisibleControlMs": 30817.099999999627,
+        "p95RafMs": 1133.2000000000044,
+        "meanDrawCallsPerCallback": 84.86666666666666,
+        "v8HeapBytes": 43750732,
+        "scene": {
+          "metres": 0,
+          "reverse": false,
+          "title": "Минская ратуша"
+        },
+        "engine": "159.0.8154.112",
+        "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+      },
+      {
+        "label": "timing-390-2-candidate",
+        "width": 390,
+        "build": "candidate",
+        "status": "pass",
+        "receipt": "outputs/timing-390-2-candidate/result.json",
+        "firstVisibleControlMs": 28111.5,
+        "p95RafMs": 483.3000000000029,
+        "meanDrawCallsPerCallback": 75.13333333333334,
+        "v8HeapBytes": 45566840,
+        "scene": {
+          "metres": 0,
+          "reverse": false,
+          "title": "Минская ратуша"
+        },
+        "engine": "159.0.8154.112",
+        "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+      },
+      {
+        "label": "timing-390-3-candidate",
+        "width": 390,
+        "build": "candidate",
+        "status": "pass",
+        "receipt": "outputs/timing-390-3-candidate/result.json",
+        "firstVisibleControlMs": 31453.599999999627,
+        "p95RafMs": 966.5999999999985,
+        "meanDrawCallsPerCallback": 89.8,
+        "v8HeapBytes": 43892068,
+        "scene": {
+          "metres": 0,
+          "reverse": false,
+          "title": "Минская ратуша"
+        },
+        "engine": "159.0.8154.112",
+        "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+      },
+      {
+        "label": "timing-390-4-baseline",
+        "width": 390,
+        "build": "baseline",
+        "status": "pass",
+        "receipt": "outputs/timing-390-4-baseline/result.json",
+        "firstVisibleControlMs": 29150,
+        "p95RafMs": 749.8000000000029,
+        "meanDrawCallsPerCallback": 89.8,
+        "v8HeapBytes": 43853416,
+        "scene": {
+          "metres": 0,
+          "reverse": false,
+          "title": "Минская ратуша"
+        },
+        "engine": "159.0.8154.112",
+        "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+      },
+      {
+        "label": "timing-1350-1-candidate",
+        "width": 1350,
+        "build": "candidate",
+        "status": "pass",
+        "receipt": "outputs/timing-1350-1-candidate/result.json",
+        "firstVisibleControlMs": 33888.5,
+        "p95RafMs": 1983.199999999997,
+        "meanDrawCallsPerCallback": 126.96666666666667,
+        "v8HeapBytes": 44697316,
+        "scene": {
+          "metres": 0,
+          "reverse": false,
+          "title": "Минская ратуша"
+        },
+        "engine": "159.0.8154.112",
+        "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+      },
+      {
+        "label": "timing-1350-2-baseline",
+        "width": 1350,
+        "build": "baseline",
+        "status": "pass",
+        "receipt": "outputs/timing-1350-2-baseline/result.json",
+        "firstVisibleControlMs": 40884.700000000186,
+        "p95RafMs": 1100,
+        "meanDrawCallsPerCallback": 128.16666666666666,
+        "v8HeapBytes": 43666108,
+        "scene": {
+          "metres": 0,
+          "reverse": false,
+          "title": "Минская ратуша"
+        },
+        "engine": "159.0.8154.112",
+        "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+      },
+      {
+        "label": "timing-1350-3-baseline",
+        "width": 1350,
+        "build": "baseline",
+        "status": "pass",
+        "receipt": "outputs/timing-1350-3-baseline/result.json",
+        "firstVisibleControlMs": 41754.39999999944,
+        "p95RafMs": 1633.199999999997,
+        "meanDrawCallsPerCallback": 127.8,
+        "v8HeapBytes": 44161076,
+        "scene": {
+          "metres": 0,
+          "reverse": false,
+          "title": "Минская ратуша"
+        },
+        "engine": "159.0.8154.112",
+        "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+      },
+      {
+        "label": "timing-1350-4-candidate",
+        "width": 1350,
+        "build": "candidate",
+        "status": "pass",
+        "receipt": "outputs/timing-1350-4-candidate/result.json",
+        "firstVisibleControlMs": 40598.799999999814,
+        "p95RafMs": 1283.300000000003,
+        "meanDrawCallsPerCallback": 127.06666666666666,
+        "v8HeapBytes": 44884476,
+        "scene": {
+          "metres": 0,
+          "reverse": false,
+          "title": "Минская ратуша"
+        },
+        "engine": "159.0.8154.112",
+        "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+      }
+    ],
+    "captureMethod": "cold Chromium processes, DPR 1, actual native callback intervals; same built-in route ?walk=old-town#town-hall",
+    "limitations": [
+      "Shared CPU and software llvmpipe; no hardware inference",
+      "JS heap only, not total RAM or VRAM",
+      "dynamic scene quality/render scale is not pinned",
+      "no causal claim of speedup"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "verification": [
+    {
+      "profile": "390x844",
+      "views": 33,
+      "frameCount": 66,
+      "photoReturns": 33,
+      "primaryInputFallbacks": 0,
+      "maxViewMatrixDelta": 0.0,
+      "maxProjectionDelta": 0.0,
+      "maxEyeErrorMetres": 2.6963431831928783e-05,
+      "routeMetresBothReturns": 0.654,
+      "routeReversePreserved": true,
+      "identicalBuildSHA256": "202c97caa3bcc864cba9d7ba792a7e1c31ffa18d7eb3d2171183ad04ab9633a1",
+      "engine": "159.0.8154.112",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+    },
+    {
+      "profile": "1350x875",
+      "views": 33,
+      "frameCount": 66,
+      "photoReturns": 33,
+      "primaryInputFallbacks": 0,
+      "maxViewMatrixDelta": 0.0,
+      "maxProjectionDelta": 0.0,
+      "maxEyeErrorMetres": 2.6963431831928783e-05,
+      "routeMetresBothReturns": 0.65159999999986,
+      "routeReversePreserved": true,
+      "identicalBuildSHA256": "202c97caa3bcc864cba9d7ba792a7e1c31ffa18d7eb3d2171183ad04ab9633a1",
+      "engine": "159.0.8154.112",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+    }
+  ],
+  "totalFrames": 132,
+  "status": "all real scenes returned exactly; no physical mobile claim"
+}
