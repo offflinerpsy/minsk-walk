@@ -1,0 +1,373 @@
+{
+  "size": [
+    1350,
+    875
+  ],
+  "htmlSha256": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+  "htmlBytes": 57907793,
+  "plan": {
+    "trinity": [
+      6
+    ],
+    "bogdanovich": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "island": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "skippedPreviouslyVerified": 28,
+  "scope": "Actual browser WebGL DPR1 software renderer; settled camera/screenshot capture separate from unthrottled short measurement.",
+  "results": [
+    {
+      "id": "trinity",
+      "view": 6,
+      "title": "Квартал с противоположного берега",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "4085e618112722a86a2d56c984814d99af5e3f85a35f047118a3b7dd88c760ab",
+      "nightSha256": "0c706cc608abc98828eb9681d02eaced2a82114cbe757dfccb6ba0d8db66f7a6",
+      "meanCentralDayNightAbsRGB": [
+        128.9792,
+        140.4544,
+        157.594
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 5.6323083867937385e-06,
+      "referencePosters": [
+        "7118b905ccb99acaa8603d00007c6969ff021175e8be74dfed18ee0214657b31",
+        "94497aee25a6115cba63900189d321187c846c55f5d7b02e90f994bd1fd533c7"
+      ],
+      "photoSha256": "c45b9ece4303fa7c1c761588e227f5ec6d54f94f633225dbdc572e3986ae5f34",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 1,
+      "title": "С верхней улицы",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "6ba855a6747677a04213a24b969bf1d5f6ceb4388d271597f604c0ddbfc773b9",
+      "nightSha256": "415dbc5a6f8f0d71d49d95ee9fa37e6d151ce1c21cb88af821bab436cd86421b",
+      "meanCentralDayNightAbsRGB": [
+        71.2076,
+        64.9552,
+        49.1378
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 5.540465224385116e-07,
+      "referencePosters": [
+        "f57c1c20f2d0c44c6fc388f2a8dda82ac6529ca2dcf156fb71bf24aea4e94dc6",
+        "e043f95a796afa8c51c7d8bce15330846c81dca115a78147b59f0cf515baeadd"
+      ],
+      "photoSha256": "2f0a9dec0fa5ace1c81db100647e6d37851549b36f2a8ffe74f532dd70ae9ef9",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 2,
+      "title": "Поворот во двор",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "7745eff643e85dbdbaaa9794c54e8bcde1c810e82e42652e798aa3acc4e3f218",
+      "nightSha256": "99f778afdad91ba438cefb33ddcc000db391ae77e13930db907603d36a06c79f",
+      "meanCentralDayNightAbsRGB": [
+        63.7975,
+        61.7258,
+        53.3114
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.7897558655686225e-06,
+      "referencePosters": [
+        "bb6064801c99c55747a8443d2ccd6a89cf33c8b8fe74c8f60443930243156187",
+        "9408276964f31fda64b8141fec7cef6fa656c3413146dc60637390d36e1e7eaa"
+      ],
+      "photoSha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 3,
+      "title": "Оба балкона",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "e09dd19269cf7caffa7c2c2ff2358e2cd8f3d160ff8c33d8b03a4b31458de957",
+      "nightSha256": "27a2d60f3b370df97033d961de2dbb0f0d1a897ebfb459a525aec66b84a2933f",
+      "meanCentralDayNightAbsRGB": [
+        61.8186,
+        59.6551,
+        53.4958
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 2.065975081677607e-06,
+      "referencePosters": [
+        "5535f430b42f05e2c49db3c23020fa2a83a935cca3e6ed9608b767e7775a6d10",
+        "a02796a6460b6fe7f7acde7110149eba80d947da98d7fb5bd989be7f862c6046"
+      ],
+      "photoSha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 4,
+      "title": "Вдоль фасада",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "7c99e8ba41e6c8794dd2370798a701e625c0a798621be425929d2932586e9b6d",
+      "nightSha256": "7e1aba27f8d81818198c1ab9e06f8a6a781e33e375aa2bc525f2205b32803b9d",
+      "meanCentralDayNightAbsRGB": [
+        60.3736,
+        57.7077,
+        52.6128
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 6.202667748311796e-07,
+      "referencePosters": [
+        "7fedc506ae87d573bba5386caf0a1b7cb309909987e85fb54be696393e250899",
+        "0b8409675a9609c85d94928b75e8879be12b8f3c46720d8bbb34e5c9da237fcd"
+      ],
+      "photoSha256": "d8ddc406ad0ea906875edb0f25f483599c8a26a202060c363d0e7b3026e3c29a",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 5,
+      "title": "У ступеней",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "e0256d4626e2488174a23618bb283a6e3c290aca723bc2fdde07a525dce009bb",
+      "nightSha256": "5f3942c018b10621f3271009650202c6120b9fd1f820105ac75fa2b4df5f970a",
+      "meanCentralDayNightAbsRGB": [
+        57.0026,
+        50.6759,
+        34.5392
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.164179148029689e-06,
+      "referencePosters": [
+        "1d8e75bc5753bd361884647935a81adad7eed1c91438676e91029304b2e39048",
+        "cb9b29c655620902e9e438e9205bd44f33cda6c1e441327b3761af1f555137e4"
+      ],
+      "photoSha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 6,
+      "title": "Вывеска и дверь",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "4643b2f7cfe0692bc8f73a9957d2a402290cd85848d5d539443cbea3ee4f9d60",
+      "nightSha256": "af0ad281b5b490070da9c8d2b41d160fc7e256a9712e2f27a47899d4df114ea7",
+      "meanCentralDayNightAbsRGB": [
+        56.5698,
+        49.9062,
+        34.0588
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 2.4622705723231775e-06,
+      "referencePosters": [
+        "3ff0d759458e4443773b8b644c3505bc75dfb6751b2019572d0aaff4f2961b76",
+        "a180c3a5710fe6ca8229016efc152aa15bf8cc91fbc1b141eca40b76422eb4b5"
+      ],
+      "photoSha256": "8ef7885158ef8754a50ca760fd81eef68d4489ed9294d327569799792d81a22b",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 7,
+      "title": "Обратно к дому 9А",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "0de3c7de47581928b34138d15866ae6d94ad454fdc4c4cad9b1d735038feccd1",
+      "nightSha256": "07fe38acf45167c5b86e65f78195e0b1b3b97e28e646e725abdb2603296651b7",
+      "meanCentralDayNightAbsRGB": [
+        91.7187,
+        74.7818,
+        48.5838
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.366778997815345e-07,
+      "referencePosters": [
+        "14d6885df4647220d33cfad8f77a199392a6e90c4126c945523f3db4cd9b6b9d",
+        "86f6aa011b7ae39ec0f71ef19ea42ec79cadba54f9d369c8050829f62f7e063e"
+      ],
+      "photoSha256": "0c269bd5917b2dda260ec056a9a7c30c0508a949ceacd927a2f7694533175855",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 1,
+      "title": "Вход на мост",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "2bdabc357f7710937bb43767f6fdddb7641e2918751e9df7053e04c1c6730027",
+      "nightSha256": "eb03903924bab4dc3f95579a27bed10867148b1bb615fbef90ad0aeab96ef879",
+      "meanCentralDayNightAbsRGB": [
+        71.7162,
+        80.7098,
+        93.5648
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 7.4927274340552685e-06,
+      "referencePosters": [
+        "8d5f59cba3cc43d0c3015f3d044f267eb85a15562e0303af02a4320ae32db94f",
+        "5b0a4169a83a7e5c91f07fe1021bde37fd166120f98852f8efdc03fef2d0416f"
+      ],
+      "photoSha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 2,
+      "title": "Вершина пролёта",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "144ebe3517f32a7607a5d30a6af13ce448a2ee61160be54b619b41665209b132",
+      "nightSha256": "ba7245f73993549a334211cd586589660ec683d5a11a075b50429ae95f2a9526",
+      "meanCentralDayNightAbsRGB": [
+        73.0681,
+        79.5788,
+        84.5668
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 4.84816800394583e-06,
+      "referencePosters": [
+        "3947263eae78dd2960e22c959c13d02f810a6833eb967318af1d7098cf428196",
+        "4729d70a596c9c65ab81a38e0c2c3ce3efd76acfd403e7e2b808f5ac141664a6"
+      ],
+      "photoSha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 3,
+      "title": "Сход и развилка",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "981b38b8bada94f154839925611cc0541034bf704c0ec20e33dc8eef3b1e69a6",
+      "nightSha256": "8e6fc6d2952c9caab94b85ac60369c5241e2970a8969f597daf2bdde0f8da935",
+      "meanCentralDayNightAbsRGB": [
+        62.3324,
+        71.028,
+        83.2594
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 7.54603638597473e-06,
+      "referencePosters": [
+        "6f1cbd5afa94079ac64aff444d20fc0220edd46762b790de95a5884a0b55ff7e",
+        "617b3d29106b1e3b1c2e013674af61934b0b8b3e993dc6432a06a5787261f3c1"
+      ],
+      "photoSha256": "2469b8fffbbf839094b025063a1c8dfa5b904c4776b92e08417372add1792b17",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 4,
+      "title": "Часовня у воды",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "ae67ec298f518a216218673145f299015121202f302fe99d7daf9945569d2bb4",
+      "nightSha256": "3b66849aeb99e7a79b470d27fb21c60b04c6581a47c9a573bce2eaf8e520d26f",
+      "meanCentralDayNightAbsRGB": [
+        58.9845,
+        66.2093,
+        83.4554
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 1.4192198648288468e-05,
+      "referencePosters": [
+        "3336a75ec1eddb5aa8766331a36df06ebbf1b7fe7ce05f59eea62cfb3365513c",
+        "920679e9bc8a95b9ca96e335c3860593d8e48ed3bf8a83b95a3ad63033c16865"
+      ],
+      "photoSha256": "3596f1ced5cfb211460327e3499d5c5483a566e6cfcad6826490de8dbebb972b",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 5,
+      "title": "Памятный камень",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "11ba77166f0c40fa0bcf7685c04d2a5b04922aa35ee8f87a45301a8b59e8e812",
+      "nightSha256": "327f29115d5af59d1a1abafd2ec18d8c06322adee6252f2e8b89774f91ad4c1e",
+      "meanCentralDayNightAbsRGB": [
+        77.0156,
+        72.7538,
+        45.0894
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 7.102143769088798e-06,
+      "referencePosters": [
+        "c07265804bbb89ed4785962a1b0c3d9c0f2afb9c03071f86f31ab5483c49b09a",
+        "12fe3abf81c590a1f9596efaef4f5e0b804151741b02a6d838eb88fe7d1c51a8"
+      ],
+      "photoSha256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 6,
+      "title": "Назад к Троицкому",
+      "docOnly": false,
+      "dimensions": [
+        918,
+        875
+      ],
+      "daySha256": "cbd842429abc3880ee8cfb905c42ea7dcb9e3f6c17a56e32f7c9843b26234aca",
+      "nightSha256": "63427518f21547e4f8f8beb9ce53a871c91c8b71d65117d3765fb55c021a1266",
+      "meanCentralDayNightAbsRGB": [
+        96.3056,
+        91.9434,
+        76.2338
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 1.0201628583672573e-05,
+      "referencePosters": [
+        "4be234ec844393fb655efbe4b826dd1e38441142a3e3f1d3d3c0a4d6e99b8f43",
+        "fc966c3d32214f328cb72299c089f3a46eccc6ee4bec9f20a416af130f2a6310"
+      ],
+      "photoSha256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+      "returnedExactCamera": true
+    }
+  ],
+  "measurements": [],
+  "errors": [],
+  "status": "pass-resume"
+}

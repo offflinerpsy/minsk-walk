@@ -1,0 +1,4 @@
+1350×875 resume, 14/14 validated: ACTUAL_PROFILE_EXIT=0
+1350×875 A/B: ACTUAL_BENCH_EXIT=124 (145 s shell timeout)
+A/B raw final JSON was saved before timeout; it contains both contexts and their matrix/renderer comparison. No surviving local Chromium process or driver on release.
+1350×875 reverse-order daylight A/B: ACTUAL_BENCH_EXIT=0; result benchmark-inconclusive: 14/18 preview; 15/18 main. p95 remains null in both.

@@ -1,0 +1,9 @@
+test_duplicate_visit (__main__.SourceGuards.test_duplicate_visit) ... ok
+test_pin_rejected (__main__.SourceGuards.test_pin_rejected) ... ok
+test_public_collision (__main__.SourceGuards.test_public_collision) ... ok
+test_valid (__main__.SourceGuards.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

@@ -1,0 +1,21 @@
+{
+  "sha256:src/lighting.js": "52671eb13c26b772a03ec95f3f875b4d566b11e5b56c9a847cb61e1522a3812d",
+  "sections:src/world.js": {
+    "system": {
+      "equal": true,
+      "bytes": 321,
+      "sha256": "445fb3757d5ccf1eb1b4044353193bc5e826dc972e2a75cff330a9ef0c291ef3"
+    },
+    "position": {
+      "equal": true,
+      "bytes": 560,
+      "sha256": "0081f82ce42d589c5332e750830f33f486456af52cf911dbc2b376853b82c7a8"
+    },
+    "schedule": {
+      "equal": true,
+      "bytes": 216,
+      "sha256": "9dcb2b6e16f6b8e53081c9add6caa3730e009848c81ae384f9a7fb438475c2ad"
+    }
+  },
+  "policy": "PCF, autoUpdate=false; daylight 2048 pixel shadow target at desktop; identical adaptive logic and bounds, not forced disabling, same world-camera position"
+}

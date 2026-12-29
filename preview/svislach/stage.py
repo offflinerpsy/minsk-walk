@@ -1,6 +1,7 @@
 """Rebuild the isolated #84 scene only when the exact e9c43e75 base is local."""
 import hashlib,json,pathlib,shutil,subprocess,sys,tempfile,zipfile,os
 from compose import compose,wire
+from stage_test_contracts import stage_contracts
 P=pathlib.Path
 PIN='e9c43e75ee9b2eb7f4756a231c21072d0e93bb36'
 ARCHIVE='76d839132c8415026556dde6a62dda2df37cfef2e2b94dabb28a717cd680400f'
@@ -83,6 +84,7 @@ def main():
   relief.write_text("import { hiddenOpaqueFaces } from './svislachOpaqueFaces.js'"+chr(10)+raw.replace('return g','return hiddenOpaqueFaces(g,cube)'))
   shutil.copyfile(P(__file__).with_name('opaque-faces.js'),stage/'src/svislachOpaqueFaces.js')
   shutil.copyfile(P(__file__).with_name('svislach-walk.json'),stage/'data/svislach-walk.json')
+  stage_contracts(stage)
   stage.rename(o)
 if __name__=='__main__':
  try: main()

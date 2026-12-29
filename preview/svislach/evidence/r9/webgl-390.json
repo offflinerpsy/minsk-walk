@@ -1,0 +1,1022 @@
+{
+  "size": [
+    390,
+    844
+  ],
+  "htmlSha256": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+  "htmlBytes": 57907793,
+  "scope": "Actual browser WebGL DPR1 software renderer; settled camera/screenshot capture separate from unthrottled short measurement.",
+  "results": [
+    {
+      "id": "music",
+      "view": 1,
+      "title": "С Герцена: дом №1",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "7cd1971144db2a27cdc6428d80d892a4df6a64459bdd2808e0ff310e6c3e9aa3",
+      "nightSha256": "47e26110db3c84a78daf9e1fb3dcbec5fb8d540bbaeb1ed2e67334abba8014ba",
+      "meanCentralDayNightAbsRGB": [
+        107.516,
+        92.6031,
+        66.6615
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 1.5318443473688603e-06,
+      "referencePosters": [
+        "05ae467f852c7da7a68fb73b3bc9a5a31405435052f93aead4b81cd85d93e9ad",
+        "cfa81d7d895aae52f12a26f958015ecdd558f2046348e016cdecd652ff29f084"
+      ],
+      "photoSha256": "0aa9154a0e9d0ac2467c80c3a892351833cf2bd1d2bf86f947015de2666e836b",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "music",
+      "view": 2,
+      "title": "Вниз по Музыкальному",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "5093f1238b1921d383762a9bb96b358107582cf05a5de3409a66a2de1b94fd86",
+      "nightSha256": "49f4847c5efca772d9f7c25a976a1509bc404fb8e711a2e0689a683c755421d3",
+      "meanCentralDayNightAbsRGB": [
+        106.0575,
+        80.2714,
+        52.8751
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 7.730209063083748e-06,
+      "referencePosters": [
+        "6a9ae345fedb2b12c372715e3f01d76dd8296f94f32c1bd28cae4c039d272b9b",
+        "d49a338c91ddb1e2b2c7cc9c6b49405b1853b3267996e27a7eff63bb5dd0adcf"
+      ],
+      "photoSha256": "7797350dd73dcd3cf3cad8972443ec26585af66b9cbbae4a41b05ee4527b75b3",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "music",
+      "view": 3,
+      "title": "№3: верхний вход",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "5192afc4c56f082a0be08cb86ae3dfe1244cb2a9e77792bf389de3bf046cfa72",
+      "nightSha256": "13d50ce31c2963574bff7eb251d42895d2d1fa20e88e18396e6f1ba627d178ea",
+      "meanCentralDayNightAbsRGB": [
+        100.8396,
+        77.4005,
+        54.7523
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 4.37166090705432e-06,
+      "referencePosters": [
+        "21a245fb97f8704e6fb220d885bf7f61662155e5e604b9dbffa70e55babe4058",
+        "c71e1a14e006523aba213de11f01f254116cda583c3a08edac88d0a1c2660369"
+      ],
+      "photoSha256": "677b4a27f9339aa39d38a89f13c172547c6cc9592f1e3ba17c46fa3b161cc651",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "music",
+      "view": 4,
+      "title": "№5: угол и ограда",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "2ec5c1436521b5b6b21ee67d7c7feebd309beebfcd9717b9e7725ab3720061db",
+      "nightSha256": "b63241a934ebd5675219a09a5643a1483586ebbefa4309c78e22f1f10b494506",
+      "meanCentralDayNightAbsRGB": [
+        73.9546,
+        71.0342,
+        60.2942
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 5.205187903811748e-06,
+      "referencePosters": [
+        "1058862631decc972cf8c49975e129c5e98ae228bc86a0f885b2f8ee45fe7281",
+        "832d78fd804d40e25e1037ecde7b1d04bcb00454585c0b580c57d320002e4333"
+      ],
+      "photoSha256": "ccbfb6db75addfc630361c2195ec69fe60e536f4a4724d6c260b3611cadd117b",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "music",
+      "view": 5,
+      "title": "Прямо перед музеем",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "42623c2bdbe34097da73a9ec8de07fc33111c084799cd36a7bbeef7ce34f52cd",
+      "nightSha256": "07e86574f4c1265a89ca8a665fc73d07345f735d0f9d6c5581d7cfc8bce4410f",
+      "meanCentralDayNightAbsRGB": [
+        74.5713,
+        67.4872,
+        48.8892
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 5.339276867744047e-06,
+      "referencePosters": [
+        "2ca5fbfeff43d0ded4c5c0f3d761586da55f5a0f53f6a7efd0c48981a6bbed82",
+        "1857781d5944b0af580054109da2a27983b7591f3fc20e3bcbb3a3e11fdf68c8"
+      ],
+      "photoSha256": "64433817bd6f78add299da20dc4a4bb90ff00db564b8094d35748bb01072d25b",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "music",
+      "view": 6,
+      "title": "К двери на склоне",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "b9c13659dabe840cfec73e3b32f02c3b7422f85492a0fed258a8e187d8798925",
+      "nightSha256": "5820429c50c4d20199e6aabad30823e00d200d60d9a0c29be593cbcf263ab662",
+      "meanCentralDayNightAbsRGB": [
+        69.1424,
+        63.7239,
+        46.8654
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 7.924023236682842e-06,
+      "referencePosters": [
+        "616f3df909214b543aa522776de46fb44dca8df1eb847a08d4a6366df49d0926",
+        "7516b2672e99fe0fae883e30fdae313317cbabe4e344def7fb9bb88c9a44a2c2"
+      ],
+      "photoSha256": "ccbfb6db75addfc630361c2195ec69fe60e536f4a4724d6c260b3611cadd117b",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "music",
+      "view": 7,
+      "title": "Обратно, к Герцена",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "6ee030f180a47534b5f72606054ffce20417d76c808a42a4b067bf118b809289",
+      "nightSha256": "722437d0af05a128332c2c3894e3b331c0cd907dc386b2d315389c9759f8a1a0",
+      "meanCentralDayNightAbsRGB": [
+        73.6106,
+        66.9403,
+        50.6256
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 2.0800985680580197e-06,
+      "referencePosters": [
+        "bbfe38176ae3006764111321318b82520d619033ed83866b210e1a6c7c459434",
+        "aa6650be20861419d4c101ef80eb3d77d206f8a571312a12b3547eeef21d677e"
+      ],
+      "photoSha256": "47a9e773be8d1dd79cbeb36b13bd2dc6a11d7eacc03349ca7cf317fb89675415",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "music",
+      "view": 8,
+      "title": "№3: второй вход",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "2102a07e93d87fe90f2ea4cb0bb9e7018e7814175f380e77680713d6e300a516",
+      "nightSha256": "f6c4dfa00809043010cd1befb072a47bbb3f5a29023bfa2c3f2a50f8d3720793",
+      "meanCentralDayNightAbsRGB": [
+        75.3102,
+        65.1814,
+        50.0338
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.6293097878115077e-06,
+      "referencePosters": [
+        "af40183d5af0faaaec7968fea793396d35f7b3938eb3c0199b83643750929c34",
+        "8e93608851d97b0577964f87e72cd232c2d6a1ef950b7b10fc5db1c6b806af22"
+      ],
+      "photoSha256": "f98cc10a348b2c795788f9e5038e10de08caaa0938c8ba786a5b09cbd4b42bb0",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "zybitskaya",
+      "view": 1,
+      "title": "Выход из Музыкального",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "57f16fdd388d8a592f9d9005bee94067d9aadfb64e8e04e119074e83c927b45c",
+      "nightSha256": "2ba84693d6606c7d089813ff3c704f28a74076a98c47eae84cc4e82e518be4ed",
+      "meanCentralDayNightAbsRGB": [
+        93.3679,
+        94.2572,
+        86.7825
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 1.3303524497132457e-05,
+      "referencePosters": [
+        "740e6ac658f6e28bc8e179679187128e7b921a53921fb19dbcf97062f06e6f90",
+        "8bce46822a719aaa97355952cc3bb20696a90fcb377a93b1a5667f91ee399f57"
+      ],
+      "photoSha256": "7797350dd73dcd3cf3cad8972443ec26585af66b9cbbae4a41b05ee4527b75b3",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "zybitskaya",
+      "view": 2,
+      "title": "От запада к востоку",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "2a3a1c06abaaca1fb44a3238648cd678d5cc4f5f5b5631da918a26795673d4c9",
+      "nightSha256": "5a97842774729880a86631b78184580ae96da8f363dedc31e5088a345b846e58",
+      "meanCentralDayNightAbsRGB": [
+        86.0503,
+        84.0519,
+        76.6716
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.3764611941933254e-06,
+      "referencePosters": [
+        "1d876e4e680ef307426c5809f10f514d70376d4f692bdca473567bb3311199b4",
+        "eb7e2a188a7186c8d18d7e666af5d1c7cf103377332d5414527158185586bf07"
+      ],
+      "photoSha256": "7d0f4149800cd5e2fffc42ce53f5812e18bc62fd6379d65fb93cb021e029a302",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "zybitskaya",
+      "view": 3,
+      "title": "С востока обратно",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "069efd993ce02b26ad2304089919ba97043122f2116d019cdf78bbf4d521cbfb",
+      "nightSha256": "a6c394576d53a44e7474f8de1c4c4b56b5d77ace6b5e629ae31a9e3387c23262",
+      "meanCentralDayNightAbsRGB": [
+        76.6474,
+        78.2924,
+        82.4364
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 1.2733233518247289e-05,
+      "referencePosters": [
+        "8823623df828e34fc19c1c2dea6be103b20a0eaf245efcccadff07c46b82f18b",
+        "bd5ae470b6c326cef196f8bc7c7ef6a278d55171e7f9d2bdaff1b6b4eabc46fb"
+      ],
+      "photoSha256": "6a1f1df3ce7f4d81bf53663233ad28d9838c724748de74d7a68d9e5e0c692c26",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "zybitskaya",
+      "view": 4,
+      "title": "Светлый фасад прямо",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "a1a989d8843e3f2d18146572b0f3008aa08798da536ca37f398ec545b54ae1c5",
+      "nightSha256": "fe523cfac4297943e3c5c3f0cd5683135cedaec971ddee70986fe99e783c34eb",
+      "meanCentralDayNightAbsRGB": [
+        83.4227,
+        72.2082,
+        56.0363
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 7.354472018050728e-06,
+      "referencePosters": [
+        "447c107b8a0436c44758758476790295cc0eaff7bfd832be2dabac5bdd5ea4cf",
+        "fbb3d322ebb0842525f672cce45922bce71e66ccaee2ae1caa291718c8684694"
+      ],
+      "photoSha256": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "zybitskaya",
+      "view": 5,
+      "title": "Ряд под углом",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "2718f386ccf4f17f820e8d732d4e167dfb72222681cd073730c184fdabc42b78",
+      "nightSha256": "cc74c34700483c14a2d8e2237539ed32cc509baef07c8cb47637bb0e661d4222",
+      "meanCentralDayNightAbsRGB": [
+        69.7732,
+        68.3168,
+        69.4109
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 4.92487271230857e-06,
+      "referencePosters": [
+        "0382e86458e2e449ae0771ba42652479429e9d662b777c16954a788096449973",
+        "482e245c6e89e38ac0ab77026484f3253c2cea10edbe405ec084a99ae22024cf"
+      ],
+      "photoSha256": "decc1920b6f04a00d84fb374b1fb37c72ca16d6555d9efad1c87f57903f09698",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "zybitskaya",
+      "view": 6,
+      "title": "К витрине",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "68127c917230948de4e3c403e25c2fce2c1aa23c88333578652960012d3de63e",
+      "nightSha256": "d3192d8a7ec8b4afb29de492cd1e4e486e428c796c9cb22481b967e57951a8c1",
+      "meanCentralDayNightAbsRGB": [
+        72.0542,
+        66.1423,
+        49.0719
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 4.508817767145956e-06,
+      "referencePosters": [
+        "840e1b07158f4dd0ca8a88edb3c939fbc0f6e0e7c5c2d3034d584ed7b70d97f5",
+        "aed2b946bdedaf3b72e4d39e1fb0af16dfde5b6b274abd1a649679fd56c8157e"
+      ],
+      "photoSha256": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "zybitskaya",
+      "view": 7,
+      "title": "Дверь между навесами",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "55b281d9e2175c875dd46024e67df34c7d3b296dc0628bed8ce87e75b1ab97ee",
+      "nightSha256": "0e5b4930297603de18970ffdf2f651d628b1f65cf2f9cfcd8b4ae9d21275525e",
+      "meanCentralDayNightAbsRGB": [
+        83.306,
+        74.3,
+        52.9395
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.6190372441069485e-06,
+      "referencePosters": [
+        "47e8a458a2e59fa16ccea84ef0a54ef4720841699ab347b2718d281fa9f5136c",
+        "025fd024c5a690f32ad6a32b089ee1c12a6b50077f45d9f9b8b1629817cf528d"
+      ],
+      "photoSha256": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bridge",
+      "view": 1,
+      "title": "Дуга над водой",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "0ed1a003e8ed8f011e884ad3ed381bda63a4b9dee55c597f762845c1967256e7",
+      "nightSha256": "6457c34d97e04f483393641f04453ba69be6fbacdb73e6a7a59b11f54539d6a0",
+      "meanCentralDayNightAbsRGB": [
+        95.7404,
+        101.6258,
+        99.8631
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.0655620264496974e-06,
+      "referencePosters": [
+        "d58ee85fccb95639e084ff55926829272f4ee822f731ec1c550c7f87dad623b1",
+        "5aec846d2e529bc6c47840987f1976a881d011529edac69062aa7ca59089d3f9"
+      ],
+      "photoSha256": "b5305ca11c520d4cb0f9bc22874c3d3c7edb53f727c9ad1e1372a771d727aa3c",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bridge",
+      "view": 2,
+      "title": "Со Сторожовской",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "46100701db8bf309b968bf3a5e3cfe51a9ac2867a0c1299515847da604b61ada",
+      "nightSha256": "150adf7129d7dec405cbb88a2121cfd157817e1b74e53252b183beeca8fe4818",
+      "meanCentralDayNightAbsRGB": [
+        71.5995,
+        79.0711,
+        88.7127
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 7.133919154966861e-06,
+      "referencePosters": [
+        "7b59a261c8f811de3de2022f4117b2f375767bc252924209f81febef686bf2c4",
+        "b140025db37de0e105bcc847773109d955c80558ea90727d545a7387a9229147"
+      ],
+      "photoSha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bridge",
+      "view": 3,
+      "title": "Начало подъёма",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "8f47fcd8e6666b161bfd917b5b7b07812c1fc9426f9ba1d46e16fc332e35b61b",
+      "nightSha256": "39e251de6a6bb3eb36cb2c91e52821d9474838180659f71fda66d89dc2dd670b",
+      "meanCentralDayNightAbsRGB": [
+        71.1667,
+        75.3406,
+        82.6425
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 2.1234091036603786e-06,
+      "referencePosters": [
+        "76847c8f549cc8cd2b75bfc0d5783cb9136383a0b79522a8ead15c5aa2407361",
+        "60ad3401cd071b156dfcde90aff8bb8e03385ae93f594854e1b35bfabb82e465"
+      ],
+      "photoSha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bridge",
+      "view": 4,
+      "title": "У крепления ограды",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "5170554696ff5b26ee313030b944bcbf48e113a1469e9dd999d807aa7525fd51",
+      "nightSha256": "b1967c91c0073970959c8d8aa0784b33a8439689c663dbdc072e9a0cf097ecec",
+      "meanCentralDayNightAbsRGB": [
+        71.9414,
+        68.9201,
+        54.221
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 1.1829618699721323e-05,
+      "referencePosters": [
+        "a63a951ec120e2922d9a10b306968e7780c7a1c621798e735640e62dd7e1fce4",
+        "25025fbd04c82b10195b15e5ba366a9a24c0804e502b0201f649cbb41d32f821"
+      ],
+      "photoSha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bridge",
+      "view": 5,
+      "title": "По касательной к перилам",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "7bc041917bee576d7e817869e14ecc2df328ce85f1a1c3bf99979f0c5f448903",
+      "nightSha256": "50ba440aeb06047f34c74b9b101a87ff932334bf18e8fbf0c382dec973298fb3",
+      "meanCentralDayNightAbsRGB": [
+        69.3397,
+        71.6061,
+        62.0709
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 5.917731812132843e-06,
+      "referencePosters": [
+        "64b12338c72b05fb921320d2e67748ddae9ade4ac60ebe2a650533c57461127b",
+        "08cdae4b34e6de15f6a691d0fb0a56d1a151266ae277aa7684dee56a34336877"
+      ],
+      "photoSha256": "609d61a2d15bf60b19638eefede75b7eaae2c11e361a237997279532f4158373",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bridge",
+      "view": 6,
+      "title": "С вершины на часовню",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "383c55ebf6c0a69264669cfbc4596271491cdf657f806cf3153cfeed5d474fe3",
+      "nightSha256": "f213b59570d39c9f3024b9eedf325b4cdaf5a3f845b59897bf7b4c9b4f977756",
+      "meanCentralDayNightAbsRGB": [
+        69.7656,
+        77.493,
+        87.8063
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 5.891494652132678e-06,
+      "referencePosters": [
+        "88741d3fef8aa5650ca61f65b9150cfcc528059f3946a85af9b7a9b6572de1a2",
+        "85d8f71056968328ce1edf1d2971207da2e15ea553960a9cab340366876b3732"
+      ],
+      "photoSha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bridge",
+      "view": 7,
+      "title": "Спуск к острову",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "5cc67a903abe4b63e436eab60a6b91d1252ec55a2d30cdada06d3aaa359d077c",
+      "nightSha256": "4bab34e765c0e425e6bb6139f217cdaf6a344a27a4147dffb6f9dd59a44b7a2c",
+      "meanCentralDayNightAbsRGB": [
+        64.3749,
+        63.8679,
+        47.8292
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.1114037426505092e-06,
+      "referencePosters": [
+        "f24cc4f5db1f44be275c052d7b39e256022f71f905dfa9cf5a5f82f239d393a2",
+        "a4f2968ea01a0a54098a20d76a15b8f861720ac2940007cd4f9794f92355548d"
+      ],
+      "photoSha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bridge",
+      "view": 8,
+      "title": "В обратную сторону",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "a32c02679d7f54614fc5e2f280f6c8828258a69d6a1b1c8fbcace936a7c1c9cd",
+      "nightSha256": "3506904369660effc63b39386863b097f368cb6dfc1533a3738b44e63a7fd9fd",
+      "meanCentralDayNightAbsRGB": [
+        90.4917,
+        86.8923,
+        72.1454
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 6.5485565983181004e-06,
+      "referencePosters": [
+        "4709e26f8f53621538ac7abf92c50faae568ecee8adf5adfa7d6de1e77b23694",
+        "d7ca402315cf88cb7b15a098592fa5f16b7c161571821557b3f08f6a9a91e167"
+      ],
+      "photoSha256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "trinity",
+      "view": 1,
+      "title": "С воды · три слуховых окна",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "a473955319152f71bb85f29bf6c5ea1c1d7b6e02be3deded71f1c9e6db3ba592",
+      "nightSha256": "db1e55978a348001020ab2f514e6cd0f1f5a4feecd22819821d81bf5da5f5c45",
+      "meanCentralDayNightAbsRGB": [
+        113.7692,
+        100.1188,
+        77.8128
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 1.2782074350070616e-05,
+      "referencePosters": [
+        "fa0bf44da47d17e2985cd2425e4468d38e8f848b88a73657534a8febfcd8ce3e",
+        "42fe28ee1dac2d45de2a6f03995a9e11ed79faad7e75cbc626fabe4e51e2176d"
+      ],
+      "photoSha256": "d081cea11156cf44ba7fa242cec43cff4b4375743d485f32bf5a00b035760e6c",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "trinity",
+      "view": 2,
+      "title": "От Немиги вдоль воды",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "4d9fd25d511252261c0ca9bae73dfc4c2a4850489effea84eefe7dffc401d193",
+      "nightSha256": "f10c0842913669e850a71019862c5e4190843fbc47f73cd72a5a40871fcff483",
+      "meanCentralDayNightAbsRGB": [
+        93.7515,
+        82.0082,
+        67.0767
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.4749331092598368e-06,
+      "referencePosters": [
+        "81ab7121ed10098b31b6b92da2e541f9bd4bd9b4cb794e527b2baaa1fedd016f",
+        "eefdb3e03ac2f74addfe55f44abdb0d4b8ccb265fff52b90f6cef590454101ec"
+      ],
+      "photoSha256": "43eb7321ab3dd3a93bd1e1e73bfc98979c332a4d9059e365dc028d0b851e4986",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "trinity",
+      "view": 3,
+      "title": "За угол · Старовиленская, 2",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "439a185185384924fc6d2d2cc8bed4daa7fbc8cb682b1e5de33bb4ee9b578729",
+      "nightSha256": "362770cb28f99a11e7802b8ea0fccabf3bafb6cdb959535c7e3ec78e9a1f4d0a",
+      "meanCentralDayNightAbsRGB": [
+        87.931,
+        76.214,
+        67.119
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 5.964467874264301e-06,
+      "referencePosters": [
+        "6539e9a0859eb41f21a25dad26532ab3bcd1bdd0df9133797d279ac0b8143666",
+        "af83fe95acd5c677392ced084a8103d9088a94a9f11182fcbe62af9e5e8d2219"
+      ],
+      "photoSha256": "e934b99d40cc2944a84a6e2ac769ed298679580df874f401c35c34dcf0ea5311",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "trinity",
+      "view": 4,
+      "title": "Двор · лестница над балконом",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "83f262c119d2a277956317747c7e191b4cd396cb71a2476edb9fcd96417b3c8d",
+      "nightSha256": "523c98fda53ff1bf5580b397509671b04b300674d470639d1f1432383a926882",
+      "meanCentralDayNightAbsRGB": [
+        69.0817,
+        64.1199,
+        50.2258
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 2.1114982473591226e-06,
+      "referencePosters": [
+        "9cbf936aeae8bba37597dca73a2393bb95e45d8453b9207de4957b3c55983637",
+        "3017765ab4479b7086a456580f027a8a7d68143bef4084c6df7024f528094fbb"
+      ],
+      "photoSha256": "04d8dce10da8fb523446da0ba1a5982cde00ceacf8e1873b71f567ed008d0c77",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "trinity",
+      "view": 5,
+      "title": "К Горбатому мосту",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "d32d952a63e066bbbb03c27704d5f3df60bde5c3d325f8a2411cf129eae35482",
+      "nightSha256": "9534ccc5eacab147d4bf4bdaa5b91c781d7d9937a7ee2a14714c98130056525f",
+      "meanCentralDayNightAbsRGB": [
+        76.7656,
+        87.6873,
+        102.0715
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 5.056969939687406e-06,
+      "referencePosters": [
+        "8f55e64f096012b065504ee03b8469dbd99de624bdb378392ffa9ea8ae829f54",
+        "9363d7c7a7489dc38b77aaff6df894ed5a933af2a7c2f9f438da4407c7c12490"
+      ],
+      "photoSha256": "570691bcece1a902a1729f302190f246ee64d01c498597851869fe23d9054043",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "trinity",
+      "view": 6,
+      "title": "Квартал с противоположного берега",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "ba8576559ad0562ee4df2ed779017f026731643290772771fd486e8cb1d64107",
+      "nightSha256": "93d184abadf98e694a1e4b56e81ba3a099e8d3365ae3a3373fe14ac5b93d033f",
+      "meanCentralDayNightAbsRGB": [
+        124.7121,
+        134.2989,
+        149.6384
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 5.6323083867937385e-06,
+      "referencePosters": [
+        "7118b905ccb99acaa8603d00007c6969ff021175e8be74dfed18ee0214657b31",
+        "94497aee25a6115cba63900189d321187c846c55f5d7b02e90f994bd1fd533c7"
+      ],
+      "photoSha256": "c45b9ece4303fa7c1c761588e227f5ec6d54f94f633225dbdc572e3986ae5f34",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 1,
+      "title": "С верхней улицы",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "0e583d97d3c103fa6c883b32ec090f9cd326bfa8e804a2f6c3fa5ad28a3e3f62",
+      "nightSha256": "765610b7ed2ed581fce4c21dc8dff980ed1034ac75732109c3322cbaf8107e6d",
+      "meanCentralDayNightAbsRGB": [
+        74.3868,
+        67.9403,
+        51.881
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 5.540465224385116e-07,
+      "referencePosters": [
+        "f57c1c20f2d0c44c6fc388f2a8dda82ac6529ca2dcf156fb71bf24aea4e94dc6",
+        "e043f95a796afa8c51c7d8bce15330846c81dca115a78147b59f0cf515baeadd"
+      ],
+      "photoSha256": "2f0a9dec0fa5ace1c81db100647e6d37851549b36f2a8ffe74f532dd70ae9ef9",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 2,
+      "title": "Поворот во двор",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "479a57d0931b9b4af646131de17ebd42801c2ba7a5deb665e433d2a8855de14a",
+      "nightSha256": "91cdab39963a946b3fcfe030850b020dd495e3c45946cbe7761d513dce16b395",
+      "meanCentralDayNightAbsRGB": [
+        66.9345,
+        64.8881,
+        55.7683
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.7897558655686225e-06,
+      "referencePosters": [
+        "bb6064801c99c55747a8443d2ccd6a89cf33c8b8fe74c8f60443930243156187",
+        "9408276964f31fda64b8141fec7cef6fa656c3413146dc60637390d36e1e7eaa"
+      ],
+      "photoSha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 3,
+      "title": "Оба балкона",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "c5a635023535b78c0d7657faf4f88f612419485852606ea9947f79f605cfaf22",
+      "nightSha256": "022b481bc294331768c38b271d7859f30eb77b74248aa4821490b8a054359543",
+      "meanCentralDayNightAbsRGB": [
+        67.1471,
+        64.6236,
+        57.4429
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 2.065975081677607e-06,
+      "referencePosters": [
+        "5535f430b42f05e2c49db3c23020fa2a83a935cca3e6ed9608b767e7775a6d10",
+        "a02796a6460b6fe7f7acde7110149eba80d947da98d7fb5bd989be7f862c6046"
+      ],
+      "photoSha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 4,
+      "title": "Вдоль фасада",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "6f37c3b07498f94f972cff3ff99516cab315aebaa1b28799086118945a9816ac",
+      "nightSha256": "78659c6211d3abe1e83c4bd993652848ea47af52019551228f3d72bcc7cf951e",
+      "meanCentralDayNightAbsRGB": [
+        63.9842,
+        61.2607,
+        56.2013
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 6.202667748311796e-07,
+      "referencePosters": [
+        "7fedc506ae87d573bba5386caf0a1b7cb309909987e85fb54be696393e250899",
+        "0b8409675a9609c85d94928b75e8879be12b8f3c46720d8bbb34e5c9da237fcd"
+      ],
+      "photoSha256": "d8ddc406ad0ea906875edb0f25f483599c8a26a202060c363d0e7b3026e3c29a",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 5,
+      "title": "У ступеней",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "7c83d599f44be1022f97d0e99e8a2dd5457df9fc0a2bfc02bcb14e9589781688",
+      "nightSha256": "05d5c2dcbf9f4dd876eb843982b2fc7107be09835df74da345cc356168dde85e",
+      "meanCentralDayNightAbsRGB": [
+        61.758,
+        55.5576,
+        38.8449
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.164179148029689e-06,
+      "referencePosters": [
+        "1d8e75bc5753bd361884647935a81adad7eed1c91438676e91029304b2e39048",
+        "cb9b29c655620902e9e438e9205bd44f33cda6c1e441327b3761af1f555137e4"
+      ],
+      "photoSha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 6,
+      "title": "Вывеска и дверь",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "c55e3056d600ec0c62bc9d6eead39a2ea730d64cf28879ce639b8af5855d86c5",
+      "nightSha256": "f7c2a491b1cf2e6f54cef5d0ec3b170cbd4eb0b28f03e6357d83155090a256e9",
+      "meanCentralDayNightAbsRGB": [
+        61.0347,
+        54.1945,
+        38.0113
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 2.4622705723231775e-06,
+      "referencePosters": [
+        "3ff0d759458e4443773b8b644c3505bc75dfb6751b2019572d0aaff4f2961b76",
+        "a180c3a5710fe6ca8229016efc152aa15bf8cc91fbc1b141eca40b76422eb4b5"
+      ],
+      "photoSha256": "8ef7885158ef8754a50ca760fd81eef68d4489ed9294d327569799792d81a22b",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "bogdanovich",
+      "view": 7,
+      "title": "Обратно к дому 9А",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "39dea9a51ca5b7093b90d4218bb4eec1846954aabf613d4f4280a0da96244857",
+      "nightSha256": "f7342b6a0866e813560a389122b37b61438609d8067bf50aed4cabd71396e4af",
+      "meanCentralDayNightAbsRGB": [
+        92.454,
+        76.0566,
+        51.1714
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 3.366778997815345e-07,
+      "referencePosters": [
+        "14d6885df4647220d33cfad8f77a199392a6e90c4126c945523f3db4cd9b6b9d",
+        "86f6aa011b7ae39ec0f71ef19ea42ec79cadba54f9d369c8050829f62f7e063e"
+      ],
+      "photoSha256": "0c269bd5917b2dda260ec056a9a7c30c0508a949ceacd927a2f7694533175855",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 1,
+      "title": "Вход на мост",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "1ed85a115b6095db639e80a12625ee7bf934c824875dc60594e2984e09c1dc46",
+      "nightSha256": "8e5d64927866b27fd35381e9ea80d5be243522133ab1706890aeeeee9af7f04e",
+      "meanCentralDayNightAbsRGB": [
+        70.0185,
+        77.6713,
+        89.5028
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 7.4927274340552685e-06,
+      "referencePosters": [
+        "8d5f59cba3cc43d0c3015f3d044f267eb85a15562e0303af02a4320ae32db94f",
+        "5b0a4169a83a7e5c91f07fe1021bde37fd166120f98852f8efdc03fef2d0416f"
+      ],
+      "photoSha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 2,
+      "title": "Вершина пролёта",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "deda3900a7b0a4dfa6496ed44ab81b2c5faf594288fa6d113ffea62959b1b8c6",
+      "nightSha256": "ff03c47ec3606113c6b737848497ac11576712695d7bf8b4c2b92bacf32e7529",
+      "meanCentralDayNightAbsRGB": [
+        72.0419,
+        77.4002,
+        80.9635
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 4.84816800394583e-06,
+      "referencePosters": [
+        "3947263eae78dd2960e22c959c13d02f810a6833eb967318af1d7098cf428196",
+        "4729d70a596c9c65ab81a38e0c2c3ce3efd76acfd403e7e2b808f5ac141664a6"
+      ],
+      "photoSha256": "e8985543cb702d1491ca3e57a0d171bcb5b22e814ecfb7a49620fb8555232d1c",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 3,
+      "title": "Сход и развилка",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "c49e7bdf09b7d5843b322cbb4f986be0cc5a37b7eab120fc19ecb7106d74b9ae",
+      "nightSha256": "cce6379bb0c98bbeaa5061e8eeec842e1c1fab961ab4c8d4de6d0d7afc5d9656",
+      "meanCentralDayNightAbsRGB": [
+        60.6867,
+        68.6774,
+        80.5847
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 7.54603638597473e-06,
+      "referencePosters": [
+        "6f1cbd5afa94079ac64aff444d20fc0220edd46762b790de95a5884a0b55ff7e",
+        "617b3d29106b1e3b1c2e013674af61934b0b8b3e993dc6432a06a5787261f3c1"
+      ],
+      "photoSha256": "2469b8fffbbf839094b025063a1c8dfa5b904c4776b92e08417372add1792b17",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 4,
+      "title": "Часовня у воды",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "bf664d1f755877949f936aec54257286c6126fe4e4caf2be8bd38cc22e696cb3",
+      "nightSha256": "436982b3726178e46659e7650aac0dd066c3c6d1afc8c4adfecc533b153572d5",
+      "meanCentralDayNightAbsRGB": [
+        57.0852,
+        63.8054,
+        81.0086
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 1.4192198648288468e-05,
+      "referencePosters": [
+        "3336a75ec1eddb5aa8766331a36df06ebbf1b7fe7ce05f59eea62cfb3365513c",
+        "920679e9bc8a95b9ca96e335c3860593d8e48ed3bf8a83b95a3ad63033c16865"
+      ],
+      "photoSha256": "3596f1ced5cfb211460327e3499d5c5483a566e6cfcad6826490de8dbebb972b",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 5,
+      "title": "Памятный камень",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "980fb4ce8b94a499fadb5d930920436c956e245188ef255161adaf5552fc4a9d",
+      "nightSha256": "d0e071d222c6d0805e151c8443a68fb11c1047346d2e6f3a18db1ae231a0ec2c",
+      "meanCentralDayNightAbsRGB": [
+        77.1187,
+        72.8543,
+        45.777
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 7.102143769088798e-06,
+      "referencePosters": [
+        "c07265804bbb89ed4785962a1b0c3d9c0f2afb9c03071f86f31ab5483c49b09a",
+        "12fe3abf81c590a1f9596efaef4f5e0b804151741b02a6d838eb88fe7d1c51a8"
+      ],
+      "photoSha256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+      "returnedExactCamera": true
+    },
+    {
+      "id": "island",
+      "view": 6,
+      "title": "Назад к Троицкому",
+      "docOnly": false,
+      "dimensions": [
+        390,
+        363
+      ],
+      "daySha256": "d335bf858962b376c177fa50a9e13ba8438e56ba555cbbc1008600ca9e71c670",
+      "nightSha256": "c8d8cb39214df0bf8ac8b49a7a94c9fc40edbbdbe6a74764df08ea69044f3b8b",
+      "meanCentralDayNightAbsRGB": [
+        92.8351,
+        88.8731,
+        73.3335
+      ],
+      "cameraToIsolatedPoseMaxMatrixElement": 1.0201628583672573e-05,
+      "referencePosters": [
+        "4be234ec844393fb655efbe4b826dd1e38441142a3e3f1d3d3c0a4d6e99b8f43",
+        "fc966c3d32214f328cb72299c089f3a46eccc6ee4bec9f20a416af130f2a6310"
+      ],
+      "photoSha256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+      "returnedExactCamera": true
+    }
+  ],
+  "measurements": [],
+  "errors": [],
+  "status": "pass"
+}

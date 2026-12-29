@@ -1,0 +1,27 @@
+[
+  {
+    "size": [
+      390,
+      844
+    ],
+    "archiveSha256": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+    "bytes": 57907793,
+    "liveViews": 42,
+    "processed": 42,
+    "frames": 84,
+    "countsByVisit": {
+      "bogdanovich": 7,
+      "bridge": 8,
+      "island": 6,
+      "music": 8,
+      "trinity": 6,
+      "zybitskaya": 7
+    },
+    "maxNativeToExpectedMatrixElement": 1.4192198648288468e-05,
+    "minCentralDayNightChangeOnStrongestChannel": 61.0347,
+    "errors": [],
+    "result": "pass",
+    "failure": null,
+    "measurements": []
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "size": [
+    1350,
+    875
+  ],
+  "htmlSha256": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+  "combinedViews": 42,
+  "remaining": [],
+  "slices": [
+    {
+      "size": [
+        1350,
+        875
+      ],
+      "archiveSha256": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+      "bytes": 57907793,
+      "liveViews": 28,
+      "processed": 28,
+      "frames": 56,
+      "countsByVisit": {
+        "bridge": 8,
+        "music": 8,
+        "trinity": 5,
+        "zybitskaya": 7
+      },
+      "maxNativeToExpectedMatrixElement": 1.3303524497132457e-05,
+      "minCentralDayNightChangeOnStrongestChannel": 65.2475,
+      "errors": [],
+      "result": "partial",
+      "failure": "allowed profile time exhausted",
+      "measurements": []
+    },
+    {
+      "size": [
+        1350,
+        875
+      ],
+      "archiveSha256": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+      "bytes": 57907793,
+      "liveViews": 14,
+      "processed": 14,
+      "frames": 28,
+      "countsByVisit": {
+        "bogdanovich": 7,
+        "island": 6,
+        "trinity": 1
+      },
+      "maxNativeToExpectedMatrixElement": 1.4192198648288468e-05,
+      "minCentralDayNightChangeOnStrongestChannel": 56.5698,
+      "errors": [],
+      "result": "pass-resume",
+      "failure": null,
+      "measurements": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "tests/avenue-walk.test.mjs": {
+    "baseSha256": "95a629d8cab28d0fb3eaed5394f404fda8d537bf2022a372b2346a87c923fe14",
+    "compositionSha256": "5871e09ad25bac9c457a4741c95d988551d73d06413e91acba9eff55f1413462"
+  },
+  "tests/city.test.mjs": {
+    "baseSha256": "05f9734871565afa58c739a856a4f7e4ddcd2ea227262ce01af99d67c49f3bba",
+    "compositionSha256": "2aa5bcd0d86719960483c19a6b2f0a43bd18bef68aa4bc9779e655d9f8bff29b"
+  },
+  "tests/visitSpots.test.mjs": {
+    "baseSha256": "e2524bb51bb14d79889ce41ec8c7d120f78b68b6784be3f4a27fec470b8d6be3",
+    "compositionSha256": "11316d3d8e657c72b78d37a524452e7ea3ba3a97ed3d2f19c3b7ef76c1f4235e"
+  }
+}
