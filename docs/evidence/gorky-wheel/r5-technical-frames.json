@@ -1,0 +1,238 @@
+{
+  "method": "Actual offline Three.js scene renders at unchanged fixed QA-only cameras. WebP originals beside unchanged-framing reading sheets. No exposure or scene edits.",
+  "baseline": "be6dfbca22ba9eaafb2440ae08aa2d03aa01e56c",
+  "technicalPoses": [
+    {
+      "id": "plaque-profile",
+      "pose": [
+        1145.0879373999792,
+        399.65491535994244,
+        28.21415816641698,
+        1142.437937399979,
+        404.24485,
+        27.99262152925118
+      ],
+      "air": false,
+      "localEye": [
+        5.3,
+        28.3,
+        5.015
+      ],
+      "localTarget": [
+        0,
+        28,
+        5.015
+      ]
+    },
+    {
+      "id": "plaque-oblique",
+      "pose": [
+        1139.4084406679763,
+        408.9620922611928,
+        26.54480197591404,
+        1142.4595880350737,
+        404.25735,
+        27.992549829099175
+      ],
+      "air": false,
+      "localEye": [
+        -5.6,
+        26.45,
+        4.75
+      ],
+      "localTarget": [
+        0,
+        28,
+        5.04
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "pose": "plaque-profile",
+      "phase": "day",
+      "source": "before",
+      "path": "docs/evidence/gorky-wheel/r5-technical/before/plaque-profile.webp",
+      "sha256": "d48b570b59b6c7691750cce29e8d17c6ede93a9c063705fb7666c14232caa6af",
+      "pixels": [
+        1280,
+        800
+      ]
+    },
+    {
+      "pose": "plaque-profile",
+      "phase": "day",
+      "source": "after",
+      "path": "docs/evidence/gorky-wheel/r5-technical/after/plaque-profile.webp",
+      "sha256": "aca6ec8e8dbacff73fdedd23ecaf8c1f886dd64739eaea82aa030647c50538cd",
+      "pixels": [
+        1280,
+        800
+      ]
+    },
+    {
+      "pose": "plaque-profile",
+      "phase": "night",
+      "source": "before",
+      "path": "docs/evidence/gorky-wheel/r5-technical/before/plaque-profile-night.webp",
+      "sha256": "5fea721e68cc1480a5a4d6d2862201b32f7c465d0dcbfd359150916e27a92a86",
+      "pixels": [
+        1280,
+        800
+      ]
+    },
+    {
+      "pose": "plaque-profile",
+      "phase": "night",
+      "source": "after",
+      "path": "docs/evidence/gorky-wheel/r5-technical/after/plaque-profile-night.webp",
+      "sha256": "0b6f891e6da9e143420948c7b6dc4536584f6d0f74006094c6c4b68294368b12",
+      "pixels": [
+        1280,
+        800
+      ]
+    },
+    {
+      "pose": "plaque-oblique",
+      "phase": "day",
+      "source": "before",
+      "path": "docs/evidence/gorky-wheel/r5-technical/before/plaque-oblique.webp",
+      "sha256": "7bf5ed80fc82e58c8957f71c33d6e7528f9ad883b42172b37dc976cfa3f7e3b1",
+      "pixels": [
+        1280,
+        800
+      ]
+    },
+    {
+      "pose": "plaque-oblique",
+      "phase": "day",
+      "source": "after",
+      "path": "docs/evidence/gorky-wheel/r5-technical/after/plaque-oblique.webp",
+      "sha256": "701c8b9daac4cbbea41c357816a47e1f4723c96c759f3cc163d12d9d088f929c",
+      "pixels": [
+        1280,
+        800
+      ]
+    },
+    {
+      "pose": "plaque-oblique",
+      "phase": "night",
+      "source": "before",
+      "path": "docs/evidence/gorky-wheel/r5-technical/before/plaque-oblique-night.webp",
+      "sha256": "6a6cf279d0157f644646658d9263d439c592b0eebd1ffbbe26dcba8f3f1b3504",
+      "pixels": [
+        1280,
+        800
+      ]
+    },
+    {
+      "pose": "plaque-oblique",
+      "phase": "night",
+      "source": "after",
+      "path": "docs/evidence/gorky-wheel/r5-technical/after/plaque-oblique-night.webp",
+      "sha256": "717a8753daeb0eec9a407391a9c13da53c607400f5f87b56902adc745e0cb389",
+      "pixels": [
+        1280,
+        800
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "pose": "plaque-profile",
+      "phase": "day",
+      "unchangedViewCropXYXY": [
+        449,
+        246,
+        831,
+        554
+      ],
+      "changedPixelsAt12RGB": 1047,
+      "path": "docs/evidence/gorky-wheel/r5-technical/plaque-profile-compare.jpg",
+      "sha256": "7b3e33e9bc0a4b0d2d7ac8aa4a71315f17b7f9a526450a6026aa38c5313ab96c",
+      "zoomedSeam": {
+        "sourceBox": [
+          611,
+          347,
+          669,
+          453
+        ],
+        "enlargement": 4,
+        "path": "docs/evidence/gorky-wheel/r5-technical/plaque-profile-seam.jpg",
+        "sha256": "3a18803317c791958391ef59dcb0d50ac75af9371ca95ac5394e84d7566e0689"
+      }
+    },
+    {
+      "pose": "plaque-profile",
+      "phase": "night",
+      "unchangedViewCropXYXY": [
+        449,
+        246,
+        831,
+        554
+      ],
+      "changedPixelsAt12RGB": 626,
+      "path": "docs/evidence/gorky-wheel/r5-technical/plaque-profile-night-compare.jpg",
+      "sha256": "df2a412556ca8613d9b1dac97950e07551869a0b6ee5f9c0bf7fb8540abfa289",
+      "zoomedSeam": {
+        "sourceBox": [
+          611,
+          347,
+          669,
+          453
+        ],
+        "enlargement": 4,
+        "path": "docs/evidence/gorky-wheel/r5-technical/plaque-profile-night-seam.jpg",
+        "sha256": "fbe4c4a00637aea8f774e2837c3d116d5006ae4e30e15e5ad3f7e37cc76270b9"
+      }
+    },
+    {
+      "pose": "plaque-oblique",
+      "phase": "day",
+      "unchangedViewCropXYXY": [
+        449,
+        246,
+        831,
+        554
+      ],
+      "changedPixelsAt12RGB": 1920,
+      "path": "docs/evidence/gorky-wheel/r5-technical/plaque-oblique-compare.jpg",
+      "sha256": "0947dbcff97e2f5880a4fb457e326bbe5a161d7eb2c508ac101c65239d1f96b7",
+      "zoomedSeam": {
+        "sourceBox": [
+          611,
+          347,
+          669,
+          453
+        ],
+        "enlargement": 4,
+        "path": "docs/evidence/gorky-wheel/r5-technical/plaque-oblique-seam.jpg",
+        "sha256": "4296242bd092db104b7a121553eb4fbced992eec6949cd443d69f5313c4a01ba"
+      }
+    },
+    {
+      "pose": "plaque-oblique",
+      "phase": "night",
+      "unchangedViewCropXYXY": [
+        449,
+        246,
+        831,
+        554
+      ],
+      "changedPixelsAt12RGB": 626,
+      "path": "docs/evidence/gorky-wheel/r5-technical/plaque-oblique-night-compare.jpg",
+      "sha256": "127a9489ee6e247599900d74059629803ac2650f660f71d34b120aa296a8a985",
+      "zoomedSeam": {
+        "sourceBox": [
+          611,
+          347,
+          669,
+          453
+        ],
+        "enlargement": 4,
+        "path": "docs/evidence/gorky-wheel/r5-technical/plaque-oblique-night-seam.jpg",
+        "sha256": "039836379f4cbda9faad08b4811095a696a68169308d36d8ee1bf735d862a468"
+      }
+    }
+  ]
+}

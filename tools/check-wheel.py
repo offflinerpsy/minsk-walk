@@ -26,7 +26,11 @@ helpers="""()=>{window.Q={k:id=>document.getElementById(id),frame:()=>window.__q
 def same(a,b,threshold=1e-5):
  return a is not None and b is not None and max(abs(i-j) for i,j in zip(a,b))<threshold
 def record(page,label):
- b=base64.b64decode(page.context.new_cdp_session(page).send('Page.captureScreenshot',{'format':'jpeg','quality':67,'fromSurface':True,'captureBeyondViewport':False})['data'])
+ session=page.context.new_cdp_session(page)
+ try:
+  b=base64.b64decode(session.send('Page.captureScreenshot',{'format':'jpeg','quality':67,'fromSurface':True,'captureBeyondViewport':False})['data'])
+ finally:
+  session.detach()
  suffix=('-day-only' if dayonly else '')
  name=f'{mode}-{w}x{h}-{label}{suffix}.jpg';(dump/name).write_bytes(b)
  return {'file':name,'sha256':hashlib.sha256(b).hexdigest(),'size':len(b)}

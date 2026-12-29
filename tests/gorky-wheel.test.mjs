@@ -104,9 +104,9 @@ test('Parked cars clear the ground mesh at all their vertices and are separated 
  console.log(JSON.stringify({parkedCabinVertices:vertexCount,sideSupportVertices:supportVertices,minimumVertexAboveTerrainMetres:minGround,cabinToSideSupportSeparationLowerBoundMetres:clearance}))
 })
 
-test('The red, horizontally oval 2026 front plate clears the central shaft; no unsupported rear copy',()=>{
+test('The 2026 front plate keeps the original oval face without a rear duplicate',()=>{
  const model=wheel(),caps=model.children.filter(m=>m.name==='2026 front axle plaque');assert.equal(caps.length,1)
- const cap=caps[0];assert.equal(cap.material.color.getHex(),0xbd4b33);assert.ok(cap.scale.x>2*cap.scale.z&&cap.position.z-cap.scale.y/2>5)
+ const cap=caps[0];assert.equal(cap.material.color.getHex(),0xbd4b33);assert.deepEqual(cap.scale.toArray(),[3.05,.16,1.23]);assert.deepEqual(cap.position.toArray(),[0,28,5.11]);assert.equal(cap.rotation.x,Math.PI/2)
 })
 
 test('Ground fence route retains the northeast canopy as a distinct stop and uses real photo variants',async()=>{
@@ -160,4 +160,14 @@ test('Both actual rotor planes seat all 72 tie caps into the axis node without e
  for(const z of a.tiePlanes)assert.equal(a.rows.filter(r=>r.planeZ===z&&r.minimumCapInteriorM>.06).length,36)
  assert.equal(g.children.find(m=>m.name==='central shaft').scale.x,.55)
  console.log(JSON.stringify({...a,rows:undefined}))
+})
+
+
+test('The unmodified front plaque makes positive geometric contact with the existing shaft',async()=>{
+ const {inspectWheelPlaque}=await import('../tools/wheel-plaque-contact.mjs')
+ const a=inspectWheelPlaque()
+ assert.equal(a.parts,1254);assert.deepEqual(a.components.map(c=>c.parts),[988,266])
+ assert.equal(a.plaqueMeshContacts[0].other,'central shaft')
+ assert.ok(a.sharedInterior.minSharedInteriorM>.0089)
+ console.log(JSON.stringify(a))
 })

@@ -56,7 +56,10 @@ export function wheel(){
   }
   for(const h of [6.5,13,19]){const a=9*(1-h/hc),v=z*(1.35-.35*h/hc);rod(g,iv,[-a,h,v],[a,h,v],.22)}
  }
- rod(g,iron,[0,hc,-5],[0,hc,5],.55).name='central shaft'
+ // Extend the existing front end just into the back of the visible plate.
+ // The +Z end is hidden behind its unchanged face; this seat size is an
+ // approximation, not a photographed internal fastening or new mechanism.
+ rod(g,iron,[0,hc,-5],[0,hc,5.06],.55).name='central shaft'
  // botfor (from below) and the external oblique reference (view 6): the
  // spokes close at the axis, with layered joins rather than floating ends.
  // Two short connection cheeks are a silhouette approximation, not a survey.

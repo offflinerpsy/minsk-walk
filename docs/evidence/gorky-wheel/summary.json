@@ -1,6 +1,6 @@
 {
-  "offlineBytes": 52830985,
-  "buildSHA256": "f49e5f0bebdd4ae9f5e881b67ab5ac9bce27331f8846b301bf9a57b1df85be3e",
+  "offlineBytes": 52826820,
+  "buildSHA256": "c9e239b00fb47f62afded9ce40839f96dd5dc065722adb29573d61f2e415781e",
   "visitorViews": 9,
   "phaseNames": [
     "day",
@@ -120,19 +120,19 @@
   "contactSheets": [
     {
       "path": "docs/evidence/gorky-wheel/pairs/01.jpg",
-      "SHA256": "16238a10f0ae3e2bff76e7576dae22ff004d021ed0cac581b938c87e1a5ede7d"
+      "SHA256": "46077b9cbbff5556f16d346ee3cc824b57ac9afad0568f6e4d56cfceb6c9f336"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/02.jpg",
-      "SHA256": "32eabe6e95f8c03e76dffe3b23fdeeb19b77984e67c957822a6e742b71874055"
+      "SHA256": "c4f4b4c632badd8f45a62f438fb7047da703a5ba3ec345d47145cabed1b81028"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/03.jpg",
-      "SHA256": "019a4fc19456d30751f5b00e2fbeb472ab9fdf7e2cc8e08a26774fa7c568873f"
+      "SHA256": "b593eeddc9d5556c9c0e6ed75d373ad673713ca6689774256c4c5f6b94dd5a3a"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/04.jpg",
-      "SHA256": "ef6a5f30afe1b86219b1fe48d7da2b53f924cc1dfc9a6cfd7f642a4a22ade982"
+      "SHA256": "e6db5dbcc08713ed37db0806a9779b907f92cd5777aa7a5fd89099fc1dbfc9b8"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/05.jpg",
@@ -140,11 +140,11 @@
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/06.jpg",
-      "SHA256": "f712a1cb2fe67a4ff69fcc9f06924efb25377c3cb65e141291ba2fe405563a21"
+      "SHA256": "8069466dfcb95e621401c683987ff643911fbd7ee294e471dfae18bba2df2ffe"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/07.jpg",
-      "SHA256": "118ba8e5b3f87e8ed6f8796ec06df7e9366999c10a5f33a232e2b5b48879b0bf"
+      "SHA256": "effd0e6f7d565db44a140f45515c886e23d9c04eddc90f1179f4af1e1432db70"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/08.jpg",
@@ -155,7 +155,7 @@
       "SHA256": "c397f1d6d28a4522a73f00e28df00691b051f8eec6d04df1c28653b176a80032"
     }
   ],
-  "testsPassed": 173,
+  "testsPassed": 174,
   "sharedRegressionDetails": "docs/evidence/gorky-wheel/shared-map-regression.json",
   "uniqueWorldFrames": 33,
   "totalChecks": {
@@ -170,7 +170,7 @@
     "nightRouteReturn": 4,
     "cleanMarkerEvidenceFrames": 24
   },
-  "surfaceHits": "docs/evidence/gorky-wheel/r4-surface-hits.json",
+  "surfaceHits": "docs/evidence/gorky-wheel/r5-surface-hits.json",
   "limitations": [
     "Headless Chromium using software ANGLE/SwiftShader; the three phase UI is stepped in live mode; this is not physical-device FPS.",
     "Static park mechanism; operation, duration and active night illumination were not verified.",
@@ -181,6 +181,20 @@
     "after": "docs/evidence/gorky-wheel/r4-joints-after.json",
     "beforeSeated": 0,
     "afterSeated": 72,
-    "detailViews": "docs/evidence/gorky-wheel/r4-joint-views.json"
+    "detailViews": "docs/evidence/gorky-wheel/r4-joint-views.json",
+    "facePlate": {
+      "before": "docs/evidence/gorky-wheel/r5-plaque-before.json",
+      "after": "docs/evidence/gorky-wheel/r5-plaque-after.json",
+      "beforeComponents": [
+        987,
+        266,
+        1
+      ],
+      "afterComponents": [
+        988,
+        266
+      ],
+      "technicalFrames": "docs/evidence/gorky-wheel/r5-technical-frames.json"
+    }
   }
 }

@@ -1,0 +1,53 @@
+{
+  "baseline": true,
+  "unit": "model metres, not a field dimension",
+  "parts": 1254,
+  "broadPairs": 5333,
+  "meshPairs": 4025,
+  "checkedTrianglePairs": 188078,
+  "components": [
+    {
+      "parts": 987,
+      "shaft": true,
+      "plaque": false,
+      "frontFence": false
+    },
+    {
+      "parts": 266,
+      "shaft": false,
+      "plaque": false,
+      "frontFence": true
+    },
+    {
+      "parts": 1,
+      "shaft": false,
+      "plaque": true,
+      "frontFence": false
+    }
+  ],
+  "shaftFrontZ": 4.999999999999999,
+  "plaqueRearZ": 5.03,
+  "plaqueFrontZ": 5.19,
+  "gapPositiveOverlapNegativeM": 0.030000000000001137,
+  "sharedInterior": {
+    "probeCount": 216,
+    "radiusM": 0.4,
+    "zSlices": [
+      5.039,
+      5.045,
+      5.051
+    ],
+    "minSharedInteriorM": -0.051000000000001044
+  },
+  "plaqueAabbOnly": [
+    {
+      "index": 978,
+      "name": "(unnamed)"
+    },
+    {
+      "index": 980,
+      "name": "(unnamed)"
+    }
+  ],
+  "plaqueMeshContacts": []
+}
