@@ -108,3 +108,43 @@ test('no submitted device means no summary or context-loss count, not a passing 
   assert.equal(report.contextLossEvents,null)
  }
 })
+
+function checkRejected(set,reason){
+ const rows=syntheticReceipts()
+ rows.forEach(set)
+ const report=series(rows,'physical-ios')
+ assert.equal(report.status,'OPEN')
+ assert.equal(report.eligible,0)
+ assert.equal(report.issues.length,5)
+ for(const issue of report.issues)assert.ok(issue.problems.some(p=>p.includes(reason)),reason)
+ assert.equal(report.medianNavigationToCameraMs,null)
+ assert.equal(report.medianOfRunP95Ms,null)
+}
+test('review 8171925757: all-zero screen and negative refresh each leave five rows OPEN',()=>{
+ checkRejected(r=>{r.telemetry.screenAtStart=[0,0,0]},'screenAtStart.width')
+ checkRejected(r=>{r.operator.refreshHz=-60},'refreshHz')
+})
+test('width, height and DPR must each be a positive finite number from the browser',()=>{
+ for(const [index,field] of ['width','height','DPR'].entries()){
+  for(const value of [0,-1,null,'390',NaN,Infinity,true,undefined]){
+   checkRejected(r=>{r.telemetry.screenAtStart[index]=value},'screenAtStart.'+field)
+  }
+ }
+ checkRejected(r=>{r.telemetry.screenAtStart=[390,844]},'screenAtStart')
+})
+test('operator form: reject impossible rates, nonnumeric input and incomplete or inverted ranges',()=>{
+ for(const value of [0,-60,'-60','0',null,true,[],Infinity,NaN,'Infinity','0xff','120junk','adaptive',
+    'adaptive, 120-30 Hz','adaptive, 0–120 Hz','adaptive, -30–120 Hz','adaptive, 30–0 Hz']){
+  checkRejected(r=>{r.operator.refreshHz=value},'refreshHz')
+ }
+})
+test('operator form: accept a positive fixed or documented adaptive numeric rate and fractional DPR',()=>{
+ for(const value of [59.94,'59.94',' 60 Hz ','adaptive, 48–120 Hz','adaptive, диапазон 1–120 Гц']){
+  const rows=syntheticReceipts('physical-android')
+  rows.forEach(r=>{r.operator.refreshHz=value;r.telemetry.screenAtStart[2]=2.625})
+  const report=series(rows,'physical-android')
+  assert.equal(report.status,'five operator-attested physical runs',String(value))
+  assert.equal(report.eligible,5)
+  assert.equal(report.medianOfRunP95Ms,16)
+ }
+})

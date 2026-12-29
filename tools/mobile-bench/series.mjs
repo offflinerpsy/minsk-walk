@@ -3,6 +3,18 @@ import { pathToFileURL } from 'node:url'
 import { DURATION, nearest95 } from './measure.mjs'
 const median=a=>{const s=a.slice().sort((x,y)=>x-y);return s.length?s[Math.floor(s.length/2)]:null}
 const validMs=value=>Number.isFinite(value)&&value>=0
+const positive=value=>Number.isFinite(value)&&value>0
+// The operator fills a text field; accept numbers in fixed-rate or explicit adaptive-range form.
+// Browser screen telemetry, unlike the questionnaire, must already consist of JSON numbers.
+function parseRefreshHz(value){
+  if(positive(value))return [value]
+  if(typeof value!=='string')return null
+  const s=value.trim()
+  const fixed=/^(\d+(?:\.\d+)?)\s*(?:Hz|Гц)?$/iu.exec(s)
+  const adaptive=/^adaptive\s*,?\s*(?:диапазон\s+|range\s+)?(\d+(?:\.\d+)?)\s*[-–—]\s*(\d+(?:\.\d+)?)\s*(?:Hz|Гц)?$/iu.exec(s)
+  const hz=fixed?[Number(fixed[1])]:adaptive?[Number(adaptive[1]),Number(adaptive[2])]:null
+  return hz&&hz.every(positive)&&(hz.length===1||hz[0]<=hz[1])?hz:null
+}
 const validEvents=value=>Array.isArray(value)&&[...value].every(e=>
   e&&typeof e.kind==='string'&&e.kind.trim()!==''&&validMs(e.at))
 const matchSum=(a,b,total,epsilon)=>Math.abs(a+b-total)<=epsilon
@@ -18,8 +30,14 @@ export function series(rows,device) {
     seen.add(run)
     if(required.some(k=>!a[k])||!/^([0-9a-f]{64})$/.test(a.buildSHA256??'')||a.powerSaverOff!==true)problems.push('incomplete operator attestation')
     if(a.coldStartConfirmed!==true)problems.push('coldStartConfirmed must be boolean true')
-    if(!t.revision||!/^[0-9a-f]{40}$/.test(t.revision)||!Array.isArray(t.screenAtStart)||t.screenAtStart.length!==3)problems.push('missing revision/screen')
-    const identifier=JSON.stringify([t.revision,t.screenAtStart,...required.map(k=>a[k])])
+    if(!t.revision||!/^[0-9a-f]{40}$/.test(t.revision))problems.push('invalid/missing revision')
+    if(!Array.isArray(t.screenAtStart)||t.screenAtStart.length!==3)
+      problems.push('invalid/missing screenAtStart: expected [width, height, DPR]')
+    else for(const [i,field] of ['width','height','DPR'].entries())
+      if(!positive(t.screenAtStart[i]))problems.push('invalid screenAtStart.'+field+': expected a positive finite number')
+    const hz=parseRefreshHz(a.refreshHz)
+    if(!hz)problems.push('invalid/missing refreshHz: expected a positive finite rate or an ordered positive adaptive range')
+    const identifier=JSON.stringify([t.revision,t.screenAtStart,...required.map(k=>k==='refreshHz'?hz:a[k])])
     key??=identifier;if(key!==identifier)problems.push('mixed configuration or artifact')
     const {sampleMs,firstFingerMoveMs,inputToCameraMs,navigationToCameraMs}=t
     const sampleValid=validMs(sampleMs)&&sampleMs>=DURATION

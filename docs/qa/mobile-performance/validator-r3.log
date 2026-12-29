@@ -1,0 +1,63 @@
+PR #63, review 8171925757. Baseline a4162725bac715bf53196f87364fb6bda3e7aeb7.
+Five synthetic same-device receipts per scenario; NOT hardware measurements.
+
+control
+before {"status":"five operator-attested physical runs","eligible":5,"issues":[],"reasons":[],"medianNavigationToCameraMs":136,"medianOfRunP95Ms":16}
+after  {"status":"five operator-attested physical runs","eligible":5,"issues":[],"reasons":[],"medianNavigationToCameraMs":136,"medianOfRunP95Ms":16}
+telemetry.screenAtStart=[0,0,0]
+before {"status":"five operator-attested physical runs","eligible":5,"issues":[],"reasons":[],"medianNavigationToCameraMs":136,"medianOfRunP95Ms":16}
+after  {"status":"OPEN","eligible":0,"issues":[1,2,3,4,5],"reasons":["invalid screenAtStart.width: expected a positive finite number","invalid screenAtStart.height: expected a positive finite number","invalid screenAtStart.DPR: expected a positive finite number"],"medianNavigationToCameraMs":null,"medianOfRunP95Ms":null}
+operator.refreshHz=-60
+before {"status":"five operator-attested physical runs","eligible":5,"issues":[],"reasons":[],"medianNavigationToCameraMs":136,"medianOfRunP95Ms":16}
+after  {"status":"OPEN","eligible":0,"issues":[1,2,3,4,5],"reasons":["invalid/missing refreshHz: expected a positive finite rate or an ordered positive adaptive range"],"medianNavigationToCameraMs":null,"medianOfRunP95Ms":null}
+
+$ node --test tests/mobile-performance.test.mjs
+✔ no motion from loading, untrusted/mouse gestures, camera transition or unchanged pose (1.200986ms)
+✔ 30-second window is not approximated by frame count; nearest-rank contains slow frames (0.228916ms)
+✔ backgrounding or context loss invalidates the timing, no zero FPS in fallback (0.624034ms)
+✔ renderer hooks refuse to instrument a duplicate or removed seam (0.306834ms)
+✔ five complete same-device synthetic fixtures produce both expected medians (4.252974ms)
+✔ a five-launch receipt never counts emulation, duplicates, missing metadata or a different binary (4.99667ms)
+✔ review 8170692817: five rows missing sampleMs remain OPEN with an explicit reason (0.845679ms)
+✔ review 8170692817: five rows missing firstFingerMoveMs remain OPEN with an explicit reason (0.517733ms)
+✔ review 8170692817: five rows missing events remain OPEN with an explicit reason (0.544754ms)
+✔ review 8170692817: a fourth run with coldStartConfirmed "false" leaves the series OPEN (1.173655ms)
+✔ duration, frame interval sum and timestamps must be coherent finite numbers, not coercions (12.131473ms)
+✔ no submitted device means no summary or context-loss count, not a passing zero (0.417932ms)
+✔ review 8171925757: all-zero screen and negative refresh each leave five rows OPEN (1.42074ms)
+✔ width, height and DPR must each be a positive finite number from the browser (12.126085ms)
+✔ operator form: reject impossible rates, nonnumeric input and incomplete or inverted ranges (10.147413ms)
+✔ operator form: accept a positive fixed or documented adaptive numeric rate and fractional DPR (5.293563ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 237.096649
+
+$ npm test (summary)
+✔ Missing and unknown visit IDs do not open the viewer (0.305742ms)
+ℹ tests 168
+ℹ suites 0
+ℹ pass 168
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4035.04657
+
+> minsk-walk@0.9.0 build
+> node tools/build.mjs
+
+Built offline HTML 44538666 bytes
+9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778  index.html
+44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6  dist/index.html
+
+> minsk-walk@0.9.0 build
+> node tools/build.mjs
+
+Station bench (unpublished): {"commit":"a4162725bac715bf53196f87364fb6bda3e7aeb7","indexSHA256":"86979ebb6159e9954271e87a6a67fc12a1812020d711abff2ec252be42081353","bytes":5261634,"assetLayout":"online HTML + original public/"}
+Instrumented working tree was built on the baseline HEAD. SHA256 after zeroing only the one 40-character bench-rev value: dae19257c401cf3595f6b0799a291c356615447558e77861a7f8d071eaa4cd5a (matches previous browser-tested build).
+Physical raw logs received: Android 0/5; iOS 0/5. Both OPEN; no medians, no context-loss count. Physical JSON reports matched byte-for-byte. No new browser or device measurements.
