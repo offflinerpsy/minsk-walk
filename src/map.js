@@ -1,3 +1,4 @@
+import { paintAlleys, alleyClear, rememberAlleyTrunks } from './parkAlleys.js'
 import { paintCurbs } from './curbs.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
@@ -146,6 +147,7 @@ function shadows(c, planted, x, z, r) {
     shade.fillRect(0, 0, 96, 96)
   }
   for (const [a, b, h] of planted) {
+    if (!alleyClear(a,b)) continue
     if (Math.abs(a - x) > r + 10 || Math.abs(b - z) > r + 10) continue
     const rad = h * 0.55
     c.drawImage(shade.canvas, a - rad, b - rad, rad * 2, rad * 2)
@@ -197,6 +199,7 @@ export function paint(c, x, z, r, detail, planted) {
     shadeStreet(c, x, z, r)
     lanes(c, paths, x, z, r + 14)
   }
+  if (close) paintAlleys(c, city.roads, stroke, x, z, r)
   if (detail) tracks(c, rails, close)
   for (const b of city.buildings)
     if (show(b[1][0])) {
@@ -231,6 +234,7 @@ export function paint(c, x, z, r, detail, planted) {
 }
 function clearView(x, z) {
   for (const [, , , a, b, , u, v] of Object.values(views)) {
+    if (u === 981.1 && v === 93.2) continue // Preserve original seeded city population; corridor trims are applied after selection.
     if (Math.abs(u - x) + Math.abs(v - z) > 50) continue
     const len = Math.hypot(a - u, b - v) || 1,
       dx = (a - u) / len,
@@ -279,6 +283,7 @@ export function drawMap(detail = false) {
     if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26)
       add(x, z, 5 + r() * 10)
   }
+  rememberAlleyTrunks(planted)
   shadows(c, planted, 0, 0, R)
   return { image: c.canvas, planted }
 }

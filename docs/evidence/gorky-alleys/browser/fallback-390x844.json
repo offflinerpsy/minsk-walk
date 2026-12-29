@@ -1,0 +1,717 @@
+{
+  "width": 390,
+  "height": 844,
+  "mode": "fallback",
+  "success": true,
+  "profiles": [
+    [
+      "day",
+      "День"
+    ],
+    [
+      "dusk",
+      "Закат"
+    ],
+    [
+      "night",
+      "Ночь"
+    ]
+  ],
+  "buildSha256": "f0a5b063889686303eb77774e96526b2abd2d394cb02a66dd87e4d8fc7bf141a",
+  "runs": [
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=gorky-alleys#gorky-alleys",
+      "title": "Вглубь от ворот",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "d4bd7a5d8cd9c6b0e1c840e32ff621b4dd5a618ca6702bf663f9d87bf75fc166",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-1.jpg",
+        "sha256": "372a1db4df83ab915f31d932fc9edb36ab82bb1ff6603fdb47c8f20d7bbdfb7b",
+        "size": 51960
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=gorky-alleys&angle=2#gorky-alleys",
+      "title": "Асфальт у мощения",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "cef64e44b0a9ebab0ddc5044599c67753879865f575e1be94982f47415d5b197",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-2.jpg",
+        "sha256": "ca05e4b3258d6eea1567ab47068ffc076b2328bd519aee5af8d7a34e4855f74f",
+        "size": 52241
+      },
+      "motionReference": "https://www.openstreetmap.org/node/382892770/history",
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(64).jpg",
+        "sha": "7e20502d7ca9f7fc029fb81e5505b528b759f422c2ba54e589c2c27c107a48f6",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=gorky-alleys&angle=3#gorky-alleys",
+      "title": "Светлый просвет",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "cf7208c3f9590ca88da034e65d6236cbf6f58d10ba574f25bf7e4c5567da4de7",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-3.jpg",
+        "sha256": "aae527e7b8cb0cdd2f27dc8e7da2c3a7954ea447e2571dd293fb1ab4b8314514",
+        "size": 52281
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p16.jpg",
+        "sha": "47fa1d806757b0438518fa81480549371a2f6b68819ee17163403ccf56d0e37e",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": true
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=gorky-alleys&angle=4#gorky-alleys",
+      "title": "Скамья у тени",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "7fb3e6a3cf18e7f14968ce4afeae9c0a58e20c7f145a58c5bf65640e3870ad89",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-4.jpg",
+        "sha256": "dfca4b5d5bbd93f0abe7d7841dcc67f61defad0312eb33eb75d181633db8ebfe",
+        "size": 52548
+      },
+      "motionReference": "https://www.openstreetmap.org/node/11181054247/history",
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p03.jpg",
+        "sha": "fc96c0c4ab11a4c72ac050cd1907d188b95c5e2076482821092af1594cb5ee16",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=gorky-alleys&angle=5#gorky-alleys",
+      "title": "У вечернего фонаря",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "6a74ebb1a6bb5242a56b8e2097e9b65a3093bef04b1f54e2575c142974492f75",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-5.jpg",
+        "sha256": "6e758ff0c0b45bf4db0f47d5a9111af57f7cf90e12d24014e2b1bf35db68dae3",
+        "size": 55262
+      },
+      "motionReference": "https://www.openstreetmap.org/node/11181082690/history",
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=gorky-alleys&angle=6#gorky-alleys",
+      "title": "Поворот к планетарию",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "361f7a9b47fce0d8572b66a09490409161780bee08c6cb0684168aee5754226e",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-6.jpg",
+        "sha256": "2835e9d6c5711a177dd52ca1912e9a280348118e9280dd568f03c37059d0bc54",
+        "size": 54569
+      },
+      "motionReference": "https://www.openstreetmap.org/way/326579607",
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p17.jpg",
+        "sha": "43b393b53c275c556abbe5e2a1171ec2453c48fa3c588e711280555c3e2e6cc6",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=gorky-alleys&angle=7#gorky-alleys",
+      "title": "Ответвление к колесу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "6029b466b9c57be90c435c402e5232174d28e04e43211033addbc2665892fa1a",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-7.jpg",
+        "sha256": "5a081217606c29f5907187bc840880ebc17809ee75466788635ffdb9903a25ee",
+        "size": 53459
+      },
+      "motionReference": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=313s",
+      "pin": 8,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p13.jpg",
+        "sha": "3a4aaabaea2030c670e52b0ee52c04026ca53b17833feb3dcd7ecc7edac6751f",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-alleys&angle=8#gorky-alleys",
+      "title": "Обернуться к воротам",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "6b6dafb592f41171feee3d63dfaf4d3cb1b71f5798aee54489c2e27bcf2bc968",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-8.jpg",
+        "sha256": "82287db3c3c713d4e93bb8785fb28a984b732e92416ef54b35f5d5290a38e952",
+        "size": 52805
+      },
+      "pin": 1,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "5c32de73e3fc19a55784e336ef9ab8eed89d2e966d4f6a7385c149c886859e58",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=gorky-alleys&time=dusk#gorky-alleys",
+      "title": "Вглубь от ворот",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "69e2719b2d176caee7ee8660e6b48e7f96e23445a6b3199a9cea77b89921c8fa",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-1.jpg",
+        "sha256": "a8ef678e571666847f216cbbb274a590b422cae172651a4550597d5d705640e6",
+        "size": 49550
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=2#gorky-alleys",
+      "title": "Асфальт у мощения",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "8fc768d1c591da594705408b8aeb1e1d5449227db96efa5494bdadd38b706253",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-2.jpg",
+        "sha256": "a1b2c9014f3592ede9a1265d18a717b6832be5f4e4264c76ab322d1ba5d1988d",
+        "size": 48874
+      },
+      "motionReference": "https://www.openstreetmap.org/node/382892770/history",
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(64).jpg",
+        "sha": "7e20502d7ca9f7fc029fb81e5505b528b759f422c2ba54e589c2c27c107a48f6",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=3#gorky-alleys",
+      "title": "Светлый просвет",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "7413735b0f3c64624e194b6bdb850d91ac755327febab47335c247539877ffdf",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-3.jpg",
+        "sha256": "9810fe9e9b02252a96fb401887c723e7064bb7f1eecc8fa8dfdf3e0a4625b3a0",
+        "size": 49362
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p16.jpg",
+        "sha": "47fa1d806757b0438518fa81480549371a2f6b68819ee17163403ccf56d0e37e",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=4#gorky-alleys",
+      "title": "Скамья у тени",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "34936cc5f17cbfea089aab99aacb881085a9c4cca45000fce097ea449c24c3ed",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-4.jpg",
+        "sha256": "0f20d4802a176b444fda024e60aee734d7f54f22782cdc0d487eba48794e5556",
+        "size": 48452
+      },
+      "motionReference": "https://www.openstreetmap.org/node/11181054247/history",
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p03.jpg",
+        "sha": "fc96c0c4ab11a4c72ac050cd1907d188b95c5e2076482821092af1594cb5ee16",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=5#gorky-alleys",
+      "title": "У вечернего фонаря",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "ba736dd4daa7b54f605163ec99a03f8c7021f925f9d29826ddfee902a2bf6da2",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-5.jpg",
+        "sha256": "62aea12128fc2eb08eb24e59c59282592e3ca347bbc96cda080d6a761233bfbe",
+        "size": 53464
+      },
+      "motionReference": "https://www.openstreetmap.org/node/11181082690/history",
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=6#gorky-alleys",
+      "title": "Поворот к планетарию",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "78dcbad698a735f42aa8aa7a0c44cec9f97bb68d18dcd254b8b7e0deefdd3c2f",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-6.jpg",
+        "sha256": "a081403e324537f31bbf8f1833cd394c10ac9dbe9f16a2d603c34ba2bec3ebcd",
+        "size": 52595
+      },
+      "motionReference": "https://www.openstreetmap.org/way/326579607",
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p17.jpg",
+        "sha": "43b393b53c275c556abbe5e2a1171ec2453c48fa3c588e711280555c3e2e6cc6",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=7#gorky-alleys",
+      "title": "Ответвление к колесу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "1705653d5b257ea86a175fd336128c5730c5195ce084da7fc9c52905ce5c06ab",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-7.jpg",
+        "sha256": "842cf4220e727adb55dea56b302967fab77e1bcc22f0b8bc34b5dd324e387370",
+        "size": 51242
+      },
+      "motionReference": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=313s",
+      "pin": 8,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p13.jpg",
+        "sha": "3a4aaabaea2030c670e52b0ee52c04026ca53b17833feb3dcd7ecc7edac6751f",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-alleys&time=dusk&angle=8#gorky-alleys",
+      "title": "Обернуться к воротам",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "df2788ac7c17ca61678d96df4038f8ef96e2e5be73b483719b2d229b1f3c3aeb",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-8.jpg",
+        "sha256": "5f8a91317646f2df6e9fc27578f05c13dd421dc123bb63c7f39588d7871af51c",
+        "size": 51765
+      },
+      "pin": 1,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "5c32de73e3fc19a55784e336ef9ab8eed89d2e966d4f6a7385c149c886859e58",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=gorky-alleys&time=night#gorky-alleys",
+      "title": "Вглубь от ворот",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "1881cfca494a88a13c987850498cb82dfd44feded4a38c6884f881cd97832d11",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-1.jpg",
+        "sha256": "5582dc0df21e9ce7c4b0b5319bb9243ed269cf905fcb5c760813945a70e2d990",
+        "size": 45904
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=gorky-alleys&time=night&angle=2#gorky-alleys",
+      "title": "Асфальт у мощения",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "cbd5f8086083765f7cf991a268622f2124b9c977a9dd471e4ddfb01ab6cc8567",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-2.jpg",
+        "sha256": "b3e3a7bf25a56f4652396e82ddd033e7fd4e7369a1ab03f6659aa9bdf8abf843",
+        "size": 44786
+      },
+      "motionReference": "https://www.openstreetmap.org/node/382892770/history",
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(64).jpg",
+        "sha": "7e20502d7ca9f7fc029fb81e5505b528b759f422c2ba54e589c2c27c107a48f6",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=gorky-alleys&time=night&angle=3#gorky-alleys",
+      "title": "Светлый просвет",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "10907caff02e13070a724dc094f40dea767891a5a7117287d1deffe68d063c22",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-3.jpg",
+        "sha256": "acc3f0064b4f009081b54dbff6756ae25765fa879275138d1dcbd2bfd3561a29",
+        "size": 44967
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p16.jpg",
+        "sha": "47fa1d806757b0438518fa81480549371a2f6b68819ee17163403ccf56d0e37e",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=gorky-alleys&time=night&angle=4#gorky-alleys",
+      "title": "Скамья у тени",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "f41618352d7c962546cf3c49c3e024d6ffa5306cd596ed17c2f17d7dd6add6d1",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-4.jpg",
+        "sha256": "12bd16d7014ea6000d84d0a74762139f8d56f1faa61260272be6123f11e3c441",
+        "size": 44915
+      },
+      "motionReference": "https://www.openstreetmap.org/node/11181054247/history",
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p03.jpg",
+        "sha": "fc96c0c4ab11a4c72ac050cd1907d188b95c5e2076482821092af1594cb5ee16",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=gorky-alleys&time=night&angle=5#gorky-alleys",
+      "title": "У вечернего фонаря",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "dbf10404dc547ceb3df842621289242974d17b9e459c44c926fc6cdbe87087ff",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-5.jpg",
+        "sha256": "2797401428341548a0040c04661a19a11a68e22029159b957fb9eb46ec50576a",
+        "size": 48594
+      },
+      "motionReference": "https://www.openstreetmap.org/node/11181082690/history",
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg",
+        "sha": "d6df565cd09cca67b7356b6db655283a162df558bbc8937a2e5a27c66fcc36da",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=gorky-alleys&time=night&angle=6#gorky-alleys",
+      "title": "Поворот к планетарию",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "53933f0a29613c90a629559a4b568c5835dc9f2dfaf066abc7f4db36c8d82d76",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-6.jpg",
+        "sha256": "6d1de4cbf5fc604aa4476b276041c79e9e5b65041096d2fcf8e6d12ad0089fe3",
+        "size": 47370
+      },
+      "motionReference": "https://www.openstreetmap.org/way/326579607",
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p17.jpg",
+        "sha": "43b393b53c275c556abbe5e2a1171ec2453c48fa3c588e711280555c3e2e6cc6",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=gorky-alleys&time=night&angle=7#gorky-alleys",
+      "title": "Ответвление к колесу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "ff3d0ed551f9476e743d6e1a44d3fdf850d870f6bcbf7381144df598c5770af2",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-7.jpg",
+        "sha256": "e6a05adb3074dd7e1b47e0dd151fc690aed07f04852edc68d0c975ee421ecab0",
+        "size": 46031
+      },
+      "motionReference": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=313s",
+      "pin": 8,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p13.jpg",
+        "sha": "3a4aaabaea2030c670e52b0ee52c04026ca53b17833feb3dcd7ecc7edac6751f",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-alleys&time=night&angle=8#gorky-alleys",
+      "title": "Обернуться к воротам",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "be41f0f5d4da2843304da7f567646d4acfa3fac4c4c413769805bb57e10bddea",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-8.jpg",
+        "sha256": "75534ce58965dc183d268c8cb1770e824d28f0601114833d271b0e20aa19fd10",
+        "size": 46825
+      },
+      "pin": 1,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+        "sha": "5c32de73e3fc19a55784e336ef9ab8eed89d2e966d4f6a7385c149c886859e58",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    }
+  ],
+  "errors": [],
+  "method": "Frozen-build Chromium with real pointer/key events; WebGL frames stepped deterministically, not a hardware FPS benchmark.",
+  "engine": "158.0.8127.0",
+  "renderer": null,
+  "routeBefore": {
+    "url": "?walk=gorky-alleys#gorky-alleys",
+    "d": 147.010810806469,
+    "phase": null,
+    "step": "Остановка 3 из 7",
+    "matrix": null,
+    "tile": "cf7208c3f9590ca88da034e65d6236cbf6f58d10ba574f25bf7e4c5567da4de7"
+  },
+  "routeAfter": {
+    "url": "?walk=gorky-alleys#gorky-alleys",
+    "d": 147.010810806469,
+    "phase": null,
+    "step": "Остановка 3 из 7",
+    "matrix": null,
+    "tile": "cf7208c3f9590ca88da034e65d6236cbf6f58d10ba574f25bf7e4c5567da4de7"
+  },
+  "orientationRestored": true,
+  "mapShot": {
+    "file": "fallback-390x844-walking-map.jpg",
+    "sha256": "8135a58fcf64a8415b49637cacd5973497a213110622609cc81fe1a6b248e842",
+    "size": 33391
+  },
+  "mapSelected": [
+    6,
+    7,
+    1
+  ]
+}

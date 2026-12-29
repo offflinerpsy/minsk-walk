@@ -1,0 +1,71 @@
+{
+  "offlineSHA256": "f0a5b063889686303eb77774e96526b2abd2d394cb02a66dd87e4d8fc7bf141a",
+  "offlineBytes": 49959824,
+  "photoCompares": 96,
+  "markerMouse": 96,
+  "markerEnter": 96,
+  "routeReturns": 4,
+  "screenshots": 100,
+  "browser": [
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "webgl",
+      "engine": "158.0.8127.0",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "returnDistance": 135.47,
+      "mapStops": [
+        6,
+        7,
+        1
+      ],
+      "returnOnRotation": true,
+      "maxHorizontalEyeErrorM": 0.00005248233895598182
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "fallback",
+      "engine": "158.0.8127.0",
+      "renderer": null,
+      "returnDistance": 147.010810806469,
+      "mapStops": [
+        6,
+        7,
+        1
+      ],
+      "returnOnRotation": true,
+      "maxHorizontalEyeErrorM": 0
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "mode": "webgl",
+      "engine": "158.0.8127.0",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "returnDistance": 135.47,
+      "mapStops": [
+        6,
+        7,
+        1
+      ],
+      "returnOnRotation": true,
+      "maxHorizontalEyeErrorM": 0.00005248233895598182
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "mode": "fallback",
+      "engine": "158.0.8127.0",
+      "renderer": null,
+      "returnDistance": 147.010810806469,
+      "mapStops": [
+        6,
+        7,
+        1
+      ],
+      "returnOnRotation": true,
+      "maxHorizontalEyeErrorM": 0
+    }
+  ]
+}

@@ -32,6 +32,29 @@ export function atlas(select, jump) {
     }
     return b
   })
+  const parkPins = []
+  function drawParkPins(w, h) {
+    const park = trail?.track.key === 'gorky-alleys'
+    for (const b of parkPins) b.hidden = true
+    if (!park) return
+    for (const [i, stop] of stops.entries()) {
+      if (!parkPins[i]) {
+        const b = document.createElement('button')
+        b.dataset.parkStop = i + 1
+        b.onclick = () => { const s = stops[i]; hide(); trail.visit(s) }
+        b.textContent = String(i + 1)
+        buttons.append(b)
+        parkPins[i] = b
+      }
+      const b = parkPins[i], [ax, az] = path[stop.index]
+      const X = w / 2 + (ax - x) * s, Y = h / 2 + (az - z) * s - 2
+      b.style.left = X + 'px'; b.style.top = Y + 'px'
+      b.hidden = X < 16 || X > w-16 || Y < 36 || Y > h
+      b.title = 'Остановка ' + (i+1) + ': ' + stop.hint
+      b.setAttribute('aria-label', b.title)
+      b.classList.toggle('active', Math.abs(trail.position().d - stop.at) < 0.5)
+    }
+  }
   function place(c, a, b, scale, w, h) {
     c.fillStyle = '#dbe4dd'
     c.fillRect(0, 0, w, h)
@@ -77,6 +100,22 @@ export function atlas(select, jump) {
         c.lineWidth = 3
         c.strokeStyle = '#174943'
         c.stroke()
+      }
+      if (trail.track.key === 'gorky-alleys' && c !== small) {
+        c.font='600 12px sans-serif'; c.textBaseline='middle'
+        for(const [idx,label] of [[0,'Ворота · №62'],[21,'К планетарию · №73'],[path.length-1,'К колесу · №74']]){
+          const [xx,zz]=path[idx],u=w/2+(xx-a)*scale,v=h/2+(zz-b)*scale
+          if (u < 0 || u > w || v < 0 || v > h) continue
+          const width=c.measureText(label).width
+          // Keep the text outside the numbered pin and away from the right zoom controls.
+          const boxRight = u+24+width+5,
+            moveLeft = boxRight > w-10 || (boxRight > w-78 && v > h/2-92 && v < h/2+110),
+            lx = Math.max(8,Math.min(w-width-8,moveLeft ? u-width-24 : u+24)),
+            ly = Math.max(16,Math.min(h-16,v-19))
+          c.textAlign='left'
+          c.fillStyle='#173e37';c.fillRect(lx-4,ly-9,width+8,18)
+          c.fillStyle='#fff';c.fillText(label,lx,ly)
+        }
       }
       c.restore()
     }
@@ -147,6 +186,11 @@ export function atlas(select, jump) {
       ctx.strokeText(name, X, Z)
       ctx.fillStyle = '#40565b'
       ctx.fillText(name, X, Z)
+    }
+    drawParkPins(w, h)
+    if (trail?.track.key === 'gorky-alleys') {
+      for (const b of labels) b.hidden = true
+      return
     }
     let taken = []
     const order = points

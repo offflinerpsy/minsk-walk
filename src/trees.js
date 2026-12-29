@@ -1,3 +1,4 @@
+import { alleyClear } from './parkAlleys.js'
 import * as T from 'three'
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
 import { rand } from './geo.js'
@@ -183,9 +184,11 @@ export function groves(scene, planted, wash) {
       w = 0.85 + 0.23 * r(),
       q = r()
     const n = q < 0.24 ? 1 : q < 0.52 ? 2 : 0
+    const color = forms[n].green[Math.floor(r() * 3)]
+    if (!alleyClear(x,z)) continue // Keep original seeded colours and species of every other tree.
     tiles
       .get(key)
-      .items.push({ x, z, h, y: roadHeight(x, z), a, w, n, color: forms[n].green[Math.floor(r() * 3)] })
+      .items.push({ x, z, h, y: roadHeight(x, z), a, w, n, color })
   }
   function plant(items, [trunk, crown], near) {
     const trees = [

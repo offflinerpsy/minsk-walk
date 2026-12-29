@@ -1,3 +1,4 @@
+import { parkBench } from './parkAlleys.js'
 import { installCurbs, roadHeight } from './curbs.js'
 import { cutStairs } from './underpassTerrain.js'
 import { installUnderpasses } from './underpassModel.js'
@@ -199,7 +200,7 @@ export function landscape(scene) {
   for (let [x, z] of city.benches) {
     const y = roadHeight(x, z)
     const street = Math.hypot(x - 169, z - 747) < 22
-    const close = street || Math.hypot(x + 60, z - 385) < 48 || Math.hypot(x + 144, z + 131) < 62
+    const close = street || parkBench(x, z) || Math.hypot(x + 60, z - 385) < 48 || Math.hypot(x + 144, z + 131) < 62
     const angle = r() * Math.PI
     // The benches beside Lenina face the road. Keep the existing orientations
     // elsewhere, where the map usually only supplies a point.

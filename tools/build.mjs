@@ -11,7 +11,7 @@ const inline = (p, type) => 'data:' + type + ';base64,' + read(p).toString('base
 const ASSETS = {}
 const visitAssets = visits.flatMap((v) => [
   ...v.photos.map((p) => p.photo),
-  ...v.views.flatMap((s, i) => [visitPoster(v.id, i), visitPoster(v.id, i, true)]),
+  ...v.views.flatMap((s, i) => [visitPoster(v.id, i), visitPoster(v.id, i, true), ...(v.id==='gorky-alleys'?[visitPoster(v.id,i).replace('.webp','-dusk.webp')]:[])]),
 ])
 for (const asset of visitAssets)
   if (!existsSync('public/' + asset)) throw Error('Missing visit asset ' + asset)
