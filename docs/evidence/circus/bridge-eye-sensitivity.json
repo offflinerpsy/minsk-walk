@@ -1,0 +1,43 @@
+{
+  "method": "Sensitivity test for project DEM and uncertain real bridge elevation, not a field survey.",
+  "evidenceBuilding": 342737718,
+  "step_m": 0.1,
+  "rows": [
+    {
+      "hypotheticalStartRise_m": 0,
+      "samplesBlocked": 308,
+      "range_m": [
+        52.6,
+        83.3
+      ],
+      "headroomOfBlockingBuilding_m": 27.28
+    },
+    {
+      "hypotheticalStartRise_m": 2,
+      "samplesBlocked": 308,
+      "range_m": [
+        52.6,
+        83.3
+      ],
+      "headroomOfBlockingBuilding_m": 25.822
+    },
+    {
+      "hypotheticalStartRise_m": 5,
+      "samplesBlocked": 308,
+      "range_m": [
+        52.6,
+        83.3
+      ],
+      "headroomOfBlockingBuilding_m": 23.635
+    },
+    {
+      "hypotheticalStartRise_m": 8,
+      "samplesBlocked": 308,
+      "range_m": [
+        52.6,
+        83.3
+      ],
+      "headroomOfBlockingBuilding_m": 21.448
+    }
+  ]
+}

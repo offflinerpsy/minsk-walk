@@ -1123,3 +1123,18 @@ body.vWide {
     max-height: 22dvh;
   }
 }
+
+.circusTrailLink{display:inline-flex;align-items:center;padding:0 12px;min-height:44px;color:#28221a;background:#f5ead0;border-radius:5px}.circusTrailLink:focus-visible{outline:3px solid #503d12}
+
+#vFieldLinks:not([hidden]), .vFieldRefs {
+  display: grid;
+  gap: 4px;
+  margin-block: 0 12px;
+}
+#vFieldLinks a, .vFieldRefs a {
+  color: #143f37;
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+  padding-block: 5px;
+}
+#vFieldLinks a:focus-visible, .vFieldRefs a:focus-visible { outline: 2px solid currentColor; }

@@ -1,9 +1,22 @@
 import { PerspectiveCamera, Vector3 } from 'three'
-import { ground } from './geo.js'
+import { ground, surface } from './geo.js'
 
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  circus: {
+    1: [{"to": 2, "label": "К площадке", "at": [692, 301, 3.4]}, {"to": 6, "label": "Крыша и корона", "at": [710.51, 326.26, 22.5]}],
+    2: [{"to": 3, "label": "Дуга входа", "at": [702, 297, 4.3]}, {"to": 8, "label": "Кассы крупно", "at": [729.7, 282.2, 3.0]}],
+    3: [{"to": 4, "label": "Дверной ряд", "at": [693.93, 306.91, 1.85]}, {"to": 5, "label": "Капитель", "at": [692, 299.7, 8.5]}],
+    4: [{"to": 3, "label": "Этот вход со ступеней", "at": [693.93, 306.91, 1.2]}],
+    5: [{"to": 3, "label": "Взгляд на всю колоннаду", "at": [690.8, 299.3, 9.0]}],
+    6: [{"to": 1, "label": "Купол в общем виде", "at": [709, 325.6, 20.0]}],
+    7: [{"to": 11, "label": "Преграда со стороны моста", "at": [774.6, 340.0, 5.2]}],
+    8: [{"to": 2, "label": "Кассы со стороны площади", "at": [734.1, 279.0, 2.3]}],
+    9: [{"to": 10, "label": "К набережной", "at": [901.8, 91.0, 2.3]}],
+    10: [{"to": 11, "label": "К мосту у парка", "at": [869.5, 253.7, 6.2]}],
+    11: [{"to": 10, "label": "Тот же берег с дорожки", "at": [848.5, 300.1, 9.4]}],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },
@@ -45,25 +58,30 @@ export const locations = {
     ],
   },
 }
-const point = ([x, z, h]) => new Vector3(x, ground(x, z) + h, z)
-export function stillLens(pose) {
+const point = ([x, z, h], floor = ground) => new Vector3(x, floor(x, z) + h, z)
+export function stillLens(pose, floor=ground) {
   // Match the postcards rendered by world.js, including the ground height
   // under each end of the sightline.
   const c = new PerspectiveCamera(55, 1.6, 0.18, 1370)
-  c.position.copy(point(pose))
-  c.lookAt(point(pose.slice(3)))
+  c.position.copy(point(pose, floor))
+  c.lookAt(point(pose.slice(3), floor))
   c.updateMatrixWorld()
   return c
 }
+export function visitLens(v, index) {
+  const view = v.views[index], lens = stillLens(view.pose, v.id === 'circus' ? surface : ground)
+  if (view.opticalZoom) { lens.zoom = view.opticalZoom; lens.updateProjectionMatrix() }
+  return lens
+}
 export function projectSpot(v, spot, camera) {
-  return point(spot.at ?? v.views[(spot.via ?? spot.to) - 1].pose.slice(3)).project(camera)
+  return point(spot.at ?? v.views[(spot.via ?? spot.to) - 1].pose.slice(3), v.id==='circus' ? surface : ground).project(camera)
 }
 
 export function placeSpots(host, v, index, camera, choose) {
   host.replaceChildren()
   const spots = locations[v.id]?.[index + 1]
   if (!spots) return
-  const lens = camera ?? stillLens(v.views[index].pose)
+  const lens = camera ?? visitLens(v, index)
   lens.updateMatrixWorld()
   const width = host.clientWidth,
     height = host.clientHeight

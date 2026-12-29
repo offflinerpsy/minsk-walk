@@ -1,0 +1,626 @@
+[
+  {
+    "zip": "frames-01.zip",
+    "bytes": 426206,
+    "sha256": "6a048fd1fd80ecba253ba257f2de59f847b289c22b6f355d7bb3e992905e2879",
+    "frames": [
+      {
+        "name": "circus-01-day-fallback-1350x875.jpg",
+        "sha256": "27e07d22628ef078e82369a0240ad978f365f032dac7eea4da7deb4adf8dcc63"
+      },
+      {
+        "name": "circus-01-day-fallback-390x844.jpg",
+        "sha256": "f17f68b01b475d59780843dccd59e2e0502293823ca8da228230f5f4c5ac90df"
+      },
+      {
+        "name": "circus-01-day-native-viewport-1350x875.jpg",
+        "sha256": "2dd258a7500b9e0b8e05bb4c4ae0807895c87916d557490e207783100170063c"
+      },
+      {
+        "name": "circus-01-day-native-viewport-390x844.jpg",
+        "sha256": "83818905413d3a705fbdb70dadc6fca7255faad2d72bdcbe6c3bfc61006063ea"
+      }
+    ]
+  },
+  {
+    "zip": "frames-02.zip",
+    "bytes": 542588,
+    "sha256": "bd29e9368e995c812b6a31d0cd9589a33b96e4eea1a041dc8159062cfdcaba3a",
+    "frames": [
+      {
+        "name": "circus-01-night-fallback-1350x875.jpg",
+        "sha256": "80c142b517e140ed60efbef83aec0f61952b16a1543bb562da6331cfd643ab3c"
+      },
+      {
+        "name": "circus-01-night-fallback-390x844.jpg",
+        "sha256": "308c11f23f3350d2cc2edc988f75bc996faf41713c84ec939051bb613627eb1d"
+      },
+      {
+        "name": "circus-01-night-native-viewport-1350x875.jpg",
+        "sha256": "8234bcf256f17196ee130a91e4af5606a11ea715d10f6b2b5733f93ba33be954"
+      },
+      {
+        "name": "circus-01-night-native-viewport-390x844.jpg",
+        "sha256": "5885feddd0723c1819f403a3b8701f7edbcc4b4d25d2f32d4b65ba7d509668c7"
+      },
+      {
+        "name": "circus-01-photo-fallback-1350x875.jpg",
+        "sha256": "f6bc30f29945e85f14ad135f352da6344d9f0e53f2dd1753c9f11cc42f11438b"
+      }
+    ]
+  },
+  {
+    "zip": "frames-03.zip",
+    "bytes": 460603,
+    "sha256": "447b6a21da52191993062529bb5709432ea5c25357b59042b4be45310ca40311",
+    "frames": [
+      {
+        "name": "circus-01-photo-fallback-390x844.jpg",
+        "sha256": "2c951f4e97cdb7a8a2d784ff4eb77fdc4f404b6df104266ce06ea8ce412fcab8"
+      },
+      {
+        "name": "circus-02-day-fallback-1350x875.jpg",
+        "sha256": "4c67670acea17a8d9540569b985779ba053ce8186349e98f181859768fa65d60"
+      },
+      {
+        "name": "circus-02-day-fallback-390x844.jpg",
+        "sha256": "185631df1cd980ab4166f8e66e5de1f89ecb969d452efdf2ce388f137516bcf4"
+      },
+      {
+        "name": "circus-02-day-native-viewport-1350x875.jpg",
+        "sha256": "17fbf09164e0d0a692f347466a40112568bfa2d04e87bfc51a065c51a6893c2f"
+      },
+      {
+        "name": "circus-02-day-native-viewport-390x844.jpg",
+        "sha256": "f2d301580cc7b92d9112fcdff3c643bc8d6e1c1a1453201372e50339cdade250"
+      }
+    ]
+  },
+  {
+    "zip": "frames-04.zip",
+    "bytes": 503892,
+    "sha256": "0e35dbc657c1dd6e44f78f3160a0ae4e3cc3988aa3fb6a7dd8fb361dd1d1be84",
+    "frames": [
+      {
+        "name": "circus-02-night-fallback-1350x875.jpg",
+        "sha256": "bb68127fb9d65bb1809918d0a357527e4fdb9066960deeb83fed962264abc5f8"
+      },
+      {
+        "name": "circus-02-night-fallback-390x844.jpg",
+        "sha256": "5b442130a0abdef808d6784ff832c4cc1ff70f03a8e26f377d74fb58396bbf50"
+      },
+      {
+        "name": "circus-02-night-native-viewport-1350x875.jpg",
+        "sha256": "31152129d6b102dce625597fd239cebf901439a3db966af4a651708ce88b073b"
+      },
+      {
+        "name": "circus-02-night-native-viewport-390x844.jpg",
+        "sha256": "4596693f7c93c112bf800523ce354733f5d24642e251fbff2b35fd25d19d6c7d"
+      },
+      {
+        "name": "circus-02-photo-fallback-1350x875.jpg",
+        "sha256": "98a5949beedf7d706d1b5103d2b56901e3cebdb238735a1cab9efa51a87e6315"
+      }
+    ]
+  },
+  {
+    "zip": "frames-05.zip",
+    "bytes": 433782,
+    "sha256": "ce588f4b618bfc238547c905cb6cc2a6c3b9f83e4cc0a85da08b87fa0a0de5a7",
+    "frames": [
+      {
+        "name": "circus-02-photo-fallback-390x844.jpg",
+        "sha256": "5f1348f7ea8887cdb71239b4c89b317070f349394263b8c00140cd9db64337a7"
+      },
+      {
+        "name": "circus-03-day-fallback-1350x875.jpg",
+        "sha256": "7550306f606994d8b41be60c8d1b7dedab693768521c41c0ddc0052615ad666d"
+      },
+      {
+        "name": "circus-03-day-fallback-390x844.jpg",
+        "sha256": "e1b6ce6a659bcddca0a033d86889dd8793bfddd2a0eee59b34a321a1ba54a4fb"
+      },
+      {
+        "name": "circus-03-day-full-native-1350x875.jpg",
+        "sha256": "b0fb0faa87da80ad8a2c384b00c378fb9dd184e9b297dc532d1f756817548006"
+      },
+      {
+        "name": "circus-03-day-full-native-390x844.jpg",
+        "sha256": "f55a27478d418c53b6e4d70bf8ea3d8685dbc3c69899a3623d7d22927ab5564f"
+      }
+    ]
+  },
+  {
+    "zip": "frames-06.zip",
+    "bytes": 542100,
+    "sha256": "2b9fdc419d496b989a9702f1317ac7052bf6c156a028e75d45842fa1c79aa140",
+    "frames": [
+      {
+        "name": "circus-03-day-native-viewport-1350x875.jpg",
+        "sha256": "6a164c002ed4edf1d166db14033f4d1d0e6923c9b6bbc50d891e00d82c78972c"
+      },
+      {
+        "name": "circus-03-day-native-viewport-390x844.jpg",
+        "sha256": "d766d99a1e456f80091f4091641ac7c7b154818ddbdcef686a319de7c5d421a0"
+      },
+      {
+        "name": "circus-03-night-fallback-1350x875.jpg",
+        "sha256": "8341f8284b53a8ebcf112ebec609af65daf88692d1cc7cc63680b7e9c56cab9a"
+      },
+      {
+        "name": "circus-03-night-fallback-390x844.jpg",
+        "sha256": "12181c5425374118fa7db68b55003ffde31fe7e92d819af64ca3a68083c58ecb"
+      },
+      {
+        "name": "circus-03-night-full-native-1350x875.jpg",
+        "sha256": "b8b85d000054e0a7d3ea9d40771f260f20c94d04eb7f31ef9cf52a6a1bf4e210"
+      },
+      {
+        "name": "circus-03-night-full-native-390x844.jpg",
+        "sha256": "19950f3cfa76375ad833f1687b9d355b56ba5232f7140a80b0d6ece6a261b72f"
+      }
+    ]
+  },
+  {
+    "zip": "frames-07.zip",
+    "bytes": 499323,
+    "sha256": "9c0cef238078b340216a0e7576f666f03b6c731bbf52fa1f934511e613e3abdd",
+    "frames": [
+      {
+        "name": "circus-03-night-native-viewport-1350x875.jpg",
+        "sha256": "e19200e40a44d6e6cb8b10af231c043b8da59cc906e32edd9615fa0578a729e9"
+      },
+      {
+        "name": "circus-03-night-native-viewport-390x844.jpg",
+        "sha256": "23a40bc97c0eb8e7d9f06633e40d7393c0bd64322d63161dda8606ca6ab9866e"
+      },
+      {
+        "name": "circus-03-photo-fallback-1350x875.jpg",
+        "sha256": "c42792fd270033c5009a735156eb3d78998c0172e897d9b97fd86f43f3bf814e"
+      },
+      {
+        "name": "circus-03-photo-fallback-390x844.jpg",
+        "sha256": "c04debab484143c290e57ef538cb1ba9b7a2e3366369e6a3fb6e3012cc26597f"
+      },
+      {
+        "name": "circus-04-day-fallback-1350x875.jpg",
+        "sha256": "c0040c7a116cabff545c4ac0be8f02cdafefcff619b8ccdbab7b8d8306579c2d"
+      }
+    ]
+  },
+  {
+    "zip": "frames-08.zip",
+    "bytes": 506319,
+    "sha256": "0f956b59075f2ec90429d4aaae9e178b3da08587be57c970d20a837be1817712",
+    "frames": [
+      {
+        "name": "circus-04-day-fallback-390x844.jpg",
+        "sha256": "b803e4039f8347223aec4aac99fc2223ccb204d2faf30d9d6378550d684ba1b3"
+      },
+      {
+        "name": "circus-04-day-native-viewport-1350x875.jpg",
+        "sha256": "d14844fa6adccfa019c06308ba30e0e39ef29b6e7a0b4219ed42bbe33f09d21e"
+      },
+      {
+        "name": "circus-04-day-native-viewport-390x844.jpg",
+        "sha256": "b86f35f6cdf86bca509d7e0c940dfe1525a8c2145e6ad17a8117725cfc69f053"
+      },
+      {
+        "name": "circus-04-night-fallback-1350x875.jpg",
+        "sha256": "448e9fcf2e9e45390f691e4befd1a301979e678c98cb036bacda0fdb90bee1b8"
+      },
+      {
+        "name": "circus-04-night-fallback-390x844.jpg",
+        "sha256": "0dbf87b4306645253770a023105ea67e6d08c87a08b7e48e14b5b01ad0c8f4f3"
+      },
+      {
+        "name": "circus-04-night-native-viewport-1350x875.jpg",
+        "sha256": "5c1efaa633facb861dbf8b00b5c8b19e1b52999b9a1b0a79308afe4f81cb6c18"
+      }
+    ]
+  },
+  {
+    "zip": "frames-09.zip",
+    "bytes": 436470,
+    "sha256": "cf7f4b5660a2bf0c0c0d0f861c29197db3a06de74f561dad7e9078f4bf77ed84",
+    "frames": [
+      {
+        "name": "circus-04-night-native-viewport-390x844.jpg",
+        "sha256": "e6f39dbee624aa2745208dc3a01cae5b54d888b2f028b6ed7b5e4d3174a34d63"
+      },
+      {
+        "name": "circus-04-photo-fallback-1350x875.jpg",
+        "sha256": "22cbce4b03e4505f128bea7b62b4b6d422e2582b32cfe541275b4b6e59ea0151"
+      },
+      {
+        "name": "circus-04-photo-fallback-390x844.jpg",
+        "sha256": "26ec0fa23cfc015ac95b25503d5e3c78e750e0e22de720b86859c2247a6376dc"
+      },
+      {
+        "name": "circus-05-day-fallback-1350x875.jpg",
+        "sha256": "d79579dca0ca4cd821c7d2789b8ed94b2c3c2e908b5d2c0ac8de3afac0f98d69"
+      },
+      {
+        "name": "circus-05-day-fallback-390x844.jpg",
+        "sha256": "8b0dead96b713af05ef33048368915728b52451b6827bd66d3a7244e1dc43f97"
+      }
+    ]
+  },
+  {
+    "zip": "frames-10.zip",
+    "bytes": 540353,
+    "sha256": "ef5112658904e306b7677916c91fdea2a11503f1fe017fb39147f893d2bf2cb4",
+    "frames": [
+      {
+        "name": "circus-05-day-native-viewport-1350x875.jpg",
+        "sha256": "11b44bbdfd5edcc62424ca54e6166e35bb24c05a306b15d402b01bdb09430cd1"
+      },
+      {
+        "name": "circus-05-day-native-viewport-390x844.jpg",
+        "sha256": "d9064d505838ca6cb1141f923d30e49c0c1b31750532c5663e8c70a290d7ab02"
+      },
+      {
+        "name": "circus-05-night-fallback-1350x875.jpg",
+        "sha256": "fd3c271c12d4a23e97fe80ed68a809863e5013bfd955e30bffb2920c3b590c2d"
+      },
+      {
+        "name": "circus-05-night-fallback-390x844.jpg",
+        "sha256": "7ea57bc55db7561b287560f76050be999c8e0a3990e838a7475b9abf66690209"
+      },
+      {
+        "name": "circus-05-night-native-viewport-1350x875.jpg",
+        "sha256": "35a48541818826f5d38f356575672d0a7925c00fb8b33d4f5b9d77327482585e"
+      },
+      {
+        "name": "circus-05-night-native-viewport-390x844.jpg",
+        "sha256": "b265e262de93c69877d2c0295c6f6980020d21feac26578bf7174d785b31ddcd"
+      }
+    ]
+  },
+  {
+    "zip": "frames-11.zip",
+    "bytes": 439390,
+    "sha256": "58a5582bdd4c3221a07354b671b8c42b437e1d06419be201743f1a3b5e1d0a9b",
+    "frames": [
+      {
+        "name": "circus-05-photo-fallback-1350x875.jpg",
+        "sha256": "c2f39875cc6f497caf9d8b452b615228098cc0bd59d64783b00ee2ddcb227f3a"
+      },
+      {
+        "name": "circus-05-photo-fallback-390x844.jpg",
+        "sha256": "10fcc0830d0acc20a34b0db8ee8c293f1701a02209cf204c6a0e8899efcd22de"
+      },
+      {
+        "name": "circus-06-day-fallback-1350x875.jpg",
+        "sha256": "a5ff7c23404bdfe158634444577397d3ecd1da0bc5bfe39d668b495ac9ce270c"
+      },
+      {
+        "name": "circus-06-day-fallback-390x844.jpg",
+        "sha256": "30a3d556c7017d3395d981caa2a45516d978566465cf6e35c2eabe7e9132a28e"
+      }
+    ]
+  },
+  {
+    "zip": "frames-12.zip",
+    "bytes": 529725,
+    "sha256": "5f328c1b9f2e1b3f000dd3323f468bf6261eff21bc69e7e168af635b8863927e",
+    "frames": [
+      {
+        "name": "circus-06-day-native-viewport-1350x875.jpg",
+        "sha256": "4a263fc598e07cb1aec54e8b67091f59370f643752158dce65a4de0e9580a683"
+      },
+      {
+        "name": "circus-06-day-native-viewport-390x844.jpg",
+        "sha256": "ef82885a2103540a7c9aabe6b519443368178a993a4bf9f2981afbb1ff9c7af0"
+      },
+      {
+        "name": "circus-06-night-fallback-1350x875.jpg",
+        "sha256": "1233e423c04646c1a901b3725959f7b9d02aa268ee5b0bd5e3a27b7130f031e4"
+      },
+      {
+        "name": "circus-06-night-fallback-390x844.jpg",
+        "sha256": "287983be260ee183782219be283652d220b92f7ce8fa9c03191a32c6e96bad8d"
+      },
+      {
+        "name": "circus-06-night-native-viewport-1350x875.jpg",
+        "sha256": "c7e3be601556f596508d8435a9735388cf3c40177866d010c9d672d0f08610f3"
+      }
+    ]
+  },
+  {
+    "zip": "frames-13.zip",
+    "bytes": 442980,
+    "sha256": "6552ce30d64ad8018b8ce35b2c2a0e0c70dae73185e86ed6ee662ed2d3fe43d3",
+    "frames": [
+      {
+        "name": "circus-06-night-native-viewport-390x844.jpg",
+        "sha256": "a800a822ea4586f8eb94993c5374454871acb9d38283e12191406d21e22f6a86"
+      },
+      {
+        "name": "circus-06-photo-fallback-1350x875.jpg",
+        "sha256": "f40caecdd7acece8279725dab0fc924387bdf74968f8d3d4aaa3b562dd980de5"
+      },
+      {
+        "name": "circus-06-photo-fallback-390x844.jpg",
+        "sha256": "774fb0c71653b8597fd661578232bfd698f872687d532b9172cb955360a39409"
+      },
+      {
+        "name": "circus-07-day-fallback-1350x875.jpg",
+        "sha256": "cda3acc6b1af4f95f27f89b4b030be513a80a150a76be50bd9cab94387a1f8c9"
+      },
+      {
+        "name": "circus-07-day-fallback-390x844.jpg",
+        "sha256": "993dd3cec9f165e75a7ac414d7af38951c74d45f3b485a79388348c53807b948"
+      }
+    ]
+  },
+  {
+    "zip": "frames-14.zip",
+    "bytes": 538154,
+    "sha256": "acfe477e261904c577ec35dce80f31b49d8c76b2e0e66d1a022d11072a865a1a",
+    "frames": [
+      {
+        "name": "circus-07-day-native-viewport-1350x875.jpg",
+        "sha256": "4c8bdde53da227b96c753ed0597e2924b0c437b6d76f2391d18ae0138ba1b6b0"
+      },
+      {
+        "name": "circus-07-day-native-viewport-390x844.jpg",
+        "sha256": "72c5303a04319135b99268f8ba9c27c36a0e10c79fd6d278a3a63932b972aeaa"
+      },
+      {
+        "name": "circus-07-night-fallback-1350x875.jpg",
+        "sha256": "6af577863d669b3a890730cc181ef65ec51ea478950ec2e312e26d94f5c09e1c"
+      },
+      {
+        "name": "circus-07-night-fallback-390x844.jpg",
+        "sha256": "46d3c1fc269fd6501451b9574c6cec2ecb4fcd289e8242989cadcd11913dd65d"
+      },
+      {
+        "name": "circus-07-night-native-viewport-1350x875.jpg",
+        "sha256": "11558173414a603cf26b40db5231890420fbb2011abb3a465cd4c70bc7a9e5d0"
+      },
+      {
+        "name": "circus-07-night-native-viewport-390x844.jpg",
+        "sha256": "5efc77286027ebbe05eb04beba0d5263da42efbe7033705d93593623f302e916"
+      }
+    ]
+  },
+  {
+    "zip": "frames-15.zip",
+    "bytes": 414626,
+    "sha256": "7d5bb34b728cc336078fa5710861c1b90f8b2f3884687c36841d1d232fb3b5f9",
+    "frames": [
+      {
+        "name": "circus-07-photo-fallback-1350x875.jpg",
+        "sha256": "908ce551d2d85d3be63d951f170dd4f4b3f07d91a85fe044420131741b603b3b"
+      },
+      {
+        "name": "circus-07-photo-fallback-390x844.jpg",
+        "sha256": "73d7bbdbb4874e91ec9bc8f046342728ac4f493079e62e9d422d668be0738de8"
+      },
+      {
+        "name": "circus-08-day-fallback-1350x875.jpg",
+        "sha256": "32ca521a23653947df1bc572728117ea9766bb83ce9f0191a0945cf1f8a9ace4"
+      },
+      {
+        "name": "circus-08-day-fallback-390x844.jpg",
+        "sha256": "4a19db9ad979084f70ced0d8da8effffdc279c0533ea4d1ccf7e90804f693c8d"
+      }
+    ]
+  },
+  {
+    "zip": "frames-16.zip",
+    "bytes": 518098,
+    "sha256": "86d628f02409ba2ac05ff0790a83e7efb6da048d127bb3cd3ad015f003d0d47c",
+    "frames": [
+      {
+        "name": "circus-08-day-native-viewport-1350x875.jpg",
+        "sha256": "a851e9df0675e7593708fc60dab88812569c5b8b79d854f27b4307278960caa0"
+      },
+      {
+        "name": "circus-08-day-native-viewport-390x844.jpg",
+        "sha256": "588f60ee84ff1b46a3f55ad5a6bc669c0bfeb0e31a9ae662f764e8be1335857d"
+      },
+      {
+        "name": "circus-08-night-fallback-1350x875.jpg",
+        "sha256": "71be13e78d5a14108bbc7e5eee7aae3f677eb719c5d0a806c7e14c2bfab10dd3"
+      },
+      {
+        "name": "circus-08-night-fallback-390x844.jpg",
+        "sha256": "b73b1e8d7c340156abdfda17c673f8701954ab8bf8155e5b9fe20059204fdd59"
+      },
+      {
+        "name": "circus-08-night-native-viewport-1350x875.jpg",
+        "sha256": "42f970b8ba86530de6b3a3f1df35cdef2d96688e39483d9272736b97f70baba7"
+      }
+    ]
+  },
+  {
+    "zip": "frames-17.zip",
+    "bytes": 512245,
+    "sha256": "b4410255a1b3cc71efe95ea82d7e507f8d27631d8a6144adfa1ee9cb29535f42",
+    "frames": [
+      {
+        "name": "circus-08-night-native-viewport-390x844.jpg",
+        "sha256": "9f387f3f69cde9e9019ce7eaf5ed8a79efed35346bf225c9b4f0efc300747f04"
+      },
+      {
+        "name": "circus-08-photo-fallback-1350x875.jpg",
+        "sha256": "4ccb5b4f418288a7056d903e69ef01117c6191650da87c1ea5282dcc7272e7ff"
+      },
+      {
+        "name": "circus-08-photo-fallback-390x844.jpg",
+        "sha256": "23eb038cfa15268d185db9538d64fd5c6f2af600f59340f87c836fb344da6c24"
+      },
+      {
+        "name": "circus-09-day-fallback-1350x875.jpg",
+        "sha256": "bdebd21e516cf8372a316f8f95ad608e971dad8e2b47225a6692cc29d95d1519"
+      },
+      {
+        "name": "circus-09-day-fallback-390x844.jpg",
+        "sha256": "cb3c1331853fbd3c607b788e38c401d7e2a86799e55f9bbc3212fa05d989ebd0"
+      }
+    ]
+  },
+  {
+    "zip": "frames-18.zip",
+    "bytes": 423033,
+    "sha256": "23fbb8b04f8117438fb13ac6b361c82dd1bb9988baef8dde0f1ec2e3545a50a3",
+    "frames": [
+      {
+        "name": "circus-09-day-native-viewport-1350x875.jpg",
+        "sha256": "38cac66d1456812dd591326380dd4ce817d3208ff71df8df51b97675397c1cbc"
+      },
+      {
+        "name": "circus-09-day-native-viewport-390x844.jpg",
+        "sha256": "d1611a2fd858f24a2d7c9b29045be177ab6808e2a8ae2c3a251ced028628ff5c"
+      },
+      {
+        "name": "circus-09-night-fallback-1350x875.jpg",
+        "sha256": "21bb665762146c936742d6dd02c296c8a7472cd293e2217673c1a72b790060a3"
+      },
+      {
+        "name": "circus-09-night-fallback-390x844.jpg",
+        "sha256": "905c991594081d8db30c26683be9474c3a6fbdab6da96559fcbb0ff68d4275b7"
+      }
+    ]
+  },
+  {
+    "zip": "frames-19.zip",
+    "bytes": 419802,
+    "sha256": "87112c267cd752cf65994d051c589c2ce0c3d07f173d2b599db71856055562ec",
+    "frames": [
+      {
+        "name": "circus-09-night-native-viewport-1350x875.jpg",
+        "sha256": "265cc767fba57cf70d41dc1f72574559b721f961fc7cd60d8f0c74956734ad98"
+      },
+      {
+        "name": "circus-09-night-native-viewport-390x844.jpg",
+        "sha256": "5f696a056c256f3cfd1d8aab7e689164ef2e000c52e22ad70d20a9a956ddf5b0"
+      },
+      {
+        "name": "circus-09-photo-fallback-1350x875.jpg",
+        "sha256": "1d9d110b37cb951731638b0b5a8b9d0acd20a657bdeb5a31d27a85b8a867ebce"
+      },
+      {
+        "name": "circus-09-photo-fallback-390x844.jpg",
+        "sha256": "e85066a540c433e4687049f1aedcee982bf22b0ed094a90d069d28d78cf26808"
+      }
+    ]
+  },
+  {
+    "zip": "frames-20.zip",
+    "bytes": 439620,
+    "sha256": "caa15e9bb46d594c8d6ffa5382af5dc6c688451c93c2568f7dce3d83b77a89cc",
+    "frames": [
+      {
+        "name": "circus-10-day-fallback-1350x875.jpg",
+        "sha256": "dc4618687ebe834f30c254766c874efe1deff9e4a9274d0cf64d74afb21136d9"
+      },
+      {
+        "name": "circus-10-day-fallback-390x844.jpg",
+        "sha256": "3fd99c4f1b8af6b17263a20cb4c01a3b8a4d25e563459fb35575ec351d525433"
+      },
+      {
+        "name": "circus-10-day-native-viewport-1350x875.jpg",
+        "sha256": "8bc9500d5ea80739f56138f7a5c08c65dc28294f81e7eee266207263b4b6cbca"
+      },
+      {
+        "name": "circus-10-day-native-viewport-390x844.jpg",
+        "sha256": "c71d9a46d3aeb7cfa39f3b78269684be4d1abbb19e3f66e25a080c46dcebcdce"
+      }
+    ]
+  },
+  {
+    "zip": "frames-21.zip",
+    "bytes": 536810,
+    "sha256": "90a0d8480d01413a3985266792ed10e6cdb0d27721170d6e3d7e64cdc7b4a838",
+    "frames": [
+      {
+        "name": "circus-10-night-fallback-1350x875.jpg",
+        "sha256": "2879a79aa24ad43f22ffc89d6ec9e074f78e825ec333282ae5cb71f436663265"
+      },
+      {
+        "name": "circus-10-night-fallback-390x844.jpg",
+        "sha256": "1b7056fccf5e96788974ad61e6692d9853aa40cbd36a8fccf5caece4972f2a00"
+      },
+      {
+        "name": "circus-10-night-native-viewport-1350x875.jpg",
+        "sha256": "349504d509c77c93aa309faca3bf5023e23852204967311f38e2a3bb03326a19"
+      },
+      {
+        "name": "circus-10-night-native-viewport-390x844.jpg",
+        "sha256": "df49bedd8d6c0ccee6b4e402fa4255975ca016489e96c306166f997d3228a939"
+      },
+      {
+        "name": "circus-10-photo-fallback-1350x875.jpg",
+        "sha256": "324ab9ca3ebf0ec01236f1c4a7709bf735636178abe3badc75d7e0711074d4ce"
+      }
+    ]
+  },
+  {
+    "zip": "frames-22.zip",
+    "bytes": 540474,
+    "sha256": "d41947e5d998849872b900ea0649a977bb35460effd33c5dd2eff04d16ca0c3f",
+    "frames": [
+      {
+        "name": "circus-10-photo-fallback-390x844.jpg",
+        "sha256": "8d214ea2eee0e32937a5cdc7514b26943a9e8e48506a82725d49a0db926ffc04"
+      },
+      {
+        "name": "circus-11-day-fallback-1350x875.jpg",
+        "sha256": "d4d00604f79059e3b07cf66e9bf8788c5a8ca924a06ed4ba0f0317c308afbb8b"
+      },
+      {
+        "name": "circus-11-day-fallback-390x844.jpg",
+        "sha256": "89a4d41cac2202f47fb82eed776819bdbecf36cc6203a956af61b98fc976fb59"
+      },
+      {
+        "name": "circus-11-day-native-viewport-1350x875.jpg",
+        "sha256": "ec45aaca71539426a03c2f74debce9fd37675f60e42b37fdeb5b338bb0fa885d"
+      },
+      {
+        "name": "circus-11-day-native-viewport-390x844.jpg",
+        "sha256": "7125692cd25d6f98b8440f2529315ae23393e0d7d9fa50f1d54465f492255bec"
+      }
+    ]
+  },
+  {
+    "zip": "frames-23.zip",
+    "bytes": 468609,
+    "sha256": "ba14ebef768291f815cd82ddc8781cefbc678dc59dfb9a3757c7ff035ff029a0",
+    "frames": [
+      {
+        "name": "circus-11-night-fallback-1350x875.jpg",
+        "sha256": "8ff7d29f6ed6ed195d7a134483f84a15c623a09d2e05cedbaa13fda2a06cca1a"
+      },
+      {
+        "name": "circus-11-night-fallback-390x844.jpg",
+        "sha256": "b2ddb02730e95fda51a22dd44a499ef36fac54af1b5192d0688394886e9b849c"
+      },
+      {
+        "name": "circus-11-night-native-viewport-1350x875.jpg",
+        "sha256": "4f829aa00e5261bc1d4d4beb0542cf7e58fa4f9b2a1b89d9f4f242d2be8143f5"
+      },
+      {
+        "name": "circus-11-night-native-viewport-390x844.jpg",
+        "sha256": "5fff8067d2766086cdd499d3036be4388b1ac6808f83870578b9777748d66d40"
+      }
+    ]
+  },
+  {
+    "zip": "frames-24.zip",
+    "bytes": 244770,
+    "sha256": "1b7f8f19c4e5bbc36d63935e6db83233b32dbc0df0ba06581d876b979c3bc7f6",
+    "frames": [
+      {
+        "name": "circus-11-photo-fallback-1350x875.jpg",
+        "sha256": "15732e699d7f8c04c399479ec3c630ba0c6fb27ad5331b69805cdf037ca68709"
+      },
+      {
+        "name": "circus-11-photo-fallback-390x844.jpg",
+        "sha256": "b1b192f3a50665facce64087d7ed34bff2e722b07565eec4266a071b5bbcc43c"
+      }
+    ]
+  }
+]

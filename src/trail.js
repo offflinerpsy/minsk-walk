@@ -1,5 +1,6 @@
 // World metres, in walking order. Interpolate the position along the verified
 // pavement, never along a camera spline that could cut across a river bend.
+import circusWalk from '../data/circus-walk.json' with {type:'json'}
 import route from '../data/old-town-walk.json' with { type: 'json' }
 import { points, clamp, surface } from './geo.js'
 import { views } from './views.js'
@@ -12,7 +13,7 @@ function makeTrail(route) {
   const path = route.path ?? [...route.before, ...passage, ...route.after]
   const from = route.before?.length,
     to = from + passage.length - 1
-  const frame = (s) => 'trail/' + (key === 'plaza' ? 'plaza-' : '') + s.id
+  const frame = (s) => 'trail/' + (key === 'plaza' ? 'plaza-' : '')  + (s.frame ?? s.id)
   const below = (d) => !!tunnel && d >= marks[from] && d <= marks[to]
   const floorAt = (d, x, z) => (below(d) ? underpassFloor(x, z) : surface(x, z))
 
@@ -56,7 +57,7 @@ function makeTrail(route) {
     return { d: d + dir * step, arrived: null }
   }
   function focus(s) {
-    const [x, z] = path[s.index]
+    const [x, z] = path[s.cameraIndex ?? s.index]
     if (s.target) return [x, z, 1.77, ...s.target]
     const [, , , a, b, , , , t] = views[s.id]
     return [x, z, 1.77, a, b, s.id === 'town-hall' ? 13.8 : s.id === 'holy-spirit' ? 13 : t]
@@ -79,16 +80,34 @@ function makeTrail(route) {
   function trailView(d, dir, look, dt, stop) {
     const view = forward(d, dir)
     let { x, z, heading, pitch } = view
+    let viewX = x, viewZ = z
     if (stop) {
-      const [, , , a, b, t] = focus(stop)
-      heading = Math.atan2(x - a, z - b)
-      pitch = Math.atan2(surface(a, b) + t - surface(x, z) - 1.77, Math.hypot(a - x, b - z))
+      const [cx, cz, , a, b, t] = focus(stop)
+      viewX = cx
+      viewZ = cz
+      heading = Math.atan2(cx - a, cz - b)
+      pitch = Math.atan2(surface(a, b) + t - surface(cx, cz) - 1.77, Math.hypot(a - cx, b - cz))
     }
+    // Stage the camera on an already traversed point of this same landing,
+    // not inside the doorway. Keep the visitor, progress and map at x,z.
+    const staged = stop?.cameraIndex != null || look?.viewX != null
+    if (staged && look) {
+      const ease = 1 - Math.exp(-dt * 6)
+      viewX = (look.viewX ?? look.x) * (1 - ease) + viewX * ease
+      viewZ = (look.viewZ ?? look.z) * (1 - ease) + viewZ * ease
+    }
+
     if (look) {
       heading = rotate(look.heading, heading, dt)
       pitch = rotate(look.pitch, pitch, dt)
     }
-    return { x, z, heading, pitch, floor: floorAt(d, x, z) }
+    const floor = floorAt(d, x, z)
+    const framed = { x, z, heading, pitch, floor }
+    if (staged && Math.hypot(viewX - x, viewZ - z) > 0.002) {
+      Object.assign(framed, { viewX, viewZ, viewFloor: floorAt(d, viewX, viewZ) })
+    }
+    if (stop?.horizontalFov) framed.horizontalFov = stop.horizontalFov
+    return framed
   }
 
   // Bearing change across 4 m on each side avoids sub-metre OSM wiggles.
@@ -152,7 +171,8 @@ export const oldTown = makeTrail({
   ends: ['К Ратуше', 'К Острову слёз'],
 })
 export const [avenue, plaza] = walks.map(makeTrail)
-export const tracks = [avenue, plaza, oldTown]
+export const circusTrail=makeTrail(circusWalk)
+export const tracks = [avenue, plaza, oldTown, circusTrail]
 export const {
   path,
   marks,

@@ -209,8 +209,9 @@ function chooseWalk() {
     'Дом правительства, Красный костёл, Главпочтамт, ГУМ и Октябрьская площадь',
     'С южной стороны проспекта через подземный переход к Красному костёлу',
     'Через Верхний город и набережную Свислочи к Троицкому предместью',
+    'Портик, отдельная касса, обе стороны квартала и два моста у Свислочи',
   ]
-  const covers = ['gum', 'red-church', 'trinity']
+  const covers = ['gum', 'red-church', 'trinity', 'circus']
   const cards = tracks.map((track, i) => {
     const km =
       track.length < 1000
@@ -285,6 +286,7 @@ function story() {
   if (reel) setPlaying(false)
   trail.pause()
   const v = visitFor(place.id)
+  if (v?.id==='circus' && trail.active) return portal.open(v,{angle:(trail.track.nearest(trail.position().d).angle??1)-1})
   if (v && !trail.active && !reel) return portal.open(v)
   if (reel || hasGuide(place)) return catalogue()
   let p = place
@@ -392,8 +394,9 @@ const portal = visitPanel({
       if (trail.active) {
         const { d, dir } = trail.position(),
           route = trail.track,
-          origin = place.id
-        resumeVisit = () => trail.start(origin, dir === -1, d, route)
+          origin = place.id,
+          view = id === 'circus' ? trail.viewState() : null
+        resumeVisit = () => trail.start(origin, dir === -1, d, route, view)
       } else if (reel) {
         const { idx, tour, ms } = reel
         resumeVisit = () => {

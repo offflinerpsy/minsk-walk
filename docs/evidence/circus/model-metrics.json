@@ -1,0 +1,88 @@
+{
+  "axis": "Y up, x east, z south; world metres",
+  "total": {
+    "meshes": 2111,
+    "triangles": 58758,
+    "verticesBeforeBaking": 87040,
+    "invalid": 0,
+    "geometrySHA256": "34ad6156b0a81daa28cd957904766a75207e356ec3a1d469f84d174ce8612156",
+    "boundsWorld": {
+      "min": [
+        672.3464562988281,
+        0.27373599999998405,
+        269.4757186077253
+      ],
+      "max": [
+        783.5910012817383,
+        27.724458319766054,
+        396.09399798583985
+      ]
+    }
+  },
+  "repeatedBuildSameHash": true,
+  "groundAtCentre": 3.2737359999999995,
+  "topAboveGround": 24.450722319766054,
+  "renderedHeightNotSurvey": "upper geometry fits within mapped crown envelope 25 m (source estimate); no implied field precision",
+  "columns": [
+    {
+      "OSM": 1147371544,
+      "x": 706.2314210526316,
+      "z": 294.19626315789475,
+      "walkingSurface": 5.56
+    },
+    {
+      "OSM": 1147371545,
+      "x": 702.1885789473686,
+      "z": 294.602894736842,
+      "walkingSurface": 5.56
+    },
+    {
+      "OSM": 1147371546,
+      "x": 698.2055789473685,
+      "z": 295.6754736842105,
+      "walkingSurface": 5.56
+    },
+    {
+      "OSM": 1147371547,
+      "x": 694.2,
+      "z": 297.35257894736844,
+      "walkingSurface": 5.56
+    },
+    {
+      "OSM": 1147371548,
+      "x": 690.7426315789473,
+      "z": 299.50526315789466,
+      "walkingSurface": 5.56
+    },
+    {
+      "OSM": 1147371549,
+      "x": 687.3976842105262,
+      "z": 302.29615789473684,
+      "walkingSurface": 5.56
+    },
+    {
+      "OSM": 1147371550,
+      "x": 684.5864736842105,
+      "z": 305.4926842105263,
+      "walkingSurface": 5.56
+    },
+    {
+      "OSM": 1147371551,
+      "x": 682.2654210526316,
+      "z": 309.0437894736842,
+      "walkingSurface": 5.56
+    },
+    {
+      "OSM": 1147371552,
+      "x": 680.4058421052632,
+      "z": 312.87768421052624,
+      "walkingSurface": 5.56
+    },
+    {
+      "OSM": 1147371553,
+      "x": 679.2251578947369,
+      "z": 316.85184210526313,
+      "walkingSurface": 5.56
+    }
+  ]
+}

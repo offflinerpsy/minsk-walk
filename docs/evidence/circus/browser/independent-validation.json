@@ -1,0 +1,139 @@
+{
+  "slug": "circus",
+  "buildSHA256": "c92970d1a0b1f9a2a064cbf92201b8bdf774bf20f38ee7a273765d27f52c8303",
+  "localWebBuildSHA256": "a5737e9d8e907ed793dec708334c0a7894a48db565b01bc8c9e6313920a79686",
+  "sameBuildParity": {
+    "localWebPackageSHA256": "a5737e9d8e907ed793dec708334c0a7894a48db565b01bc8c9e6313920a79686",
+    "offlinePackageSHA256": "c92970d1a0b1f9a2a064cbf92201b8bdf774bf20f38ee7a273765d27f52c8303",
+    "codeCSSMarkupAndFontsExcludingOnlyAssetTableSHA256": "66b83edad663207b0d4f7f4cc699f82ab9cbb19b54ce940d054af688eff3cbb8",
+    "everyOtherByteIdentical": true,
+    "exactMatchingPublicImages": 329,
+    "assetNameAndContentManifestSHA256": "fec33bc32750b52b331aa4eac74d32159769e8e3ad17657d81dc44baf4071ea7"
+  },
+  "fourProfilesPassed": true,
+  "profiles": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "renderer": "webgl",
+      "visits": 11,
+      "comparisons": 22,
+      "seenImageSHA256Count": 11,
+      "distinctPrimaryPhotoPageCount": 11,
+      "screenshots": 0,
+      "extraActualStageRasters": 0,
+      "mouseAndKeyboardTransitions": 4,
+      "markerTransitions": 22,
+      "exactReturn": 0.0,
+      "restoredMetres": 0,
+      "buildSHA256": "a5737e9d8e907ed793dec708334c0a7894a48db565b01bc8c9e6313920a79686",
+      "gpu": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+      "observedViewport": [
+        390,
+        844,
+        390,
+        1
+      ],
+      "testedDocument": "web (loopback)",
+      "chromium": "159.0.8154.112",
+      "independentFullNativeScreenshots": 22,
+      "fullNativeManifest": "circus-native-gallery-390.json"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "renderer": "fallback",
+      "visits": 11,
+      "comparisons": 22,
+      "seenImageSHA256Count": 11,
+      "distinctPrimaryPhotoPageCount": 11,
+      "screenshots": 33,
+      "extraActualStageRasters": 0,
+      "mouseAndKeyboardTransitions": 12,
+      "markerTransitions": 24,
+      "exactReturn": "e260965ed19eacf692b4124e6ce98d69b32de8478f6748562d74a6f6b8bfeb4b",
+      "restoredMetres": 0,
+      "buildSHA256": "c92970d1a0b1f9a2a064cbf92201b8bdf774bf20f38ee7a273765d27f52c8303",
+      "gpu": null,
+      "observedViewport": [
+        390,
+        844,
+        390,
+        1
+      ],
+      "testedDocument": "offline (file)",
+      "chromium": "159.0.8154.112"
+    },
+    {
+      "viewport": [
+        1350,
+        875
+      ],
+      "renderer": "webgl",
+      "visits": 11,
+      "comparisons": 22,
+      "seenImageSHA256Count": 11,
+      "distinctPrimaryPhotoPageCount": 11,
+      "screenshots": 0,
+      "extraActualStageRasters": 0,
+      "mouseAndKeyboardTransitions": 4,
+      "markerTransitions": 26,
+      "exactReturn": 0.0,
+      "restoredMetres": 54.5637074530688,
+      "buildSHA256": "a5737e9d8e907ed793dec708334c0a7894a48db565b01bc8c9e6313920a79686",
+      "gpu": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+      "observedViewport": [
+        1350,
+        875,
+        1350,
+        1
+      ],
+      "testedDocument": "web (loopback)",
+      "chromium": "159.0.8154.112",
+      "independentFullNativeScreenshots": 22,
+      "fullNativeManifest": "circus-native-gallery-1350.json"
+    },
+    {
+      "viewport": [
+        1350,
+        875
+      ],
+      "renderer": "fallback",
+      "visits": 11,
+      "comparisons": 22,
+      "seenImageSHA256Count": 11,
+      "distinctPrimaryPhotoPageCount": 11,
+      "screenshots": 33,
+      "extraActualStageRasters": 0,
+      "mouseAndKeyboardTransitions": 12,
+      "markerTransitions": 26,
+      "exactReturn": "e260965ed19eacf692b4124e6ce98d69b32de8478f6748562d74a6f6b8bfeb4b",
+      "restoredMetres": 0,
+      "buildSHA256": "c92970d1a0b1f9a2a064cbf92201b8bdf774bf20f38ee7a273765d27f52c8303",
+      "gpu": null,
+      "observedViewport": [
+        1350,
+        875,
+        1350,
+        1
+      ],
+      "testedDocument": "offline (file)",
+      "chromium": "159.0.8154.112"
+    }
+  ],
+  "fileBasedOffline": false,
+  "externalHTTPBlockedByTest": true,
+  "independentDirectLinkActivations": 22,
+  "independentlyVerifiedGPUMatrices": 44,
+  "maxGPUCameraXYZError_m": 6.072801859962873e-05,
+  "maxGPUCameraAimError_deg": 2.0638376948517333e-06,
+  "totalPhotoOpens": 88,
+  "totalScreenshots": 66,
+  "sourceLimits": "External restricted photographs were not mirrored or fetched in this offline browser test. A locator crop and its external original are deliberately separate.",
+  "totalAdditionalFullNativeScreenshots": 44,
+  "fullNativeScreenAudit": "Each saved JPEG from a separate real-time Chromium WebGL2 compositor run has the exact requested image size, SHA-256, projected native view matrix (each component under 0.0001 relative to the independent interaction run), correct label count/illumination, and significant luminance variation in the model frame. Photo in triptychs is drawn from the corresponding verified real photo UI, and #7 is explicitly a schematic."
+}

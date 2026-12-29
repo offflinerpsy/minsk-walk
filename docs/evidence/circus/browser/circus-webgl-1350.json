@@ -1,0 +1,2656 @@
+{
+  "buildSHA256": "a5737e9d8e907ed793dec708334c0a7894a48db565b01bc8c9e6313920a79686",
+  "offlineBuildSHA256": "c92970d1a0b1f9a2a064cbf92201b8bdf774bf20f38ee7a273765d27f52c8303",
+  "artifactVariant": "local web index generated in SAME npm build; public assets, code, CSS and fonts verified against offline bytes; loopback only",
+  "slug": "circus",
+  "width": 1350,
+  "height": 875,
+  "renderer": "webgl",
+  "runs": [
+    {
+      "url": "?visit=circus#circus",
+      "angle": "1",
+      "title": "С противоположного тротуара",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "К площадке",
+          "to": "2",
+          "pos": [
+            370,
+            448,
+            42,
+            42
+          ]
+        },
+        {
+          "s": "Крыша и корона",
+          "to": "6",
+          "pos": [
+            438,
+            342,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.653082549571991,
+        -0.05061880126595497,
+        -0.7555930614471436,
+        0,
+        -1.3877787807814457e-17,
+        0.9977635741233826,
+        -0.06684231758117676,
+        0,
+        0.7572867274284363,
+        -0.04365355521440506,
+        -0.6516219973564148,
+        0,
+        216.94932556152344,
+        35.965736389160156,
+        654.7090454101562,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 100,
+      "maxPositionErrorXZ": 2.7100257706914725e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1333,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "credit": "Белорусский государственный цирк\nUnomano · CC BY-SA 4.0\n\nОбщий силуэт с другого тротуара; корпус за кассами относится к другому комплексу.",
+        "counter": "ФОТО · 01 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Общий силуэт с другого тротуара; корпус за кассами относится к другому комплексу.",
+        "sha256": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Unomano",
+            "href": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "photos/circus.jpg"
+      },
+      "markerActivationTo": 2,
+      "allMarkerTargets": [
+        {
+          "label": "К площадке",
+          "to": 2
+        },
+        {
+          "label": "Крыша и корона",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&angle=2#circus",
+      "angle": "2",
+      "title": "Выход с проспекта",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Дуга входа",
+          "to": "3",
+          "pos": [
+            480,
+            438,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.7344866991043091,
+        -0.1199261024594307,
+        -0.6679424047470093,
+        0,
+        1.3877787807814457e-17,
+        0.9842612147331238,
+        -0.17671974003314972,
+        0,
+        0.6786230802536011,
+        -0.1297982931137085,
+        -0.7229267358779907,
+        0,
+        310.4978942871094,
+        111.35840606689453,
+        654.4451293945312,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 109,
+      "maxPositionErrorXZ": 2.604059821926356e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1350,
+        "height": 759,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "credit": "Площадка между кассой и цирком\nДмитрий Ванькевич · 2011 · CC BY-SA 3.0\n\nНа снимке 2011 года касса слева; справа парадные ступени. Вид в направлении входов, не служебного двора.",
+        "counter": "ФОТО · 06 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Площадка между кассой и цирком · На снимке 2011 года касса слева; справа парадные ступени. Вид в направлении входов, не служебного двора.",
+        "sha256": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Дмитрий Ванькевич",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        ],
+        "asset": "gallery/circus-kupala1.jpg"
+      },
+      "markerActivationTo": 3,
+      "allMarkerTargets": [
+        {
+          "label": "Дуга входа",
+          "to": 3
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&angle=3#circus",
+      "angle": "3",
+      "title": "Ступени и дуга колоннады",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Дверной ряд",
+          "to": "4",
+          "pos": [
+            717,
+            559,
+            42,
+            42
+          ]
+        },
+        {
+          "s": "Капитель",
+          "to": "5",
+          "pos": [
+            534,
+            259,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.4422924816608429,
+        -0.2709089517593384,
+        -0.854977011680603,
+        0,
+        1.3877787807814457e-17,
+        0.9532888531684875,
+        -0.30206015706062317,
+        0,
+        0.8968708515167236,
+        -0.1335989385843277,
+        -0.4216324985027313,
+        0,
+        39.58272171020508,
+        217.90115356445312,
+        707.2254028320312,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 127,
+      "maxPositionErrorXZ": 2.8294559360615885e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1350,
+        "height": 945,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%86%D0%B8%D1%80%D0%BA_-_panoramio.jpg",
+        "credit": "Дуга перед входом\nNatalia Semenova · 2014 · CC BY 3.0\n\nВерхняя полоса и колонны с уровня площади; снимок 2014 года.",
+        "counter": "ФОТО · 02 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Дуга перед входом · Верхняя полоса и колонны с уровня площади; снимок 2014 года.",
+        "sha256": "1dc31495aef8d3524a5f8d3a8bfb095f362ebf4b31f892fcd503f0350f58b565",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Natalia Semenova",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%86%D0%B8%D1%80%D0%BA_-_panoramio.jpg"
+          },
+          {
+            "text": "CC BY 3.0",
+            "href": "https://creativecommons.org/licenses/by/3.0"
+          }
+        ],
+        "asset": "gallery/circus-front.jpg"
+      },
+      "pointerAndKeyboardTo": "4",
+      "allMarkerTargets": [
+        {
+          "label": "Дверной ряд",
+          "to": 4
+        },
+        {
+          "label": "Капитель",
+          "to": 5
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&angle=4#circus",
+      "angle": "4",
+      "title": "Подход к двери",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Этот вход со ступеней",
+          "to": "3",
+          "pos": [
+            438,
+            457,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.7592716813087463,
+        0.02379285730421543,
+        -0.6503387093544006,
+        0,
+        -3.469446951953614e-18,
+        0.9993314146995544,
+        0.03656087443232536,
+        0,
+        0.650773823261261,
+        0.02775963395833969,
+        -0.7587640285491943,
+        0,
+        327.15057373046875,
+        -32.105533599853516,
+        678.9791259765625,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 147,
+      "maxPositionErrorXZ": 5.7106184600065955e-06,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1302,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:Belarus_State_Circus_20190502.jpg",
+        "credit": "Двери под колоннадой\nSuicasmo · 2019 · CC BY-SA 4.0\n\nКадрирован сам вход: парадные двери стоят в глубине, под рядом верхних окон.",
+        "counter": "ФОТО · 03 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Двери под колоннадой · Кадрирован сам вход: парадные двери стоят в глубине, под рядом верхних окон.",
+        "sha256": "0f52d2de98c38957ac766f9a807aa5609db3f4309e9a723a292d111a84eff6f7",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Suicasmo",
+            "href": "https://commons.wikimedia.org/wiki/File:Belarus_State_Circus_20190502.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/circus-front2019.jpg"
+      },
+      "markerActivationTo": 3,
+      "allMarkerTargets": [
+        {
+          "label": "Этот вход со ступеней",
+          "to": 3
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&angle=5#circus",
+      "angle": "5",
+      "title": "Вверх к капители",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Взгляд на всю колоннаду",
+          "to": "3",
+          "pos": [
+            438,
+            442,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.7801147103309631,
+        -0.3703641891479492,
+        -0.5042335391044617,
+        0,
+        0,
+        0.805952787399292,
+        -0.5919798016548157,
+        0,
+        0.6256365180015564,
+        -0.4618121385574341,
+        -0.6287356019020081,
+        0,
+        351.65020751953125,
+        381.68853759765625,
+        529.5338745117188,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 168,
+      "maxPositionErrorXZ": 1.3288591193519165e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1152,
+        "height": 954,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(3).jpg",
+        "credit": "Капители и фриз\nDmitrij M · 2013 · CC BY 3.0\n\nДеталь архивной фотографии с проспекта. Кадрирование увеличивает опоры и фриз, но не превращает их в обмер.",
+        "counter": "ФОТО · 08 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Капители и фриз · Деталь архивной фотографии с проспекта. Кадрирование увеличивает опоры и фриз, но не превращает их в обмер.",
+        "sha256": "e54d6e8b20e927330ae767d77c809892241f5c5fb20f9649d2c82f5678e45250",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Dmitrij M",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(3).jpg"
+          },
+          {
+            "text": "CC BY 3.0",
+            "href": "https://creativecommons.org/licenses/by/3.0"
+          }
+        ],
+        "asset": "gallery/circus-kupala3.jpg"
+      },
+      "markerActivationTo": 3,
+      "allMarkerTargets": [
+        {
+          "label": "Взгляд на всю колоннаду",
+          "to": 3
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&angle=6#circus",
+      "angle": "6",
+      "title": "Коронка и стык купола с барабаном",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Купол в общем виде",
+          "to": "1",
+          "pos": [
+            449,
+            361,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.6789537668228149,
+        -0.09051251411437988,
+        -0.7285803556442261,
+        0,
+        1.3877787807814457e-17,
+        0.9923714995384216,
+        -0.12328363955020905,
+        0,
+        0.7341810464859009,
+        -0.0837038904428482,
+        -0.6737743020057678,
+        0,
+        242.86952209472656,
+        71.10322570800781,
+        636.9470825195312,
+        1
+      ],
+      "projectionMatrix": [
+        4.353741645812988,
+        0,
+        0,
+        0,
+        0,
+        4.567696571350098,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 188,
+      "maxPositionErrorXZ": 4.116097743683833e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1350,
+        "height": 581,
+        "src": "https://commons.wikimedia.org/wiki/File:4352_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D1%96_%D0%B4%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D1%86%D1%8B%D1%80%D0%BA_May_2019.jpg",
+        "credit": "Купол у барабана\nRakoon · 2019 · CC0\n\nКадрирован шов металлического покрытия над фасадом; виден фонарь наверху.",
+        "counter": "ФОТО · 04 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Купол у барабана · Кадрирован шов металлического покрытия над фасадом; виден фонарь наверху.",
+        "sha256": "3d47efd5abbcb011d448cd72ad482ea4ed3d04ca974e84adc0508fc84dcc320e",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Rakoon",
+            "href": "https://commons.wikimedia.org/wiki/File:4352_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D1%96_%D0%B4%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D1%86%D1%8B%D1%80%D0%BA_May_2019.jpg"
+          },
+          {
+            "text": "CC0",
+            "href": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
+        ],
+        "asset": "gallery/circus-dome2019.jpg"
+      },
+      "markerActivationTo": 1,
+      "allMarkerTargets": [
+        {
+          "label": "Купол в общем виде",
+          "to": 1
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&angle=7#circus",
+      "angle": "7",
+      "title": "Что закрывает восточный вид",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Что за стеной: к куполу",
+          "to": "6",
+          "pos": [
+            445,
+            446,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.21403639018535614,
+        0.1982867568731308,
+        0.9564887881278992,
+        0,
+        -1.3877787807814457e-17,
+        0.979180634021759,
+        -0.20299093425273895,
+        0,
+        -0.9768257141113281,
+        0.043447449803352356,
+        0.20958028733730316,
+        0,
+        166.6241455078125,
+        -175.8907470703125,
+        -837.8423461914062,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 218,
+      "maxPositionErrorXZ": 1.5670652378405526e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1440,
+        "height": 984,
+        "src": "https://www.openstreetmap.org/?mlat=53.903891&mlon=27.569186#map=18/53.903891/27.569186",
+        "credit": "Восточная дорожка: схема, не фотография\nMinsk Walk · © OpenStreetMap contributors · 2026 · ODbL 1.0 (картографические данные)\n\nОфлайн-схема показывает положение посетителя и какие корпуса лежат перед куполом. Подтверждённого открытого наземного снимка именно с этой стороны не найдено; на самой местности окна, вывески и двери не домыслены.\n\nПлан из издания, рис. 7 · нужна сеть",
+        "counter": "ОФЛАЙН-СХЕМА · 12 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Камера на восточной дорожке, стрелка 282,4° к арене; между ними подписаны контуры служебной части.",
+        "sha256": "0995f144e60fb73a5912a5b2ef73e6d3ac2512f16f636839177692fefc14fe9d",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Minsk Walk · © OpenStreetMap contributors",
+            "href": "https://www.openstreetmap.org/?mlat=53.903891&mlon=27.569186#map=18/53.903891/27.569186"
+          },
+          {
+            "text": "ODbL 1.0 (картографические данные)",
+            "href": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "text": "План из издания, рис. 7 · нужна сеть",
+            "href": "https://eesa-journal.com/wp-content/uploads/EESA_153_jan_2020_part_3-3.pdf#page=33"
+          }
+        ],
+        "asset": "gallery/circus-east-orientation.jpg"
+      },
+      "markerActivationTo": 6,
+      "allMarkerTargets": [
+        {
+          "label": "Что за стеной: к куполу",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&angle=8#circus",
+      "angle": "8",
+      "title": "У касс",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Кассы со стороны площади",
+          "to": "2",
+          "pos": [
+            498,
+            405,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.4538428783416748,
+        -0.0023672759998589754,
+        -0.8910785913467407,
+        0,
+        0,
+        0.9999964833259583,
+        -0.0026566318701952696,
+        0,
+        0.8910817503929138,
+        -0.0012056933483108878,
+        -0.45384126901626587,
+        0,
+        85.84161376953125,
+        -2.8396081924438477,
+        767.4385986328125,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 245,
+      "maxPositionErrorXZ": 1.6477184850522894e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1333,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:Ticketshop_Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "credit": "Кассы отдельно\nHerbert wie · 2019 · CC BY-SA 4.0\n\nНизкий самостоятельный павильон: горизонтальный карниз и остекление. Афиши не используются как текстуры.",
+        "counter": "ФОТО · 07 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Кассы отдельно · Низкий самостоятельный павильон: горизонтальный карниз и остекление. Афиши не используются как текстуры.",
+        "sha256": "78441b280bcfc10257e01875b415bc7a2d73e1d7ac5f2756420dbfef001976d4",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Herbert wie",
+            "href": "https://commons.wikimedia.org/wiki/File:Ticketshop_Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/circus-ticket.jpg"
+      },
+      "markerActivationTo": 2,
+      "allMarkerTargets": [
+        {
+          "label": "Кассы со стороны площади",
+          "to": 2
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&angle=9#circus",
+      "angle": "9",
+      "title": "Тротуар у моста проспекта",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "К набережной",
+          "to": "10",
+          "pos": [
+            417,
+            442,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.7792370319366455,
+        0.03845585882663727,
+        0.6255483627319336,
+        0,
+        3.469446951953614e-18,
+        0.9981157183647156,
+        -0.061359599232673645,
+        0,
+        -0.6267293095588684,
+        -0.047813672572374344,
+        -0.7777687311172485,
+        0,
+        758.1324462890625,
+        -34.9534912109375,
+        -540.8709716796875,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 269,
+      "maxPositionErrorXZ": 4.085415053872229e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1333,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D1%85%D0%B0%D1%80%27%D0%B5%D1%9E%D1%81%D0%BA%D1%96_%D0%BC%D0%BE%D1%81%D1%82.jpg",
+        "credit": "Мост на проспекте\nАнтон Субоч · 2012 · CC BY-SA 3.0\n\nАжурное ограждение и путь под пролётом. Камера фотографа внизу, не на тротуаре моста.",
+        "counter": "ФОТО · 11 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Мост на проспекте · Ажурное ограждение и путь под пролётом. Камера фотографа внизу, не на тротуаре моста.",
+        "sha256": "251b372a1e6708971c2bbb8d2a0d445e1dae44e701ba74fbd549d872ea2b9037",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Антон Субоч",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D1%85%D0%B0%D1%80%27%D0%B5%D1%9E%D1%81%D0%BA%D1%96_%D0%BC%D0%BE%D1%81%D1%82.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        ],
+        "asset": "gallery/circus-underbridge.jpg"
+      },
+      "markerActivationTo": 10,
+      "allMarkerTargets": [
+        {
+          "label": "К набережной",
+          "to": 10
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&angle=10#circus",
+      "angle": "10",
+      "title": "Спуск к дорожке у воды",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "К мосту у парка",
+          "to": "11",
+          "pos": [
+            420,
+            439,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.7423478960990906,
+        0.07814956456422806,
+        0.6654414534568787,
+        0,
+        -1.3877787807814457e-17,
+        0.9931744337081909,
+        -0.11663859337568283,
+        0,
+        -0.6700146794319153,
+        -0.08658640831708908,
+        -0.7372809052467346,
+        0,
+        813.818359375,
+        -54.168643951416016,
+        -446.6695556640625,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 298,
+      "maxPositionErrorXZ": 6.062093472456516e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1334,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:Svisloch_river_in_Minsk_-_3_-_2014_AD.jpg",
+        "credit": "На Свислочи\nPracar · 2014 · CC0\n\nУ парка вдоль воды виден светлый корпус у берега. Это ориентир преграды, не снимок с оси моста и не фото арены.",
+        "counter": "ФОТО · 09 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "На Свислочи · У парка вдоль воды виден светлый корпус у берега. Это ориентир преграды, не снимок с оси моста и не фото арены.",
+        "sha256": "063d2d449c33155c5dc0ae769ddcca36e7d0e273bd190b878fc557ee5a947a90",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Pracar",
+            "href": "https://commons.wikimedia.org/wiki/File:Svisloch_river_in_Minsk_-_3_-_2014_AD.jpg"
+          },
+          {
+            "text": "CC0",
+            "href": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
+        ],
+        "asset": "gallery/circus-riverpark14.jpg"
+      },
+      "markerActivationTo": 11,
+      "allMarkerTargets": [
+        {
+          "label": "К мосту у парка",
+          "to": 11
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&angle=11#circus",
+      "angle": "11",
+      "title": "Пешеходный мост в парк",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Тот же берег с дорожки",
+          "to": "10",
+          "pos": [
+            437,
+            410,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.18677665293216705,
+        0.13310331106185913,
+        0.9733437299728394,
+        0,
+        -2.42861286636753e-17,
+        0.9907790422439575,
+        -0.13548755645751953,
+        0,
+        -0.9824023842811584,
+        -0.025305911898612976,
+        -0.18505439162254333,
+        0,
+        453.22528076171875,
+        -114.32797241210938,
+        -823.2792358398438,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 325,
+      "maxPositionErrorXZ": 2.1318475757923337e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1350,
+        "height": 940,
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
+        "credit": "Пешеходный мост у парка\nBestalex · 2016 · CC BY-SA 4.0\n\nСнимок подхода к пешеходному мосту, а не панорама цирка: сравниваются берег и примыкание.",
+        "counter": "ФОТО · 10 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Пешеходный мост у парка · Снимок подхода к пешеходному мосту, а не панорама цирка: сравниваются берег и примыкание.",
+        "sha256": "981971e6a8cb49139cd2c9b6d78c271329ecbc882be78727bafd50aac9a8b138",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Bestalex",
+            "href": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/circus-parkbridge.jpg"
+      },
+      "pointerAndKeyboardTo": "10",
+      "allMarkerTargets": [
+        {
+          "label": "Тот же берег с дорожки",
+          "to": 10
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&time=night#circus",
+      "angle": "1",
+      "title": "С противоположного тротуара",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "К площадке",
+          "to": "2",
+          "pos": [
+            370,
+            448,
+            42,
+            42
+          ]
+        },
+        {
+          "s": "Крыша и корона",
+          "to": "6",
+          "pos": [
+            438,
+            342,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.653082549571991,
+        -0.05061880126595497,
+        -0.7555930614471436,
+        0,
+        -1.3877787807814457e-17,
+        0.9977635741233826,
+        -0.06684231758117676,
+        0,
+        0.7572867274284363,
+        -0.04365355521440506,
+        -0.6516219973564148,
+        0,
+        216.94932556152344,
+        35.965736389160156,
+        654.7090454101562,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 361,
+      "maxPositionErrorXZ": 2.7100257706914725e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1333,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "credit": "Белорусский государственный цирк\nUnomano · CC BY-SA 4.0\n\nОбщий силуэт с другого тротуара; корпус за кассами относится к другому комплексу.",
+        "counter": "ФОТО · 01 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Общий силуэт с другого тротуара; корпус за кассами относится к другому комплексу.",
+        "sha256": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Unomano",
+            "href": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "photos/circus.jpg"
+      },
+      "markerActivationTo": 2,
+      "allMarkerTargets": [
+        {
+          "label": "К площадке",
+          "to": 2
+        },
+        {
+          "label": "Крыша и корона",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&time=night&angle=2#circus",
+      "angle": "2",
+      "title": "Выход с проспекта",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Дуга входа",
+          "to": "3",
+          "pos": [
+            480,
+            438,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.7344866991043091,
+        -0.1199261024594307,
+        -0.6679424047470093,
+        0,
+        1.3877787807814457e-17,
+        0.9842612147331238,
+        -0.17671974003314972,
+        0,
+        0.6786230802536011,
+        -0.1297982931137085,
+        -0.7229267358779907,
+        0,
+        310.4978942871094,
+        111.35840606689453,
+        654.4451293945312,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 380,
+      "maxPositionErrorXZ": 2.604059821926356e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1350,
+        "height": 759,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "credit": "Площадка между кассой и цирком\nДмитрий Ванькевич · 2011 · CC BY-SA 3.0\n\nНа снимке 2011 года касса слева; справа парадные ступени. Вид в направлении входов, не служебного двора.",
+        "counter": "ФОТО · 06 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Площадка между кассой и цирком · На снимке 2011 года касса слева; справа парадные ступени. Вид в направлении входов, не служебного двора.",
+        "sha256": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Дмитрий Ванькевич",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        ],
+        "asset": "gallery/circus-kupala1.jpg"
+      },
+      "markerActivationTo": 3,
+      "allMarkerTargets": [
+        {
+          "label": "Дуга входа",
+          "to": 3
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&time=night&angle=3#circus",
+      "angle": "3",
+      "title": "Ступени и дуга колоннады",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Дверной ряд",
+          "to": "4",
+          "pos": [
+            717,
+            559,
+            42,
+            42
+          ]
+        },
+        {
+          "s": "Капитель",
+          "to": "5",
+          "pos": [
+            534,
+            259,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.4422924816608429,
+        -0.2709089517593384,
+        -0.854977011680603,
+        0,
+        1.3877787807814457e-17,
+        0.9532888531684875,
+        -0.30206015706062317,
+        0,
+        0.8968708515167236,
+        -0.1335989385843277,
+        -0.4216324985027313,
+        0,
+        39.58272171020508,
+        217.90115356445312,
+        707.2254028320312,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 397,
+      "maxPositionErrorXZ": 2.8294559360615885e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1350,
+        "height": 945,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%86%D0%B8%D1%80%D0%BA_-_panoramio.jpg",
+        "credit": "Дуга перед входом\nNatalia Semenova · 2014 · CC BY 3.0\n\nВерхняя полоса и колонны с уровня площади; снимок 2014 года.",
+        "counter": "ФОТО · 02 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Дуга перед входом · Верхняя полоса и колонны с уровня площади; снимок 2014 года.",
+        "sha256": "1dc31495aef8d3524a5f8d3a8bfb095f362ebf4b31f892fcd503f0350f58b565",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Natalia Semenova",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%86%D0%B8%D1%80%D0%BA_-_panoramio.jpg"
+          },
+          {
+            "text": "CC BY 3.0",
+            "href": "https://creativecommons.org/licenses/by/3.0"
+          }
+        ],
+        "asset": "gallery/circus-front.jpg"
+      },
+      "pointerAndKeyboardTo": "4",
+      "allMarkerTargets": [
+        {
+          "label": "Дверной ряд",
+          "to": 4
+        },
+        {
+          "label": "Капитель",
+          "to": 5
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&time=night&angle=4#circus",
+      "angle": "4",
+      "title": "Подход к двери",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Этот вход со ступеней",
+          "to": "3",
+          "pos": [
+            438,
+            457,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.7592716813087463,
+        0.02379285730421543,
+        -0.6503387093544006,
+        0,
+        -3.469446951953614e-18,
+        0.9993314146995544,
+        0.03656087443232536,
+        0,
+        0.650773823261261,
+        0.02775963395833969,
+        -0.7587640285491943,
+        0,
+        327.15057373046875,
+        -32.105533599853516,
+        678.9791259765625,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 416,
+      "maxPositionErrorXZ": 5.7106184600065955e-06,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1302,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:Belarus_State_Circus_20190502.jpg",
+        "credit": "Двери под колоннадой\nSuicasmo · 2019 · CC BY-SA 4.0\n\nКадрирован сам вход: парадные двери стоят в глубине, под рядом верхних окон.",
+        "counter": "ФОТО · 03 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Двери под колоннадой · Кадрирован сам вход: парадные двери стоят в глубине, под рядом верхних окон.",
+        "sha256": "0f52d2de98c38957ac766f9a807aa5609db3f4309e9a723a292d111a84eff6f7",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Suicasmo",
+            "href": "https://commons.wikimedia.org/wiki/File:Belarus_State_Circus_20190502.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/circus-front2019.jpg"
+      },
+      "markerActivationTo": 3,
+      "allMarkerTargets": [
+        {
+          "label": "Этот вход со ступеней",
+          "to": 3
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&time=night&angle=5#circus",
+      "angle": "5",
+      "title": "Вверх к капители",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Взгляд на всю колоннаду",
+          "to": "3",
+          "pos": [
+            438,
+            442,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.7801147103309631,
+        -0.3703641891479492,
+        -0.5042335391044617,
+        0,
+        0,
+        0.805952787399292,
+        -0.5919798016548157,
+        0,
+        0.6256365180015564,
+        -0.4618121385574341,
+        -0.6287356019020081,
+        0,
+        351.65020751953125,
+        381.68853759765625,
+        529.5338745117188,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 433,
+      "maxPositionErrorXZ": 1.3288591193519165e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1152,
+        "height": 954,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(3).jpg",
+        "credit": "Капители и фриз\nDmitrij M · 2013 · CC BY 3.0\n\nДеталь архивной фотографии с проспекта. Кадрирование увеличивает опоры и фриз, но не превращает их в обмер.",
+        "counter": "ФОТО · 08 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Капители и фриз · Деталь архивной фотографии с проспекта. Кадрирование увеличивает опоры и фриз, но не превращает их в обмер.",
+        "sha256": "e54d6e8b20e927330ae767d77c809892241f5c5fb20f9649d2c82f5678e45250",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Dmitrij M",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(3).jpg"
+          },
+          {
+            "text": "CC BY 3.0",
+            "href": "https://creativecommons.org/licenses/by/3.0"
+          }
+        ],
+        "asset": "gallery/circus-kupala3.jpg"
+      },
+      "markerActivationTo": 3,
+      "allMarkerTargets": [
+        {
+          "label": "Взгляд на всю колоннаду",
+          "to": 3
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&time=night&angle=6#circus",
+      "angle": "6",
+      "title": "Коронка и стык купола с барабаном",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Купол в общем виде",
+          "to": "1",
+          "pos": [
+            449,
+            361,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.6789537668228149,
+        -0.09051251411437988,
+        -0.7285803556442261,
+        0,
+        1.3877787807814457e-17,
+        0.9923714995384216,
+        -0.12328363955020905,
+        0,
+        0.7341810464859009,
+        -0.0837038904428482,
+        -0.6737743020057678,
+        0,
+        242.86952209472656,
+        71.10322570800781,
+        636.9470825195312,
+        1
+      ],
+      "projectionMatrix": [
+        4.353741645812988,
+        0,
+        0,
+        0,
+        0,
+        4.567696571350098,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 450,
+      "maxPositionErrorXZ": 4.116097743683833e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1350,
+        "height": 581,
+        "src": "https://commons.wikimedia.org/wiki/File:4352_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D1%96_%D0%B4%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D1%86%D1%8B%D1%80%D0%BA_May_2019.jpg",
+        "credit": "Купол у барабана\nRakoon · 2019 · CC0\n\nКадрирован шов металлического покрытия над фасадом; виден фонарь наверху.",
+        "counter": "ФОТО · 04 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Купол у барабана · Кадрирован шов металлического покрытия над фасадом; виден фонарь наверху.",
+        "sha256": "3d47efd5abbcb011d448cd72ad482ea4ed3d04ca974e84adc0508fc84dcc320e",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Rakoon",
+            "href": "https://commons.wikimedia.org/wiki/File:4352_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D1%96_%D0%B4%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D1%86%D1%8B%D1%80%D0%BA_May_2019.jpg"
+          },
+          {
+            "text": "CC0",
+            "href": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
+        ],
+        "asset": "gallery/circus-dome2019.jpg"
+      },
+      "markerActivationTo": 1,
+      "allMarkerTargets": [
+        {
+          "label": "Купол в общем виде",
+          "to": 1
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&time=night&angle=7#circus",
+      "angle": "7",
+      "title": "Что закрывает восточный вид",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Что за стеной: к куполу",
+          "to": "6",
+          "pos": [
+            445,
+            446,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.21403639018535614,
+        0.1982867568731308,
+        0.9564887881278992,
+        0,
+        -1.3877787807814457e-17,
+        0.979180634021759,
+        -0.20299093425273895,
+        0,
+        -0.9768257141113281,
+        0.043447449803352356,
+        0.20958028733730316,
+        0,
+        166.6241455078125,
+        -175.8907470703125,
+        -837.8423461914062,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 480,
+      "maxPositionErrorXZ": 1.5670652378405526e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1440,
+        "height": 984,
+        "src": "https://www.openstreetmap.org/?mlat=53.903891&mlon=27.569186#map=18/53.903891/27.569186",
+        "credit": "Восточная дорожка: схема, не фотография\nMinsk Walk · © OpenStreetMap contributors · 2026 · ODbL 1.0 (картографические данные)\n\nОфлайн-схема показывает положение посетителя и какие корпуса лежат перед куполом. Подтверждённого открытого наземного снимка именно с этой стороны не найдено; на самой местности окна, вывески и двери не домыслены.\n\nПлан из издания, рис. 7 · нужна сеть",
+        "counter": "ОФЛАЙН-СХЕМА · 12 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Камера на восточной дорожке, стрелка 282,4° к арене; между ними подписаны контуры служебной части.",
+        "sha256": "0995f144e60fb73a5912a5b2ef73e6d3ac2512f16f636839177692fefc14fe9d",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Minsk Walk · © OpenStreetMap contributors",
+            "href": "https://www.openstreetmap.org/?mlat=53.903891&mlon=27.569186#map=18/53.903891/27.569186"
+          },
+          {
+            "text": "ODbL 1.0 (картографические данные)",
+            "href": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "text": "План из издания, рис. 7 · нужна сеть",
+            "href": "https://eesa-journal.com/wp-content/uploads/EESA_153_jan_2020_part_3-3.pdf#page=33"
+          }
+        ],
+        "asset": "gallery/circus-east-orientation.jpg"
+      },
+      "markerActivationTo": 6,
+      "allMarkerTargets": [
+        {
+          "label": "Что за стеной: к куполу",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&time=night&angle=8#circus",
+      "angle": "8",
+      "title": "У касс",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Кассы со стороны площади",
+          "to": "2",
+          "pos": [
+            498,
+            405,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.4538428783416748,
+        -0.0023672759998589754,
+        -0.8910785913467407,
+        0,
+        0,
+        0.9999964833259583,
+        -0.0026566318701952696,
+        0,
+        0.8910817503929138,
+        -0.0012056933483108878,
+        -0.45384126901626587,
+        0,
+        85.84161376953125,
+        -2.8396081924438477,
+        767.4385986328125,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 506,
+      "maxPositionErrorXZ": 1.6477184850522894e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1333,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:Ticketshop_Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "credit": "Кассы отдельно\nHerbert wie · 2019 · CC BY-SA 4.0\n\nНизкий самостоятельный павильон: горизонтальный карниз и остекление. Афиши не используются как текстуры.",
+        "counter": "ФОТО · 07 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Кассы отдельно · Низкий самостоятельный павильон: горизонтальный карниз и остекление. Афиши не используются как текстуры.",
+        "sha256": "78441b280bcfc10257e01875b415bc7a2d73e1d7ac5f2756420dbfef001976d4",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Herbert wie",
+            "href": "https://commons.wikimedia.org/wiki/File:Ticketshop_Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/circus-ticket.jpg"
+      },
+      "markerActivationTo": 2,
+      "allMarkerTargets": [
+        {
+          "label": "Кассы со стороны площади",
+          "to": 2
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&time=night&angle=9#circus",
+      "angle": "9",
+      "title": "Тротуар у моста проспекта",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "К набережной",
+          "to": "10",
+          "pos": [
+            417,
+            442,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.7792370319366455,
+        0.03845585882663727,
+        0.6255483627319336,
+        0,
+        3.469446951953614e-18,
+        0.9981157183647156,
+        -0.061359599232673645,
+        0,
+        -0.6267293095588684,
+        -0.047813672572374344,
+        -0.7777687311172485,
+        0,
+        758.1324462890625,
+        -34.9534912109375,
+        -540.8709716796875,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 530,
+      "maxPositionErrorXZ": 4.085415053872229e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1333,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D1%85%D0%B0%D1%80%27%D0%B5%D1%9E%D1%81%D0%BA%D1%96_%D0%BC%D0%BE%D1%81%D1%82.jpg",
+        "credit": "Мост на проспекте\nАнтон Субоч · 2012 · CC BY-SA 3.0\n\nАжурное ограждение и путь под пролётом. Камера фотографа внизу, не на тротуаре моста.",
+        "counter": "ФОТО · 11 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Мост на проспекте · Ажурное ограждение и путь под пролётом. Камера фотографа внизу, не на тротуаре моста.",
+        "sha256": "251b372a1e6708971c2bbb8d2a0d445e1dae44e701ba74fbd549d872ea2b9037",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Антон Субоч",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D1%85%D0%B0%D1%80%27%D0%B5%D1%9E%D1%81%D0%BA%D1%96_%D0%BC%D0%BE%D1%81%D1%82.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        ],
+        "asset": "gallery/circus-underbridge.jpg"
+      },
+      "markerActivationTo": 10,
+      "allMarkerTargets": [
+        {
+          "label": "К набережной",
+          "to": 10
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&time=night&angle=10#circus",
+      "angle": "10",
+      "title": "Спуск к дорожке у воды",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "К мосту у парка",
+          "to": "11",
+          "pos": [
+            420,
+            439,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.7423478960990906,
+        0.07814956456422806,
+        0.6654414534568787,
+        0,
+        -1.3877787807814457e-17,
+        0.9931744337081909,
+        -0.11663859337568283,
+        0,
+        -0.6700146794319153,
+        -0.08658640831708908,
+        -0.7372809052467346,
+        0,
+        813.818359375,
+        -54.168643951416016,
+        -446.6695556640625,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 558,
+      "maxPositionErrorXZ": 6.062093472456516e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1334,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:Svisloch_river_in_Minsk_-_3_-_2014_AD.jpg",
+        "credit": "На Свислочи\nPracar · 2014 · CC0\n\nУ парка вдоль воды виден светлый корпус у берега. Это ориентир преграды, не снимок с оси моста и не фото арены.",
+        "counter": "ФОТО · 09 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "На Свислочи · У парка вдоль воды виден светлый корпус у берега. Это ориентир преграды, не снимок с оси моста и не фото арены.",
+        "sha256": "063d2d449c33155c5dc0ae769ddcca36e7d0e273bd190b878fc557ee5a947a90",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Pracar",
+            "href": "https://commons.wikimedia.org/wiki/File:Svisloch_river_in_Minsk_-_3_-_2014_AD.jpg"
+          },
+          {
+            "text": "CC0",
+            "href": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
+        ],
+        "asset": "gallery/circus-riverpark14.jpg"
+      },
+      "markerActivationTo": 11,
+      "allMarkerTargets": [
+        {
+          "label": "К мосту у парка",
+          "to": 11
+        }
+      ]
+    },
+    {
+      "url": "?visit=circus&time=night&angle=11#circus",
+      "angle": "11",
+      "title": "Пешеходный мост в парк",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Тот же берег с дорожки",
+          "to": "10",
+          "pos": [
+            437,
+            410,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.18677665293216705,
+        0.13310331106185913,
+        0.9733437299728394,
+        0,
+        -2.42861286636753e-17,
+        0.9907790422439575,
+        -0.13548755645751953,
+        0,
+        -0.9824023842811584,
+        -0.025305911898612976,
+        -0.18505439162254333,
+        0,
+        453.22528076171875,
+        -114.32797241210938,
+        -823.2792358398438,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 585,
+      "maxPositionErrorXZ": 2.1318475757923337e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 1350,
+        "height": 940,
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
+        "credit": "Пешеходный мост у парка\nBestalex · 2016 · CC BY-SA 4.0\n\nСнимок подхода к пешеходному мосту, а не панорама цирка: сравниваются берег и примыкание.",
+        "counter": "ФОТО · 10 / 12",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Пешеходный мост у парка · Снимок подхода к пешеходному мосту, а не панорама цирка: сравниваются берег и примыкание.",
+        "sha256": "981971e6a8cb49139cd2c9b6d78c271329ecbc882be78727bafd50aac9a8b138",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "пр. Независимости, 32",
+            "href": "https://www.openstreetmap.org/?mlat=53.90406867&mlon=27.56781446#map=18/53.90406867/27.56781446"
+          },
+          {
+            "text": "Bestalex",
+            "href": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/circus-parkbridge.jpg"
+      },
+      "pointerAndKeyboardTo": "10",
+      "allMarkerTargets": [
+        {
+          "label": "Тот же берег с дорожки",
+          "to": 10
+        }
+      ]
+    }
+  ],
+  "consoleExceptions": [],
+  "runner": "compact: native drawing/real controls, screenshots all viewport/day/night/pose frames saved independently",
+  "engine": "159.0.8154.112",
+  "observedViewport": [
+    1350,
+    875,
+    1350,
+    1
+  ],
+  "observedGPU": {
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+  },
+  "animationClock": "one real renderer tick on demand during stationary exhibit inspection; no replacement geometry, images, mock contexts, or altered application code",
+  "reverseRouteNearStop": {
+    "start_m": 54.8358074530694,
+    "end_m": 54.5637074530688,
+    "delta_m": 0.27210000000059864,
+    "back": "1",
+    "reverse": true
+  },
+  "manualDragVerified": true,
+  "routeBefore": {
+    "url": "?walk=circus&metres=54.6&back=1#circus",
+    "d": 54.5637074530688,
+    "title": "Ступени и дуга колоннады",
+    "matrix": [
+      -0.9729906916618347,
+      0.018979180604219437,
+      -0.23006273806095123,
+      0,
+      0,
+      0.9966145157814026,
+      0.08221638202667236,
+      0,
+      0.23084425926208496,
+      0.0799957811832428,
+      -0.9696966409683228,
+      0,
+      603.8141479492188,
+      -44.94344711303711,
+      455.64263916015625,
+      1
+    ],
+    "vp": [
+      1350,
+      875
+    ]
+  },
+  "roundTripCustomVisitCamera": {
+    "before": {
+      "i": 6,
+      "v": [
+        -0.7283438444137573,
+        -0.06473298370838165,
+        -0.6821472644805908,
+        0,
+        -6.938893903907228e-18,
+        0.9955275654792786,
+        -0.09447149187326431,
+        0,
+        0.6852118372917175,
+        -0.06880772858858109,
+        -0.7250863909721375,
+        0,
+        286.8273010253906,
+        50.872440338134766,
+        620.3909301757812,
+        1
+      ],
+      "pr": [
+        6.0081634521484375,
+        0,
+        0,
+        0,
+        0,
+        6.303421497344971,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "tx": "translate(0px, 0px) scale(1)"
+    },
+    "after": {
+      "i": 6,
+      "v": [
+        -0.7283438444137573,
+        -0.06473298370838165,
+        -0.6821472644805908,
+        0,
+        -6.938893903907228e-18,
+        0.9955275654792786,
+        -0.09447149187326431,
+        0,
+        0.6852118372917175,
+        -0.06880772858858109,
+        -0.7250863909721375,
+        0,
+        286.8273010253906,
+        50.872440338134766,
+        620.3909301757812,
+        1
+      ],
+      "pr": [
+        6.0081634521484375,
+        0,
+        0,
+        0,
+        0,
+        6.303421497344971,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "tx": "translate(0px, 0px) scale(1.6)"
+    },
+    "zoomedDetailChip": true
+  },
+  "matrixMaxDelta": 0.0,
+  "routeAfter": {
+    "url": "?walk=circus&metres=54.6&back=1#circus",
+    "d": 54.5637074530688,
+    "title": "Ступени и дуга колоннады",
+    "matrix": [
+      -0.9729906916618347,
+      0.018979180604219437,
+      -0.23006273806095123,
+      0,
+      0,
+      0.9966145157814026,
+      0.08221638202667236,
+      0,
+      0.23084425926208496,
+      0.0799957811832428,
+      -0.9696966409683228,
+      0,
+      603.8141479492188,
+      -44.94344711303711,
+      455.64263916015625,
+      1
+    ],
+    "vp": [
+      1350,
+      875
+    ]
+  },
+  "success": true,
+  "supplementalScreens": [
+    {
+      "phase": "day",
+      "file": "circus-03-day-full-native-1350x875.jpg",
+      "sha256": "b0fb0faa87da80ad8a2c384b00c378fb9dd184e9b297dc532d1f756817548006",
+      "size": [
+        1350,
+        875
+      ],
+      "view": 3
+    },
+    {
+      "phase": "night",
+      "file": "circus-03-night-full-native-1350x875.jpg",
+      "sha256": "b8b85d000054e0a7d3ea9d40771f260f20c94d04eb7f31ef9cf52a6a1bf4e210",
+      "size": [
+        1350,
+        875
+      ],
+      "view": 3
+    }
+  ]
+}

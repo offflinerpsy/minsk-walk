@@ -1,3 +1,4 @@
+import {circusBlocked,circusFloor} from './circusGround.js'
 import { createUnderpasses } from './underpasses.js'
 import city from '../data/city.json' with { type: 'json' }
 import levels from '../data/heights.json' with { type: 'json' }
@@ -80,7 +81,7 @@ export function onSpan(x, z) {
 }
 export function surface(x, z) {
   const t = onSpan(x, z)
-  return t < 0 ? ground(x, z) : deckAt(t)
+  return t < 0 ? (circusFloor(x,z,ground) ?? ground(x,z)) : deckAt(t)
 }
 function bridge(x, z) {
   if (onSpan(x, z) >= 0) return true
@@ -121,7 +122,7 @@ export function inRiver(x, z) {
   return c
 }
 export const wet = (x, z) => inRiver(x, z) && !bridge(x, z)
-export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z)
+export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !circusBlocked(x,z) && !wet(x, z)
 export function landing(x, z) {
   x = clamp(x, -edge + 1, edge - 1)
   z = clamp(z, -edge + 1, edge - 1)

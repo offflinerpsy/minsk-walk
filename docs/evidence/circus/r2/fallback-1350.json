@@ -1,0 +1,371 @@
+{
+  "width": 1350,
+  "height": 875,
+  "mode": "fallback",
+  "standalone": "b00b7a65b3842ff1e4e975178e2607a7acca27dd490b2533c50ea5e2f862eb19",
+  "renders": [
+    {
+      "file": "fallback-1350-day-route-1.jpg",
+      "sha256": "210ad280435d4e0693603de816ae8da1336a555081a8d8925f51918e9f18fe0f",
+      "pose": null,
+      "title": "Кассы и портик с проспекта"
+    },
+    {
+      "file": "fallback-1350-day-route-3-forward.jpg",
+      "sha256": "0df84fcf008720e914d97fc37390b1a9dc2f8b97784f80ab46db142a4ae60018",
+      "pose": null,
+      "title": "Подход к двери"
+    },
+    {
+      "file": "fallback-1350-day-route-3-back.jpg",
+      "sha256": "f354144461d4d4d94b4f7ead2ea7bfa02bdb07863abc49f8e3911b3c8832cfc4",
+      "pose": null,
+      "title": "Подход к двери"
+    },
+    {
+      "file": "fallback-1350-day-museum-4-photo.jpg",
+      "sha256": "cefe6b0f939c81d827c9e7e7ce8954e2819f6763580f43342d9cf8df009f7097",
+      "pose": null,
+      "title": "Двери под колоннадой"
+    },
+    {
+      "file": "fallback-1350-day-view-2.jpg",
+      "sha256": "7bff47e39708ee3161a2cffb150a98edaa4ec7652ca5b126ac2404203056494e",
+      "pose": null,
+      "title": "Кассы и портик с проспекта"
+    },
+    {
+      "file": "fallback-1350-day-museum-2-photo.jpg",
+      "sha256": "5bdba30a238c2462be10fd7f5e3de19357faf7ebba61df128689d2b38bce484f",
+      "pose": null,
+      "title": "Площадка между кассой и цирком"
+    },
+    {
+      "file": "fallback-1350-day-east-scheme.jpg",
+      "sha256": "3210a6f71afe55535397eb117631775334a82f75ae843c9d92e7b6e1b72d5580",
+      "pose": null,
+      "title": "Восточная дорожка: схема, не фотография"
+    },
+    {
+      "file": "fallback-1350-day-river.jpg",
+      "sha256": "7d0f02ebfd48dd8e619373e540688dd6e19eeeaf15786fac1b8a638d1e649f22",
+      "pose": null,
+      "title": "Пешеходный мост в парк"
+    },
+    {
+      "file": "fallback-1350-night-route-1.jpg",
+      "sha256": "9500ad8df35d20f27234754d5ecc6ac5512cffbc9b4be8f2c4119941c694fb6e",
+      "pose": null,
+      "title": "Кассы и портик с проспекта"
+    },
+    {
+      "file": "fallback-1350-night-route-3-forward.jpg",
+      "sha256": "26564756d9e111df2a64ca57ac8050a39605767bf93655d685d7828088f7b82b",
+      "pose": null,
+      "title": "Подход к двери"
+    },
+    {
+      "file": "fallback-1350-night-route-3-back.jpg",
+      "sha256": "c9045a6d99df14271abaeb0a1f958dd69f154cd071e32540d5490cbc91b2f56a",
+      "pose": null,
+      "title": "Подход к двери"
+    },
+    {
+      "file": "fallback-1350-night-museum-4-photo.jpg",
+      "sha256": "f8ff720a1eead45a1385d6070f1cb0e60167e817a2db4dbd0df99422e15d08c4",
+      "pose": null,
+      "title": "Двери под колоннадой"
+    },
+    {
+      "file": "fallback-1350-night-view-2.jpg",
+      "sha256": "c0df4c1f444c273c741b8be53b6228560e33787cea6cdec168ebc82fdc54debb",
+      "pose": null,
+      "title": "Кассы и портик с проспекта"
+    },
+    {
+      "file": "fallback-1350-night-museum-2-photo.jpg",
+      "sha256": "104021dd2cfd979c537e528d00c710bc63797c31993395812efdfa51242494c6",
+      "pose": null,
+      "title": "Площадка между кассой и цирком"
+    },
+    {
+      "file": "fallback-1350-night-east-scheme.jpg",
+      "sha256": "6d0a06bec666e216bdde9b120ff59c9eeaeb43637dfbbeb7139f0f0aa9843773",
+      "pose": null,
+      "title": "Восточная дорожка: схема, не фотография"
+    },
+    {
+      "file": "fallback-1350-night-river.jpg",
+      "sha256": "a3aa41a6aaa3bda46d5cdad6a1fc7edebba556c1f1d069ae6a9558bb7d1bf35d",
+      "pose": null,
+      "title": "Пешеходный мост в парк"
+    }
+  ],
+  "changes": [
+    {
+      "compare": 4,
+      "result": {
+        "digest": "0f52d2de98c38957ac766f9a807aa5609db3f4309e9a723a292d111a84eff6f7",
+        "alt": "Двери под колоннадой · Кадрирован сам вход: парадные двери стоят в глубине, под рядом верхних окон.",
+        "links": [
+          {
+            "href": "https://commons.wikimedia.org/wiki/File:Belarus_State_Circus_20190502.jpg",
+            "text": "Suicasmo"
+          },
+          {
+            "href": "https://creativecommons.org/licenses/by-sa/4.0",
+            "text": "CC BY-SA 4.0"
+          }
+        ]
+      }
+    },
+    {
+      "compare": 2,
+      "result": {
+        "digest": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "alt": "Площадка между кассой и цирком · На снимке 2011 года касса слева; справа парадные ступени. Вид в направлении входов, не служебного двора.",
+        "links": [
+          {
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+            "text": "Дмитрий Ванькевич"
+          },
+          {
+            "href": "https://creativecommons.org/licenses/by-sa/3.0",
+            "text": "CC BY-SA 3.0"
+          }
+        ]
+      }
+    },
+    {
+      "compare": 7,
+      "result": {
+        "digest": "0995f144e60fb73a5912a5b2ef73e6d3ac2512f16f636839177692fefc14fe9d",
+        "alt": "Камера на восточной дорожке, стрелка 282,4° к арене; между ними подписаны контуры служебной части.",
+        "links": [
+          {
+            "href": "https://www.openstreetmap.org/?mlat=53.903891&mlon=27.569186#map=18/53.903891/27.569186",
+            "text": "Minsk Walk · © OpenStreetMap contributors"
+          },
+          {
+            "href": "https://www.openstreetmap.org/copyright",
+            "text": "ODbL 1.0 (картографические данные)"
+          },
+          {
+            "href": "https://eesa-journal.com/wp-content/uploads/EESA_153_jan_2020_part_3-3.pdf#page=33",
+            "text": "План из издания, рис. 7 · нужна сеть"
+          },
+          {
+            "href": "https://www.riko.si/app/uploads/2025/02/ac37daad4e89f6d78732010e515d6aa41.jpg",
+            "text": "Кадр подрядчика со стороны парка · нужна сеть"
+          },
+          {
+            "href": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=350s",
+            "text": "Прогулка вдоль противоположного берега, 05:50 · нужна сеть"
+          }
+        ]
+      }
+    },
+    {
+      "compare": 11,
+      "result": {
+        "digest": "981971e6a8cb49139cd2c9b6d78c271329ecbc882be78727bafd50aac9a8b138",
+        "alt": "Пешеходный мост у парка · Снимок подхода к пешеходному мосту, а не панорама цирка: сравниваются берег и примыкание.",
+        "links": [
+          {
+            "href": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
+            "text": "Bestalex"
+          },
+          {
+            "href": "https://creativecommons.org/licenses/by-sa/4.0",
+            "text": "CC BY-SA 4.0"
+          }
+        ]
+      }
+    },
+    {
+      "compare": 4,
+      "result": {
+        "digest": "0f52d2de98c38957ac766f9a807aa5609db3f4309e9a723a292d111a84eff6f7",
+        "alt": "Двери под колоннадой · Кадрирован сам вход: парадные двери стоят в глубине, под рядом верхних окон.",
+        "links": [
+          {
+            "href": "https://commons.wikimedia.org/wiki/File:Belarus_State_Circus_20190502.jpg",
+            "text": "Suicasmo"
+          },
+          {
+            "href": "https://creativecommons.org/licenses/by-sa/4.0",
+            "text": "CC BY-SA 4.0"
+          }
+        ]
+      }
+    },
+    {
+      "compare": 2,
+      "result": {
+        "digest": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "alt": "Площадка между кассой и цирком · На снимке 2011 года касса слева; справа парадные ступени. Вид в направлении входов, не служебного двора.",
+        "links": [
+          {
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+            "text": "Дмитрий Ванькевич"
+          },
+          {
+            "href": "https://creativecommons.org/licenses/by-sa/3.0",
+            "text": "CC BY-SA 3.0"
+          }
+        ]
+      }
+    },
+    {
+      "compare": 7,
+      "result": {
+        "digest": "0995f144e60fb73a5912a5b2ef73e6d3ac2512f16f636839177692fefc14fe9d",
+        "alt": "Камера на восточной дорожке, стрелка 282,4° к арене; между ними подписаны контуры служебной части.",
+        "links": [
+          {
+            "href": "https://www.openstreetmap.org/?mlat=53.903891&mlon=27.569186#map=18/53.903891/27.569186",
+            "text": "Minsk Walk · © OpenStreetMap contributors"
+          },
+          {
+            "href": "https://www.openstreetmap.org/copyright",
+            "text": "ODbL 1.0 (картографические данные)"
+          },
+          {
+            "href": "https://eesa-journal.com/wp-content/uploads/EESA_153_jan_2020_part_3-3.pdf#page=33",
+            "text": "План из издания, рис. 7 · нужна сеть"
+          },
+          {
+            "href": "https://www.riko.si/app/uploads/2025/02/ac37daad4e89f6d78732010e515d6aa41.jpg",
+            "text": "Кадр подрядчика со стороны парка · нужна сеть"
+          },
+          {
+            "href": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=350s",
+            "text": "Прогулка вдоль противоположного берега, 05:50 · нужна сеть"
+          }
+        ]
+      }
+    },
+    {
+      "compare": 11,
+      "result": {
+        "digest": "981971e6a8cb49139cd2c9b6d78c271329ecbc882be78727bafd50aac9a8b138",
+        "alt": "Пешеходный мост у парка · Снимок подхода к пешеходному мосту, а не панорама цирка: сравниваются берег и примыкание.",
+        "links": [
+          {
+            "href": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
+            "text": "Bestalex"
+          },
+          {
+            "href": "https://creativecommons.org/licenses/by-sa/4.0",
+            "text": "CC BY-SA 4.0"
+          }
+        ]
+      }
+    }
+  ],
+  "route": [
+    {
+      "phase": "day",
+      "progression": [
+        0,
+        41.2565313335064,
+        54.8358074530694,
+        54.8358074530694,
+        41.2565313335064,
+        0
+      ],
+      "forward": {
+        "url": "?walk=circus&metres=54.8#circus",
+        "d": 54.8358074530694,
+        "angle": null,
+        "title": "Подход к двери",
+        "stage": "ОСТАНОВКА 3 ИЗ 9",
+        "dir": 1,
+        "phase": "Время суток · День",
+        "pose": null,
+        "matrix": null,
+        "projection": null,
+        "stillSHA256": "2db636eb1a81d5c73710dfc3c3a50484aa03fd984ec4f442954751736a909386"
+      },
+      "back": {
+        "url": "?walk=circus&metres=54.8#circus",
+        "d": 54.8358074530694,
+        "angle": null,
+        "title": "Подход к двери",
+        "stage": "ОСТАНОВКА 3 ИЗ 9",
+        "dir": 1,
+        "phase": "Время суток · День",
+        "pose": null,
+        "matrix": null,
+        "projection": null,
+        "stillSHA256": "2db636eb1a81d5c73710dfc3c3a50484aa03fd984ec4f442954751736a909386"
+      },
+      "afterMuseum": {
+        "url": "?walk=circus&metres=54.8#circus",
+        "d": 54.8358074530694,
+        "angle": null,
+        "title": "Подход к двери",
+        "stage": "ОСТАНОВКА 3 ИЗ 9",
+        "dir": 1,
+        "phase": "Время суток · День",
+        "pose": null,
+        "matrix": null,
+        "projection": null,
+        "stillSHA256": "2db636eb1a81d5c73710dfc3c3a50484aa03fd984ec4f442954751736a909386"
+      }
+    },
+    {
+      "phase": "night",
+      "progression": [
+        0,
+        41.2565313335064,
+        54.8358074530694,
+        54.8358074530694,
+        41.2565313335064,
+        0
+      ],
+      "forward": {
+        "url": "?time=night&walk=circus&metres=54.8#circus",
+        "d": 54.8358074530694,
+        "angle": null,
+        "title": "Подход к двери",
+        "stage": "ОСТАНОВКА 3 ИЗ 9",
+        "dir": 1,
+        "phase": "Время суток · Ночь",
+        "pose": null,
+        "matrix": null,
+        "projection": null,
+        "stillSHA256": "9abed4431e8cd43a6f2c28c04da0ae7ebd83cd83964774c823fcfef3f38bc8af"
+      },
+      "back": {
+        "url": "?time=night&walk=circus&metres=54.8#circus",
+        "d": 54.8358074530694,
+        "angle": null,
+        "title": "Подход к двери",
+        "stage": "ОСТАНОВКА 3 ИЗ 9",
+        "dir": 1,
+        "phase": "Время суток · Ночь",
+        "pose": null,
+        "matrix": null,
+        "projection": null,
+        "stillSHA256": "9abed4431e8cd43a6f2c28c04da0ae7ebd83cd83964774c823fcfef3f38bc8af"
+      },
+      "afterMuseum": {
+        "url": "?time=night&walk=circus&metres=54.8#circus",
+        "d": 54.8358074530694,
+        "angle": null,
+        "title": "Подход к двери",
+        "stage": "ОСТАНОВКА 3 ИЗ 9",
+        "dir": 1,
+        "phase": "Время суток · Ночь",
+        "pose": null,
+        "matrix": null,
+        "projection": null,
+        "stillSHA256": "9abed4431e8cd43a6f2c28c04da0ae7ebd83cd83964774c823fcfef3f38bc8af"
+      }
+    }
+  ],
+  "errors": [],
+  "success": true,
+  "engine": "159.0.8154.112"
+}
