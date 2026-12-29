@@ -1,10 +1,11 @@
 import * as T from 'three'
-import { rand } from './geo.js'
+import { city, rand } from './geo.js'
+import { studied, turfMask } from './greenLight.js'
 import { roadHeight } from './curbs.js'
 
 // One compact instanced layer for the first few metres around a walker.
 // The root flare sinks into the existing terrain, leaving no floating disks.
-export function treeFootGeometry() {
+export function treeFootGeometry(turf = true) {
   const pos = [],
     col = [],
     r = rand(814)
@@ -28,7 +29,7 @@ export function treeFootGeometry() {
     tri(l, m, tip, '#4b4036')
     tri(m, b, tip, '#5d5142')
   }
-  for (let i = 0; i < 29; i++) {
+  for (let i = 0; i < (turf ? 29 : 0); i++) {
     const a = 2.4 * i,
       rad = 0.26 + 0.31 * r(),
       h = 0.05 + r() * 0.109
@@ -68,13 +69,19 @@ export function treeFeet(scene) {
   mesh.receiveShadow = true
   mesh.instanceMatrix.setUsage(T.DynamicDrawUsage)
   scene.add(mesh)
+  const rootOnly = new T.InstancedMesh(treeFootGeometry(false), mesh.material, max)
+  rootOnly.count = 0
+  rootOnly.receiveShadow = true
+  rootOnly.instanceMatrix.setUsage(T.DynamicDrawUsage)
+  scene.add(rootOnly)
+  const permit = turfMask(city), cache = new WeakMap()
   const mat = new T.Matrix4(),
     slope = new T.Matrix4()
   return (nearby) => {
     mesh.count = 0
-    for (const {
-      item: { x, y, z, h, w, a, n },
-    } of nearby.sort((a, b) => a.d - b.d).slice(0, max)) {
+    rootOnly.count = 0
+    for (const { item } of nearby.sort((a, b) => a.d - b.d).slice(0, max)) {
+      const { x, y, z, h, w, a, n } = item
       const s = (h * w * [0.018, 0.016, 0.021][n]) / 0.18
       const dx = roadHeight(x + 0.5, z) - roadHeight(x - 0.5, z)
       const dz = roadHeight(x, z + 0.5) - roadHeight(x, z - 0.5)
@@ -82,11 +89,17 @@ export function treeFeet(scene) {
       mat.makeRotationY(a).multiplyScalar(s)
       mat.elements[15] = 1
       mat.premultiply(slope).setPosition(x, y, z)
-      mesh.setMatrixAt(mesh.count++, mat)
+      let bed = cache.get(item)
+      if (bed === undefined) {
+        bed = !studied(x,z) || (item.rasterTurf !== false && permit(x,z,s*1.05))
+        cache.set(item,bed)
+      }
+      const target = bed ? mesh : rootOnly
+      target.setMatrixAt(target.count++, mat)
     }
-    if (mesh.count) {
-      mesh.instanceMatrix.needsUpdate = true
-      mesh.computeBoundingSphere()
+    for (const group of [mesh, rootOnly]) if (group.count) {
+      group.instanceMatrix.needsUpdate = true
+      group.computeBoundingSphere()
     }
   }
 }

@@ -1,0 +1,476 @@
+{
+  "limits": [
+    "four independent 2–10 m segments on one world per run, 20 samples per measured loop",
+    "median of ten per-loop p95 is not pooled p95; mean of per-loop means weights 200 frames equally",
+    "renderer geometry/texture counters are object counts, not heap or VRAM bytes",
+    "luma = mean 8-bit gamma-encoded Pillow L, not illuminance; lower middle ROI includes all visible surfaces, not a material mask",
+    "software Chromium timings, moving vehicles/people and background machine load limit repeatability"
+  ],
+  "sets": {
+    "390": {
+      "measurements": {
+        "before": {
+          "firstRenderMs": null,
+          "buffer": null,
+          "renderer": null,
+          "meanMs": 1509.471,
+          "medianOfLapP95Ms": 5965.5,
+          "meanFullSceneCalls": 111.36,
+          "meanFullSceneTriangles": 1314045.97,
+          "v8HeapBytesByLap": null,
+          "geometriesByLap": [
+            141,
+            141,
+            141,
+            142,
+            142,
+            142,
+            142,
+            142,
+            142,
+            142,
+            142
+          ],
+          "texturesByLap": [
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18
+          ]
+        },
+        "after": {
+          "firstRenderMs": 43601.69999999972,
+          "buffer": [
+            390,
+            844
+          ],
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "meanMs": 1421.518,
+          "medianOfLapP95Ms": 6476.8,
+          "meanFullSceneCalls": 134.9,
+          "meanFullSceneTriangles": 916633.91,
+          "v8HeapBytesByLap": [
+            251581325,
+            238427025,
+            251103697,
+            235351801,
+            218178007,
+            220416183,
+            217420239,
+            219126311,
+            220227235,
+            221762663,
+            223788035
+          ],
+          "geometriesByLap": [
+            142,
+            142,
+            142,
+            143,
+            143,
+            143,
+            143,
+            143,
+            143,
+            143,
+            143
+          ],
+          "texturesByLap": [
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18
+          ]
+        }
+      },
+      "images": {
+        "avenue-kerb-day.webp": {
+          "lowerMiddleLuma": [
+            140.871,
+            140.871
+          ],
+          "meanAbsolute8BitRgbDifference": 0.0,
+          "sha256": [
+            "59b7b96ba5b701e5c974cf31e860283382bb19dd1f526c633ab244cb946fac4a",
+            "59b7b96ba5b701e5c974cf31e860283382bb19dd1f526c633ab244cb946fac4a"
+          ]
+        },
+        "avenue-kerb-dusk.webp": {
+          "lowerMiddleLuma": [
+            81.872,
+            82.766
+          ],
+          "meanAbsolute8BitRgbDifference": 0.915,
+          "sha256": [
+            "39127bfc57819936835e5767bd491473a01bb1e9acbe45c8453b4c8c1fe21134",
+            "04a758291bca97f7ced58ec2e251a07e72358da4b76b1fef5f5b97a851a4a167"
+          ]
+        },
+        "avenue-kerb-night.webp": {
+          "lowerMiddleLuma": [
+            62.478,
+            64.67
+          ],
+          "meanAbsolute8BitRgbDifference": 1.801,
+          "sha256": [
+            "687185e06cd56241394bf1af07c08bfb89fe0862018e48cc316f81ef73f960fb",
+            "c76b0444fcf2cf8e8a73e6c100974d820b845b6b38f3d33474724be759111e79"
+          ]
+        },
+        "lenina-canopy-day.webp": {
+          "lowerMiddleLuma": [
+            70.041,
+            70.041
+          ],
+          "meanAbsolute8BitRgbDifference": 0.0,
+          "sha256": [
+            "a8c0a9455f78fcdf4601d57d60c1cc79a76d34c2b602535a4a0d700b00b4dcc1",
+            "a8c0a9455f78fcdf4601d57d60c1cc79a76d34c2b602535a4a0d700b00b4dcc1"
+          ]
+        },
+        "lenina-canopy-dusk.webp": {
+          "lowerMiddleLuma": [
+            56.792,
+            56.789
+          ],
+          "meanAbsolute8BitRgbDifference": 0.31,
+          "sha256": [
+            "ce70bbce189d64f3af761b31fc7dc6da06ada0ef3f73a49354175cf7cdb100b0",
+            "0dba4196c32e8f3056a156c2894a166b968741e774234ad5b831c6de0ec50301"
+          ]
+        },
+        "lenina-canopy-night.webp": {
+          "lowerMiddleLuma": [
+            38.25,
+            38.256
+          ],
+          "meanAbsolute8BitRgbDifference": 0.089,
+          "sha256": [
+            "4ad7515b5639e016b0e9c30d3d8b06474847f7767fa47bd53faab22e3ba26b1c",
+            "e4793f9c5f3d31111d34abd8812563550cee6957f882bd3a06e4b9240a289abf"
+          ]
+        },
+        "trinity-alley-day.webp": {
+          "lowerMiddleLuma": [
+            123.196,
+            123.181
+          ],
+          "meanAbsolute8BitRgbDifference": 2.057,
+          "sha256": [
+            "f78e239fcf478772b1de49f862491e99c52d0e44836f9224afaa41e305cb5ea6",
+            "293e5711deed50a53449984068dc67095fefe73730f32b8f420c936f683044f5"
+          ]
+        },
+        "trinity-alley-dusk.webp": {
+          "lowerMiddleLuma": [
+            88.525,
+            88.769
+          ],
+          "meanAbsolute8BitRgbDifference": 2.123,
+          "sha256": [
+            "84bd249243713a8e26070f58ee9086ca5919caa76e42002d89ef3854bfd2d5b2",
+            "301f8e87ebb84ec8008b112efe8c19895ffca5a0bacacbe1290bdee444ef527c"
+          ]
+        },
+        "trinity-alley-night.webp": {
+          "lowerMiddleLuma": [
+            50.189,
+            51.261
+          ],
+          "meanAbsolute8BitRgbDifference": 1.669,
+          "sha256": [
+            "fcc3619f901aefdc36ecda84cf913e52b95cdc679cf6072b4b10e8b2e52a2d02",
+            "8fe9a07fb1474314fe95b679c262b910b8c6971d24238c37f9339f37c1d4f109"
+          ]
+        },
+        "island-reverse-day.webp": {
+          "lowerMiddleLuma": [
+            120.143,
+            120.143
+          ],
+          "meanAbsolute8BitRgbDifference": 0.0,
+          "sha256": [
+            "80741cdb88716e568bd6f83842a7523bd5efd920b6575088194ef8be0c973acc",
+            "80741cdb88716e568bd6f83842a7523bd5efd920b6575088194ef8be0c973acc"
+          ]
+        },
+        "island-reverse-dusk.webp": {
+          "lowerMiddleLuma": [
+            78.425,
+            78.416
+          ],
+          "meanAbsolute8BitRgbDifference": 0.281,
+          "sha256": [
+            "1423dd6beb6af31e78761ca6031560d7a6a82c0ab46c75dbd48bf886435ea6f3",
+            "13262287ff9170edd0b76b08cca4fdd618f8d5bcc3a7cb313e0abbdaabfe5a4c"
+          ]
+        },
+        "island-reverse-night.webp": {
+          "lowerMiddleLuma": [
+            47.609,
+            47.62
+          ],
+          "meanAbsolute8BitRgbDifference": 0.315,
+          "sha256": [
+            "2879d5b0d1142293c830229bda4e5c6a70e3087801d5f6cf2ba28afa18443789",
+            "8ba6a67c4def288591a5c91f47eb48bff744532fdeabc48dda483a0a66b9f529"
+          ]
+        }
+      }
+    },
+    "1350": {
+      "measurements": {
+        "before": {
+          "firstRenderMs": 20409.400000000373,
+          "buffer": [
+            1350,
+            875
+          ],
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "meanMs": 4637.197,
+          "medianOfLapP95Ms": 19646.15,
+          "meanFullSceneCalls": 160.61,
+          "meanFullSceneTriangles": 1461697.56,
+          "v8HeapBytesByLap": [
+            250080944,
+            221897412,
+            225136308,
+            225355272,
+            217729051,
+            216924188,
+            218172244,
+            220305108,
+            221909856,
+            223645348,
+            225369696
+          ],
+          "geometriesByLap": [
+            171,
+            171,
+            171,
+            174,
+            174,
+            174,
+            174,
+            174,
+            174,
+            174,
+            174
+          ],
+          "texturesByLap": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20
+          ]
+        },
+        "after": {
+          "firstRenderMs": 25298.799999999814,
+          "buffer": [
+            1350,
+            875
+          ],
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "meanMs": 4462.635,
+          "medianOfLapP95Ms": 18764.85,
+          "meanFullSceneCalls": 210.68,
+          "meanFullSceneTriangles": 1055638.64,
+          "v8HeapBytesByLap": [
+            221232482,
+            223231466,
+            225937322,
+            218459830,
+            217702815,
+            220213835,
+            221422495,
+            223060987,
+            224822947,
+            226298007,
+            228096239
+          ],
+          "geometriesByLap": [
+            172,
+            172,
+            174,
+            175,
+            175,
+            175,
+            175,
+            175,
+            175,
+            175,
+            175
+          ],
+          "texturesByLap": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20
+          ]
+        }
+      },
+      "images": {
+        "avenue-kerb-day.webp": {
+          "lowerMiddleLuma": [
+            119.714,
+            119.714
+          ],
+          "meanAbsolute8BitRgbDifference": 0.0,
+          "sha256": [
+            "55ce2598f55b9f7b95f4eb7a6fefdcc20ccf8b933b897fa55bedeee96a62f65b",
+            "55ce2598f55b9f7b95f4eb7a6fefdcc20ccf8b933b897fa55bedeee96a62f65b"
+          ]
+        },
+        "avenue-kerb-dusk.webp": {
+          "lowerMiddleLuma": [
+            70.256,
+            70.486
+          ],
+          "meanAbsolute8BitRgbDifference": 0.449,
+          "sha256": [
+            "b8fe2cf7d2470e8e484d024f925c079589b3adcc7eb327c97664aa57613d36d7",
+            "fbbb4bc193205077ddd7122a943819c4c4408ea275255975d85049f4cbf7420b"
+          ]
+        },
+        "avenue-kerb-night.webp": {
+          "lowerMiddleLuma": [
+            50.067,
+            50.733
+          ],
+          "meanAbsolute8BitRgbDifference": 0.769,
+          "sha256": [
+            "343651610d46e8b35fdba458a9088ebebae15bf1a73a85036930059a65df6f10",
+            "741fdb2e0bf631c4fa610033103635e16f2311b4671f200b456703d7dc3e092f"
+          ]
+        },
+        "lenina-canopy-day.webp": {
+          "lowerMiddleLuma": [
+            71.738,
+            71.732
+          ],
+          "meanAbsolute8BitRgbDifference": 0.142,
+          "sha256": [
+            "e31a2062ebb612c75f987fe7d9894e7041980aecdd7122033950b27ea264a9e5",
+            "58e2bc8fdac96060d9279c818ea3c70cfeed4d15885153d9dc9aabbf31b9475c"
+          ]
+        },
+        "lenina-canopy-dusk.webp": {
+          "lowerMiddleLuma": [
+            57.335,
+            57.333
+          ],
+          "meanAbsolute8BitRgbDifference": 0.107,
+          "sha256": [
+            "e93dc69ab28cc2cdc36011bc8a0cce485f30dac2c8744ee8219e2e50b78cc6a4",
+            "c5f799a4d8e81122e212f48cded1ca0f73acafc88491b372edd498975831c656"
+          ]
+        },
+        "lenina-canopy-night.webp": {
+          "lowerMiddleLuma": [
+            56.282,
+            56.269
+          ],
+          "meanAbsolute8BitRgbDifference": 0.159,
+          "sha256": [
+            "54b1cac271ab93d25078640ad661d2d40d3f77d2518d116ac2d334922b9e6836",
+            "ee66976dca4e8dff5a4c9e988fae3e8595de2e42ca85f0277feb40b20e82cdf8"
+          ]
+        },
+        "trinity-alley-day.webp": {
+          "lowerMiddleLuma": [
+            118.953,
+            118.945
+          ],
+          "meanAbsolute8BitRgbDifference": 0.363,
+          "sha256": [
+            "446e09c29ef728368fe007a2c6fa4c11b88c1932cb64b5f9f677e53db8721cfd",
+            "7d22423458cb8cb2ff4e503a071ee99d1c8024c6ca6384f4244412ea99253a1f"
+          ]
+        },
+        "trinity-alley-dusk.webp": {
+          "lowerMiddleLuma": [
+            84.809,
+            84.986
+          ],
+          "meanAbsolute8BitRgbDifference": 0.623,
+          "sha256": [
+            "5afa69b5a741fe5beb6c12d28dc6e99b67e1acfbe14ad6bd998fd8c86fd81a52",
+            "b71d4e99c9f2b89faff1419c71733ab6eb3a004f82dcaabbd01ad7e2bfd888fc"
+          ]
+        },
+        "trinity-alley-night.webp": {
+          "lowerMiddleLuma": [
+            46.169,
+            46.763
+          ],
+          "meanAbsolute8BitRgbDifference": 0.96,
+          "sha256": [
+            "0dc58a55e3d9b8392222db1e0acace7c62ae43c4e8639d6a54e7234a3cd28ca3",
+            "f6f21494eb46841d260dda368ede9cbc2b231f1b48f2965c9a432ca1c3e9d68e"
+          ]
+        },
+        "island-reverse-day.webp": {
+          "lowerMiddleLuma": [
+            118.076,
+            118.075
+          ],
+          "meanAbsolute8BitRgbDifference": 0.223,
+          "sha256": [
+            "167fb226af64cde52398f0533f4e22e9350659819a8dcab929f5209e4543ca13",
+            "3bc5b7db65e244367b504d65f680ba467527cc6279c3a0a941601741b191dc2b"
+          ]
+        },
+        "island-reverse-dusk.webp": {
+          "lowerMiddleLuma": [
+            76.564,
+            76.573
+          ],
+          "meanAbsolute8BitRgbDifference": 0.246,
+          "sha256": [
+            "99d50b56918fd8603ffe11703e0571b8cbcbf5a564649a73b66b80bf8f5c1c0d",
+            "bff33aaeebd1624b4ef2e51afa27363d78f23d49de52b5f9cc33442b97854bda"
+          ]
+        },
+        "island-reverse-night.webp": {
+          "lowerMiddleLuma": [
+            44.815,
+            44.832
+          ],
+          "meanAbsolute8BitRgbDifference": 0.739,
+          "sha256": [
+            "938f0ff7f76a48b27d656e10a692680d13d57b7c02f4dfbb32760eb377467797",
+            "85aa430050892cdb1497cd6b4d7d358991aa3c52506093fc3ff56fef66013343"
+          ]
+        }
+      }
+    }
+  }
+}

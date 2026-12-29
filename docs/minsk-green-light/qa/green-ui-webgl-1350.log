@@ -1,0 +1,16 @@
+ok render mode
+ok direct Trinity/river still point
+ok curated photos open from shade
+ok first navigation-to-action ms=56222.2 (cold local navigation, upper bound; includes first QA click and two animation frames)
+ok captioned local gallery
+ok return to same paused walking shot and distance
+ok return preserves exact URL
+ok live dusk
+ok night (fallback supports only day/night)
+ok search exact Trinity stop
+ok search opens Trinity
+ok map
+ok label for GUM
+ok select GUM label
+ok real WebGL2
+complete

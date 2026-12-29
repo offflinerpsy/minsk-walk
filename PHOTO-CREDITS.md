@@ -102,3 +102,10 @@
 | Ворота Минска | [Если встать под карнизом](public/gallery/gates-sculptures.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2.jpg>) |
 | Ворота Минска | [Из зала вокзала](public/gallery/gates-through-glass.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2_%D0%B2%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4_%D0%B7_%D0%B2%D0%B0%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0.jpg>) |
 | Ворота Минска | [Улица перед башнями](public/gallery/gates-square.jpg) | Wowan1978 · 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:Gate_of_Minsk_architectural_ensemble_at_Pryvakzalnaya_Square.jpg>) |
+
+
+### Минск: зелень и вечерний свет · доказательства №82 (только docs)
+
+* [Троицкая набережная](docs/minsk-green-light/references/trinity-embankment.jpg): «Summer 2021 in Minsk - 06», Homoatrox, 20 июля 2021, [оригинал](https://commons.wikimedia.org/wiki/File:Summer_2021_in_Minsk_-_06.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+* [Мост с острова](docs/minsk-green-light/references/island-bridge.jpg): «Bridge Island of Tears Ulitsa Storozhovskaya Minsk», Herbert wie, 15 августа 2019, [оригинал](https://commons.wikimedia.org/wiki/File:Bridge_Island_of_Tears_Ulitsa_Storozhovskaya_Minsk.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+* Обе копии: превью Commons 330 пикселей, повторное JPEG-сжатие без обрезки, указателей или ретуши, каждая остаётся под лицензией оригинала. [Полная атрибуция, GPS и ограничения](docs/minsk-green-light/references/credits.json).

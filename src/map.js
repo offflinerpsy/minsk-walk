@@ -1,4 +1,5 @@
 import { paintCurbs } from './curbs.js'
+import { studied, rasterBed } from './greenLight.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
 import { views } from './views.js'
@@ -261,7 +262,11 @@ export function drawMap(detail = false) {
     )
       return
     occupied.add(k)
-    planted.push([x, z, h])
+    // The actual soil texture also contains pavement from structures that
+    // aren't bare OSM paving polygons. Read before painting crowns' shadows.
+    // Only the bit survives drawMap; don't retain the 4096² CPU pixel array.
+    const bed = !studied(x,z) || rasterBed(meta,c.canvas.width,scale,R,x,z,h*.133)
+    planted.push([x, z, h, bed])
   }
   for (const [x, z] of city.trees) add(x, z, 5.5 + r() * 6.5)
   for (let i = 0; i < 9; i++) {

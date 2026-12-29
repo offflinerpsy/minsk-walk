@@ -170,7 +170,7 @@ export function groves(scene, planted, wash) {
   const variants = forms.map((_, i) => specimen(i))
   const districts = new Map()
   const cell = 96
-  for (const [x, z, h] of planted) {
+  for (const [x, z, h, rasterTurf] of planted) {
     const i = Math.floor(x / cell),
       j = Math.floor(z / cell)
     const group = Math.floor(i / 3) * 1000 + Math.floor(j / 3),
@@ -185,7 +185,7 @@ export function groves(scene, planted, wash) {
     const n = q < 0.24 ? 1 : q < 0.52 ? 2 : 0
     tiles
       .get(key)
-      .items.push({ x, z, h, y: roadHeight(x, z), a, w, n, color: forms[n].green[Math.floor(r() * 3)] })
+      .items.push({ x, z, h, rasterTurf, y: roadHeight(x, z), a, w, n, color: forms[n].green[Math.floor(r() * 3)] })
   }
   function plant(items, [trunk, crown], near) {
     const trees = [

@@ -1,0 +1,53 @@
+{
+  "rows": [
+    {
+      "id": "curb",
+      "rootGap": 110.27711502206711,
+      "railGap": 571.4241122662559,
+      "inside": 0,
+      "blocked": 0,
+      "probes": 202
+    },
+    {
+      "id": "canopy",
+      "rootGap": 2.382925454805955,
+      "railGap": 560.3767847094654,
+      "inside": 0,
+      "blocked": 0,
+      "probes": 202
+    },
+    {
+      "id": "shore",
+      "rootGap": 13.280397737004332,
+      "railGap": 111.22381319279539,
+      "inside": 0,
+      "blocked": 0,
+      "probes": 202
+    },
+    {
+      "id": "alley",
+      "rootGap": 7.664492764243576,
+      "railGap": 146.26969649744,
+      "inside": 0,
+      "blocked": 0,
+      "probes": 202
+    },
+    {
+      "id": "island",
+      "rootGap": 13.022526048563241,
+      "railGap": 2.8620681843406777,
+      "inside": 0,
+      "blocked": 0,
+      "probes": 202
+    },
+    {
+      "id": "span-landing",
+      "rootGap": 12.20417536665367,
+      "railGap": 2.1476910478401643,
+      "inside": 0,
+      "blocked": 0,
+      "probes": 202
+    }
+  ],
+  "scope": "conservative trunk envelope .025*h+.08 m; model rails minus 0.115 m, two directions; not a guard against deliberate off-route penetration"
+}
