@@ -1,0 +1,254 @@
+{
+  "width": 390,
+  "height": 844,
+  "mode": "fallback",
+  "success": true,
+  "profiles": [
+    [
+      "day",
+      "День"
+    ],
+    [
+      "night",
+      "Ночь"
+    ]
+  ],
+  "buildSha256": "b4b6e30ef4227914b8651b8ff406ed8fa9791af70b1be4982a416a993ed5195f",
+  "runs": [
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-park-gates&angle=8#gorky-park-gates",
+      "title": "Юго-восточная ротонда",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "1f9117faf865e07c5b0325e377696c7cae08c176cdd6c533ba4c5f55f65a8a95",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-8.jpg",
+        "sha256": "776a198f388afd20ed2601882dc998bd09d7b6f107dd1cc387bd52a1ae1c3e95",
+        "size": 52930
+      },
+      "pin": 12,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
+        "sha": "07702592013fb3774a88a28c5c280adfd25dd11b52ee70b4d59f047771d9e625",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=gorky-park-gates&angle=9#gorky-park-gates",
+      "title": "Северо-западная ротонда",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "1edb323109a858e15ed03193f992f7293249060877ba8d755a8ccefa0e83da2a",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-9.jpg",
+        "sha256": "3789a5e8db97f5410aadb9ee4bb0691eee6fecf289253bffd146199960def998",
+        "size": 54162
+      },
+      "pin": 13,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg",
+        "sha": "832b3b7dc620cd0001c094a6600306f6e43334255aa53398abdd26089921792c",
+        "w": 330,
+        "h": 495
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 12,
+      "angle": 12,
+      "hash": "?visit=gorky-park-gates&angle=12#gorky-park-gates",
+      "title": "Откос ниши юго-восточной ротонды",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "efb2fddc92a65958494808fd634dfad510c78f94c883ff7b4646c3326fd27e38",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-12.jpg",
+        "sha256": "daec1841f96a3991caa0fdaa2128baedef61ce34bcb1aeca604da39e39542c5f",
+        "size": 51837
+      },
+      "pin": 8,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
+        "sha": "07702592013fb3774a88a28c5c280adfd25dd11b52ee70b4d59f047771d9e625",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 13,
+      "angle": 13,
+      "hash": "?visit=gorky-park-gates&angle=13#gorky-park-gates",
+      "title": "Откос ниши северо-западной ротонды",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "fe7da2a543a1b79f4c65c7af321764948394c0f80054a9553c6eac1a8f98f85d",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-13.jpg",
+        "sha256": "49eef4d7e1d4fab90b573108b0ccde4faf0094b288be8832fcd9af42d4829fd9",
+        "size": 52212
+      },
+      "pin": 9,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg",
+        "sha": "832b3b7dc620cd0001c094a6600306f6e43334255aa53398abdd26089921792c",
+        "w": 330,
+        "h": 495
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-park-gates&time=night&angle=8#gorky-park-gates",
+      "title": "Юго-восточная ротонда",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "b99a654069a4e4f69e276723fa7f3433fc2a83d997126a06d1a2502111c836d7",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-8.jpg",
+        "sha256": "4feeb87f220f60a94a0492ac0eb160b016090d07313bb5f2e671760006d60817",
+        "size": 47958
+      },
+      "pin": 12,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
+        "sha": "07702592013fb3774a88a28c5c280adfd25dd11b52ee70b4d59f047771d9e625",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=gorky-park-gates&time=night&angle=9#gorky-park-gates",
+      "title": "Северо-западная ротонда",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "361f114fa66bea5e4256274a8ccd2118ea894389863860da42a6b79aec35fd76",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-9.jpg",
+        "sha256": "969ec7ff9e92d814a87f4542067db208a7094af90f805253e6e6df6aa96ddaac",
+        "size": 49457
+      },
+      "pin": 13,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg",
+        "sha": "832b3b7dc620cd0001c094a6600306f6e43334255aa53398abdd26089921792c",
+        "w": 330,
+        "h": 495
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 12,
+      "angle": 12,
+      "hash": "?visit=gorky-park-gates&time=night&angle=12#gorky-park-gates",
+      "title": "Откос ниши юго-восточной ротонды",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "588f2772c5fd543d00bf8a499030b268c35d8aac9b55ad4001806d7cd6a6b8a6",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-12.jpg",
+        "sha256": "f6406aaccbfabebc7340ba5e06e63f174a37ee1661b2c436a7adb0f9fc8047c9",
+        "size": 48471
+      },
+      "pin": 8,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
+        "sha": "07702592013fb3774a88a28c5c280adfd25dd11b52ee70b4d59f047771d9e625",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 13,
+      "angle": 13,
+      "hash": "?visit=gorky-park-gates&time=night&angle=13#gorky-park-gates",
+      "title": "Откос ниши северо-западной ротонды",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "491b8f92fc0214bae43da8d197c5c409e5ec6e0c394f4dcc6a39e138e492db4a",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-13.jpg",
+        "sha256": "bc6171bd767974e666516815afeafdc4ae59010b297d90b8f5e3b66df45af2bc",
+        "size": 48303
+      },
+      "pin": 9,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg",
+        "sha": "832b3b7dc620cd0001c094a6600306f6e43334255aa53398abdd26089921792c",
+        "w": 330,
+        "h": 495
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    }
+  ],
+  "errors": [],
+  "engine": "159.0.8154.112",
+  "renderer": null,
+  "routeBefore": {
+    "url": "?walk=gorky-park-gates#gorky-park-gates",
+    "d": 307.923300009589,
+    "phase": null,
+    "step": "Остановка 3 из 6",
+    "matrix": null,
+    "tile": "c7ac7be1d5f2172472f8a99618b40f6edc502598333ce306a00c8f8b35bdb1c9"
+  },
+  "routeAfter": {
+    "url": "?walk=gorky-park-gates#gorky-park-gates",
+    "d": 307.923300009589,
+    "phase": null,
+    "step": "Остановка 3 из 6",
+    "matrix": null,
+    "tile": "c7ac7be1d5f2172472f8a99618b40f6edc502598333ce306a00c8f8b35bdb1c9"
+  }
+}

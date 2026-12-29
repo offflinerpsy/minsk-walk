@@ -8,8 +8,8 @@ import { pass, surface, walkStep } from '../src/geo.js'
 import { visitFor } from '../src/visitData.js'
 import { locations, stillLens, projectSpot } from '../src/visitSpots.js'
 const v=visitFor('gorky-park-gates')
-test('Gorky #62 covers eleven independent eye-height views with photo returns and anchors',()=>{
-  a.equal(v.views.length,11)
+test('Gorky #62 covers thirteen independent eye-height views with photo returns and anchors',()=>{
+  a.equal(v.views.length,13)
   for (const [i,s] of v.views.entries()) {
     a.equal(s.pose[2],1.77)
     a.ok(pass(...s.pose.slice(0,2)))
@@ -65,4 +65,15 @@ test('Gorky #62 R2 separates the model, attributed frame and bridge direction',(
   a.ok(r.pylonRelief.every(p=>p.insets.length===2&&p.disks.length===2))
   a.equal(r.sequence.poses.length,8)
   a.equal(r.sequence.traversals.length,6)
+})
+
+test('R3: both photographed rotundas contain a blind arched reveal in the actual merged mesh',()=>{
+  const d=JSON.parse(execFileSync(process.execPath,['tools/gorky-r3-depth.mjs'],{encoding:'utf8',timeout:40000}))
+  a.deepEqual(d.structures.map(p=>p.id),[1144853023,1144927252])
+  for(const p of d.structures){
+    a.ok(p.depthRelativeToUndisturbedFrontM>.23&&p.depthRelativeToUndisturbedFrontM<.28)
+    a.ok(p.depthBehindAdjacentWallM>.11)
+    a.ok(p.axis.every(s=>s.rear.material==='c5baa5'))
+    a.ok(p.views.every(s=>s.eyeAboveFloor===1.77&&s.visibleBackSamples>350))
+  }
 })

@@ -270,7 +270,7 @@ function pavilions(m,ground) {
     const y=(h)=>base+h
     m.cyl(plinth,u,v,y(-.22),y(.107),3.29,3.29,36)
     m.cyl(stone,u,v,y(.107),y(.19),3.32,3.33,36)
-    m.cyl(plaster,u,v,y(.16),y(4.68),1.15,1.15,24)
+    pavilionCore(m,P,base)
     for(const {center:[a,b]} of P.columns)ion(m,a,b,y(.18),y(4.78),true)
     m.ring(stone,u,v,y(4.62),[[0,3.48],[.13,3.50],[.19,3.61],[.29,3.60],[.38,3.62],[.62,3.62],[.73,3.73],[.81,3.79]],36)
     m.ring(tan,u,v,y(4.9),[[0,3.595],[.065,3.63],[.37,3.63],[.42,3.64]],36)
@@ -290,15 +290,44 @@ function pavilions(m,ground) {
       }
     }
     m.cyl(zincSeam,u,v,y(6.985),y(top),.77,.61,24)
-    // The concrete backing and both external recesses are shown, not imagined rooms.
-    for(const sign of [-1,1]) {
-      m.box(worn,u,y(1.91),v+sign*1.056,.78,2.48,.06)
-      m.box(plaster,u,y(1.91),v+sign*1.093,.60,2.24,.022)
-      m.box(shadowPlate(),u,y(3.19),v+sign*1.105,.60,.13,.077)
-    }
   }
 }
-function shadowPlate(){return 0x988c77}
+
+// One *blind* recess on the documented avenue-facing side (+v). No mirrored
+// opening on the alley side. The two CC BY-SA photos differ in proportion;
+// dimensions below are drawing estimates, not an architectural survey.
+function pavilionCore(m,P,base) {
+  const [u,v]=P.center, R=1.15, floor=.16, ceiling=4.68
+  const east=P.id===1144927252
+  const width=east?.91:.83, half=width/2, sill=east?.46:.56,
+    crown=east?2.99:2.86, spring=crown-half, depth=east?.27:.235
+  const t0=Math.asin(half/R), front=x=>Math.sqrt(R*R-x*x)
+  const inside=R-depth
+  const at=(x,h,z)=>point(u+x,base+h,v+z).toArray()
+  const strip=(colour,a,b,c,d)=>m.poly(colour,[a,b,c,a,c,d])
+  // Back, side and lower/upper solid wall all belong to the actual mesh;
+  // no full-height facade remains behind or in front of the recess mouth.
+  for(let j=0;j<32;j++){
+    const t=t0+(2*Math.PI-2*t0)*j/32,T=t0+(2*Math.PI-2*t0)*(j+1)/32
+    const x=R*Math.sin(t),X=R*Math.sin(T),z=R*Math.cos(t),Z=R*Math.cos(T)
+    strip(plaster,at(x,floor,z),at(X,floor,Z),at(X,ceiling,Z),at(x,ceiling,z))
+  }
+  for(let j=0;j<32;j++){
+    const t=j*Math.PI/32,T=(j+1)*Math.PI/32,
+      x=-half*Math.cos(t),X=-half*Math.cos(T),z=front(x),Z=front(X),
+      h=spring+half*Math.sin(t),H=spring+half*Math.sin(T)
+    strip(plaster,at(x,floor,z),at(X,floor,Z),at(X,sill,Z),at(x,sill,z))
+    strip(plaster,at(x,h,z),at(X,H,Z),at(X,ceiling,Z),at(x,ceiling,z))
+    strip(0xa99b85,at(x,sill,inside),at(X,sill,inside),at(X,H,inside),at(x,h,inside))
+    strip(stone,at(x,sill,z),at(X,sill,Z),at(X,sill,inside),at(x,sill,inside))
+    strip(worn,at(x,h,inside),at(X,H,inside),at(X,H,Z),at(x,h,z))
+  }
+  for(const x of [-half,half])
+    strip(worn,at(x,sill,front(x)),at(x,sill,inside),at(x,spring,inside),at(x,spring,front(x)))
+  // Discs close the core where it meets the base and pavilion ceiling.
+  m.cyl(plaster,u,v,base+floor-.01,base+floor,R,R,48)
+  m.cyl(plaster,u,v,base+ceiling,base+ceiling+.01,R,R,48)
+}
 
 function footbridge(m,ground) {
   // Bridge 167533238, not the wooden bridge at the attractions.

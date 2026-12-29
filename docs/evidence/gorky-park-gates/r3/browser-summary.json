@@ -1,0 +1,44 @@
+{
+  "profiles": [
+    {
+      "mode": "fallback",
+      "size": "390x844",
+      "renderer": null,
+      "routeM": 307.923300009589,
+      "cameraMatrixMaximumDelta": null,
+      "unchangedFallbackFrame": true,
+      "file": "browser/fallback-390x844.json"
+    },
+    {
+      "mode": "fallback",
+      "size": "1350x875",
+      "renderer": null,
+      "routeM": 307.923300009589,
+      "cameraMatrixMaximumDelta": null,
+      "unchangedFallbackFrame": true,
+      "file": "browser/fallback-1350x875.json"
+    },
+    {
+      "mode": "webgl",
+      "size": "390x844",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+      "routeM": 135.47,
+      "cameraMatrixMaximumDelta": 0.0,
+      "unchangedFallbackFrame": null,
+      "file": "browser/webgl-390x844.json"
+    },
+    {
+      "mode": "webgl",
+      "size": "1350x875",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+      "routeM": 135.47,
+      "cameraMatrixMaximumDelta": 0.0,
+      "unchangedFallbackFrame": null,
+      "file": "browser/webgl-1350x875.json"
+    }
+  ],
+  "comparisons": 32,
+  "mouseAndKeyboardMarkerTransitions": 64,
+  "returns": 4,
+  "screenshots": 32
+}

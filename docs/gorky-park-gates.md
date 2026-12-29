@@ -39,10 +39,12 @@ X/Z в метрах в сцене, высота от опорной поверх
 | [5. Между рядами: капители и перекрытие](../dist/index.html?visit=gorky-park-gates&angle=5#gorky-park-gates) | 1049.109 / 29.576 | 147.6° | [Фото](../public/gallery/gorky-reverse.jpg) (ориентир); [проход, нужна сеть](https://www.youtube.com/watch?v=3tMb52QAyJk&t=45s); [день](../public/visits/gorky-park-gates-5.webp), [ночь](../public/visits/gorky-park-gates-5-night.webp) |
 | [6. Фасад с площадки](../dist/index.html?visit=gorky-park-gates&angle=6#gorky-park-gates) | 1072.334 / 7.532 | 223.5° | [Фото](../public/gallery/gorky-old-front.jpg); [день](../public/visits/gorky-park-gates-6.webp), [ночь](../public/visits/gorky-park-gates-6-night.webp) |
 | [7. Вдоль колоннады: ближняя точка](../dist/index.html?visit=gorky-park-gates&angle=7#gorky-park-gates) | 1061.836 / 30.842 | 266.4° | [Фото](../public/gallery/gorky-colonnade.jpg) (ориентир); [источник, нужна сеть](https://lori.ru/58535269); [день](../public/visits/gorky-park-gates-7.webp), [ночь](../public/visits/gorky-park-gates-7-night.webp) |
-| [8. Юго-восточная ротонда](../dist/index.html?visit=gorky-park-gates&angle=8#gorky-park-gates) | 1078.531 / 41.337 | 224.0° | [Фото](../public/gallery/gorky-east-rotunda.jpg); [день](../public/visits/gorky-park-gates-8.webp), [ночь](../public/visits/gorky-park-gates-8-night.webp) |
-| [9. Северо-западная ротонда](../dist/index.html?visit=gorky-park-gates&angle=9#gorky-park-gates) | 1041.255 / -6.023 | 195.8° | [Фото](../public/gallery/gorky-north-rotunda.jpg); [день](../public/visits/gorky-park-gates-9.webp), [ночь](../public/visits/gorky-park-gates-9-night.webp) |
+| [8. Юго-восточная ротонда](../dist/index.html?visit=gorky-park-gates&angle=8#gorky-park-gates) | 1080.991 / 40.614 | 229.9° | [Фото, та же сторона](../public/gallery/gorky-east-rotunda.jpg); [день](../public/visits/gorky-park-gates-8.webp), [ночь](../public/visits/gorky-park-gates-8-night.webp) |
+| [9. Северо-западная ротонда](../dist/index.html?visit=gorky-park-gates&angle=9#gorky-park-gates) | 1046.508 / 0.051 | 229.2° | [Фото, та же сторона](../public/gallery/gorky-north-rotunda.jpg); [день](../public/visits/gorky-park-gates-9.webp), [ночь](../public/visits/gorky-park-gates-9-night.webp) |
 | [10. Верхняя балюстрада с проспекта](../dist/index.html?visit=gorky-park-gates&angle=10#gorky-park-gates) | 1061.428 / 11.890 | 207.6° | [Фото](../public/photos/gorky-park-gates.jpg); [день](../public/visits/gorky-park-gates-10.webp), [ночь](../public/visits/gorky-park-gates-10-night.webp) |
 | [11. Вдоль колоннады: после смещения](../dist/index.html?visit=gorky-park-gates&angle=11#gorky-park-gates) | 1063.690 / 33.268 | 277.6° | [Фото](../public/photos/gorky-park-gates.jpg) (ориентир); [источник, нужна сеть](https://stat2.city-dog.by/content/editor_images/2022/11_november/14_30676/4.jpg); [день](../public/visits/gorky-park-gates-11.webp), [ночь](../public/visits/gorky-park-gates-11-night.webp) |
+| [12. Откос ниши юго-восточной ротонды](../dist/index.html?visit=gorky-park-gates&angle=12#gorky-park-gates) | 1074.376 / 42.677 | 200.7° | [Фото, та же сторона](../public/gallery/gorky-east-rotunda.jpg); [день](../public/visits/gorky-park-gates-12.webp), [ночь](../public/visits/gorky-park-gates-12-night.webp) |
+| [13. Откос ниши северо-западной ротонды](../dist/index.html?visit=gorky-park-gates&angle=13#gorky-park-gates) | 1043.264 / 6.902 | 264.8° | [Фото, та же сторона](../public/gallery/gorky-north-rotunda.jpg); [день](../public/visits/gorky-park-gates-13.webp), [ночь](../public/visits/gorky-park-gates-13-night.webp) |
 
 | Проход через портал | Днём | Ночью |
 | --- | --- | --- |
@@ -66,3 +68,7 @@ X/Z в метрах в сцене, высота от опорной поверх
 - 1350×875, WebGL: [отчёт](evidence/gorky-park-gates/browser/webgl-1350x875.json) и [журнал](evidence/gorky-park-gates/browser/run-1350-webgl.log).
 - 390×844, без WebGL: [отчёт](evidence/gorky-park-gates/browser/fallback-390x844.json) и [журнал](evidence/gorky-park-gates/browser/run-390-fallback.log).
 - 1350×875, без WebGL: [отчёт](evidence/gorky-park-gates/browser/fallback-1350x875.json) и [журнал](evidence/gorky-park-gates/browser/run-1350-fallback.log).
+
+### Доработка R3: ниши ротонд со стороны площади
+
+Для каждой ротонды сделана одна глухая арочная ниша с откосами и дном на подтверждённой уличной грани. Обратная сторона сплошная. Виды 8 и 9 показывают прямой подход; 12 и 13 — ту же архитектурную деталь под углом. [Фотопары, источники, допущения и измерения](evidence/gorky-park-gates/r3/README.md).
