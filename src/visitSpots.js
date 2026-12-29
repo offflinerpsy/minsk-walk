@@ -4,6 +4,17 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  'alexander-square': {
+    1: [{ label: 'К фонтану', to: 2, at: [397.79, 617.35, 3.78] }],
+    // Keep pins on the visible lip, not over the boy, swan or date stone.
+    2: [{ label: 'Крылья', to: 3, at: [396.713, 613.336, 0.64] }],
+    3: [{ label: 'Вдоль борта', to: 4, at: [397.211, 613.229, 0.666] }],
+    4: [{ label: 'Другой берег чаши', to: 5, at: [399.4, 613.85, 1.40] }],
+    5: [{ label: 'Вода', to: 6, at: [395.704, 620.95, 0.542] }],
+    6: [{ label: 'К театру', to: 7, at: [393.762, 616.273, 0.64] }],
+    7: [{ label: 'Обернуться', to: 8, at: [394.3, 682.6, 10.4] }],
+    8: [{ label: 'Обойти чашу', to: 2, at: [397.79, 617.35, 3.6] }],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },

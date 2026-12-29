@@ -1,0 +1,141 @@
+{
+  "meshes": "Профилированный гранитный борт",
+  "noWebgl": true,
+  "hash": "84a5b0ae9640d38c446540b6985e9e63e59ff9d7edd8980c1fc2f3c4485fe75a",
+  "run": {
+    "radial": 720,
+    "diagonal": 720,
+    "tangential": 720,
+    "raises": 0,
+    "samples": 1440,
+    "headRadius_m": 0.15,
+    "blockedInside": 0,
+    "minimumMarginM": 0.2811090110503969,
+    "maximumMarginM": 0.2832679650364005,
+    "minBottomBurialM": 0.12686275710754558,
+    "maxRimHeightM": 0.6389399972668919,
+    "fails": []
+  },
+  "fullRing": [
+    {
+      "k": 0,
+      "localRimRadius": 4.328611464857833,
+      "firstAllowedRadius": 4.610000000259442,
+      "safeMargin_m": 0.281388535401609
+    },
+    {
+      "k": 36,
+      "localRimRadius": 4.327861697132967,
+      "firstAllowedRadius": 4.610000000226208,
+      "safeMargin_m": 0.28213830309324095
+    },
+    {
+      "k": 72,
+      "localRimRadius": 4.326936836867792,
+      "firstAllowedRadius": 4.610000000171015,
+      "safeMargin_m": 0.2830631633032228
+    },
+    {
+      "k": 108,
+      "localRimRadius": 4.32675346065083,
+      "firstAllowedRadius": 4.610000000200943,
+      "safeMargin_m": 0.28324653955011225
+    },
+    {
+      "k": 144,
+      "localRimRadius": 4.327311428120963,
+      "firstAllowedRadius": 4.610000000189551,
+      "safeMargin_m": 0.28268857206858833
+    },
+    {
+      "k": 180,
+      "localRimRadius": 4.328611464857777,
+      "firstAllowedRadius": 4.6100000002594115,
+      "safeMargin_m": 0.2813885354016348
+    },
+    {
+      "k": 216,
+      "localRimRadius": 4.327861697132956,
+      "firstAllowedRadius": 4.6100000002262025,
+      "safeMargin_m": 0.2821383030932463
+    },
+    {
+      "k": 252,
+      "localRimRadius": 4.326936836867738,
+      "firstAllowedRadius": 4.610000000170986,
+      "safeMargin_m": 0.28306316330324854
+    },
+    {
+      "k": 288,
+      "localRimRadius": 4.326753460650854,
+      "firstAllowedRadius": 4.610000000200955,
+      "safeMargin_m": 0.2832465395501007
+    },
+    {
+      "k": 324,
+      "localRimRadius": 4.3273114281209875,
+      "firstAllowedRadius": 4.610000000189565,
+      "safeMargin_m": 0.28268857206857767
+    },
+    {
+      "k": 360,
+      "localRimRadius": 4.328611464857833,
+      "firstAllowedRadius": 4.610000000259442,
+      "safeMargin_m": 0.281388535401609
+    },
+    {
+      "k": 396,
+      "localRimRadius": 4.327861697132948,
+      "firstAllowedRadius": 4.610000000226199,
+      "safeMargin_m": 0.2821383030932507
+    },
+    {
+      "k": 432,
+      "localRimRadius": 4.3269368368677465,
+      "firstAllowedRadius": 4.6100000001709915,
+      "safeMargin_m": 0.283063163303245
+    },
+    {
+      "k": 468,
+      "localRimRadius": 4.32675346065083,
+      "firstAllowedRadius": 4.610000000200943,
+      "safeMargin_m": 0.28324653955011225
+    },
+    {
+      "k": 504,
+      "localRimRadius": 4.327311428120963,
+      "firstAllowedRadius": 4.610000000189551,
+      "safeMargin_m": 0.28268857206858833
+    },
+    {
+      "k": 540,
+      "localRimRadius": 4.328611464857777,
+      "firstAllowedRadius": 4.6100000002594115,
+      "safeMargin_m": 0.2813885354016348
+    },
+    {
+      "k": 576,
+      "localRimRadius": 4.327861697132956,
+      "firstAllowedRadius": 4.6100000002262025,
+      "safeMargin_m": 0.2821383030932463
+    },
+    {
+      "k": 612,
+      "localRimRadius": 4.326936836867796,
+      "firstAllowedRadius": 4.610000000171018,
+      "safeMargin_m": 0.2830631633032219
+    },
+    {
+      "k": 648,
+      "localRimRadius": 4.326753460650807,
+      "firstAllowedRadius": 4.61000000020093,
+      "safeMargin_m": 0.2832465395501229
+    },
+    {
+      "k": 684,
+      "localRimRadius": 4.327311428120968,
+      "firstAllowedRadius": 4.6100000001895545,
+      "safeMargin_m": 0.28268857206858655
+    }
+  ]
+}

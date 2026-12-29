@@ -1,0 +1,462 @@
+{
+  "width": 1350,
+  "height": 875,
+  "mode": "fallback",
+  "success": true,
+  "profiles": [
+    [
+      "day",
+      "День"
+    ],
+    [
+      "night",
+      "Ночь"
+    ]
+  ],
+  "buildSha256": "4e1cdca8e95b220816600bcdb05a622f59d9f38d294b424f989c7a2068f03430",
+  "runs": [
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=alexander-square#alexander-square",
+      "title": "Аллея от проспекта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "6ed8a3083951972a62fe1d057539393727a57d7e481f4448729992d61b533b7e",
+      "overflow": false,
+      "pins": 1,
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(03).jpg",
+        "sha": "6da1ff68eba6b909c973ecb7d805812defc4204c51a3d7d03d62714ec745d242",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=alexander-square&angle=2#alexander-square",
+      "title": "Вся чаша",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "f8d6fdeae71537f630ea9d79f37fa22f161d5e30b0d3af6f97afda1c25713f34",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-2.jpg",
+        "sha256": "c7ce311602d6a38ab8c4071a960abc04d906bd25b4001d95642c57e267cc95f4",
+        "size": 148175
+      },
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80_%D1%83_%D1%87%D1%8D%D1%80%D0%B2%D0%B5%D0%BD%D1%96_2020_(01).jpg",
+        "sha": "8d3b14d26096fdbe3a65f26524981adfd077dadb3f74780efa11017d6a361186",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=alexander-square&angle=3#alexander-square",
+      "title": "Обе стороны крыльев",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "56f9e84caa38cb1558cd0222b5d0305cf13c528b74bf713a2e554b1372505f1d",
+      "overflow": false,
+      "pins": 1,
+      "rimLabelPx": {
+        "x": 153.21875,
+        "y": 618,
+        "width": 93.5625,
+        "height": 25
+      },
+      "shot": {
+        "file": "fallback-1350x875-day-view-3.jpg",
+        "sha256": "3a113f3062c4525750d2afe31af422c0b7d73684c1581b7e43c4d7ec86fa1e3d",
+        "size": 152368
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Boy_Playing_with_Swan_Sculpture-2.jpg",
+        "sha": "f5ce4e09c06e8f7ff2b3db102392df2b88e81c85d351fbf97fae83e30cc20214",
+        "w": 960,
+        "h": 1283
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": true
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=alexander-square&angle=4#alexander-square",
+      "title": "Вдоль борта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "e4ef9e59b29ee74796b637b0100e3dd97e208135d854dfbd594a137cb64affdc",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-4.jpg",
+        "sha256": "75bf296d5e72484884a87c20df18032d42e49985a1f0c8876bd81070894c541e",
+        "size": 145787
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(02).jpg",
+        "sha": "5d5c6569f7628b4edf4dcef52d9f307978caeb24a2dbc7745db0e7228af2009c",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=alexander-square&angle=5#alexander-square",
+      "title": "Клюв и раскрытое крыло",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "2d3a0bdf48a81502e9da975c1ca8f2ce197b34641e7d8330e1e05cb1953555ef",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-5.jpg",
+        "sha256": "465ab07ce548bc614413101d39521848e1d0c157867dd36cee7842379fdb28dd",
+        "size": 136492
+      },
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Boy_Playing_with_Swan_Sculpture-5.jpg",
+        "sha": "17785643022f550fcb9895f03b516a7e31fc7e90f2bd25b8aa207d8a8485968b",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=alexander-square&angle=6#alexander-square",
+      "title": "Отражение в воде",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "148b33f49f025973d7138b1ea65055254b57b7fad9e66e2cc4409787f43644ab",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-6.jpg",
+        "sha256": "eb6e40192166222553f93c31687a9a27b3f8ba8afeb512cb7d8afa7eb0173a27",
+        "size": 141721
+      },
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Boy_Playing_with_Swan_Sculpture-4.jpg",
+        "sha": "b5c19597e10b9a8d155517cb57656aa4a70df367d7c77d2a36cf27eebdfb6463",
+        "w": 960,
+        "h": 718
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=alexander-square&angle=7#alexander-square",
+      "title": "Выход к театру",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "4291fc993db8908418da22282cc08b7be7c69874d036cbf3ac5026e1a40b2cdf",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-day-view-7.jpg",
+        "sha256": "5cfa2c4d268492e3645b41a05f8ff5459b2400efe51e9dc26e35de23fe44cde8",
+        "size": 122830
+      },
+      "pin": 8,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupalauski_theatre_(Minsk)_%E2%80%94_side_view.jpg",
+        "sha": "04158972ca2f5f471e880f25dfbacfc6c9a374c72fe0edc2e70207238802da7c",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=alexander-square&angle=8#alexander-square",
+      "title": "Обратный взгляд на сквер",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "e7fb4c48da900ae61a3de339b050b86c82dc31ba061353d8a3758c6b143d7823",
+      "overflow": false,
+      "pins": 1,
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(04).jpg",
+        "sha": "9687e7952e46550f5c36e99c2eb1f9680504b0e11c819cbc7795beedecddc93d",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=alexander-square&time=night#alexander-square",
+      "title": "Аллея от проспекта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "73350978fbdd2451b8ff34469ef0f02fc4226608327c22c8240cb45db9763b33",
+      "overflow": false,
+      "pins": 1,
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(03).jpg",
+        "sha": "6da1ff68eba6b909c973ecb7d805812defc4204c51a3d7d03d62714ec745d242",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=alexander-square&time=night&angle=2#alexander-square",
+      "title": "Вся чаша",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "c0304188586f9f8e6ce7ebd0d9ca4b923739c1bc2bbeb4a992a0810ff4de932a",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-2.jpg",
+        "sha256": "d2a52abd2f483bfef786abfe59e6a96db224ab05b81cf08a47b49c8d4ade13ba",
+        "size": 112988
+      },
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80_%D1%83_%D1%87%D1%8D%D1%80%D0%B2%D0%B5%D0%BD%D1%96_2020_(01).jpg",
+        "sha": "8d3b14d26096fdbe3a65f26524981adfd077dadb3f74780efa11017d6a361186",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=alexander-square&time=night&angle=3#alexander-square",
+      "title": "Обе стороны крыльев",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "87c64577892b444f94b3e262adb884e41bd9167b4e8c2255eea005fa82f7b2cb",
+      "overflow": false,
+      "pins": 1,
+      "rimLabelPx": {
+        "x": 153.21875,
+        "y": 618,
+        "width": 93.5625,
+        "height": 25
+      },
+      "shot": {
+        "file": "fallback-1350x875-night-view-3.jpg",
+        "sha256": "146927789da13fd6903f6cfa62bb8adcaf26f55d5cefcd95cc38b1eb0db93aba",
+        "size": 121689
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Boy_Playing_with_Swan_Sculpture-2.jpg",
+        "sha": "f5ce4e09c06e8f7ff2b3db102392df2b88e81c85d351fbf97fae83e30cc20214",
+        "w": 960,
+        "h": 1283
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=alexander-square&time=night&angle=4#alexander-square",
+      "title": "Вдоль борта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "15346b2f8ffc0f40d7ad4fa1d61f0c08bf1aa3cba3c31923d76d4baa7ee17160",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-4.jpg",
+        "sha256": "f732ac77d0a60fd39bfc69077d1fa2bb8aca959b175b469b9c7a3388b322dd2a",
+        "size": 112505
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(02).jpg",
+        "sha": "5d5c6569f7628b4edf4dcef52d9f307978caeb24a2dbc7745db0e7228af2009c",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=alexander-square&time=night&angle=5#alexander-square",
+      "title": "Клюв и раскрытое крыло",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "1c2a55503c157e6d142c69342baadf9920cc4459b9edbedb342605526b62a95f",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-5.jpg",
+        "sha256": "be2803a86323c61d7e3c3ecfd1da88e5000f0dfdbd2578f5eda0e763c020a1e9",
+        "size": 114249
+      },
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Boy_Playing_with_Swan_Sculpture-5.jpg",
+        "sha": "17785643022f550fcb9895f03b516a7e31fc7e90f2bd25b8aa207d8a8485968b",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=alexander-square&time=night&angle=6#alexander-square",
+      "title": "Отражение в воде",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "209559fef0ddc704a4192011f23ac533edcfe72dcd49d402883c153a9c1b8174",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-6.jpg",
+        "sha256": "35c60f591b81f59f4220726984b5ccca6a370a9c237a04684fda47dcba6356bb",
+        "size": 114837
+      },
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Boy_Playing_with_Swan_Sculpture-4.jpg",
+        "sha": "b5c19597e10b9a8d155517cb57656aa4a70df367d7c77d2a36cf27eebdfb6463",
+        "w": 960,
+        "h": 718
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=alexander-square&time=night&angle=7#alexander-square",
+      "title": "Выход к театру",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "8c08cea139f4bb3609cd4a852617729e8db42ffd1d30c5f4982360864f94f34f",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-night-view-7.jpg",
+        "sha256": "b7c6bbb1b9cae9b3733412f710e8513cec4c9a3ab9cfee6a1e8042422e7e9096",
+        "size": 106660
+      },
+      "pin": 8,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupalauski_theatre_(Minsk)_%E2%80%94_side_view.jpg",
+        "sha": "04158972ca2f5f471e880f25dfbacfc6c9a374c72fe0edc2e70207238802da7c",
+        "w": 960,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=alexander-square&time=night&angle=8#alexander-square",
+      "title": "Обратный взгляд на сквер",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "cacbff4fb85999cd8b8564737e8a6c0746b946190da29e9172bb495068142e78",
+      "overflow": false,
+      "pins": 1,
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(04).jpg",
+        "sha": "9687e7952e46550f5c36e99c2eb1f9680504b0e11c819cbc7795beedecddc93d",
+        "w": 960,
+        "h": 720
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    }
+  ],
+  "errors": [],
+  "engine": "159.0.8154.112",
+  "renderer": null,
+  "routeBefore": {
+    "url": "?walk=alexander-square#alexander-square",
+    "d": 122.373084931598,
+    "phase": null,
+    "step": "Остановка 3 из 6",
+    "matrix": null,
+    "tile": "9954e81b33f402acc52f80bdb58ebdb4af4722a5cf87f1132d01224717990ad1"
+  },
+  "routeAfter": {
+    "url": "?walk=alexander-square#alexander-square",
+    "d": 122.373084931598,
+    "phase": null,
+    "step": "Остановка 3 из 6",
+    "matrix": null,
+    "tile": "9954e81b33f402acc52f80bdb58ebdb4af4722a5cf87f1132d01224717990ad1"
+  }
+}

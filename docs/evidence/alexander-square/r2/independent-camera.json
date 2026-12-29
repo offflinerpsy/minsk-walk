@@ -1,0 +1,142 @@
+{
+  "samples": 9600,
+  "failed": [],
+  "minRimToFeet_m": 0.3525633125327558,
+  "maxFloorJump_m": 0.0005563348240578136,
+  "profiles": [
+    {
+      "direction": [
+        4.7,
+        -0.263062641095764,
+        "from3"
+      ],
+      "samples": 800
+    },
+    {
+      "direction": [
+        4.7,
+        -0.263062641095764,
+        "from5"
+      ],
+      "samples": 800
+    },
+    {
+      "direction": [
+        5.2,
+        -0.263062641095764,
+        "from3"
+      ],
+      "samples": 800
+    },
+    {
+      "direction": [
+        5.2,
+        -0.263062641095764,
+        "from5"
+      ],
+      "samples": 800
+    },
+    {
+      "direction": [
+        6.1,
+        -0.263062641095764,
+        "from3"
+      ],
+      "samples": 800
+    },
+    {
+      "direction": [
+        6.1,
+        -0.263062641095764,
+        "from5"
+      ],
+      "samples": 800
+    },
+    {
+      "direction": [
+        4.7,
+        6.0201226660838225,
+        "from3"
+      ],
+      "samples": 800
+    },
+    {
+      "direction": [
+        4.7,
+        6.0201226660838225,
+        "from5"
+      ],
+      "samples": 800
+    },
+    {
+      "direction": [
+        5.2,
+        6.0201226660838225,
+        "from3"
+      ],
+      "samples": 800
+    },
+    {
+      "direction": [
+        5.2,
+        6.0201226660838225,
+        "from5"
+      ],
+      "samples": 800
+    },
+    {
+      "direction": [
+        6.1,
+        6.0201226660838225,
+        "from3"
+      ],
+      "samples": 800
+    },
+    {
+      "direction": [
+        6.1,
+        6.0201226660838225,
+        "from5"
+      ],
+      "samples": 800
+    }
+  ],
+  "views": {
+    "3": {
+      "position": [
+        394.4068,
+        620.7347
+      ],
+      "fittedRadial_m": 4.801991445705078,
+      "rimMeshClearance_m": 0.4720977385920043,
+      "blockedIntoStone": true,
+      "eyeLineClear": true,
+      "cameraShift_m": 5.972601638314744,
+      "targetHeightDiff_m": 0.7400000000000002
+    },
+    "5": {
+      "position": [
+        402.3143,
+        616.1364
+      ],
+      "fittedRadial_m": 4.681554357124756,
+      "rimMeshClearance_m": 0.3525633125327558,
+      "blockedIntoStone": true,
+      "eyeLineClear": true,
+      "cameraShift_m": 3.2311201540642203,
+      "targetHeightDiff_m": 0.20999999999999996
+    },
+    "6": {
+      "position": [
+        398.8,
+        625.19
+      ],
+      "fittedRadial_m": 7.945676056339352,
+      "rimMeshClearance_m": 3.599356014778247,
+      "blockedIntoStone": true,
+      "eyeLineClear": true,
+      "cameraShift_m": 0,
+      "targetHeightDiff_m": 0
+    }
+  }
+}

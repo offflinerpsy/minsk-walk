@@ -1,0 +1,139 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map.json?bbox=27.5598,53.8992,27.5638,53.9019",
+  "lengthM": 260.6945918059616,
+  "mappedPoints": 53,
+  "routeError": 0.00005098964980742505,
+  "routes": [
+    {
+      "dir": 1,
+      "offset": 0,
+      "steps": 5236,
+      "blocked": 0,
+      "minCentreDistanceM": 9.302387475718017,
+      "maxGroundJumpM": 0.0020742466403333992
+    },
+    {
+      "dir": 1,
+      "offset": -0.6,
+      "steps": 5236,
+      "blocked": 0,
+      "minCentreDistanceM": 9.53175525067702,
+      "maxGroundJumpM": 0.0020742466403333992
+    },
+    {
+      "dir": 1,
+      "offset": 0.6,
+      "steps": 5236,
+      "blocked": 0,
+      "minCentreDistanceM": 8.700123166290174,
+      "maxGroundJumpM": 0.002074246640336952
+    },
+    {
+      "dir": -1,
+      "offset": 0,
+      "steps": 5236,
+      "blocked": 0,
+      "minCentreDistanceM": 9.302387475718017,
+      "maxGroundJumpM": 0.0020742466403333992
+    },
+    {
+      "dir": -1,
+      "offset": -0.6,
+      "steps": 5236,
+      "blocked": 0,
+      "minCentreDistanceM": 8.700123166290174,
+      "maxGroundJumpM": 0.002074246640336952
+    },
+    {
+      "dir": -1,
+      "offset": 0.6,
+      "steps": 5236,
+      "blocked": 0,
+      "minCentreDistanceM": 9.482855790820299,
+      "maxGroundJumpM": 0.0020742466403333992
+    }
+  ],
+  "rimChecks": 720,
+  "blocked": {
+    "radial": 720,
+    "diagonal": 720
+  },
+  "bottomMarginM": 0.12606640000000624,
+  "mappedWallRadiusM": [
+    4.033792545087026,
+    4.434797032606608
+  ],
+  "wingVerticalSpanM": [
+    0.7045984864234924,
+    0.8451927602291107
+  ],
+  "triangulation": 64704,
+  "frogs": 6,
+  "dayDemoJetCount": 7,
+  "views": [
+    {
+      "title": "Аллея от проспекта",
+      "eyeM": 1.77,
+      "valid": true,
+      "minimumR": 50.21505543693136,
+      "directionDeg": 142.75646470616698,
+      "focusM": 1.4
+    },
+    {
+      "title": "Вся чаша",
+      "eyeM": 1.77,
+      "valid": true,
+      "minimumR": 13.056312836126697,
+      "directionDeg": 98.78003077100232,
+      "focusM": 1.25
+    },
+    {
+      "title": "Обе стороны крыльев",
+      "eyeM": 1.77,
+      "valid": true,
+      "minimumR": 4.801991445705078,
+      "directionDeg": 45.000000000000455,
+      "focusM": 2.45
+    },
+    {
+      "title": "Вдоль борта",
+      "eyeM": 1.77,
+      "valid": true,
+      "minimumR": 6.017613799091379,
+      "directionDeg": 100.38885781546975,
+      "focusM": 0.39
+    },
+    {
+      "title": "Клюв и раскрытое крыло",
+      "eyeM": 1.77,
+      "valid": true,
+      "minimumR": 4.681554357124756,
+      "directionDeg": 254.99957811476284,
+      "focusM": 2.45
+    },
+    {
+      "title": "Отражение в воде",
+      "eyeM": 1.77,
+      "valid": true,
+      "minimumR": 7.945676056339352,
+      "directionDeg": 352.0131879711151,
+      "focusM": 1.32
+    },
+    {
+      "title": "Выход к театру",
+      "eyeM": 1.77,
+      "valid": true,
+      "minimumR": 41.94844216926525,
+      "directionDeg": 210.80872429314707,
+      "focusM": 6.45
+    },
+    {
+      "title": "Обратный взгляд на сквер",
+      "eyeM": 1.77,
+      "valid": true,
+      "minimumR": 41.94844216926525,
+      "directionDeg": 344.04465197071517,
+      "focusM": 1.4
+    }
+  ]
+}
