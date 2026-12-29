@@ -1,0 +1,62 @@
+{
+  "station-stop": {
+    "issue": 8,
+    "pr": 65,
+    "head": "664a94bffb6516034c2fccc5a0b7bd0c48c00cfe",
+    "files": {
+      "src/additions/station-stop.js": "fe294efa4a26352dff927d473aec4585460d7621016175fee4040bf9132c264a",
+      "src/additions/station-stop-rider.js": "44ff7d518e94644ca73719a243df62661d7f06075c06dbe4ad0779007cfabc8e"
+    }
+  },
+  "independence": {
+    "issue": 51,
+    "pr": 53,
+    "head": "54f53d3efc831ccd3f4ba89e38eb12b42c5f8427",
+    "files": {
+      "src/avenue.js": "e581014c12a2be4f1ba299fe5aabb0681366e45067b11f2d57fc615956116c75",
+      "src/plazaFootprints.js": "8cab6d51e9ccb9705e558c32672e9b3b9e3c839f33faea435fbbdac519124ad0",
+      "src/geo.js": "a8328deaeb647ba1d264ac09adb586c875acdcdba469b72c91e295c933228bed",
+      "src/map.js": "5cdb17f4150fc8541b4af9e3526d064c7e9cbc5bc4c10c4235456a3323e472e9",
+      "data/visit-independence.json": "488975686dc8be32ea76e6080dd22605768cf94b8d10cd6404ff017c0fe9542b"
+    }
+  },
+  "post-office": {
+    "issue": 52,
+    "pr": 54,
+    "head": "1324394170651d68a4ff3d0ac88ad339c23d6393",
+    "files": {
+      "src/additions/post-office.js": "853c4720a678c2963b375e4cd4273264ca4ed5d19970e56a0830d15dfb534028",
+      "src/postOfficeGround.js": "d45cf5caa7d20cceb04d04e96ef1553a1cf7d9b13d131620e76aab3ae9b1c801",
+      "src/geo.js": "e0e07874693201d03ef823f939b5ba9e4d47fa3aac41fea198ea3c177959887a",
+      "src/world.js": "04d28dd4a982a072c3875acb4034ca89d94b4b2436b9167a1de09176199dbff2",
+      "src/main.js": "339f9c6590150de10021c7e3607dac2d06fee9a25a95c5314c48700fa47bc9f0",
+      "src/life.js": "b27158df353d215caf6ca5d657231d7e6e58ebb87605aa4a82536a752abd2973",
+      "src/visits.js": "4218c038d712fae734a4c2e247319d39e0f6b3bab9a987561ca67d196015e2c3",
+      "src/visits.css": "735e3e32a577b365b47135dee9bb3c96fa914e2e84bc6e0d90825a1e2f3b4da7",
+      "src/walkPanel.js": "c4bb7726608032c66464a42a3048dd9153838b59593d4861895f7bc62247bf33",
+      "data/places.json": "3ed7089e8435194d6d1fcc355cb2d2efa498fa3288f7313204af5c307fe23d4e",
+      "data/visit-post-office.json": "efe7c1d20950d76fc0891fa0d4ceefe5d7585eb9a6056a81358a96e34f2b8726"
+    }
+  },
+  "gum": {
+    "issue": 55,
+    "pr": 56,
+    "head": "47fcda9f443eec9e5318594aae4f01b4e1c14f9c",
+    "files": {
+      "src/avenue.js": "d52b93854b59b6bf5a7350b6169946fedf25f689563220c9e709fd5bc05344eb",
+      "src/gumSite.js": "c390f31e876a18df7809817c082fb855d0e02d6217338b5f7c318f7f7b14887d",
+      "src/geo.js": "42d5a3c05aefccf15062725d8e764bd6301bfd0f7c9b0697b6b00275ae27bf47",
+      "src/curbs.js": "3e69474cd7a8faf46a35b9d27caf91a0f48f77f45e5b7af5a85c047cfe1debfb",
+      "data/visit-gum.json": "45a3026bae631116e38d9ebe856c3fc3a48daf26fc0dfba06e7acbf3f70a5f9d"
+    }
+  },
+  "center-contract": {
+    "issue": 71,
+    "pr": 90,
+    "head": "67a9485a0c5ecea16d5a7e778ae2a79f51d7d40f",
+    "files": {
+      "preview/center/inputs.json": "f1b9165d2c96c8cfdead6378be4f07ed8997ac4863b1b077f1ae8d89dc08b62e",
+      "preview/center/compatibility.md": "ff9735969193aed276f4e9d83348c4af736c547786745235860b1c56f4f98b81"
+    }
+  }
+}

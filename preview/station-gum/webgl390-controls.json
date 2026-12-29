@@ -1,0 +1,66 @@
+{
+  "profile": [
+    390,
+    844
+  ],
+  "mode": "webgl",
+  "renderer": "Mesa llvmpipe",
+  "firstControlsMs": 27121,
+  "boxes": {
+    "button": {
+      "x": 16,
+      "y": 69.59375,
+      "width": 225.1875,
+      "height": 79,
+      "top": 69.59375,
+      "right": 241.1875,
+      "bottom": 148.59375,
+      "left": 16
+    },
+    "route": {
+      "x": 14,
+      "y": 595.5,
+      "width": 362,
+      "height": 224.5,
+      "top": 595.5,
+      "right": 376,
+      "bottom": 820,
+      "left": 14
+    }
+  },
+  "frameMs": [
+    266.7000000000007,
+    400,
+    799.8999999999978,
+    466.7000000000007,
+    199.90000000000146
+  ],
+  "liveCounters": {
+    "camera": [
+      -446.7,
+      19.434141759999992,
+      1732.605,
+      -0.32552201297811545,
+      -0.21759172757590836
+    ],
+    "draws": 77,
+    "triangles": 1155203,
+    "frames": 18,
+    "frameMs": 85,
+    "transport": {
+      "time": 1.1049999999999998,
+      "phase": "approach",
+      "cycle": 0,
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    }
+  },
+  "heap": {
+    "used": 105150668,
+    "total": 173928448
+  },
+  "p95FrameMs": 799.8999999999978,
+  "errors": [],
+  "blockedRequests": []
+}

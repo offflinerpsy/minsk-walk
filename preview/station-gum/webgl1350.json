@@ -1,0 +1,189 @@
+{
+  "profile": [
+    1350,
+    875
+  ],
+  "mode": "webgl",
+  "renderer": "Mesa llvmpipe",
+  "firstControlsMs": 23876,
+  "firstMotionMsAfterClick": 1316,
+  "forward": {
+    "hash": "#station-stop-preview",
+    "back": null,
+    "title": "Бобруйская · остановка МАЗ-203",
+    "metres": 0.75,
+    "view": [
+      -393.63537317682574,
+      20.38956818116307,
+      1770.0876381458663,
+      2.517989407330951,
+      0.09909460240809237
+    ],
+    "transport": {
+      "time": 0.951699999999997,
+      "phase": "approach",
+      "cycle": 0,
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    }
+  },
+  "back": {
+    "hash": "#station-stop-preview",
+    "back": null,
+    "title": "Бобруйская · остановка МАЗ-203",
+    "metres": 0,
+    "view": [
+      -393.63537317682574,
+      20.38956818116307,
+      1770.0876381458663,
+      -1.8193802022969814,
+      0.046363084642769364
+    ],
+    "transport": {
+      "time": 1.121699999999997,
+      "phase": "approach",
+      "cycle": 0,
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    }
+  },
+  "stationVisitFrozenTransport": {
+    "time": 1.67819999999999,
+    "phase": "approach",
+    "cycle": 0,
+    "speed": 5,
+    "opening": 0,
+    "boarded": 0
+  },
+  "returns": [
+    {
+      "id": "station",
+      "metres": 0,
+      "drift": 0,
+      "angle": "?previewStats=1&visit=station",
+      "photo": true
+    },
+    {
+      "id": "gates",
+      "metres": 1137.65119833062,
+      "drift": 0,
+      "angle": "?previewStats=1&visit=gates",
+      "photo": true
+    },
+    {
+      "id": "independence",
+      "metres": 2238.67363603496,
+      "drift": 0,
+      "angle": "?previewStats=1&visit=independence&angle=2",
+      "photo": true
+    },
+    {
+      "id": "post-office",
+      "metres": 2887.18105645252,
+      "drift": 0,
+      "angle": "?previewStats=1&visit=post-office&angle=2",
+      "photo": true
+    },
+    {
+      "id": "gum",
+      "metres": 3534.40528694147,
+      "drift": 0,
+      "angle": "?previewStats=1&visit=gum&angle=2",
+      "photo": true
+    }
+  ],
+  "parkedBoarding": {
+    "hash": "#station-stop-preview",
+    "back": null,
+    "title": "Бобруйская · остановка МАЗ-203",
+    "metres": 83.3002402901123,
+    "view": [
+      -446.7,
+      19.434141759999992,
+      1732.605,
+      -0.32552201297811545,
+      -0.21759172757590836
+    ],
+    "transport": {
+      "time": 8.431699999999985,
+      "phase": "boarding",
+      "cycle": 0,
+      "speed": 0,
+      "opening": 1,
+      "boarded": 0
+    }
+  },
+  "direct": true,
+  "frameMs": [
+    16.600000000000364,
+    366.6999999999989,
+    433.3000000000011,
+    400,
+    350,
+    399.8999999999978,
+    300.1000000000022,
+    349.8999999999978,
+    866.6000000000022,
+    516.7000000000007,
+    416.6999999999971,
+    416.6000000000022,
+    766.7000000000007,
+    416.59999999999854,
+    416.59999999999854,
+    366.7000000000007,
+    333.40000000000146,
+    366.59999999999854,
+    766.6000000000022,
+    616.5999999999985,
+    533.4000000000015,
+    350,
+    933.2999999999993,
+    533.2999999999993,
+    633.2999999999993,
+    1133.2999999999993,
+    583.3000000000029,
+    500,
+    350,
+    883.2999999999993,
+    450,
+    399.8999999999978,
+    466.6000000000022,
+    766.7000000000007,
+    1100,
+    416.59999999999854,
+    483.3000000000029,
+    650,
+    1566.5,
+    466.6999999999971
+  ],
+  "liveCounters": {
+    "camera": [
+      -339.5409,
+      22.29215407521279,
+      1086.9228,
+      2.9980880838115143,
+      0.09152246919786616
+    ],
+    "draws": 1,
+    "triangles": 1,
+    "frames": 43,
+    "frameMs": 85,
+    "transport": {
+      "time": 0,
+      "phase": "approach",
+      "cycle": 0,
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    }
+  },
+  "heap": {
+    "used": 81328620,
+    "total": 84455424
+  },
+  "p95FrameMs": 1100,
+  "errors": [],
+  "blockedRequests": []
+}

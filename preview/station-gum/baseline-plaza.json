@@ -1,0 +1,55 @@
+{
+  "scope": "Separate base Independence Square tunnel; not a route #85 seam or issue #16 exit",
+  "metres": 234.29156127523754,
+  "positionCountPerDirection": 2344,
+  "directions": [
+    {
+      "dir": 1,
+      "positions": 2344,
+      "underground": 1024,
+      "rejected": 0,
+      "wrong": 0,
+      "maxFloorError": 0,
+      "first": {
+        "XYZ": [
+          -521.12,
+          19.377360000000007,
+          1312.04
+        ],
+        "yaw": 2.0944746353956085
+      },
+      "last": {
+        "XYZ": [
+          -600,
+          20.906000000000002,
+          1204
+        ],
+        "yaw": -0.21866894587390673
+      }
+    },
+    {
+      "dir": -1,
+      "positions": 2344,
+      "underground": 1024,
+      "rejected": 0,
+      "wrong": 0,
+      "maxFloorError": 0,
+      "first": {
+        "XYZ": [
+          -600,
+          20.906000000000002,
+          1204
+        ],
+        "yaw": 2.922923707715854
+      },
+      "last": {
+        "XYZ": [
+          -521.12,
+          19.377360000000007,
+          1312.04
+        ],
+        "yaw": -1.0471180181942437
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "base": "e9c43e75ee9b2eb7f4756a231c21072d0e93bb36",
+  "verifiedBaseFilesWritten": 400,
+  "filesReadByInput": {
+    "8": 367,
+    "51": 385,
+    "52": 386,
+    "55": 385,
+    "71": 38
+  },
+  "pinned": {
+    "8": "664a94bffb6516034c2fccc5a0b7bd0c48c00cfe",
+    "51": "54f53d3efc831ccd3f4ba89e38eb12b42c5f8427",
+    "52": "1324394170651d68a4ff3d0ac88ad339c23d6393",
+    "55": "47fcda9f443eec9e5318594aae4f01b4e1c14f9c",
+    "71": "67a9485a0c5ecea16d5a7e778ae2a79f51d7d40f"
+  },
+  "archiveSHA256": "76d839132c8415026556dde6a62dda2df37cfef2e2b94dabb28a717cd680400f",
+  "noInputScriptsRun": true,
+  "disabledExitsIssue16": true
+}
