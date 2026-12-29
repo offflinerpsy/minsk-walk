@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-29",
+  "registryRows": 661,
+  "subobjects": 321,
+  "complexes": 41,
+  "distinctUnmodifiedRegistryCodes": 661,
+  "exactUnmodifiedMatches": 259,
+  "registryCodesWithoutExactOsmRef": 402,
+  "osmRefsWithoutExactRegistryCode": 26,
+  "distinctBaseCodesAfterStrippingSuffix": 386,
+  "osmRefCodes": 285,
+  "groupedBaseCodeMatches": 260,
+  "registryWithoutSameBaseOSMCode": 126,
+  "osmWithoutSameRegistryBaseCode": 25,
+  "sameCodeMultipleOSMIDs": {
+    "713В000245": [
+      "n5728269188",
+      "n12757777560",
+      "n12757777561",
+      "n12757777562",
+      "n12757777563",
+      "n12757777564"
+    ],
+    "713Г000018": [
+      "w35995630",
+      "w960686112"
+    ],
+    "713Г000021": [
+      "w35996168",
+      "w766153191"
+    ],
+    "713Г000028": [
+      "w53039845",
+      "w841498353"
+    ],
+    "713Г000359": [
+      "w25321285",
+      "r14953694"
+    ]
+  },
+  "duplicateRegistryCodes": {
+    "711Е000001": 139,
+    "713Г000287": 3,
+    "713Г000007": 5,
+    "712Г000010": 5,
+    "712Г000023": 3,
+    "713Ж000051": 4,
+    "713Г000053": 3,
+    "713Г000329": 4,
+    "712Г000064": 3,
+    "713Г000065": 5,
+    "712Г000080": 4,
+    "712Г000081": 5,
+    "713Г000104": 6,
+    "713Г000110": 13,
+    "713Г000143": 9,
+    "712Г000097": 7,
+    "712Г000185": 5,
+    "712Г000186": 6,
+    "713Г000192": 5,
+    "713Г000196": 3,
+    "712Г000197": 17,
+    "713Г000212": 15,
+    "713Г000362": 6,
+    "712Г000216": 2,
+    "712Г000235": 4,
+    "712Г000236": 2,
+    "712Г000238": 3,
+    "713Г000263": 4,
+    "712Г000266": 9,
+    "713Г000267": 5,
+    "712Г000279": 2
+  },
+  "verifiedExamples": [
+    {
+      "url": "https://heritage.gov.by/catalog/kastcel-sv-troitcy-sviatoga-rokha-na-zalatoi-gortcy",
+      "codes": [
+        "712Г000193"
+      ],
+      "matched": {
+        "712Г000193": [
+          "w25325882"
+        ]
+      }
+    },
+    {
+      "url": "https://heritage.gov.by/catalog/kompleks-kastcela-sv-symona-i-sv-aleny-u-mezhakh-agarodzhy-kastcel-sv-symona-i-sv-aleny-budynak-pliabani-vitrazhy-kastcela-sv-symona-i-sv-aleny-memaryialnaia-kampazitcyia-zvon-nagasaki",
+      "codes": [
+        "712Г000227",
+        "713Г000382",
+        "713Ж000383",
+        "712Г000381",
+        "713Ж000384"
+      ],
+      "matched": {
+        "712Г000227": [],
+        "713Г000382": [
+          "w25387538"
+        ],
+        "713Ж000383": [],
+        "712Г000381": [],
+        "713Ж000384": [
+          "n462269275"
+        ]
+      }
+    },
+    {
+      "url": "https://heritage.gov.by/catalog/budynak-natcyianalnaga-akademichnaga-teatra-imia-ianki-kupaly-275",
+      "codes": [
+        "713Г000275"
+      ],
+      "matched": {
+        "713Г000275": [
+          "w25327619"
+        ]
+      }
+    },
+    {
+      "url": "https://heritage.gov.by/catalog/kompleks-kastcela-sv-symona-i-sv-aleny-u-mezhakh-agarodzhy-kastcel-sv-symona-i-sv-aleny",
+      "codes": [
+        "712Г000381",
+        "712Г000227"
+      ],
+      "matched": {
+        "712Г000381": [],
+        "712Г000227": []
+      }
+    },
+    {
+      "url": "https://heritage.gov.by/catalog/kompleks-kastcela-sv-symona-i-sv-aleny-u-mezhakh-agarodzhy-budynak-pliabani",
+      "codes": [
+        "713Г000382",
+        "712Г000227"
+      ],
+      "matched": {
+        "713Г000382": [
+          "w25387538"
+        ],
+        "712Г000227": []
+      }
+    },
+    {
+      "url": "https://heritage.gov.by/catalog/kompleks-kastcela-sv-symona-i-sv-aleny-u-mezhakh-agarodzhy-vitrazhy-kastcela-sv-symona-i-sv-aleny",
+      "codes": [
+        "713Ж000383",
+        "712Г000227"
+      ],
+      "matched": {
+        "713Ж000383": [],
+        "712Г000227": []
+      }
+    },
+    {
+      "url": "https://heritage.gov.by/catalog/kompleks-kastcela-sv-symona-i-sv-aleny-u-mezhakh-agarodzhy-memaryialnaia-kampazitcyia-zvon-nagasaki",
+      "codes": [
+        "713Ж000384",
+        "712Г000227"
+      ],
+      "matched": {
+        "713Ж000384": [
+          "n462269275"
+        ],
+        "712Г000227": []
+      }
+    }
+  ]
+}

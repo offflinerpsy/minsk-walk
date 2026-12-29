@@ -1,0 +1,36 @@
+[
+  {
+    "a": [
+      "old-town"
+    ],
+    "b": [
+      "avenue",
+      "plaza"
+    ],
+    "straightLineLowerBoundM": 386.81,
+    "candidateMeters": [
+      [
+        -84.96,
+        369.55
+      ],
+      [
+        263.75,
+        536.95
+      ]
+    ],
+    "places": [
+      "bridge",
+      "gum",
+      "holy-spirit",
+      "independence",
+      "island",
+      "october",
+      "post-office",
+      "red-church",
+      "town-hall",
+      "trinity",
+      "zybitskaya"
+    ],
+    "count": 11
+  }
+]

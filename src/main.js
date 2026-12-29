@@ -1,3 +1,4 @@
+import {createCityCoverage} from './coverage79.js'
 import { visitPanel } from './visits.js'
 import { readVisit, visitFor, visitPoster } from './visitData.js'
 import { tracks } from './trail.js'
@@ -132,7 +133,7 @@ function tick(now) {
   if (!reel) return
   const elapsed = Math.max(0, now - reel.last)
   reel.last = now
-  if (reel.playing && !document.hidden && !dialog.open && $('atlas').hidden && $('results').hidden) {
+  if (reel.playing && !$('city79').open && !document.hidden && !dialog.open && $('atlas').hidden && $('results').hidden) {
     reel.ms += Math.min(500, elapsed)
     if (reel.ms >= 10000) {
       if (reel.idx === reel.tour.shots.length - 1) {
@@ -352,6 +353,7 @@ function about() {
 }
 $('help').onclick = about
 $('read').onclick = story
+const cityCoverage = createCityCoverage((id)=>{const v=visitFor(id);if(v)portal.open(v)})
 const map = atlas((p) => select(p), jump)
 const trail = walkPanel({
   map,
@@ -539,7 +541,7 @@ $('tour').onclick = () => {
   route = {
     next: performance.now() + 11500,
     id: setInterval(() => {
-      if (document.hidden || dialog.open || !$('atlas').hidden || !$('results').hidden) {
+      if (document.hidden || $('city79').open || dialog.open || !$('atlas').hidden || !$('results').hidden) {
         route.next = performance.now() + 11000
         return
       }
@@ -639,6 +641,7 @@ function results() {
       list.append(node)
     }
   }
+  if(q){const all=document.createElement('button');all.textContent='Искать во всём Минске: '+query.value.trim();all.onclick=()=>{const phrase=query.value.trim();endSearch();cityCoverage.open(phrase)};list.append(all)}
   if (!list.children.length) list.innerHTML = '<p>Совпадений нет. Попробуйте другое название.</p>'
 }
 function endSearch() {
@@ -705,7 +708,7 @@ stick.onlostpointercapture = () => {
   stick.firstElementChild.style.transform = ''
 }
 addEventListener('keydown', (e) => {
-  if (dialog.open || e.metaKey || e.ctrlKey || e.altKey) return
+  if ($('city79').open || dialog.open || e.metaKey || e.ctrlKey || e.altKey) return
   if (portal.active) return portal.key(e)
   if (e.code === 'Escape') {
     if ($('atlas').hidden && $('results').hidden) {

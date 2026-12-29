@@ -275,8 +275,14 @@ export function startWorld(canvas, frame, ready, offline = false) {
   const axis = (a, b) => Number(!!keys[a]) - Number(!!keys[b])
   // Hold the backdrop once the modal covers it. Keep rAF responsive to closing,
   // a resize or the arrival of a sky texture without drawing the whole city.
-  const modal = document.getElementById('dialog')
+  const modal = document.getElementById('dialog'), cityModal = document.getElementById('city79')
   function update(now) {
+    if (cityModal?.open && !ready) {
+      // A city index record is never a 3D teleport. Pause the flight clock as well.
+      if (trip) trip.start += Math.max(0, now-last)
+      last=now
+      return
+    }
     if (!offline) {
       const hold =
         (modal?.open || document.body.classList.contains('photoVisit')) &&
