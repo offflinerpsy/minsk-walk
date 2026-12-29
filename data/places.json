@@ -171,6 +171,32 @@
     ]
   },
   {
+    "id": "kupala-theatre",
+    "title": "Купаловский театр",
+    "lat": 53.9005418,
+    "lon": 27.5627238,
+    "address": "Улица Энгельса, 7",
+    "district": "Александровский сквер",
+    "aliases": [
+      "Театр Янки Купалы",
+      "Купалаўскі тэатр",
+      "Национальный академический театр имени Янки Купалы",
+      "Yanka Kupala Theatre"
+    ],
+    "text": "Пешком от Александровского сквера вдоль театрального крыла к парадной двери и обратно. Сравните, как высокая сценическая часть уступает место балкону и фронтону на повороте. Осмотр только снаружи.",
+    "sources": [
+      "https://kupalauski.by/teatr/gistoryya/",
+      "https://ais.by/story/11797",
+      "https://kupalauski.by/teatr/tekhnichnaya-infarmatsyya/"
+    ],
+    "photo": "photos/kupala-theatre.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Minsk_Engelsa7_001_1557.jpg",
+    "photoCredit": "Ludvig14 · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoTitle": "Парадный фасад по оси",
+    "photoAlt": "Уличный вид Ludvig14: фронтон, балкон, башни-объёмы за фасадом и тройная композиция ризалита."
+  },
+  {
     "id": "victory",
     "title": "Площадь Победы",
     "lat": 53.908673,

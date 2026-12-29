@@ -86,3 +86,7 @@
 **Видео**
 
 - [Ворота Минска · белорусские башни-близнецы](<https://www.youtube.com/watch?v=IyZkAa9t_qk>) · Андрей Захаренко · 2025
+
+## Купаловский театр · №61
+
+[История театра](https://kupalauski.by/teatr/gistoryya/) · [Архитектурный проект](https://ais.by/story/11797) · [OpenStreetMap, здание](https://www.openstreetmap.org/way/25327619) · [OpenStreetMap, стык со сквером](https://www.openstreetmap.org/node/457364563) · [сводка, фотопары и лицензии](docs/kupala-theatre.md).

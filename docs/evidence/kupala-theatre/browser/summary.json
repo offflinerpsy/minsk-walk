@@ -1,0 +1,72 @@
+[
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "mode": "fallback",
+    "browser": "159.0.8154.112",
+    "gpu": null,
+    "poses": 16,
+    "photopairs": 16,
+    "labeledScreenshots": 16,
+    "returnMetres": 20.5296642489471,
+    "matrixDelta": null,
+    "routeExact": true,
+    "focusedClickAndKey": 10
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "mode": "webgl",
+    "browser": "159.0.8154.112",
+    "gpu": {
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+    },
+    "poses": 16,
+    "photopairs": 16,
+    "labeledScreenshots": 12,
+    "returnMetres": 0,
+    "matrixDelta": 0.0,
+    "routeExact": true,
+    "focusedClickAndKey": 4
+  },
+  {
+    "viewport": [
+      1350,
+      875
+    ],
+    "mode": "fallback",
+    "browser": "159.0.8154.112",
+    "gpu": null,
+    "poses": 16,
+    "photopairs": 16,
+    "labeledScreenshots": 16,
+    "returnMetres": 20.5296642489471,
+    "matrixDelta": null,
+    "routeExact": true,
+    "focusedClickAndKey": 10
+  },
+  {
+    "viewport": [
+      1350,
+      875
+    ],
+    "mode": "webgl",
+    "browser": "159.0.8154.112",
+    "gpu": {
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+    },
+    "poses": 16,
+    "photopairs": 16,
+    "labeledScreenshots": 12,
+    "returnMetres": 54.4602079390383,
+    "matrixDelta": 0.0,
+    "routeExact": true,
+    "focusedClickAndKey": 4
+  }
+]

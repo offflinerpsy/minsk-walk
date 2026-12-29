@@ -1,0 +1,2239 @@
+{
+  "buildSHA256": "afe460cbb9ed5a3e32f3b18376e017bc47c7d7adf5aa688369fb134796c649ff",
+  "offlineBuildSHA256": "224c8258a2f5e1b181991713638b5650ab2d67f5a1fe353abebfca0519411f80",
+  "artifactVariant": "local web index generated in SAME npm build; public assets, code, CSS and fonts verified against offline bytes; loopback only",
+  "slug": "kupala-theatre",
+  "width": 1350,
+  "height": 875,
+  "renderer": "webgl",
+  "runs": [
+    {
+      "url": "?visit=kupala-theatre#kupala-theatre",
+      "angle": "1",
+      "title": "Перепад кровли с юго-востока",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        585.765625,
+        918,
+        289.234375
+      ],
+      "labels": [
+        {
+          "s": "Крыша → к окнам",
+          "to": "2",
+          "pos": [
+            534,
+            359,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9274646043777466,
+        0.053299397230148315,
+        0.3700926899909973,
+        0,
+        1.3877787807814457e-17,
+        0.9897882342338562,
+        -0.142545685172081,
+        0,
+        -0.3739109933376312,
+        0.13220608234405518,
+        0.9179935455322266,
+        0,
+        -96.38961791992188,
+        -148.62368774414062,
+        -877.4307861328125,
+        1
+      ],
+      "projectionMatrix": [
+        4.625850200653076,
+        0,
+        0,
+        0,
+        0,
+        4.853178024291992,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 69,
+      "maxPositionErrorXZ": 6.283758520786397e-06,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-01-day-webgl-1350x875.jpg",
+        "bytes": 158858,
+        "sha256": "94aa0f261bd38cdc22db73f39e9254a4e94623932076ddc2843848e26b99ddc1",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "src": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_01.jpg",
+        "credit": "Восточное крыло с улицы\nBladyniec · 2016 · CC BY-SA 4.0\n\nБолее дальний вид Bladyniec со стороны улицы: верхний конёк, меньшая крыша и три сандрика на короткой стене. GPS снимка не установлен надёжно, точки игры взяты с OSM-дорожек.",
+        "counter": "ФОТО · 09 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Более дальний косой кадр восточной стороны. Справа видно крыло со стороны Александровского сквера.",
+        "sha256": "90b6f1657aa2850a8ef6f3fa577a131fde63381367fefb26529c07420848bf2e",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Bladyniec",
+            "href": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_01.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/kupala-east-wing.jpg"
+      },
+      "markerActivationTo": 2,
+      "allMarkerTargets": [
+        {
+          "label": "Крыша → к окнам",
+          "to": 2
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&angle=2#kupala-theatre",
+      "angle": "2",
+      "title": "Три сандрика на коротком крыле",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        585.765625,
+        918,
+        289.234375
+      ],
+      "labels": [
+        {
+          "s": "Сандрик",
+          "to": "3",
+          "pos": [
+            569,
+            387,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.260028213262558,
+        0.32142186164855957,
+        0.9105346202850342,
+        0,
+        2.7755575615628914e-17,
+        0.9429718852043152,
+        -0.33287233114242554,
+        0,
+        -0.9656010270118713,
+        -0.08655619621276855,
+        -0.2451993077993393,
+        0,
+        789.6351318359375,
+        -90.75314331054688,
+        -188.2861785888672,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 83,
+      "maxPositionErrorXZ": 1.1348973500093365e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-02-day-webgl-1350x875.jpg",
+        "bytes": 157460,
+        "sha256": "c05d2fb88d37d8d5f3ff20cfb8efc0be92c467728065166746c35fd6a8076315",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photoScreen": {
+        "file": "kupala-theatre-02-photo-webgl-1350x875.jpg",
+        "bytes": 158435,
+        "sha256": "48917ad6f2548dd1dd8d3f0365d6f080adf9953302f68d88deba89c2c3944fdd",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 813,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_01.jpg",
+        "credit": "Восточное крыло с улицы\nBladyniec · 2016 · CC BY-SA 4.0\n\nВырезка фото Bladyniec с юго-востока, не точная позиция камеры. 2 — дальний из трёх треугольных сандриков над окнами среднего яруса короткой восточной стены. 1 — отдельная высокая кровля: сравните её с видом 1, а не из-под стены.\n\nОригинал в полном размере · нужна сеть",
+        "counter": "ФОТООРИЕНТИР · ВЫРЕЗКА · 09 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Yanka_Kupala_National_Academic_Theatre_01.jpg",
+        "originalText": "Оригинал в полном размере · нужна сеть",
+        "alt": "Восточное крыло: стрелка 1 указывает на более высокий сценический объём, стрелка 2 — на треугольное оконное обрамление.",
+        "sha256": "c310841204655bf9ad5d23fd731e54a2c1305e3c6a68f7a366e7f9b2b021dbfb",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Bladyniec",
+            "href": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_01.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          {
+            "text": "Оригинал в полном размере · нужна сеть",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Yanka_Kupala_National_Academic_Theatre_01.jpg"
+          }
+        ],
+        "asset": "gallery/kupala-east-wing-detail.jpg"
+      },
+      "markerActivationTo": 3,
+      "allMarkerTargets": [
+        {
+          "label": "Сандрик",
+          "to": 3
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&angle=3#kupala-theatre",
+      "angle": "3",
+      "title": "Фасад раскрывается за углом",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Парадная дверь",
+          "to": "6",
+          "pos": [
+            438,
+            517,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.6301224827766418,
+        0.1451357901096344,
+        0.7628114223480225,
+        0,
+        2.7755575615628914e-17,
+        0.9823768138885498,
+        -0.18691124022006989,
+        0,
+        -0.7764957547187805,
+        0.11777697503566742,
+        0.6190177202224731,
+        0,
+        321.1860656738281,
+        -167.22708129882812,
+        -757.1332397460938,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 101,
+      "maxPositionErrorXZ": 4.382417327011461e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-03-day-webgl-1350x875.jpg",
+        "bytes": 167932,
+        "sha256": "2025a35f43625587c42f09c0cc329ad6a1bdd5451d0ae23133a16f2e40bce107",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "src": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_02.jpg",
+        "credit": "Фасад под углом со стороны сквера\nBladyniec · 2016 · CC BY-SA 4.0\n\nСопоставьте появление выступа и балкона при повороте.",
+        "counter": "ФОТО · 04 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Сопоставьте появление выступа и балкона при повороте.",
+        "sha256": "684eca7b3ddee10312a78a5c58e9d6ed3aa4966a39f426c89cffad1f173f25dd",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Bladyniec",
+            "href": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_02.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/kupala-east.jpg"
+      },
+      "pointerAndKeyboardTo": "6",
+      "allMarkerTargets": [
+        {
+          "label": "Парадная дверь",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&angle=4#kupala-theatre",
+      "angle": "4",
+      "title": "С противоположной диагонали",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Взгляд по оси",
+          "to": "5",
+          "pos": [
+            470,
+            421,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.8555132746696472,
+        -0.09796144813299179,
+        -0.5084295868873596,
+        0,
+        2.7755575615628914e-17,
+        0.9819395542144775,
+        -0.18919478356838226,
+        0,
+        0.5177809000015259,
+        0.16185864806175232,
+        0.8400623202323914,
+        0,
+        -691.1782836914062,
+        -107.18463134765625,
+        -438.3285827636719,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 113,
+      "maxPositionErrorXZ": 1.4907573685106811e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-04-day-webgl-1350x875.jpg",
+        "bytes": 162539,
+        "sha256": "420f55de3f79ee45fb0749d441738eb2ddf1cb59ddf356babdfde30d5a5b54f1",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 600,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%98%D0%9D%D0%A1%D0%9A._%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%AF%D0%9D%D0%9A%D0%98_%D0%9A%D0%A3%D0%9F%D0%90%D0%9B%D0%AB..jpg",
+        "credit": "Западная диагональ после реконструкции\nJurasikt · 2013 · CC BY 3.0\n\nДействительный западный взгляд вскоре после реконструкции. Модель с общедоступного тротуара, без обещания точно той же точки.",
+        "counter": "ФОТО · 03 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Крыло и парадный фасад с западной стороны, фото 26 мая 2013 года.",
+        "sha256": "c057adafc09f089cce164ff806952d0947f3096eb0769c0d29b96b511d172aba",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Jurasikt",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%98%D0%9D%D0%A1%D0%9A._%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%AF%D0%9D%D0%9A%D0%98_%D0%9A%D0%A3%D0%9F%D0%90%D0%9B%D0%AB..jpg"
+          },
+          {
+            "text": "CC BY 3.0",
+            "href": "https://creativecommons.org/licenses/by/3.0"
+          }
+        ],
+        "asset": "gallery/kupala-west.jpg"
+      },
+      "markerActivationTo": 5,
+      "allMarkerTargets": [
+        {
+          "label": "Взгляд по оси",
+          "to": 5
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&angle=5#kupala-theatre",
+      "angle": "5",
+      "title": "Парадный фасад по оси",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Балкон и капители",
+          "to": "7",
+          "pos": [
+            430,
+            413,
+            42,
+            42
+          ]
+        },
+        {
+          "s": "Порог",
+          "to": "6",
+          "pos": [
+            438,
+            514,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9860382080078125,
+        -0.029523052275180817,
+        -0.16388116776943207,
+        0,
+        -3.469446951953614e-18,
+        0.9841577410697937,
+        -0.17729516327381134,
+        0,
+        0.16651920974254608,
+        0.17481981217861176,
+        0.9704171419143677,
+        0,
+        -490.49334716796875,
+        -144.12509155273438,
+        -674.6361694335938,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 128,
+      "maxPositionErrorXZ": 1.1840686236953088e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-05-day-webgl-1350x875.jpg",
+        "bytes": 155272,
+        "sha256": "532b84953880bc3e3bb44586a526b727ab0be4d05e82431557fe88b3c2110cc7",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Engelsa7_001_1557.jpg",
+        "credit": "Купаловский театр\nLudvig14 · CC BY-SA 4.0\n\nУличный вид Ludvig14: фронтон, балкон, башни-объёмы за фасадом и тройная композиция ризалита.",
+        "counter": "ФОТО · 01 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Уличный вид Ludvig14: фронтон, балкон, башни-объёмы за фасадом и тройная композиция ризалита.",
+        "sha256": "2a2de39ea8157f9308c35375bb8449e638aa522b2c05b5b71e88dfcebe29d937",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Ludvig14",
+            "href": "https://commons.wikimedia.org/wiki/File:Minsk_Engelsa7_001_1557.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "photos/kupala-theatre.jpg"
+      },
+      "markerActivationTo": 7,
+      "allMarkerTargets": [
+        {
+          "label": "Балкон и капители",
+          "to": 7
+        },
+        {
+          "label": "Порог",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&angle=6#kupala-theatre",
+      "angle": "6",
+      "title": "Портик, откосы и ступень",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Козырёк и балкон",
+          "to": "7",
+          "pos": [
+            409,
+            298,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9598791003227234,
+        0.02411552518606186,
+        0.27937522530555725,
+        0,
+        3.469446951953614e-18,
+        0.996295154094696,
+        -0.08599968254566193,
+        0,
+        -0.2804141342639923,
+        0.08254929631948471,
+        0.9563229084014893,
+        0,
+        -159.40367126464844,
+        -91.57115173339844,
+        -796.9691772460938,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 143,
+      "maxPositionErrorXZ": 3.208411470152523e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-06-day-webgl-1350x875.jpg",
+        "bytes": 183893,
+        "sha256": "956bd213b955a204761932b299cff99e8ac763937dce03813eb8943f6142e5a3",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A3_%D1%87%D0%B0%D1%81_%D0%95%D1%9E%D1%80%D0%B0%D0%B3%D1%83%D0%BB%D1%8C%D0%BD%D1%8F%D1%9E_(57).jpg",
+        "credit": "Парадная дверь, откосы и плита\nЧаховіч Уладзіслаў · 2019 · CC BY-SA 3.0\n\nКрупная фотография 2019 года показывает глухие деревянные створки, каменный порог, мат, ковку и глубину откосов.",
+        "counter": "ФОТО · 05 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Крупная фотография 2019 года показывает глухие деревянные створки, каменный порог, мат, ковку и глубину откосов.",
+        "sha256": "b8a521a607fd265c4dbcf4ac7dc17d6fa38aa17be7effdd904f67a777688decf",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A3_%D1%87%D0%B0%D1%81_%D0%95%D1%9E%D1%80%D0%B0%D0%B3%D1%83%D0%BB%D1%8C%D0%BD%D1%8F%D1%9E_(57).jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        ],
+        "asset": "gallery/kupala-door.jpg"
+      },
+      "markerActivationTo": 7,
+      "allMarkerTargets": [
+        {
+          "label": "Козырёк и балкон",
+          "to": 7
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&angle=7#kupala-theatre",
+      "angle": "7",
+      "title": "Вверх к балкону",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Ниже — к дверям",
+          "to": "6",
+          "pos": [
+            445,
+            466,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.98036128282547,
+        -0.10192509740591049,
+        -0.1688283234834671,
+        0,
+        1.3877787807814457e-17,
+        0.8560845851898193,
+        -0.5168357491493225,
+        0,
+        0.19720986485481262,
+        0.506685733795166,
+        0.8392722010612488,
+        0,
+        -510.31280517578125,
+        -350.0121154785156,
+        -535.9522705078125,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 155,
+      "maxPositionErrorXZ": 2.8274954789990906e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-07-day-webgl-1350x875.jpg",
+        "bytes": 171900,
+        "sha256": "313a09d2fceb95d8cef3979e256791b90adc3095de93ed6fbf3ccf5ae5960f99",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "src": "https://commons.wikimedia.org/wiki/File:2019_07_17_16_52_IMG_4820.jpg",
+        "credit": "Балкон, капители и люнет\nNcsosman · 2019 · CC BY-SA 4.0\n\nНизкая точка по оси: три окна, три круглых проёма и лира в навершии; никаких надписей не добавлено.",
+        "counter": "ФОТО · 06 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Низкая точка по оси: три окна, три круглых проёма и лира в навершии; никаких надписей не добавлено.",
+        "sha256": "29acdf0f4594005c2823ce77d33dc9a1e01bbc6099b96315a807977067b29d61",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Ncsosman",
+            "href": "https://commons.wikimedia.org/wiki/File:2019_07_17_16_52_IMG_4820.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/kupala-up.jpg"
+      },
+      "markerActivationTo": 6,
+      "allMarkerTargets": [
+        {
+          "label": "Ниже — к дверям",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&angle=8#kupala-theatre",
+      "angle": "8",
+      "title": "Взгляд обратно в сквер",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Обратно к крылу",
+          "to": "1",
+          "pos": [
+            440,
+            411,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9614761471748352,
+        -0.004557998850941658,
+        0.27485063672065735,
+        0,
+        8.673617379884035e-19,
+        0.9998624920845032,
+        0.01658126898109913,
+        0,
+        -0.27488842606544495,
+        -0.015942493453621864,
+        0.9613439440727234,
+        0,
+        -212.7675018310547,
+        -10.719281196594238,
+        -744.9486083984375,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 171,
+      "maxPositionErrorXZ": 2.5709410065368354e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-08-day-webgl-1350x875.jpg",
+        "bytes": 183548,
+        "sha256": "1f978d344a6011ebee2fc53a4c2b57e93596ead2cd05055cddd3da465f542573",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(04).jpg",
+        "credit": "Обратный ориентир в сквере\nЧаховіч Уладзіслаў · 2018 · CC BY-SA 3.0\n\nСнимок из сквера, не совпадает с точкой стояния; помогает узнать фонтан и дорожки.",
+        "counter": "ФОТО · 07 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Снимок из сквера, не совпадает с точкой стояния; помогает узнать фонтан и дорожки.",
+        "sha256": "0402a460015841f25958c6ee8ceb82a4302278000dc9bf9107921e962e128b14",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(04).jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        ],
+        "asset": "gallery/kupala-park.jpg"
+      },
+      "pointerAndKeyboardTo": "1",
+      "allMarkerTargets": [
+        {
+          "label": "Обратно к крылу",
+          "to": 1
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&time=night#kupala-theatre",
+      "angle": "1",
+      "title": "Перепад кровли с юго-востока",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        585.765625,
+        918,
+        289.234375
+      ],
+      "labels": [
+        {
+          "s": "Крыша → к окнам",
+          "to": "2",
+          "pos": [
+            534,
+            359,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9274646043777466,
+        0.053299397230148315,
+        0.3700926899909973,
+        0,
+        1.3877787807814457e-17,
+        0.9897882342338562,
+        -0.142545685172081,
+        0,
+        -0.3739109933376312,
+        0.13220608234405518,
+        0.9179935455322266,
+        0,
+        -96.38961791992188,
+        -148.62368774414062,
+        -877.4307861328125,
+        1
+      ],
+      "projectionMatrix": [
+        4.625850200653076,
+        0,
+        0,
+        0,
+        0,
+        4.853178024291992,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 185,
+      "maxPositionErrorXZ": 6.283758520786397e-06,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-01-night-webgl-1350x875.jpg",
+        "bytes": 131374,
+        "sha256": "5b5c8dfd454e89c2a7303d36164a3007ede39cd5e3455c6525d923ee2eabec4b",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "src": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_01.jpg",
+        "credit": "Восточное крыло с улицы\nBladyniec · 2016 · CC BY-SA 4.0\n\nБолее дальний вид Bladyniec со стороны улицы: верхний конёк, меньшая крыша и три сандрика на короткой стене. GPS снимка не установлен надёжно, точки игры взяты с OSM-дорожек.",
+        "counter": "ФОТО · 09 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Более дальний косой кадр восточной стороны. Справа видно крыло со стороны Александровского сквера.",
+        "sha256": "90b6f1657aa2850a8ef6f3fa577a131fde63381367fefb26529c07420848bf2e",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Bladyniec",
+            "href": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_01.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/kupala-east-wing.jpg"
+      },
+      "markerActivationTo": 2,
+      "allMarkerTargets": [
+        {
+          "label": "Крыша → к окнам",
+          "to": 2
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&time=night&angle=2#kupala-theatre",
+      "angle": "2",
+      "title": "Три сандрика на коротком крыле",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        585.765625,
+        918,
+        289.234375
+      ],
+      "labels": [
+        {
+          "s": "Сандрик",
+          "to": "3",
+          "pos": [
+            569,
+            387,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        -0.260028213262558,
+        0.32142186164855957,
+        0.9105346202850342,
+        0,
+        2.7755575615628914e-17,
+        0.9429718852043152,
+        -0.33287233114242554,
+        0,
+        -0.9656010270118713,
+        -0.08655619621276855,
+        -0.2451993077993393,
+        0,
+        789.6351318359375,
+        -90.75314331054688,
+        -188.2861785888672,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 199,
+      "maxPositionErrorXZ": 1.1348973500093365e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-02-night-webgl-1350x875.jpg",
+        "bytes": 131898,
+        "sha256": "2c8b8985ad6bc0c7f6db957a6d0225cb537cdb84b114ef99d99dffbb023f11fa",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 813,
+        "height": 1000,
+        "src": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_01.jpg",
+        "credit": "Восточное крыло с улицы\nBladyniec · 2016 · CC BY-SA 4.0\n\nВырезка фото Bladyniec с юго-востока, не точная позиция камеры. 2 — дальний из трёх треугольных сандриков над окнами среднего яруса короткой восточной стены. 1 — отдельная высокая кровля: сравните её с видом 1, а не из-под стены.\n\nОригинал в полном размере · нужна сеть",
+        "counter": "ФОТООРИЕНТИР · ВЫРЕЗКА · 09 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Yanka_Kupala_National_Academic_Theatre_01.jpg",
+        "originalText": "Оригинал в полном размере · нужна сеть",
+        "alt": "Восточное крыло: стрелка 1 указывает на более высокий сценический объём, стрелка 2 — на треугольное оконное обрамление.",
+        "sha256": "c310841204655bf9ad5d23fd731e54a2c1305e3c6a68f7a366e7f9b2b021dbfb",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Bladyniec",
+            "href": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_01.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          },
+          {
+            "text": "Оригинал в полном размере · нужна сеть",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Yanka_Kupala_National_Academic_Theatre_01.jpg"
+          }
+        ],
+        "asset": "gallery/kupala-east-wing-detail.jpg"
+      },
+      "markerActivationTo": 3,
+      "allMarkerTargets": [
+        {
+          "label": "Сандрик",
+          "to": 3
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&time=night&angle=3#kupala-theatre",
+      "angle": "3",
+      "title": "Фасад раскрывается за углом",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Парадная дверь",
+          "to": "6",
+          "pos": [
+            438,
+            517,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.6301224827766418,
+        0.1451357901096344,
+        0.7628114223480225,
+        0,
+        2.7755575615628914e-17,
+        0.9823768138885498,
+        -0.18691124022006989,
+        0,
+        -0.7764957547187805,
+        0.11777697503566742,
+        0.6190177202224731,
+        0,
+        321.1860656738281,
+        -167.22708129882812,
+        -757.1332397460938,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 217,
+      "maxPositionErrorXZ": 4.382417327011461e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-03-night-webgl-1350x875.jpg",
+        "bytes": 135541,
+        "sha256": "1958aac5a5d0098a64bcba69cfe4f08d78daae61d1bc11de7b55294e08558d0a",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "src": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_02.jpg",
+        "credit": "Фасад под углом со стороны сквера\nBladyniec · 2016 · CC BY-SA 4.0\n\nСопоставьте появление выступа и балкона при повороте.",
+        "counter": "ФОТО · 04 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Сопоставьте появление выступа и балкона при повороте.",
+        "sha256": "684eca7b3ddee10312a78a5c58e9d6ed3aa4966a39f426c89cffad1f173f25dd",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Bladyniec",
+            "href": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_National_Academic_Theatre_02.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/kupala-east.jpg"
+      },
+      "pointerAndKeyboardTo": "6",
+      "allMarkerTargets": [
+        {
+          "label": "Парадная дверь",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&time=night&angle=4#kupala-theatre",
+      "angle": "4",
+      "title": "С противоположной диагонали",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Взгляд по оси",
+          "to": "5",
+          "pos": [
+            470,
+            421,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.8555132746696472,
+        -0.09796144813299179,
+        -0.5084295868873596,
+        0,
+        2.7755575615628914e-17,
+        0.9819395542144775,
+        -0.18919478356838226,
+        0,
+        0.5177809000015259,
+        0.16185864806175232,
+        0.8400623202323914,
+        0,
+        -691.1782836914062,
+        -107.18463134765625,
+        -438.3285827636719,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 229,
+      "maxPositionErrorXZ": 1.4907573685106811e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-04-night-webgl-1350x875.jpg",
+        "bytes": 133925,
+        "sha256": "40bf70d126289222d0f1bcf05ce0062bb8f6c3bc92a88431d0651e50b2a138bd",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 600,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%98%D0%9D%D0%A1%D0%9A._%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%AF%D0%9D%D0%9A%D0%98_%D0%9A%D0%A3%D0%9F%D0%90%D0%9B%D0%AB..jpg",
+        "credit": "Западная диагональ после реконструкции\nJurasikt · 2013 · CC BY 3.0\n\nДействительный западный взгляд вскоре после реконструкции. Модель с общедоступного тротуара, без обещания точно той же точки.",
+        "counter": "ФОТО · 03 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Крыло и парадный фасад с западной стороны, фото 26 мая 2013 года.",
+        "sha256": "c057adafc09f089cce164ff806952d0947f3096eb0769c0d29b96b511d172aba",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Jurasikt",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%98%D0%9D%D0%A1%D0%9A._%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%AF%D0%9D%D0%9A%D0%98_%D0%9A%D0%A3%D0%9F%D0%90%D0%9B%D0%AB..jpg"
+          },
+          {
+            "text": "CC BY 3.0",
+            "href": "https://creativecommons.org/licenses/by/3.0"
+          }
+        ],
+        "asset": "gallery/kupala-west.jpg"
+      },
+      "markerActivationTo": 5,
+      "allMarkerTargets": [
+        {
+          "label": "Взгляд по оси",
+          "to": 5
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&time=night&angle=5#kupala-theatre",
+      "angle": "5",
+      "title": "Парадный фасад по оси",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Балкон и капители",
+          "to": "7",
+          "pos": [
+            430,
+            413,
+            42,
+            42
+          ]
+        },
+        {
+          "s": "Порог",
+          "to": "6",
+          "pos": [
+            438,
+            514,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9860382080078125,
+        -0.029523052275180817,
+        -0.16388116776943207,
+        0,
+        -3.469446951953614e-18,
+        0.9841577410697937,
+        -0.17729516327381134,
+        0,
+        0.16651920974254608,
+        0.17481981217861176,
+        0.9704171419143677,
+        0,
+        -490.49334716796875,
+        -144.12509155273438,
+        -674.6361694335938,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 244,
+      "maxPositionErrorXZ": 1.1840686236953088e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-05-night-webgl-1350x875.jpg",
+        "bytes": 128348,
+        "sha256": "3442a2f345fb3826fbfe660928a448664f98d4e0ba8ba3e7cdef9c57c2b47cb2",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Minsk_Engelsa7_001_1557.jpg",
+        "credit": "Купаловский театр\nLudvig14 · CC BY-SA 4.0\n\nУличный вид Ludvig14: фронтон, балкон, башни-объёмы за фасадом и тройная композиция ризалита.",
+        "counter": "ФОТО · 01 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Уличный вид Ludvig14: фронтон, балкон, башни-объёмы за фасадом и тройная композиция ризалита.",
+        "sha256": "2a2de39ea8157f9308c35375bb8449e638aa522b2c05b5b71e88dfcebe29d937",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Ludvig14",
+            "href": "https://commons.wikimedia.org/wiki/File:Minsk_Engelsa7_001_1557.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "photos/kupala-theatre.jpg"
+      },
+      "markerActivationTo": 7,
+      "allMarkerTargets": [
+        {
+          "label": "Балкон и капители",
+          "to": 7
+        },
+        {
+          "label": "Порог",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&time=night&angle=6#kupala-theatre",
+      "angle": "6",
+      "title": "Портик, откосы и ступень",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Козырёк и балкон",
+          "to": "7",
+          "pos": [
+            409,
+            298,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9598791003227234,
+        0.02411552518606186,
+        0.27937522530555725,
+        0,
+        3.469446951953614e-18,
+        0.996295154094696,
+        -0.08599968254566193,
+        0,
+        -0.2804141342639923,
+        0.08254929631948471,
+        0.9563229084014893,
+        0,
+        -159.40367126464844,
+        -91.57115173339844,
+        -796.9691772460938,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 259,
+      "maxPositionErrorXZ": 3.208411470152523e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-06-night-webgl-1350x875.jpg",
+        "bytes": 138907,
+        "sha256": "3caa2561a6f5420b52c82177dfb3030459127f33098221a144400c465f97c4cd",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A3_%D1%87%D0%B0%D1%81_%D0%95%D1%9E%D1%80%D0%B0%D0%B3%D1%83%D0%BB%D1%8C%D0%BD%D1%8F%D1%9E_(57).jpg",
+        "credit": "Парадная дверь, откосы и плита\nЧаховіч Уладзіслаў · 2019 · CC BY-SA 3.0\n\nКрупная фотография 2019 года показывает глухие деревянные створки, каменный порог, мат, ковку и глубину откосов.",
+        "counter": "ФОТО · 05 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Крупная фотография 2019 года показывает глухие деревянные створки, каменный порог, мат, ковку и глубину откосов.",
+        "sha256": "b8a521a607fd265c4dbcf4ac7dc17d6fa38aa17be7effdd904f67a777688decf",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A3_%D1%87%D0%B0%D1%81_%D0%95%D1%9E%D1%80%D0%B0%D0%B3%D1%83%D0%BB%D1%8C%D0%BD%D1%8F%D1%9E_(57).jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        ],
+        "asset": "gallery/kupala-door.jpg"
+      },
+      "markerActivationTo": 7,
+      "allMarkerTargets": [
+        {
+          "label": "Козырёк и балкон",
+          "to": 7
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&time=night&angle=7#kupala-theatre",
+      "angle": "7",
+      "title": "Вверх к балкону",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Ниже — к дверям",
+          "to": "6",
+          "pos": [
+            445,
+            466,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.98036128282547,
+        -0.10192509740591049,
+        -0.1688283234834671,
+        0,
+        1.3877787807814457e-17,
+        0.8560845851898193,
+        -0.5168357491493225,
+        0,
+        0.19720986485481262,
+        0.506685733795166,
+        0.8392722010612488,
+        0,
+        -510.31280517578125,
+        -350.0121154785156,
+        -535.9522705078125,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 271,
+      "maxPositionErrorXZ": 2.8274954789990906e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-07-night-webgl-1350x875.jpg",
+        "bytes": 131316,
+        "sha256": "b415e1f50bf92bd8cbca39961eb8126e4a77bb6dcb124568e9c6fd8bc5931b52",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "src": "https://commons.wikimedia.org/wiki/File:2019_07_17_16_52_IMG_4820.jpg",
+        "credit": "Балкон, капители и люнет\nNcsosman · 2019 · CC BY-SA 4.0\n\nНизкая точка по оси: три окна, три круглых проёма и лира в навершии; никаких надписей не добавлено.",
+        "counter": "ФОТО · 06 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Низкая точка по оси: три окна, три круглых проёма и лира в навершии; никаких надписей не добавлено.",
+        "sha256": "29acdf0f4594005c2823ce77d33dc9a1e01bbc6099b96315a807977067b29d61",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Ncsosman",
+            "href": "https://commons.wikimedia.org/wiki/File:2019_07_17_16_52_IMG_4820.jpg"
+          },
+          {
+            "text": "CC BY-SA 4.0",
+            "href": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "asset": "gallery/kupala-up.jpg"
+      },
+      "markerActivationTo": 6,
+      "allMarkerTargets": [
+        {
+          "label": "Ниже — к дверям",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=kupala-theatre&time=night&angle=8#kupala-theatre",
+      "angle": "8",
+      "title": "Взгляд обратно в сквер",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "Обратно к крылу",
+          "to": "1",
+          "pos": [
+            440,
+            411,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9614761471748352,
+        -0.004557998850941658,
+        0.27485063672065735,
+        0,
+        8.673617379884035e-19,
+        0.9998624920845032,
+        0.01658126898109913,
+        0,
+        -0.27488842606544495,
+        -0.015942493453621864,
+        0.9613439440727234,
+        0,
+        -212.7675018310547,
+        -10.719281196594238,
+        -744.9486083984375,
+        1
+      ],
+      "projectionMatrix": [
+        1.360544204711914,
+        0,
+        0,
+        0,
+        0,
+        1.4274052381515503,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "drawSequence": 286,
+      "maxPositionErrorXZ": 2.5709410065368354e-05,
+      "drawAfterInput": true,
+      "screen": {
+        "file": "kupala-theatre-08-night-webgl-1350x875.jpg",
+        "bytes": 138899,
+        "sha256": "ece74e6c6b637276c02eba0e2e7280bbac6bfc5444fdd1b1e94a50d8a676bcee",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 720,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(04).jpg",
+        "credit": "Обратный ориентир в сквере\nЧаховіч Уладзіслаў · 2018 · CC BY-SA 3.0\n\nСнимок из сквера, не совпадает с точкой стояния; помогает узнать фонтан и дорожки.",
+        "counter": "ФОТО · 07 / 09",
+        "pairButton": null,
+        "offlineNote": null,
+        "original": null,
+        "originalText": null,
+        "alt": "Снимок из сквера, не совпадает с точкой стояния; помогает узнать фонтан и дорожки.",
+        "sha256": "0402a460015841f25958c6ee8ceb82a4302278000dc9bf9107921e962e128b14",
+        "field": null,
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "Улица Энгельса, 7",
+            "href": "https://www.openstreetmap.org/?mlat=53.9005418&mlon=27.5627238#map=18/53.9005418/27.5627238"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80._2018_(04).jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
+        ],
+        "asset": "gallery/kupala-park.jpg"
+      },
+      "pointerAndKeyboardTo": "1",
+      "allMarkerTargets": [
+        {
+          "label": "Обратно к крылу",
+          "to": 1
+        }
+      ]
+    }
+  ],
+  "consoleExceptions": [],
+  "runner": "compact: native drawing/real controls, screenshots all viewport/day/night/pose frames saved independently",
+  "engine": "159.0.8154.112",
+  "observedViewport": [
+    1350,
+    875,
+    1350,
+    1
+  ],
+  "observedGPU": {
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+  },
+  "animationClock": "one real renderer tick on demand during stationary exhibit inspection; no replacement geometry, images, mock contexts, or altered application code",
+  "reverseRouteNearStop": {
+    "start_m": 54.7312579390386,
+    "end_m": 54.4587079390383,
+    "delta_m": 0.27255000000030094,
+    "back": "1",
+    "reverse": true
+  },
+  "manualDragVerified": true,
+  "routeBefore": {
+    "url": "?walk=kupala-theatre&metres=54.5&back=1#kupala-theatre",
+    "d": 54.4587079390383,
+    "title": "Вдоль крыла",
+    "matrix": [
+      0.022499455139040947,
+      0.23618894815444946,
+      0.9714466333389282,
+      0,
+      -1.0408340855860843e-17,
+      0.9716926217079163,
+      -0.23624874651432037,
+      0,
+      -0.9997468590736389,
+      0.005315468180924654,
+      0.021862555295228958,
+      0,
+      701.4896240234375,
+      -119.83893585205078,
+      -396.02947998046875,
+      1
+    ],
+    "vp": [
+      1350,
+      875
+    ]
+  },
+  "mapLabels": 6,
+  "searchAlias": "Купалаўскі тэатр",
+  "roundTripCustomVisitCamera": {
+    "before": {
+      "i": 6,
+      "v": [
+        0.9770488142967224,
+        0.012160945683717728,
+        0.21266812086105347,
+        0,
+        0,
+        0.998369038105011,
+        -0.05708947777748108,
+        0,
+        -0.21301554143428802,
+        0.05577920749783516,
+        0.9754552841186523,
+        0,
+        -214.7569122314453,
+        -67.69208526611328,
+        -786.2899780273438,
+        1
+      ],
+      "pr": [
+        1.8775510787963867,
+        0,
+        0,
+        0,
+        0,
+        1.969819188117981,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "tx": "translate(0px, 0px) scale(1)"
+    },
+    "after": {
+      "i": 6,
+      "v": [
+        0.9770488142967224,
+        0.012160945683717728,
+        0.21266812086105347,
+        0,
+        0,
+        0.998369038105011,
+        -0.05708947777748108,
+        0,
+        -0.21301554143428802,
+        0.05577920749783516,
+        0.9754552841186523,
+        0,
+        -214.7569122314453,
+        -67.69208526611328,
+        -786.2899780273438,
+        1
+      ],
+      "pr": [
+        1.8775510787963867,
+        0,
+        0,
+        0,
+        0,
+        1.969819188117981,
+        0,
+        0,
+        0,
+        0,
+        -1.0002628564834595,
+        -1,
+        0,
+        0,
+        -0.360047310590744,
+        0
+      ],
+      "tx": "translate(0px, 0px) scale(1.38)"
+    },
+    "zoomedPhoto": true
+  },
+  "matrixMaxDelta": 0.0,
+  "squareToCornerAndBack": [
+    [
+      {
+        "d": 0,
+        "label": "ОСТАНОВКА 1 ИЗ 6",
+        "reverse": false,
+        "camera": {
+          "x": 409.27159862626104,
+          "z": 657.4935954993728
+        }
+      },
+      {
+        "d": 20.5296642489471,
+        "label": "ОСТАНОВКА 2 ИЗ 6",
+        "reverse": false,
+        "camera": {
+          "x": 404.738263159853,
+          "z": 677.5164652660303
+        }
+      },
+      {
+        "d": 54.7312579390386,
+        "label": "ОСТАНОВКА 3 ИЗ 6",
+        "reverse": false,
+        "camera": {
+          "x": 397.18276501769014,
+          "z": 710.8731016605589
+        }
+      },
+      {
+        "d": 60,
+        "label": "ВПЕРЕДИ 4 ИЗ 6",
+        "reverse": false,
+        "camera": {
+          "x": 396.0183983989756,
+          "z": 716.0115874446046
+        }
+      },
+      {
+        "d": 64,
+        "label": "ВПЕРЕДИ 4 ИЗ 6",
+        "reverse": false,
+        "camera": {
+          "x": 393.68203444032304,
+          "z": 719.1643380303389
+        }
+      },
+      {
+        "d": 84.1648348538627,
+        "label": "ОСТАНОВКА 4 ИЗ 6",
+        "reverse": false,
+        "camera": {
+          "x": 377.24939178203294,
+          "z": 730.8514597510484
+        },
+        "screen": {
+          "file": "trail-out-webgl-1350.jpg",
+          "bytes": 162083,
+          "sha256": "fa893a21e7f420c590eedce62ff183f372978142b4d30848c413cdbf60d0497f",
+          "size": [
+            1350,
+            875
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "d": 84.1648348538627,
+        "label": "ОСТАНОВКА 4 ИЗ 6",
+        "reverse": true,
+        "camera": {
+          "x": 377.24939178203294,
+          "z": 730.8514597510484
+        }
+      },
+      {
+        "d": 64,
+        "label": "ВПЕРЕДИ 3 ИЗ 6",
+        "reverse": true,
+        "camera": {
+          "x": 393.6820458904034,
+          "z": 719.1643445794407
+        }
+      },
+      {
+        "d": 60,
+        "label": "ВПЕРЕДИ 3 ИЗ 6",
+        "reverse": true,
+        "camera": {
+          "x": 396.0184382482188,
+          "z": 716.0115733506677
+        }
+      },
+      {
+        "d": 54.7312579390386,
+        "label": "ОСТАНОВКА 3 ИЗ 6",
+        "reverse": true,
+        "camera": {
+          "x": 397.18276501769014,
+          "z": 710.8731016605589
+        }
+      },
+      {
+        "d": 20.5296642489471,
+        "label": "ОСТАНОВКА 2 ИЗ 6",
+        "reverse": true,
+        "camera": {
+          "x": 404.738263159853,
+          "z": 677.5164652660303
+        }
+      },
+      {
+        "d": 0,
+        "label": "ОСТАНОВКА 1 ИЗ 6",
+        "reverse": true,
+        "camera": {
+          "x": 409.27159862626104,
+          "z": 657.4935954993728
+        },
+        "screen": {
+          "file": "trail-return-webgl-1350.jpg",
+          "bytes": 120295,
+          "sha256": "6e9161fe80849603c6587736af6ec1a935cf5b154d732d44ee8951123841ecac",
+          "size": [
+            1350,
+            875
+          ]
+        }
+      }
+    ]
+  ],
+  "routeAfter": {
+    "url": "?walk=kupala-theatre&metres=54.5&back=1#kupala-theatre",
+    "d": 54.4587079390383,
+    "title": "Вдоль крыла",
+    "matrix": [
+      0.022499455139040947,
+      0.23618894815444946,
+      0.9714466333389282,
+      0,
+      -1.0408340855860843e-17,
+      0.9716926217079163,
+      -0.23624874651432037,
+      0,
+      -0.9997468590736389,
+      0.005315468180924654,
+      0.021862555295228958,
+      0,
+      701.4896240234375,
+      -119.83893585205078,
+      -396.02947998046875,
+      1
+    ],
+    "vp": [
+      1350,
+      875
+    ]
+  },
+  "success": true
+}

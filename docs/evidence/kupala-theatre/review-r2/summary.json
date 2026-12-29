@@ -1,0 +1,115 @@
+{
+  "build": {
+    "localWebPackageSHA256": "102b6f254291bbc128996f57dffcdc57e4627da17124b54ee41bc16040790a44",
+    "offlinePackageSHA256": "9755a35e6039ba28f424b5b025476ecc6227851854696da4403d236e87d8c2c8",
+    "codeCSSMarkupAndFontsExcludingOnlyAssetTableSHA256": "85cb70019edfe6582f3452766fc9b8676d668416ced8a8893d74d4e09cf970ce",
+    "everyOtherByteIdentical": true,
+    "exactMatchingPublicImages": 315,
+    "assetNameAndContentManifestSHA256": "8bd146b1edcaf693c2b71a89c7ba0f1c764623b1edc1dd08caf11b0082ddb889"
+  },
+  "profiles": [
+    {
+      "mode": "webgl",
+      "width": 390,
+      "height": 844,
+      "screens": 22,
+      "files": [
+        "screens-webgl-390-01.zip",
+        "screens-webgl-390-02.zip"
+      ],
+      "contact": "webgl-390.jpg",
+      "comparisons": 16,
+      "returnPassed": true,
+      "streetNativeMatrices": true,
+      "begin_m": 93.1251791954097,
+      "end_m": 98.4351782892908,
+      "nativeApproachSamples": 22,
+      "largestNativeHorizontalStepM": 0.268947020062018,
+      "arrivalEye": [
+        375.89833816818,
+        23.013043865612644,
+        719.52483073266
+      ],
+      "overviewEye": [
+        374.831558378048,
+        22.64821084921141,
+        727.5551688140487
+      ],
+      "overviewRetreatHorizontalM": 8.100885681333555,
+      "turnSamples": 16,
+      "turnOutM": 97.3851782892908,
+      "turnDegrees": 176.6901200943403,
+      "matrixReturnDelta": 0.0
+    },
+    {
+      "mode": "webgl",
+      "width": 1350,
+      "height": 875,
+      "screens": 22,
+      "files": [
+        "screens-webgl-1350-01.zip",
+        "screens-webgl-1350-02.zip",
+        "screens-webgl-1350-03.zip",
+        "screens-webgl-1350-04.zip"
+      ],
+      "contact": "webgl-1350.jpg",
+      "comparisons": 16,
+      "returnPassed": true,
+      "streetNativeMatrices": true,
+      "begin_m": 93.1251791954097,
+      "end_m": 98.4351782892908,
+      "nativeApproachSamples": 22,
+      "largestNativeHorizontalStepM": 0.2707737914441624,
+      "arrivalEye": [
+        375.89872121416954,
+        23.013046919331373,
+        719.5230449622477
+      ],
+      "overviewEye": [
+        374.83157726049524,
+        22.648213184533915,
+        727.5551131123577
+      ],
+      "overviewRetreatHorizontalM": 8.10264864015932,
+      "turnSamples": 16,
+      "turnOutM": 97.3851782892908,
+      "turnDegrees": 176.6882065190141,
+      "matrixReturnDelta": 0.0
+    },
+    {
+      "mode": "fallback",
+      "width": 390,
+      "height": 844,
+      "screens": 26,
+      "files": [
+        "screens-fallback-390-01.zip",
+        "screens-fallback-390-02.zip"
+      ],
+      "contact": "fallback-390.jpg",
+      "comparisons": 16,
+      "returnPassed": true,
+      "streetNativeMatrices": false
+    },
+    {
+      "mode": "fallback",
+      "width": 1350,
+      "height": 875,
+      "screens": 26,
+      "files": [
+        "screens-fallback-1350-01.zip",
+        "screens-fallback-1350-02.zip",
+        "screens-fallback-1350-03.zip",
+        "screens-fallback-1350-04.zip",
+        "screens-fallback-1350-05.zip",
+        "screens-fallback-1350-06.zip"
+      ],
+      "contact": "fallback-1350.jpg",
+      "comparisons": 16,
+      "returnPassed": true,
+      "streetNativeMatrices": false
+    }
+  ],
+  "totalComparisons": 64,
+  "returns": 4,
+  "screens": 96
+}
