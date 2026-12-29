@@ -17,6 +17,7 @@ if(new Set(replacementIds).size!==replacementIds.length)throw Error('Conflicting
  p=out/'data/places.json';ps=json.loads(p.read_text());new=json.loads((out/'data/trade-unions-place.json').read_text())
  require(new['id']=='trade-unions' and not any(x['id']==new['id'] for x in ps),'Duplicate place ID')
  p.write_text(json.dumps([*ps,new],ensure_ascii=False)+'\n')
+ install_photo_comparison(out/'src/visits.js')
  patch('src/visitData.js','export const visits = [',"import tradeUnions from '../data/trade-unions-visit.json' with {type:'json'}\nexport const visits = [tradeUnions, ")
  patch('src/visitSpots.js','export const locations = {',"import {tradeUnionsSpots} from './additions/trade-unions.js'\nexport const locations = {\n  'trade-unions':tradeUnionsSpots,")
  route=make_route(out)
@@ -47,6 +48,22 @@ export const tracks=[avenue,plaza,oldTown,victoryRim,avenuePreview]""")
         const p = projectSpot(v, spot, lens)""")
  patch('tests/avenue-walk.test.mjs','  assert.equal(new Set(tracks.map((t) => t.key)).size, 3)',"""  assert.deepEqual(tracks.map(t=>t.key),['avenue','plaza','old-town','victory-rim','preview-avenue'])
   assert.equal(new Set(tracks.map(t=>t.key)).size,5)""")
+def install_photo_comparison(path):
+ """Restore visit-level evidence without changing the photograph gallery or route state."""
+ source=path.read_text()
+ def patch(old,new):
+  nonlocal source
+  require(source.count(old)==1,'#86 photo integration target mismatch: '+old[:45])
+  source=source.replace(old,new,1)
+ # Carry the independently accepted #10 field references through the merged #57/#30 gallery.
+ # Do not reassign the base photograph: current.source/credit/license and the #30 locator remain intact.
+ photo_adapter=(Path(__file__).parent/'trade-unions-photo.js').read_text()
+ patch('export function visitPanel(',photo_adapter+'\nexport function visitPanel(')
+ patch('      const detail = pairedDetail()',"""      tradeUnionsPhoto(v.views[angle], v.id, current, $('vCredit'))
+      const detail = pairedDetail()""")
+ patch('image.alt = crop ? v.views[angle].compareAlt : (current.alt ?? current.title)',
+       'image.alt = crop ? tradeUnionsCropAlt(v.id, v.views[angle], current) : (current.alt ?? current.title)')
+ path.write_text(source)
 def make_route(r):
  b=json.loads((r/'data/avenue-walk.json').read_text())[0];W=b['after']
  w=json.loads((r/'data/visit-october.json').read_text())['views']
