@@ -35,6 +35,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       return active
     },
     position: () => ({ d, dir }),
+    viewState: () => getWorld() && look ? {...look} : null,
     start,
     leave,
     visit,
@@ -71,13 +72,13 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     for (const stop of stops) {
       const mark = document.createElement('button')
       mark.style.left = (100 * stop.at) / length + '%'
-      mark.title = stop.point.title
-      mark.setAttribute('aria-label', 'Остановка · ' + stop.point.title)
+      mark.title = stop.label ?? stop.point.title
+      mark.setAttribute('aria-label', 'Остановка · ' + (stop.label ?? stop.point.title))
       mark.onclick = () => visit(stop)
       $('trailMarks').append(mark)
     }
   }
-  function start(id, back = false, distance = null, next = oldTown) {
+  function start(id, back = false, distance = null, next = oldTown, restored = null) {
     if (active) leave()
     setTrack(next)
     before()
@@ -89,9 +90,11 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     speed.setAttribute('aria-label', 'Скорость · 1×')
     panel.hidden = false
     map.follow(player)
-    if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
+    if ((getWorld() || next.exactReturn) && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance, !!restored)
     else visit(stops.find((s) => s.id === id) ?? stops[0])
-    if (d === forwardEnd()) dir *= -1
+    if (restored && getWorld()) {
+      look = {...restored}; getWorld().walkAt(look); map.update(look.x, look.z, look.heading, nearest(d).point, true)
+    } else if (!next.exactReturn && d === forwardEnd()) dir *= -1
     refresh(true)
     last = performance.now()
     raf = requestAnimationFrame(tick)
@@ -130,7 +133,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
   function visit(stop) {
     seek(stop.at)
   }
-  function seek(distance) {
+  function seek(distance, exact = false) {
     if (!active) return
     playing = false
     dwell = 0
@@ -139,7 +142,8 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     d = clamp(distance, 0, length)
     const near = nearest(d)
     atStop = Math.abs(near.at - d) < 3 || !getWorld() ? near : null
-    if (atStop) d = atStop.at
+    if (atStop && !exact) d = atStop.at
+    else if (exact && atStop?.at !== d) atStop = null
     look = trailView(d, dir, null, 0, atStop)
     refresh(true)
     if (getWorld()) {
@@ -211,9 +215,9 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       topic = next
       const p = topic.point
       changePlace(p, atStop ? null : d, dir)
-      $('trailTitle').textContent = p.title
+      $('trailTitle').textContent = topic.label ?? p.title
       $('trailPhotoImg').src = ASSETS[p.photo]
-      $('trailPhoto').setAttribute('aria-label', 'Фото и история · ' + p.title)
+      $('trailPhoto').setAttribute('aria-label', 'Фото и история · ' + (topic.label ?? p.title))
 
       const live = !!getWorld()
       play.hidden = speed.hidden = bar.hidden = !live

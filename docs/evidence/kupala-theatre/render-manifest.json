@@ -1,0 +1,322 @@
+[
+  {
+    "asset": "visits/kupala-theatre-1.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 80024,
+    "sha256": "8f06fdf496dbc22f1c4d3d87a2642ddf0c3e4ddb1f6f762027ed74492e1f29fb"
+  },
+  {
+    "asset": "visits/kupala-theatre-2.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 33590,
+    "sha256": "6ea98bb5524ec8551c6cd3d87c37539879e6c43aa629c1af182be3a5b7c4fcad"
+  },
+  {
+    "asset": "visits/kupala-theatre-3.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 68534,
+    "sha256": "568a32eaf1e15c3f82630a2371c6ef69f5bed7141345233388ddddd8899000b0"
+  },
+  {
+    "asset": "visits/kupala-theatre-4.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 53598,
+    "sha256": "6ac90343d6ac64cee4b7dd36d219e5839428b3eb50f971b283ab4725e3998eae"
+  },
+  {
+    "asset": "visits/kupala-theatre-5.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 55786,
+    "sha256": "f1dfa21512a052a08f783d8e1654ef277b1e75b47ef9c58ca2d5d68c207114d5"
+  },
+  {
+    "asset": "visits/kupala-theatre-6.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 64804,
+    "sha256": "0ec001e2e9440561dfed8070a0aa4f075ebe3b7036ebc3b8453fc51664e1639c"
+  },
+  {
+    "asset": "visits/kupala-theatre-7.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 65906,
+    "sha256": "2624692aa3541fe2c4c845d1ca740bcf42a7af53bf6ce2d84dbd93d63929eee6"
+  },
+  {
+    "asset": "visits/kupala-theatre-8.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 112650,
+    "sha256": "ce12076c5eb3975711a5830b2c53c595681d0a03d5316a0b8da9f308f33e2963"
+  },
+  {
+    "asset": "trail/kupala-square.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 40210,
+    "sha256": "018342faa2f965d43b05da5b0755ed9b9e7746efbbd8134338914c8ba145ec27"
+  },
+  {
+    "asset": "trail/kupala-wing.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 39764,
+    "sha256": "36bdc3421959cae3a73c451e6ab05765ad8bd8381ce54b4bac505a218860cc82"
+  },
+  {
+    "asset": "trail/kupala-turn.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 31500,
+    "sha256": "6a80608fbb4760bb88b756cac280713cfe3128f02d4792e7ada585f1b771ddf1"
+  },
+  {
+    "asset": "trail/kupala-front.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 72314,
+    "sha256": "ce91f1143e889472cc5423688c9cd86ba6c3b8e09db68c0331dbf1f7f2d4a73f"
+  },
+  {
+    "asset": "trail/kupala-canopy.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 70036,
+    "sha256": "6a055679dabfb95732442c9896a411170957f51303334658c907f8d9e4fd7378"
+  },
+  {
+    "asset": "trail/kupala-door.webp",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 13130,
+    "sha256": "febc2d2f55062b830cf18139b1151b3a30382f47ccb6a57a1fe1831265ae2aa9"
+  },
+  {
+    "asset": "views/kupala-theatre.jpg",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 147322,
+    "sha256": "0274730a9b237a067b6e52a7eb914bb14ffde879032c3392efb4b21def955855"
+  },
+  {
+    "asset": "street/kupala-theatre.jpg",
+    "phase": "day",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 110037,
+    "sha256": "9fedc6c36b0cd89661f21d897ec5b16ea257ccd01ba8cb59a3177378e01a162b"
+  },
+  {
+    "asset": "visits/kupala-theatre-1-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 29390,
+    "sha256": "cb741cb63f7523ade189c4ba100a908d6462a14b0aa0a7d1fd913903600036e8"
+  },
+  {
+    "asset": "visits/kupala-theatre-2-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 18934,
+    "sha256": "76756913b3914e94dbb4a0c8d992d11f94c4c752306274c007ae7ef7fa3d6988"
+  },
+  {
+    "asset": "visits/kupala-theatre-3-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 36962,
+    "sha256": "d712b7997c291e3c1f84ab260b6e2a4d390ea3cb8d94dbfe7c1a9bbf39698f25"
+  },
+  {
+    "asset": "visits/kupala-theatre-4-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 26752,
+    "sha256": "402c5271bdf25c2d3dfcf02dc9083aa2c70d2fcaf88fb79bc659259b9956ce93"
+  },
+  {
+    "asset": "visits/kupala-theatre-5-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 31334,
+    "sha256": "a48de0ccecb3be0044804846d53a41ddf7fecb8ba3484a040b7aa7e288db01c9"
+  },
+  {
+    "asset": "visits/kupala-theatre-6-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 29468,
+    "sha256": "c1723c7f45d8a3983f629c2829dfbdffc77919ce4b4d5397add48e784a06deb9"
+  },
+  {
+    "asset": "visits/kupala-theatre-7-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 27178,
+    "sha256": "c6b2d18d3a20d0f32815b1f9ddcfb99de24cbb2f30ef02d400bc15afc7b9d589"
+  },
+  {
+    "asset": "visits/kupala-theatre-8-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 40718,
+    "sha256": "85ecb5c7f6d72e92f6fcb7f480be852b1dca6f016d0747fcf41fd375449870f8"
+  },
+  {
+    "asset": "trail/kupala-square-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 24514,
+    "sha256": "69a2794124465fd2852003813d9145f4652376de8e75d5cdabbc706f7f7c8eb6"
+  },
+  {
+    "asset": "trail/kupala-wing-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 21642,
+    "sha256": "01b95d5942a5559e36f5b9f2f014169a812bf6700e498262d988cf7b4a27d888"
+  },
+  {
+    "asset": "trail/kupala-turn-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 17564,
+    "sha256": "cb07229324a8536405a2689f5b5b5f0d5f82776d5528fcbf936c148a85d51d9e"
+  },
+  {
+    "asset": "trail/kupala-front-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 33824,
+    "sha256": "1ffb4cb3eb020e26592dcf23a271bf9478a126ea04d87098eab7f4611ac1d61c"
+  },
+  {
+    "asset": "trail/kupala-canopy-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 26794,
+    "sha256": "c44b4670c95e62405aa4758eb40d16ad00d705e5a26b2896a2f89d545b3f90b1"
+  },
+  {
+    "asset": "trail/kupala-door-night.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 6862,
+    "sha256": "7c424d52fc3f1bf7cc2a17aaf142042dcf6f784e4cc7a1741f9b09df967acbcb"
+  },
+  {
+    "asset": "night/views/kupala-theatre.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 54810,
+    "sha256": "0bf682129bbc31276d6a05917b7b5c72471e26755899b1ffdcead614b8122a15"
+  },
+  {
+    "asset": "night/street/kupala-theatre.webp",
+    "phase": "night",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "bytes": 26082,
+    "sha256": "ef04466d613b16a281bf1405242c94d58df6d98f7acc7a88c78f9e3cd1932f59"
+  }
+]

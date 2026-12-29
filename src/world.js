@@ -374,7 +374,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
         for (const p of list) {
           if (p.pose) present(p.pose, p.air)
           else visit(p, true)
-          update(4200)
+          update(p.frameTime ?? 4200)
           console.log(
             'FRAME ' +
               p.id +

@@ -16,6 +16,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     shiftY = 0,
     origin = null,
     distance = null
+  let comparisonOrigin = null
   const pointers = new Map()
   const shell = $('visitShell')
   const body = document.body.classList
@@ -103,6 +104,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
   function exit(street = false) {
     if (!state) return
     state = null
+    comparisonOrigin = null
     pointers.clear()
     body.remove('visiting', 'vWide', 'photoVisit')
     shell.hidden = true
@@ -183,6 +185,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       panel.innerHTML = `<div class="vFilm">${v.views.map((s, i) => `<button data-camera="${i}" title="${esc(s.title)}" aria-label="${esc(s.title)}"><img src="${poster(i)}" alt=""><small>${i + 1}</small></button>`).join('')}</div>
       <div class="vActions">${inside >= 0 ? '<button id="vInside"></button>' : ''}<button id="vPair">${icon('camera')}Сравнить с фото</button></div>
       <p id="vHintMobile"></p>
+      ${v.id === "kupala-theatre" ? '<p><a href="?walk=kupala-theatre#kupala-theatre">Пройти от сквера к парадной двери ↗</a></p>' : ""}
       <p class="vIntro">${esc(v.intro)}</p>
       ${
         opposite
@@ -216,6 +219,10 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
           display()
         }
       $('vPair').onclick = () => {
+        if (v.id === 'kupala-theatre') {
+          const c = getWorld()?.camera
+          comparisonOrigin = {angle:state.angle,zoom,shiftX,shiftY,rotation:c?.rotation.clone(),position:c?.position.clone()}
+        }
         state.photo = Math.max(
           0,
           v.photos.findIndex((p) => p.photo === v.views[state.angle].match),
@@ -233,7 +240,13 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       $('vReturn').onclick = () => {
         const paired = pairedView(v, state.photo, state.angle)
         if (paired !== -1) state.angle = paired
+        const old = comparisonOrigin; comparisonOrigin = null
         showTab('story')
+        if (v.id === 'kupala-theatre' && old?.angle === state.angle) {
+          const c = getWorld()?.camera
+          if (c && old.rotation) {c.position.copy(old.position); c.rotation.copy(old.rotation); c.updateMatrixWorld()}
+          shiftX = old.shiftX; shiftY = old.shiftY; magnify(old.zoom)
+        }
       }
     } else if (key === 'video') {
       panel.innerHTML = `<div class="vVideos">${v.videos

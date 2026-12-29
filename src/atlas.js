@@ -32,6 +32,7 @@ export function atlas(select, jump) {
     }
     return b
   })
+  const routeLabels=[]
   function place(c, a, b, scale, w, h) {
     c.fillStyle = '#dbe4dd'
     c.fillRect(0, 0, w, h)
@@ -148,6 +149,34 @@ export function atlas(select, jump) {
       ctx.fillStyle = '#40565b'
       ctx.fillText(name, X, Z)
     }
+    if (trail?.track.exactReturn) {
+      for(const b of labels)b.hidden=true
+      while(routeLabels.length<stops.length){
+        const b=document.createElement('button'); routeLabels.push(b); buttons.append(b)
+      }
+      const occupied=[]
+      for(const [i,b] of routeLabels.entries()) {
+        const stop=stops[i]
+        b.hidden=!stop
+        if(!stop) continue
+        const pos = path[stop.index], centerX = w/2 + (pos[0]-x)*s, Y=h/2+(pos[1]-z)*s-6
+        const X = [0,-39,39,-78,78].map(dx=>centerX+dx).find(x=>x>19 && x<w-19 && !occupied.some(q=>Math.abs(q[0]-x)<(q[2]?94:35)&&Math.abs(q[1]-Y)<34)) ?? centerX
+        const full=i===0&&X>95&&X<w-95
+        b.hidden=X<15||X>w-15||Y<52||Y>h-22
+        b.style.left=X+'px'; b.style.top=Y+'px'
+        if(!b.hidden){
+          occupied.push([X,Y,full])
+          if(Math.abs(X-centerX)>8){ctx.strokeStyle='#174943';ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(X,Y);ctx.lineTo(centerX,Y+6);ctx.stroke()}
+        }
+        const label=stop.label??stop.point.title
+        b.title=label; b.setAttribute('aria-label',label); b.dataset.routePosition=String(i+1)
+        b.classList.toggle('active',stop===trail.track.nearest(trail.position().d))
+        b.textContent=String(i+1)+(full?'  '+label:'')
+        b.onclick=()=>{hide();trail.visit(stop)}
+      }
+      return
+    }
+    for(const b of routeLabels)b.hidden=true
     let taken = []
     const order = points
       .map((p, i) => i)
@@ -189,7 +218,7 @@ export function atlas(select, jump) {
     x = 205
     z = 730
     if (trail) {
-      el('atlasTop').querySelector('span').textContent = 'Выберите остановку'
+      el('atlasTop').querySelector('span').textContent = trail.track.key==='kupala-theatre' ? '1 · стык со сквером' : 'Выберите остановку'
       el('atlasTop').querySelector('b').textContent =
         'Пешком · ' +
         (length < 1000

@@ -1,0 +1,3558 @@
+{
+  "N": "61",
+  "sourceHashes": {
+    "src/kupalaGround.js": "5ba961d54216f652104f6828489c30c26c864ebd55388208f835c7927934321a",
+    "src/geo.js": "aec1bca82dded6171eaf6c8bc3060e2600e0ab9c24539e024cb7343431e0e6a5",
+    "src/additions/kupala-theatre.js": "0e719dbe6d5ce2939251af37b7b2b588a889c00638a43f4318a5e94a949764e0",
+    "data/kupala-theatre-walk.json": "4d7bc7c91c36a2ef78dd8724553710e5f71ad70c923ee39c61db9ac36694da2b",
+    "data/visit-kupala-theatre.json": "37b4eff872299c44c68cb189a99b2ecada44ff715fcfade1477692ebde637e53"
+  },
+  "triangles": 155212,
+  "meshes": 10607,
+  "route": [
+    {
+      "steps": 3037,
+      "surfaceConflict": 0,
+      "colliderBlocked": 0,
+      "bodyTriangleHits": 0,
+      "acceptedBodyTriangleHits": 0,
+      "wet": 0,
+      "maxStepUp_m": 0.165493945443842,
+      "maxStepDown_m": 0.00036790216478976845,
+      "maxDeckDeviation_mm": 0,
+      "supportCount": 37,
+      "examples": [],
+      "endpoints": [
+        [
+          409.2716,
+          657.4936
+        ],
+        [
+          375.90954,
+          719.47244
+        ]
+      ],
+      "offset_m": -0.46,
+      "bodyRows": []
+    },
+    {
+      "steps": 3016,
+      "surfaceConflict": 0,
+      "colliderBlocked": 0,
+      "bodyTriangleHits": 0,
+      "acceptedBodyTriangleHits": 0,
+      "wet": 0,
+      "maxStepUp_m": 0.16407886088518708,
+      "maxStepDown_m": 0.00036790216478976845,
+      "maxDeckDeviation_mm": 0,
+      "supportCount": 37,
+      "examples": [],
+      "endpoints": [
+        [
+          409.2716,
+          657.4936
+        ],
+        [
+          375.90954,
+          719.47244
+        ]
+      ],
+      "offset_m": -0.23,
+      "bodyRows": []
+    },
+    {
+      "steps": 2989,
+      "surfaceConflict": 0,
+      "colliderBlocked": 0,
+      "bodyTriangleHits": 0,
+      "acceptedBodyTriangleHits": 0,
+      "wet": 0,
+      "maxStepUp_m": 0.16266377632652862,
+      "maxStepDown_m": 0.00036790216478976845,
+      "maxDeckDeviation_mm": 0,
+      "supportCount": 36,
+      "examples": [],
+      "endpoints": [
+        [
+          409.2716,
+          657.4936
+        ],
+        [
+          375.90954,
+          719.47244
+        ]
+      ],
+      "offset_m": 0,
+      "bodyRows": []
+    },
+    {
+      "steps": 3016,
+      "surfaceConflict": 0,
+      "colliderBlocked": 0,
+      "bodyTriangleHits": 0,
+      "acceptedBodyTriangleHits": 0,
+      "wet": 0,
+      "maxStepUp_m": 0.16124869176787726,
+      "maxStepDown_m": 0.00036790216478976845,
+      "maxDeckDeviation_mm": 0,
+      "supportCount": 37,
+      "examples": [],
+      "endpoints": [
+        [
+          409.2716,
+          657.4936
+        ],
+        [
+          375.90954,
+          719.47244
+        ]
+      ],
+      "offset_m": 0.23,
+      "bodyRows": []
+    },
+    {
+      "steps": 3037,
+      "surfaceConflict": 0,
+      "colliderBlocked": 0,
+      "bodyTriangleHits": 0,
+      "acceptedBodyTriangleHits": 0,
+      "wet": 0,
+      "maxStepUp_m": 0.1598336072092188,
+      "maxStepDown_m": 0.00036790216478976845,
+      "maxDeckDeviation_mm": 0,
+      "supportCount": 37,
+      "examples": [],
+      "endpoints": [
+        [
+          409.2716,
+          657.4936
+        ],
+        [
+          375.90954,
+          719.47244
+        ]
+      ],
+      "offset_m": 0.46,
+      "bodyRows": []
+    },
+    {
+      "steps": 3037,
+      "surfaceConflict": 0,
+      "colliderBlocked": 0,
+      "bodyTriangleHits": 0,
+      "acceptedBodyTriangleHits": 0,
+      "wet": 0,
+      "maxStepUp_m": 0.00036790216478976845,
+      "maxStepDown_m": 0.1598336072092188,
+      "maxDeckDeviation_mm": 0,
+      "supportCount": 37,
+      "examples": [],
+      "endpoints": [
+        [
+          375.90954,
+          719.47244
+        ],
+        [
+          409.2716,
+          657.4936
+        ]
+      ],
+      "offset_m": -0.46,
+      "bodyRows": []
+    },
+    {
+      "steps": 3016,
+      "surfaceConflict": 0,
+      "colliderBlocked": 0,
+      "bodyTriangleHits": 0,
+      "acceptedBodyTriangleHits": 0,
+      "wet": 0,
+      "maxStepUp_m": 0.00036790216478976845,
+      "maxStepDown_m": 0.16124869176787726,
+      "maxDeckDeviation_mm": 0,
+      "supportCount": 37,
+      "examples": [],
+      "endpoints": [
+        [
+          375.90954,
+          719.47244
+        ],
+        [
+          409.2716,
+          657.4936
+        ]
+      ],
+      "offset_m": -0.23,
+      "bodyRows": []
+    },
+    {
+      "steps": 2989,
+      "surfaceConflict": 0,
+      "colliderBlocked": 0,
+      "bodyTriangleHits": 0,
+      "acceptedBodyTriangleHits": 0,
+      "wet": 0,
+      "maxStepUp_m": 0.00036790216478976845,
+      "maxStepDown_m": 0.16266377632652862,
+      "maxDeckDeviation_mm": 0,
+      "supportCount": 36,
+      "examples": [],
+      "endpoints": [
+        [
+          375.90954,
+          719.47244
+        ],
+        [
+          409.2716,
+          657.4936
+        ]
+      ],
+      "offset_m": 0,
+      "bodyRows": []
+    },
+    {
+      "steps": 3016,
+      "surfaceConflict": 0,
+      "colliderBlocked": 0,
+      "bodyTriangleHits": 0,
+      "acceptedBodyTriangleHits": 0,
+      "wet": 0,
+      "maxStepUp_m": 0.00036790216478976845,
+      "maxStepDown_m": 0.16407886088518708,
+      "maxDeckDeviation_mm": 0,
+      "supportCount": 37,
+      "examples": [],
+      "endpoints": [
+        [
+          375.90954,
+          719.47244
+        ],
+        [
+          409.2716,
+          657.4936
+        ]
+      ],
+      "offset_m": 0.23,
+      "bodyRows": []
+    },
+    {
+      "steps": 3037,
+      "surfaceConflict": 0,
+      "colliderBlocked": 0,
+      "bodyTriangleHits": 0,
+      "acceptedBodyTriangleHits": 0,
+      "wet": 0,
+      "maxStepUp_m": 0.00036790216478976845,
+      "maxStepDown_m": 0.165493945443842,
+      "maxDeckDeviation_mm": 0,
+      "supportCount": 37,
+      "examples": [],
+      "endpoints": [
+        [
+          375.90954,
+          719.47244
+        ],
+        [
+          409.2716,
+          657.4936
+        ]
+      ],
+      "offset_m": 0.46,
+      "bodyRows": []
+    }
+  ],
+  "poses": [
+    {
+      "i": 1,
+      "title": "Со стороны сквера",
+      "pass": true,
+      "eye": [
+        401.49927,
+        22.977253440000002,
+        625.90668
+      ],
+      "aim": [
+        388.4,
+        30.950000000000003,
+        667.8
+      ],
+      "firstHitDistance_m": 31.68310508362605,
+      "firstHit": "perimeter-9/d4b987",
+      "firstHitXYZ": [
+        392.1962097131011,
+        28.639472930081958,
+        655.6591838859682
+      ],
+      "targetDistance_m": 44.61172293092125,
+      "unobstructedToIntendedSubject": 12.928617847295204,
+      "proximalBodyContact": [],
+      "headRoom_m": null
+    },
+    {
+      "i": 2,
+      "title": "Вдоль правого крыла",
+      "pass": true,
+      "eye": [
+        404.73828,
+        23.07,
+        677.51649
+      ],
+      "aim": [
+        390,
+        33.8744,
+        679
+      ],
+      "firstHitDistance_m": 6.516911510685964,
+      "firstHit": "window-reveal/536777",
+      "firstHitXYZ": [
+        399.49961910137694,
+        26.910379461720286,
+        678.0437975168687
+      ],
+      "targetDistance_m": 18.33446913980602,
+      "unobstructedToIntendedSubject": 11.817557629120056,
+      "proximalBodyContact": [],
+      "headRoom_m": null
+    },
+    {
+      "i": 3,
+      "title": "Фасад раскрывается за углом",
+      "pass": true,
+      "eye": [
+        399.434,
+        22.763279999999998,
+        737.774
+      ],
+      "aim": [
+        376.05,
+        28.493048,
+        718.798
+      ],
+      "firstHitDistance_m": 31.193265735176464,
+      "firstHit": "window-reveal/cbbf9f",
+      "firstHitXYZ": [
+        375.63942027500457,
+        28.59365211262947,
+        718.4648165899114
+      ],
+      "targetDistance_m": 30.65502036100816,
+      "unobstructedToIntendedSubject": -0.5382453741683051,
+      "proximalBodyContact": [],
+      "headRoom_m": null
+    },
+    {
+      "i": 4,
+      "title": "С противоположной диагонали",
+      "pass": true,
+      "eye": [
+        357.953,
+        22.319349886079994,
+        743.451
+      ],
+      "aim": [
+        374.9,
+        28.6256,
+        715.45
+      ],
+      "firstHitDistance_m": 30.166431181180037,
+      "firstHit": "window-reveal/faf3df",
+      "firstHitXYZ": [
+        373.29050547194356,
+        28.026681309322633,
+        718.1093176538684
+      ],
+      "targetDistance_m": 33.33205064947722,
+      "unobstructedToIntendedSubject": 3.16561946829718,
+      "proximalBodyContact": [],
+      "headRoom_m": null
+    },
+    {
+      "i": 5,
+      "title": "Парадный фасад по оси",
+      "pass": true,
+      "eye": [
+        368.83,
+        22.232076588800002,
+        761.551
+      ],
+      "aim": [
+        376.05,
+        30.043048000000002,
+        718.798
+      ],
+      "firstHitDistance_m": 44.174388269783854,
+      "firstHit": "02-three upper bays/52443b",
+      "firstHitXYZ": [
+        376.06935037228044,
+        30.063982238875152,
+        718.683417386966
+      ],
+      "targetDistance_m": 44.05631263946845,
+      "unobstructedToIntendedSubject": -0.11807563031540269,
+      "proximalBodyContact": [],
+      "headRoom_m": null
+    },
+    {
+      "i": 6,
+      "title": "Портик, откосы и ступень",
+      "pass": true,
+      "eye": [
+        377.87,
+        22.692800000000002,
+        725.02
+      ],
+      "aim": [
+        376.05,
+        23.253048,
+        718.79
+      ],
+      "firstHitDistance_m": 6.91285278062062,
+      "firstHit": "01-main-door/664631",
+      "firstHitXYZ": [
+        375.9387201238603,
+        23.287303125300824,
+        718.4090804239834
+      ],
+      "targetDistance_m": 6.51453588688436,
+      "unobstructedToIntendedSubject": -0.39831689373625956,
+      "proximalBodyContact": [],
+      "headRoom_m": null
+    },
+    {
+      "i": 7,
+      "title": "Вверх к балкону",
+      "pass": true,
+      "eye": [
+        374.13199,
+        22.64069808,
+        727.79473
+      ],
+      "aim": [
+        376.05,
+        28.512320000000003,
+        718.26
+      ],
+      "firstHitDistance_m": 11.302260841082928,
+      "firstHit": "window-reveal/536777",
+      "firstHitXYZ": [
+        376.04013174902815,
+        28.48211023116751,
+        718.3090566308772
+      ],
+      "targetDistance_m": 11.3607122357898,
+      "unobstructedToIntendedSubject": 0.05845139470687144,
+      "proximalBodyContact": [],
+      "headRoom_m": null
+    },
+    {
+      "i": 8,
+      "title": "Взгляд обратно в сквер",
+      "pass": true,
+      "eye": [
+        409.2716,
+        23.07,
+        657.4936
+      ],
+      "aim": [
+        397.79379,
+        22.37756336,
+        617.34771
+      ],
+      "firstHitDistance_m": null,
+      "targetDistance_m": 41.76017330889103,
+      "unobstructedToIntendedSubject": null,
+      "proximalBodyContact": [],
+      "headRoom_m": null
+    }
+  ],
+  "checks": [
+    {
+      "tag": "door-approach -1.6",
+      "p": {
+        "steps": 255,
+        "surfaceConflict": 0,
+        "colliderBlocked": 15,
+        "bodyTriangleHits": 139,
+        "acceptedBodyTriangleHits": 124,
+        "wet": 0,
+        "maxStepUp_m": 0.17260706641268442,
+        "maxStepDown_m": 0.17260706641268442,
+        "maxDeckDeviation_mm": 0,
+        "supportCount": 70,
+        "examples": [
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.2106697565527,
+              719.7663530331722
+            ],
+            "h": 20.93555453378704,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.2137946850014,
+              719.751722405372
+            ],
+            "h": 20.935696578237035,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.21691961345016,
+              719.7370917775717
+            ],
+            "h": 20.93583862268703,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.2200445418989,
+              719.7224611497713
+            ],
+            "h": 20.93598066713702,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.22316947034767,
+              719.707830521971
+            ],
+            "h": 20.936122711587018,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.2262943987964,
+              719.6931998941707
+            ],
+            "h": 20.936264756037012,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.2294193272451,
+              719.6785692663705
+            ],
+            "h": 20.936406800487003,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.2325442556939,
+              719.6639386385701
+            ],
+            "h": 20.936548844936993,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.23566918414264,
+              719.6493080107698
+            ],
+            "h": 20.93669088938698,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.2387941125914,
+              719.6346773829695
+            ],
+            "h": 20.936832933836975,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          }
+        ],
+        "endpoints": [
+          [
+            374.02942390652555,
+            720.6149294455901
+          ],
+          [
+            374.02942390652555,
+            720.6149294455901
+          ]
+        ],
+        "offset_m": 0,
+        "bodyRows": [
+          {
+            "A": [
+              374.2106697565527,
+              719.7663530331722
+            ],
+            "h": 20.93555453378704,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "A": [
+              374.2137946850014,
+              719.751722405372
+            ],
+            "h": 20.935696578237035,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "A": [
+              374.21691961345016,
+              719.7370917775717
+            ],
+            "h": 20.93583862268703,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "A": [
+              374.2200445418989,
+              719.7224611497713
+            ],
+            "h": 20.93598066713702,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "A": [
+              374.22316947034767,
+              719.707830521971
+            ],
+            "h": 20.936122711587018,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "A": [
+              374.2262943987964,
+              719.6931998941707
+            ],
+            "h": 20.936264756037012,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "A": [
+              374.2294193272451,
+              719.6785692663705
+            ],
+            "h": 20.936406800487003,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "A": [
+              374.2325442556939,
+              719.6639386385701
+            ],
+            "h": 20.936548844936993,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "A": [
+              374.23566918414264,
+              719.6493080107698
+            ],
+            "h": 20.93669088938698,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          },
+          {
+            "A": [
+              374.2387941125914,
+              719.6346773829695
+            ],
+            "h": 20.936832933836975,
+            "label": 1,
+            "caps": [
+              "kupala-theatre/tread-support/6c6864",
+              "kupala-theatre/tread-top/858176"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.6,
+        0.27
+      ],
+      "a": [
+        374.43255612340533,
+        718.7275014560462
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.814048,
+        "headroom": 3.0984075626611194,
+        "support": null,
+        "footDelta": null,
+        "names": [],
+        "room": [
+          "01-parade-front/f8eed8"
+        ],
+        "caps": [
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332",
+          "kupala-theatre/tread-support/6c6864",
+          "kupala-theatre/tread-top/858176"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.6,
+        0.24
+      ],
+      "a": [
+        374.4388224272946,
+        718.6981631971414
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.901122726158775,
+        "support": null,
+        "footDelta": null,
+        "names": [],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332",
+          "kupala-theatre/tread-support/6c6864",
+          "kupala-theatre/tread-top/858176"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.6,
+        0.2
+      ],
+      "a": [
+        374.4471774991471,
+        718.6590455186016
+      ],
+      "pass": false,
+      "foot": {
+        "over": 22.927048,
+        "headroom": 0.21074294415563344,
+        "support": null,
+        "footDelta": null,
+        "names": [],
+        "room": [
+          "01-parade-front/f8eed8"
+        ],
+        "caps": [
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332",
+          "kupala-theatre/tread-support/6c6864",
+          "kupala-theatre/tread-top/858176"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.6,
+        0.08
+      ],
+      "a": [
+        374.47224271470435,
+        718.5416924829823
+      ],
+      "pass": false,
+      "foot": {
+        "over": 22.927048,
+        "headroom": 0.2096035981462201,
+        "support": 20.901548000000002,
+        "footDelta": -0.045896401853777746,
+        "names": [
+          "01-parade-front/6c6864"
+        ],
+        "room": [
+          "01-parade-front/f8eed8"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332",
+          "kupala-theatre/tread-support/6c6864",
+          "kupala-theatre/tread-top/858176"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.6,
+        0
+      ],
+      "a": [
+        374.4889528584092,
+        718.4634571259028
+      ],
+      "pass": false,
+      "foot": {
+        "over": 22.927048,
+        "headroom": 0.2088440341399469,
+        "support": 20.901548000000002,
+        "footDelta": -0.04665596586005094,
+        "names": [
+          "01-parade-front/6c6864"
+        ],
+        "room": [
+          "01-parade-front/f8eed8"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.6,
+        -0.1
+      ],
+      "a": [
+        374.5098405380403,
+        718.3656629295533
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.8978945791320996,
+        "support": null,
+        "footDelta": null,
+        "names": [],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8"
+        ]
+      }
+    },
+    {
+      "tag": "door-approach -1.48",
+      "p": {
+        "steps": 255,
+        "surfaceConflict": 0,
+        "colliderBlocked": 15,
+        "bodyTriangleHits": 7,
+        "acceptedBodyTriangleHits": 0,
+        "wet": 0,
+        "maxStepUp_m": 0.17186876385218142,
+        "maxStepDown_m": 0.17186876385218142,
+        "maxDeckDeviation_mm": 0,
+        "supportCount": 209,
+        "examples": [
+          {
+            "kind": "blocked",
+            "A": [
+              374.5217683559941,
+              718.8843193251105
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.5186434275454,
+              718.8989499529107
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.52489328444284,
+              718.8696886973102
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.5217683559941,
+              718.8843193251105
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.5280182128916,
+              718.8550580695098
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.52489328444284,
+              718.8696886973102
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.53114314134035,
+              718.8404274417095
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.5280182128916,
+              718.8550580695098
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.5342680697891,
+              718.8257968139092
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.53114314134035,
+              718.8404274417095
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.5342680697891,
+              718.8257968139092
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.5373929982378,
+              718.811166186109
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.5342680697891,
+              718.8257968139092
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.5373929982378,
+              718.811166186109
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.54051792668656,
+              718.7965355583086
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.5373929982378,
+              718.811166186109
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.54051792668656,
+              718.7965355583086
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          }
+        ],
+        "endpoints": [
+          [
+            374.14677694214487,
+            720.6399946611473
+          ],
+          [
+            374.14677694214487,
+            720.6399946611473
+          ]
+        ],
+        "offset_m": 0,
+        "bodyRows": [
+          {
+            "A": [
+              374.5342680697891,
+              718.8257968139092
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "A": [
+              374.5373929982378,
+              718.811166186109
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              374.54051792668656,
+              718.7965355583086
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              374.5436428551353,
+              718.7819049305083
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              374.54051792668656,
+              718.7965355583086
+            ],
+            "h": 21.243048,
+            "label": 2,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              374.5373929982378,
+              718.811166186109
+            ],
+            "h": 21.243048,
+            "label": 2,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              374.5342680697891,
+              718.8257968139092
+            ],
+            "h": 21.243048,
+            "label": 2,
+            "caps": [
+              "01-parade-front/f8eed8"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.48,
+        0.27
+      ],
+      "a": [
+        374.54990915902465,
+        718.7525666716034
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.814048,
+        "headroom": 2.8009999999999984,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-parade-front/f8eed8"
+        ],
+        "caps": [
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.48,
+        0.24
+      ],
+      "a": [
+        374.5561754629139,
+        718.7232284126986
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.48,
+        0.2
+      ],
+      "a": [
+        374.5645305347664,
+        718.6841107341588
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.48,
+        0.08
+      ],
+      "a": [
+        374.58959575032367,
+        718.5667576985395
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.48,
+        0
+      ],
+      "a": [
+        374.60630589402854,
+        718.48852234146
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.48,
+        -0.1
+      ],
+      "a": [
+        374.6271935736596,
+        718.3907281451105
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/f8eed8"
+        ]
+      }
+    },
+    {
+      "tag": "door-approach -1.23",
+      "p": {
+        "steps": 255,
+        "surfaceConflict": 0,
+        "colliderBlocked": 15,
+        "bodyTriangleHits": 1,
+        "acceptedBodyTriangleHits": 0,
+        "wet": 0,
+        "maxStepUp_m": 0.17033063351782118,
+        "maxStepDown_m": 0.17033063351782118,
+        "maxDeckDeviation_mm": 0,
+        "supportCount": 209,
+        "examples": [
+          {
+            "kind": "blocked",
+            "A": [
+              374.76625384686764,
+              718.9365385241882
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.76312891841894,
+              718.9511691519884
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.7693787753164,
+              718.9219078963879
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.76625384686764,
+              718.9365385241882
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.77250370376515,
+              718.9072772685876
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.7693787753164,
+              718.9219078963879
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.7756286322139,
+              718.8926466407872
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.77250370376515,
+              718.9072772685876
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.77875356066266,
+              718.8780160129869
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.7756286322139,
+              718.8926466407872
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.78187848911136,
+              718.8633853851867
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.77875356066266,
+              718.8780160129869
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.7850034175601,
+              718.8487547573864
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.78187848911136,
+              718.8633853851867
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.7881283460089,
+              718.834124129586
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.7850034175601,
+              718.8487547573864
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              374.7881283460089,
+              718.834124129586
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              374.7850034175601,
+              718.8487547573864
+            ],
+            "h": 21.243048,
+            "previous": [
+              374.7881283460089,
+              718.834124129586
+            ],
+            "q": 21.243048,
+            "label": 2
+          }
+        ],
+        "endpoints": [
+          [
+            374.3912624330184,
+            720.692213860225
+          ],
+          [
+            374.3912624330184,
+            720.692213860225
+          ]
+        ],
+        "offset_m": 0,
+        "bodyRows": [
+          {
+            "A": [
+              374.7881283460089,
+              718.834124129586
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/353332"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.23,
+        0.27
+      ],
+      "a": [
+        374.7943946498982,
+        718.8047858706811
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.996548,
+        "headroom": 1.9834999999999994,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "wrought canopy/252425"
+        ],
+        "caps": [
+          "01-main-door/faf3df",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.23,
+        0.24
+      ],
+      "a": [
+        374.8006609537875,
+        718.7754476117764
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.975048,
+        "headroom": 1.9619999999999997,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "wrought canopy/353332"
+        ],
+        "caps": [
+          "01-main-door/faf3df",
+          "01-main-door/cbbf9f",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.23,
+        0.2
+      ],
+      "a": [
+        374.80901602563995,
+        718.7363299332366
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.996548,
+        "headroom": 1.9834999999999994,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "wrought canopy/252425"
+        ],
+        "caps": [
+          "01-main-door/faf3df",
+          "01-main-door/cbbf9f",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.23,
+        0.08
+      ],
+      "a": [
+        374.8340812411972,
+        718.6189768976172
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.134193000000003,
+        "headroom": 1.121145000000002,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "01-main-door/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-main-door/cbbf9f",
+          "01-main-door/faf3df",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.23,
+        0
+      ],
+      "a": [
+        374.8507913849021,
+        718.5407415405377
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.134193000000003,
+        "headroom": 1.121145000000002,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "01-main-door/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-main-door/cbbf9f",
+          "01-main-door/faf3df",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -1.23,
+        -0.1
+      ],
+      "a": [
+        374.87167906453317,
+        718.4429473441883
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-main-door/cbbf9f",
+          "01-main-door/faf3df"
+        ]
+      }
+    },
+    {
+      "tag": "door-approach -0.77",
+      "p": {
+        "steps": 255,
+        "surfaceConflict": 0,
+        "colliderBlocked": 0,
+        "bodyTriangleHits": 0,
+        "acceptedBodyTriangleHits": 0,
+        "wet": 0,
+        "maxStepUp_m": 0.1675004737025816,
+        "maxStepDown_m": 0.1675004737025816,
+        "maxDeckDeviation_mm": 0,
+        "supportCount": 209,
+        "examples": [],
+        "endpoints": [
+          [
+            374.84111573622573,
+            720.788297186528
+          ],
+          [
+            374.84111573622573,
+            720.788297186528
+          ]
+        ],
+        "offset_m": 0,
+        "bodyRows": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -0.77,
+        0.27
+      ],
+      "a": [
+        375.2442479531055,
+        718.9008691969841
+      ],
+      "pass": true,
+      "foot": {
+        "over": 25.015548000000003,
+        "headroom": 2.0025000000000013,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "wrought canopy/353332"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -0.77,
+        0.24
+      ],
+      "a": [
+        375.2505142569948,
+        718.8715309380793
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.975048,
+        "headroom": 1.9619999999999997,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "wrought canopy/353332"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -0.77,
+        0.2
+      ],
+      "a": [
+        375.25886932884725,
+        718.8324132595395
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.015548000000003,
+        "headroom": 2.0025000000000013,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "wrought canopy/353332"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -0.77,
+        0.08
+      ],
+      "a": [
+        375.28393454440453,
+        718.7150602239202
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.300839911870764,
+        "headroom": 1.2877919118707624,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-main-door/faf3df"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -0.77,
+        0
+      ],
+      "a": [
+        375.3006446881094,
+        718.6368248668407
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.300839911870767,
+        "headroom": 1.287791911870766,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "01-parade-front/e4cd91"
+        ],
+        "room": [
+          "01-main-door/faf3df"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        -0.77,
+        -0.1
+      ],
+      "a": [
+        375.3215323677405,
+        718.5390306704912
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.323898943082288,
+        "headroom": 1.3108509430822863,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "01-parade-front/e4cd91"
+        ],
+        "room": [
+          "01-main-door/cbbf9f"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "door-approach 0",
+      "p": {
+        "steps": 255,
+        "surfaceConflict": 0,
+        "colliderBlocked": 0,
+        "bodyTriangleHits": 0,
+        "acceptedBodyTriangleHits": 0,
+        "wet": 0,
+        "maxStepUp_m": 0.16276303227273203,
+        "maxStepDown_m": 0.16276303227273203,
+        "maxDeckDeviation_mm": 0,
+        "supportCount": 209,
+        "examples": [],
+        "endpoints": [
+          [
+            375.5941310481163,
+            720.9491323196872
+          ],
+          [
+            375.5941310481163,
+            720.9491323196872
+          ]
+        ],
+        "offset_m": 0,
+        "bodyRows": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0,
+        0.27
+      ],
+      "a": [
+        375.9972632649961,
+        719.0617043301434
+      ],
+      "pass": true,
+      "foot": {
+        "over": 24.996548,
+        "headroom": 1.9834999999999994,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "wrought canopy/252425"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0,
+        0.24
+      ],
+      "a": [
+        376.00352956888537,
+        719.0323660712386
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.5630479332428,
+        "headroom": 1.5499999332427983,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-main-door/f8eed8"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0,
+        0.2
+      ],
+      "a": [
+        376.01188464073783,
+        718.9932483926988
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.5630479332428,
+        "headroom": 1.5499999332427983,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-main-door/f8eed8"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0,
+        0.08
+      ],
+      "a": [
+        376.0369498562951,
+        718.8758953570795
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.426475058057687,
+        "headroom": 1.4134270580576853,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-main-door/faf3df"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0,
+        0
+      ],
+      "a": [
+        376.05366,
+        718.79766
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.42647505805769,
+        "headroom": 1.4134270580576889,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "01-parade-front/e4cd91"
+        ],
+        "room": [
+          "01-main-door/faf3df"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0,
+        -0.1
+      ],
+      "a": [
+        376.07454767963105,
+        718.6998658036505
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.44799555808069,
+        "headroom": 1.4349475580806903,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "01-parade-front/e4cd91"
+        ],
+        "room": [
+          "01-main-door/cbbf9f"
+        ],
+        "caps": [
+          "01-main-door/ae814f"
+        ]
+      }
+    },
+    {
+      "tag": "door-approach 0.77",
+      "p": {
+        "steps": 255,
+        "surfaceConflict": 0,
+        "colliderBlocked": 0,
+        "bodyTriangleHits": 0,
+        "acceptedBodyTriangleHits": 0,
+        "wet": 0,
+        "maxStepUp_m": 0.15802559084288959,
+        "maxStepDown_m": 0.15802559084288959,
+        "maxDeckDeviation_mm": 0,
+        "supportCount": 209,
+        "examples": [],
+        "endpoints": [
+          [
+            376.3471463600069,
+            721.1099674528465
+          ],
+          [
+            376.3471463600069,
+            721.1099674528465
+          ]
+        ],
+        "offset_m": 0,
+        "bodyRows": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0.77,
+        0.27
+      ],
+      "a": [
+        376.75027857688667,
+        719.2225394633026
+      ],
+      "pass": true,
+      "foot": {
+        "over": 25.015548000000003,
+        "headroom": 2.0025000000000013,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "wrought canopy/353332"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0.77,
+        0.24
+      ],
+      "a": [
+        376.75654488077595,
+        719.1932012043978
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.975048,
+        "headroom": 1.9619999999999997,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "wrought canopy/353332"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0.77,
+        0.2
+      ],
+      "a": [
+        376.7648999526284,
+        719.154083525858
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.015548000000003,
+        "headroom": 2.0025000000000013,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "wrought canopy/353332"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0.77,
+        0.08
+      ],
+      "a": [
+        376.7899651681857,
+        719.0367304902387
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.3008399118708,
+        "headroom": 1.287791911870798,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-main-door/faf3df"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0.77,
+        0
+      ],
+      "a": [
+        376.80667531189056,
+        718.9584951331592
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.300839911870796,
+        "headroom": 1.2877919118707943,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "01-parade-front/e4cd91"
+        ],
+        "room": [
+          "01-main-door/faf3df"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        0.77,
+        -0.1
+      ],
+      "a": [
+        376.82756299152163,
+        718.8607009368097
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.323898943082316,
+        "headroom": 1.3108509430823148,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "01-parade-front/e4cd91"
+        ],
+        "room": [
+          "01-main-door/cbbf9f"
+        ],
+        "caps": []
+      }
+    },
+    {
+      "tag": "door-approach 1.23",
+      "p": {
+        "steps": 255,
+        "surfaceConflict": 0,
+        "colliderBlocked": 15,
+        "bodyTriangleHits": 5,
+        "acceptedBodyTriangleHits": 0,
+        "wet": 0,
+        "maxStepUp_m": 0.15519543102764644,
+        "maxStepDown_m": 0.15519543102764644,
+        "maxDeckDeviation_mm": 0,
+        "supportCount": 209,
+        "examples": [
+          {
+            "kind": "blocked",
+            "A": [
+              377.1719910770634,
+              719.4503754431126
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.1688661486147,
+              719.4650060709129
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.17511600551217,
+              719.4357448153123
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.1719910770634,
+              719.4503754431126
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.1782409339609,
+              719.421114187512
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.17511600551217,
+              719.4357448153123
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.1813658624097,
+              719.4064835597117
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.1782409339609,
+              719.421114187512
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.18449079085843,
+              719.3918529319113
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.1813658624097,
+              719.4064835597117
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.18761571930713,
+              719.3772223041111
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.18449079085843,
+              719.3918529319113
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              377.18761571930713,
+              719.3772223041111
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.1907406477559,
+              719.3625916763108
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.18761571930713,
+              719.3772223041111
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              377.1907406477559,
+              719.3625916763108
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.19386557620464,
+              719.3479610485105
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.1907406477559,
+              719.3625916763108
+            ],
+            "q": 21.243048,
+            "label": 1
+          }
+        ],
+        "endpoints": [
+          [
+            376.7969996632142,
+            721.2060507791495
+          ],
+          [
+            376.7969996632142,
+            721.2060507791495
+          ]
+        ],
+        "offset_m": 0,
+        "bodyRows": [
+          {
+            "A": [
+              377.18761571930713,
+              719.3772223041111
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.1907406477559,
+              719.3625916763108
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.19386557620464,
+              719.3479610485105
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.1907406477559,
+              719.3625916763108
+            ],
+            "h": 21.243048,
+            "label": 2,
+            "caps": [
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.18761571930713,
+              719.3772223041111
+            ],
+            "h": 21.243048,
+            "label": 2,
+            "caps": [
+              "01-parade-front/353332"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.23,
+        0.27
+      ],
+      "a": [
+        377.200131880094,
+        719.3186227896056
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.996548,
+        "headroom": 1.9834999999999994,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "wrought canopy/252425"
+        ],
+        "caps": [
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.23,
+        0.24
+      ],
+      "a": [
+        377.20639818398325,
+        719.2892845307008
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.975048,
+        "headroom": 1.9619999999999997,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "wrought canopy/353332"
+        ],
+        "caps": [
+          "01-main-door/faf3df",
+          "01-main-door/cbbf9f",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.23,
+        0.2
+      ],
+      "a": [
+        377.2147532558357,
+        719.250166852161
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.996548,
+        "headroom": 1.9834999999999994,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "wrought canopy/252425"
+        ],
+        "caps": [
+          "01-main-door/faf3df",
+          "01-main-door/cbbf9f",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.23,
+        0.08
+      ],
+      "a": [
+        377.239818471393,
+        719.1328138165417
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.134193000000003,
+        "headroom": 1.121145000000002,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "01-main-door/cbbf9f"
+        ],
+        "caps": [
+          "01-main-door/cbbf9f",
+          "01-main-door/faf3df",
+          "01-parade-front/e4cd91",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.23,
+        0
+      ],
+      "a": [
+        377.25652861509786,
+        719.0545784594622
+      ],
+      "pass": false,
+      "foot": {
+        "over": 24.134193000000003,
+        "headroom": 1.121145000000002,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "01-main-door/cbbf9f"
+        ],
+        "caps": [
+          "01-main-door/cbbf9f",
+          "01-main-door/faf3df",
+          "01-parade-front/e4cd91",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.23,
+        -0.1
+      ],
+      "a": [
+        377.27741629472894,
+        718.9567842631127
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-main-door/cbbf9f",
+          "01-main-door/faf3df",
+          "01-parade-front/e4cd91"
+        ]
+      }
+    },
+    {
+      "tag": "door-approach 1.48",
+      "p": {
+        "steps": 255,
+        "surfaceConflict": 0,
+        "colliderBlocked": 15,
+        "bodyTriangleHits": 11,
+        "acceptedBodyTriangleHits": 0,
+        "wet": 0,
+        "maxStepUp_m": 0.1536573006932862,
+        "maxStepDown_m": 0.1536573006932862,
+        "maxDeckDeviation_mm": 0,
+        "supportCount": 209,
+        "examples": [
+          {
+            "kind": "blocked",
+            "A": [
+              377.41647656793697,
+              719.5025946421904
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.41335163948827,
+              719.5172252699906
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.4196014963857,
+              719.4879640143901
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.41647656793697,
+              719.5025946421904
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.4227264248345,
+              719.4733333865897
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.4196014963857,
+              719.4879640143901
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              377.4227264248345,
+              719.4733333865897
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.42585135328324,
+              719.4587027587894
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.4227264248345,
+              719.4733333865897
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              377.42585135328324,
+              719.4587027587894
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.428976281732,
+              719.4440721309891
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.42585135328324,
+              719.4587027587894
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              377.428976281732,
+              719.4440721309891
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.4321012101807,
+              719.4294415031889
+            ],
+            "h": 21.243048,
+            "previous": [
+              377.428976281732,
+              719.4440721309891
+            ],
+            "q": 21.243048,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              377.4321012101807,
+              719.4294415031889
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          }
+        ],
+        "endpoints": [
+          [
+            377.04148515408775,
+            721.2582699782272
+          ],
+          [
+            377.04148515408775,
+            721.2582699782272
+          ]
+        ],
+        "offset_m": 0,
+        "bodyRows": [
+          {
+            "A": [
+              377.4227264248345,
+              719.4733333865897
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "A": [
+              377.42585135328324,
+              719.4587027587894
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "A": [
+              377.428976281732,
+              719.4440721309891
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "A": [
+              377.4321012101807,
+              719.4294415031889
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.43522613862945,
+              719.4148108753885
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.4383510670782,
+              719.4001802475882
+            ],
+            "h": 21.243048,
+            "label": 1,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.43522613862945,
+              719.4148108753885
+            ],
+            "h": 21.243048,
+            "label": 2,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.4321012101807,
+              719.4294415031889
+            ],
+            "h": 21.243048,
+            "label": 2,
+            "caps": [
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.428976281732,
+              719.4440721309891
+            ],
+            "h": 21.243048,
+            "label": 2,
+            "caps": [
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "A": [
+              377.42585135328324,
+              719.4587027587894
+            ],
+            "h": 21.243048,
+            "label": 2,
+            "caps": [
+              "01-parade-front/f8eed8"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.48,
+        0.27
+      ],
+      "a": [
+        377.44461737096753,
+        719.3708419886833
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.814048,
+        "headroom": 2.8009999999999984,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-parade-front/f8eed8"
+        ],
+        "caps": [
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.48,
+        0.24
+      ],
+      "a": [
+        377.4508836748568,
+        719.3415037297785
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.48,
+        0.2
+      ],
+      "a": [
+        377.4592387467093,
+        719.3023860512387
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.48,
+        0.08
+      ],
+      "a": [
+        377.48430396226655,
+        719.1850330156194
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.48,
+        0
+      ],
+      "a": [
+        377.5010141059714,
+        719.1067976585399
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.506048000000003,
+        "footDelta": 0.2630000000000017,
+        "names": [
+          "01-parade-front/858176"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.48,
+        -0.1
+      ],
+      "a": [
+        377.5219017856025,
+        719.0090034621904
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.603999999999999,
+        "support": 21.243048,
+        "footDelta": 0,
+        "names": [
+          "kupala-theatre/tread-support/6c6864"
+        ],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/f8eed8"
+        ]
+      }
+    },
+    {
+      "tag": "door-approach 1.6",
+      "p": {
+        "steps": 255,
+        "surfaceConflict": 0,
+        "colliderBlocked": 15,
+        "bodyTriangleHits": 13,
+        "acceptedBodyTriangleHits": 0,
+        "wet": 0,
+        "maxStepUp_m": 0.15291899813278675,
+        "maxStepDown_m": 0.15291899813278675,
+        "maxDeckDeviation_mm": 0,
+        "supportCount": 70,
+        "examples": [
+          {
+            "kind": "blocked",
+            "A": [
+              377.5338296035563,
+              719.5276598577476
+            ],
+            "h": 20.96404935796647,
+            "previous": [
+              377.5307046751076,
+              719.5422904855478
+            ],
+            "q": 20.96390731351648,
+            "label": 1
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.53695453200504,
+              719.5130292299473
+            ],
+            "h": 20.96419140241646,
+            "previous": [
+              377.5338296035563,
+              719.5276598577476
+            ],
+            "q": 20.96404935796647,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              377.53695453200504,
+              719.5130292299473
+            ],
+            "h": 20.96419140241646,
+            "label": 1,
+            "caps": [
+              "01-parade-front/858176"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.5400794604538,
+              719.498398602147
+            ],
+            "h": 20.964333446866455,
+            "previous": [
+              377.53695453200504,
+              719.5130292299473
+            ],
+            "q": 20.96419140241646,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              377.5400794604538,
+              719.498398602147
+            ],
+            "h": 20.964333446866455,
+            "label": 1,
+            "caps": [
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.54320438890255,
+              719.4837679743466
+            ],
+            "h": 20.96447549131645,
+            "previous": [
+              377.5400794604538,
+              719.498398602147
+            ],
+            "q": 20.964333446866455,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              377.54320438890255,
+              719.4837679743466
+            ],
+            "h": 20.96447549131645,
+            "label": 1,
+            "caps": [
+              "01-parade-front/6c6864",
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.5463293173513,
+              719.4691373465463
+            ],
+            "h": 20.964617535766443,
+            "previous": [
+              377.54320438890255,
+              719.4837679743466
+            ],
+            "q": 20.96447549131645,
+            "label": 1
+          },
+          {
+            "kind": "capsule-vs-mesh",
+            "A": [
+              377.5463293173513,
+              719.4691373465463
+            ],
+            "h": 20.964617535766443,
+            "label": 1,
+            "caps": [
+              "01-parade-front/6c6864",
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "kind": "blocked",
+            "A": [
+              377.5494542458,
+              719.4545067187461
+            ],
+            "h": 20.964759580216437,
+            "previous": [
+              377.5463293173513,
+              719.4691373465463
+            ],
+            "q": 20.964617535766443,
+            "label": 1
+          }
+        ],
+        "endpoints": [
+          [
+            377.15883818970707,
+            721.2833351937844
+          ],
+          [
+            377.15883818970707,
+            721.2833351937844
+          ]
+        ],
+        "offset_m": 0,
+        "bodyRows": [
+          {
+            "A": [
+              377.53695453200504,
+              719.5130292299473
+            ],
+            "h": 20.96419140241646,
+            "label": 1,
+            "caps": [
+              "01-parade-front/858176"
+            ]
+          },
+          {
+            "A": [
+              377.5400794604538,
+              719.498398602147
+            ],
+            "h": 20.964333446866455,
+            "label": 1,
+            "caps": [
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "A": [
+              377.54320438890255,
+              719.4837679743466
+            ],
+            "h": 20.96447549131645,
+            "label": 1,
+            "caps": [
+              "01-parade-front/6c6864",
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "A": [
+              377.5463293173513,
+              719.4691373465463
+            ],
+            "h": 20.964617535766443,
+            "label": 1,
+            "caps": [
+              "01-parade-front/6c6864",
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8"
+            ]
+          },
+          {
+            "A": [
+              377.5494542458,
+              719.4545067187461
+            ],
+            "h": 20.964759580216437,
+            "label": 1,
+            "caps": [
+              "01-parade-front/6c6864",
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.55257917424876,
+              719.4398760909457
+            ],
+            "h": 20.964901624666425,
+            "label": 1,
+            "caps": [
+              "01-parade-front/6c6864",
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.5557041026975,
+              719.4252454631454
+            ],
+            "h": 20.965043669116415,
+            "label": 1,
+            "caps": [
+              "01-parade-front/6c6864",
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.55257917424876,
+              719.4398760909457
+            ],
+            "h": 20.964901624666425,
+            "label": 2,
+            "caps": [
+              "01-parade-front/6c6864",
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.5494542458,
+              719.4545067187461
+            ],
+            "h": 20.964759580216437,
+            "label": 2,
+            "caps": [
+              "01-parade-front/6c6864",
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8",
+              "01-parade-front/353332"
+            ]
+          },
+          {
+            "A": [
+              377.5463293173513,
+              719.4691373465463
+            ],
+            "h": 20.964617535766443,
+            "label": 2,
+            "caps": [
+              "01-parade-front/6c6864",
+              "01-parade-front/858176",
+              "01-parade-front/f8eed8"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.6,
+        0.27
+      ],
+      "a": [
+        377.56197040658685,
+        719.3959072042405
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.814048,
+        "headroom": 3.078719494381229,
+        "support": null,
+        "footDelta": null,
+        "names": [],
+        "room": [
+          "01-parade-front/f8eed8"
+        ],
+        "caps": [
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.6,
+        0.24
+      ],
+      "a": [
+        377.5682367104761,
+        719.3665689453358
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.8814346578788737,
+        "support": null,
+        "footDelta": null,
+        "names": [],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.6,
+        0.2
+      ],
+      "a": [
+        377.5765917823286,
+        719.327451266796
+      ],
+      "pass": false,
+      "foot": {
+        "over": 22.927048,
+        "headroom": 0.19105487587573933,
+        "support": null,
+        "footDelta": null,
+        "names": [],
+        "room": [
+          "01-parade-front/f8eed8"
+        ],
+        "caps": [
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.6,
+        0.08
+      ],
+      "a": [
+        377.60165699788587,
+        719.2100982311766
+      ],
+      "pass": false,
+      "foot": {
+        "over": 22.927048,
+        "headroom": 0.18991552986632243,
+        "support": 20.901548000000002,
+        "footDelta": -0.06558447013367541,
+        "names": [
+          "01-parade-front/6c6864"
+        ],
+        "room": [
+          "01-parade-front/f8eed8"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.6,
+        0
+      ],
+      "a": [
+        377.61836714159074,
+        719.1318628740971
+      ],
+      "pass": false,
+      "foot": {
+        "over": 22.927048,
+        "headroom": 0.18915596586004924,
+        "support": 20.901548000000002,
+        "footDelta": -0.0663440341399486,
+        "names": [
+          "01-parade-front/6c6864"
+        ],
+        "room": [
+          "01-parade-front/f8eed8"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8",
+          "01-parade-front/353332"
+        ]
+      }
+    },
+    {
+      "tag": "doorline spot",
+      "local": [
+        1.6,
+        -0.1
+      ],
+      "a": [
+        377.6392548212218,
+        719.0340686777477
+      ],
+      "pass": false,
+      "foot": {
+        "over": 25.617048,
+        "headroom": 2.8782065108522055,
+        "support": null,
+        "footDelta": null,
+        "names": [],
+        "room": [
+          "01-parade-front/cbbf9f"
+        ],
+        "caps": [
+          "01-parade-front/e4cd91",
+          "01-parade-front/6c6864",
+          "01-parade-front/858176",
+          "01-parade-front/f8eed8"
+        ]
+      }
+    }
+  ],
+  "mainBase": "e9c43e75ee9b2eb7f4756a231c21072d0e93bb36",
+  "method": "Independent CPU ray and triangle sweep on working source; exact source hashes identify the revision of the relevant files."
+}

@@ -216,7 +216,7 @@ function chooseWalk() {
       track.length < 1000
         ? Math.round(track.length) + ' м'
         : (track.length / 1000).toFixed(2).replace('.', ',') + ' км'
-    const photo = ASSETS[points.find((p) => p.id === covers[i]).photo]
+    const photo = ASSETS[points.find((p) => p.id === (track.cover ?? covers[i])).photo]
     return (
       '<button class="routeCard" id="route-' +
       track.key +
@@ -230,7 +230,7 @@ function chooseWalk() {
       '</small><strong>' +
       track.name +
       '</strong><span>' +
-      summaries[i] +
+      (track.summary ?? summaries[i]) +
       '</span></span>' +
       icon('right') +
       '</button>'
@@ -285,6 +285,9 @@ function story() {
   if (reel) setPlaying(false)
   trail.pause()
   const v = visitFor(place.id)
+  if (v && trail.active && trail.track.exactReturn) {
+    return portal.open(v, {angle:(trail.track.nearest(trail.position().d).angle ?? 1)-1})
+  }
   if (v && !trail.active && !reel) return portal.open(v)
   if (reel || hasGuide(place)) return catalogue()
   let p = place
@@ -392,8 +395,9 @@ const portal = visitPanel({
       if (trail.active) {
         const { d, dir } = trail.position(),
           route = trail.track,
-          origin = place.id
-        resumeVisit = () => trail.start(origin, dir === -1, d, route)
+          origin = place.id,
+          view = route.exactReturn ? trail.viewState() : null
+        resumeVisit = () => trail.start(origin, dir === -1, d, route, view)
       } else if (reel) {
         const { idx, tour, ms } = reel
         resumeVisit = () => {
