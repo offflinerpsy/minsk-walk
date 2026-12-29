@@ -36,8 +36,8 @@
     "maxGap": 0
   },
   "geometry": {
-    "triangles": 4256,
-    "meshes": 326
+    "triangles": 4232,
+    "meshes": 324
   },
   "views": [
     {
@@ -143,7 +143,7 @@
       ],
       "bearing": 299.86602474,
       "elevationTarget": 3.83,
-      "match": "gallery/kupala-museum-7.jpg"
+      "match": "gallery/kupala-museum-3.jpg"
     },
     {
       "angle": 6,
@@ -164,7 +164,7 @@
       ],
       "bearing": 294.14175414,
       "elevationTarget": 8.45,
-      "match": "gallery/kupala-museum-5.jpg"
+      "match": "gallery/kupala-museum-3.jpg"
     },
     {
       "angle": 7,

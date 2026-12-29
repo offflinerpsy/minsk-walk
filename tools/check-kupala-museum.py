@@ -22,7 +22,7 @@ probe="""(()=>{const P=WebGL2RenderingContext.prototype,L=new WeakMap(),VP=new W
  P.viewport=function(x,y,w,h){VP.set(this,[w,h]);return z.call(this,x,y,w,h)};
  P.uniformMatrix4fv=function(...a){const v=VP.get(this);if(L.has(a[0])&&this.canvas.id==='world'&&v&&v[0]===this.drawingBufferWidth&&v[1]===this.drawingBufferHeight&&v[0]!==v[1]){const q=a[2];
  if(Math.abs(q[12])+Math.abs(q[14])>5&&Math.abs(q[15]-1)<.001){window.__view=Array.from(q);window.__count=(window.__count||0)+1}}return m.apply(this,a)};})()"""
-helpers="""()=>{window.Q={k:id=>document.getElementById(id),frame:()=>window.__qaHold?window.__qaAdvance(34):new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r()))),angle:()=>1+Number(document.querySelector('[data-camera][aria-pressed=true]').dataset.camera),cam:i=>document.querySelector('[data-camera="'+(i-1)+'"]').click(),digest:async s=>{const b=s.startsWith('data:')?Uint8Array.from(atob(s.split(',',2)[1]),c=>c.charCodeAt(0)):new Uint8Array(await (await fetch(s)).arrayBuffer());return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),b=>b.toString(16).padStart(2,'0')).join('')},route:()=>({url:location.search+location.hash,d:+document.getElementById('trailBar').value,phase:document.documentElement.dataset?.phase,step:Q.k('trailStage').textContent,matrix:window.__view?.slice()||null})}}"""
+helpers="""()=>{window.Q={k:id=>document.getElementById(id),frame:()=>window.__qaHold?window.__qaAdvance(34):new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r()))),angle:()=>1+Number(document.querySelector('[data-camera][aria-pressed=true]').dataset.camera),cam:i=>document.querySelector('[data-camera="'+(i-1)+'"]').click(),digest:async s=>{const b=s.startsWith('data:')?Uint8Array.from(atob(s.split(',',2)[1]),c=>c.charCodeAt(0)):new Uint8Array(await (await fetch(s)).arrayBuffer());return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),b=>b.toString(16).padStart(2,'0')).join('')},route:()=>({url:location.search+location.hash,d:+document.getElementById('trailBar').value,phase:Q.k('time').getAttribute('aria-label'),step:Q.k('trailStage').textContent,matrix:window.__view?.slice()||null})}}"""
 def same(a,b,threshold=1e-5):
  return a is not None and b is not None and max(abs(i-j) for i,j in zip(a,b))<threshold
 def record(page,label):
@@ -55,7 +55,7 @@ def run():
   if live:page.add_init_script(probe);page.add_init_script(pace)
   page.set_default_timeout(90000)
   page.on('pageerror',lambda e:D['errors'].append(str(e)))
-  page.goto(os.environ.get('MUSEUM_URL',build.as_uri())+'?walk=kupala-museum#kupala-museum',wait_until='domcontentloaded',timeout=180000)
+  page.goto(os.environ.get('MUSEUM_URL',build.as_uri())+'?walk=kupala-museum&time=dusk#kupala-museum',wait_until='domcontentloaded',timeout=180000)
   page.locator('#loading').wait_for(state='hidden',timeout=360000);page.locator('#trailPanel').wait_for()
   page.evaluate(helpers)
   if live:page.evaluate('window.__qaHold=true')
@@ -83,7 +83,9 @@ def run():
    page.locator('#trailNext').click();page.locator('#trailNext').click()
    before=page.evaluate("async()=>{const r=Q.route(),s=Q.k('still');await s.decode();return {...r,tile:await Q.digest(s.src)}}")
    assert before['d']>0
+  assert 'Закат' in before['phase'],before
   D['routeBefore']=before
+  D['duskRouteBeforeShot']=record(page,'dusk-route-before')
   click('#trailPhoto');click('#openVisit')
   page.locator('#vCounter').wait_for()
   assert page.evaluate("new URL(location.href).searchParams.get('visit')")=='kupala-museum'
@@ -108,7 +110,7 @@ def run():
     assert before_view['angle']==i and before_view['gl']==live and before_view['title']==view['title'] and not before_view['overflow'],before_view
     if live: assert before_view['posErr']<.022 and before_view['headingErr']<.003,before_view
     else:assert before_view['image']==sha(f"visits/kupala-museum-{i}{'-night' if phase=='night' else '-dusk' if phase=='dusk' else ''}.webp")
-    if phase!='dusk' or i in (1,4,7):before_view['shot']=record(page,phase+'-view-'+str(i))
+    if phase!='dusk' or i in (1,3,4,5,7):before_view['shot']=record(page,phase+'-view-'+str(i))
     manual=None
     if i==3 and phase=='day':
      if live:
@@ -143,26 +145,47 @@ def run():
      pin=pins.first;to=int(pin.get_attribute('data-spot'))
      hit=pin.evaluate("""e=>{const r=e.getBoundingClientRect();return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===e}""")
      assert hit,(phase,i,to)
-     pointer(pin)
-     assert page.evaluate('Q.angle()')==to
-     page.evaluate("i=>Q.cam(i)",i);page.locator('#vSpots button').first.evaluate('(e)=>e.focus()');page.keyboard.press('Enter')
-     assert page.evaluate('Q.angle()')==to
-     before_view['pin']=to
-     if i in (5,6,7,8,9):
-      # Exercise the actual on-screen destination, its *own* comparison and
-      # return. A target view number alone did not catch the original mistake.
-      expected=data['views'][to-1]; assert page.locator('#vTitle').inner_text()==expected['title']
-      pointer(page.locator('#vPair')); image_info=page.locator('#vImage').evaluate('async e=>{await e.decode(); return Q.digest(e.src)}')
-      assert image_info==sha(expected.get('locator',{}).get('photo',expected['match']))
-      pointer(page.locator('#vReturn'));assert page.evaluate('Q.angle()')==to
-      before_view['detailChain']={'pin':to,'title':expected['title'],'photo':expected.get('locator',{}).get('photo',expected['match']),'sha256':image_info,'input':'touch' if w==390 else 'mouse','returned':to}
+     if i==7:
+      assert to==7 and pin.get_attribute('data-spot-photo') is not None and pin.inner_text()=='Окно торца' and pin.get_attribute('aria-label')=='Окно торца · открыть фотодеталь'
+      expected=view['locator']; shots={}
+      def verify_window():
+       photo=page.locator('#vImage').evaluate('async e=>{await e.decode();return Q.digest(e.src)}')
+       assert photo==sha(expected['photo'])
+       assert page.locator('#vCredit h3').inner_text()==expected['title']
+       assert unquote(page.locator('#vCredit a').first.get_attribute('href'))==unquote(by[view['match']]['source'])
+       assert page.locator('#vReturn').evaluate('e=>document.activeElement===e')
+       return photo
+      pointer(pin)
+      image_info=verify_window()
+      if phase=='dusk': shots['opened']=record(page,'dusk-window-photo')
+      pointer(page.locator('#vReturn'))
+      detail_return=page.evaluate("""async()=>{await Q.frame();return{angle:Q.angle(),url:location.search+location.hash,look:window.__view?.slice(),shown:Q.k('vImage').src.startsWith('data:'),time:Q.k('vTime').title}}""")
+      assert detail_return['angle']==7 and detail_return['url']==before_view['hash'] and tag in detail_return['time'],detail_return
+      if live:assert same(detail_return['look'],before_view['look']),detail_return
+      else: assert page.locator('#vImage').evaluate('async e=>{await e.decode();return Q.digest(e.src)}')==before_view['image']
+      if phase=='dusk': shots['returned']=record(page,'dusk-window-return')
+      pin=page.locator('#vSpots button[data-spot-photo]');pin.focus();page.keyboard.press('Enter')
+      verify_window()
+      page.keyboard.press('Enter')
+      assert page.evaluate('Q.angle()')==7 and page.evaluate('location.search+location.hash')==before_view['hash']
+      if live:assert same(page.evaluate('async()=>{await Q.frame();return window.__view}'),before_view['look'])
+      before_view['pin']=to
+      before_view['detailChain']={'pinLabel':'Окно торца','from':7,'photo':expected['photo'],'sha256':image_info,'input':'touch' if w==390 else 'mouse','keyboard':True,'returned':7,'exactCameraOrImage':True,'samePhase':True,'shots':shots}
+     else:
+      pointer(pin)
+      assert page.evaluate('Q.angle()')==to
+      page.evaluate("i=>Q.cam(i)",i);page.locator('#vSpots button').first.evaluate('(e)=>e.focus()');page.keyboard.press('Enter')
+      assert page.evaluate('Q.angle()')==to
+      before_view['pin']=to
     D['runs'].append({**before_view,'photo':photo,'sameAngle':True,'exactUserViewRestoration':manual is not None})
     (dump/f'{mode}-{w}x{h}.json').write_text(json.dumps(D,ensure_ascii=False,indent=2)+'\n')
     print(mode,w,phase,i,'ok',flush=True)
-  page.evaluate("""()=>{for(let i=0;i<4&&!Q.k('vTime').title.includes('День');i++)Q.k('vTime').click()}""")
+  page.evaluate("""()=>{for(let i=0;i<4&&!Q.k('vTime').title.includes('Закат');i++)Q.k('vTime').click()}""")
   click('#vClose')
   after=page.evaluate("""async gl=>{const r=Q.route(),s=Q.k('still');if(gl){await Q.frame();return Q.route()}await s.decode();return {...r,tile:await Q.digest(s.src)}}""",live)
   D['routeAfter']=after
+  assert 'Закат' in after['phase'],after
+  D['duskRouteAfterShot']=record(page,'dusk-route-after')
   assert before['url']==after['url'] and abs(before['d']-after['d'])<1e-5 and before['step']==after['step'],(before,after)
   assert same(before['matrix'],after['matrix']) if live else before['tile']==after['tile']
   page.set_viewport_size({'width':h,'height':w})
@@ -174,6 +197,19 @@ def run():
   D['afterOrientation']=rotated
   D['rotatedAndReturned']=True
   D['manualPanInput']=('single-finger touch' if w==390 else 'mouse drag') if live else 'photo zoom'
+  # Independently open and return from the actual route end: same #76 alley
+  # junction, but different camera direction from the approach.
+  page.locator('#trailMarks button').last.evaluate('e=>e.click()')
+  checkpoint="""async gl=>{await Q.frame();const r=Q.route(),s=Q.k('still');if(gl)return r;await s.decode();return {...r,tile:await Q.digest(s.src)}}"""
+  alley=page.evaluate(checkpoint,live)
+  assert alley['step']=='Остановка 6 из 6' and 'Закат' in alley['phase'] and alley['d']>166
+  if not live: assert alley['tile']==sha('trail/kupala-tour-6-dusk.webp')
+  click('#trailPhoto');click('#openVisit');page.evaluate('()=>Q.cam(7)')
+  click('#vClose')
+  alley_after=page.evaluate(checkpoint,live)
+  assert all(alley[k]==alley_after[k] for k in ['step','phase','d','url']),(alley,alley_after)
+  assert same(alley['matrix'],alley_after['matrix']) if live else alley['tile']==alley_after['tile']
+  D['duskAlleyExit']={'before':alley,'after':alley_after,'shot':record(page,'dusk-alley-exit')}
   D['atlasAndSearch']=map_and_find(page,w,h,mode)
   if not live:
    page.close()

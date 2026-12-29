@@ -17,7 +17,7 @@
       "Ночь"
     ]
   ],
-  "buildSha256": "ba07774fe7d43ab8a71fac0b7c42e242e507c54359816451d27d16ec75c2cdc9",
+  "buildSha256": "baff4b586230125a25dfb0c317662eea9931966f11f42e3b42a90077950ada61",
   "runs": [
     {
       "i": 1,
@@ -28,13 +28,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "7c1f97e490975e0d18d8e2a9ef22c3b32081e3751f658b9c771867971c3132de",
+      "image": "aa4604877b85dd7ad9ef3451733e505818f1ba0414ab4b2eb4a7122965eb7e70",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-1.jpg",
-        "sha256": "a14f8de774867df3d7ffc3e626e5b51455169b881936684c7c9dc69ac7f2408c",
-        "size": 117956
+        "sha256": "4e1d80a8442916dcb6229aced9991858c95a209b3e0679619fc7b211df7ee96e",
+        "size": 118255
       },
       "pin": 4,
       "photo": {
@@ -55,13 +55,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "3d129038138947954d8cc73df3bcf0f91f7bb8001274c72db52f333b53e3cf23",
+      "image": "1e622135ed8c30ce536b746eb1e10048750e720be4ecb725668d6f5ffaee22e2",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-2.jpg",
-        "sha256": "b7b84858d314049ab470f174853a9bf6de1d92c9df151d564d824c93e650665f",
-        "size": 125475
+        "sha256": "20388b11cddd20811b61ea23e5d10ebd86ae75318d2393f52e3fd36cc407441b",
+        "size": 125550
       },
       "pin": 3,
       "photo": {
@@ -82,20 +82,20 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "d2af3ecf2886a13f01281217126eae092b72ed671aad560cbc921dd83a92e5be",
+      "image": "619f9f5b6264008f693bc05c1799b32f74f177a339033466eab1902dbc829584",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-3.jpg",
-        "sha256": "cb56e7b0d56f08504baf7ae9c5c6575c8bf63c713fee3e3ba2e5a7097bf2a14d",
-        "size": 95983
+        "sha256": "3ccaaed5f70aadaded158012085e05c5e0928323cc7e77d4b808cbafca41f2d1",
+        "size": 96691
       },
       "pin": 4,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG",
-        "sha": "1234d770b2208d01e397946e56f220ee8b5369117c1a90ec5c594c79e3a72f83",
-        "w": 900,
-        "h": 603
+        "sha": "9a5fa22044b43784da9c4e00e19a6be422b65945b553f96b6fd370b620d06295",
+        "w": 654,
+        "h": 850
       },
       "sameAngle": true,
       "exactUserViewRestoration": true
@@ -109,13 +109,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "3b2b7549455e46b3d121905139f1820a7d583c926ef99f345849131e3d908f06",
+      "image": "aaf7c7393eb2c2edc5ed0bb3efe71f56845251258f82b9bbcb5e817d9135cabc",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-4.jpg",
-        "sha256": "e79f9250577bd745c156884a99968d4df70c06ab6e52a3025915853b5f335cf3",
-        "size": 93865
+        "sha256": "3f8508d9ef4ec2081705e724f874083fce85960f5726209fbef53682c269ce83",
+        "size": 93312
       },
       "pin": 5,
       "photo": {
@@ -136,29 +136,21 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "07c6f2bf9211c3ddcb8721d094fc69e4dd972f115adca801aca4da08d3c2ebc1",
+      "image": "b38c4cd02856b1a50411d4e198b1b2fe121cd636afe30221c57344b939042948",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-5.jpg",
-        "sha256": "6154e91fce5b51134dcd4e7de5d773d655dfc59c14ed79442c6c6a6d4a052358",
-        "size": 96424
+        "sha256": "2ab69c36efd860d08750389e1a7f041605b2b254a73b4320f94e91f7dac2c6e9",
+        "size": 100269
       },
       "motionReference": "https://lori.ru/57846605",
       "pin": 4,
-      "detailChain": {
-        "pin": 4,
-        "title": "Дверь и порог",
-        "photo": "gallery/kupala-museum-2.jpg",
-        "sha256": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
-        "input": "mouse",
-        "returned": 4
-      },
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG",
-        "sha": "1234d770b2208d01e397946e56f220ee8b5369117c1a90ec5c594c79e3a72f83",
-        "w": 900,
-        "h": 603
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "4dc018df371a1cdbe26bf0ae664d0213c73b95d826dc14158cd5c0d06d153b33",
+        "w": 283,
+        "h": 284
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -172,28 +164,20 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "86756b9d4963f24c3d5b1798aedc029b0b6062f7a636507067139b6f1ddc31c7",
+      "image": "7400ece98d3b20b4af2cb6c119d555ba4178fd11722f49f519383f35f0503c66",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-6.jpg",
-        "sha256": "c0405f767f4f50a940231a58883503a2441497d938b442f4339a50b5d1db5ce9",
-        "size": 104522
+        "sha256": "b7ceafbc705738a7631396ad1f6c27af3151abb68a17487d2d080de8ed5d41d9",
+        "size": 104882
       },
       "pin": 5,
-      "detailChain": {
-        "pin": 5,
-        "title": "Фонарь и таблички",
-        "photo": "gallery/kupala-museum-7.jpg",
-        "sha256": "1234d770b2208d01e397946e56f220ee8b5369117c1a90ec5c594c79e3a72f83",
-        "input": "mouse",
-        "returned": 5
-      },
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg",
-        "sha": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
-        "w": 900,
-        "h": 411
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "bcb6f461cf798928304096b8eda08a488649b62c42de96d51ac45fcd9a7c722b",
+        "w": 689,
+        "h": 383
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -207,28 +191,32 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "532a1889d0fbf6bbb334021e619881cce37c21d060fe072bdf3ffcdd7777b822",
+      "image": "3dfe076b5ecbbeaf90afe79c8b673d0af4c0c30f46e9ae96a5cbaf755126c46b",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-7.jpg",
-        "sha256": "08a44c8c7cfe62def8410566b3f56868a3fd042e20e895d422a568f14c6362ae",
-        "size": 135750
+        "sha256": "db63031619df2bd705d71a9b8ae578e6142c4889dd35077f4d302a9be61233c4",
+        "size": 138215
       },
-      "pin": 6,
+      "pin": 7,
       "detailChain": {
-        "pin": 6,
-        "title": "К верхнему карнизу",
-        "photo": "gallery/kupala-museum-5.jpg",
-        "sha256": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
+        "pinLabel": "Окно торца",
+        "from": 7,
+        "photo": "gallery/kupala-museum-east-window-r2.jpg",
+        "sha256": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
         "input": "mouse",
-        "returned": 6
+        "keyboard": true,
+        "returned": 7,
+        "exactCameraOrImage": true,
+        "samePhase": true,
+        "shots": {}
       },
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_01.JPG",
-        "sha": "9406049be5c36ae694710170912977eca9d6eb7698153a278b848a0b02be171c",
-        "w": 900,
-        "h": 603
+        "sha": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
+        "w": 545,
+        "h": 604
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -242,23 +230,15 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "a1105466f685c093ac434fba010c410c80b43cd8fca5cb3b26ab5a39e337aa32",
+      "image": "e45ad24e75c6b78b6c416ec72a1a0f76a6d3c94e548f0d441dc3478c118d60e3",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-8.jpg",
-        "sha256": "3aa03fd9740f7203714d23c731aadc1c0f87a9607aa9c9ef29728685766dcef2",
-        "size": 131447
+        "sha256": "4c45d1b2a929c9a25c14d82fdebcb70242b7f0cf0e4340d60c5a883748f7b7da",
+        "size": 135080
       },
       "pin": 4,
-      "detailChain": {
-        "pin": 4,
-        "title": "Дверь и порог",
-        "photo": "gallery/kupala-museum-2.jpg",
-        "sha256": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
-        "input": "mouse",
-        "returned": 4
-      },
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg",
         "sha": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
@@ -277,13 +257,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "c15b52680fc671ef8dde6a0b33b9fe17ce0a021c41b2ec7467cddee1630b0260",
+      "image": "f14740537238e5ef565b15e8c760e9f46ab62cdd18d1ae5c24debba77a46431f",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-dusk-view-1.jpg",
-        "sha256": "b1092c6c6a96811c9708473c3921a56bb306562afb5920902020f13de280e7ab",
-        "size": 114314
+        "sha256": "0a272cf0a69f72abca27773e55c7eccd9b5f6326c403db4fa32a3082056d698e",
+        "size": 114536
       },
       "pin": 4,
       "photo": {
@@ -304,7 +284,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "70b1064ded0d639b64f54ed0258a81e9777b012c5e99b3df33ec5260453af957",
+      "image": "c9b729ec2432d352c9d357e0b33c3fce60bd841659ba53eac178f45d56c370bb",
       "overflow": false,
       "pins": 1,
       "pin": 3,
@@ -326,15 +306,20 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "f2337c33d91958df51a696588049e9ff50a57591bd4352282c9a8f51d507a912",
+      "image": "862b30bf19eacacd4025dd954cbc9b8769e11f0624e00e5abd80095b69f9af61",
       "overflow": false,
       "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-dusk-view-3.jpg",
+        "sha256": "2940f170d9d5a8d5386a04e9f6568d29fb3777d03b781864f9c343b3f544ac78",
+        "size": 94971
+      },
       "pin": 4,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG",
-        "sha": "1234d770b2208d01e397946e56f220ee8b5369117c1a90ec5c594c79e3a72f83",
-        "w": 900,
-        "h": 603
+        "sha": "9a5fa22044b43784da9c4e00e19a6be422b65945b553f96b6fd370b620d06295",
+        "w": 654,
+        "h": 850
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -348,13 +333,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "edc4a06db6868dc69e0a37b6551d6304f260cc51532aaf8507763e15540e92a9",
+      "image": "35b459af2bff70b633a67f8c0f4167c915a36f56f89517d98014f5a08c304e37",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-dusk-view-4.jpg",
-        "sha256": "6f9a02991de8ba5e95e47aba2b7f4c69c89571f72d5ced86d223c807d6340323",
-        "size": 92744
+        "sha256": "5bd5a84b384a80bce7268338cc2489cb1a3c2ecd79887f317c84ff9b02039af9",
+        "size": 92738
       },
       "pin": 5,
       "photo": {
@@ -375,24 +360,21 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "eb12af795db8fee1f78da17f52c5b64baea91e50592e465e044c7589bc09fe16",
+      "image": "62742aa463c1881fbc4d1add2bb20331748e9c7380390c7a1c72007f8c05dc6b",
       "overflow": false,
       "pins": 1,
+      "shot": {
+        "file": "fallback-1350x875-dusk-view-5.jpg",
+        "sha256": "542902d883011337acafccfbe1ca05f1dcc93281d51920961f90d92d91822ad0",
+        "size": 99841
+      },
       "motionReference": "https://lori.ru/57846605",
       "pin": 4,
-      "detailChain": {
-        "pin": 4,
-        "title": "Дверь и порог",
-        "photo": "gallery/kupala-museum-2.jpg",
-        "sha256": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
-        "input": "mouse",
-        "returned": 4
-      },
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG",
-        "sha": "1234d770b2208d01e397946e56f220ee8b5369117c1a90ec5c594c79e3a72f83",
-        "w": 900,
-        "h": 603
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "4dc018df371a1cdbe26bf0ae664d0213c73b95d826dc14158cd5c0d06d153b33",
+        "w": 283,
+        "h": 284
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -406,23 +388,15 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "e55f7ef5aff8d6b048fb1db926537aa21d33aaf88a91cd765f59978ed811b123",
+      "image": "6af65f3c3722654d4f46a4d0d5867e1e3ea54efb3137114bdcecc0009d6cb347",
       "overflow": false,
       "pins": 1,
       "pin": 5,
-      "detailChain": {
-        "pin": 5,
-        "title": "Фонарь и таблички",
-        "photo": "gallery/kupala-museum-7.jpg",
-        "sha256": "1234d770b2208d01e397946e56f220ee8b5369117c1a90ec5c594c79e3a72f83",
-        "input": "mouse",
-        "returned": 5
-      },
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg",
-        "sha": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
-        "w": 900,
-        "h": 411
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "bcb6f461cf798928304096b8eda08a488649b62c42de96d51ac45fcd9a7c722b",
+        "w": 689,
+        "h": 383
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -436,28 +410,43 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "99dca57407faf5bdae680f243ecb8ec2c5ac057f7c9606f5c7bb3015589f8241",
+      "image": "d31d8f34bbc4313d3655df081d4fd4077495ff1c5f1884c5f3e6849673644cba",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-dusk-view-7.jpg",
-        "sha256": "59c6662fbe8ae6ea324cbb29069fde80411aa3634d9258ce7c77a725a5ea6b98",
-        "size": 125214
+        "sha256": "d988797ba2db3fc8400705d76f5aa3dfcae67d6d97bf5fca329afcf558667089",
+        "size": 129390
       },
-      "pin": 6,
+      "pin": 7,
       "detailChain": {
-        "pin": 6,
-        "title": "К верхнему карнизу",
-        "photo": "gallery/kupala-museum-5.jpg",
-        "sha256": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
+        "pinLabel": "Окно торца",
+        "from": 7,
+        "photo": "gallery/kupala-museum-east-window-r2.jpg",
+        "sha256": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
         "input": "mouse",
-        "returned": 6
+        "keyboard": true,
+        "returned": 7,
+        "exactCameraOrImage": true,
+        "samePhase": true,
+        "shots": {
+          "opened": {
+            "file": "fallback-1350x875-dusk-window-photo.jpg",
+            "sha256": "b3ca34ea951b039ee9e15705f2d6633eb8a5132a7e1dc092dcc9b44f5f5f942c",
+            "size": 105575
+          },
+          "returned": {
+            "file": "fallback-1350x875-dusk-window-return.jpg",
+            "sha256": "8d253b2f5aec40a50ce8e344b63cc1a732f45b7ba3321e92bf2fea7c5283b7f0",
+            "size": 129439
+          }
+        }
       },
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_01.JPG",
-        "sha": "9406049be5c36ae694710170912977eca9d6eb7698153a278b848a0b02be171c",
-        "w": 900,
-        "h": 603
+        "sha": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
+        "w": 545,
+        "h": 604
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -471,18 +460,10 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "0734518d0ee5dc1faed2f8154d771036507081d3be57af6729d56100f0587922",
+      "image": "26775a924cd0d47dbd33d855a4b62766adc1b0da6e0c402833b589e97b6311df",
       "overflow": false,
       "pins": 1,
       "pin": 4,
-      "detailChain": {
-        "pin": 4,
-        "title": "Дверь и порог",
-        "photo": "gallery/kupala-museum-2.jpg",
-        "sha256": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
-        "input": "mouse",
-        "returned": 4
-      },
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg",
         "sha": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
@@ -501,13 +482,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "bd9807b04669432ecd6882267a0f5f29d62b1648145c1224d7122c41d710e498",
+      "image": "4790d109b3ed07ead5da265286ae503a2690b9595f67419d392b5ef9d264b5fc",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-1.jpg",
-        "sha256": "1563962747e22736c00cee868d506e2d734147c8f7899e0e84e7ed1348e1381a",
-        "size": 98961
+        "sha256": "bd9d878d44210001100e735802d14d50f7ed2f585370971d89a6eda2f3a5069f",
+        "size": 99503
       },
       "pin": 4,
       "photo": {
@@ -528,13 +509,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "c39597de49aaff70212e2022e7f29070eaceb06c40d7d9ebd1722c47b7023e55",
+      "image": "a8eb7efa1dd21c5f0bb5c94fd831393facb55deeb4e6275e7af688d10d7896a0",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-2.jpg",
-        "sha256": "7033fd4d2959f541ac2a225a8e9afc4c9a5f04e3ca4adae319464f37865c8bc9",
-        "size": 101411
+        "sha256": "8ef17de77f7e8695c9b6d1fee6d23a6cb0b95a2fdb3bccb278385d53bd26da4a",
+        "size": 101712
       },
       "pin": 3,
       "photo": {
@@ -555,20 +536,20 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "6659c167e30896e1bf398cea83251d4b1f047c3cc7a49f9046a0e688f7f9c6df",
+      "image": "35846f27bb4f02ba276ca7caee0fb595b5d316b367378a716ca3eaeb5b7afa09",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-3.jpg",
-        "sha256": "e0f0a39410e52653d21bd21b1bdb514b4e671547070074ad2ff9d6be39a6d8a1",
-        "size": 87933
+        "sha256": "a2e2f71d28432ab6bafc28652729575eec3d5085f60b5064c7c0ca8c9dc12033",
+        "size": 88876
       },
       "pin": 4,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG",
-        "sha": "1234d770b2208d01e397946e56f220ee8b5369117c1a90ec5c594c79e3a72f83",
-        "w": 900,
-        "h": 603
+        "sha": "9a5fa22044b43784da9c4e00e19a6be422b65945b553f96b6fd370b620d06295",
+        "w": 654,
+        "h": 850
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -582,13 +563,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "d06900fd2fc55e7874b672db302e3c7353e1e0393414364bcf8eae073aa0d326",
+      "image": "a30e72919aa1d404e1e6ce415ee2e71c39118b482d3a004cd5906eb271e497ba",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-4.jpg",
-        "sha256": "5abe11e06ba2a82c5b17ec16cae8378698e050e31f22bdbc031ff24f923fee81",
-        "size": 86755
+        "sha256": "f76dab7d1854282f21290458db5ba839a237d1face7a3cedc39ddbe25593f00f",
+        "size": 87290
       },
       "pin": 5,
       "photo": {
@@ -609,29 +590,21 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "69b68ad6c24f4ac55641c693c2642513e9a4a18b22da6c4b14cef3119bc3d346",
+      "image": "9e3e45b15672d684254de89cb31837a29ab3acbaadcd1fb4fdca279b490a6fa5",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-5.jpg",
-        "sha256": "5100a3540158c1cdd0418945282c1b8b47a08eec88c91c447fd0d52fb10f39aa",
-        "size": 88509
+        "sha256": "c8c1cdfeeb5bee4ae8a43ae60192682d8b5e79371fecedf7ecaf36c1afda06a8",
+        "size": 93298
       },
       "motionReference": "https://lori.ru/57846605",
       "pin": 4,
-      "detailChain": {
-        "pin": 4,
-        "title": "Дверь и порог",
-        "photo": "gallery/kupala-museum-2.jpg",
-        "sha256": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
-        "input": "mouse",
-        "returned": 4
-      },
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG",
-        "sha": "1234d770b2208d01e397946e56f220ee8b5369117c1a90ec5c594c79e3a72f83",
-        "w": 900,
-        "h": 603
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "4dc018df371a1cdbe26bf0ae664d0213c73b95d826dc14158cd5c0d06d153b33",
+        "w": 283,
+        "h": 284
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -645,28 +618,20 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "304626051e7653e72f50430144f79563fab7c60c879d20eca63fbaa687f75309",
+      "image": "989b589fa2000ffc9049fd0f33695d1bb80b511d0bfe464b0d3ccd3ae72410ba",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-6.jpg",
-        "sha256": "c8c2260d077eca48773a577212d370e8c9203e559374f7aa40eb1e239ca62dca",
-        "size": 97484
+        "sha256": "06bdaf81598004a9da1a746330c954c0583683aaf8468b2d844aef62c72d7b84",
+        "size": 97665
       },
       "pin": 5,
-      "detailChain": {
-        "pin": 5,
-        "title": "Фонарь и таблички",
-        "photo": "gallery/kupala-museum-7.jpg",
-        "sha256": "1234d770b2208d01e397946e56f220ee8b5369117c1a90ec5c594c79e3a72f83",
-        "input": "mouse",
-        "returned": 5
-      },
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg",
-        "sha": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
-        "w": 900,
-        "h": 411
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+        "sha": "bcb6f461cf798928304096b8eda08a488649b62c42de96d51ac45fcd9a7c722b",
+        "w": 689,
+        "h": 383
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -680,28 +645,32 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "1e4a5d8b9d1ca47ad7ed39c4a0bbd6d004fcca3cea380bdd23b329a374d3234f",
+      "image": "00b7a9f4d83cc05346fccd5afe974f933c30c7e122f72a95e6f2c5aa780a4afd",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-7.jpg",
-        "sha256": "6b7c0284c89ce80cdbd0d65df6f21448dcd646b6597c6fecf4e45f608e9428b4",
-        "size": 104260
+        "sha256": "26a24c0f7884414343a2677aeb83fba9dd0c5b0594fffa3c3103c64b501cb0f1",
+        "size": 108296
       },
-      "pin": 6,
+      "pin": 7,
       "detailChain": {
-        "pin": 6,
-        "title": "К верхнему карнизу",
-        "photo": "gallery/kupala-museum-5.jpg",
-        "sha256": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
+        "pinLabel": "Окно торца",
+        "from": 7,
+        "photo": "gallery/kupala-museum-east-window-r2.jpg",
+        "sha256": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
         "input": "mouse",
-        "returned": 6
+        "keyboard": true,
+        "returned": 7,
+        "exactCameraOrImage": true,
+        "samePhase": true,
+        "shots": {}
       },
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_01.JPG",
-        "sha": "9406049be5c36ae694710170912977eca9d6eb7698153a278b848a0b02be171c",
-        "w": 900,
-        "h": 603
+        "sha": "875f1425ca7ea9d7b85f396214aba890a263b1edf179f9272eb9f68f88826e54",
+        "w": 545,
+        "h": 604
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -715,23 +684,15 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "7625502dfa888b92f57f515a8b0b4b0dd194c4cb126f41d7d19f7a56dffc29a0",
+      "image": "35e0ff3166f0e185d6ece050d9f893de3e8be27041d0a9857704d6e65476ed0a",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-8.jpg",
-        "sha256": "7a8f742ab719cb8a1b66dc86db6d8d889a4f3f5331cf015a94f53fb5929c2f13",
-        "size": 103329
+        "sha256": "1a30e775e9fd0ab4e00646fce50d874c97609643e4c88b9aae46618962eb2424",
+        "size": 106061
       },
       "pin": 4,
-      "detailChain": {
-        "pin": 4,
-        "title": "Дверь и порог",
-        "photo": "gallery/kupala-museum-2.jpg",
-        "sha256": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
-        "input": "mouse",
-        "returned": 4
-      },
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg",
         "sha": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
@@ -747,30 +708,63 @@
   "engine": "159.0.8154.112",
   "renderer": null,
   "routeBefore": {
-    "url": "?walk=kupala-museum&metres=23.2#kupala-museum",
+    "url": "?time=dusk&walk=kupala-museum&metres=23.2#kupala-museum",
     "d": 23.2425255598826,
-    "phase": null,
+    "phase": "Время суток · Закат",
     "step": "Остановка 3 из 6",
     "matrix": null,
-    "tile": "a95f6d29b3c527435279559ba40f5e3ba6ca8c00438d245e56031d6a693a5c36"
+    "tile": "60adbee3f57d35af9a305beccfe885fcee46853f4898f271c7b3af83c3598b9f"
+  },
+  "duskRouteBeforeShot": {
+    "file": "fallback-1350x875-dusk-route-before.jpg",
+    "sha256": "6a38caa6208f8c0079ef8b8df3dd01cdaf49bb6376d44dcbb515522cca70b404",
+    "size": 57243
   },
   "routeAfter": {
-    "url": "?walk=kupala-museum&metres=23.2#kupala-museum",
+    "url": "?time=dusk&walk=kupala-museum&metres=23.2#kupala-museum",
     "d": 23.2425255598826,
-    "phase": null,
+    "phase": "Время суток · Закат",
     "step": "Остановка 3 из 6",
     "matrix": null,
-    "tile": "a95f6d29b3c527435279559ba40f5e3ba6ca8c00438d245e56031d6a693a5c36"
+    "tile": "60adbee3f57d35af9a305beccfe885fcee46853f4898f271c7b3af83c3598b9f"
+  },
+  "duskRouteAfterShot": {
+    "file": "fallback-1350x875-dusk-route-after.jpg",
+    "sha256": "c71225ffaada64a433999343bbb217b32f687de71fd67f17e06903d821067815",
+    "size": 57162
   },
   "afterOrientation": {
-    "url": "?walk=kupala-museum&metres=23.2#kupala-museum",
+    "url": "?time=dusk&walk=kupala-museum&metres=23.2#kupala-museum",
     "d": 23.2425255598826,
-    "phase": null,
+    "phase": "Время суток · Закат",
     "step": "Остановка 3 из 6",
     "matrix": null
   },
   "rotatedAndReturned": true,
   "manualPanInput": "photo zoom",
+  "duskAlleyExit": {
+    "before": {
+      "url": "?time=dusk&walk=kupala-museum&metres=166.3#kupala-museum",
+      "d": 166.306227732408,
+      "phase": "Время суток · Закат",
+      "step": "Остановка 6 из 6",
+      "matrix": null,
+      "tile": "a628117f77c723ee168b63a9fbf5d869c08b2dfe94622761532e285ddfcaea7d"
+    },
+    "after": {
+      "url": "?time=dusk&walk=kupala-museum&metres=166.3#kupala-museum",
+      "d": 166.306227732408,
+      "phase": "Время суток · Закат",
+      "step": "Остановка 6 из 6",
+      "matrix": null,
+      "tile": "a628117f77c723ee168b63a9fbf5d869c08b2dfe94622761532e285ddfcaea7d"
+    },
+    "shot": {
+      "file": "fallback-1350x875-dusk-alley-exit.jpg",
+      "sha256": "052f1ce443a8d4333b101d40475138896127d17ab6a41c799e3fa648249b4c62",
+      "size": 106112
+    }
+  },
   "atlasAndSearch": {
     "sixDifferentRouteDistances": [
       {
@@ -807,22 +801,22 @@
     {
       "query": "?visit=kupala-museum&angle=4&time=dusk",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "edc4a06db6868dc69e0a37b6551d6304f260cc51532aaf8507763e15540e92a9"
+      "imageSha256": "35b459af2bff70b633a67f8c0f4167c915a36f56f89517d98014f5a08c304e37"
     },
     {
       "query": "?visit=kupala-museum&angle=4&time=dusk#kupala-museum",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "edc4a06db6868dc69e0a37b6551d6304f260cc51532aaf8507763e15540e92a9"
+      "imageSha256": "35b459af2bff70b633a67f8c0f4167c915a36f56f89517d98014f5a08c304e37"
     },
     {
       "query": "?walk=kupala-museum&time=dusk",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "c15b52680fc671ef8dde6a0b33b9fe17ce0a021c41b2ec7467cddee1630b0260"
+      "imageSha256": "f14740537238e5ef565b15e8c760e9f46ab62cdd18d1ae5c24debba77a46431f"
     },
     {
       "query": "?walk=kupala-museum&time=dusk#kupala-museum",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "c15b52680fc671ef8dde6a0b33b9fe17ce0a021c41b2ec7467cddee1630b0260"
+      "imageSha256": "f14740537238e5ef565b15e8c760e9f46ab62cdd18d1ae5c24debba77a46431f"
     }
   ]
 }

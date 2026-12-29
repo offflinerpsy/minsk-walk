@@ -3,5 +3,5 @@ npm warn Unknown env config "http-proxy". This will stop working in the next maj
 > minsk-walk@0.9.0 build
 > node tools/build.mjs
 
-Built offline HTML 49759252 bytes
-ba07774fe7d43ab8a71fac0b7c42e242e507c54359816451d27d16ec75c2cdc9  dist/index.html
+Built offline HTML 50124526 bytes
+baff4b586230125a25dfb0c317662eea9931966f11f42e3b42a90077950ada61  dist/index.html

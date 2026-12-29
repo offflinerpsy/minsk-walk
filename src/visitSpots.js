@@ -1,5 +1,10 @@
 import { PerspectiveCamera, Vector3 } from 'three'
 import { ground } from './geo.js'
+import { cx, cz, world as museumWorld } from './kupalaThreshold.js'
+
+// Visible clear glass of the upper frontward bay on the northeast end wall.
+const endglass = museumWorld(15.871,-6.20)
+const museumEndWindow=[...endglass,ground(cx,cz)+7.59-ground(...endglass)]
 
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
@@ -8,10 +13,10 @@ export const locations = {
     1: [{to:4,label:'Дверь',at:[548.044,101.424,2.703]}],
     2: [{to:3,label:'К ступеням',at:[549.773,103.16,.462]}],
     3: [{to:4,label:'Порог',at:[548.256,101.636,.857]}],
-    4: [{to:5,label:'От косяка к табличкам',at:[549.085,100.768,2.779]}],
+    4: [{to:5,label:'От косяка к табличкам',at:[550.045,99.718,2.779]}],
     5: [{to:4,label:'Обрамление двери',at:[549.113,100.811,3.528]}],
-    6: [{to:5,label:'Фонарь',at:[549.871,100.395,4.3]}],
-    7: [{to:6,label:'Окно торца',at:[555.323,85.917,6.985]}],
+    6: [{to:5,label:'Фонарь',at:[550.306,99.977,4.3]}],
+    7: [{to:7,label:'Окно торца',at:museumEndWindow,photo:true}],
     8: [{to:4,label:'Верх дверей',at:[548.15,101.53,3.9]}],
   },
   station: {
@@ -93,11 +98,12 @@ export function placeSpots(host, v, index, camera, choose) {
     b.style.left = x + 'px'
     b.style.top = y + 'px'
     b.dataset.spot = s.to
-    b.setAttribute('aria-label', s.label + ' · ' + v.views[s.to - 1].title)
+    if (s.photo) b.dataset.spotPhoto = ''
+    b.setAttribute('aria-label', s.label + ' · ' + (s.photo ? 'открыть фотодеталь' : v.views[s.to - 1].title))
     const label = document.createElement('span')
     label.textContent = s.label
     b.append(label)
-    b.onclick = () => choose(s.to - 1)
+    b.onclick = () => choose(s.to - 1, s.photo === true)
     host.append(b)
     used.push({ x, y })
   }

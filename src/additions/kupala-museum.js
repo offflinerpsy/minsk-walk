@@ -14,7 +14,9 @@ function plaqueMesh(){
  return new T.ExtrudeGeometry(sh,{depth:.065,bevelEnabled:false,curveSegments:1})
 }
 const plaque=plaqueMesh()
-const wing=[-15.15,-11.5,-7.85,-4.2,4.2,7.85,11.5,15.15]
+// Portal is the origin; the OSM envelope offset is not a shift of the window rhythm.
+const wing=[-16.35,-12.55,-8.72,-4.98,4.98,8.23,11.39,14.35]
+const plaqueAxis=2.65
 function face(g,bays,w,door=false,offset=0){
   const ar=(n,col,x,y,z,ww,hh,dd)=>part(g,n,col,x,y,z,ww,hh,dd)
   // The glazing and door faces are physically recessed behind jambs. No transparent decals.
@@ -64,8 +66,9 @@ function face(g,bays,w,door=false,offset=0){
     ar('door-post-flute',pil,x-.065,2.28,.472,.033,2.86,.027)
     ar('door-post-flute',pil,x+.065,2.28,.472,.033,2.86,.027)
   }
-  for(const xx of [-2.02,2.02]){
-    part(g,'octagonal-sign-field',0x443d31,xx,2.86,.12,1,1,1,plaque).userData.avenueFinish=0
+  for(const xx of [-plaqueAxis,plaqueAxis]){
+    part(g,'octagonal-sign-field',0x443d31,xx,2.86,0,1,1,1,plaque).userData.avenueFinish=0
+    for(const y of [2.0,3.72])ar('portal-pier-band',ivory,xx,y,.031,1.57,.12,.075)
     ar('lamp-arm',0x464138,xx,4.13,.20,.08,.14,.5)
     ar('lantern',0x966b3f,xx,4.36,.41,.18,.38,.18)
     ar('lantern-cap',0x36372e,xx,4.58,.41,.23,.08,.22)
@@ -75,7 +78,7 @@ export function createMuseum(){
   let g=new T.Group();g.position.set(cx,0,cz);g.rotation.y=yaw;g.name='Купалаўскі музей'
   const group=(x,z,a)=>{let h=new T.Group();h.position.set(x,0,z);h.rotation.y=a;g.add(h);return h}
   const w=34.72,d=15.30,offset=-1.32
-  face(group(0,0,0),wing.map(u=>u+offset),w,true,offset)
+  face(group(0,0,0),wing,w,true,offset)
   face(group(offset-w/2,-d/2,-Math.PI/2),[-1.66,1.66],d)
   face(group(offset+w/2,-d/2,Math.PI/2),[-1.66,1.66],d)
   // Rear/yard not documented sufficiently: blank mass rather than invented doors.

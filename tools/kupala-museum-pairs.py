@@ -10,7 +10,7 @@ font=ImageFont.truetype('DejaVuSans.ttf',15)
 for i,v in enumerate(data['views'],1):
  im=Image.new('RGB',(1024,368),'#18201e');d=ImageDraw.Draw(im)
  d.text((11,8),f"№78   {i:02d}/08     "+v['title'],fill='#f5edd0',font=font)
- file=v['match'];p=photos[file];files=[r/'public'/file,*[r/f'public/visits/kupala-museum-{i}{s}.webp' for s in ['', '-dusk', '-night']]]
+ file=v['match'];p=photos[file];files=[r/'public'/v.get('locator',{}).get('photo',file),*[r/f'public/visits/kupala-museum-{i}{s}.webp' for s in ['', '-dusk', '-night']]]
  for j,f in enumerate(files):
   pic=Image.open(f);pic.thumbnail((250,246));x=256*j;im.paste(pic,(x+(256-pic.width)//2,38+(248-pic.height)//2))
   d.text((x+8,291),['Фото / ориентир','День · модель','Сумерки · модель','Ночь · модель'][j],fill='white',font=font)

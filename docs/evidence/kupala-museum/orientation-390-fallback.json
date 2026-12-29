@@ -1,5 +1,5 @@
 {
-  "buildSha256": "ba07774fe7d43ab8a71fac0b7c42e242e507c54359816451d27d16ec75c2cdc9",
+  "buildSha256": "baff4b586230125a25dfb0c317662eea9931966f11f42e3b42a90077950ada61",
   "profile": "390x844 touch, fallback",
   "beforeDuringAfter": [
     {
@@ -8,8 +8,8 @@
         844
       ],
       "m": "23.2425255598826",
-      "url": "?walk=kupala-museum&metres=23.2#kupala-museum",
-      "currentFrame": "a95f6d29b3c527435279559ba40f5e3ba6ca8c00438d245e56031d6a693a5c36",
+      "url": "?time=dusk&walk=kupala-museum&metres=23.2#kupala-museum",
+      "currentFrame": "60adbee3f57d35af9a305beccfe885fcee46853f4898f271c7b3af83c3598b9f",
       "routeVisible": true
     },
     {
@@ -18,8 +18,8 @@
         390
       ],
       "m": "23.2425255598826",
-      "url": "?walk=kupala-museum&metres=23.2#kupala-museum",
-      "currentFrame": "a95f6d29b3c527435279559ba40f5e3ba6ca8c00438d245e56031d6a693a5c36",
+      "url": "?time=dusk&walk=kupala-museum&metres=23.2#kupala-museum",
+      "currentFrame": "60adbee3f57d35af9a305beccfe885fcee46853f4898f271c7b3af83c3598b9f",
       "routeVisible": true
     },
     {
@@ -28,8 +28,8 @@
         844
       ],
       "m": "23.2425255598826",
-      "url": "?walk=kupala-museum&metres=23.2#kupala-museum",
-      "currentFrame": "a95f6d29b3c527435279559ba40f5e3ba6ca8c00438d245e56031d6a693a5c36",
+      "url": "?time=dusk&walk=kupala-museum&metres=23.2#kupala-museum",
+      "currentFrame": "60adbee3f57d35af9a305beccfe885fcee46853f4898f271c7b3af83c3598b9f",
       "routeVisible": true
     }
   ]

@@ -38,3 +38,19 @@ test('All eight eye points stand on land, have finite attitudes and their photop
  assert.equal(count['recessed-window'],24);assert.equal(count['oak-leaf'],2);assert.equal(count['octagonal-sign-field'],2)
  for(const {pose} of data.views){const [a,b,h,c,d,y]=pose;assert.ok(pass(a,b)&&!wet(a,b));assert.equal(h,1.77);assert.ok(Number.isFinite(y)&&Math.hypot(a-c,b-d)>1)}
 })
+
+test('Both entrance plaques mount on real wall and do not cover glazing; all three views see both signs', async () => {
+ const {facadeChecks}=await import('../tools/kupala-museum-facade.mjs')
+ const q=facadeChecks()
+ assert.equal(q.wallMountRays,30)
+ assert.deepEqual(q.faceVisibility.map(v=>v.firstVisiblePlaqueHits),[30,30,30])
+ assert.equal(q.endMarker.firstHit,'recessed-window')
+})
+test('Correct side photos and window detail are distinct, with true originals and crop provenance',async ()=>{
+ const {existsSync}=await import('node:fs')
+ const picks=[3,5,6,7].map(n=>data.views[n-1])
+ assert.equal(new Set(picks.map(v=>v.locator.photo)).size,4)
+ assert.equal(new Set([picks[0].match,picks[1].match]).size,2)
+ assert.ok(picks.every(v=>v.referenceOnly&&existsSync(`public/${v.locator.photo}`)&&data.photos.some(p=>p.photo===v.match&&p.original&&p.credit&&p.licenseUrl)))
+ assert.equal(picks.at(-1).match,'gallery/kupala-museum-6.jpg')
+})

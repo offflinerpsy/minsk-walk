@@ -1,10 +1,10 @@
 {
   "localBase": "e9c43e75ee9b2eb7f4756a231c21072d0e93bb36",
   "build": {
-    "sha256": "ba07774fe7d43ab8a71fac0b7c42e242e507c54359816451d27d16ec75c2cdc9",
-    "bytes": 49759252
+    "sha256": "baff4b586230125a25dfb0c317662eea9931966f11f42e3b42a90077950ada61",
+    "bytes": 50124526
   },
-  "testsPassed": 165,
+  "testsPassed": 167,
   "actualFrames": {
     "visits": 24,
     "route": 18,
@@ -14,10 +14,11 @@
     {
       "profile": "390x844/fallback",
       "comparisons": 24,
-      "detailChains": 12,
+      "detailChains": 3,
       "maxCameraDeltaOnReturn": null,
       "distanceBefore": 23.2425255598826,
       "distanceAfter": 23.2425255598826,
+      "duskAlleyDistance": 166.306227732408,
       "sameOrientationOrImage": true,
       "markerPointerAndKeyboard": 24,
       "maxCameraPositionErrorMetres": 0,
@@ -25,16 +26,17 @@
       "atlasStops": 6,
       "languages": 2,
       "orientationRoundTrip": true,
-      "screens": 19,
+      "screens": 26,
       "pan": "photo zoom"
     },
     {
       "profile": "1350x875/fallback",
       "comparisons": 24,
-      "detailChains": 12,
+      "detailChains": 3,
       "maxCameraDeltaOnReturn": null,
       "distanceBefore": 23.2425255598826,
       "distanceAfter": 23.2425255598826,
+      "duskAlleyDistance": 166.306227732408,
       "sameOrientationOrImage": true,
       "markerPointerAndKeyboard": 24,
       "maxCameraPositionErrorMetres": 0,
@@ -42,16 +44,17 @@
       "atlasStops": 6,
       "languages": 2,
       "orientationRoundTrip": true,
-      "screens": 19,
+      "screens": 26,
       "pan": "photo zoom"
     },
     {
       "profile": "390x844/webgl",
       "comparisons": 24,
-      "detailChains": 12,
+      "detailChains": 3,
       "maxCameraDeltaOnReturn": 0.0,
       "distanceBefore": 45.34,
       "distanceAfter": 45.34,
+      "duskAlleyDistance": 166.306227732408,
       "sameOrientationOrImage": true,
       "markerPointerAndKeyboard": 24,
       "maxCameraPositionErrorMetres": 4.40188038240256e-05,
@@ -59,16 +62,17 @@
       "atlasStops": 6,
       "languages": 2,
       "orientationRoundTrip": true,
-      "screens": 19,
+      "screens": 26,
       "pan": "single-finger touch"
     },
     {
       "profile": "1350x875/webgl",
       "comparisons": 24,
-      "detailChains": 12,
+      "detailChains": 3,
       "maxCameraDeltaOnReturn": 0.0,
       "distanceBefore": 45.34,
       "distanceAfter": 45.34,
+      "duskAlleyDistance": 166.306227732408,
       "sameOrientationOrImage": true,
       "markerPointerAndKeyboard": 24,
       "maxCameraPositionErrorMetres": 4.40188038240256e-05,
@@ -76,23 +80,85 @@
       "atlasStops": 6,
       "languages": 2,
       "orientationRoundTrip": true,
-      "screens": 19,
+      "screens": 26,
       "pan": "mouse drag"
     }
   ],
-  "baselineSameDevice": {
-    "renderer": "WebGL disabled",
-    "base": {
-      "medianUsableMs": 2665.2,
-      "p95FrameMs": 25.9,
-      "medianHeapBytes": 64110550
+  "R2parent": "aa3a2c1c497e472f440c6250366e930b7361216e",
+  "facadeEvidence": {
+    "units": "model metres (not survey)",
+    "photo": "Gruszecki CC0, 2010-06, 640x480, approximate pixel centres only",
+    "photoPixelX": {
+      "portal": 294,
+      "firstWindows": [
+        165,
+        419
+      ],
+      "plaques": [
+        227,
+        362
+      ]
     },
-    "candidate": {
-      "medianUsableMs": 2956.8,
-      "p95FrameMs": 19,
-      "medianHeapBytes": 68900782
-    },
-    "note": "Same CPU and Chromium build, alternating fresh contexts. Wall clock includes other concurrent lanes and is not physical-device performance. 12 genuine rAF intervals; only identical common scene/route sampled."
+    "firstOpeningBounds": [
+      [
+        -5.82,
+        -4.14
+      ],
+      [
+        4.14,
+        5.82
+      ]
+    ],
+    "plaqueBounds": [
+      [
+        -3.15,
+        -2.15
+      ],
+      [
+        2.15,
+        3.15
+      ]
+    ],
+    "gapToFirstWindow": [
+      0.99,
+      0.99
+    ],
+    "gapToOuterJamb": [
+      0.7713,
+      0.7713
+    ],
+    "wallMountRays": 30,
+    "faceVisibility": [
+      {
+        "view": 3,
+        "firstVisiblePlaqueHits": 30
+      },
+      {
+        "view": 4,
+        "firstVisiblePlaqueHits": 30
+      },
+      {
+        "view": 5,
+        "firstVisiblePlaqueHits": 30
+      }
+    ],
+    "endMarker": {
+      "from": 7,
+      "to": 7,
+      "opensPhoto": true,
+      "firstHit": "recessed-window",
+      "localXYZ": [
+        15.867,
+        7.5907,
+        -6.20163
+      ],
+      "worldXYZ": [
+        555.016087,
+        11.848112,
+        85.939017
+      ],
+      "distance": 34.551242
+    }
   },
   "limitations": [
     "Desktop headless Chromium emulation, not physical phones.",

@@ -136,6 +136,14 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     state.angle = i
     display()
   }
+  function showComparison(fromSpot = false) {
+    const camera = getWorld()?.camera
+    const before = { angle: state.angle, shiftX, shiftY, zoom, position: camera?.position.clone(), rotation: camera?.quaternion.clone() }
+    state.photo = Math.max(0, state.v.photos.findIndex((p) => p.photo === state.v.views[state.angle].match))
+    state.compare = { ...before, photo: state.photo, fromSpot }
+    showTab('photos')
+    if (fromSpot) $('vReturn').focus({ preventScroll: true })
+  }
   function pin() {
     if (!state) return
     const host = $('vSpots')
@@ -148,7 +156,10 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       host.replaceChildren()
       return
     }
-    placeSpots(host, state.v, state.angle, getWorld()?.camera, selectAngle)
+    placeSpots(host, state.v, state.angle, getWorld()?.camera, (i, opensPhoto) => {
+      if (opensPhoto && i === state.angle) showComparison(true)
+      else selectAngle(i)
+    })
   }
   addEventListener('resize', () => {
     if (state) requestAnimationFrame(pin)
@@ -218,16 +229,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
           display()
         }
       if ($('vWalk')) $('vWalk').onclick = () => { exit(true); startWalk(v.walk) }
-      $('vPair').onclick = () => {
-        const camera = getWorld()?.camera
-        const before = { angle: state.angle, shiftX, shiftY, zoom, position: camera?.position.clone(), rotation: camera?.quaternion.clone() }
-        state.photo = Math.max(
-          0,
-          v.photos.findIndex((p) => p.photo === v.views[state.angle].match),
-        )
-        state.compare = { ...before, photo: state.photo }
-        showTab('photos')
-      }
+      $('vPair').onclick = () => showComparison()
       $('vRefs').onclick = () => showTab('sources')
     } else if (photo()) {
       panel.innerHTML = `<button id="vReturn"></button><div id="vCredit"></div><div class="vGallery">${v.photos.map((f, i) => `<button data-photo="${i}" aria-label="${esc(f.title)}"><img alt="" src="${ASSETS[f.photo]}"></button>`).join('')}</div>`
@@ -253,6 +255,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
           shiftX = saved.shiftX
           shiftY = saved.shiftY
           magnify(saved.zoom)
+          if (saved.fromSpot) $('vFrame').focus({ preventScroll: true })
         }
       }
     } else if (key === 'video') {
