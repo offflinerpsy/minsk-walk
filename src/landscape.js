@@ -236,7 +236,7 @@ export function landscape(scene) {
   const glow = streetGlow(scene, globes)
   scene.add(deckSpill(buildSpan(), wash))
   for (const [k, width, b, path, , , , wayId] of city.roads) {
-    if (!b || k !== 0 || path === islandSpan[3]) continue
+    if (!b || k !== 0 || path === islandSpan[3] || wayId === 167533238) continue
     const p = railAxis(path, wayId)
     for (let i = 2; i < p.length; i += 2) {
       let X = p[i - 2],

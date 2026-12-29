@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "bridgeSamples": 4446,
+    "railClosed": 4446,
+    "railLeaks": [],
+    "walkMain": 2223,
+    "walkMainFail": [],
+    "physicalRailsTopRow": 1482,
+    "physicalMissing": [],
+    "maxVisibleDeckDeviation_m": 0.007063936785388608
+  },
+  "bridgeBounds": {
+    "length_m": 22.23917653116899,
+    "nominalWidth_m": 3.4
+  },
+  "centralGateCorridorBounds_m": {
+    "left": -0.45550999967381356,
+    "right": 0.49524999996647245,
+    "width": 0.950759999640286
+  }
+}

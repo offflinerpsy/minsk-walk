@@ -1,7 +1,8 @@
 import { stepMotion, strideSpeed } from './steps.js'
 import { installFountain } from './fountain.js'
+import { installGorky } from './additions/gorky-park-gates.js'
 import * as T from 'three'
-import { surface as ground, city, edge, walkStep, landing, clamp, houseAt } from './geo.js'
+import { surface as ground, ground as terrainAt, city, edge, walkStep, landing, clamp, houseAt } from './geo.js'
 import { lighting, shadowWidth, shadowInterval, qualityWindow } from './lighting.js'
 import { views } from './views.js'
 import { blocks } from './blocks.js'
@@ -102,6 +103,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     optics.light(mode)
     shadowPos.x = 1e5
   }
+  installGorky(scene, terrainAt)
   light(0)
   const stride = stepMotion()
   const still = matchMedia('(prefers-reduced-motion: reduce)')

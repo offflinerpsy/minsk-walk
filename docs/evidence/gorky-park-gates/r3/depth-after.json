@@ -1,0 +1,427 @@
+{
+  "coordinateSystem": "local u across face, +v to the avenue, y relative to the ground at each centre; metres; measured on rendered merged triangles",
+  "structures": [
+    {
+      "approaches": [
+        {
+          "from": 9,
+          "to": 13,
+          "lengthM": 7.580563,
+          "positions": 305,
+          "maxNeighbourFloorDeltaM": 0.000256
+        },
+        {
+          "from": 13,
+          "to": 9,
+          "lengthM": 7.580563,
+          "positions": 305,
+          "maxNeighbourFloorDeltaM": 0.000256
+        }
+      ],
+      "id": 1144853023,
+      "radiusM": 1.15,
+      "axis": [
+        {
+          "heightM": 0.4,
+          "front": {
+            "u": 0,
+            "h": 0.4,
+            "side": 1,
+            "firstV": 1.150022,
+            "material": "c5baa5"
+          },
+          "rear": {
+            "u": 0,
+            "h": 0.4,
+            "side": -1,
+            "firstV": -1.149965,
+            "material": "c5baa5"
+          }
+        },
+        {
+          "heightM": 1,
+          "front": {
+            "u": 0,
+            "h": 1,
+            "side": 1,
+            "firstV": 0.914971,
+            "material": "a99b85"
+          },
+          "rear": {
+            "u": 0,
+            "h": 1,
+            "side": -1,
+            "firstV": -1.149965,
+            "material": "c5baa5"
+          }
+        },
+        {
+          "heightM": 1.9,
+          "front": {
+            "u": 0,
+            "h": 1.9,
+            "side": 1,
+            "firstV": 0.914971,
+            "material": "a99b85"
+          },
+          "rear": {
+            "u": 0,
+            "h": 1.9,
+            "side": -1,
+            "firstV": -1.149965,
+            "material": "c5baa5"
+          }
+        },
+        {
+          "heightM": 2.5,
+          "front": {
+            "u": 0,
+            "h": 2.5,
+            "side": 1,
+            "firstV": 0.914971,
+            "material": "a99b85"
+          },
+          "rear": {
+            "u": 0,
+            "h": 2.5,
+            "side": -1,
+            "firstV": -1.149965,
+            "material": "c5baa5"
+          }
+        },
+        {
+          "heightM": 3.19,
+          "front": {
+            "u": 0,
+            "h": 3.19,
+            "side": 1,
+            "firstV": 1.150022,
+            "material": "c5baa5"
+          },
+          "rear": {
+            "u": 0,
+            "h": 3.19,
+            "side": -1,
+            "firstV": -1.149965,
+            "material": "c5baa5"
+          }
+        },
+        {
+          "heightM": 3.75,
+          "front": {
+            "u": 0,
+            "h": 3.75,
+            "side": 1,
+            "firstV": 1.150022,
+            "material": "c5baa5"
+          },
+          "rear": {
+            "u": 0,
+            "h": 3.75,
+            "side": -1,
+            "firstV": -1.149965,
+            "material": "c5baa5"
+          }
+        }
+      ],
+      "neighbour": {
+        "u": 0.5,
+        "h": 1.9,
+        "side": 1,
+        "firstV": 1.030879,
+        "material": "c5baa5"
+      },
+      "depthRelativeToUndisturbedFrontM": 0.235051,
+      "depthBehindAdjacentWallM": 0.115908,
+      "archSamples": [
+        {
+          "u": -0.37,
+          "h": 2.8,
+          "side": 1,
+          "firstV": 1.088847,
+          "material": "c5baa5"
+        },
+        {
+          "u": -0.2,
+          "h": 2.8,
+          "side": 1,
+          "firstV": 0.915022,
+          "material": "a99b85"
+        },
+        {
+          "u": 0,
+          "h": 2.8,
+          "side": 1,
+          "firstV": 0.914971,
+          "material": "a99b85"
+        },
+        {
+          "u": 0.2,
+          "h": 2.8,
+          "side": 1,
+          "firstV": 0.915004,
+          "material": "a99b85"
+        },
+        {
+          "u": 0.37,
+          "h": 2.8,
+          "side": 1,
+          "firstV": 1.088879,
+          "material": "c5baa5"
+        }
+      ],
+      "blockedCoreSamples": 440,
+      "views": [
+        {
+          "view": 9,
+          "xyz": [
+            1046.5078,
+            4.686187,
+            0.05061
+          ],
+          "directionDegrees": 229.188136,
+          "relativeAzimuth": -2.980472,
+          "eyeAboveFloor": 1.77,
+          "rangeM": 10.968344,
+          "visibleBackSamples": 444,
+          "totalBackSamples": 444,
+          "hiddenSamplesLeft": 0,
+          "hiddenSamplesRight": 0,
+          "occluded": {},
+          "photo": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg"
+        },
+        {
+          "view": 13,
+          "xyz": [
+            1043.26359,
+            4.608326,
+            6.90189
+          ],
+          "directionDegrees": 264.831538,
+          "relativeAzimuth": 27.793803,
+          "eyeAboveFloor": 1.77,
+          "rangeM": 5.058897,
+          "visibleBackSamples": 396,
+          "totalBackSamples": 444,
+          "hiddenSamplesLeft": 0,
+          "hiddenSamplesRight": 48,
+          "occluded": {
+            "c5baa5": 48
+          },
+          "photo": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg"
+        }
+      ]
+    },
+    {
+      "approaches": [
+        {
+          "from": 8,
+          "to": 12,
+          "lengthM": 6.928927,
+          "positions": 279,
+          "maxNeighbourFloorDeltaM": 0.000761
+        },
+        {
+          "from": 12,
+          "to": 8,
+          "lengthM": 6.928927,
+          "positions": 279,
+          "maxNeighbourFloorDeltaM": 0.000761
+        }
+      ],
+      "id": 1144927252,
+      "radiusM": 1.15,
+      "axis": [
+        {
+          "heightM": 0.4,
+          "front": {
+            "u": 0,
+            "h": 0.4,
+            "side": 1,
+            "firstV": 1.150028,
+            "material": "c5baa5"
+          },
+          "rear": {
+            "u": 0,
+            "h": 0.4,
+            "side": -1,
+            "firstV": -1.149959,
+            "material": "c5baa5"
+          }
+        },
+        {
+          "heightM": 1,
+          "front": {
+            "u": 0,
+            "h": 1,
+            "side": 1,
+            "firstV": 0.879996,
+            "material": "a99b85"
+          },
+          "rear": {
+            "u": 0,
+            "h": 1,
+            "side": -1,
+            "firstV": -1.149959,
+            "material": "c5baa5"
+          }
+        },
+        {
+          "heightM": 1.9,
+          "front": {
+            "u": 0,
+            "h": 1.9,
+            "side": 1,
+            "firstV": 0.879996,
+            "material": "a99b85"
+          },
+          "rear": {
+            "u": 0,
+            "h": 1.9,
+            "side": -1,
+            "firstV": -1.149959,
+            "material": "c5baa5"
+          }
+        },
+        {
+          "heightM": 2.5,
+          "front": {
+            "u": 0,
+            "h": 2.5,
+            "side": 1,
+            "firstV": 0.879996,
+            "material": "a99b85"
+          },
+          "rear": {
+            "u": 0,
+            "h": 2.5,
+            "side": -1,
+            "firstV": -1.149959,
+            "material": "c5baa5"
+          }
+        },
+        {
+          "heightM": 3.19,
+          "front": {
+            "u": 0,
+            "h": 3.19,
+            "side": 1,
+            "firstV": 1.150028,
+            "material": "c5baa5"
+          },
+          "rear": {
+            "u": 0,
+            "h": 3.19,
+            "side": -1,
+            "firstV": -1.149959,
+            "material": "c5baa5"
+          }
+        },
+        {
+          "heightM": 3.75,
+          "front": {
+            "u": 0,
+            "h": 3.75,
+            "side": 1,
+            "firstV": 1.150028,
+            "material": "c5baa5"
+          },
+          "rear": {
+            "u": 0,
+            "h": 3.75,
+            "side": -1,
+            "firstV": -1.149959,
+            "material": "c5baa5"
+          }
+        }
+      ],
+      "neighbour": {
+        "u": 0.5,
+        "h": 1.9,
+        "side": 1,
+        "firstV": 1.032019,
+        "material": "c5baa5"
+      },
+      "depthRelativeToUndisturbedFrontM": 0.270032,
+      "depthBehindAdjacentWallM": 0.152023,
+      "archSamples": [
+        {
+          "u": -0.37,
+          "h": 2.8,
+          "side": 1,
+          "firstV": 1.088781,
+          "material": "c5baa5"
+        },
+        {
+          "u": -0.2,
+          "h": 2.8,
+          "side": 1,
+          "firstV": 0.879988,
+          "material": "a99b85"
+        },
+        {
+          "u": 0,
+          "h": 2.8,
+          "side": 1,
+          "firstV": 0.879996,
+          "material": "a99b85"
+        },
+        {
+          "u": 0.2,
+          "h": 2.8,
+          "side": 1,
+          "firstV": 0.880004,
+          "material": "a99b85"
+        },
+        {
+          "u": 0.37,
+          "h": 2.8,
+          "side": 1,
+          "firstV": 1.088816,
+          "material": "c5baa5"
+        }
+      ],
+      "blockedCoreSamples": 440,
+      "views": [
+        {
+          "view": 8,
+          "xyz": [
+            1080.9909,
+            5.761709,
+            40.61395
+          ],
+          "directionDegrees": 229.852062,
+          "relativeAzimuth": -2.366248,
+          "eyeAboveFloor": 1.77,
+          "rangeM": 10.962396,
+          "visibleBackSamples": 444,
+          "totalBackSamples": 444,
+          "hiddenSamplesLeft": 0,
+          "hiddenSamplesRight": 0,
+          "occluded": {},
+          "photo": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg"
+        },
+        {
+          "view": 12,
+          "xyz": [
+            1074.37629,
+            5.550041,
+            42.67719
+          ],
+          "directionDegrees": 200.680456,
+          "relativeAzimuth": -27.377696,
+          "eyeAboveFloor": 1.77,
+          "rangeM": 5.311933,
+          "visibleBackSamples": 396,
+          "totalBackSamples": 444,
+          "hiddenSamplesLeft": 48,
+          "hiddenSamplesRight": 0,
+          "occluded": {
+            "c5baa5": 48
+          },
+          "photo": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg"
+        }
+      ]
+    }
+  ]
+}

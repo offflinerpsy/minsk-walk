@@ -1,4 +1,5 @@
 import { createUnderpasses } from './underpasses.js'
+import { parkGatesFloor, parkGatesFootbridge, gorkyBlocked, gorkyReplacementIds } from './gorkyGround.js'
 import city from '../data/city.json' with { type: 'json' }
 import levels from '../data/heights.json' with { type: 'json' }
 import points from '../data/places.json' with { type: 'json' }
@@ -80,11 +81,12 @@ export function onSpan(x, z) {
 }
 export function surface(x, z) {
   const t = onSpan(x, z)
-  return t < 0 ? ground(x, z) : deckAt(t)
+  return t < 0 ? (parkGatesFloor(x, z, ground) ?? ground(x, z)) : deckAt(t)
 }
 function bridge(x, z) {
-  if (onSpan(x, z) >= 0) return true
-  for (let [, w, , p] of bridges) {
+  if (onSpan(x, z) >= 0 || parkGatesFootbridge(x, z)) return true
+  for (let [, w, , p, , , , id] of bridges) {
+    if (id === 167533238) continue
     for (let i = 2; i < p.length; i += 2) {
       const u = p[i] - p[i - 2],
         v = p[i + 1] - p[i - 1],
@@ -96,7 +98,7 @@ function bridge(x, z) {
   }
   return false
 }
-export const houseAt = (x, z) => index.get(cell(x, z))?.find((b) => contains(x, z, b[1]))
+export const houseAt = (x, z) => index.get(cell(x, z))?.find((b) => !gorkyReplacementIds.has(b[0]) && contains(x, z, b[1]))
 // The importer unions the rivers first. Even/odd scans count islands as land.
 // Bucket edges by latitude to keep walking and large reachability checks cheap.
 const banks = new Map()
@@ -121,7 +123,7 @@ export function inRiver(x, z) {
   return c
 }
 export const wet = (x, z) => inRiver(x, z) && !bridge(x, z)
-export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !wet(x, z)
+export const pass = (x, z) => Math.abs(x) < edge && Math.abs(z) < edge && !houseAt(x, z) && !gorkyBlocked(x, z) && !wet(x, z)
 export function landing(x, z) {
   x = clamp(x, -edge + 1, edge - 1)
   z = clamp(z, -edge + 1, edge - 1)

@@ -35,6 +35,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       return active
     },
     position: () => ({ d, dir }),
+    snapshot: () => ({ d, dir, look: look && { ...look }, stopIndex: atStop ? stops.indexOf(atStop) : -1, pan }),
     start,
     leave,
     visit,
@@ -77,7 +78,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       $('trailMarks').append(mark)
     }
   }
-  function start(id, back = false, distance = null, next = oldTown) {
+  function start(id, back = false, distance = null, next = oldTown, snapshot = null) {
     if (active) leave()
     setTrack(next)
     before()
@@ -89,10 +90,20 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     speed.setAttribute('aria-label', 'Скорость · 1×')
     panel.hidden = false
     map.follow(player)
-    if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
-    else visit(stops.find((s) => s.id === id) ?? stops[0])
-    if (d === forwardEnd()) dir *= -1
+    if (snapshot) {
+      d = clamp(snapshot.d, 0, length)
+      atStop = stops[snapshot.stopIndex] ?? (!getWorld() ? nearest(d) : null)
+      look = snapshot.look || trailView(d, dir, null, 0, atStop)
+      pan = snapshot.pan
+      if (getWorld()) getWorld().walkAt(look)
+      else still()
+    } else {
+      if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
+      else visit(stops.find((s) => s.id === id) ?? stops[0])
+      if (d === forwardEnd()) dir *= -1
+    }
     refresh(true)
+    if (snapshot && getWorld()) map.update(look.x, look.z, look.heading, topic.point, true)
     last = performance.now()
     raf = requestAnimationFrame(tick)
   }

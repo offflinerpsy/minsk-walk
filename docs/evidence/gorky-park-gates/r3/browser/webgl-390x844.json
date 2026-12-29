@@ -1,0 +1,422 @@
+{
+  "width": 390,
+  "height": 844,
+  "mode": "webgl",
+  "success": true,
+  "profiles": [
+    [
+      "day",
+      "День"
+    ],
+    [
+      "night",
+      "Ночь"
+    ]
+  ],
+  "buildSha256": "aa2076ac81f2d87e3ef7fcae808b56a9c998578969d7524419c623de95b7ea1b",
+  "runs": [
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-park-gates&angle=8#gorky-park-gates",
+      "title": "Юго-восточная ротонда",
+      "gl": true,
+      "look": [
+        -0.6447634100914001,
+        0.0918656662106514,
+        0.7588418126106262,
+        0,
+        0,
+        0.9927517771720886,
+        -0.12018289417028427,
+        0,
+        -0.7643822431564331,
+        -0.07748953253030777,
+        -0.6400899887084961,
+        0,
+        728.0279541015625,
+        -101.87873840332031,
+        -793.612060546875,
+        1
+      ],
+      "posErr": 6.231869925455181e-05,
+      "headingErr": 1.5668447081994796e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-390x844-day-view-8.jpg",
+        "sha256": "8ae817d70cacb7367b45eba38c44a11e31785ade9feb676ec7f458ac662cc0ee",
+        "size": 53115
+      },
+      "pin": 12,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
+        "sha": "07702592013fb3774a88a28c5c280adfd25dd11b52ee70b4d59f047771d9e625",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=gorky-park-gates&angle=9#gorky-park-gates",
+      "title": "Северо-западная ротонда",
+      "gl": true,
+      "look": [
+        -0.6535773277282715,
+        0.09555540978908539,
+        0.7508034706115723,
+        0,
+        -2.7755575615628914e-17,
+        0.9919981360435486,
+        -0.12625247240066528,
+        0,
+        -0.7568597197532654,
+        -0.08251575380563736,
+        -0.6483474969863892,
+        0,
+        684.0120849609375,
+        -104.64398956298828,
+        -785.0972290039062,
+        1
+      ],
+      "posErr": 2.1461130971760804e-05,
+      "headingErr": 1.3343179736215915e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-390x844-day-view-9.jpg",
+        "sha256": "28cc784d52e7b26a7987d2e5487cd28aa83fa44832912a98faaf5d08490e3d5a",
+        "size": 54229
+      },
+      "pin": 13,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg",
+        "sha": "832b3b7dc620cd0001c094a6600306f6e43334255aa53398abdd26089921792c",
+        "w": 330,
+        "h": 495
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 12,
+      "angle": 12,
+      "hash": "?visit=gorky-park-gates&angle=12#gorky-park-gates",
+      "title": "Откос ниши юго-восточной ротонды",
+      "gl": true,
+      "look": [
+        -0.9355645775794983,
+        0.012652604840695858,
+        0.3529289960861206,
+        0,
+        3.469446951953614e-18,
+        0.9993579983711243,
+        -0.03582726791501045,
+        0,
+        -0.3531557321548462,
+        -0.0335187204182148,
+        -0.9349639415740967,
+        0,
+        1020.2200927734375,
+        -17.709651947021484,
+        -339.0780944824219,
+        1
+      ],
+      "posErr": 5.630892046775091e-05,
+      "headingErr": 1.8240169492957066e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-390x844-day-view-12.jpg",
+        "sha256": "80313bb165bf34e2efcd9cd4d770ee045c6bc3505e93ff3624d63ac7f0dc854d",
+        "size": 51866
+      },
+      "pin": 8,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
+        "sha": "07702592013fb3774a88a28c5c280adfd25dd11b52ee70b4d59f047771d9e625",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 13,
+      "angle": 13,
+      "hash": "?visit=gorky-park-gates&angle=13#gorky-park-gates",
+      "title": "Откос ниши северо-западной ротонды",
+      "gl": true,
+      "look": [
+        -0.09008438885211945,
+        0.02541661076247692,
+        0.9956097602844238,
+        0,
+        -1.3010426069826053e-18,
+        0.9996743202209473,
+        -0.02552037313580513,
+        0,
+        -0.9959341287612915,
+        -0.0022989872377365828,
+        -0.09005504846572876,
+        0,
+        100.8555908203125,
+        -31.107181549072266,
+        -1037.9442138671875,
+        1
+      ],
+      "posErr": 4.678570357620523e-05,
+      "headingErr": 6.713000193922774e-10,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-390x844-day-view-13.jpg",
+        "sha256": "64dcde52172952da96bcb0ba80195443ea3e68275ac33b33e01c211ab3ed894b",
+        "size": 52244
+      },
+      "pin": 9,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg",
+        "sha": "832b3b7dc620cd0001c094a6600306f6e43334255aa53398abdd26089921792c",
+        "w": 330,
+        "h": 495
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=gorky-park-gates&time=night&angle=8#gorky-park-gates",
+      "title": "Юго-восточная ротонда",
+      "gl": true,
+      "look": [
+        -0.6447634100914001,
+        0.0918656662106514,
+        0.7588418126106262,
+        0,
+        0,
+        0.9927517771720886,
+        -0.12018289417028427,
+        0,
+        -0.7643822431564331,
+        -0.07748953253030777,
+        -0.6400899887084961,
+        0,
+        728.0279541015625,
+        -101.87873840332031,
+        -793.612060546875,
+        1
+      ],
+      "posErr": 6.231869925455181e-05,
+      "headingErr": 1.5668447081994796e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-390x844-night-view-8.jpg",
+        "sha256": "9fd00d314ca07cbb177373ac58b6ef2bba5ab2716e18cb0419550227e91cd382",
+        "size": 47976
+      },
+      "pin": 12,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
+        "sha": "07702592013fb3774a88a28c5c280adfd25dd11b52ee70b4d59f047771d9e625",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=gorky-park-gates&time=night&angle=9#gorky-park-gates",
+      "title": "Северо-западная ротонда",
+      "gl": true,
+      "look": [
+        -0.6535773277282715,
+        0.09555540978908539,
+        0.7508034706115723,
+        0,
+        -2.7755575615628914e-17,
+        0.9919981360435486,
+        -0.12625247240066528,
+        0,
+        -0.7568597197532654,
+        -0.08251575380563736,
+        -0.6483474969863892,
+        0,
+        684.0120849609375,
+        -104.64398956298828,
+        -785.0972290039062,
+        1
+      ],
+      "posErr": 2.1461130971760804e-05,
+      "headingErr": 1.3343179736215915e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-390x844-night-view-9.jpg",
+        "sha256": "160dd47115afdebcdf5d6bf7c29dd7e2d378a188896ba4f22aed744c56e08f8b",
+        "size": 49352
+      },
+      "pin": 13,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg",
+        "sha": "832b3b7dc620cd0001c094a6600306f6e43334255aa53398abdd26089921792c",
+        "w": 330,
+        "h": 495
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 12,
+      "angle": 12,
+      "hash": "?visit=gorky-park-gates&time=night&angle=12#gorky-park-gates",
+      "title": "Откос ниши юго-восточной ротонды",
+      "gl": true,
+      "look": [
+        -0.9355645775794983,
+        0.012652604840695858,
+        0.3529289960861206,
+        0,
+        3.469446951953614e-18,
+        0.9993579983711243,
+        -0.03582726791501045,
+        0,
+        -0.3531557321548462,
+        -0.0335187204182148,
+        -0.9349639415740967,
+        0,
+        1020.2200927734375,
+        -17.709651947021484,
+        -339.0780944824219,
+        1
+      ],
+      "posErr": 5.630892046775091e-05,
+      "headingErr": 1.8240169492957066e-08,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-390x844-night-view-12.jpg",
+        "sha256": "2ebe2a36695a111602de5eea986302fe97745db1c4508b2585b9ce794cf05d1e",
+        "size": 48295
+      },
+      "pin": 8,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p19.jpg",
+        "sha": "07702592013fb3774a88a28c5c280adfd25dd11b52ee70b4d59f047771d9e625",
+        "w": 960,
+        "h": 1440
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 13,
+      "angle": 13,
+      "hash": "?visit=gorky-park-gates&time=night&angle=13#gorky-park-gates",
+      "title": "Откос ниши северо-западной ротонды",
+      "gl": true,
+      "look": [
+        -0.09008438885211945,
+        0.02541661076247692,
+        0.9956097602844238,
+        0,
+        -1.3010426069826053e-18,
+        0.9996743202209473,
+        -0.02552037313580513,
+        0,
+        -0.9959341287612915,
+        -0.0022989872377365828,
+        -0.09005504846572876,
+        0,
+        100.8555908203125,
+        -31.107181549072266,
+        -1037.9442138671875,
+        1
+      ],
+      "posErr": 4.678570357620523e-05,
+      "headingErr": 6.713000193922774e-10,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-390x844-night-view-13.jpg",
+        "sha256": "f5b910aafdc8f8c090fec79b796aac541f3c90b969c72a3d3bc2e6797db72d55",
+        "size": 48309
+      },
+      "pin": 9,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p21.jpg",
+        "sha": "832b3b7dc620cd0001c094a6600306f6e43334255aa53398abdd26089921792c",
+        "w": 330,
+        "h": 495
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    }
+  ],
+  "errors": [],
+  "engine": "159.0.8154.112",
+  "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+  "routeBefore": {
+    "url": "?walk=gorky-park-gates&metres=135.5#gorky-park-gates",
+    "d": 135.47,
+    "phase": null,
+    "step": "Впереди 3 из 6",
+    "matrix": [
+      0.9151514172554016,
+      -0.0010696029057726264,
+      -0.4031088054180145,
+      0,
+      0,
+      0.9999964833259583,
+      -0.0026533757336437702,
+      0,
+      0.40311020612716675,
+      0.0024282406084239483,
+      0.9151481986045837,
+      0,
+      -963.48583984375,
+      -1.5829265117645264,
+      186.19186401367188,
+      1
+    ]
+  },
+  "routeAfter": {
+    "url": "?walk=gorky-park-gates&metres=135.5#gorky-park-gates",
+    "d": 135.47,
+    "phase": null,
+    "step": "Впереди 3 из 6",
+    "matrix": [
+      0.9151514172554016,
+      -0.0010696029057726264,
+      -0.4031088054180145,
+      0,
+      0,
+      0.9999964833259583,
+      -0.0026533757336437702,
+      0,
+      0.40311020612716675,
+      0.0024282406084239483,
+      0.9151481986045837,
+      0,
+      -963.48583984375,
+      -1.5829265117645264,
+      186.19186401367188,
+      1
+    ]
+  }
+}
