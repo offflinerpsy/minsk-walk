@@ -1,4 +1,5 @@
-import { createUnderpasses } from './underpasses.js'
+import { subtract, stairPlanes } from './underpassClip.js'
+import { createUnderpasses, halfWidth } from './underpasses.js'
 import city from '../data/city.json' with { type: 'json' }
 import levels from '../data/heights.json' with { type: 'json' }
 import points from '../data/places.json' with { type: 'json' }
@@ -20,6 +21,32 @@ export function ground(x, z) {
     ((levels[i] * (1 - a) + levels[i + 1] * a) * (1 - b) +
       (levels[i + samples] * (1 - a) + levels[i + samples + 1] * a) * b)
   )
+}
+// Query the two rendered terrain triangles at a stair's pavement seam.
+// Use the same triangle subtraction and Float32 vertex conversion as the
+// mesh. The rest of the city's legacy surface height remains unchanged.
+function terrainTop(x, z, corridor, stair) {
+  const span = (2 * R) / (samples - 1)
+  const ix = Math.max(0, Math.min(samples - 2, Math.floor((x + R) / span)))
+  const iz = Math.max(0, Math.min(samples - 2, Math.floor((z + R) / span)))
+  const a = Math.fround(ix * span - R), b = Math.fround(iz * span - R)
+  const A = Math.fround((ix + 1) * span - R), B = Math.fround((iz + 1) * span - R)
+  const v = (x,z) => [x,Math.fround(ground(x,z)),z]
+  const tl=v(a,b), tr=v(A,b), br=v(A,B), bl=v(a,B)
+  const planes=stairPlanes(corridor,stair,halfWidth)
+  let top=-Infinity
+  for(const polygon of [ [tl,bl,tr],[bl,br,tr] ].flatMap(p=>subtract(p,planes))) {
+    const [u,y,v]=polygon[0].map(Math.fround)
+    for(let j=1;j<polygon.length-1;j++) {
+      const [x1,y1,z1]=polygon[j].map(Math.fround), [x2,y2,z2]=polygon[j+1].map(Math.fround)
+      const ux=x1-u, uz=z1-v, vx=x2-u, vz=z2-v
+      const D=ux*vz-uz*vx
+      if(Math.abs(D)<1e-9)continue
+      const p=((x-u)*vz-(z-v)*vx)/D, q=(ux*(z-v)-uz*(x-u))/D
+      if(p>=-1e-9&&q>=-1e-9&&p+q<=1+1e-9)top=Math.max(top,y+p*(y1-y)+q*(y2-y))
+    }
+  }
+  return top
 }
 export function inside(x, z, path) {
   let c = false
@@ -139,4 +166,5 @@ export const rand = (seed) => () => (seed = (Math.imul(seed, 1664525) + 10139042
 export const { passages, underpassFloor, underpassPaths, walkStep, blockedSurface } = createUnderpasses(
   surface,
   pass,
+  terrainTop,
 )

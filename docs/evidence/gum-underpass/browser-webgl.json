@@ -1,0 +1,72 @@
+[
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "mode": "webgl",
+    "browser": "159.0.8154.112",
+    "buildSHA256": "762f9cc2e81b2eea2a43b7f1e1c0c7873bdb57b049640ab6c2ff599d96a2d5cb",
+    "phases": [
+      {
+        "phase": "day",
+        "galleryReturnedToMetres": 1115,
+        "sameCompassRaster": true,
+        "galleryCaption": "ГУМ\n\nУгловой фасад ГУМа на пересечении проспекта и улицы Ленина\n\nHomoatrox · CC BY-SA 3.0",
+        "afterBackwardMovementMetres": 1114.4669,
+        "webglBuffer": {
+          "width": 390,
+          "height": 844
+        },
+        "mapReturns": true
+      },
+      {
+        "phase": "night",
+        "galleryReturnedToMetres": 1115,
+        "sameCompassRaster": true,
+        "galleryCaption": "ГУМ\n\nУгловой фасад ГУМа на пересечении проспекта и улицы Ленина\n\nHomoatrox · CC BY-SA 3.0",
+        "afterBackwardMovementMetres": 1114.4999,
+        "webglBuffer": {
+          "width": 390,
+          "height": 844
+        },
+        "mapReturns": true
+      }
+    ]
+  },
+  {
+    "viewport": [
+      1350,
+      875
+    ],
+    "mode": "webgl",
+    "browser": "159.0.8154.112",
+    "buildSHA256": "762f9cc2e81b2eea2a43b7f1e1c0c7873bdb57b049640ab6c2ff599d96a2d5cb",
+    "phases": [
+      {
+        "phase": "day",
+        "galleryReturnedToMetres": 1115,
+        "sameCompassRaster": true,
+        "galleryCaption": "ГУМ\n\nУгловой фасад ГУМа на пересечении проспекта и улицы Ленина\n\nHomoatrox · CC BY-SA 3.0",
+        "afterBackwardMovementMetres": 1114.4642,
+        "webglBuffer": {
+          "width": 390,
+          "height": 844
+        },
+        "mapReturns": true
+      },
+      {
+        "phase": "night",
+        "galleryReturnedToMetres": 1115,
+        "sameCompassRaster": true,
+        "galleryCaption": "ГУМ\n\nУгловой фасад ГУМа на пересечении проспекта и улицы Ленина\n\nHomoatrox · CC BY-SA 3.0",
+        "afterBackwardMovementMetres": 1114.4738,
+        "webglBuffer": {
+          "width": 1350,
+          "height": 875
+        },
+        "mapReturns": true
+      }
+    ]
+  }
+]

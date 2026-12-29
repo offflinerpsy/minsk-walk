@@ -1,0 +1,37 @@
+[1228/180745.299964:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/180745.300105:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/180745.303360:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/180745.303423:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/180745.303503:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/180745.303513:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+[1228/180745.303521:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/180745.303527:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/180745.303626:ERROR:net/base/address_tracker_linux.cc:224] Could not create NETLINK socket: Operation not permitted (1)
+[1228/180745.304531:ERROR:device/udev_linux/udev_watcher.cc:51] Failed to initialize a udev monitor.
+[1228/180745.312952:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+[1228/180745.316600:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:
+[1228/180745.316673:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.
+[1228/180745.316712:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/180745.315483:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+[1228/180745.319751:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:
+[1228/180745.341886:INFO:CONSOLE:1] "loading", source: local-frames.html (1)
+[1228/180746.115474:INFO:CONSOLE:4700] "geometry", source: local-frames.html (4700)
+[1228/180800.670323:INFO:CONSOLE:4700] "drawing", source: local-frames.html (4700)
+gum-53039877-mouth 53024
+gum-53039877-landing 44284
+gum-53039877-ascent 52408
+gum-28473428-mouth 60746
+gum-28473428-landing 44702
+gum-28473428-ascent 51760
+gum-109372948-mouth 51378
+gum-109372948-landing 51170
+gum-109372948-ascent 54338
+gum-25444973-mouth 54514
+gum-25444973-landing 46848
+gum-25444973-ascent 52342
+gum-281771022-mouth 47424
+gum-281771022-landing 42890
+gum-281771022-ascent 47644
+gum-1454668464-mouth 44534
+gum-1454668464-landing 37820
+gum-1454668464-ascent 49602

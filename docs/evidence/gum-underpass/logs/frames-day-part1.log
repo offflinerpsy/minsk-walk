@@ -1,0 +1,28 @@
+[1228/175430.345483:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/175430.347234:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/175430.348649:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/175430.348669:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/175430.348735:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/175430.348746:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+[1228/175430.352853:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/175430.353090:ERROR:net/base/address_tracker_linux.cc:224] Could not create NETLINK socket: Operation not permitted (1)
+[1228/175430.353153:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/175430.359465:ERROR:device/udev_linux/udev_watcher.cc:51] Failed to initialize a udev monitor.
+[1228/175430.401735:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+[1228/175430.415428:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+[1228/175430.539663:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:
+[1228/175430.539751:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.
+[1228/175430.541222:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/175430.587060:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:
+[1228/175430.679281:INFO:CONSOLE:1] "loading", source: local-frames.html (1)
+[1228/175431.844564:INFO:CONSOLE:4700] "geometry", source: local-frames.html (4700)
+[1228/175530.273363:INFO:CONSOLE:4700] "drawing", source: local-frames.html (4700)
+gum-53039877-mouth 79194
+gum-53039877-landing 57114
+gum-53039877-ascent 62254
+gum-28473428-mouth 83144
+gum-28473428-landing 55584
+gum-28473428-ascent 62592
+gum-109372948-mouth 81522
+gum-109372948-landing 55254
+gum-109372948-ascent 65892

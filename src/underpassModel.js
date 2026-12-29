@@ -1,6 +1,6 @@
 import * as T from 'three'
 import { passages, surface } from './geo.js'
-import { halfWidth as h } from './underpasses.js'
+import { halfWidth as h, treadSolids, railDeckSolids } from './underpasses.js'
 
 const height = 3.12
 const wall = 0,
@@ -95,7 +95,7 @@ function finish(c, night, spacing) {
   return material
 }
 
-function buildCorridor(c, night, labels) {
+export function buildCorridor(c, night, labels) {
   const { length, down, up, stairs, xy, floor } = c
   const from = down,
     to = length - up,
@@ -148,13 +148,11 @@ function buildCorridor(c, night, labels) {
     // Centre each riser on the smooth walking profile. Half treads
     // meet the pavement and the hall floor flush at either end.
     for (let i = 0; i <= count; i++) {
-      const t = i === 0 ? 0 : depth(i) - s.tread / 2,
-        end = i === count ? run : depth(i + 1) - s.tread / 2,
-        y = rise * (1 - i / count)
-      box(d((t + end) / 2), y - 0.15, 0, end - t + 0.001, 0.3, h * 2 + 0.02, 0xa39a92, stone)
-      if (i === count) break
+      const [deck, edgeStrip] = treadSolids(s,i,h)
+      box(...deck, 0xa39a92, stone)
+      if (!edgeStrip) break
       const warn = i === 0 || i === count - 1 || i === split
-      box(d(end - 0.029), y + 0.002, 0, 0.048, 0.012, 2 * h - 0.08, warn ? 0xe4be6b : 0x696966)
+      box(...edgeStrip, warn ? 0xe4be6b : 0x696966)
     }
     const lip = surface(...xy(d(run))) - floor + 0.81
     box(d(run + 0.148), (height + lip) / 2, 0, 0.315, lip - height, h * 2 + 0.62, 0x89746a, stone)
@@ -194,31 +192,8 @@ function buildCorridor(c, night, labels) {
         const ya = s.height(a) - floor,
           yb = s.height(b) - floor
         if (s.ramp && side === sign) {
-          for (const rail of [1.1, 1.66]) {
-            box(
-              d((a + b) / 2),
-              (ya + yb) / 2 + rise / (2 * count) + 0.012,
-              side * rail,
-              b - a,
-              0.035,
-              0.215,
-              0x949692,
-              metal,
-              sign * (yb - ya),
-            )
-            for (const rim of [-0.1, 0.1])
-              box(
-                d((a + b) / 2),
-                (ya + yb) / 2 + rise / (2 * count) + 0.038,
-                side * (rail + rim),
-                b - a,
-                0.064,
-                0.026,
-                0xc9c8c0,
-                metal,
-                sign * (yb - ya),
-              )
-          }
+          for (const [j, [d, y, r, l, thickness, w, slope]] of railDeckSolids(s,a,b,side).entries())
+            box(d,y,r,l,thickness,w,j % 3 === 0 ? 0x949692 : 0xc9c8c0,metal,slope)
         }
         for (const [lift, radius, color] of [
           [0.91, 0.063, 0xe0ddd4],

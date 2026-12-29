@@ -28,7 +28,8 @@ for (const t of [avenue, plaza]) {
             step !== null && Math.abs(step - floor) < 0.002,
             'step at ' + d + ' m heading ' + dir,
           )
-          assert.ok(Math.abs(floor - previous[2]) < 0.085)
+          // GUM follows each authored tread, at most one riser per 10 cm.
+          assert.ok(Math.abs(floor - previous[2]) < (t === avenue ? 0.18 : 0.085))
         }
         const depth = surface(x, z) - floor
         if (!t.below(d)) assert.ok(Math.abs(depth) < 1e-6)

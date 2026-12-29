@@ -1,0 +1,28 @@
+[1228/180038.421805:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/180038.421924:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/180038.421937:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/180038.421950:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/180038.423704:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/180038.423719:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+[1228/180038.423729:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/180038.423736:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/180038.426301:ERROR:net/base/address_tracker_linux.cc:224] Could not create NETLINK socket: Operation not permitted (1)
+[1228/180038.429066:ERROR:device/udev_linux/udev_watcher.cc:51] Failed to initialize a udev monitor.
+[1228/180038.459776:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+[1228/180038.470631:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+[1228/180038.482445:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:
+[1228/180038.483618:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/180038.484151:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.
+[1228/180038.496674:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:
+[1228/180038.623420:INFO:CONSOLE:1] "loading", source: local-frames.html (1)
+[1228/180039.697158:INFO:CONSOLE:4700] "geometry", source: local-frames.html (4700)
+[1228/180127.199271:INFO:CONSOLE:4700] "drawing", source: local-frames.html (4700)
+gum-25444973-mouth 80210
+gum-25444973-landing 54122
+gum-25444973-ascent 63926
+gum-281771022-mouth 70002
+gum-281771022-landing 54792
+gum-281771022-ascent 57262
+gum-1454668464-mouth 63382
+gum-1454668464-landing 52818
+gum-1454668464-ascent 57886
