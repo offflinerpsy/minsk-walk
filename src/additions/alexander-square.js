@@ -199,6 +199,10 @@ const waterShader={
       #include <colorspace_fragment>
     }`,
 }
+// A fixed-time postcard series moves the view without advancing the scene clock.
+export function refreshBasinReflection(capture, elapsed, distanceSquared) {
+  return capture || (elapsed >= .055 && (distanceSquared >= .14 || elapsed >= .18))
+}
 export function installAlexanderSquare(scene,land,small=false) {
   const {group:g,sources}=createAlexanderSquare(land)
   scene.add(g)
@@ -208,11 +212,13 @@ export function installAlexanderSquare(scene,land,small=false) {
   water.name='Отражение чаши';water.rotation.x=-Math.PI/2;water.position.y=waterLevel
   g.add(water)
   const reflect=water.onBeforeRender
-  let reflectedAt=-1e4
+  let reflectedAt=-1e4, capture=false
   const prev=new T.Vector3(1e5,0,0),u=water.material.uniforms
   water.onBeforeRender=(renderer,s,camera)=>{
     if(!renderer.extensions.has('EXT_color_buffer_float')){u.strength.value=0;return}
-    if((camera.position.distanceToSquared(prev)<.14&&u.time.value-reflectedAt<.18) || u.time.value-reflectedAt<.055) return
+    // Postcards render unrelated cameras at the same fixed simulation time.
+    // Never reuse the previous camera's projective texture in that mode.
+    if(!refreshBasinReflection(capture,u.time.value-reflectedAt,camera.position.distanceToSquared(prev))) return
     prev.copy(camera.position);reflectedAt=u.time.value
     reflect.call(water,renderer,s,camera)
   }
@@ -236,7 +242,8 @@ export function installAlexanderSquare(scene,land,small=false) {
     }`,
   })
   const jets=new T.Points(geom,material);jets.name='Струи летнего состояния';jets.frustumCulled=false;g.add(jets)
-  return (camera, time, phase, height) => {
+  return (camera, time, phase, height, offline=false) => {
+    capture=offline
     const d = Math.hypot(camera.position.x-g.position.x,camera.position.z-g.position.z)
     water.visible=d<105; jets.visible=d<80
     const old=u.phase.value,next=phase===2?1:phase===1?.52:0

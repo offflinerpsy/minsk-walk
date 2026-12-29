@@ -2,16 +2,20 @@
 Full SHA and results are saved under docs/evidence/alexander-square/browser.
 """
 import sys, json, hashlib, base64, os
-from urllib.parse import unquote
+from urllib.parse import unquote, urlsplit
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 root=Path(__file__).resolve().parents[1]
 build=root/os.environ.get("ALEXANDER_BUILD","dist/index.html")
+entry=os.environ.get("ALEXANDER_URL") or build.as_uri()
+local=urlsplit(entry)
+if local.scheme != 'file' and (local.scheme != 'http' or local.hostname != '127.0.0.1' or not local.port or local.username):
+ raise ValueError("Use an offline file or an isolated loopback origin")
 w=int(sys.argv[2]);h={390:844,1350:875}[w];live=sys.argv[3]=='webgl'
 dayonly='day-only' in sys.argv[4:]
 mesa=live and 'mesa' in sys.argv[4:]
 mode=sys.argv[3];phase_set=[('day','День')] if dayonly else [('day','День'),('night','Ночь')]
-dump=root/'docs/evidence/alexander-square/browser';dump.mkdir(exist_ok=True)
+dump=root/os.environ.get('ALEXANDER_EVIDENCE','docs/evidence/alexander-square/browser');dump.mkdir(exist_ok=True)
 D={'width':w,'height':h,'mode':mode,'success':False,'profiles':phase_set,'buildSha256':hashlib.sha256(build.read_bytes()).hexdigest(),'runs':[],'errors':[]}
 data=json.loads((root/'data/visit-alexander-square.json').read_text());photos=json.loads((root/'docs/alexander-square-photos.json').read_text());by={i['photo']:i for i in photos}
 probe="""(()=>{const P=WebGL2RenderingContext.prototype,L=new WeakMap(),VP=new WeakMap(),g=P.getUniformLocation,z=P.viewport,m=P.uniformMatrix4fv;
@@ -19,7 +23,7 @@ probe="""(()=>{const P=WebGL2RenderingContext.prototype,L=new WeakMap(),VP=new W
  P.viewport=function(x,y,w,h){VP.set(this,[w,h]);return z.call(this,x,y,w,h)};
  P.uniformMatrix4fv=function(...a){const v=VP.get(this);if(L.has(a[0])&&this.canvas.id==='world'&&v&&v[0]===this.drawingBufferWidth&&v[1]===this.drawingBufferHeight&&v[0]!==v[1]){const q=a[2];
  if(Math.abs(q[12])+Math.abs(q[14])>5&&Math.abs(q[15]-1)<.001){window.__view=Array.from(q);window.__count=(window.__count||0)+1}}return m.apply(this,a)};})()"""
-helpers="""()=>{window.Q={k:id=>document.getElementById(id),frame:()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r()))),angle:()=>1+Number(document.querySelector('[data-camera][aria-pressed=true]').dataset.camera),cam:i=>document.querySelector('[data-camera="'+(i-1)+'"]').click(),digest:async s=>{const b=Uint8Array.from(atob(s.split(',',2)[1]),c=>c.charCodeAt(0));return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),b=>b.toString(16).padStart(2,'0')).join('')},route:()=>({url:location.search+location.hash,d:+document.getElementById('trailBar').value,phase:document.documentElement.dataset?.phase,step:Q.k('trailStage').textContent,matrix:window.__view?.slice()||null})}}"""
+helpers="""()=>{window.Q={k:id=>document.getElementById(id),frame:()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r()))),angle:()=>1+Number(document.querySelector('[data-camera][aria-pressed=true]').dataset.camera),cam:i=>document.querySelector('[data-camera="'+(i-1)+'"]').click(),digest:async s=>{const b=s.startsWith('data:')?Uint8Array.from(atob(s.split(',',2)[1]),c=>c.charCodeAt(0)):new Uint8Array(await (await fetch(s)).arrayBuffer());return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),b=>b.toString(16).padStart(2,'0')).join('')},route:()=>({url:location.search+location.hash,d:+document.getElementById('trailBar').value,phase:document.documentElement.dataset?.phase,step:Q.k('trailStage').textContent,matrix:window.__view?.slice()||null})}}"""
 def same(a,b,threshold=1e-5):
  return a is not None and b is not None and max(abs(i-j) for i,j in zip(a,b))<threshold
 def record(page,label):
@@ -42,11 +46,15 @@ def run():
   else:flags+=['--disable-gpu','--disable-webgl']
   b=pw.chromium.launch(executable_path=sys.argv[1],args=flags,env=env)
   page=b.new_page(viewport={'width':w,'height':h},device_scale_factor=1,reduced_motion='reduce')
-  page.route('**/*',lambda r:r.abort() if r.request.url.startswith(('https:','http:')) else r.continue_())
+  def own_request(r):
+   t=urlsplit(r.request.url)
+   if t.scheme in ('http','https') and (t.scheme,t.netloc)!=(local.scheme,local.netloc):return r.abort()
+   return r.continue_()
+  page.route('**/*',own_request)
   if live:page.add_init_script(probe)
   page.set_default_timeout(90000)
   page.on('pageerror',lambda e:D['errors'].append(str(e)))
-  page.goto(build.as_uri()+'?walk=alexander-square#alexander-square',wait_until='domcontentloaded',timeout=180000)
+  page.goto(entry+'?walk=alexander-square#alexander-square',wait_until='domcontentloaded',timeout=180000)
   page.locator('#loading').wait_for(state='hidden',timeout=360000);page.locator('#trailPanel').wait_for()
   page.evaluate(helpers)
   assert page.evaluate("document.body.classList.contains('live')")==live
@@ -92,7 +100,7 @@ def run():
      frame=page.locator('#vFrame').bounding_box()
      before_view['rimLabelPx']=label
      assert label and label['x'] + label['width'] < frame['width']*.40 and label['y'] > frame['height']*.53,(label,frame)
-    if i in (3,4,5,7):before_view['shot']=record(page,phase+'-view-'+str(i))
+    if i in (2,3,4,5,6,7):before_view['shot']=record(page,phase+'-view-'+str(i))
     manual=None
     if i==3 and phase=='day':
      if live:

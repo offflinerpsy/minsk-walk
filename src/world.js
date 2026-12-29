@@ -342,7 +342,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     if (renderer.shadowMap.needsUpdate) shadowTime = now
     time.value = now / 1000
     spray(camera, canvas.height, solarMode)
-    alexander(camera, time.value, solarMode, canvas.height)
+    alexander(camera, time.value, solarMode, canvas.height, offline)
     // Apply the step only to the view, never the collision or route position.
     const lift = stride(
       Math.hypot(cp.x - oldX, cp.z - oldZ),

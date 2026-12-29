@@ -1,0 +1,56 @@
+{
+  "profiles": [
+    {
+      "width": 1350,
+      "height": 875,
+      "mode": "fallback",
+      "buildSha256": "4e1cdca8e95b220816600bcdb05a622f59d9f38d294b424f989c7a2068f03430",
+      "engine": "159.0.8154.112",
+      "renderer": null,
+      "comparisons": 16,
+      "routeReturnMetres": 122.373084931598,
+      "routePositionSame": true,
+      "routeMatrixMaxDelta": null,
+      "fallbackFrameIdentical": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "fallback",
+      "buildSha256": "4e1cdca8e95b220816600bcdb05a622f59d9f38d294b424f989c7a2068f03430",
+      "engine": "159.0.8154.112",
+      "renderer": null,
+      "comparisons": 16,
+      "routeReturnMetres": 122.373084931598,
+      "routePositionSame": true,
+      "routeMatrixMaxDelta": null,
+      "fallbackFrameIdentical": true
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "mode": "webgl",
+      "buildSha256": "8df56e6e0aa9f76d15a253d5a209b01d0243398d335085d0001b79a11d72bccd",
+      "engine": "159.0.8154.112",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+      "comparisons": 16,
+      "routeReturnMetres": 135.47,
+      "routePositionSame": true,
+      "routeMatrixMaxDelta": 0.0,
+      "fallbackFrameIdentical": null
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "webgl",
+      "buildSha256": "8df56e6e0aa9f76d15a253d5a209b01d0243398d335085d0001b79a11d72bccd",
+      "engine": "159.0.8154.112",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+      "comparisons": 16,
+      "routeReturnMetres": 135.47,
+      "routePositionSame": true,
+      "routeMatrixMaxDelta": 0.0,
+      "fallbackFrameIdentical": null
+    }
+  ]
+}

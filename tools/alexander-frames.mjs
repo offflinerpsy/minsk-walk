@@ -48,7 +48,7 @@ writeFileSync(
 const proc = spawn(process.env.CHROME || 'chromium', [
   '--headless',
   '--no-sandbox',
-  '--use-angle=swiftshader',
+  '--use-angle=' + (process.env.ALEXANDER_ANGLE || 'swiftshader'),
   '--enable-unsafe-swiftshader',
   '--disable-dev-shm-usage',
   '--disable-gpu-watchdog',
