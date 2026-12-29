@@ -23,11 +23,88 @@ test('renderer hooks refuse to instrument a duplicate or removed seam',()=>{
  assert.equal(once('ah','h','b'),'ab');for(const s of ['aa','hh'])assert.throws(()=>once(s,'h','b'))
 })
 import {series} from '../tools/mobile-bench/series.mjs'
+// Synthetic fixtures exercise the validator only. No device or measured cold launch is implied.
+function syntheticReceipts(device='physical-ios') {
+ return [1,2,3,4,5].map(i=>({
+  operator:{model:'synthetic test phone',os:'test OS',browser:'test browser',
+   refreshHz:60,network:'test LAN',cacheProtocol:'test cleared',powerSaverOff:true,
+   coldStartConfirmed:true,buildSHA256:'a'.repeat(64)},
+  telemetry:{class:device,run:String(i),revision:'0'.repeat(40),screenAtStart:[390,844,3],
+   mode:'webgl',requestedStatic:false,completed:true,invalid:[],sampleMs:30000,
+   firstFingerMoveMs:100+i*10,inputToCameraMs:i*2,navigationToCameraMs:100+i*12,
+   frames:1860,intervalsMs:[...Array(1800).fill(16),...Array(60).fill(20)],
+   motionBuckets5s:[0,1,2,3,4,5],p95Ms:16,events:[]}
+ }))
+}
+test('five complete same-device synthetic fixtures produce both expected medians',()=>{
+ for(const device of ['physical-android','physical-ios']){
+  const rows=syntheticReceipts(device)
+  rows[2].telemetry.events.push({kind:'webglcontextlost',at:30500},{kind:'webglcontextrestored',at:31000})
+  const report=series(rows,device)
+  assert.equal(report.status,'five operator-attested physical runs')
+  assert.equal(report.eligible,5)
+  assert.equal(report.medianNavigationToCameraMs,136)
+  assert.equal(report.medianOfRunP95Ms,16)
+  assert.equal(report.contextLossEvents,1)
+  assert.deepEqual(report.issues,[])
+ }
+})
 test('a five-launch receipt never counts emulation, duplicates, missing metadata or a different binary',()=>{
- const mk=i=>({operator:{model:'phone',os:'os',browser:'browser',refreshHz:60,network:'LAN',cacheProtocol:'cleared',powerSaverOff:true,coldStartConfirmed:true,buildSHA256:'a'.repeat(64)},telemetry:{class:'physical-ios',run:i,revision:'0'.repeat(40),screenAtStart:[390,844,3],mode:'webgl',requestedStatic:false,completed:true,invalid:[],sampleMs:30000,firstFingerMoveMs:10,inputToCameraMs:5,navigationToCameraMs:15,frames:3,intervalsMs:[10000,10000,10000],motionBuckets5s:[0,1,2,3,4,5],p95Ms:10000,events:[]}})
- const rows=[1,2,3,4,5].map(mk)
- assert.equal(series(rows,'physical-ios').eligible,5)
+ const rows=syntheticReceipts()
+ const run=structuredClone(rows[4])
  rows[4].telemetry.class='emulation';assert.equal(series(rows,'physical-ios').status,'OPEN')
- rows[4]=mk(4);assert.equal(series(rows,'physical-ios').status,'OPEN')
- rows[4]=mk(5);rows[4].operator.buildSHA256='b'.repeat(64);assert.equal(series(rows,'physical-ios').status,'OPEN')
+ rows[4]=structuredClone(run);rows[4].telemetry.run='4';assert.equal(series(rows,'physical-ios').status,'OPEN')
+ rows[4]=structuredClone(run);delete rows[4].operator.browser;assert.equal(series(rows,'physical-ios').status,'OPEN')
+ rows[4]=structuredClone(run);rows[4].operator.buildSHA256='b'.repeat(64);assert.equal(series(rows,'physical-ios').status,'OPEN')
+})
+for(const [field,reason] of [
+ ['sampleMs','invalid/missing sampleMs: expected at least 30000 ms'],
+ ['firstFingerMoveMs','invalid/missing firstFingerMoveMs: expected finite nonnegative milliseconds'],
+ ['events','invalid/missing events: expected an array of timestamped events']
+]){
+ test(`review 8170692817: five rows missing ${field} remain OPEN with an explicit reason`,()=>{
+  const rows=syntheticReceipts()
+  rows.forEach(r=>delete r.telemetry[field])
+  const report=series(rows,'physical-ios')
+  assert.equal(report.status,'OPEN')
+  assert.equal(report.eligible,0)
+  assert.equal(report.issues.length,5)
+  for(const issue of report.issues)assert.ok(issue.problems.includes(reason))
+  assert.equal(report.medianNavigationToCameraMs,null)
+  assert.equal(report.medianOfRunP95Ms,null)
+  if(field==='events')assert.equal(report.contextLossEvents,null)
+ })
+}
+test('review 8170692817: a fourth run with coldStartConfirmed "false" leaves the series OPEN',()=>{
+ const rows=syntheticReceipts()
+ rows[3].operator.coldStartConfirmed='false'
+ const report=series(rows,'physical-ios')
+ assert.equal(report.status,'OPEN')
+ assert.equal(report.eligible,4)
+ assert.deepEqual(report.issues,[{run:4,problems:['coldStartConfirmed must be boolean true']}])
+ assert.equal(report.medianNavigationToCameraMs,null)
+ assert.equal(report.medianOfRunP95Ms,null)
+})
+test('duration, frame interval sum and timestamps must be coherent finite numbers, not coercions',()=>{
+ for(const [field,value] of [
+  ['sampleMs',NaN], ['sampleMs',Infinity], ['sampleMs','30000'], ['sampleMs',29999], ['sampleMs',30250],
+  ['firstFingerMoveMs',-0.001], ['firstFingerMoveMs','110'], ['firstFingerMoveMs',Infinity],
+  ['inputToCameraMs',-1], ['inputToCameraMs',null], ['inputToCameraMs',NaN], ['inputToCameraMs',1],
+  ['navigationToCameraMs',NaN], ['navigationToCameraMs',-1], ['navigationToCameraMs',Infinity],
+  ['navigationToCameraMs',-10], ['navigationToCameraMs',111],
+  ['events',null], ['events',{}], ['events',[null]], ['events',[{kind:'webglcontextlost',at:'120'}]]
+ ]){
+  const rows=syntheticReceipts()
+  rows[0].telemetry[field]=value
+  assert.equal(series(rows,'physical-ios').status,'OPEN',field+' '+String(value))
+ }
+})
+test('no submitted device means no summary or context-loss count, not a passing zero',()=>{
+ for(const device of ['physical-android','physical-ios']){
+  const report=series([],device)
+  assert.equal(report.status,'OPEN')
+  assert.deepEqual(report.missing,[1,2,3,4,5])
+  assert.equal(report.medianNavigationToCameraMs,null)
+  assert.equal(report.contextLossEvents,null)
+ }
 })

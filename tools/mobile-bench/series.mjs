@@ -1,25 +1,49 @@
 import { readFileSync as read } from 'node:fs'
 import { pathToFileURL } from 'node:url'
-import { nearest95 } from './measure.mjs'
+import { DURATION, nearest95 } from './measure.mjs'
 const median=a=>{const s=a.slice().sort((x,y)=>x-y);return s.length?s[Math.floor(s.length/2)]:null}
+const validMs=value=>Number.isFinite(value)&&value>=0
+const validEvents=value=>Array.isArray(value)&&[...value].every(e=>
+  e&&typeof e.kind==='string'&&e.kind.trim()!==''&&validMs(e.at))
+const matchSum=(a,b,total,epsilon)=>Math.abs(a+b-total)<=epsilon
 export function series(rows,device) {
   const issues=[],accepted=[],seen=new Set()
   if(!['physical-android','physical-ios'].includes(device))throw Error('physical-android | physical-ios')
   const required=['model','os','browser','refreshHz','network','cacheProtocol','buildSHA256']
   const selected=rows.filter(x=>x?.telemetry?.class===device)
-  let key=null
+  let key=null,eventLogComplete=true,lossEvents=0
   for(const r of selected) {
     const t=r.telemetry,a=r.operator||{},run=Number(t.run),problems=[]
     if(!Number.isInteger(run)||run<1||run>5||seen.has(run))problems.push('duplicate/invalid run')
     seen.add(run)
-    if(required.some(k=>!a[k])||!/^([0-9a-f]{64})$/.test(a.buildSHA256??'')||!a.coldStartConfirmed||a.powerSaverOff!==true)problems.push('incomplete operator attestation')
+    if(required.some(k=>!a[k])||!/^([0-9a-f]{64})$/.test(a.buildSHA256??'')||a.powerSaverOff!==true)problems.push('incomplete operator attestation')
+    if(a.coldStartConfirmed!==true)problems.push('coldStartConfirmed must be boolean true')
     if(!t.revision||!/^[0-9a-f]{40}$/.test(t.revision)||!Array.isArray(t.screenAtStart)||t.screenAtStart.length!==3)problems.push('missing revision/screen')
     const identifier=JSON.stringify([t.revision,t.screenAtStart,...required.map(k=>a[k])])
     key??=identifier;if(key!==identifier)problems.push('mixed configuration or artifact')
-    if(t.mode!=='webgl'||t.requestedStatic||!t.completed||t.invalid?.length!==0||t.sampleMs<30000||!(t.inputToCameraMs>=0)||!Number.isFinite(t.navigationToCameraMs)||!Number.isFinite(t.inputToCameraMs)||Math.abs(t.firstFingerMoveMs+t.inputToCameraMs-t.navigationToCameraMs)>.001)problems.push('incomplete scene measurement')
+    const {sampleMs,firstFingerMoveMs,inputToCameraMs,navigationToCameraMs}=t
+    const sampleValid=validMs(sampleMs)&&sampleMs>=DURATION
+    const timeValid=[firstFingerMoveMs,inputToCameraMs,navigationToCameraMs].every(validMs)
+    if(!sampleValid)problems.push(`invalid/missing sampleMs: expected at least ${DURATION} ms`)
+    for(const k of ['firstFingerMoveMs','inputToCameraMs','navigationToCameraMs'])
+      if(!validMs(t[k]))problems.push(`invalid/missing ${k}: expected finite nonnegative milliseconds`)
+    if(timeValid&&(!matchSum(firstFingerMoveMs,inputToCameraMs,navigationToCameraMs,.001)||firstFingerMoveMs>navigationToCameraMs))
+      problems.push('inconsistent motion timing: navigationToCameraMs must equal firstFingerMoveMs + inputToCameraMs')
+    if(t.mode!=='webgl'||t.requestedStatic!==false||t.completed!==true||!Array.isArray(t.invalid)||t.invalid.length!==0)
+      problems.push('incomplete scene measurement')
+    if(!validEvents(t.events)){
+      eventLogComplete=false
+      problems.push('invalid/missing events: expected an array of timestamped events')
+    } else {
+      lossEvents+=t.events.filter(e=>e.kind==='webglcontextlost').length
+    }
     const iv=t.intervalsMs
-    if(!Array.isArray(iv)||!iv.length||iv.some(v=>!Number.isFinite(v)||v<=0)||iv.length!==t.frames||t.p95Ms!==nearest95(iv)||Math.abs(iv.reduce((s,v)=>s+v,0)-t.sampleMs)>.1)problems.push('invalid intervals or p95')
-    if(t.motionBuckets5s?.join()!=='0,1,2,3,4,5')problems.push('not a full motion route')
+    if(!Array.isArray(iv)||!iv.length||iv.some(v=>!Number.isFinite(v)||v<=0)||iv.length!==t.frames||t.p95Ms!==nearest95(iv))
+      problems.push('invalid intervals or p95')
+    else if(sampleValid&&!matchSum(iv.reduce((s,v)=>s+v,0),0,sampleMs,.1))
+      problems.push('frame intervals do not sum to sampleMs')
+    if(!Array.isArray(t.motionBuckets5s)||t.motionBuckets5s.length!==6||[...t.motionBuckets5s].some((v,i)=>v!==i))
+      problems.push('not a full motion route')
     if(problems.length)issues.push({run,problems});else accepted.push(t)
   }
   const complete=selected.length===5&&accepted.length===5&&issues.length===0
@@ -27,7 +51,7 @@ export function series(rows,device) {
     status:complete?'five operator-attested physical runs':'OPEN',
     medianNavigationToCameraMs:complete?median(accepted.map(x=>x.navigationToCameraMs)):null,
     medianOfRunP95Ms:complete?median(accepted.map(x=>x.p95Ms)):null,
-    contextLossEvents:selected.length?selected.flatMap(r=>r.telemetry.events||[]).filter(e=>e.kind==='webglcontextlost').length:null}
+    contextLossEvents:selected.length&&eventLogComplete?lossEvents:null}
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href) {
  const rows=process.argv.slice(3).map(f=>JSON.parse(read(f,'utf8')))
