@@ -1,0 +1,61 @@
+{"length":115.3451342911492,"checks":6930,"maxFloorDeltaPer10cm":0.005090926350252545,"problemCount":0,"examples":[]}
+blocked object-bound free walks: 70
+{"stepContacts":264,"minVisibleTreadM":0.0600000000000005,"highestFoundationVsGroundM":-0.29171457115254285}
+{"ways":[6519,5188,5419],"courseSamples":2308,"maxPathCentreErrorM":0.007410099263189988,"joinErrorM":0.014712714290327911}
+✔ both mapped objects are replaced separately, tower rises above a distinct dome (46.974736ms)
+✔ two-way eye/foot and path clearance against both final object meshes (255.780647ms)
+✔ continuous park junction and camera directions are reproducible without neighbouring code (0.406635ms)
+✔ walkStep refuses diagonal and straight approaches through the hall or sealed tower (12.148211ms)
+✔ all three steps and the landing rest on ground across their full width (3.03366ms)
+✔ all nine lenses hit their intended built object; the three door shots actually see glass (19.831757ms)
+✔ the entire walk tracks source footways and joins the perpendicular main alley (17.840133ms)
+✔ Every replacement resolves to mapped geometry and belongs to one scene (2.107749ms)
+✔ station has a georeferenced stop and two valid cameras (9.455947ms)
+✔ station has finite triangles near the replaced footprints (728.950453ms)
+✔ gates has a georeferenced stop and two valid cameras (0.505765ms)
+✔ gates has finite triangles near the replaced footprints (913.089174ms)
+✔ red-church has a georeferenced stop and two valid cameras (0.162896ms)
+✔ red-church has finite triangles near the replaced footprints (638.253975ms)
+✔ independence has a georeferenced stop and two valid cameras (1.510926ms)
+✔ independence has finite triangles near the replaced footprints (221.228326ms)
+✔ gum has a georeferenced stop and two valid cameras (0.412744ms)
+✔ gum has finite triangles near the replaced footprints (101.319449ms)
+✔ post-office has a georeferenced stop and two valid cameras (0.213042ms)
+✔ post-office has finite triangles near the replaced footprints (79.925854ms)
+✔ minsk-planetarium has a georeferenced stop and two valid cameras (0.202256ms)
+✔ minsk-planetarium has finite triangles near the replaced footprints (31.081804ms)
+✔ october has a georeferenced stop and two valid cameras (0.156697ms)
+✔ october has finite triangles near the replaced footprints (9.431761ms)
+✔ victory has a georeferenced stop and two valid cameras (0.160713ms)
+✔ victory has finite triangles near the replaced footprints (16.994013ms)
+✔ Building tags, outlines, roof skeletons and surface polygons are well formed (50.940742ms)
+✔ Street markings, crossings and rail lines use local metre coordinates (23.414068ms)
+✔ Terrain uses the full square grid and bilinear interpolation in metres (2.013507ms)
+✔ Both walking directions reach every stop at every speed without skipping markers (610.721199ms)
+✔ Station cameras lie at walking coordinates and have local day and night images (22.458531ms)
+✔ The first turn has opposite directions on the two approaches (0.309899ms)
+✔ square descends, traverses and climbs in both directions (35.569399ms)
+✔ plaza descends, traverses and climbs in both directions (126.452102ms)
+✔ gum descends, traverses and climbs in both directions (53.163646ms)
+✔ lenina descends, traverses and climbs in both directions (22.156655ms)
+✔ avenue descends, traverses and climbs in both directions (58.174813ms)
+✔ street and tunnel retain distinct heights and solid walls (62.294646ms)
+✔ all branches of the GUM junction can be reached on foot (35.781061ms)
+✔ OSM stair counts, unbroken landings and ramp rails (0.53511ms)
+✔ terrain actually opens over each stair and retains the street above the halls (2975.002575ms)
+✔ minsk-planetarium labels lead to valid views and sit inside the matching day / night frame (39.523663ms)
+✔ station labels lead to valid views and sit inside the matching day / night frame (9.039117ms)
+✔ gates labels lead to valid views and sit inside the matching day / night frame (0.434968ms)
+✔ red-church labels lead to valid views and sit inside the matching day / night frame (5.207509ms)
+✔ town-hall labels lead to valid views and sit inside the matching day / night frame (0.307075ms)
+✔ opera labels lead to valid views and sit inside the matching day / night frame (1.611789ms)
+✔ Switching to a photograph preserves the selected view if it shares a reference with other angles (4.458576ms)
+✔ An archive photo without a matching pose is not paired with unrelated geometry (0.340515ms)
+ℹ tests 49
+ℹ suites 0
+ℹ pass 49
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6476.871319

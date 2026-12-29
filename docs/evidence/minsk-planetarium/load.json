@@ -1,0 +1,24 @@
+{
+  "baseline": {
+    "cpuConstructionMs": 3192,
+    "meshes": 285,
+    "triangles": 1672404,
+    "attributeBytes": 141420924,
+    "observatoryAlphaPanels": 0,
+    "alphaOutsideOpaqueBatch": true
+  },
+  "candidate": {
+    "cpuConstructionMs": 2501,
+    "meshes": 352,
+    "triangles": 1683237,
+    "attributeBytes": 142619000,
+    "observatoryAlphaPanels": 66,
+    "alphaOutsideOpaqueBatch": true
+  },
+  "context": "Same Chromium Chromium 158.0.8127.0 on the same Dot machine; CPU buildings-only; cold single samples under other CPU load; no FPS claim.",
+  "delta": {
+    "meshes": 67,
+    "triangles": 10833,
+    "attributeBytes": 1198076
+  }
+}

@@ -9,7 +9,7 @@ const circle = (id, symbol, label) =>
 const link = (url, caption) =>
   `<a target="_blank" rel="noopener noreferrer" href="${url}">${caption}${icon('external')}</a>`
 
-export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, popup, esc, playSquare }) {
+export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, popup, esc, playSquare, startWalk }) {
   let state = null,
     zoom = 1,
     shiftX = 0,
@@ -49,7 +49,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     body.remove('vWide')
     shell.hidden = false
     shell.innerHTML = `<div id="vStage">
-      <div id="vFrame" tabindex="0" aria-label="Осмотр достопримечательности"><img id="vImage" hidden draggable="false" alt=""></div>
+      <div id="vFrame" tabindex="0" aria-label="Осмотр достопримечательности"><img id="vImage" hidden draggable="false" alt=""><span id="vPhotoLocator" aria-hidden="true" hidden></span></div>
       <div id="vSpots"></div>
       <div class="vTop"><button id="vAll">${icon('grid')}Все места</button>
         <div>${circle('vTime', 'sun', 'Время суток')}${circle('vWide', 'full', 'Развернуть вид')}${circle('vClose', 'x', returnToRoute ? 'Вернуться на маршрут' : 'Вернуться в город')}</div>
@@ -96,6 +96,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     $('vCenter').onclick = () => display()
     for (const b of shell.querySelectorAll('[data-page]')) b.onclick = () => showTab(b.dataset.page)
     movement()
+    $('vImage').addEventListener('load', photoLocator)
     getWorld()?.resize()
     showTab(state.tab, true)
     $('vFrame').focus({ preventScroll: true })
@@ -131,13 +132,25 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     magnify(zoom)
   }
   const photo = () => state?.tab === 'photos'
-  const poster = (i) => ASSETS[visitPoster(state.v.id, i, getPhase() === 2)]
+  const poster = (i) => ASSETS[visitPoster(state.v.id, i, getPhase() === 2).replace(/\.webp$/, state.v.duskFrames && getPhase() === 1 ? '-dusk.webp' : '.webp')]
   function selectAngle(i) {
     state.angle = i
     display()
   }
+  function photoLocator() {
+    if (!state) return
+    const marker = $('vPhotoLocator'), image = $('vImage')
+    const focus = photo() && state.compare ? state.v.views[state.compare.angle].photoFocus : null
+    marker.hidden = !focus || !image.naturalWidth || image.hidden
+    if (marker.hidden) return
+    const { clientWidth:w, clientHeight:h, naturalWidth:nw, naturalHeight:nh } = image
+    const k = Math.min(w/nw,h/nh)*zoom
+    marker.style.left = (w/2 + shiftX + (focus[0]-.5)*nw*k)+'px'
+    marker.style.top = (h/2 + shiftY + (focus[1]-.5)*nh*k)+'px'
+  }
   function pin() {
     if (!state) return
+    photoLocator()
     const host = $('vSpots')
     if (
       state.tab !== 'story' ||
@@ -182,7 +195,9 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       }
       panel.innerHTML = `<div class="vFilm">${v.views.map((s, i) => `<button data-camera="${i}" title="${esc(s.title)}" aria-label="${esc(s.title)}"><img src="${poster(i)}" alt=""><small>${i + 1}</small></button>`).join('')}</div>
       <div class="vActions">${inside >= 0 ? '<button id="vInside"></button>' : ''}<button id="vPair">${icon('camera')}Сравнить с фото</button></div>
+      ${v.walk ? '<p><button id="vWalk" class="vMore">' + icon('walk') + 'Пройти весь маршрут' + icon('right') + '</button></p>' : ''}
       <p id="vHintMobile"></p>
+      <p id="vViewReference" class="vNote" hidden></p>
       <p class="vIntro">${esc(v.intro)}</p>
       ${
         opposite
@@ -215,11 +230,15 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
           state.angle = v.views[state.angle].interior ? 0 : inside
           display()
         }
+      if ($('vWalk')) $('vWalk').onclick = () => { exit(true); startWalk(v.walk) }
       $('vPair').onclick = () => {
+        const camera = getWorld()?.camera
+        const before = { angle: state.angle, shiftX, shiftY, zoom, position: camera?.position.clone(), rotation: camera?.quaternion.clone() }
         state.photo = Math.max(
           0,
           v.photos.findIndex((p) => p.photo === v.views[state.angle].match),
         )
+        state.compare = { ...before, photo: state.photo }
         showTab('photos')
       }
       $('vRefs').onclick = () => showTab('sources')
@@ -231,9 +250,23 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
           display()
         }
       $('vReturn').onclick = () => {
+        const saved = state.compare?.photo === state.photo ? state.compare : null
+        state.compare = null
         const paired = pairedView(v, state.photo, state.angle)
-        if (paired !== -1) state.angle = paired
+        if (saved) state.angle = saved.angle
+        else if (paired !== -1) state.angle = paired
         showTab('story')
+        if (saved) {
+          const camera = getWorld()?.camera
+          if (camera && saved.position && saved.rotation) {
+            camera.position.copy(saved.position)
+            camera.quaternion.copy(saved.rotation)
+            camera.updateMatrixWorld()
+          }
+          shiftX = saved.shiftX
+          shiftY = saved.shiftY
+          magnify(saved.zoom)
+        }
       }
     } else if (key === 'video') {
       panel.innerHTML = `<div class="vVideos">${v.videos
@@ -270,6 +303,14 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     $('vTitle').textContent = current.title
     if (current.interior) $('vCounter').textContent = 'Реконструкция · ' + count(angle, v.views.length)
     if ($('vHintMobile')) $('vHintMobile').textContent = current.detail
+    const reference = (s) =>
+      s?.reference ? link(s.reference.url, esc(s.reference.label)) + ' ' + esc(s.reference.note) : ''
+    const viewSource = $('vViewReference')
+    if (viewSource) {
+      viewSource.hidden = !current.reference
+      viewSource.innerHTML = reference(current)
+    }
+    if ($('vPair')) $('vPair').innerHTML = icon('camera') + (current.referenceOnly ? 'Сравнить с ориентиром' : 'Сравнить с фото')
     if ($('vInside'))
       $('vInside').innerHTML = icon('museum') + (current.interior ? 'К фасаду' : 'Войти внутрь')
     $('vHint').textContent = photo()
@@ -293,7 +334,11 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       for (const b of shell.querySelectorAll('[data-photo]'))
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
       $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
-        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>`
+        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>${state.compare && v.views[state.compare.angle].referenceOnly
+          ? '<p class="vNote">' + esc(v.views[state.compare.angle].comparisonNote ||
+              'Открытый снимок показывает эту деталь, но сделан с другой точки. Не используется как обмер.') + '</p>'
+          : ''}
+        ${state.compare && v.views[state.compare.angle].reference ? '<p class="vNote">' + reference(v.views[state.compare.angle]) + '</p>' : ''}`
       if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {
@@ -327,6 +372,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       shiftX = clamp(shiftX, -x, x)
       shiftY = clamp(shiftY, -y, y)
       el.style.transform = 'translate(' + shiftX + 'px,' + shiftY + 'px) scale(' + zoom + ')'
+      photoLocator()
     }
     $('vMinus').disabled = zoom <= 1
     $('vPlus').disabled = zoom >= 4
@@ -397,6 +443,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     shelf,
     key,
     refresh: display,
+    get duskFrames() {return !!state?.v.duskFrames},
     get active() {
       return !!state
     },

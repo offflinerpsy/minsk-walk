@@ -1,0 +1,137 @@
+{
+ "method": "Projected mesh → actual 1280×800 WebP night view; median digital luma of 3×3 pixels; not luminance or WCAG. Silhouette: ±5 pixels at upper dome, avoiding crown finial. Threshold: samples either side of each tread edge across inner 65% width.",
+ "silhouetteColumns": [
+  "x",
+  "y",
+  "sky",
+  "roof",
+  "absDelta"
+ ],
+ "view3": [
+  [
+   497,
+   334,
+   64.96,
+   56.4,
+   8.56
+  ],
+  [
+   521,
+   325,
+   66.39,
+   57.62,
+   8.77
+  ],
+  [
+   545,
+   318,
+   64.96,
+   58.9,
+   6.06
+  ],
+  [
+   568,
+   313,
+   63.54,
+   59.69,
+   3.84
+  ],
+  [
+   592,
+   309,
+   64.54,
+   60.12,
+   4.42
+  ],
+  [
+   616,
+   306,
+   64.54,
+   62.05,
+   2.49
+  ],
+  [
+   639,
+   304,
+   64.39,
+   61.62,
+   2.77
+  ],
+  [
+   687,
+   304,
+   66.39,
+   62.12,
+   4.27
+  ],
+  [
+   711,
+   306,
+   66.96,
+   63.48,
+   3.48
+  ],
+  [
+   734,
+   309,
+   64.46,
+   62.62,
+   1.84
+  ],
+  [
+   758,
+   313,
+   64.46,
+   64.34,
+   0.12
+  ],
+  [
+   782,
+   318,
+   67.18,
+   64.62,
+   2.56
+  ],
+  [
+   806,
+   325,
+   67.89,
+   63.77,
+   4.12
+  ],
+  [
+   829,
+   333,
+   67.89,
+   65.48,
+   2.41
+  ]
+ ],
+ "medianDomeSkyDelta": 3.66,
+ "view5Steps": [
+  {
+   "pairs": 19,
+   "medianFace": 35.94,
+   "medianTop": 41.6,
+   "medianAbsDelta": 5.8
+  },
+  {
+   "pairs": 19,
+   "medianFace": 36.08,
+   "medianTop": 41.6,
+   "medianAbsDelta": 5.51
+  },
+  {
+   "pairs": 19,
+   "medianFace": 35.95,
+   "medianTop": 41.6,
+   "medianAbsDelta": 5.51
+  },
+  {
+   "pairs": 19,
+   "medianFace": 36.31,
+   "medianTop": 41.6,
+   "medianAbsDelta": 5.29
+  }
+ ]
+}

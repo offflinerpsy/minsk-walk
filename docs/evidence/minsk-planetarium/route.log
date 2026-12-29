@@ -1,0 +1,28 @@
+{"length":115.3451342911492,"checks":6930,"maxFloorDeltaPer10cm":0.005090926350252545,"problemCount":0,"examples":[]}
+blocked object-bound free walks: 70
+{"stepContacts":264,"minVisibleTreadM":0.0600000000000005,"highestFoundationVsGroundM":-0.29171457115254285}
+{"ways":[6519,5188,5419],"courseSamples":2308,"maxPathCentreErrorM":0.007410099263189988,"joinErrorM":0.014712714290327911}
+{"exteriorLandingRays":15,"maxLastTreadToLandingMetres":4.95910636999497e-8,"bays":2,"roofEaveRadiusM":4.56}
+{"representationalRecessM":0.4949999999999992,"landingSeamM":0,"readings":[{"view":4,"rays":1350,"leaf0":0,"leaf1":442,"sill":44},{"view":5,"rays":1350,"leaf0":304,"leaf1":456,"sill":69},{"view":9,"rays":1350,"leaf0":469,"leaf1":393,"sill":54}]}
+{"panes":66,"treads":37,"minRiseGapM":0.047999999999999154,"opacity":0.2,"stencilIsOpaque":false}
+{"domePin":[1084.87243,271.94486,10.35007],"rayHit":[1084.8872199945974,19.177025901613494,271.95440374430916],"pinRayErrorM":0.02142972618561684}
+✔ both mapped objects are replaced separately, tower rises above a distinct dome (4.58634ms)
+✔ two-way eye/foot and path clearance against both final object meshes (88.413057ms)
+✔ continuous park junction and camera directions are reproducible without neighbouring code (0.577904ms)
+✔ walkStep refuses diagonal and straight approaches through the hall or sealed tower (17.346138ms)
+✔ all three steps and the landing rest on ground across their full width (1.36768ms)
+✔ all lenses hit their intended building; entrance sightlines reach a leaf or its separate frame (15.371039ms)
+✔ the entire walk tracks source footways and joins the perpendicular main alley (17.689478ms)
+✔ the exposed last tread reaches a real two-sided lookout landing; second bay is physically separate (2.619704ms)
+✔ the north and south door views show both leaves and an independent raised sill (526.394308ms)
+✔ glass panel passes stay translucent and all stair treads have air between them (1.385717ms)
+✔ the labelled ground-view pin actually intersects the observatory dome (2.988021ms)
+✔ each changed view has its own corroboration, a documented archival marker and no construction claim (0.240765ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1295.735566

@@ -1,0 +1,82 @@
+{
+  "method": "Оригинальные сторонние изображения прочитаны и визуально проверены локально во временной папке, не включены в Git или сборку. Для видео использована публичная раскадровка издателя. Фото без права распространения даются внешней ссылкой.",
+  "confirmedModernHallThreshold": false,
+  "views": [
+    {
+      "view": 3,
+      "availableLocalPhoto": "gallery/minsk-planetarium-dome-detail.jpg",
+      "offlineFocus": [
+        0.48,
+        0.38
+      ],
+      "url": "https://nashaniva.com/photos/z_2025_12/7-1-43v9x.jpg",
+      "evidenceAndLimits": "Эскиз от Минского планетария, опубликован 25.01.2026; на иллюстрации стоит надпись «из проекта модернизации». Новая отделка показана как план, не состояние стройки.",
+      "checkedHttpImageSha256": "9e59bc50506eea9930a41b4cae90a8625568bbf98db8c6b1bee26af7db44e4a4"
+    },
+    {
+      "view": 4,
+      "availableLocalPhoto": "gallery/minsk-planetarium-foyer.jpg",
+      "offlineFocus": [
+        0.56,
+        0.31
+      ],
+      "url": "https://minsknews.by/wp-content/uploads/2026/10/photo_2026-10-28_11-45-23.jpg",
+      "evidenceAndLimits": "Минскстрой, опубликовано 28.10.2026. Верх остекления и вынос видны, ниже часть кадра закрыта временной оградой.",
+      "checkedHttpImageSha256": "5c76843d35a6903e04bd98f33746fff5151d9f145a0b5292367a9e31f48bd07a"
+    },
+    {
+      "view": 5,
+      "availableLocalPhoto": "gallery/minsk-planetarium-foyer.jpg",
+      "offlineFocus": [
+        0.68,
+        0.61
+      ],
+      "url": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=138s",
+      "evidenceAndLimits": "«Добрай раніцы, Беларусь», сюжет от 25.05.2025, кадр 02:18. Состояние после ремонта не проверяется этим видео."
+    },
+    {
+      "view": 6,
+      "availableLocalPhoto": "gallery/minsk-planetarium-side-wing.jpg",
+      "offlineFocus": [
+        0.66,
+        0.61
+      ],
+      "url": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+      "evidenceAndLimits": "Ирина Малиновская, съёмка 04.11.2026, публикация 28.11.2026. Видно расположение небольших окон барабана и леса; не готовый внешний вид.",
+      "checkedHttpImageSha256": "17207a6969b5a16bb394d313e6e3cad57eee73c2f20126bc27f5fe7d5f661035"
+    },
+    {
+      "view": 7,
+      "availableLocalPhoto": "gallery/minsk-planetarium-stair.jpg",
+      "offlineFocus": [
+        0.24,
+        0.47
+      ],
+      "url": "https://minsknews.by/wp-content/uploads/2026/10/photo_2026-10-28_11-45-34.jpg",
+      "evidenceAndLimits": "Минскстрой, опубликовано 28.10.2026. Поручни и просветы тыльного марша, не интерьер.",
+      "checkedHttpImageSha256": "319322faa537e8f46d18685849af36e46f3bc5c5016429301044d4a4cc4022b8"
+    },
+    {
+      "view": 8,
+      "availableLocalPhoto": "gallery/minsk-planetarium-tower.jpg",
+      "offlineFocus": [
+        0.53,
+        0.12
+      ],
+      "url": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya21-kopiya.jpg",
+      "evidenceAndLimits": "Ирина Малиновская, съёмка 04.11.2026, публикация 28.11.2026. Крупно подтверждены прозрачное заполнение и отдельные ступени.",
+      "checkedHttpImageSha256": "3046658320e9e8215fc9bab6b453f53b2778bae8a53709ee2dbdec65a2c68b34"
+    },
+    {
+      "view": 9,
+      "availableLocalPhoto": "photos/minsk-planetarium.jpg",
+      "offlineFocus": [
+        0.63,
+        0.67
+      ],
+      "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/8a/c4/45/caption.jpg?h=1100&s=1&w=1100",
+      "evidenceAndLimits": "Фото пользователя Tripadvisor, имя и точная дата съёмки не подтверждены, доремонтная облицовка и остекление. Панорама обратной стороны, не подтверждение современного порога.",
+      "checkedHttpImageSha256": "d2ea23d310229f0fcae56e44d9866bc8c7182dff026b9318829a8311c5ee0547"
+    }
+  ]
+}
