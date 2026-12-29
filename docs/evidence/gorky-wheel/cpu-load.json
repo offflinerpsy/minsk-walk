@@ -1,0 +1,60 @@
+{
+  "method": "Interleaved fresh Node processes on this machine. All authored city additions created; same object list, excluding only the wheel in baseline. Unmerged geometry cost, not GPU frame time or physical phone spec.",
+  "node": "v24.24.0",
+  "trials": [
+    {
+      "mode": "without",
+      "ms": 676.9969329999999,
+      "groups": 8,
+      "meshes": 21745,
+      "triangles": 359995,
+      "materials": 391,
+      "geometryBytes": 13649538
+    },
+    {
+      "mode": "with",
+      "ms": 544.214039,
+      "groups": 9,
+      "meshes": 22983,
+      "triangles": 390595,
+      "materials": 397,
+      "geometryBytes": 13661818
+    },
+    {
+      "mode": "with",
+      "ms": 501.117285,
+      "groups": 9,
+      "meshes": 22983,
+      "triangles": 390595,
+      "materials": 397,
+      "geometryBytes": 13661818
+    },
+    {
+      "mode": "without",
+      "ms": 770.5738210000001,
+      "groups": 8,
+      "meshes": 21745,
+      "triangles": 359995,
+      "materials": 391,
+      "geometryBytes": 13649538
+    },
+    {
+      "mode": "without",
+      "ms": 440.07732899999996,
+      "groups": 8,
+      "meshes": 21745,
+      "triangles": 359995,
+      "materials": 391,
+      "geometryBytes": 13649538
+    },
+    {
+      "mode": "with",
+      "ms": 501.75521100000003,
+      "groups": 9,
+      "meshes": 22983,
+      "triangles": 390595,
+      "materials": 397,
+      "geometryBytes": 13661818
+    }
+  ]
+}

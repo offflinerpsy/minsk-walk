@@ -1,0 +1,276 @@
+{
+  "id": "gorky-wheel",
+  "walk": "gorky-wheel",
+  "intro": "По аллее к колесу обозрения. Пока вы идёте, деревья скрывают нижнюю часть обода. Ближе к ограде видны разнесённые плоскости обода и подвесы кабин.",
+  "chapters": [
+    {
+      "title": "Круг, а не высота поездки",
+      "text": "На карте высота конструкции указана как 54 м. Это не диаметр колеса и не высота пола кабины. Отойдите по аллее: силуэт проще сравнить, когда видны обе стороны обода.",
+      "source": 0
+    },
+    {
+      "title": "Почему кабины смотрят вниз",
+      "text": "Кабины висят на подвесах: их пол не повторяет наклон обода. На сентябрьском фото 2026 года широкая тёмная панель под окном соседствует с жёлтой, а выше видна светлая рама. «Минскзеленстрой» в июне объяснял, почему после дождя открытые модули ждут просушки. Точную длительность оборота и иллюминацию мы не подтвердили; модель неподвижна.",
+      "source": 4,
+      "also": [
+        3,
+        5
+      ]
+    },
+    {
+      "title": "Что доступно пешеходу",
+      "text": "Прогулка остаётся снаружи ограды. Смена покрытия и сохранение старых деревьев важны для вида из аллеи; весной 2026 года оператор рассказывал об обновлении парка. Это не доказательство сегодняшнего доступа на сам аттракцион.",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenStreetMap · точка колеса, версия 12 (08.11.2024), высота 54 м",
+      "url": "https://www.openstreetmap.org/node/3588199861/history/12"
+    },
+    {
+      "title": "Фотографии колеса, а не виды из кабин · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Ferris_wheel_in_Minsk"
+    },
+    {
+      "title": "УП «Минскзеленстрой» о благоустройстве парка · интервью Руслана Косевича, 15.04.2026",
+      "url": "https://sputnik.by/20260415/novoe-koleso-obozreniya-poyavitsya-v-parke-chelyuskintsev-1106228810.html"
+    },
+    {
+      "title": "Запись посетителя · описание 32 закрытых и 4 открытых кабин",
+      "url": "https://www.youtube.com/watch?v=cIqVBSwpbnw"
+    },
+    {
+      "title": "«Минскзеленстрой» о 54-метровом колесе и кабинах после дождя. Интервью Наталии Семёновой, июнь 2026",
+      "url": "https://minsknews.by/kabinki-kolesa-obozreniya-v-parke-gorkogo-ne-rabotayut-iz-za-pogody-minskzelenstroj-obyasnil/"
+    },
+    {
+      "title": "Hanna Sen, 30.09.2026 · подвесы и остекление; геоточка дорожки не установлена",
+      "url": "https://www.pexels.com/ru-ru/photo/40060369/"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Парк Горького, лето 2026 · 05:13–06:31, глава авторов",
+      "url": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=313s",
+      "publisher": "Арина Ваня, 08.08.2026"
+    },
+    {
+      "title": "Прогулка по парку · глава «Ferris wheel» с 08:34",
+      "publisher": "Dr. Zucchini",
+      "url": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=514s"
+    }
+  ],
+  "photos": [
+    {
+      "id": "wheel-1",
+      "photo": "gallery/gorky-wheel-1.jpg",
+      "title": "Дуга над деревьями",
+      "alt": "Верхняя половина обода поднимается над листвой; опоры и ограда отсюда скрыты.",
+      "caption": "Верхняя половина обода поднимается над листвой; опоры и ограда отсюда скрыты.",
+      "credit": "texx1978",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ferris_wheel_in_Minsk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2013-06-01 10:32",
+      "processing": "Пропорциональное уменьшение до 900 px, JPEG; без кадрирования.",
+      "year": 2013
+    },
+    {
+      "id": "wheel-2",
+      "photo": "gallery/gorky-wheel-2.jpg",
+      "title": "Вертикаль опор",
+      "alt": "Расходящиеся светлые ноги, горизонтальные связи и узел оси при взгляде снизу.",
+      "caption": "Расходящиеся светлые ноги, горизонтальные связи и узел оси при взгляде снизу.",
+      "credit": "Gruszecki",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Gorki_park,_Minsk1.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Gorki_park%2C_Minsk1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2010-05-27",
+      "processing": "Пропорциональное уменьшение до 900 px, JPEG; без кадрирования.",
+      "year": 2010
+    },
+    {
+      "id": "wheel-4",
+      "photo": "gallery/gorky-wheel-4.jpg",
+      "title": "Обод и подвесы",
+      "alt": "Край обода, подвесы и жёлто-красные кабины с земли. Исторический снимок, не текущая окраска.",
+      "caption": "Край обода, подвесы и жёлто-красные кабины с земли. Исторический снимок, не текущая окраска.",
+      "credit": "User:Acca1983",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gorod_Minsk.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Gorod_Minsk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2005-07-14",
+      "processing": "Пропорциональное уменьшение до 900 px, JPEG; без кадрирования.",
+      "year": 2005
+    },
+    {
+      "id": "wheel-0",
+      "photo": "gallery/gorky-wheel-0.jpg",
+      "title": "Колесо за обсерваторией",
+      "alt": "Дуга за деревьями над обсерваторией: это вид с северной стороны, не от площадки посадки.",
+      "caption": "Дуга за деревьями над обсерваторией: это вид с северной стороны, не от площадки посадки.",
+      "credit": "Hanna Zelenko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Educational_Observatory.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Belarus-Minsk-Educational_Observatory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2005-07-02",
+      "processing": "Пропорциональное уменьшение до 900 px, JPEG; без кадрирования.",
+      "year": 2005
+    },
+    {
+      "id": "wheel-5",
+      "photo": "gallery/gorky-wheel-5.jpg",
+      "title": "Колесо на фоне города",
+      "alt": "Общий вид колеса на фоне застройки; дальний ориентир, а не наземная точка у ограды.",
+      "caption": "Общий вид колеса на фоне застройки; дальний ориентир, а не наземная точка у ограды.",
+      "credit": "Natalia Semenova",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_%D0%B2_%D0%9F%D0%B0%D1%80%D0%BA%D0%B5_%D0%B8%D0%BC.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE._-_panoramio.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_%D0%B2_%D0%9F%D0%B0%D1%80%D0%BA%D0%B5_%D0%B8%D0%BC.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE._-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "Taken on 13 August 2014",
+      "processing": "Пропорциональное уменьшение до 900 px, JPEG; без кадрирования.",
+      "year": 2014
+    },
+    {
+      "id": "wheel-3",
+      "photo": "gallery/gorky-wheel-3.jpg",
+      "title": "Под кронами",
+      "alt": "Обод и ступица сквозь ветви. Дата съёмки не указана.",
+      "caption": "Обод и ступица сквозь ветви. Дата съёмки не указана.",
+      "credit": "Jeanpieranaya",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gorkipark.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Gorkipark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "не установлена",
+      "processing": "Пропорциональное уменьшение до 900 px, JPEG; без кадрирования."
+    }
+  ],
+  "views": [
+    {
+      "title": "Развилка аллей",
+      "detail": "Сначала посмотрите на верх обода между кронами, затем идите к восточной дорожке.",
+      "match": "gallery/gorky-wheel-1.jpg",
+      "pose": [
+        1109.7,
+        423.6,
+        1.77,
+        1138,
+        401.74,
+        27
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "Открытый снимок сверяет, как обод виден между кронами; автор не указал нашу развилку."
+    },
+    {
+      "title": "Толщина фермы",
+      "detail": "По касательной к ободу две линии расходятся: это разные плоскости одного колеса.",
+      "match": "gallery/gorky-wheel-4.jpg",
+      "pose": [
+        1139.6,
+        441.4,
+        1.77,
+        1138,
+        401.74,
+        23
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "Сверяйте две плоскости и подвесы, не тождество точки съёмки."
+    },
+    {
+      "title": "Передняя плоскость",
+      "detail": "С этой дорожки обод раскрывается почти в круг; найдите треугольные связи между двумя кольцами.",
+      "match": "photos/gorky-wheel.jpg",
+      "pose": [
+        1179,
+        422.97,
+        1.77,
+        1138,
+        401.74,
+        26
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "Фотография сделана с земли, но точные координаты и азимут не опубликованы. Рисунок ступицы и опор, не геодезическая подгонка."
+    },
+    {
+      "title": "Подвесы над оградой",
+      "detail": "Слева и справа кабины висят вертикально. Снимок показывает именно подвесы, не устройство посадки.",
+      "match": "gallery/gorky-wheel-4.jpg",
+      "pose": [
+        1154.9,
+        418.3,
+        1.77,
+        1144,
+        391,
+        16
+      ],
+      "reference": {
+        "url": "https://www.pexels.com/ru-ru/photo/40060369/",
+        "label": "Крупно: кабины с земли, 30.09.2026",
+        "note": "Hanna Sen, нужна сеть. Виден профиль подвеса и окно; точка съёмки не установлена."
+      }
+    },
+    {
+      "title": "Ноги у основания",
+      "detail": "Оставайтесь на дорожке: вблизи виднее всего промежуток между оградой и ногами. Открытое фото показывает опоры, но не обмер ограды.",
+      "match": "gallery/gorky-wheel-2.jpg",
+      "pose": [
+        1159.2,
+        397.7,
+        1.77,
+        1147,
+        399,
+        4
+      ],
+      "reference": {
+        "url": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
+        "label": "Опоры и кабины снизу, июнь 2026",
+        "note": "Снимки в материале «Минск-Новости», нужна сеть. Не выдаём их за обмер ограды."
+      },
+      "referenceOnly": true,
+      "comparisonNote": "На открытом фото опоры видны снизу; длина, высота и цвет ограды не измерялись по этому кадру."
+    },
+    {
+      "title": "Взгляд обратно с северо-востока",
+      "detail": "Через просвет видна часть обода; платформа остаётся за границей прогулки.",
+      "match": "gallery/gorky-wheel-1.jpg",
+      "pose": [
+        1174.7,
+        374.3,
+        1.77,
+        1138,
+        401.74,
+        30
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "Дальний снимок служит ориентиром по кронам. Привязка автора к северо-восточной аллее отсутствует."
+    },
+    {
+      "title": "Узел оси снизу",
+      "detail": "Посмотрите вверх между светлыми ногами: у их схождения видна красная овальная накладка. Проверьте её по наземному кадру 05:20, а не по панораме из кабины.",
+      "match": "photos/gorky-wheel.jpg",
+      "pose": [
+        1159.2,
+        397.7,
+        1.77,
+        1138,
+        401.74,
+        28
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "Открытое фото подходит для сверки ступицы, а не монтажа механизма или размера узлов.",
+      "reference": {
+        "url": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=320s",
+        "label": "Ступица и опоры с земли · 05:20",
+        "note": "Арина Ваня, 08.08.2026; нужна сеть. Следующий наземный кадр 05:30. Заднюю сторону накладки не видно."
+      }
+    }
+  ],
+  "dusk": true
+}

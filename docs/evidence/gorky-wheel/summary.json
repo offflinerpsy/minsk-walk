@@ -1,0 +1,151 @@
+{
+  "offlineBytes": 51065339,
+  "buildSHA256": "ea5d232840d1a5a685c9d2a016b2a79fd514ba19bfbaf18a67f86c42dd7fc3c2",
+  "visitorViews": 7,
+  "phaseNames": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "profileResults": [
+    {
+      "size": [
+        390,
+        844
+      ],
+      "mode": "fallback",
+      "browser": "158.0.8127.0",
+      "renderer": null,
+      "data": "docs/evidence/gorky-wheel/browser/fallback-390x844.json",
+      "referenceChecks": 21,
+      "mouseMarkers": 21,
+      "enterMarkers": 21,
+      "mapSelections": 5,
+      "screenshots": 16,
+      "rotated": true,
+      "searchByEnter": "Колесо обозрения",
+      "manualViewRestored": 1,
+      "routeReturnedMetres": 112.08022043659,
+      "exactMatrixOrImageMatch": true,
+      "maxPoseErrorM": null,
+      "maxHeadingErrorRad": null,
+      "fixedTimeDirectURLs": 4
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "mode": "webgl",
+      "browser": "158.0.8127.0",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "data": "docs/evidence/gorky-wheel/browser/webgl-390x844.json",
+      "referenceChecks": 21,
+      "mouseMarkers": 21,
+      "enterMarkers": 21,
+      "mapSelections": 5,
+      "screenshots": 16,
+      "rotated": true,
+      "searchByEnter": "Колесо обозрения",
+      "manualViewRestored": 1,
+      "routeReturnedMetres": 87.34,
+      "exactMatrixOrImageMatch": true,
+      "maxPoseErrorM": 2.2302055522098615e-05,
+      "maxHeadingErrorRad": 3.2807661557220326e-08,
+      "fixedTimeDirectURLs": 0
+    },
+    {
+      "size": [
+        1350,
+        875
+      ],
+      "mode": "fallback",
+      "browser": "158.0.8127.0",
+      "renderer": null,
+      "data": "docs/evidence/gorky-wheel/browser/fallback-1350x875.json",
+      "referenceChecks": 21,
+      "mouseMarkers": 21,
+      "enterMarkers": 21,
+      "mapSelections": 5,
+      "screenshots": 16,
+      "rotated": true,
+      "searchByEnter": "Колесо обозрения",
+      "manualViewRestored": 1,
+      "routeReturnedMetres": 112.08022043659,
+      "exactMatrixOrImageMatch": true,
+      "maxPoseErrorM": null,
+      "maxHeadingErrorRad": null,
+      "fixedTimeDirectURLs": 4
+    },
+    {
+      "size": [
+        1350,
+        875
+      ],
+      "mode": "webgl",
+      "browser": "158.0.8127.0",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "data": "docs/evidence/gorky-wheel/browser/webgl-1350x875.json",
+      "referenceChecks": 21,
+      "mouseMarkers": 21,
+      "enterMarkers": 21,
+      "mapSelections": 5,
+      "screenshots": 16,
+      "rotated": true,
+      "searchByEnter": "Колесо обозрения",
+      "manualViewRestored": 1,
+      "routeReturnedMetres": 87.34,
+      "exactMatrixOrImageMatch": true,
+      "maxPoseErrorM": 2.2302055522098615e-05,
+      "maxHeadingErrorRad": 3.2807661557220326e-08,
+      "fixedTimeDirectURLs": 0
+    }
+  ],
+  "contactSheets": [
+    {
+      "path": "docs/evidence/gorky-wheel/pairs/01.jpg",
+      "SHA256": "634b27ea702648840858e4ed39838e15d8e8e0fb7aad4ca8f81056b95c295dae"
+    },
+    {
+      "path": "docs/evidence/gorky-wheel/pairs/02.jpg",
+      "SHA256": "fec40419c69616f51b58e6041a75d9333117f345ec5de11d5f8ac194946cc745"
+    },
+    {
+      "path": "docs/evidence/gorky-wheel/pairs/03.jpg",
+      "SHA256": "a93d0026a81942d839c19384b7e3ddc1622733abe51fef9a1bdab020165d7213"
+    },
+    {
+      "path": "docs/evidence/gorky-wheel/pairs/04.jpg",
+      "SHA256": "bb449832a9c9e044d00e4eda09401900835df025b4deb58a8ccff679cbccb65c"
+    },
+    {
+      "path": "docs/evidence/gorky-wheel/pairs/05.jpg",
+      "SHA256": "9fc7a2efb7951f8248604fab719dac3dd78ecbad012f27225984e9c1b838a6e3"
+    },
+    {
+      "path": "docs/evidence/gorky-wheel/pairs/06.jpg",
+      "SHA256": "89e61d731e413770eedda74681d27ec3c361105b957fce863452a837d929a385"
+    },
+    {
+      "path": "docs/evidence/gorky-wheel/pairs/07.jpg",
+      "SHA256": "8697244a69704d2f5445df41daf71e7e406102e47e26fa734715e4234c071e9b"
+    }
+  ],
+  "testsPassed": 168,
+  "sharedRegressionDetails": "docs/evidence/gorky-wheel/shared-map-regression.json",
+  "uniqueWorldFrames": 27,
+  "totalChecks": {
+    "referenceChecks": 84,
+    "mouseMarkers": 84,
+    "enterMarkers": 84,
+    "mapSelections": 20,
+    "screenshots": 64,
+    "manualViewRestored": 4,
+    "fixedTimeDirectURLs": 8
+  },
+  "limitations": [
+    "Headless Chromium using software ANGLE/SwiftShader; the three phase UI is stepped in live mode; this is not physical-device FPS.",
+    "Static park mechanism; operation, duration and active night illumination were not verified.",
+    "Seven open photos, some historical and not camera co-located; the authenticated 2026 ground-video viewpoints and restricted photo details are external links."
+  ]
+}

@@ -1,3 +1,4 @@
+import { wheelCanopyOverlap } from './wheelGround.js'
 import { paintCurbs } from './curbs.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
@@ -276,8 +277,10 @@ export function drawMap(detail = false) {
     const x = r() * R * 2 - R,
       z = r() * R * 2 - R
     const m = 4 * (Math.floor((z + R) * scale) * c.canvas.width + Math.floor((x + R) * scale))
-    if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26)
-      add(x, z, 5 + r() * 10)
+    if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26) {
+      const h=5+r()*10
+      if (!wheelCanopyOverlap(x,z,h)) add(x,z,h)
+    }
   }
   shadows(c, planted, 0, 0, R)
   return { image: c.canvas, planted }

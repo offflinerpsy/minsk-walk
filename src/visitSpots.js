@@ -4,6 +4,15 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  "gorky-wheel": {
+    1: [{ to: 2, label: "Две плоскости", at: [1139.66, 401.02, 30] }],
+    2: [{ to: 3, label: "Лицевая сторона оси", at: [1138.96, 402.24, 27] }],
+    3: [{ to: 4, label: "Подвес кабины", at: [1126.89, 423.15, 35.11] }],
+    4: [{ to: 5, label: "Под осью", at: [1144.99, 398.79, 9] }],
+    5: [{ to: 6, label: "Ограда с аллеи", at: [1147.35, 401.31, 1.1] }],
+    6: [{ to: 7, label: "Ступица", at: [1141.99, 403.99, 28] }],
+    7: [{ to: 1, label: "Ось издалека", at: [1141.99, 403.99, 28] }],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },

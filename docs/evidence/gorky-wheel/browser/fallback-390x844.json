@@ -1,0 +1,679 @@
+{
+  "width": 390,
+  "height": 844,
+  "mode": "fallback",
+  "success": true,
+  "profiles": [
+    [
+      "day",
+      "День"
+    ],
+    [
+      "dusk",
+      "Закат"
+    ],
+    [
+      "night",
+      "Ночь"
+    ]
+  ],
+  "buildSha256": "ea5d232840d1a5a685c9d2a016b2a79fd514ba19bfbaf18a67f86c42dd7fc3c2",
+  "runs": [
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=gorky-wheel#gorky-wheel",
+      "title": "Развилка аллей",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "fd63095e2e19ff4372c8b18a29647fda68d22eb9fc8e7bf4bd1ce6099191c843",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-1.jpg",
+        "sha256": "02175e7143103ca10b92f4353516a737833323f1f01c5af38194da33cac9cdb7",
+        "size": 50976
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "w": 900,
+        "h": 514
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=gorky-wheel&angle=2#gorky-wheel",
+      "title": "Толщина фермы",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "390de6f66684c1d33a3cd09f595bde8512d1c9c607593426c4be9af60f5480fd",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-2.jpg",
+        "sha256": "37953434f928685806d5f5985841ca8fe359fb7086e18354b7f52b54e1b68b93",
+        "size": 48238
+      },
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Gorod_Minsk.JPG",
+        "sha": "8d591c3d9d21b1b89a61c41d37bed1bcb549b3b41c1df32279e0f1a9b7418ad3",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=gorky-wheel&angle=3#gorky-wheel",
+      "title": "Передняя плоскость",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "f8f2c02a1f4674c021285ea7327b28a2cba9ddf3733fc6e105b3da49dfa095b2",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-3.jpg",
+        "sha256": "d3857e761fcc9b8c6b1df862909b8924b3359d3f3385378961c5ac5931baa4b8",
+        "size": 48646
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA.%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE.%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._-_panoramio.jpg",
+        "sha": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": true
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=gorky-wheel&angle=4#gorky-wheel",
+      "title": "Подвесы над оградой",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "a712eb89e69523230a952b87b2c880f76a38f263e45582cf0a279da055f4b147",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-4.jpg",
+        "sha256": "92d6f550b54cbb82c96376c70e9104cf1ab3a8b59c020167a24c8634a8b20364",
+        "size": 47939
+      },
+      "motionReference": "https://www.pexels.com/ru-ru/photo/40060369/",
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Gorod_Minsk.JPG",
+        "sha": "8d591c3d9d21b1b89a61c41d37bed1bcb549b3b41c1df32279e0f1a9b7418ad3",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=gorky-wheel&angle=5#gorky-wheel",
+      "title": "Ноги у основания",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "a096a2c70644a4d508443fb39ae6f0c656d0af12658a399984c6e1df1dfbe4fd",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-5.jpg",
+        "sha256": "fdfe24299a2fee7c00b631c25ed7aeee3b0b637077d27637734c2f438c18d133",
+        "size": 50406
+      },
+      "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Gorki_park,_Minsk1.JPG",
+        "sha": "3194f9c3e95c5eb4b4022c53e94e4a92df84a33a7e86a396b46d69d189e11aed",
+        "w": 480,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=gorky-wheel&angle=6#gorky-wheel",
+      "title": "Взгляд обратно с северо-востока",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "64eb34966f496fad087ac6cc9610f729a6cdb9932f5a5cb89f30047a8277b74e",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-6.jpg",
+        "sha256": "e945d2b5f866534a34b102a14bc256448db47345e2aa78f4bf79034359938eb9",
+        "size": 49123
+      },
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "w": 900,
+        "h": 514
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=gorky-wheel&angle=7#gorky-wheel",
+      "title": "Узел оси снизу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "27d2467a1b56026c25dea71325f74fe5d8de9c8b6c11ca7024a0a091d362c82b",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-7.jpg",
+        "sha256": "9ec0088f70995228b5809758ddc286abed64a93c9b3f4ee4719e669de08f0722",
+        "size": 48286
+      },
+      "motionReference": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=320s",
+      "pin": 1,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA.%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE.%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._-_panoramio.jpg",
+        "sha": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=gorky-wheel&time=dusk#gorky-wheel",
+      "title": "Развилка аллей",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "f5bb58c3d101af1540d07dc91bcb3c5b836d065f2c11da3f5b169816ff22871f",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-1.jpg",
+        "sha256": "c8d27ccc408ac0668dc88e355b15221d56d3b6d54e3009bd79c80cae535cade3",
+        "size": 48470
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "w": 900,
+        "h": 514
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=gorky-wheel&time=dusk&angle=2#gorky-wheel",
+      "title": "Толщина фермы",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "f5320f955b7e4f8f61814753466742eaf0b0d937ee21182ca6524c9a15422a5c",
+      "overflow": false,
+      "pins": 1,
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Gorod_Minsk.JPG",
+        "sha": "8d591c3d9d21b1b89a61c41d37bed1bcb549b3b41c1df32279e0f1a9b7418ad3",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=gorky-wheel&time=dusk&angle=3#gorky-wheel",
+      "title": "Передняя плоскость",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "3b2e7d311f9248e4b331a746a40b109e11911d2d98889b124eb044c6c45f17d6",
+      "overflow": false,
+      "pins": 1,
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA.%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE.%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._-_panoramio.jpg",
+        "sha": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=gorky-wheel&time=dusk&angle=4#gorky-wheel",
+      "title": "Подвесы над оградой",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "9314b9854aa24682c6326f77d6dbd2787fa8a47a4cb5e65c5676a6c485f4328d",
+      "overflow": false,
+      "pins": 1,
+      "motionReference": "https://www.pexels.com/ru-ru/photo/40060369/",
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Gorod_Minsk.JPG",
+        "sha": "8d591c3d9d21b1b89a61c41d37bed1bcb549b3b41c1df32279e0f1a9b7418ad3",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=gorky-wheel&time=dusk&angle=5#gorky-wheel",
+      "title": "Ноги у основания",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "18e6f7d796acd4bc743b3e1ba3b5834153947553b5e8b3a718cb1bf26bd5bd94",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-5.jpg",
+        "sha256": "2e83cd94795f12e4055c1a11cf3928c2d45c815747b2067e6b97cfe73df3868d",
+        "size": 48278
+      },
+      "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Gorki_park,_Minsk1.JPG",
+        "sha": "3194f9c3e95c5eb4b4022c53e94e4a92df84a33a7e86a396b46d69d189e11aed",
+        "w": 480,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=gorky-wheel&time=dusk&angle=6#gorky-wheel",
+      "title": "Взгляд обратно с северо-востока",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "ebc22d2f6367d8ecea228c2aa2ab0775cf5e8da0fdac2cbfec42c72216c011d3",
+      "overflow": false,
+      "pins": 1,
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "w": 900,
+        "h": 514
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=gorky-wheel&time=dusk&angle=7#gorky-wheel",
+      "title": "Узел оси снизу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "19e51d4afacfdf2fee75853dc86bac7f3fd1310613e9f8ba34b301037ef0ce44",
+      "overflow": false,
+      "pins": 1,
+      "motionReference": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=320s",
+      "pin": 1,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA.%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE.%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._-_panoramio.jpg",
+        "sha": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=gorky-wheel&time=night#gorky-wheel",
+      "title": "Развилка аллей",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "6428d7844fb0846e87af413786914f09bcf17a850c327f12480b0c58ca0cd1a5",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-1.jpg",
+        "sha256": "c5750d9b190abde88325af8806af72684a8260d971b42ae6a4a9d3991e68ccd5",
+        "size": 41153
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "w": 900,
+        "h": 514
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=gorky-wheel&time=night&angle=2#gorky-wheel",
+      "title": "Толщина фермы",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "807d2592a294549fba51595784e3bb362f6b25c196c0c07460ab0f50d5424ac4",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-2.jpg",
+        "sha256": "974e6cfc23d06938bb7c52bd0084f75af7e45b3570fdda81e03d8327f7055dad",
+        "size": 42724
+      },
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Gorod_Minsk.JPG",
+        "sha": "8d591c3d9d21b1b89a61c41d37bed1bcb549b3b41c1df32279e0f1a9b7418ad3",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=gorky-wheel&time=night&angle=3#gorky-wheel",
+      "title": "Передняя плоскость",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "e0ab9c3541d5dc6d7e035a0edea9522bef10fd0e2fe2255ff5e784aa2143d978",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-3.jpg",
+        "sha256": "53226577ee84219a7fb135abcde0cc436c984c45b778a70c8d1398023062995e",
+        "size": 40351
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA.%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE.%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._-_panoramio.jpg",
+        "sha": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=gorky-wheel&time=night&angle=4#gorky-wheel",
+      "title": "Подвесы над оградой",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "5189da620b6b11eb95dc6361685548aa2f7e375f331630b3907ee7a104715577",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-4.jpg",
+        "sha256": "0a0650a348c294414713c8482c7b6cda2396a5a6540dedb433290e7aad2c4323",
+        "size": 41637
+      },
+      "motionReference": "https://www.pexels.com/ru-ru/photo/40060369/",
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Gorod_Minsk.JPG",
+        "sha": "8d591c3d9d21b1b89a61c41d37bed1bcb549b3b41c1df32279e0f1a9b7418ad3",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=gorky-wheel&time=night&angle=5#gorky-wheel",
+      "title": "Ноги у основания",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "bd87ac46fdc0bc7d758ac36d31fb64c97da3365dc565b9634375f53ee2d82ada",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-5.jpg",
+        "sha256": "54a0e146e655c0ffa3538c52bbed65ade1653426668073f0f84c6b63ac5f7661",
+        "size": 41295
+      },
+      "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Gorki_park,_Minsk1.JPG",
+        "sha": "3194f9c3e95c5eb4b4022c53e94e4a92df84a33a7e86a396b46d69d189e11aed",
+        "w": 480,
+        "h": 640
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=gorky-wheel&time=night&angle=6#gorky-wheel",
+      "title": "Взгляд обратно с северо-востока",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "b8f6243c61d8ea3f880b256bbd6233794d7fac07a7dd55ec4862b0c3a9a8e1cf",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-6.jpg",
+        "sha256": "91fe0a4d10a53c7c07d8ad686061179a318688c19c9c12adfc9921d2b959b232",
+        "size": 40683
+      },
+      "pin": 7,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "w": 900,
+        "h": 514
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=gorky-wheel&time=night&angle=7#gorky-wheel",
+      "title": "Узел оси снизу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "46e182f7f17f45b6bc0da5e4b0052a873a017996c5e40f67f31ed5ffdbf54661",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-7.jpg",
+        "sha256": "26f56d623fd1ac31680f43e8ac63b68b42a2e9fd9bc8bee56815ab1f09844d4f",
+        "size": 38833
+      },
+      "motionReference": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=320s",
+      "pin": 1,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA.%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE.%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._-_panoramio.jpg",
+        "sha": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "w": 900,
+        "h": 675
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    }
+  ],
+  "errors": [],
+  "method": "Real offline build in Chromium. WebGL loop is stepped for deterministic input and GPU camera matrices, not device FPS.",
+  "engine": "158.0.8127.0",
+  "renderer": null,
+  "routeBefore": {
+    "url": "?walk=gorky-wheel&metres=112.1#gorky-wheel",
+    "d": 112.08022043659,
+    "phase": null,
+    "step": "Остановка 3 из 5",
+    "matrix": null,
+    "tile": "f8f2c02a1f4674c021285ea7327b28a2cba9ddf3733fc6e105b3da49dfa095b2"
+  },
+  "routeAfter": {
+    "url": "?walk=gorky-wheel&metres=112.1#gorky-wheel",
+    "d": 112.08022043659,
+    "phase": null,
+    "step": "Остановка 3 из 5",
+    "matrix": null,
+    "tile": "f8f2c02a1f4674c021285ea7327b28a2cba9ddf3733fc6e105b3da49dfa095b2"
+  },
+  "rotatedAndReturned": true,
+  "atlasAndSearch": {
+    "profile": [
+      390,
+      844,
+      "fallback"
+    ],
+    "buildSHA256": "ea5d232840d1a5a685c9d2a016b2a79fd514ba19bfbaf18a67f86c42dd7fc3c2",
+    "stops": [
+      {
+        "stop": 1,
+        "screenXY": [
+          77.19,
+          475.55
+        ],
+        "target": "bigmap",
+        "metres": 0.0,
+        "caption": "ОСТАНОВКА 1 ИЗ 5"
+      },
+      {
+        "stop": 2,
+        "screenXY": [
+          178.85,
+          536.07
+        ],
+        "target": "bigmap",
+        "metres": 43.9881226941331,
+        "caption": "ОСТАНОВКА 2 ИЗ 5"
+      },
+      {
+        "stop": 3,
+        "screenXY": [
+          312.81,
+          473.41
+        ],
+        "target": "bigmap",
+        "metres": 112.08022043659,
+        "caption": "ОСТАНОВКА 3 ИЗ 5"
+      },
+      {
+        "stop": 4,
+        "screenXY": [
+          245.49,
+          387.49
+        ],
+        "target": "bigmap",
+        "metres": 157.672519250509,
+        "caption": "ОСТАНОВКА 4 ИЗ 5"
+      },
+      {
+        "stop": 5,
+        "screenXY": [
+          298.19,
+          307.93
+        ],
+        "target": "bigmap",
+        "metres": 185.740472506847,
+        "caption": "ОСТАНОВКА 5 ИЗ 5"
+      }
+    ],
+    "searchSelection": "Колесо обозрения",
+    "routeAfterSearch": "#gorky-wheel"
+  },
+  "staticDuskDirect": [
+    {
+      "query": "?visit=gorky-wheel&angle=4&time=dusk",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "9314b9854aa24682c6326f77d6dbd2787fa8a47a4cb5e65c5676a6c485f4328d"
+    },
+    {
+      "query": "?visit=gorky-wheel&angle=4&time=dusk#gorky-wheel",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "9314b9854aa24682c6326f77d6dbd2787fa8a47a4cb5e65c5676a6c485f4328d"
+    },
+    {
+      "query": "?walk=gorky-wheel&time=dusk",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "f5bb58c3d101af1540d07dc91bcb3c5b836d065f2c11da3f5b169816ff22871f"
+    },
+    {
+      "query": "?walk=gorky-wheel&time=dusk#gorky-wheel",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "f5bb58c3d101af1540d07dc91bcb3c5b836d065f2c11da3f5b169816ff22871f"
+    }
+  ]
+}
