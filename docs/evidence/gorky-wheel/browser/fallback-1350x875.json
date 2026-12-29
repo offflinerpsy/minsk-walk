@@ -17,7 +17,7 @@
       "Ночь"
     ]
   ],
-  "buildSha256": "dcc04ec87800be75ccf85149e5d57f6d0ea5e2a6032aa64a521a509ba71f7eed",
+  "buildSha256": "ca894e63f53866c7336607d8adc6156df1277aa309ade103d27421c38696aefc",
   "runs": [
     {
       "i": 1,
@@ -33,15 +33,21 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-1.jpg",
-        "sha256": "71557dd521e22a34096a529671e9158458eb7288b6a9fc87b4feae86901d4aa1",
-        "size": 140199
+        "sha256": "7cc3e1a5df2d4c80e146af82121659b152899900163017421e01a339bab5482d",
+        "size": 139005
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+      "referenceShot": {
+        "file": "fallback-1350x875-day-reference-1.jpg",
+        "sha256": "ea1d4d3c0c908acef128c43c8e04257ef6a71e0b2dcbf7e394e79595043b1500",
+        "size": 111540
       },
       "pin": 2,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
-        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "sha": "5a27c9cf07b5c18c0264a5b1af232d81678f58c7a9ecc47a48bbb2e624cfc570",
         "w": 900,
-        "h": 514
+        "h": 530
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -60,11 +66,24 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-2.jpg",
-        "sha256": "f616f68e0ae1822bf76f2ef208dc8e48c331aef04e91be1e1c7b560beab4384c",
-        "size": 130261
+        "sha256": "e2dc1e65cf426d0dc12a391df5f5fdd79e85689d1f4ed9fbd0f6f4cae2d10c90",
+        "size": 130473
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
+      "nativeSpot": {
+        "x": 513,
+        "y": 368,
+        "label": "Лицевая сторона оси · Передняя плоскость"
+      },
       "pin": 3,
+      "detailChain": {
+        "pin": 3,
+        "title": "Передняя плоскость",
+        "photo": "photos/gorky-wheel.jpg",
+        "sha256": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "input": "mouse",
+        "returned": 3
+      },
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA.%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE.%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._-_panoramio.jpg",
         "sha": "916c378b34d58a4fdd7dafdf063bd9c159ed8eeb8bc9901b51caa8e8b1fa4c4e",
@@ -88,8 +107,8 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-3.jpg",
-        "sha256": "09def0984cbcfb1c1ac9eed449a274d239e7d635d29f1d6a2c471917ca75cbb9",
-        "size": 144357
+        "sha256": "7e4c5424987d397b0b0671c3efcc4da2f73781d9928bea7a94934671604b7df8",
+        "size": 144347
       },
       "pin": 4,
       "photo": {
@@ -115,8 +134,8 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-4.jpg",
-        "sha256": "e8b664dd83b68fe05591aaee35883d7afdb463569f4231ecd7dec4c146fa149c",
-        "size": 135163
+        "sha256": "6bc037b4939f38524e711da10ea204f0acb6cfd8da9a89c6e105d459bd5d0f0e",
+        "size": 135193
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
       "pin": 5,
@@ -143,10 +162,15 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-5.jpg",
-        "sha256": "b97c41306beb9c3f5cbb77959eb033dd238e44ef7061fad60f89504f47f624c8",
-        "size": 140755
+        "sha256": "46dfbe23d6f27618f393a6784710437d3a36b7a96c5f94d2002c56a252c84955",
+        "size": 140928
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
+      "nativeSpot": {
+        "x": 594,
+        "y": 594,
+        "label": "Ограда с аллеи · Секции ограды перед основанием"
+      },
       "pin": 8,
       "detailChain": {
         "pin": 8,
@@ -179,8 +203,14 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-6.jpg",
-        "sha256": "7a7109d5825bb3dfd914ca8eb91909a4bdb2889bf1fb2c7203ff7680f6335189",
-        "size": 136123
+        "sha256": "c38218ac6ec2cda8b82d8fc73c86a6664a9ff52b91277162f8de272a8208aac9",
+        "size": 140864
+      },
+      "motionReference": "https://kartin.papik.pro/uploads/posts/2023-07/1689151579_kartin-papik-pro-p-kartinki-park-gorkogo-minsk-15.jpg",
+      "referenceShot": {
+        "file": "fallback-1350x875-day-reference-6.jpg",
+        "sha256": "10db1cf677b788174f60b010b5f08851247f8c135a37d94cf71c431de5ff4a3c",
+        "size": 124112
       },
       "pin": 7,
       "detailChain": {
@@ -192,10 +222,10 @@
         "returned": 7
       },
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
-        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "src": "https://commons.wikimedia.org/wiki/File:Gorkipark.jpg",
+        "sha": "0343fbd27c4492c8a5d787ddae290f036f87cc519966d09ef4bd0bafcf927b76",
         "w": 900,
-        "h": 514
+        "h": 530
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -214,8 +244,8 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-7.jpg",
-        "sha256": "34cadcc42c9a6c544d91d649d3fcdbf964ff519ffed5810ed93f0635cd6b84c8",
-        "size": 130171
+        "sha256": "ef282445f5df55a87e2a6bbc1e7d29a8c5faaf72c1175e1446a66e3d672a2d7d",
+        "size": 130130
       },
       "motionReference": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=320s",
       "pin": 3,
@@ -250,8 +280,8 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-8.jpg",
-        "sha256": "38390fffa0f6f049c7cbc0c423408c7387d62bdf471ffa077e7eaf781cb0015b",
-        "size": 141542
+        "sha256": "fda57eb9765122cb7d708acb09ad5b85da1f31f0bf1fda4e1554801e2d371de4",
+        "size": 141548
       },
       "motionReference": "https://www.belnovosti.by/sites/default/files/2021-06/koleso.jpg",
       "pin": 9,
@@ -286,8 +316,8 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-day-view-9.jpg",
-        "sha256": "842a2a8bf184d875fa1ecca6b73395a465be48c89bc4f5f974b123065b7ea0e1",
-        "size": 142428
+        "sha256": "3e75b56dd0366a6766c919a50bc66701e20965aac5f8aa39939e584369b846e6",
+        "size": 142276
       },
       "motionReference": "https://www.belnovosti.by/sites/default/files/2021-06/koleso.jpg",
       "pin": 8,
@@ -322,15 +352,16 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-dusk-view-1.jpg",
-        "sha256": "5eb7926cc9b0bc1462289219f9fb5dabf05c3adc464beec3428d04958a15f829",
-        "size": 131568
+        "sha256": "1999fca2396d323285356fd7944158f588ad69532b3a1ffbc3b7de3ef24e1b3e",
+        "size": 130205
       },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
       "pin": 2,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
-        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "sha": "5a27c9cf07b5c18c0264a5b1af232d81678f58c7a9ecc47a48bbb2e624cfc570",
         "w": 900,
-        "h": 514
+        "h": 530
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -348,7 +379,20 @@
       "overflow": false,
       "pins": 1,
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
+      "nativeSpot": {
+        "x": 513,
+        "y": 368,
+        "label": "Лицевая сторона оси · Передняя плоскость"
+      },
       "pin": 3,
+      "detailChain": {
+        "pin": 3,
+        "title": "Передняя плоскость",
+        "photo": "photos/gorky-wheel.jpg",
+        "sha256": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "input": "mouse",
+        "returned": 3
+      },
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA.%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE.%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._-_panoramio.jpg",
         "sha": "916c378b34d58a4fdd7dafdf063bd9c159ed8eeb8bc9901b51caa8e8b1fa4c4e",
@@ -417,10 +461,15 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-dusk-view-5.jpg",
-        "sha256": "3e664da9c37f5a2272443a17ccf8dccf28b4c34a00e698479219f88d7aa1fba6",
-        "size": 129410
+        "sha256": "c84c6d6f11b06d92247dcc6fb26efff4e747a7696aa239e783eb9f937b7adcab",
+        "size": 129313
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
+      "nativeSpot": {
+        "x": 594,
+        "y": 594,
+        "label": "Ограда с аллеи · Секции ограды перед основанием"
+      },
       "pin": 8,
       "detailChain": {
         "pin": 8,
@@ -451,6 +500,7 @@
       "image": "ebc22d2f6367d8ecea228c2aa2ab0775cf5e8da0fdac2cbfec42c72216c011d3",
       "overflow": false,
       "pins": 1,
+      "motionReference": "https://kartin.papik.pro/uploads/posts/2023-07/1689151579_kartin-papik-pro-p-kartinki-park-gorkogo-minsk-15.jpg",
       "pin": 7,
       "detailChain": {
         "pin": 7,
@@ -461,10 +511,10 @@
         "returned": 7
       },
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
-        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "src": "https://commons.wikimedia.org/wiki/File:Gorkipark.jpg",
+        "sha": "0343fbd27c4492c8a5d787ddae290f036f87cc519966d09ef4bd0bafcf927b76",
         "w": 900,
-        "h": 514
+        "h": 530
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -576,15 +626,21 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-1.jpg",
-        "sha256": "b3248ffe13035a63e7af8cf9f8519ccf3e522cd51bb505ea088a41c361e84a56",
-        "size": 101911
+        "sha256": "c9064e0b90033e594f00b8c8f158a99f23b1af68030c3a364bc6aa90daadb413",
+        "size": 100525
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+      "referenceShot": {
+        "file": "fallback-1350x875-night-reference-1.jpg",
+        "sha256": "00349497f3c7899c0bfc6049d969471c265769300516e56ce3fb05a4cced3a58",
+        "size": 104827
       },
       "pin": 2,
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
-        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "sha": "5a27c9cf07b5c18c0264a5b1af232d81678f58c7a9ecc47a48bbb2e624cfc570",
         "w": 900,
-        "h": 514
+        "h": 530
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -603,11 +659,24 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-2.jpg",
-        "sha256": "c7469d41a57b9a57d17a648538c3f9ffc9c1c8260b38f09335fac21383995a83",
-        "size": 106956
+        "sha256": "68e0520a4937339f8d1e39ce3588818b26351e1a546077e6f80057a2b298d9b3",
+        "size": 107078
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
+      "nativeSpot": {
+        "x": 513,
+        "y": 368,
+        "label": "Лицевая сторона оси · Передняя плоскость"
+      },
       "pin": 3,
+      "detailChain": {
+        "pin": 3,
+        "title": "Передняя плоскость",
+        "photo": "photos/gorky-wheel.jpg",
+        "sha256": "fa984478b1682a4f75860a63de2caefd5201affaceb9e34fc5881aecd6027aa7",
+        "input": "mouse",
+        "returned": 3
+      },
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA.%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE.%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BE_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F._-_panoramio.jpg",
         "sha": "916c378b34d58a4fdd7dafdf063bd9c159ed8eeb8bc9901b51caa8e8b1fa4c4e",
@@ -631,8 +700,8 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-3.jpg",
-        "sha256": "ab1c95e305465911abfbd5cbe75a528eea42cb103ddde7f98ad8faf2fcc02723",
-        "size": 107838
+        "sha256": "e0633dcf491948b1777dde7daca9fb347aa6271d9f8b83fc201f5a8d4dc99dcf",
+        "size": 107777
       },
       "pin": 4,
       "photo": {
@@ -658,8 +727,8 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-4.jpg",
-        "sha256": "635db89f6808d2d30303c53a41be9f1847af69d4d2ce50c34a452e5bccd31d9b",
-        "size": 110137
+        "sha256": "9b8592b9fedff70cbd424d1c8dd1dc92a39e16fd752c8d049c85d85944fb7977",
+        "size": 110226
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
       "pin": 5,
@@ -686,10 +755,15 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-5.jpg",
-        "sha256": "237ed491be26bc17d278b04ea9eed34e33eee38aa9c8ea840604c9651e2e9ca1",
-        "size": 102652
+        "sha256": "107124de5da7bd0611b555202b13716db5c89726d0e2a9da6c3671f53bc50c15",
+        "size": 102975
       },
       "motionReference": "https://minsknews.by/wp-content/uploads/2026/06/izobrazhenie_viber_2026-06-23_16-30-09-353.jpg",
+      "nativeSpot": {
+        "x": 594,
+        "y": 594,
+        "label": "Ограда с аллеи · Секции ограды перед основанием"
+      },
       "pin": 8,
       "detailChain": {
         "pin": 8,
@@ -722,8 +796,14 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-6.jpg",
-        "sha256": "fe9d69fa21e94791517c6dd06ff0a0cc8281dda919bf230e5ce4c09cb50ac2b8",
-        "size": 100048
+        "sha256": "5984efac955b5e71789cf0855a8dc1a1dd9a72e48946a48bd1193de517c1416d",
+        "size": 105377
+      },
+      "motionReference": "https://kartin.papik.pro/uploads/posts/2023-07/1689151579_kartin-papik-pro-p-kartinki-park-gorkogo-minsk-15.jpg",
+      "referenceShot": {
+        "file": "fallback-1350x875-night-reference-6.jpg",
+        "sha256": "33cacff8043bb30ba5cfc110a32f9eddf0f6a428fb009162b54afc04c537d17f",
+        "size": 118049
       },
       "pin": 7,
       "detailChain": {
@@ -735,10 +815,10 @@
         "returned": 7
       },
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
-        "sha": "c0fdd15672140fee95c46fdf51e3573a13460a5d4575b5beebcb945ce0f385fb",
+        "src": "https://commons.wikimedia.org/wiki/File:Gorkipark.jpg",
+        "sha": "0343fbd27c4492c8a5d787ddae290f036f87cc519966d09ef4bd0bafcf927b76",
         "w": 900,
-        "h": 514
+        "h": 530
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -757,8 +837,8 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-7.jpg",
-        "sha256": "123ebb3e850dce216810a81570eaafd007ffea050e12ff3e79df9d7f6851f77a",
-        "size": 95368
+        "sha256": "b18d31d5b7bcdaa6324b975c4736de40afdbc5dcd4833810a400558d621d6aed",
+        "size": 95221
       },
       "motionReference": "https://www.youtube.com/watch?v=UarL8zwMbQA&t=320s",
       "pin": 3,
@@ -793,8 +873,8 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-8.jpg",
-        "sha256": "aa2f3e44832cf4b8540223c305ab68d4338140d1afbf97cce0b53e74976fcc59",
-        "size": 104776
+        "sha256": "0e9ade6bd5b1fee3e3266ccc6344d61f6dea017e3e45fef4ed99a44e2e2f6ee3",
+        "size": 104720
       },
       "motionReference": "https://www.belnovosti.by/sites/default/files/2021-06/koleso.jpg",
       "pin": 9,
@@ -829,8 +909,8 @@
       "pins": 1,
       "shot": {
         "file": "fallback-1350x875-night-view-9.jpg",
-        "sha256": "33c5a0d58026bd6f55c8461c942bebcb474d594484ec6bbe35f127b71f5c0960",
-        "size": 108258
+        "sha256": "ba146617702d518bbce3bf6d6adbed6a4ed8b0a800cd3e5a699f1b074bea6f9f",
+        "size": 108234
       },
       "motionReference": "https://www.belnovosti.by/sites/default/files/2021-06/koleso.jpg",
       "pin": 8,
@@ -879,7 +959,7 @@
       875,
       "fallback"
     ],
-    "buildSHA256": "dcc04ec87800be75ccf85149e5d57f6d0ea5e2a6032aa64a521a509ba71f7eed",
+    "buildSHA256": "ca894e63f53866c7336607d8adc6156df1277aa309ade103d27421c38696aefc",
     "stops": [
       {
         "stop": 1,

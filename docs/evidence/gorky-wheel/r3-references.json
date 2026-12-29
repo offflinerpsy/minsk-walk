@@ -1,0 +1,41 @@
+{
+  "look": "Recorded network-only crop is visually comparable, but neither the uploader nor EXIF establish the photograph location; no private image included.",
+  "views": [
+    {
+      "view": 1,
+      "match": "gallery/gorky-wheel-1.jpg",
+      "locator": "gallery/gorky-wheel-tree-arc.jpg",
+      "localSHA256": "5a27c9cf07b5c18c0264a5b1af232d81678f58c7a9ecc47a48bbb2e624cfc570",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+      "credit": "texx1978",
+      "license": "CC BY 2.0",
+      "photoDate": "2013-06-01 10:32",
+      "processing": "Полный снимок и выделение (192,89)–(664,377) из локального фото 900×514, стрелка на дугу.",
+      "reference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+        "label": "Оригинал снимка верхней дуги",
+        "note": "texx1978, 01.06.2013; нужна сеть. Это ориентир по листве, не точка съёмки с развилки."
+      },
+      "networkResponse": 200,
+      "visualCheck": "Rim above foliage only."
+    },
+    {
+      "view": 6,
+      "match": "gallery/gorky-wheel-3.jpg",
+      "locator": "gallery/gorky-wheel-northeast-hub.jpg",
+      "localSHA256": "0343fbd27c4492c8a5d787ddae290f036f87cc519966d09ef4bd0bafcf927b76",
+      "source": "https://commons.wikimedia.org/wiki/File:Gorkipark.jpg",
+      "credit": "Jeanpieranaya",
+      "license": "CC BY-SA 3.0",
+      "photoDate": "не установлена",
+      "processing": "Полный снимок и указатели на фрагмент (125,197)–(560,590) из копии 675×900. Без подмены ракурса или создания новых деталей. Производный лист CC BY-SA 3.0.",
+      "reference": {
+        "url": "https://kartin.papik.pro/uploads/posts/2023-07/1689151579_kartin-papik-pro-p-kartinki-park-gorkogo-minsk-15.jpg",
+        "label": "Осенний косой вид: ось, боковой обод и опора",
+        "note": "Нужна сеть. Внешняя фотогалерея, автор, дата съёмки и права не установлены. Показываем ссылкой, а не копией; точная точка съёмки неизвестна."
+      },
+      "networkResponse": 200,
+      "visualCheck": "External visual only: oval plate on left of near hub, shaft recedes right towards further hub; the rotor opens to the right, next to far A-leg. The open annotated shot is explicitly not from the NE camera."
+    }
+  ]
+}

@@ -250,5 +250,56 @@
     ],
     "localSHA256": "4ca4ee3dccdf60191fd4f331266abfc65d278703be1798b4b30abf395fe531f7",
     "variantOf": "gallery/gorky-wheel-2.jpg"
+  },
+  {
+    "id": "wheel-tree-arc",
+    "photo": "gallery/gorky-wheel-tree-arc.jpg",
+    "title": "Верхняя дуга за кронами",
+    "alt": "Стрелка показывает видимую дугу. Ось, боковые опоры и ограда на этом общем фото закрыты листвой.",
+    "caption": "Стрелка показывает видимую дугу. Ось, боковые опоры и ограда на этом общем фото закрыты листвой.",
+    "credit": "texx1978",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ferris_wheel_in_Minsk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "date": "2013-06-01 10:32",
+    "processing": "Полный снимок и выделение (192,89)–(664,377) из локального фото 900×514, стрелка на дугу.",
+    "year": 2013,
+    "originalPixels": [
+      1304,
+      745
+    ],
+    "originalSHA256": "fdbbd5f60fbcb33d9ad7c541729aed4e4e597eb23d0f21c7a755b9c17d9ad90c",
+    "localPixels": [
+      900,
+      530
+    ],
+    "localSHA256": "5a27c9cf07b5c18c0264a5b1af232d81678f58c7a9ecc47a48bbb2e624cfc570",
+    "variantOf": "gallery/gorky-wheel-1.jpg"
+  },
+  {
+    "id": "wheel-northeast-hub",
+    "photo": "gallery/gorky-wheel-northeast-hub.jpg",
+    "title": "Ось и связи · открытый ориентир",
+    "alt": "Две стрелки показывают ступицу и связь под ней. Фото ближе к фронтальному; положение камеры не установлено. Сопоставимый косой ракурс доступен по отдельной ссылке.",
+    "caption": "Две стрелки показывают ступицу и связь под ней. Фото ближе к фронтальному; положение камеры не установлено. Сопоставимый косой ракурс доступен по отдельной ссылке.",
+    "credit": "Jeanpieranaya",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gorkipark.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Gorkipark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "date": "не установлена",
+    "processing": "Полный снимок и указатели на фрагмент (125,197)–(560,590) из копии 675×900. Без подмены ракурса или создания новых деталей. Производный лист CC BY-SA 3.0.",
+    "originalPixels": [
+      1536,
+      2048
+    ],
+    "originalSHA256": "f4d14f3c9430004266d1d74ae4c47f9b4b241bd9cfaa129f65ddbfe74eeff009",
+    "localPixels": [
+      900,
+      530
+    ],
+    "localSHA256": "0343fbd27c4492c8a5d787ddae290f036f87cc519966d09ef4bd0bafcf927b76",
+    "variantOf": "gallery/gorky-wheel-3.jpg"
   }
 ]

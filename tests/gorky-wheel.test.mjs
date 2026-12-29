@@ -134,3 +134,21 @@ test('Both approach views arrive along the mapped public path, face the actual f
  }
  assert.ok(ret[0].alongOffsetM*ret[1].alongOffsetM<0);console.log(JSON.stringify({fenceApproaches:ret}))
 })
+
+test('Wheel axle and fence pins are anchored to the first actual mesh hit at each camera',async()=>{
+ const {inspectWheelPins}=await import('../tools/wheel-spot-hits.mjs')
+ const a=inspectWheelPins()
+ assert.ok(a.maxSurfaceErrorM<1e-4)
+ assert.deepEqual(a.corrected.map(x=>[x.view,x.target]),[[2,3],[5,8],[8,9],[9,8]])
+})
+
+test('The separated north-east view clearly distinguishes an open locator from network-only angle evidence',async()=>{
+ const {visitFor}=await import('../src/visitData.js')
+ const v=visitFor('gorky-wheel'),a=v.views[0],b=v.views[5]
+ assert.notEqual(a.match,b.match)
+ assert.match(a.locator.photo,/tree-arc/)
+ assert.match(b.locator.photo,/northeast-hub/)
+ assert.match(b.reference.note,/права не установлены/)
+ assert.match(b.comparisonNote,/почти спереди/)
+ assert.notEqual(a.reference.url,b.reference.url)
+})

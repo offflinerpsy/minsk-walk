@@ -64,7 +64,7 @@ export function wheel(){
  for(let j=0;j<4;j++){const a=corners[j],b=corners[(j+1)%4],n=Math.ceil(Math.hypot(b[0]-a[0],b[1]-a[1])/1.8)
  for(let k=0;k<n;k++){
   let u=a[0]+(b[0]-a[0])*k/n,v=a[1]+(b[1]-a[1])*k/n,u2=u+(b[0]-a[0])/n,v2=v+(b[1]-a[1])/n
-  rod(g,blue,[u,y(u,v)-.08,v],[u,y(u,v)+1.18,v],.052)
+  rod(g,blue,[u,y(u,v)-.08,v],[u,y(u,v)+1.18,v],.052).name=j===2 ? "public-facing fence post" : "perimeter fence post"
   for(const h of [.23,1.06])rod(g,blue,[u,y(u,v)+h,v],[u2,y(u2,v2)+h,v2],.043)
   // Reference: Gruszecki (2010) and Vitaly Kisterny (published 2021): on
   // the front, groups of diagonal rods meet low on each panel. Only the

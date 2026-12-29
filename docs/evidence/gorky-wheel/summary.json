@@ -1,6 +1,6 @@
 {
-  "offlineBytes": 52431355,
-  "buildSHA256": "dcc04ec87800be75ccf85149e5d57f6d0ea5e2a6032aa64a521a509ba71f7eed",
+  "offlineBytes": 52793142,
+  "buildSHA256": "ca894e63f53866c7336607d8adc6156df1277aa309ade103d27421c38696aefc",
   "visitorViews": 9,
   "phaseNames": [
     "day",
@@ -21,9 +21,9 @@
       "pointerMarkers": 27,
       "pointerType": "touch",
       "enterMarkers": 27,
-      "semanticPhotoAndReturn": 15,
+      "semanticPhotoAndReturn": 18,
       "mapSelections": 5,
-      "screenshots": 20,
+      "screenshots": 24,
       "rotated": true,
       "searchByEnter": "Колесо обозрения",
       "manualViewRestored": 1,
@@ -46,9 +46,9 @@
       "pointerMarkers": 27,
       "pointerType": "touch",
       "enterMarkers": 27,
-      "semanticPhotoAndReturn": 15,
+      "semanticPhotoAndReturn": 18,
       "mapSelections": 5,
-      "screenshots": 20,
+      "screenshots": 24,
       "rotated": true,
       "searchByEnter": "Колесо обозрения",
       "manualViewRestored": 1,
@@ -71,9 +71,9 @@
       "pointerMarkers": 27,
       "pointerType": "mouse",
       "enterMarkers": 27,
-      "semanticPhotoAndReturn": 15,
+      "semanticPhotoAndReturn": 18,
       "mapSelections": 5,
-      "screenshots": 20,
+      "screenshots": 24,
       "rotated": true,
       "searchByEnter": "Колесо обозрения",
       "manualViewRestored": 1,
@@ -96,9 +96,9 @@
       "pointerMarkers": 27,
       "pointerType": "mouse",
       "enterMarkers": 27,
-      "semanticPhotoAndReturn": 15,
+      "semanticPhotoAndReturn": 18,
       "mapSelections": 5,
-      "screenshots": 20,
+      "screenshots": 24,
       "rotated": true,
       "searchByEnter": "Колесо обозрения",
       "manualViewRestored": 1,
@@ -112,7 +112,7 @@
   "contactSheets": [
     {
       "path": "docs/evidence/gorky-wheel/pairs/01.jpg",
-      "SHA256": "6f95995105e4b193fa57a652f76e6e07db720e6971618aa93c80b64b09e46e52"
+      "SHA256": "54d276e7893beaf0b69896a72a37df9610b4e1506811c66d3218be3f7fb4b469"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/02.jpg",
@@ -132,7 +132,7 @@
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/06.jpg",
-      "SHA256": "8b0cdee86db5502d0a57d62df5d59f6eda57725e17ebee3cfbc099c10c8fc10a"
+      "SHA256": "cff4f5d55407a026e5f14a04fd8d02e18425f4557ea5c2cdc15f8ab6d26cbdf6"
     },
     {
       "path": "docs/evidence/gorky-wheel/pairs/07.jpg",
@@ -147,19 +147,20 @@
       "SHA256": "345a8df26f779f3a4f7f84fce350e8695bc661ed7a0a9ad440e22e79ed98d4e6"
     }
   ],
-  "testsPassed": 170,
+  "testsPassed": 172,
   "sharedRegressionDetails": "docs/evidence/gorky-wheel/shared-map-regression.json",
   "uniqueWorldFrames": 33,
   "totalChecks": {
     "referenceChecks": 108,
     "pointerMarkers": 108,
     "enterMarkers": 108,
-    "semanticPhotoAndReturn": 60,
+    "semanticPhotoAndReturn": 72,
     "mapSelections": 20,
-    "screenshots": 80,
+    "screenshots": 96,
     "manualViewRestored": 4,
     "fixedTimeDirectURLs": 8
   },
+  "surfaceHits": "docs/evidence/gorky-wheel/r3-surface-hits.json",
   "limitations": [
     "Headless Chromium using software ANGLE/SwiftShader; the three phase UI is stepped in live mode; this is not physical-device FPS.",
     "Static park mechanism; operation, duration and active night illumination were not verified.",

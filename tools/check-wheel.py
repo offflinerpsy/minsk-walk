@@ -114,7 +114,7 @@ def run():
       assert '1.38' in manual,manual
     if view.get('reference'):
      ref=page.locator('#vViewReference a')
-     assert ref.count()==1 and ('нужна сеть' in page.locator('#vViewReference').inner_text())
+     assert ref.count()==1 and ('нужна сеть' in page.locator('#vViewReference').inner_text().lower())
      assert ref.get_attribute('href')==view['reference']['url']
      before_view['motionReference']=ref.get_attribute('href')
     # Click the actual button (with touch-sized layout at 390 px), read the
@@ -122,6 +122,9 @@ def run():
     click('#vPair')
     photo=page.evaluate("""async()=>{const j=Q.k('vImage');await j.decode();return{src:Q.k('vCredit').querySelector('a').href,sha:await Q.digest(j.src),w:j.naturalWidth,h:j.naturalHeight}}""")
     assert unquote(photo['src'])==unquote(by[view['match']]['source']) and photo['sha']==sha(view.get('locator',{}).get('photo',view['match'])),photo
+    if i in (1,6) and phase in ('day','night'):
+     assert page.locator('#vCredit a').last.get_attribute('href')==view['reference']['url']
+     before_view['referenceShot']=record(page,phase+'-reference-'+str(i))
     click('#vReturn')
     result=page.evaluate("async()=>{if(document.body.classList.contains('live'))await Q.frame();return {angle:Q.angle(),hash:location.search+location.hash,look:window.__view?.slice(),transform:Q.k('vImage').style.transform}}")
     assert result['angle']==i and result['hash']==before_view['hash'],result
@@ -136,12 +139,14 @@ def run():
      pin=pins.first;to=int(pin.get_attribute('data-spot'))
      hit=pin.evaluate("""e=>{const r=e.getBoundingClientRect();return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===e}""")
      assert hit,(phase,i,to)
+     if i in (2,5):
+      before_view['nativeSpot']=pin.evaluate("e=>{const r=e.getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2,label:e.getAttribute('aria-label')}}")
      pointer(pin)
      assert page.evaluate('Q.angle()')==to
      page.evaluate("i=>Q.cam(i)",i);page.locator('#vSpots button').first.evaluate('(e)=>e.focus()');page.keyboard.press('Enter')
      assert page.evaluate('Q.angle()')==to
      before_view['pin']=to
-     if i in (5,6,7,8,9):
+     if i in (2,5,6,7,8,9):
       # Exercise the actual on-screen destination, its *own* comparison and
       # return. A target view number alone did not catch the original mistake.
       expected=data['views'][to-1]; assert page.locator('#vTitle').inner_text()==expected['title']
