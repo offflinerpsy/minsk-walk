@@ -6,7 +6,7 @@ import { ground } from './geo.js'
 export const locations = {
   'kupala-park': {
     1: [{ label: 'Памятник впереди', to: 2, at: [624, 194, 2.4] }],
-    2: [{ label: 'Ближе к памятнику', to: 3, at: [628.3, 139.94, 2.8] }],
+    2: [{ label: 'Кисти и трость', to: 10, at: [628.3, 139.94, 2.8] }],
     3: [{ label: 'Вокруг поэта', to: 4, at: [628.3, 139.94, 2.2] }],
     4: [{ label: 'Плащ памятника', detail: true, at: [628.35509, 139.47743, 2.78510984] }],
     5: [{ label: 'За чашу', to: 6, at: [639.9, 39.8, 0.72] }],
@@ -14,6 +14,7 @@ export const locations = {
     7: [{ label: 'От берега', to: 8, at: [538, -91, 0.4] }],
     8: [{ label: 'Обратная аллея', to: 9, at: [548.1, 101.5, 3.0] }],
     9: [{ label: 'К началу', to: 1, at: [640.95, 236.52, 1.77] }],
+    10: [{ label: 'Хват трости', detail: true, at: [627.67527806, 140.55364024, 2.54517663] }],
   },
   station: {
     1: [
@@ -57,10 +58,12 @@ export const locations = {
   },
 }
 const point = ([x, z, h]) => new Vector3(x, ground(x, z) + h, z)
-export function stillLens(pose) {
+export function stillLens(pose, opticalZoom = 1) {
   // Match the postcards rendered by world.js, including the ground height
   // under each end of the sightline.
   const c = new PerspectiveCamera(55, 1.6, 0.18, 1370)
+  c.zoom = opticalZoom
+  c.updateProjectionMatrix()
   c.position.copy(point(pose))
   c.lookAt(point(pose.slice(3)))
   c.updateMatrixWorld()
@@ -74,7 +77,7 @@ export function placeSpots(host, v, index, camera, choose, compare) {
   host.replaceChildren()
   const spots = locations[v.id]?.[index + 1]
   if (!spots) return
-  const lens = camera ?? stillLens(v.views[index].pose)
+  const lens = camera ?? stillLens(v.views[index].pose, v.views[index].opticalZoom)
   lens.updateMatrixWorld()
   const width = host.clientWidth,
     height = host.clientHeight

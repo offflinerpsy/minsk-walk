@@ -382,7 +382,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     zoom = clamp(factor, 1, 4)
     const w = getWorld()
     if (!photo() && w) {
-      w.camera.zoom = zoom
+      w.camera.zoom = zoom * (state.v.views[state.angle].opticalZoom ?? 1)
       w.camera.updateProjectionMatrix()
     } else {
       const el = $('vImage')

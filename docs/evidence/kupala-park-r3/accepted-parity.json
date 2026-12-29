@@ -1,0 +1,14 @@
+{
+  "compareParent": "8b30b56d732ed38cb7797282d6dcaddf07a25ddf",
+  "unchangedFiles": {
+    "src/landscape.js": "546cd1d6a3a10b409fda23128a28130f8cf755041ae516a4b60e51712342a1f4",
+    "src/kupalaParkLayout.js": "85abda7c77424ea4f90c823764ee80aa29e40442618aeb37549f41fcf512c41b",
+    "data/kupala-park-walk.json": "4b2431f06cf754af45e3a8eac4e247b53316e0858155996391564d161716d090",
+    "docs/evidence/kupala-park-r2/bench-transforms.json.gz": "82ece065779743c932a9721171a0d62031cc5821270c5dcac8c8f3e48eb05cf2",
+    "index.html": "9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778"
+  },
+  "recomputedBenchTransformsExactlyMatchR2": true,
+  "nonReplacementBenches": 870,
+  "modelPartMatrices": 3872,
+  "changesVsMain": 0
+}

@@ -10,7 +10,7 @@ import { pass, ground, surface, project, inRiver } from '../src/geo.js'
 import { visitFor } from '../src/visitData.js'
 const read=p=>JSON.parse(readFileSync(new URL('../'+p,import.meta.url)))
 const dataset=read('data/kupala-park-walk.json'),o=read('docs/evidence/kupala-park/osm-route-extract.json')
-const tr=tracks.find(t=>t.key==='kupala-park'),v=visitFor(tr.key), joins=read('docs/evidence/kupala-park-r2/route-sources.json')
+const tr=tracks.find(t=>t.key==='kupala-park'),v=visitFor(tr.key), joins=read('docs/evidence/kupala-park-r3/route-sources.json')
 test('55 source nodes and 54 adjacent segments on mapped pedestrian ways, no straight-line shortcuts',()=>{
  assert.equal(dataset.sourceWays.length,54);assert.equal(dataset.sourceNodes.length,55)
  for(const [i,id] of dataset.sourceWays.entries()){
@@ -120,4 +120,15 @@ test('Park detail pins hit a wooden seat slat and the back of the bronze cloak r
  }
  assert.equal(v.views[5].match,'gallery/kupala-bench.jpg')
  assert.match(v.sources[v.views[5].source].url,/14098215175$/)
+})
+
+test('The right-hand cane fits all 12 granite contact faces and two hands remain visible from the mapped approach', async()=>{
+ const {execFileSync}=await import('node:child_process')
+ const r=JSON.parse(execFileSync(process.execPath,['tools/kupala-park-cane-qa.mjs'],{encoding:'utf8'}))
+ assert.ok(Math.abs(r.baselineGapMM-37.75)<.01)
+ assert.ok(r.frontCameraScreenNDC.nowRightHandStem<r.frontCameraScreenNDC.axis)
+ assert.equal(r.contact.samples,121);assert.ok(r.contact.maxAbsErrorMM<.05)
+ assert.equal(r.approach.way,689916462);assert.ok(r.approach.walkSamples>=2000)
+ assert.deepEqual(r.view10FirstSurfaces.map(k=>k.part),['kupala-right-hand','kupala-left-hand','kupala-cane','kupala-park-8c7365'])
+ assert.ok(r.visibleFoldPoints.length)
 })

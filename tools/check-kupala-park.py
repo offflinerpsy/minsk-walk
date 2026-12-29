@@ -11,8 +11,9 @@ root=Path(__file__).resolve().parents[1]
 build=root/os.environ.get("KUPALA_BUILD","dist/index.html")
 w=int(sys.argv[2]);h={390:844,1350:875}[w];live=sys.argv[3]=='webgl'
 dayonly='day-only' in sys.argv[4:]
-focused='r2-targets' in sys.argv[4:]
-selected=(4,6,8) if focused else tuple(range(1,10))
+r3='r3-targets' in sys.argv[4:]
+focused=r3 or 'r2-targets' in sys.argv[4:]
+selected=(2,4,6,8,10) if r3 else (4,6,8) if focused else tuple(range(1,11))
 mesa=live and 'mesa' in sys.argv[4:]
 mode=sys.argv[3];phase_set=[('day','День')] if dayonly else [('day','День'),('dusk','Закат'),('night','Ночь')]
 dump=root/os.environ.get('KUPALA_EVIDENCE','docs/evidence/kupala-park')/'browser';dump.mkdir(exist_ok=True,parents=True)
@@ -129,7 +130,15 @@ def run():
     assert before_view['angle']==i and before_view['gl']==live and before_view['title']==view['title'] and not before_view['overflow'],before_view
     if live: assert before_view['posErr']<.022 and before_view['headingErr']<.003,before_view
     else:assert before_view['image']==sha(f"visits/kupala-park-{i}{'-night' if phase=='night' else '-dusk' if phase=='dusk' else ''}.webp")
-    if phase!='dusk' or i in (1,5,6,7):before_view['shot']=record(page,phase+'-view-'+str(i))
+    if phase!='dusk' or i in (1,5,6,7,10):before_view['shot']=record(page,phase+'-view-'+str(i))
+    if i==10 and phase in ('day','night'):
+     click('#vWide')
+     assert page.evaluate("document.body.classList.contains('vWide')") and not page.locator('#vSpots button').count()
+     if live:page.evaluate('Q.frame()')
+     before_view['cleanShot']=record(page,phase+'-view-10-no-markers')
+     click('#vWide')
+     assert page.locator('#vSpots button[data-detail]').count()==1
+     if live:page.evaluate('Q.frame()')
     manual=None
     if i==(4 if focused else 3) and phase=='day':
      if live:
@@ -144,7 +153,7 @@ def run():
      ref=page.locator('#vViewReference a')
      assert ref.count()==1 and ('нужна сеть' in page.locator('#vViewReference').inner_text())
      assert ref.get_attribute('href')==view['reference']['url']
-     if i in (4,6):
+     if i in (4,6,10):
       fact=page.locator('#vViewFact a')
       assert fact.is_visible() and fact.get_attribute('href')==data['sources'][view['source']]['url']
       before_view['sourceGeoURL']=fact.get_attribute('href')
@@ -176,7 +185,7 @@ def run():
      assert not clearance['pointHasControl'] and clearance['labelClearancePx']>=9 and clearance['buttonCenterOffsetPx']>=65,clearance
      before_view['subjectClearance']=clearance
      if detail:
-      assert int(detail)==i and i in (4,6) and pin.get_attribute('data-spot') is None
+      assert int(detail)==i and i in (4,6,10) and pin.get_attribute('data-spot') is None
       before_detail=page.evaluate("async()=>{await Q.frame();return{angle:Q.angle(),hash:location.search+location.hash,look:window.__view?.slice(),transform:Q.k('vImage').style.transform}}")
       triggers=[]
       for method in ('pointer','Enter'):
@@ -196,9 +205,11 @@ def run():
        if phase in ('day','night') and method=='pointer':close['returnScreenshot']=record(page,phase+'-from-detail-'+str(i))
        triggers.append({'input':method,**close,'returned':i})
       nav=page.locator('#vContinue')
-      assert nav.is_visible() and 'Далее:' in nav.inner_text() and nav.evaluate("e=>e.closest('#vSpots')===null")
-      pointer(nav); assert page.evaluate('Q.angle()')==i+1
-      before_view['detailChain']={'detail':i,'triggers':triggers,'separateNext':i+1}
+      if i==10:assert not nav.is_visible()
+      else:
+       assert nav.is_visible() and 'Далее:' in nav.inner_text() and nav.evaluate("e=>e.closest('#vSpots')===null")
+       pointer(nav); assert page.evaluate('Q.angle()')==i+1
+      before_view['detailChain']={'detail':i,'triggers':triggers,'separateNext':None if i==10 else i+1}
       before_view['pin']=i
      else:
       assert not page.locator('#vContinue').is_visible()
@@ -207,7 +218,7 @@ def run():
       page.evaluate("i=>Q.cam(i)",i);page.locator('#vSpots button').first.evaluate('(e)=>e.focus()');page.keyboard.press('Enter')
       assert page.evaluate('Q.angle()')==to
       before_view['pin']=to
-      if i in (5,7,8,9):
+      if i in (2,5,7,8,9):
        expected=data['views'][to-1]; assert page.locator('#vTitle').inner_text()==expected['title']
        pointer(page.locator('#vPair')); image_info=page.locator('#vImage').evaluate('async e=>{await e.decode(); return Q.digest(e.src)}')
        assert image_info==sha(expected.get('locator',{}).get('photo',expected['match']))
