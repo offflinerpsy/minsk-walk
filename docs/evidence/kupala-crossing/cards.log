@@ -1,4 +1,4 @@
-[1229/092945.250793:INFO:CONSOLE:4711] "KUPALA_PHASE 0", source: file:///tmp/kupala-crossing-draw-COrpv3/draw.html (4711)
+[1229/105139.979097:INFO:CONSOLE:4711] "KUPALA_PHASE 0", source: file:///tmp/kupala-crossing-draw-NErdOV/draw.html (4711)
 visits/kupala-crossing-1.webp 62104
 visits/kupala-crossing-2.webp 60926
 visits/kupala-crossing-3.webp 55858
@@ -19,8 +19,8 @@ surface-control grip-0-0
 surface-control grip-0-1
 surface-control grip-0-2
 surface-control grip-0-3
-[1229/093132.624882:INFO:CONSOLE:4711] "KUPALA_PHASE_DONE 0", source: file:///tmp/kupala-crossing-draw-COrpv3/draw.html (4711)
-[1229/093132.624890:INFO:CONSOLE:4711] "KUPALA_PHASE 1", source: file:///tmp/kupala-crossing-draw-COrpv3/draw.html (4711)
+[1229/105325.146860:INFO:CONSOLE:4711] "KUPALA_PHASE_DONE 0", source: file:///tmp/kupala-crossing-draw-NErdOV/draw.html (4711)
+[1229/105325.146875:INFO:CONSOLE:4711] "KUPALA_PHASE 1", source: file:///tmp/kupala-crossing-draw-NErdOV/draw.html (4711)
 visits/kupala-crossing-1-dusk.webp 51088
 visits/kupala-crossing-2-dusk.webp 42142
 visits/kupala-crossing-3-dusk.webp 40074
@@ -33,8 +33,8 @@ surface-control grip-1-0
 surface-control grip-1-1
 surface-control grip-1-2
 surface-control grip-1-3
-[1229/093220.787702:INFO:CONSOLE:4711] "KUPALA_PHASE_DONE 1", source: file:///tmp/kupala-crossing-draw-COrpv3/draw.html (4711)
-[1229/093220.787714:INFO:CONSOLE:4711] "KUPALA_PHASE 2", source: file:///tmp/kupala-crossing-draw-COrpv3/draw.html (4711)
+[1229/105423.472315:INFO:CONSOLE:4711] "KUPALA_PHASE_DONE 1", source: file:///tmp/kupala-crossing-draw-NErdOV/draw.html (4711)
+[1229/105423.472361:INFO:CONSOLE:4711] "KUPALA_PHASE 2", source: file:///tmp/kupala-crossing-draw-NErdOV/draw.html (4711)
 visits/kupala-crossing-1-night.webp 34820
 visits/kupala-crossing-2-night.webp 30534
 visits/kupala-crossing-3-night.webp 29620
@@ -55,4 +55,4 @@ night repeat noct-2-scene
 night repeat noct-2-walker
 night repeat noct-2-kerb
 night repeat noct-2-paint
-[1229/093326.301219:INFO:CONSOLE:4711] "KUPALA_PHASE_DONE 2", source: file:///tmp/kupala-crossing-draw-COrpv3/draw.html (4711)
+[1229/105645.826432:INFO:CONSOLE:4711] "KUPALA_PHASE_DONE 2", source: file:///tmp/kupala-crossing-draw-NErdOV/draw.html (4711)

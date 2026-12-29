@@ -1,5 +1,5 @@
 import * as T from 'three'
-import {actors,axis,norm,at,edgeProfile,signals,length,path,local,createSignalClock,motorSignalPositions,pedestrianSignalSupports} from './kupala-crossing-logic.js'
+import {actors,axis,norm,at,edgeProfile,signals,length,path,local,createSignalClock,crossingOccupancy,motorSignalPositions,pedestrianSignalSupports} from './kupala-crossing-logic.js'
 import {shape,carBody,carTrim,jacket} from '../lifeModels.js'
 // World metres. The root stays at world origin; heights are evaluated at every mesh vertex.
 export function installKupala(scene,base,offline=false){
@@ -56,11 +56,12 @@ export function installKupala(scene,base,offline=false){
    const legs=[-.097,.097].map(side=>{const limb=new T.Group();g.add(limb);limb.position.set(side,.86,0);box(limb,0x373b42,0,-.38,0,.13,.74,.14);box(limb,0x242529,0,-.785,.044,.15,.14,.27);return limb});
    for(const side of [-1,1])box(g,i?0x93613d:0x46657a,side*.22,1.05,0,.10,.4,.12);g.userData.legs=legs;return g});
  const clock=createSignalClock();
- return (t,camera)=>{root.visible=Math.abs(camera.x-631)<245&&Math.abs(camera.z-296)<245;if(!root.visible)return clock(t,false,offline);
-   const [userS,userN]=local(camera.x,camera.z);
-   // If the visitor stops in the road, preserve clearance instead of running a car through the camera.
-   const occupied=userS>=0&&userS<=length&&Math.abs(userN)<2.3;
-   t=clock(t,occupied,offline);const sim=actors(t), light=signals(t), green=light.car,amber=light.amber;
+ return (t,camera,visitor=camera)=>{root.visible=Math.abs(camera.x-631)<245&&Math.abs(camera.z-296)<245;
+   // The excursion can reserve its last actual pedestrian pose while a photo or visit is open.
+   // A museum lens is not a person in a lane.
+   t=clock(t,!!visitor&&crossingOccupancy(visitor.x,visitor.z),offline);
+   if(!root.visible)return t;
+   const sim=actors(t), light=signals(t), green=light.car,amber=light.amber;
    for(const lamps of heads)lamps.forEach((l,i)=>l.material.emissiveIntensity=(i===(green?2:amber?1:0))?1.5:.025);
    for(const [red,green] of pedestrians){red.material.emissiveIntensity=light.enter?.02:1.8;green.material.emissiveIntensity=light.enter?2:.02}
    for(const [i,a]of sim.cars.entries()){const m=vehicles[i];m.position.set(a.p[0],base(...a.p)+.02,a.p[1]);m.rotation.y=Math.atan2(norm[0]*a.dir,norm[1]*a.dir);m.visible=a.visible}

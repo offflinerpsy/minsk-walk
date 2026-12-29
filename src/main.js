@@ -410,7 +410,7 @@ const portal = visitPanel({
     close()
     endSearch()
     map.hide()
-    trail.leave()
+    trail.leave({retainCrossing:!!resumeVisit})
     exitShot()
     stopTour()
     world?.reset()
@@ -427,6 +427,7 @@ const portal = visitPanel({
       resume()
       return
     }
+    world?.crossingPedestrian?.(null)
     fly = !street
     world?.mode(fly, place)
     select(place, true)

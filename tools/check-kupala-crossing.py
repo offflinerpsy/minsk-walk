@@ -62,11 +62,15 @@ def run():
   page.set_default_timeout(90000)
   page.on('pageerror',lambda e:D['errors'].append(str(e)))
   started=time.perf_counter()
-  page.goto(os.environ.get('CROSSING_URL',build.as_uri())+'?walk=kupala-crossing#kupala-crossing',wait_until='domcontentloaded',timeout=180000)
+  original_query='&metres=74' if w==390 else '&metres=87&back=1'
+  page.goto(os.environ.get('CROSSING_URL',build.as_uri())+'?walk=kupala-crossing'+original_query+'#kupala-crossing',wait_until='domcontentloaded',timeout=180000)
   page.locator('#loading').wait_for(state='hidden',timeout=360000);page.locator('#trailPanel').wait_for()
   D['untilRouteUsableMs']=round(1000*(time.perf_counter()-started),1)
   page.evaluate(helpers)
   if live:
+   actual_start=page.locator('#trailBar').evaluate('e=>+e.value')
+   assert abs(actual_start-(69.70885412071819 if w==390 else 95.93966117304647))<1e-6,actual_start
+   D['deepLink']={'urlQuery':original_query,'actualDistance':actual_start}
    page.evaluate("()=>{window.__qaHold=true;Q.frame=()=>window.__qaAdvance(17)}")
    D['renderSchedule']='Actual engine and shaders, on-demand RAF while actions run; no performance claim.'
   def click(sel):
@@ -157,28 +161,42 @@ def run():
      assert same(manual,result['look']) if live else result['transform']==manual
      click('#vCenter')
     if live and manual is None:assert same(before_view['look'],result['look']),result
-    pins=page.locator('#vSpots button')
+    pins=page.locator('#vSpots button[data-spot-action="compare"]')
     if not pins.count():
      D.setdefault('pinMiss',[]).append([phase,i])
     else:
-     pin=pins.first;to=int(pin.get_attribute('data-spot'))
-     hit=pin.evaluate("""e=>{const r=e.getBoundingClientRect();return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===e}""")
-     assert hit,(phase,i,to)
-     click('#vSpots button:first-child')
-     assert page.evaluate('Q.angle()')==to
-     page.evaluate("i=>Q.cam(i)",i);page.locator('#vSpots button').first.focus();page.keyboard.press('Enter')
-     assert page.evaluate('Q.angle()')==to
-     before_view['pin']=to
-     if i==2:
-      page.evaluate("i=>Q.cam(i)",i)
-      dome=page.locator('#vSpots button').first
-      box=dome.bounding_box()
+     assert pins.count()==1
+     name=view['spot']['label']
+     hit=pins.evaluate("""e=>{const r=e.getBoundingClientRect();return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===e}""")
+     assert hit and pins.inner_text()==name,(phase,i,name)
+     def verify_detail(input_method):
+      c=page.locator('#vSpotDetail')
+      assert c.locator('strong').inner_text()==name and view['detail'] in c.inner_text()
+      value=page.evaluate("""async()=>{const j=Q.k('vImage');await j.decode();return {sha:await Q.digest(j.src),src:Q.k('vCredit').querySelector('a').href,title:Q.k('vTitle').textContent,model:Q.k('vReturn').getAttribute('aria-label')}}""")
+      assert value['sha']==sha(view['match']) and unquote(value['src'])==unquote(by[view['match']]['source'])
+      assert view['title'] in value['model']
+      marker=page.locator('#vPhotoLocator')
+      if view.get('photoFocus'):assert marker.is_visible()
+      else:assert marker.is_hidden()
+      if phase=='day' and input_method=='mouse':before_view['pinShot']=record(page,'pin-detail-view-'+str(i))
+      click('#vReturn')
+      same_pin=page.evaluate("async()=>{await Q.frame();return [Q.angle(),window.__view?.slice()]}")
+      assert same_pin[0]==i,same_pin
+      if live and manual is None:assert same(same_pin[1],before_view['look'])
+      return value
+     click('#vSpots button[data-spot-action="compare"]')
+     before_view['pinnedPhoto']=verify_detail('mouse')
+     if phase=='day':
+      pins.focus();page.keyboard.press('Enter')
+      verify_detail('keyboard')
+     before_view['pin']=i
+     before_view['pinLabel']=name
+     if w==390 and phase=='day':
+      box=pins.bounding_box()
       assert box and box['width']>=22 and box['height']>=22,(w,phase,box)
-      before_view['markerControl']={**box,'text':dome.get_attribute('aria-label')}
-      if w==390:
-       page.touchscreen.tap(box['x']+box['width']/2,box['y']+box['height']/2)
-       assert page.evaluate('Q.angle()')==to
-       before_view['markerTouched']=True
+      page.touchscreen.tap(box['x']+box['width']/2,box['y']+box['height']/2)
+      verify_detail('touch')
+      before_view['markerTouched']=True
     D['runs'].append({**before_view,'photo':photo,'sameAngle':True,'exactUserViewRestoration':manual is not None})
     # Checkpoint only; success remains false until the exact tour is restored.
     (dump/f'{mode}-{w}x{h}{suffix}.json').write_text(json.dumps(D,ensure_ascii=False,indent=2)+'\n')
@@ -189,6 +207,38 @@ def run():
   D['routeAfter']=after
   assert before['url']==after['url'] and abs(before['d']-after['d'])<1e-5 and before['step']==after['step'],(before,after)
   assert same(before['matrix'],after['matrix']) if live else before['tile']==after['tile']
+  if live:
+   # The actual built app receives an input event and a reverse click, not a replacement controller.
+   D['scrubUI']=[]
+   for bank,target in ((65.09824698790607,74),(65.09824698790607,87),(99.5900836605305,74),(99.5900836605305,87)):
+    for turn in (False,True):
+     def seek(value):
+      return page.evaluate("""async n=>{const s=Q.k('trailBar');s.value=String(n);s.dispatchEvent(new Event('input',{bubbles:true}));await Q.frame();const m=window.__view;return[+s.value,-(m[0]*m[12]+m[1]*m[13]+m[2]*m[14]),-(m[8]*m[12]+m[9]*m[13]+m[10]*m[14]),Q.k('trailHint').textContent]}""",value)
+     seek(bank)
+     if turn:click('#trailReverse')
+     actual=seek(target)
+     assert (abs(actual[0]-69.70885412071819)<.001 if bank<70 else abs(actual[0]-95.93966117304647)<.001),actual
+     assert 'ползунком' in actual[3],actual
+     D['scrubUI'].append({'from':bank,'wanted':target,'reverseButton':turn,'actualDistance':actual[0],'cameraXZ':actual[1:3]})
+     if turn:click('#trailReverse')
+  else:
+   D['staticScrubHidden']=page.locator('#trailBar').is_hidden()
+   assert D['staticScrubHidden']
+   photos=[]
+   def static_stop():
+    return page.evaluate("""async()=>{const j=Q.k('still');await j.decode();return [Number(Q.k('trailBar').value),await Q.digest(j.src)]}""")
+   while not page.locator('#trailPrev').is_disabled():click('#trailPrev')
+   photos.append(static_stop())
+   while not page.locator('#trailNext').is_disabled():
+    assert len(photos)<6
+    click('#trailNext');photos.append(static_stop())
+   assert len(photos)==5 and len({x[1] for x in photos})==5 and photos[0][0]==0 and photos[-1][0]>152
+   back=photos[-1:]
+   while not page.locator('#trailPrev').is_disabled():
+    assert len(back)<6
+    click('#trailPrev');back.append(static_stop())
+   assert back==photos[::-1]
+   D['staticBothWays']=photos
   if live and w==1350:
    # Sample both directions via the actual tour controls and renderer, not
    # a fake camera. Collision continuity between these browser samples is
@@ -215,7 +265,10 @@ def run():
    assert abs(D['walkForward'][0]['d'])<.001 and D['walkForward'][-1]['d']>152
    assert hypot(D['walkForward'][0]['x']-692.62911,D['walkForward'][0]['z']-264.84948)<.05
    assert hypot(D['walkForward'][-1]['x']-620.24742,D['walkForward'][-1]['z']-238.14861)<.05
-   assert all(abs(a['d']-b['d'])<1e-6 and hypot(a['x']-b['x'],a['z']-b['z'])<.05 for a,b in zip(D['walkForward'],reversed(D['walkReverse'])))
+   for forward,backward in zip(D['walkForward'],reversed(D['walkReverse'])):
+    if abs(forward['d']-backward['d'])>1e-6:
+     assert abs(forward['d']-69.70885412071819)<1e-6 and abs(backward['d']-95.93966117304647)<1e-6,(forward,backward)
+    else:assert hypot(forward['x']-backward['x'],forward['z']-backward['z'])<.05
   click('#trailMap')
   assert page.locator('#atlas').is_visible()
   atlas=page.evaluate("""()=>({title:document.querySelector('#atlasTop b').textContent,caption:document.querySelector('#atlasTop span').textContent,stops:document.querySelectorAll('#trailMarks button').length,bitmap:[Q.k('bigmap').width,Q.k('bigmap').height],shown:document.querySelectorAll('#labels button:not([hidden])').length})""")
@@ -226,8 +279,9 @@ def run():
   page.locator('#query').fill('купала переход')
   assert 'Улица Янки Купалы' in page.locator('#results').inner_text()
   assert not D['errors'],D['errors']
-  D['success']=not D.get('pinMiss');b.close()
-  assert D['success'],D.get('pinMiss')
+  assert not D.get('pinMiss'),D.get('pinMiss')
+  b.close()
+  D['success']=True
 try:run()
 except Exception as error:
  D['failure']=repr(error);raise

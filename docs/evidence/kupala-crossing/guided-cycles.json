@@ -6,19 +6,19 @@
       "speed": 0.95,
       "startingPhase": 0,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 481,
+      "entryHoldFrames": 480,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 3086,
       "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 35.717
+      "signalClockValueAtExit": 35.7
     },
     {
       "direction": -1,
       "speed": 0.95,
       "startingPhase": 0,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 481,
-      "protectiveAllRedFrames": 3100,
+      "entryHoldFrames": 480,
+      "protectiveAllRedFrames": 3099,
       "bodyComparisons": 10286,
       "minClearanceM": 4.359958,
       "signalClockValueAtExit": 44.05
@@ -28,42 +28,42 @@
       "speed": 0.95,
       "startingPhase": 11.9,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 0,
+      "entryHoldFrames": 4509,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 3086,
-      "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 39.6
+      "minClearanceM": 4.359957,
+      "signalClockValueAtExit": 114.767
     },
     {
       "direction": -1,
       "speed": 0.95,
       "startingPhase": 11.9,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 0,
-      "protectiveAllRedFrames": 3333,
+      "entryHoldFrames": 4509,
+      "protectiveAllRedFrames": 3043,
       "bodyComparisons": 10286,
-      "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 44.05
+      "minClearanceM": 4.359957,
+      "signalClockValueAtExit": 124.05
     },
     {
       "direction": -1,
       "speed": 0.95,
       "startingPhase": 39,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 2941,
+      "entryHoldFrames": 2940,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 3086,
       "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 115.717
+      "signalClockValueAtExit": 115.7
     },
     {
       "direction": -1,
       "speed": 0.95,
       "startingPhase": 39,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 2941,
+      "entryHoldFrames": 2940,
       "protectiveAllRedFrames": 3100,
-      "bodyComparisons": 10286,
+      "bodyComparisons": 10288,
       "minClearanceM": 4.359958,
       "signalClockValueAtExit": 124.05
     },
@@ -94,41 +94,19 @@
       "speed": 1.7,
       "startingPhase": 0,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 481,
+      "entryHoldFrames": 480,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 1726,
       "minClearanceM": 4.359959,
-      "signalClockValueAtExit": 23.5
+      "signalClockValueAtExit": 23.483
     },
     {
       "direction": -1,
       "speed": 1.7,
       "startingPhase": 0,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 481,
-      "protectiveAllRedFrames": 2396,
-      "bodyComparisons": 8928,
-      "minClearanceM": 4.359959,
-      "signalClockValueAtExit": 43.583
-    },
-    {
-      "direction": -1,
-      "speed": 1.7,
-      "startingPhase": 11.9,
-      "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 0,
-      "protectiveAllRedFrames": 0,
-      "bodyComparisons": 1726,
-      "minClearanceM": 4.359959,
-      "signalClockValueAtExit": 27.383
-    },
-    {
-      "direction": -1,
-      "speed": 1.7,
-      "startingPhase": 11.9,
-      "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 0,
-      "protectiveAllRedFrames": 2628,
+      "entryHoldFrames": 480,
+      "protectiveAllRedFrames": 2394,
       "bodyComparisons": 8926,
       "minClearanceM": 4.359959,
       "signalClockValueAtExit": 43.583
@@ -136,22 +114,44 @@
     {
       "direction": -1,
       "speed": 1.7,
+      "startingPhase": 11.9,
+      "stationaryInsideSeconds": 0,
+      "entryHoldFrames": 4534,
+      "protectiveAllRedFrames": 0,
+      "bodyComparisons": 1724,
+      "minClearanceM": 4.359958,
+      "signalClockValueAtExit": 102.95
+    },
+    {
+      "direction": -1,
+      "speed": 1.7,
+      "startingPhase": 11.9,
+      "stationaryInsideSeconds": 60,
+      "entryHoldFrames": 4534,
+      "protectiveAllRedFrames": 2363,
+      "bodyComparisons": 8926,
+      "minClearanceM": 4.359958,
+      "signalClockValueAtExit": 123.583
+    },
+    {
+      "direction": -1,
+      "speed": 1.7,
       "startingPhase": 39,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 2941,
+      "entryHoldFrames": 2940,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 1726,
       "minClearanceM": 4.359959,
-      "signalClockValueAtExit": 103.5
+      "signalClockValueAtExit": 103.483
     },
     {
       "direction": -1,
       "speed": 1.7,
       "startingPhase": 39,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 2941,
-      "protectiveAllRedFrames": 2396,
-      "bodyComparisons": 8928,
+      "entryHoldFrames": 2940,
+      "protectiveAllRedFrames": 2394,
+      "bodyComparisons": 8926,
       "minClearanceM": 4.359959,
       "signalClockValueAtExit": 123.583
     },
@@ -182,19 +182,19 @@
       "speed": 3.2,
       "startingPhase": 0,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 481,
+      "entryHoldFrames": 480,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 916,
       "minClearanceM": 4.359959,
-      "signalClockValueAtExit": 16.233
+      "signalClockValueAtExit": 16.217
     },
     {
       "direction": -1,
       "speed": 3.2,
       "startingPhase": 0,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 481,
-      "protectiveAllRedFrames": 1975,
+      "entryHoldFrames": 480,
+      "protectiveAllRedFrames": 1974,
       "bodyComparisons": 8116,
       "minClearanceM": 4.359959,
       "signalClockValueAtExit": 43.317
@@ -204,41 +204,41 @@
       "speed": 3.2,
       "startingPhase": 11.9,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 0,
+      "entryHoldFrames": 4549,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 916,
-      "minClearanceM": 4.359959,
-      "signalClockValueAtExit": 20.117
+      "minClearanceM": 4.359958,
+      "signalClockValueAtExit": 95.933
     },
     {
       "direction": -1,
       "speed": 3.2,
       "startingPhase": 11.9,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 0,
-      "protectiveAllRedFrames": 2208,
+      "entryHoldFrames": 4549,
+      "protectiveAllRedFrames": 1958,
       "bodyComparisons": 8116,
-      "minClearanceM": 4.359959,
-      "signalClockValueAtExit": 43.317
+      "minClearanceM": 4.359958,
+      "signalClockValueAtExit": 123.3
     },
     {
       "direction": -1,
       "speed": 3.2,
       "startingPhase": 39,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 2941,
+      "entryHoldFrames": 2940,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 916,
       "minClearanceM": 4.359959,
-      "signalClockValueAtExit": 96.233
+      "signalClockValueAtExit": 96.217
     },
     {
       "direction": -1,
       "speed": 3.2,
       "startingPhase": 39,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 2941,
-      "protectiveAllRedFrames": 1975,
+      "entryHoldFrames": 2940,
+      "protectiveAllRedFrames": 1974,
       "bodyComparisons": 8116,
       "minClearanceM": 4.359959,
       "signalClockValueAtExit": 123.317
@@ -270,19 +270,19 @@
       "speed": 0.95,
       "startingPhase": 0,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 481,
+      "entryHoldFrames": 480,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 3086,
       "minClearanceM": 4.359957,
-      "signalClockValueAtExit": 35.717
+      "signalClockValueAtExit": 35.7
     },
     {
       "direction": 1,
       "speed": 0.95,
       "startingPhase": 0,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 481,
-      "protectiveAllRedFrames": 3100,
+      "entryHoldFrames": 480,
+      "protectiveAllRedFrames": 3099,
       "bodyComparisons": 10286,
       "minClearanceM": 4.359957,
       "signalClockValueAtExit": 44.05
@@ -292,42 +292,42 @@
       "speed": 0.95,
       "startingPhase": 11.9,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 0,
+      "entryHoldFrames": 4509,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 3086,
       "minClearanceM": 4.359957,
-      "signalClockValueAtExit": 39.6
+      "signalClockValueAtExit": 114.767
     },
     {
       "direction": 1,
       "speed": 0.95,
       "startingPhase": 11.9,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 0,
-      "protectiveAllRedFrames": 3333,
+      "entryHoldFrames": 4509,
+      "protectiveAllRedFrames": 3043,
       "bodyComparisons": 10286,
       "minClearanceM": 4.359957,
-      "signalClockValueAtExit": 44.05
+      "signalClockValueAtExit": 124.05
     },
     {
       "direction": 1,
       "speed": 0.95,
       "startingPhase": 39,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 2941,
+      "entryHoldFrames": 2940,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 3086,
       "minClearanceM": 4.359957,
-      "signalClockValueAtExit": 115.717
+      "signalClockValueAtExit": 115.7
     },
     {
       "direction": 1,
       "speed": 0.95,
       "startingPhase": 39,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 2941,
+      "entryHoldFrames": 2940,
       "protectiveAllRedFrames": 3100,
-      "bodyComparisons": 10286,
+      "bodyComparisons": 10288,
       "minClearanceM": 4.359957,
       "signalClockValueAtExit": 124.05
     },
@@ -358,41 +358,19 @@
       "speed": 1.7,
       "startingPhase": 0,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 481,
+      "entryHoldFrames": 480,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 1726,
       "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 23.5
+      "signalClockValueAtExit": 23.483
     },
     {
       "direction": 1,
       "speed": 1.7,
       "startingPhase": 0,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 481,
-      "protectiveAllRedFrames": 2396,
-      "bodyComparisons": 8928,
-      "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 43.583
-    },
-    {
-      "direction": 1,
-      "speed": 1.7,
-      "startingPhase": 11.9,
-      "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 0,
-      "protectiveAllRedFrames": 0,
-      "bodyComparisons": 1726,
-      "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 27.383
-    },
-    {
-      "direction": 1,
-      "speed": 1.7,
-      "startingPhase": 11.9,
-      "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 0,
-      "protectiveAllRedFrames": 2628,
+      "entryHoldFrames": 480,
+      "protectiveAllRedFrames": 2394,
       "bodyComparisons": 8926,
       "minClearanceM": 4.359958,
       "signalClockValueAtExit": 43.583
@@ -400,22 +378,44 @@
     {
       "direction": 1,
       "speed": 1.7,
+      "startingPhase": 11.9,
+      "stationaryInsideSeconds": 0,
+      "entryHoldFrames": 4534,
+      "protectiveAllRedFrames": 0,
+      "bodyComparisons": 1724,
+      "minClearanceM": 4.359959,
+      "signalClockValueAtExit": 102.95
+    },
+    {
+      "direction": 1,
+      "speed": 1.7,
+      "startingPhase": 11.9,
+      "stationaryInsideSeconds": 60,
+      "entryHoldFrames": 4534,
+      "protectiveAllRedFrames": 2363,
+      "bodyComparisons": 8926,
+      "minClearanceM": 4.359959,
+      "signalClockValueAtExit": 123.583
+    },
+    {
+      "direction": 1,
+      "speed": 1.7,
       "startingPhase": 39,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 2941,
+      "entryHoldFrames": 2940,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 1726,
       "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 103.5
+      "signalClockValueAtExit": 103.483
     },
     {
       "direction": 1,
       "speed": 1.7,
       "startingPhase": 39,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 2941,
-      "protectiveAllRedFrames": 2396,
-      "bodyComparisons": 8928,
+      "entryHoldFrames": 2940,
+      "protectiveAllRedFrames": 2394,
+      "bodyComparisons": 8926,
       "minClearanceM": 4.359958,
       "signalClockValueAtExit": 123.583
     },
@@ -446,19 +446,19 @@
       "speed": 3.2,
       "startingPhase": 0,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 481,
+      "entryHoldFrames": 480,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 916,
       "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 16.233
+      "signalClockValueAtExit": 16.217
     },
     {
       "direction": 1,
       "speed": 3.2,
       "startingPhase": 0,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 481,
-      "protectiveAllRedFrames": 1975,
+      "entryHoldFrames": 480,
+      "protectiveAllRedFrames": 1974,
       "bodyComparisons": 8116,
       "minClearanceM": 4.359958,
       "signalClockValueAtExit": 43.317
@@ -468,41 +468,41 @@
       "speed": 3.2,
       "startingPhase": 11.9,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 0,
+      "entryHoldFrames": 4549,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 916,
-      "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 20.117
+      "minClearanceM": 4.359959,
+      "signalClockValueAtExit": 95.933
     },
     {
       "direction": 1,
       "speed": 3.2,
       "startingPhase": 11.9,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 0,
-      "protectiveAllRedFrames": 2208,
+      "entryHoldFrames": 4549,
+      "protectiveAllRedFrames": 1958,
       "bodyComparisons": 8116,
-      "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 43.317
+      "minClearanceM": 4.359959,
+      "signalClockValueAtExit": 123.3
     },
     {
       "direction": 1,
       "speed": 3.2,
       "startingPhase": 39,
       "stationaryInsideSeconds": 0,
-      "entryHoldFrames": 2941,
+      "entryHoldFrames": 2940,
       "protectiveAllRedFrames": 0,
       "bodyComparisons": 916,
       "minClearanceM": 4.359958,
-      "signalClockValueAtExit": 96.233
+      "signalClockValueAtExit": 96.217
     },
     {
       "direction": 1,
       "speed": 3.2,
       "startingPhase": 39,
       "stationaryInsideSeconds": 60,
-      "entryHoldFrames": 2941,
-      "protectiveAllRedFrames": 1975,
+      "entryHoldFrames": 2940,
+      "protectiveAllRedFrames": 1974,
       "bodyComparisons": 8116,
       "minClearanceM": 4.359958,
       "signalClockValueAtExit": 123.317
@@ -530,7 +530,7 @@
       "signalClockValueAtExit": 123.317
     }
   ],
-  "totalBodyComparisons": 264460,
+  "totalBodyComparisons": 264452,
   "minimumClearanceM": 4.359957,
   "successful": 48
 }

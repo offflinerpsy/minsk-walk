@@ -1,0 +1,541 @@
+{
+  "description": "Chromium DOM input; real track controller, installed Three.js group positions/visibility and car-body bounds, two 80-second cycles at 60 Hz. Visitor disc radius 0.29 m. Separate fixture uses no GPU; public assembled UI is checked in four other browser runs.",
+  "baseline": false,
+  "log": [
+    {
+      "bank": "circus",
+      "lane": 74,
+      "requestedAt": 47,
+      "actualDistance": 69.7088541207182,
+      "minimumClearanceM": 3.0697779887955994,
+      "collisionFrames": 0,
+      "visibleBoxComparisons": 18000,
+      "centerDistancesAt47_967": [
+        4.430818069161694,
+        17.083896990352752
+      ],
+      "maxVisibleFrameTravelM": 0.12486979166662404,
+      "meshLocalBounds": [
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.4600000381469727,
+            2.2090001106262207
+          ]
+        },
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.5700000524520874,
+            2.2090001106262207
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "circus",
+      "lane": 87,
+      "requestedAt": 47,
+      "actualDistance": 69.7088541207182,
+      "minimumClearanceM": 3.0697779887955994,
+      "collisionFrames": 0,
+      "visibleBoxComparisons": 18000,
+      "centerDistancesAt47_967": [
+        4.430818069161694,
+        17.083896990352752
+      ],
+      "maxVisibleFrameTravelM": 0.12486979166662404,
+      "meshLocalBounds": [
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.4600000381469727,
+            2.2090001106262207
+          ]
+        },
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.5700000524520874,
+            2.2090001106262207
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "park",
+      "lane": 74,
+      "requestedAt": 47,
+      "actualDistance": 95.9396611730465,
+      "minimumClearanceM": 7.785921160052644,
+      "collisionFrames": 0,
+      "visibleBoxComparisons": 18000,
+      "centerDistancesAt47_967": [
+        21.800037431637236,
+        9.14694092338964
+      ],
+      "maxVisibleFrameTravelM": 0.12486979166662404,
+      "meshLocalBounds": [
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.4600000381469727,
+            2.2090001106262207
+          ]
+        },
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.5700000524520874,
+            2.2090001106262207
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "park",
+      "lane": 87,
+      "requestedAt": 47,
+      "actualDistance": 95.9396611730465,
+      "minimumClearanceM": 7.785921160052644,
+      "collisionFrames": 0,
+      "visibleBoxComparisons": 18000,
+      "centerDistancesAt47_967": [
+        21.800037431637236,
+        9.14694092338964
+      ],
+      "maxVisibleFrameTravelM": 0.12486979166662404,
+      "meshLocalBounds": [
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.4600000381469727,
+            2.2090001106262207
+          ]
+        },
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.5700000524520874,
+            2.2090001106262207
+          ]
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "bank": 0,
+      "lane": 74,
+      "t": 1,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 74,
+      "t": 9,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 74,
+      "t": 11.999,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 74,
+      "t": 12,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 74,
+      "t": 42.99,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 74,
+      "t": 43,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 74,
+      "t": 44,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 74,
+      "t": 47,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 74,
+      "t": 70,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 74,
+      "t": 75.01,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 74,
+      "t": 79.99,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 87,
+      "t": 1,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 87,
+      "t": 9,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 87,
+      "t": 11.999,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 87,
+      "t": 12,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 87,
+      "t": 42.99,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 87,
+      "t": 43,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 87,
+      "t": 44,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 87,
+      "t": 47,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 87,
+      "t": 70,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 87,
+      "t": 75.01,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 0,
+      "lane": 87,
+      "t": 79.99,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 74,
+      "t": 1,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 74,
+      "t": 9,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 74,
+      "t": 11.999,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 74,
+      "t": 12,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 74,
+      "t": 42.99,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 74,
+      "t": 43,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 74,
+      "t": 44,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 74,
+      "t": 47,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 74,
+      "t": 70,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 74,
+      "t": 75.01,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 74,
+      "t": 79.99,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 87,
+      "t": 1,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 87,
+      "t": 9,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 87,
+      "t": 11.999,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 87,
+      "t": 12,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 87,
+      "t": 42.99,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 87,
+      "t": 43,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 87,
+      "t": 44,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 87,
+      "t": 47,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 87,
+      "t": 70,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 87,
+      "t": 75.01,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "bank": 1,
+      "lane": 87,
+      "t": 79.99,
+      "coldLink": true,
+      "reverseSeek": true,
+      "rewindAcrossDryBanks": true
+    },
+    {
+      "reserveThroughVisit": true,
+      "exactSnapshot": true,
+      "reverseAtHeldSignal": true,
+      "modelSeconds": 43,
+      "withheldSeconds": 59
+    },
+    {
+      "pausedInApproachBuffer": true,
+      "bank": 0,
+      "resumeFrom": 70.00885412071824,
+      "stayed": 70.60785412071819,
+      "modelSeconds": 48.983333333333334
+    },
+    {
+      "pausedInApproachBuffer": true,
+      "bank": 1,
+      "resumeFrom": 95.63966117304642,
+      "stayed": 95.04066117304647,
+      "modelSeconds": 48.983333333333334
+    }
+  ]
+}

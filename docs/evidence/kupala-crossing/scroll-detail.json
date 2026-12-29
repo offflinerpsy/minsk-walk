@@ -1,0 +1,50 @@
+{
+  "sourceBuildSHA256": "4af79a30e00ce5150818333548a43c4c6585c3ef9cc657137d6b82356148552b",
+  "views": {
+    "2": {
+      "label": "Бордюр",
+      "detail": "Бордюр · Посмотрите по направлению перехода: со стороны цирка бордюр понижен. До двух колей проспекта нужно ждать разрешающей фазы.",
+      "image": "Улица Янки Купалы: переход к парку",
+      "original": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+      "visiblePhotoMarker": false,
+      "file": "fallback-390x844-scroll-detail-2.jpg",
+      "sha256": "791302c23f6b51c0b59d120a3b16d194d0aede722cad6b0e693d3d12a075b5dc"
+    },
+    "3": {
+      "label": "Мощение",
+      "detail": "Мощение · С этого края OSM указывает стык вровень. Сравните ширину покрытия, не принимайте приблизительные цвета и орнамент за обмер.",
+      "image": "Улица Янки Купалы: переход к парку",
+      "original": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+      "visiblePhotoMarker": false,
+      "file": "fallback-390x844-scroll-detail-3.jpg",
+      "sha256": "755fe2f0e8180089fa72effa07b9c6824d507a1c92a2d01bc1fe39a39ebdfc6d"
+    },
+    "4": {
+      "label": "Ступень",
+      "detail": "Ступень · С тротуара в парк ведёт отдельная связка: одна ступень без пандуса. Не принимаем её за понижение у самой проезжей части.",
+      "image": "Свет и тень в аллее",
+      "original": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+      "visiblePhotoMarker": false,
+      "file": "fallback-390x844-scroll-detail-4.jpg",
+      "sha256": "50374437d530eb8106ff01efec95ea294e17581669cd2913b70ff0768938926b"
+    },
+    "5": {
+      "label": "Купол",
+      "detail": "Купол · Из-за крон посмотрите назад через проспект. Видимость купола зависит от листвы; в архивном фото он снят с другой точки.",
+      "image": "Купол под углом",
+      "original": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+      "visiblePhotoMarker": true,
+      "file": "fallback-390x844-scroll-detail-5.jpg",
+      "sha256": "3eebf7691c3eb47d0a9461f6b449239b1598b8eb39cdaaa64cc84102133ed1a8"
+    },
+    "6": {
+      "label": "Аллея",
+      "detail": "Аллея · Дорожки расходятся у этого узла: продолжение в парк и обратный путь к переходу не пересекают газон.",
+      "image": "Свет и тень в аллее",
+      "original": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+      "visiblePhotoMarker": true,
+      "file": "fallback-390x844-scroll-detail-6.jpg",
+      "sha256": "a507f3de0671f11f3e46957cb7ea92ab921d39ab4421c7a3f4033f58a76aced0"
+    }
+  }
+}

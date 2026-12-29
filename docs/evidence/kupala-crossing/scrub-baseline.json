@@ -1,0 +1,167 @@
+{
+  "description": "Chromium DOM input; real track controller, installed Three.js group positions/visibility and car-body bounds, two 80-second cycles at 60 Hz. Visitor disc radius 0.29 m. Separate fixture uses no GPU; public assembled UI is checked in four other browser runs.",
+  "baseline": true,
+  "log": [
+    {
+      "bank": "circus",
+      "lane": 74,
+      "requestedAt": 47,
+      "actualDistance": 74,
+      "minimumClearanceM": -0.29,
+      "collisionFrames": 86,
+      "visibleBoxComparisons": 18600,
+      "centerDistancesAt47_967": [
+        0.1410049130793461,
+        12.792754135086732
+      ],
+      "maxVisibleFrameTravelM": 0.12486979165922141,
+      "meshLocalBounds": [
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.4600000381469727,
+            2.2090001106262207
+          ]
+        },
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.5700000524520874,
+            2.2090001106262207
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "circus",
+      "lane": 87,
+      "requestedAt": 47,
+      "actualDistance": 87,
+      "minimumClearanceM": -0.29,
+      "collisionFrames": 86,
+      "visibleBoxComparisons": 18600,
+      "centerDistancesAt47_967": [
+        12.860379392319148,
+        0.2083720703672139
+      ],
+      "maxVisibleFrameTravelM": 0.12486979165922141,
+      "meshLocalBounds": [
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.4600000381469727,
+            2.2090001106262207
+          ]
+        },
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.5700000524520874,
+            2.2090001106262207
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "park",
+      "lane": 74,
+      "requestedAt": 47,
+      "actualDistance": 74,
+      "minimumClearanceM": -0.29,
+      "collisionFrames": 86,
+      "visibleBoxComparisons": 18600,
+      "centerDistancesAt47_967": [
+        0.1410049130793461,
+        12.792754135086732
+      ],
+      "maxVisibleFrameTravelM": 0.12486979165922141,
+      "meshLocalBounds": [
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.4600000381469727,
+            2.2090001106262207
+          ]
+        },
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.5700000524520874,
+            2.2090001106262207
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "park",
+      "lane": 87,
+      "requestedAt": 47,
+      "actualDistance": 87,
+      "minimumClearanceM": -0.29,
+      "collisionFrames": 86,
+      "visibleBoxComparisons": 18600,
+      "centerDistancesAt47_967": [
+        12.860379392319148,
+        0.2083720703672139
+      ],
+      "maxVisibleFrameTravelM": 0.12486979165922141,
+      "meshLocalBounds": [
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.4600000381469727,
+            2.2090001106262207
+          ]
+        },
+        {
+          "lo": [
+            -1.0709999799728394,
+            0,
+            -2.2090001106262207
+          ],
+          "hi": [
+            1.0709999799728394,
+            1.5700000524520874,
+            2.2090001106262207
+          ]
+        }
+      ]
+    }
+  ],
+  "extra": []
+}

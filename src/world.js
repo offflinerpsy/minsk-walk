@@ -76,7 +76,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     sunset = blocks(scene, skies, time),
     move = addLife(scene, city, ground),
     crossingLife=installKupala(scene,crossingBase,offline)
-  let crossingSeconds=0
+  let crossingSeconds=0, crossingPedestrian=null
   let flying = true,
     trip = null,
     keys = {},
@@ -337,7 +337,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     }
     haze.position.copy(cp)
     move(now / 1000, camera)
-    crossingSeconds=crossingLife(now/1000,cp)
+    crossingSeconds=crossingLife(now/1000,cp,crossingPedestrian ?? (!flying&&!trip&&shotId!=='visit'?cp:null))
     groundLayer.tick(now / 1000, cp, !!trip)
     if (
       now - shadowTime >=
@@ -402,6 +402,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     walkAt,
     finishShot,
     crossingClock:()=>crossingSeconds,
+    crossingPedestrian:(pose)=>{crossingPedestrian=pose&&{x:pose.x,z:pose.z}},
     jump,
     light,
     mode,

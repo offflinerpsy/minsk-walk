@@ -1,0 +1,265 @@
+{
+  "engine": "Same landscape, city buildings, terrain, plant instances, signal actors and ambient traffic, assembled in Chromium with CPU raycasting; no fabricated image.",
+  "rays": [
+    {
+      "view": 2,
+      "modelSeconds": 6,
+      "target": [
+        639.518194,
+        302.396524,
+        0.03084
+      ],
+      "distanceM": 5.083676265823902,
+      "firstHitErrorM": 9.761543012865604e-07,
+      "object": "circus-kerb",
+      "cityOpaqueMeshes": 548
+    },
+    {
+      "view": 2,
+      "modelSeconds": 11,
+      "target": [
+        639.518194,
+        302.396524,
+        0.03084
+      ],
+      "distanceM": 5.083676265823902,
+      "firstHitErrorM": 9.761543012865604e-07,
+      "object": "circus-kerb",
+      "cityOpaqueMeshes": 545
+    },
+    {
+      "view": 2,
+      "modelSeconds": 22,
+      "target": [
+        639.518194,
+        302.396524,
+        0.03084
+      ],
+      "distanceM": 5.083676265823902,
+      "firstHitErrorM": 9.761543012865604e-07,
+      "object": "circus-kerb",
+      "cityOpaqueMeshes": 546
+    },
+    {
+      "view": 2,
+      "modelSeconds": 47.967,
+      "target": [
+        639.518194,
+        302.396524,
+        0.03084
+      ],
+      "distanceM": 5.083676265823902,
+      "firstHitErrorM": 9.761543012865604e-07,
+      "object": "circus-kerb",
+      "cityOpaqueMeshes": 547
+    },
+    {
+      "view": 2,
+      "modelSeconds": 71,
+      "target": [
+        639.518194,
+        302.396524,
+        0.03084
+      ],
+      "distanceM": 5.083676265823902,
+      "firstHitErrorM": 9.761543012865604e-07,
+      "object": "circus-kerb",
+      "cityOpaqueMeshes": 548
+    },
+    {
+      "view": 3,
+      "modelSeconds": 6,
+      "target": [
+        622.377265,
+        283.743039,
+        0.020307
+      ],
+      "distanceM": 4.762729022363841,
+      "firstHitErrorM": 1.2135007059170212e-06,
+      "object": "park-flush-kerb",
+      "cityOpaqueMeshes": 557
+    },
+    {
+      "view": 3,
+      "modelSeconds": 11,
+      "target": [
+        622.377265,
+        283.743039,
+        0.020307
+      ],
+      "distanceM": 4.762729022363841,
+      "firstHitErrorM": 1.2135007059170212e-06,
+      "object": "park-flush-kerb",
+      "cityOpaqueMeshes": 553
+    },
+    {
+      "view": 3,
+      "modelSeconds": 22,
+      "target": [
+        622.377265,
+        283.743039,
+        0.020307
+      ],
+      "distanceM": 4.762729022363841,
+      "firstHitErrorM": 1.2135007059170212e-06,
+      "object": "park-flush-kerb",
+      "cityOpaqueMeshes": 556
+    },
+    {
+      "view": 3,
+      "modelSeconds": 47.967,
+      "target": [
+        622.377265,
+        283.743039,
+        0.020307
+      ],
+      "distanceM": 4.762729022363841,
+      "firstHitErrorM": 1.2135007059170212e-06,
+      "object": "park-flush-kerb",
+      "cityOpaqueMeshes": 560
+    },
+    {
+      "view": 3,
+      "modelSeconds": 71,
+      "target": [
+        622.377265,
+        283.743039,
+        0.020307
+      ],
+      "distanceM": 4.762729022363841,
+      "firstHitErrorM": 1.2135007059170212e-06,
+      "object": "park-flush-kerb",
+      "cityOpaqueMeshes": 562
+    },
+    {
+      "view": 4,
+      "modelSeconds": 6,
+      "target": [
+        629.490991,
+        262.155079,
+        0.092968
+      ],
+      "distanceM": 5.841346950658189,
+      "firstHitErrorM": 1.1685734326970163e-06,
+      "object": "single-park-step",
+      "cityOpaqueMeshes": 554
+    },
+    {
+      "view": 4,
+      "modelSeconds": 11,
+      "target": [
+        629.490991,
+        262.155079,
+        0.092968
+      ],
+      "distanceM": 5.841346950658189,
+      "firstHitErrorM": 1.1685734326970163e-06,
+      "object": "single-park-step",
+      "cityOpaqueMeshes": 552
+    },
+    {
+      "view": 4,
+      "modelSeconds": 22,
+      "target": [
+        629.490991,
+        262.155079,
+        0.092968
+      ],
+      "distanceM": 5.841346950658189,
+      "firstHitErrorM": 1.1685734326970163e-06,
+      "object": "single-park-step",
+      "cityOpaqueMeshes": 551
+    },
+    {
+      "view": 4,
+      "modelSeconds": 47.967,
+      "target": [
+        629.490991,
+        262.155079,
+        0.092968
+      ],
+      "distanceM": 5.841346950658189,
+      "firstHitErrorM": 1.1685734326970163e-06,
+      "object": "single-park-step",
+      "cityOpaqueMeshes": 560
+    },
+    {
+      "view": 4,
+      "modelSeconds": 71,
+      "target": [
+        629.490991,
+        262.155079,
+        0.092968
+      ],
+      "distanceM": 5.841346950658189,
+      "firstHitErrorM": 1.1685734326970163e-06,
+      "object": "single-park-step",
+      "cityOpaqueMeshes": 559
+    },
+    {
+      "view": 5,
+      "modelSeconds": 6,
+      "target": [
+        696.152033,
+        312.137658,
+        15.880365
+      ],
+      "distanceM": 106.57501507289402,
+      "firstHitErrorM": 1.0787999732480984e-06,
+      "object": "BufferGeometry",
+      "cityOpaqueMeshes": 546
+    },
+    {
+      "view": 5,
+      "modelSeconds": 11,
+      "target": [
+        696.152033,
+        312.137658,
+        15.880365
+      ],
+      "distanceM": 106.57501507289402,
+      "firstHitErrorM": 1.0787999732480984e-06,
+      "object": "BufferGeometry",
+      "cityOpaqueMeshes": 548
+    },
+    {
+      "view": 5,
+      "modelSeconds": 22,
+      "target": [
+        696.152033,
+        312.137658,
+        15.880365
+      ],
+      "distanceM": 106.57501507289402,
+      "firstHitErrorM": 1.0787999732480984e-06,
+      "object": "BufferGeometry",
+      "cityOpaqueMeshes": 554
+    },
+    {
+      "view": 5,
+      "modelSeconds": 47.967,
+      "target": [
+        696.152033,
+        312.137658,
+        15.880365
+      ],
+      "distanceM": 106.57501507289402,
+      "firstHitErrorM": 1.0787999732480984e-06,
+      "object": "BufferGeometry",
+      "cityOpaqueMeshes": 560
+    },
+    {
+      "view": 5,
+      "modelSeconds": 71,
+      "target": [
+        696.152033,
+        312.137658,
+        15.880365
+      ],
+      "distanceM": 106.57501507289402,
+      "firstHitErrorM": 1.0787999732480984e-06,
+      "object": "BufferGeometry",
+      "cityOpaqueMeshes": 557
+    }
+  ]
+}

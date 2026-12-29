@@ -140,7 +140,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
   function photoLocator() {
     if (!state) return
     const marker = $('vPhotoLocator'), image = $('vImage')
-    const focus = photo() && state.compare ? state.v.views[state.compare.angle].photoFocus : null
+    const focus = photo() && state.compare?.photo===state.photo ? state.v.views[state.compare.angle].photoFocus : null
     marker.hidden = !focus || !image.naturalWidth || image.hidden
     if (marker.hidden) return
     const { clientWidth:w, clientHeight:h, naturalWidth:nw, naturalHeight:nh } = image
@@ -161,11 +161,20 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       host.replaceChildren()
       return
     }
-    placeSpots(host, state.v, state.angle, getWorld()?.camera, selectAngle)
+    placeSpots(host, state.v, state.angle, getWorld()?.camera, selectAngle, compareCurrent)
   }
   addEventListener('resize', () => {
     if (state) requestAnimationFrame(pin)
   })
+  function compareCurrent(detail = null) {
+    const { v, angle } = state
+    const camera = getWorld()?.camera
+    state.photo = Math.max(0, v.photos.findIndex((p) => p.photo === v.views[angle].match))
+    state.compare = { angle, photo: state.photo, detail, shiftX, shiftY, zoom,
+      position: camera?.position.clone(), rotation: camera?.quaternion.clone() }
+    showTab('photos')
+    if(detail)$('vReturn').focus({preventScroll:true})
+  }
   function showTab(key, first = false) {
     const { v } = state
     const reset = first || photo() !== (key === 'photos')
@@ -240,16 +249,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
           display()
         }
       if ($('vWalk')) $('vWalk').onclick = () => { exit(true); startWalk(v.walk) }
-      $('vPair').onclick = () => {
-        const camera = getWorld()?.camera
-        const before = { angle: state.angle, shiftX, shiftY, zoom, position: camera?.position.clone(), rotation: camera?.quaternion.clone() }
-        state.photo = Math.max(
-          0,
-          v.photos.findIndex((p) => p.photo === v.views[state.angle].match),
-        )
-        state.compare = { ...before, photo: state.photo }
-        showTab('photos')
-      }
+      $('vPair').onclick = () => compareCurrent()
       $('vRefs').onclick = () => showTab('sources')
     } else if (photo()) {
       panel.innerHTML = `<button id="vReturn"></button><div id="vCredit"></div><div class="vGallery">${v.photos.map((f, i) => `<button data-photo="${i}" aria-label="${esc(f.title)}"><img alt="" src="${ASSETS[f.photo]}"></button>`).join('')}</div>`
@@ -342,12 +342,14 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       )
       for (const b of shell.querySelectorAll('[data-photo]'))
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
+      const comparison = state.compare?.photo===index ? state.compare : null
+      const detail = comparison?.detail
       $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
-        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>${state.compare && v.views[state.compare.angle].referenceOnly
-          ? '<p class="vNote">' + esc(v.views[state.compare.angle].comparisonNote ||
+        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>${detail ? '<p class="vNote" id="vSpotDetail"><strong>' + esc(detail) + '</strong> · ' + esc(v.views[comparison.angle].detail) + '</p>' : ''}${comparison && v.views[comparison.angle].referenceOnly
+          ? '<p class="vNote">' + esc(v.views[comparison.angle].comparisonNote ||
               'Открытый снимок показывает эту деталь, но сделан с другой точки. Не используется как обмер.') + '</p>'
           : ''}
-        ${state.compare && v.views[state.compare.angle].reference ? '<p class="vNote">' + reference(v.views[state.compare.angle]) + '</p>' : ''}`
+        ${comparison && v.views[comparison.angle].reference ? '<p class="vNote">' + reference(v.views[comparison.angle]) + '</p>' : ''}`
       if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {

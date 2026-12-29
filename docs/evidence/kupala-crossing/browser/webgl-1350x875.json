@@ -17,7 +17,7 @@
       "Ночь"
     ]
   ],
-  "buildSha256": "5d8571036556540508c24a76e55d7e67000dbabc521b37746026206d9922f88c",
+  "buildSha256": "4af79a30e00ce5150818333548a43c4c6585c3ef9cc657137d6b82356148552b",
   "runs": [
     {
       "i": 1,
@@ -50,22 +50,34 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-day-view-1.jpg",
-        "sha256": "c2e8badcde519fbd0109cab290b4bb906a4e5e83dee3a90e2f4fb39361f5d52b",
-        "size": 92728
+        "sha256": "28a182794fbccee05bbb13dbc0f4eed59cf149fb0cfbbca9f6a8b0cb94283683",
+        "size": 149598
       },
       "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=30s",
       "photoLocator": {
-        "x": 504.890625,
-        "y": 494.265625,
+        "x": 449.8125,
+        "y": 633.625,
         "w": 918,
         "h": 875
       },
       "pairShot": {
         "file": "webgl-1350x875-pair-photo-view-1.jpg",
-        "sha256": "311df32a6cf3e71b64694dca1c8f1c2abc6cf28250eafce9eadf391837c1b697",
-        "size": 136206
+        "sha256": "6726c2f5aeda3ac251f3347521b2a39509aef6c223e0d5381f42ceaa525e1257",
+        "size": 135907
       },
-      "pin": 2,
+      "pinShot": {
+        "file": "webgl-1350x875-pin-detail-view-1.jpg",
+        "sha256": "2c2e010d7d90b8d920a94da31c7e49391566bc1880a6dd5d5de3a61b272514c3",
+        "size": 136531
+      },
+      "pinnedPhoto": {
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "title": "Площадка у цирка",
+        "model": "К модели · У цирка: тротуар рядом с проспектом"
+      },
+      "pin": 1,
+      "pinLabel": "Подход",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
         "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
@@ -106,29 +118,23 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-day-view-2.jpg",
-        "sha256": "1a069da25f2a7706a210e11e7f764db8a27f592f789574a60748e4ad0c570f9d",
-        "size": 149517
+        "sha256": "be106255de304c8ab99bef5caa85da5fea33bc570d365fad13937cfb19cb6a22",
+        "size": 151565
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
-      "photoLocator": {
-        "x": 459,
-        "y": 595.890625,
-        "w": 918,
-        "h": 875
+      "pinShot": {
+        "file": "webgl-1350x875-pin-detail-view-2.jpg",
+        "sha256": "d9f94370bd6c438a2c83919f3e537aa9c74b98527be3a3e6d956a94b14cf36d2",
+        "size": 152418
       },
-      "pairShot": {
-        "file": "webgl-1350x875-pair-photo-view-2.jpg",
-        "sha256": "e21bb2f2a1f6a69d2f5c57d91fcb8928ebb7bc0f7b73c19855644e92f4f044fd",
-        "size": 151117
+      "pinnedPhoto": {
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "title": "Улица Янки Купалы: переход к парку",
+        "model": "К модели · У пониженного бордюра"
       },
-      "pin": 3,
-      "markerControl": {
-        "x": 438,
-        "y": 417,
-        "width": 42,
-        "height": 42,
-        "text": "Бордюр · У парка: стык с мощением"
-      },
+      "pin": 2,
+      "pinLabel": "Бордюр",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
         "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
@@ -169,22 +175,23 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-day-view-3.jpg",
-        "sha256": "47aa119f375e396a9801937aa8a6ebb7e3cf86ae410f064cfbdf77e675d73ea0",
-        "size": 153079
+        "sha256": "a2650863ab9508887a8e07ac780c7f9a6310ca9033f92a088c2de8ff968e3317",
+        "size": 153305
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
-      "photoLocator": {
-        "x": 495.71875,
-        "y": 582.109375,
-        "w": 918,
-        "h": 875
+      "pinShot": {
+        "file": "webgl-1350x875-pin-detail-view-3.jpg",
+        "sha256": "28b94d68191449f24435cf02752db51fef65eb526da658526dcfdbf7df61859c",
+        "size": 150419
       },
-      "pairShot": {
-        "file": "webgl-1350x875-pair-photo-view-3.jpg",
-        "sha256": "9bbe368e4c6517c3c5b364d7ff50a3271e1e91a77e3b65f295c19253ef656afe",
-        "size": 148862
+      "pinnedPhoto": {
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "title": "Улица Янки Купалы: переход к парку",
+        "model": "К модели · У парка: стык с мощением"
       },
-      "pin": 4,
+      "pin": 3,
+      "pinLabel": "Мощение",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
         "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
@@ -225,22 +232,23 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-day-view-4.jpg",
-        "sha256": "b44e5db27a7ae79bb8eb34e0ad0278c20d862f9e3886c86fda57db0a90f659d7",
-        "size": 173817
+        "sha256": "ae7fde6baf85eb6e9955e8cbed29f52be3a04f8555e91f5723fb116d9a64f995",
+        "size": 171768
       },
-      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
-      "photoLocator": {
-        "x": 257.03125,
-        "y": 657.8125,
-        "w": 918,
-        "h": 875
+      "motionReference": "https://www.openstreetmap.org/way/689916468",
+      "pinShot": {
+        "file": "webgl-1350x875-pin-detail-view-4.jpg",
+        "sha256": "6c1ae19ebb294f2af5edf65f39ba340d73a06d12fe80c23c5a1dbef6f2e08d45",
+        "size": 180740
       },
-      "pairShot": {
-        "file": "webgl-1350x875-pair-photo-view-4.jpg",
-        "sha256": "09680bc20ee7b304b17d87c2835cda867821fff50e405d815f6eedc9d924377f",
-        "size": 181215
+      "pinnedPhoto": {
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "title": "Свет и тень в аллее",
+        "model": "К модели · Свет и торец ступени"
       },
-      "pin": 5,
+      "pin": 4,
+      "pinLabel": "Ступень",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
         "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
@@ -281,8 +289,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-day-view-5.jpg",
-        "sha256": "24d107d8ea800f5d3fbb798ffe8c3c228766d87b2c10756856921b93e7874133",
-        "size": 160805
+        "sha256": "da90be1521c0e9d00955acd9748f0c12aa3addc75f07b26b4357fc12c243c1a2",
+        "size": 161454
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=370s",
       "photoLocator": {
@@ -293,10 +301,22 @@
       },
       "pairShot": {
         "file": "webgl-1350x875-pair-photo-view-5.jpg",
-        "sha256": "75b547a9de0578cfe68fc4068a74e39dcd8f60e4004f13542248a56010e901c0",
-        "size": 150170
+        "sha256": "99cee533880ac055b8905a7ebcce6dd99853739c06ee8d6bd0a5092fda3bf472",
+        "size": 150569
       },
-      "pin": 6,
+      "pinShot": {
+        "file": "webgl-1350x875-pin-detail-view-5.jpg",
+        "sha256": "9ef4e8862381e9953eef34b511a8d8796d2021b269258a0e05670752d30cce51",
+        "size": 151559
+      },
+      "pinnedPhoto": {
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "title": "Купол под углом",
+        "model": "К модели · Просека к куполу цирка"
+      },
+      "pin": 5,
+      "pinLabel": "Купол",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
         "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
@@ -337,22 +357,34 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-day-view-6.jpg",
-        "sha256": "7e639a9231db988dca734465284082e8596904e9801aa777571c45c01acc4f2e",
-        "size": 168816
+        "sha256": "3f0382091d5e4f054783fb04ba8dc38bc35a096aaf9975bb05a7cabf1b951523",
+        "size": 168820
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
       "photoLocator": {
-        "x": 431.453125,
-        "y": 513.234375,
+        "x": 394.734375,
+        "y": 568.3125,
         "w": 918,
         "h": 875
       },
       "pairShot": {
         "file": "webgl-1350x875-pair-photo-view-6.jpg",
-        "sha256": "d3aa7c02b03a590e30461856b7ff540ad4e349a6216bbc000b8de3754d37968c",
-        "size": 180606
+        "sha256": "e2be55caec978f5223d75163a1bd1119860fb0a7cb2e2c33d6a0d677ae9bd0da",
+        "size": 177783
       },
-      "pin": 1,
+      "pinShot": {
+        "file": "webgl-1350x875-pin-detail-view-6.jpg",
+        "sha256": "2db6ce05a59139482d43c9d9f09b6bba25b8d7a9b88ad323e38c0462bf2c4792",
+        "size": 178251
+      },
+      "pinnedPhoto": {
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "title": "Свет и тень в аллее",
+        "model": "К модели · В сторону аллей парка"
+      },
+      "pin": 6,
+      "pinLabel": "Аллея",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
         "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
@@ -393,17 +425,24 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-dusk-view-1.jpg",
-        "sha256": "08bbcc424449f6d9d607a758a951385b3311be7fa93fdfc09585944d9f5ce808",
-        "size": 141917
+        "sha256": "b9e58fd07602d0d27945118c33f6058eedbff044ea0f68d4179f00ec66939640",
+        "size": 145672
       },
       "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=30s",
       "photoLocator": {
-        "x": 504.890625,
-        "y": 494.265625,
+        "x": 449.8125,
+        "y": 633.625,
         "w": 918,
         "h": 875
       },
-      "pin": 2,
+      "pinnedPhoto": {
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "title": "Площадка у цирка",
+        "model": "К модели · У цирка: тротуар рядом с проспектом"
+      },
+      "pin": 1,
+      "pinLabel": "Подход",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
         "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
@@ -444,24 +483,18 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-dusk-view-2.jpg",
-        "sha256": "8962f746c5ea5c7be66dc7084cc8b27cbaa5cfeedec8c2366561bb688a9ab59b",
-        "size": 138022
+        "sha256": "8a0122d34d1f921998c6b2ea63b950f16b9c386cf47fc42cbc5eb0acf2e8a9db",
+        "size": 139163
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
-      "photoLocator": {
-        "x": 459,
-        "y": 595.890625,
-        "w": 918,
-        "h": 875
+      "pinnedPhoto": {
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "title": "Улица Янки Купалы: переход к парку",
+        "model": "К модели · У пониженного бордюра"
       },
-      "pin": 3,
-      "markerControl": {
-        "x": 438,
-        "y": 417,
-        "width": 42,
-        "height": 42,
-        "text": "Бордюр · У парка: стык с мощением"
-      },
+      "pin": 2,
+      "pinLabel": "Бордюр",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
         "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
@@ -502,17 +535,18 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-dusk-view-3.jpg",
-        "sha256": "8957d1132f3331ff37c9a18806b56e7c6cf0a99cb031dd822eded2d0739f55ec",
-        "size": 137269
+        "sha256": "8a8e0a783eeea9970ad470746de0bd9076c36dd0c360eb9bd2f1d41536ec301b",
+        "size": 138188
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
-      "photoLocator": {
-        "x": 495.71875,
-        "y": 582.109375,
-        "w": 918,
-        "h": 875
+      "pinnedPhoto": {
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "title": "Улица Янки Купалы: переход к парку",
+        "model": "К модели · У парка: стык с мощением"
       },
-      "pin": 4,
+      "pin": 3,
+      "pinLabel": "Мощение",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
         "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
@@ -553,17 +587,18 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-dusk-view-4.jpg",
-        "sha256": "516e45e561b563491af98678c066c0a9e2194e0f68de2323ed01b9678f239120",
-        "size": 153177
+        "sha256": "fb7c874e6de0a4f553ee004b87eaa27a0026183b648b130056adbcbc724023df",
+        "size": 150914
       },
-      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
-      "photoLocator": {
-        "x": 257.03125,
-        "y": 657.8125,
-        "w": 918,
-        "h": 875
+      "motionReference": "https://www.openstreetmap.org/way/689916468",
+      "pinnedPhoto": {
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "title": "Свет и тень в аллее",
+        "model": "К модели · Свет и торец ступени"
       },
-      "pin": 5,
+      "pin": 4,
+      "pinLabel": "Ступень",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
         "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
@@ -604,8 +639,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-dusk-view-5.jpg",
-        "sha256": "0b0508112b4136a8a1392fd8bc3e43792dd551304ddb624dc9dd023f26b11abb",
-        "size": 140383
+        "sha256": "a7c17d9fc7cedd5408da270c56955d8e58652cbfc1240c38f634f817d263a205",
+        "size": 140406
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=370s",
       "photoLocator": {
@@ -614,7 +649,14 @@
         "w": 918,
         "h": 875
       },
-      "pin": 6,
+      "pinnedPhoto": {
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "title": "Купол под углом",
+        "model": "К модели · Просека к куполу цирка"
+      },
+      "pin": 5,
+      "pinLabel": "Купол",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
         "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
@@ -655,17 +697,24 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-dusk-view-6.jpg",
-        "sha256": "06554350cb346972b2164fbd25c1a925445fddc0b61566ebf5004a93aab9f257",
-        "size": 150519
+        "sha256": "769b5bd78e002936dac87bf22a2813628229072a227ed70f6eb680ac363e909a",
+        "size": 149893
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
       "photoLocator": {
-        "x": 431.453125,
-        "y": 513.234375,
+        "x": 394.734375,
+        "y": 568.3125,
         "w": 918,
         "h": 875
       },
-      "pin": 1,
+      "pinnedPhoto": {
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "title": "Свет и тень в аллее",
+        "model": "К модели · В сторону аллей парка"
+      },
+      "pin": 6,
+      "pinLabel": "Аллея",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
         "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
@@ -706,17 +755,24 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-night-view-1.jpg",
-        "sha256": "a227d496050fa54d0456ce971e2ba53d3596713a905b953b2f83d8bcadb4721e",
-        "size": 125416
+        "sha256": "b382609e3374ee205baf62a2900b77b7286bed44aeb50e346b38581c9228723b",
+        "size": 126431
       },
       "motionReference": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=30s",
       "photoLocator": {
-        "x": 504.890625,
-        "y": 494.265625,
+        "x": 449.8125,
+        "y": 633.625,
         "w": 918,
         "h": 875
       },
-      "pin": 2,
+      "pinnedPhoto": {
+        "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+        "title": "Площадка у цирка",
+        "model": "К модели · У цирка: тротуар рядом с проспектом"
+      },
+      "pin": 1,
+      "pinLabel": "Подход",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
         "sha": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
@@ -757,24 +813,18 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-night-view-2.jpg",
-        "sha256": "5d760bfcb53ddff99e386057ddc45c09e455315b3616d7709e468b758e0d3551",
-        "size": 123346
+        "sha256": "14d83649d6d07854abf28b1c29852429e1efb834985c2d5290b149056798ee90",
+        "size": 124420
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
-      "photoLocator": {
-        "x": 459,
-        "y": 595.890625,
-        "w": 918,
-        "h": 875
+      "pinnedPhoto": {
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "title": "Улица Янки Купалы: переход к парку",
+        "model": "К модели · У пониженного бордюра"
       },
-      "pin": 3,
-      "markerControl": {
-        "x": 438,
-        "y": 417,
-        "width": 42,
-        "height": 42,
-        "text": "Бордюр · У парка: стык с мощением"
-      },
+      "pin": 2,
+      "pinLabel": "Бордюр",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
         "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
@@ -815,17 +865,18 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-night-view-3.jpg",
-        "sha256": "ba2555d018186f51252b4f8d73948c4cf0912721bc2505b4f463b2deec4da140",
-        "size": 124253
+        "sha256": "ff97ce6eb4630d4f1c4a6eec5a6be5bc582d1712772c5801eb059be3d9c1f2ae",
+        "size": 124336
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=320s",
-      "photoLocator": {
-        "x": 495.71875,
-        "y": 582.109375,
-        "w": 918,
-        "h": 875
+      "pinnedPhoto": {
+        "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+        "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+        "title": "Улица Янки Купалы: переход к парку",
+        "model": "К модели · У парка: стык с мощением"
       },
-      "pin": 4,
+      "pin": 3,
+      "pinLabel": "Мощение",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
         "sha": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
@@ -866,17 +917,18 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-night-view-4.jpg",
-        "sha256": "1c702d6d3b50005cec6d93e2b519070fa3efc3385462ae8d088ed78cd7454cd5",
-        "size": 130478
+        "sha256": "511ff8421e2f1422ace1bee0843b6179e5f7225d237b57313fdd52014a8aaf86",
+        "size": 127980
       },
-      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
-      "photoLocator": {
-        "x": 257.03125,
-        "y": 657.8125,
-        "w": 918,
-        "h": 875
+      "motionReference": "https://www.openstreetmap.org/way/689916468",
+      "pinnedPhoto": {
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "title": "Свет и тень в аллее",
+        "model": "К модели · Свет и торец ступени"
       },
-      "pin": 5,
+      "pin": 4,
+      "pinLabel": "Ступень",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
         "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
@@ -917,8 +969,8 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-night-view-5.jpg",
-        "sha256": "e12f48f686d04c100a02ec66a7a3dcc2e8a2be1c674eb7ef7630b6b8db981a4e",
-        "size": 122923
+        "sha256": "0a781cc1a87e78eb64a418e4edf93cf89e2f412cf0ffad55e62aa061e6326f2e",
+        "size": 122908
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=370s",
       "photoLocator": {
@@ -927,7 +979,14 @@
         "w": 918,
         "h": 875
       },
-      "pin": 6,
+      "pinnedPhoto": {
+        "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
+        "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+        "title": "Купол под углом",
+        "model": "К модели · Просека к куполу цирка"
+      },
+      "pin": 5,
+      "pinLabel": "Купол",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
         "sha": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
@@ -968,17 +1027,24 @@
       "pins": 1,
       "shot": {
         "file": "webgl-1350x875-night-view-6.jpg",
-        "sha256": "e74ca7abe9ad03a51345787042b101583dd60d5340772b8c7fbc5346cc81ad35",
-        "size": 123637
+        "sha256": "8f37c1dcb6a26656cfea736f0211325af1c83492eaabdb208fd3d1051327f96f",
+        "size": 123495
       },
       "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
       "photoLocator": {
-        "x": 431.453125,
-        "y": 513.234375,
+        "x": 394.734375,
+        "y": 568.3125,
         "w": 918,
         "h": 875
       },
-      "pin": 1,
+      "pinnedPhoto": {
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "title": "Свет и тень в аллее",
+        "model": "К модели · В сторону аллей парка"
+      },
+      "pin": 6,
+      "pinLabel": "Аллея",
       "photo": {
         "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
         "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
@@ -990,60 +1056,146 @@
     }
   ],
   "errors": [],
-  "untilRouteUsableMs": 38024.8,
+  "untilRouteUsableMs": 64951.4,
+  "deepLink": {
+    "urlQuery": "&metres=87&back=1",
+    "actualDistance": 95.9396611730465
+  },
   "renderSchedule": "Actual engine and shaders, on-demand RAF while actions run; no performance claim.",
   "engine": "159.0.8154.112",
   "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
   "routeBefore": {
-    "url": "?walk=kupala-crossing&metres=27.5#kupala-crossing",
+    "url": "?walk=kupala-crossing&metres=27.5&back=1#kupala-crossing",
     "d": 27.5,
     "phase": null,
-    "step": "Впереди 2 из 5",
+    "step": "Впереди 1 из 5",
     "matrix": [
-      -0.4714043140411377,
-      0.02109428122639656,
-      0.8816649317741394,
+      0.4714043140411377,
+      0.01406875066459179,
+      -0.8818050026893616,
       0,
       0,
-      0.9997138977050781,
-      -0.02391866408288479,
+      0.9998727440834045,
+      0.01595246233046055,
       0,
-      -0.8819172382354736,
-      -0.01127536129206419,
-      -0.4712694585323334,
+      0.8819172382354736,
+      -0.007520059123635292,
+      0.47134432196617126,
       0,
-      565.0750732421875,
-      -17.361234664916992,
-      -458.69329833984375,
+      -565.0750732421875,
+      -13.705941200256348,
+      458.81707763671875,
       1
     ]
   },
   "rotatedAndRestored": true,
   "metricReplayOpenedAndStoppedWithEnter": true,
   "routeAfter": {
-    "url": "?walk=kupala-crossing&metres=27.5#kupala-crossing",
+    "url": "?walk=kupala-crossing&metres=27.5&back=1#kupala-crossing",
     "d": 27.5,
     "phase": null,
-    "step": "Впереди 2 из 5",
+    "step": "Впереди 1 из 5",
     "matrix": [
-      -0.4714043140411377,
-      0.02109428122639656,
-      0.8816649317741394,
+      0.4714043140411377,
+      0.01406875066459179,
+      -0.8818050026893616,
       0,
       0,
-      0.9997138977050781,
-      -0.02391866408288479,
+      0.9998727440834045,
+      0.01595246233046055,
       0,
-      -0.8819172382354736,
-      -0.01127536129206419,
-      -0.4712694585323334,
+      0.8819172382354736,
+      -0.007520059123635292,
+      0.47134432196617126,
       0,
-      565.0750732421875,
-      -17.361234664916992,
-      -458.69329833984375,
+      -565.0750732421875,
+      -13.705941200256348,
+      458.81707763671875,
       1
     ]
   },
+  "scrubUI": [
+    {
+      "from": 65.09824698790607,
+      "wanted": 74,
+      "reverseButton": false,
+      "actualDistance": 69.7088541207182,
+      "cameraXZ": [
+        639.352652860094,
+        302.8021095650899
+      ]
+    },
+    {
+      "from": 65.09824698790607,
+      "wanted": 74,
+      "reverseButton": true,
+      "actualDistance": 69.7088541207182,
+      "cameraXZ": [
+        639.3526655346714,
+        302.80213657189574
+      ]
+    },
+    {
+      "from": 65.09824698790607,
+      "wanted": 87,
+      "reverseButton": false,
+      "actualDistance": 69.7088541207182,
+      "cameraXZ": [
+        639.352652860094,
+        302.8021095650899
+      ]
+    },
+    {
+      "from": 65.09824698790607,
+      "wanted": 87,
+      "reverseButton": true,
+      "actualDistance": 69.7088541207182,
+      "cameraXZ": [
+        639.3526655346714,
+        302.80213657189574
+      ]
+    },
+    {
+      "from": 99.5900836605305,
+      "wanted": 74,
+      "reverseButton": false,
+      "actualDistance": 95.9396611730465,
+      "cameraXZ": [
+        621.7324745804833,
+        283.37057923649525
+      ]
+    },
+    {
+      "from": 99.5900836605305,
+      "wanted": 74,
+      "reverseButton": true,
+      "actualDistance": 95.9396611730465,
+      "cameraXZ": [
+        621.7324543503823,
+        283.3705963565037
+      ]
+    },
+    {
+      "from": 99.5900836605305,
+      "wanted": 87,
+      "reverseButton": false,
+      "actualDistance": 95.9396611730465,
+      "cameraXZ": [
+        621.7324745804833,
+        283.37057923649525
+      ]
+    },
+    {
+      "from": 99.5900836605305,
+      "wanted": 87,
+      "reverseButton": true,
+      "actualDistance": 95.9396611730465,
+      "cameraXZ": [
+        621.7324543503823,
+        283.3705963565037
+      ]
+    }
+  ],
   "walkReverse": [
     {
       "d": 152.773106067803,
@@ -1053,45 +1205,45 @@
     },
     {
       "d": 133.676467809328,
-      "x": 623.6873746674287,
-      "z": 255.59816909843687,
-      "heading": 2.4281041770894904
+      "x": 623.6873737195685,
+      "z": 255.59815695503372,
+      "heading": -0.7134884886399643
     },
     {
       "d": 114.579829550852,
-      "x": 629.7373354087108,
-      "z": 269.9240944700163,
-      "heading": -2.3696572412007515
+      "x": 629.7373328941085,
+      "z": 269.92413198552805,
+      "heading": 0.7242538013193213
     },
     {
-      "d": 95.483191292377,
-      "x": 622.0389153538611,
-      "z": 283.7088886632953,
-      "heading": 2.405327317660225
+      "d": 95.9396611730465,
+      "x": 621.7324543503823,
+      "z": 283.3705963565037,
+      "heading": -0.4795740531073457
     },
     {
-      "d": 76.3865530339016,
-      "x": 634.8670644896765,
-      "z": 297.85524595954234,
-      "heading": 2.404916199673818
+      "d": 95.9396611730465,
+      "x": 621.7324543503823,
+      "z": 283.3705963565037,
+      "heading": -0.4795740531073457
     },
     {
       "d": 57.2899147754262,
-      "x": 648.338369674382,
-      "z": 301.0945457278336,
-      "heading": 0.854806066420414
+      "x": 648.3383670712085,
+      "z": 301.09455700140006,
+      "heading": -2.286786563828068
     },
     {
       "d": 38.1932765169508,
-      "x": 662.7457076798053,
-      "z": 288.5601902042015,
-      "heading": 0.8548060832359206
+      "x": 662.7457139401619,
+      "z": 288.5601785062492,
+      "heading": -2.2867865857405114
     },
     {
       "d": 19.0966382584754,
-      "x": 678.0616047134654,
-      "z": 277.1930381565953,
-      "heading": 0.8955557514424063
+      "x": 678.0615953897094,
+      "z": 277.1929833232082,
+      "heading": -2.190267892048895
     },
     {
       "d": 0,
@@ -1109,45 +1261,45 @@
     },
     {
       "d": 19.0966382584754,
-      "x": 678.0615953897094,
-      "z": 277.1929833232082,
-      "heading": -2.190267892048895
+      "x": 678.0616047134654,
+      "z": 277.1930381565953,
+      "heading": 0.8955557514424063
     },
     {
       "d": 38.1932765169508,
-      "x": 662.7457139401619,
-      "z": 288.5601785062492,
-      "heading": -2.2867865857405114
+      "x": 662.7457076798053,
+      "z": 288.5601902042015,
+      "heading": 0.8548060832359206
     },
     {
       "d": 57.2899147754262,
-      "x": 648.3383670712085,
-      "z": 301.09455700140006,
-      "heading": -2.286786563828068
+      "x": 648.338369674382,
+      "z": 301.0945457278336,
+      "heading": 0.854806066420414
     },
     {
-      "d": 76.3865530339016,
-      "x": 634.8670658097326,
-      "z": 297.8552426526396,
-      "heading": -0.7367665754145396
+      "d": 69.7088541207182,
+      "x": 639.352652860094,
+      "z": 302.8021095650899,
+      "heading": 2.3410648566807826
     },
     {
-      "d": 95.483191292377,
-      "x": 622.0389256503013,
-      "z": 283.708883792317,
-      "heading": -0.5772334950716218
+      "d": 69.7088541207182,
+      "x": 639.352652860094,
+      "z": 302.8021095650899,
+      "heading": 2.3410648566807826
     },
     {
       "d": 114.579829550852,
-      "x": 629.7373328941085,
-      "z": 269.92413198552805,
-      "heading": 0.7242538013193213
+      "x": 629.7373354087108,
+      "z": 269.9240944700163,
+      "heading": -2.3696572412007515
     },
     {
       "d": 133.676467809328,
-      "x": 623.6873737195685,
-      "z": 255.59815695503372,
-      "heading": -0.7134884886399643
+      "x": 623.6873746674287,
+      "z": 255.59816909843687,
+      "heading": 2.4281041770894904
     },
     {
       "d": 152.773106067803,
@@ -1165,5 +1317,6 @@
       875
     ],
     "shown": 1
-  }
+  },
+  "failure": "AttributeError(\"'dict' object has no attribute 'close'\")"
 }

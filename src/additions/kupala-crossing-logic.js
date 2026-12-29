@@ -25,9 +25,31 @@ export function actors(seconds){
 }
 // Refuse an automatic entry until an invitation. The caller keeps an actual
 // pedestrian occupying the carriageway protected if its simulation pauses.
+const shoulders=marks=>[marks[4]-.9,marks[7]+.9]
+export function crossingOccupancy(x,z){
+ const [s,n]=local(x,z);
+ // A person waiting just outside the kerb must not hold the all-red phase.
+ // Even there the first lane leaves more than a full personal radius of clearance.
+ return s>0&&s<length&&Math.abs(n)<2.35
+}
+// The scrubber is an inspection control, not a pedestrian movement command.
+// It's safe to inspect either bank, never to teleport directly into a live lane.
+// Use the approach side, not the displayed walking direction after Reverse.
+// A cold deep link has no previous position, so its direction selects a bank.
+export function safeSeekDistance(wanted,from,dir,marks){
+ const [near,far]=shoulders(marks)
+ if(wanted<=near||wanted>=far)return wanted;
+ const bank=Number.isFinite(from)?from<=(near+far)/2:dir>0;
+ return bank?near:far;
+}
 export function permittedDistance(d,next,dir,marks,seconds){
- const end=dir>0?marks[4]-.9:marks[7]+.9;
- return (dir>0?d<=end&&next>end:d>=end&&next<end)&&!signals(seconds).enter?end:next
+ if(signals(seconds).enter)return next;
+ const waiting=shoulders(marks)[dir>0?0:1],kerb=dir>0?marks[4]:marks[7];
+ const crosses=end=>dir>0?d<=end&&next>end:d>=end&&next<end;
+ // Reapply the light at the physical edge: someone might pause between
+ // the 0.9 m waiting point and the kerb, then continue on the next red.
+ if(crosses(waiting))return waiting;
+ return crosses(kerb)?kerb-dir*.001:next;
 }
 export function edgeProfile(s,n){
  const near=Math.abs(n),curb=.135*clamp((near-1.6)/2.2,0,1);
@@ -69,11 +91,13 @@ export function createSignalClock(){
  let last=null,sim=0;
  return (now,occupied,offline=false)=>{
   if(offline){last=now;sim=now;return sim}
-  if(last===null||now<last||now-last>1.5){last=now;sim=now;
-   if(occupied&&(signals(sim).car||signals(sim).amber))sim=Math.floor(sim/period)*period+43;
-   return sim
-  }
-  const next=sim+now-last;last=now;const release=Math.floor(sim/period)*period+43;
+  if(!Number.isFinite(now))return sim;
+  if(last===null){last=now;sim=now;return sim}
+  if(now<=last)return sim;
+  const dt=now-last;last=now;
+  // A suspended tab or slow frame must not jump a vehicle across the crossing.
+  // Advance only a normal frame-sized step after the pause; never rewind.
+  const next=sim+Math.min(dt,.085),release=Math.floor(sim/period)*period+43;
   if(occupied&&sim<=release&&next>=release)sim=release;else sim=next;
   return sim
  }

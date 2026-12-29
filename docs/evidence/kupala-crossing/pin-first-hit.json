@@ -1,0 +1,66 @@
+[
+  {
+    "view": 2,
+    "target": [
+      639.518194,
+      302.396524,
+      0.03084
+    ],
+    "firstMesh": "circus-kerb",
+    "actualPoint": [
+      639.518193,
+      302.396523,
+      0.03084
+    ],
+    "distanceFromEyeM": 5.0836772419782035,
+    "anchorErrorM": 9.761543012865604e-7
+  },
+  {
+    "view": 3,
+    "target": [
+      622.377265,
+      283.743039,
+      0.020307
+    ],
+    "firstMesh": "park-flush-kerb",
+    "actualPoint": [
+      622.377264,
+      283.743038,
+      0.020307
+    ],
+    "distanceFromEyeM": 4.762727808863135,
+    "anchorErrorM": 0.0000012135007059170212
+  },
+  {
+    "view": 4,
+    "target": [
+      629.490991,
+      262.155079,
+      0.092968
+    ],
+    "firstMesh": "single-park-step",
+    "actualPoint": [
+      629.490992,
+      262.15508,
+      0.092968
+    ],
+    "distanceFromEyeM": 5.8413457820847565,
+    "anchorErrorM": 0.0000011685734326970163
+  },
+  {
+    "view": 5,
+    "target": [
+      696.152033,
+      312.137658,
+      15.880365
+    ],
+    "firstMesh": "dome lathe depth",
+    "actualPoint": [
+      696.152033,
+      312.137658,
+      15.880365
+    ],
+    "distanceFromEyeM": 106.5750157345214,
+    "anchorErrorM": 6.616273889955099e-7
+  }
+]
