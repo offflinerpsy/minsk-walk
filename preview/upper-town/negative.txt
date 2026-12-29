@@ -1,0 +1,11 @@
+test_duplicate_visit_id_rejected (__main__.Contract.test_duplicate_visit_id_rejected) ... ok
+test_missing_archive_switch_rejected_without_git (__main__.Contract.test_missing_archive_switch_rejected_without_git) ... ok
+test_overlap_rejected (__main__.Contract.test_overlap_rejected) ... ok
+test_public_path_conflict_rejected (__main__.Contract.test_public_path_conflict_rejected) ... ok
+test_same_edits_deduplicate (__main__.Contract.test_same_edits_deduplicate) ... ok
+test_unsafe_path (__main__.Contract.test_unsafe_path) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

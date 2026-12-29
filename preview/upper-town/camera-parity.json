@@ -1,0 +1,1332 @@
+{
+  "scope": "staged cards and local day/night poster bytes exactly match independent accepted originals (not same-camera re-render in GL)",
+  "visits": [
+    {
+      "id": "freedom",
+      "baseHEAD": "a1076df6c5c908e399980e28dd25284dd04d3998",
+      "identicalCardSHA256": "5106467966961b0aa514c2d87df337f2ad6eb0a76c633ade251fef08548dd2db",
+      "photos": [
+        {
+          "id": "freedom-overview",
+          "title": "Два здания с тротуара",
+          "photo": "gallery/freedom-overview.jpg",
+          "credit": "Horakvlado",
+          "year": 2015,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk_City_Hall,_Freedom_square,_Minsk_-_the_capital_of_Republic_of_Belarus_03.JPG"
+        },
+        {
+          "id": "gostiny-dvor",
+          "title": "Гостиный двор",
+          "photo": "photos/gostiny-dvor.jpg",
+          "credit": "Ludvig14",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk_SvobodySquare4_001_1603.jpg"
+        },
+        {
+          "id": "hall-right",
+          "title": "Портик Ратуши",
+          "photo": "gallery/hall-right.jpg",
+          "credit": "DBatura",
+          "year": 2024,
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:City_Hall,_Minsk2024.jpg"
+        },
+        {
+          "id": "hall-clock",
+          "title": "На высоте циферблатов",
+          "photo": "gallery/hall-clock.jpg",
+          "credit": "Ludvig14",
+          "year": 2018,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk_CityHall_001_6538.jpg"
+        }
+      ],
+      "views": [
+        {
+          "angle": 1,
+          "title": "Два края площади",
+          "query": "?visit=freedom&angle=1",
+          "pose": [
+            -133.5,
+            416.5,
+            1.77,
+            -86,
+            350,
+            10
+          ],
+          "lens": 1,
+          "match": "gallery/freedom-overview.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/freedom-1.webp",
+              "sourceSHA256": "01e5175e8065fa8a2c9eb2486e1a8034809bb762f804b01c303b033d9bfe9aeb"
+            },
+            "night": {
+              "path": "public/visits/freedom-1-night.webp",
+              "sourceSHA256": "a72b1c401843ce4e28d6d9c801a5720174b51207cfdf4964813f944d5d113790"
+            }
+          }
+        },
+        {
+          "angle": 2,
+          "title": "К портику Ратуши",
+          "query": "?visit=freedom&angle=2",
+          "pose": [
+            -86.9,
+            362.9,
+            1.77,
+            -61,
+            378,
+            13.9
+          ],
+          "lens": 1,
+          "match": "gallery/hall-right.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/freedom-2.webp",
+              "sourceSHA256": "7efaef89590a815f9529ac46abd6ce54a02700389b735199d20d5cf860306773"
+            },
+            "night": {
+              "path": "public/visits/freedom-2-night.webp",
+              "sourceSHA256": "00400bc4007a03f1759dae975e6abb17f95a414783da7c8045baf8fa8496d21c"
+            }
+          }
+        },
+        {
+          "angle": 3,
+          "title": "Вдоль торгового фасада",
+          "query": "?visit=freedom&angle=3",
+          "pose": [
+            -153.6,
+            349.2,
+            1.77,
+            -110.75,
+            312.75,
+            8
+          ],
+          "lens": 1,
+          "match": "photos/gostiny-dvor.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/freedom-3.webp",
+              "sourceSHA256": "ee213753c12810b4a2b909f9f6da40785fd9bc2216fd9a4c6bffa44f910dce57"
+            },
+            "night": {
+              "path": "public/visits/freedom-3-night.webp",
+              "sourceSHA256": "84f332ec08640c3d5ef7aa1adabd53cf1caf44d481c18e6abf2b53fc58b1299d"
+            }
+          }
+        },
+        {
+          "angle": 4,
+          "title": "Снизу к часам",
+          "query": "?visit=freedom&angle=4",
+          "pose": [
+            -60,
+            355,
+            1.77,
+            -62,
+            376,
+            20
+          ],
+          "lens": 1,
+          "match": "gallery/hall-clock.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/freedom-4.webp",
+              "sourceSHA256": "6d0ab42a234a6ed6cc73491a776ca9fd46342f96c65c1b431a02b4d7da747879"
+            },
+            "night": {
+              "path": "public/visits/freedom-4-night.webp",
+              "sourceSHA256": "31e232fdc2da65ab93a03315d4b923dcecdaaec68d48dc7e70b2b17f388b9727"
+            }
+          }
+        },
+        {
+          "angle": 5,
+          "title": "К выходу в сторону собора",
+          "query": "?visit=freedom&angle=5",
+          "pose": [
+            -38.1,
+            282.8,
+            1.77,
+            -53,
+            219,
+            12
+          ],
+          "lens": 1,
+          "match": "photos/freedom.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/freedom-5.webp",
+              "sourceSHA256": "6e86e7955825636dd06af910acecb6ab0005e3f742a4d7625bdeaaef962549a3"
+            },
+            "night": {
+              "path": "public/visits/freedom-5-night.webp",
+              "sourceSHA256": "3f5745f7eac7fd19f49e6be6c86bcab73ad97315946403e6c7cbcdf60b8abb36"
+            }
+          }
+        }
+      ],
+      "videos": [
+        {
+          "title": "Площадь Свободы и Ратуша · 25:45–30:51 (снято в мае 2021)",
+          "publisher": "Алексей Михайлов",
+          "url": "https://rutube.ru/video/8bda61efe7f1d89717760950e213554f/?t=1545"
+        },
+        {
+          "title": "Ратуша 02:49–05:02; Свято-Духов собор 07:36–07:54",
+          "publisher": "Свежий Хорёк",
+          "url": "https://rutube.ru/video/d20a83d0915541882a027353b38ef298/?t=169"
+        }
+      ]
+    },
+    {
+      "id": "gostiny-dvor",
+      "baseHEAD": "2b30b3c283233c2d8f3a53043ec423b1b969b8b9",
+      "identicalCardSHA256": "f5e19ac134083e884e67b83d1c842a975cafe51ec49e3ea00ac008c3cfc9eedc",
+      "photos": [
+        {
+          "id": "gostiny-approach",
+          "title": "Корпуса у площади",
+          "photo": "gallery/gostiny-approach.jpg",
+          "credit": "Anna Chervonets",
+          "year": 2012,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB._%D0%A1%D0%B2%D0%B0%D0%B1%D0%BE%D0%B4%D1%8B,_2,_4,_8.JPG"
+        },
+        {
+          "id": "gostiny-portico",
+          "title": "Четыре колонны",
+          "photo": "gallery/gostiny-portico.jpg",
+          "credit": "Чаховіч Уладзіслаў",
+          "year": 2018,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%93%D0%B0%D1%81%D1%86%D1%96%D0%BD%D1%8B_%D0%B4%D0%B2%D0%BE%D1%80._%D0%9F%D0%BE%D1%80%D1%86%D1%96%D0%BA_(01).jpg"
+        },
+        {
+          "id": "gostiny-turn",
+          "title": "Угол у Ратуши",
+          "photo": "gallery/gostiny-turn.jpg",
+          "credit": "Anna Chervonets",
+          "year": 2012,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB._%D0%A1%D0%B2%D0%B0%D0%B1%D0%BE%D0%B4%D1%8B,_2,_4,_8_-1.JPG"
+        },
+        {
+          "id": "gostiny-balconies",
+          "title": "Витрины и балконы № 4",
+          "photo": "gallery/gostiny-balconies.jpg",
+          "credit": "Ludvig14",
+          "year": 2018,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk_SvobodySquare4_001_1601.jpg"
+        },
+        {
+          "id": "gostiny-night-oblique",
+          "title": "Вдоль витрин ночью",
+          "photo": "gallery/gostiny-night-oblique.jpg",
+          "credit": "Чаховіч Уладзіслаў",
+          "year": 2022,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%87%D0%BD%D1%8B_%D0%B7%D1%96%D0%BC%D0%BE%D0%B2%D1%8B_%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%92%D0%B5%D1%80%D1%85%D0%BD%D1%96_%D0%93%D0%BE%D1%80%D0%B0%D0%B4._2022_(14).jpg"
+        },
+        {
+          "id": "gostiny-promenade",
+          "title": "Вид с пешеходной площади",
+          "photo": "gallery/gostiny-promenade.jpg",
+          "credit": "Homoatrox",
+          "year": 2019,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Hasciny_dvor_(Minsk)_p01.jpg"
+        },
+        {
+          "id": "gostiny-street",
+          "title": "Торговый фасад № 4 с другого тротуара",
+          "photo": "photos/gostiny-dvor.jpg",
+          "credit": "Ludvig14",
+          "year": 2018,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk_SvobodySquare4_001_1603.jpg"
+        }
+      ],
+      "views": [
+        {
+          "angle": 1,
+          "title": "От Ратуши к торговому кварталу",
+          "query": "?visit=gostiny-dvor&angle=1",
+          "pose": [
+            -25.5,
+            342.3,
+            1.77,
+            -55.8,
+            317.5,
+            5.8
+          ],
+          "lens": 1,
+          "match": "gallery/gostiny-approach.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/gostiny-dvor-1.webp",
+              "sourceSHA256": "9574701232bedda66347795e404ba12273f5f465d564de3dc69a1aaaa04668fb"
+            },
+            "night": {
+              "path": "public/visits/gostiny-dvor-1-night.webp",
+              "sourceSHA256": "8ca9978488e07a404c63cc88a318df276405cc29d50d99323f5e1ea46fbf0afa"
+            }
+          }
+        },
+        {
+          "angle": 2,
+          "title": "Перед четырьмя колоннами",
+          "query": "?visit=gostiny-dvor&angle=2",
+          "pose": [
+            -42,
+            288,
+            1.77,
+            -65.5,
+            300.5,
+            5.6
+          ],
+          "lens": 1,
+          "match": "gallery/gostiny-portico.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/gostiny-dvor-2.webp",
+              "sourceSHA256": "a486d379a2902d9f6a4df54cec0b7d6cb4fd375f9d0f2ade53405ab27d6be8c0"
+            },
+            "night": {
+              "path": "public/visits/gostiny-dvor-2-night.webp",
+              "sourceSHA256": "548b77a6238dcf0f1220dd476bdbde93e423a04f3ab722f6596d33244c145850"
+            }
+          }
+        },
+        {
+          "angle": 3,
+          "title": "Поворот у низкого угла",
+          "query": "?visit=gostiny-dvor&angle=3",
+          "pose": [
+            -84.7,
+            364.2,
+            1.77,
+            -92.0,
+            344.5,
+            6.7
+          ],
+          "lens": 1,
+          "match": "gallery/gostiny-turn.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/gostiny-dvor-3.webp",
+              "sourceSHA256": "6b206a06d6dc4a55a24853ce0df0bf40a9592a8f0f0054528231de26907b0ce7"
+            },
+            "night": {
+              "path": "public/visits/gostiny-dvor-3-night.webp",
+              "sourceSHA256": "97cfa88407505c861021e8c6087a1e622342f8a742d581dc1af208f5ea7dda43"
+            }
+          }
+        },
+        {
+          "angle": 4,
+          "title": "№ 4 с противоположного тротуара",
+          "query": "?visit=gostiny-dvor&angle=4",
+          "pose": [
+            -162,
+            341,
+            1.77,
+            -110.75,
+            312.75,
+            7.6
+          ],
+          "lens": 1,
+          "match": "photos/gostiny-dvor.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/gostiny-dvor-4.webp",
+              "sourceSHA256": "659f14b63f2ff2d544553f6485f64225b090465e672d59cd89189e421629f5a7"
+            },
+            "night": {
+              "path": "public/visits/gostiny-dvor-4-night.webp",
+              "sourceSHA256": "2978ffec46f8ec9d5108e7ef8053ecfa54a88502ff1f6a778448d69f95754550"
+            }
+          }
+        },
+        {
+          "angle": 5,
+          "title": "Вдоль витрин и балконов",
+          "query": "?visit=gostiny-dvor&angle=5",
+          "pose": [
+            -130.0,
+            286.2,
+            1.77,
+            -117.0,
+            304.5,
+            6.2
+          ],
+          "lens": 1,
+          "match": "gallery/gostiny-night-oblique.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/gostiny-dvor-5.webp",
+              "sourceSHA256": "ae52a37f327476fe6d20b9a2f01912cc148648e719bdfc7f6232afb6c081888a"
+            },
+            "night": {
+              "path": "public/visits/gostiny-dvor-5-night.webp",
+              "sourceSHA256": "2a28ff84ceedbead5c879408cd089460c70e708559e18785f7c10675d8a06146"
+            }
+          }
+        }
+      ],
+      "videos": [
+        {
+          "title": "Площадь Свободы и Ратуша, 25:45–30:51 · контекст ансамбля, не обмер фасада",
+          "publisher": "Алексей Михайлов",
+          "url": "https://rutube.ru/video/8bda61efe7f1d89717760950e213554f/?t=1545"
+        }
+      ]
+    },
+    {
+      "id": "holy-spirit",
+      "baseHEAD": "eb14bf28d53330ee2a43dcc7ea296451895c0e61",
+      "identicalCardSHA256": "134d4ecfb3d5bddda27879a83e90f0376a59a498e6c62ff6c74ee0436455e909",
+      "photos": [
+        {
+          "id": "spirit-front",
+          "title": "Лестница перед собором",
+          "photo": "gallery/spirit-front.jpg",
+          "credit": "Ludvig14",
+          "year": 2018,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_1686.jpg"
+        },
+        {
+          "id": "spirit-side",
+          "title": "Сбоку от собора",
+          "photo": "gallery/spirit-side.jpg",
+          "credit": "Ludvig14",
+          "year": 2018,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_3644.jpg"
+        },
+        {
+          "id": "spirit-river",
+          "title": "С берега Свислочи",
+          "photo": "gallery/spirit-river.jpg",
+          "credit": "Ihar Mahaniok (Monk)",
+          "year": 2011,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Svislach_and_upper_town_in_Minsk.jpg"
+        },
+        {
+          "id": "spirit-approach",
+          "title": "Нижний подход к собору",
+          "photo": "gallery/spirit-approach.jpg",
+          "credit": "Bestalex",
+          "year": 2016,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk._View_to_Upper_Town_and_Cathedral_of_Holy_Spirit.jpg"
+        },
+        {
+          "id": "spirit-archive",
+          "title": "Архивный снимок 1941 года",
+          "photo": "gallery/spirit-archive.jpg",
+          "credit": "Bundesarchiv, Bild 146-1990-013-27 / неизвестный фотограф",
+          "year": 1941,
+          "license": "CC BY-SA 3.0 DE",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+          "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1990-013-27,_Wei%C3%9Frussland,_Minsk,_polnische_Kirche.jpg"
+        },
+        {
+          "id": "spirit-interior",
+          "title": "Внутри собора · фотография",
+          "photo": "gallery/spirit-interior.jpg",
+          "credit": "Rakoon",
+          "year": 2019,
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:20190526_145801_Cathedral_of_Holy_Spirit_in_Minsk.jpg"
+        },
+        {
+          "id": "spirit-townhall-2013",
+          "title": "С площади Свободы",
+          "photo": "gallery/spirit-townhall-2013.jpg",
+          "credit": "Alinangelalla",
+          "year": 2013,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Holy_Spirit_in_Minsk_Freedom_Square_Kareta_Zhbanov.jpg"
+        },
+        {
+          "id": "spirit-portal-2011",
+          "title": "Крыльцо и площадка · 2011",
+          "photo": "gallery/spirit-portal-2011.jpg",
+          "credit": "Iluvatar",
+          "year": 2011,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Holy_Spirit_Cathedral_(Minsk).JPG"
+        },
+        {
+          "id": "spirit-forecourt-2018",
+          "title": "Фасад с мощёной площади · 2018",
+          "photo": "gallery/spirit-forecourt-2018.jpg",
+          "credit": "Ludvig14",
+          "year": 2018,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk_HolySpiritCathedral_001_1653.jpg"
+        }
+      ],
+      "views": [
+        {
+          "angle": 1,
+          "title": "Подход от ратуши",
+          "query": "?visit=holy-spirit&angle=1",
+          "pose": [
+            -47,
+            279,
+            1.8,
+            -55,
+            220,
+            13
+          ],
+          "lens": 1.35,
+          "match": "gallery/spirit-townhall-2013.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/holy-spirit-1.webp",
+              "sourceSHA256": "10b418baad8c24cfa49a44e948b702f909c7ded6e3442e835baffd570889c6b1"
+            },
+            "night": {
+              "path": "public/visits/holy-spirit-1-night.webp",
+              "sourceSHA256": "2a18ca76070b4975a0436503e708bcf0ac9d7acc6c2450db7380c83381e13c11"
+            }
+          }
+        },
+        {
+          "angle": 2,
+          "title": "Со стороны Свислочи",
+          "query": "?visit=holy-spirit&angle=2",
+          "pose": [
+            -136,
+            -44,
+            1.8,
+            -64,
+            217,
+            14
+          ],
+          "lens": 4.4,
+          "match": "gallery/spirit-river.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/holy-spirit-2.webp",
+              "sourceSHA256": "30d498bf792622d3bc015b294cbf56f387c9d83913f431929d8de81a914fb5f1"
+            },
+            "night": {
+              "path": "public/visits/holy-spirit-2-night.webp",
+              "sourceSHA256": "5b145120e3cb51562917c45a014d9eb8160791bfb4fd3116d565a333d15dc115"
+            }
+          }
+        },
+        {
+          "angle": 3,
+          "title": "Фасад с площади",
+          "query": "?visit=holy-spirit&angle=3",
+          "pose": [
+            -110.05,
+            197.99,
+            1.7,
+            -62,
+            217,
+            13
+          ],
+          "lens": 1.52,
+          "match": "gallery/spirit-forecourt-2018.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/holy-spirit-3.webp",
+              "sourceSHA256": "3b73be0067c043764ab36292efd7e7d4ed604514329beb0866a134b64ce66c8d"
+            },
+            "night": {
+              "path": "public/visits/holy-spirit-3-night.webp",
+              "sourceSHA256": "af106d1390f245fa869dfb9d5eae4a5a99a7727561c436f816701d4b3ac96832"
+            }
+          }
+        },
+        {
+          "angle": 4,
+          "title": "Зелёная кровля и башни",
+          "query": "?visit=holy-spirit&angle=4",
+          "pose": [
+            -25,
+            259.3,
+            1.7,
+            -52.5,
+            220,
+            12
+          ],
+          "lens": 1.36,
+          "match": "gallery/spirit-side.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/holy-spirit-4.webp",
+              "sourceSHA256": "c3a86a019b3c70bf37c9b9642c7ccac5864b984bb84d8c5dad2d2c5d5223d389"
+            },
+            "night": {
+              "path": "public/visits/holy-spirit-4-night.webp",
+              "sourceSHA256": "08071acb5c06de9fa25a9c0650ef0d6323ef892e49067e39c518f12d233c5f97"
+            }
+          }
+        },
+        {
+          "angle": 5,
+          "title": "У ступеней входа",
+          "query": "?visit=holy-spirit&angle=5",
+          "pose": [
+            -79.4,
+            218.7,
+            1.62,
+            -67.6,
+            215.7,
+            2.1
+          ],
+          "lens": 1,
+          "match": "gallery/spirit-portal-2011.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/holy-spirit-5.webp",
+              "sourceSHA256": "da0ca1415f89029b4b2e206428db30b10d957c756306dcd5438e20c0ae184ebb"
+            },
+            "night": {
+              "path": "public/visits/holy-spirit-5-night.webp",
+              "sourceSHA256": "07918ca2a5b1519eca42ecf180665447e5fb5f6a159f1aa16a21e079bd9a7666"
+            }
+          }
+        }
+      ],
+      "videos": [
+        {
+          "title": "00:24 · Портал и окна фасада",
+          "publisher": "Посмотреть Россию из окна авто · 2023",
+          "url": "https://rutube.ru/video/66d8da56676ff56b2433b9dae9f1b2b8/?t=24"
+        }
+      ]
+    },
+    {
+      "id": "mary",
+      "baseHEAD": "fca3972e58ea50ef83872bd61b4a68e6aa2cbe69",
+      "identicalCardSHA256": "2409175ca0f4a7dd4b10d48927ce6b392f7379b312d0cc2b9891feeb786d642a",
+      "photos": [
+        {
+          "id": "mary-square",
+          "title": "Ратуша и костёл",
+          "photo": "gallery/mary-square.jpg",
+          "credit": "Monk",
+          "date": "2006-06-06",
+          "year": 2006,
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "source": "https://commons.wikimedia.org/wiki/File:Belarus_Minsk_Archcathedral_Virgin_Mary.jpg"
+        },
+        {
+          "id": "mary-door",
+          "title": "Вход под балконом",
+          "photo": "gallery/mary-door.jpg",
+          "credit": "Wowan1978",
+          "date": "2022-05-20",
+          "year": 2022,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Archcathedral_Name_of_the_Blessed_Virgin_Mary_in_Minsk.jpg"
+        },
+        {
+          "id": "mary-tower",
+          "title": "Вверх между башнями",
+          "photo": "gallery/mary-tower.jpg",
+          "credit": "Eugene Zelenko",
+          "date": "2026-05-25",
+          "year": 2026,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Archcathedral_of_Name_of_Virgin_Mary-Front-2.jpg"
+        },
+        {
+          "id": "mary-front",
+          "title": "Ближний угол колокольного яруса",
+          "photo": "gallery/mary-front.jpg",
+          "credit": "Eugene Zelenko",
+          "date": "2026-05-25",
+          "year": 2026,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Archcathedral_of_Name_of_Virgin_Mary-Front-1.jpg"
+        },
+        {
+          "id": "mary-archive",
+          "title": "До перестройки: открытка 1900–1917",
+          "photo": "gallery/mary-archive.jpg",
+          "credit": "Издатель С. Рубинштейн · Национальный исторический музей Беларуси",
+          "date": "1900–1917",
+          "license": "Общественное достояние (по карточке Commons)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Minsk_Cathedral_of_Saint_Virgin_Mary_pre-1917_postcard_(S._Rubinshtein_pub.)_-_National_Historical_Museum_of_Belarus.jpg#Licensing",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk_Cathedral_of_Saint_Virgin_Mary_pre-1917_postcard_(S._Rubinshtein_pub.)_-_National_Historical_Museum_of_Belarus.jpg"
+        }
+      ],
+      "views": [
+        {
+          "angle": 1,
+          "title": "У ратуши",
+          "query": "?visit=mary&angle=1",
+          "pose": [
+            -52,
+            337,
+            2,
+            -74,
+            386,
+            12.3
+          ],
+          "lens": 1,
+          "match": "gallery/mary-square.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/mary-1.webp",
+              "sourceSHA256": "5217a23c5f4111afa53285f78d4fc9f113e3f8db0616ef37bbcd9f3a82b2bab1"
+            },
+            "night": {
+              "path": "public/visits/mary-1-night.webp",
+              "sourceSHA256": "26ae32777283ced4c6f1e9954d97dba293c5777fd23638d6df017c293ad04dac"
+            }
+          }
+        },
+        {
+          "angle": 2,
+          "title": "Через площадь",
+          "query": "?visit=mary&angle=2",
+          "pose": [
+            -105.933,
+            399.117,
+            1.697,
+            -140.107,
+            421.968,
+            15.719
+          ],
+          "lens": 1,
+          "match": "photos/mary.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/mary-2.webp",
+              "sourceSHA256": "22f323b600882f41f119f85dda65a9959cf48506401f669b6857953c59b6f5cc"
+            },
+            "night": {
+              "path": "public/visits/mary-2-night.webp",
+              "sourceSHA256": "3fd8432e67ef7c8531f323e03c79be5a5e678cb10c53240f26f8c3f313d177a4"
+            }
+          }
+        },
+        {
+          "angle": 3,
+          "title": "У дверей",
+          "query": "?visit=mary&angle=3",
+          "pose": [
+            -129.108,
+            416.559,
+            1.7,
+            -136.874,
+            419.447,
+            2.777
+          ],
+          "lens": 1,
+          "match": "gallery/mary-door.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/mary-3.webp",
+              "sourceSHA256": "a1d2306ddbcc546501d3f0d2f2a0684d7a63e781304b9ce6a2d31e6f12dc1285"
+            },
+            "night": {
+              "path": "public/visits/mary-3-night.webp",
+              "sourceSHA256": "119632bb68056573b3a335e1817ec75e4167cd549cb775b0c731d207b9a25125"
+            }
+          }
+        },
+        {
+          "angle": 4,
+          "title": "Под двумя башнями",
+          "query": "?visit=mary&angle=4",
+          "pose": [
+            -127.061,
+            412.68,
+            1.7,
+            -140.423,
+            422.214,
+            25.524
+          ],
+          "lens": 1,
+          "match": "gallery/mary-tower.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/mary-4.webp",
+              "sourceSHA256": "b70d4ee2a3f23660b86a3032f90a6803415f0fc32575edf147ff2ae259ee807c"
+            },
+            "night": {
+              "path": "public/visits/mary-4-night.webp",
+              "sourceSHA256": "711fa59d29e98bdabd69cf5d573677fbd66a71ad69889ed1e38b9477b4059ae1"
+            }
+          }
+        },
+        {
+          "angle": 5,
+          "title": "Карниз вблизи",
+          "query": "?visit=mary&angle=5",
+          "pose": [
+            -131.435,
+            420.404,
+            19.734,
+            -134.926,
+            428.935,
+            25.693
+          ],
+          "lens": 1,
+          "match": "gallery/mary-front.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/mary-5.webp",
+              "sourceSHA256": "21fa194b4ce98d9310e80af28dcf0138955f8e784d071d8539e633ee5ce3b2d4"
+            },
+            "night": {
+              "path": "public/visits/mary-5-night.webp",
+              "sourceSHA256": "c066125d128eded5fc3151d400af58e89ced90430b7473907de4ee060aab8ca4"
+            }
+          }
+        }
+      ],
+      "videos": [
+        {
+          "title": "Костёл через ограду · 00:45 угол колонны и карниз, 00:50 обе башни и фронтон",
+          "publisher": "Юрий путешествует · авторский фильм",
+          "url": "https://rutube.ru/video/4028aceb2a8c29cfffc8d5e0efacce1a/?t=45"
+        }
+      ]
+    },
+    {
+      "id": "joseph",
+      "baseHEAD": "6f9429a620d1f908ccf823dc53c2d8d6936d7e00",
+      "identicalCardSHA256": "22d0f0a2c151c42089db8146e7f5140995c165ebf04541f1a2729bbafffd740a",
+      "photos": [
+        {
+          "id": "joseph-herzen",
+          "title": "Подъём по Герцена",
+          "photo": "gallery/joseph-herzen.jpg",
+          "credit": "Чаховіч Уладзіслаў",
+          "year": 2017,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%92%D1%83%D0%BB%D1%96%D1%86%D0%B0_%D0%93%D0%B5%D1%80%D1%86%D1%8D%D0%BD%D0%B0_%282017%29_3.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%92%D1%83%D0%BB%D1%96%D1%86%D0%B0_%D0%93%D0%B5%D1%80%D1%86%D1%8D%D0%BD%D0%B0_%282017%29_3.jpg"
+        },
+        {
+          "id": "joseph-oblique",
+          "title": "Боковая стена за торговыми рядами",
+          "photo": "gallery/joseph-oblique.jpg",
+          "credit": "Ludvig14",
+          "year": 2018,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk_SaintJosephChurch_001_3663.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Minsk_SaintJosephChurch_001_3663.jpg"
+        },
+        {
+          "id": "joseph-monastery",
+          "title": "Монастырский корпус и костёл",
+          "photo": "gallery/joseph-monastery.jpg",
+          "credit": "Ludvig14",
+          "year": 2018,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Minsk_KirillaMefodiya6_001_3691.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/Minsk_KirillaMefodiya6_001_3691.jpg"
+        },
+        {
+          "id": "joseph-rows",
+          "title": "Торговые ряды под зелёной крышей",
+          "photo": "gallery/joseph-rows.jpg",
+          "credit": "Kotjara kamenskaja",
+          "year": 2007,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA%2C_%D0%B2%D1%83.%D0%93%D0%B5%D1%80%D1%86%D1%8D%D0%BD%D0%B0%2C_1.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%D0%9C%D1%96%D0%BD%D1%81%D0%BA%2C_%D0%B2%D1%83.%D0%93%D0%B5%D1%80%D1%86%D1%8D%D0%BD%D0%B0%2C_1.jpg"
+        },
+        {
+          "id": "joseph-facade2021",
+          "title": "Главный фасад до ремонта",
+          "photo": "gallery/joseph-facade2021.jpg",
+          "credit": "R.zabiela",
+          "year": 2021,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D1%81%D1%86%D1%91%D0%BB_%D0%AF%D0%B7%D1%8D%D0%BF%D0%B0._Miensk._St._Joseph_Church-1.jpg",
+          "original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/%D0%9C%D0%B5%D0%BD%D1%81%D0%BA._%D0%9A%D0%B0%D1%81%D1%86%D1%91%D0%BB_%D0%AF%D0%B7%D1%8D%D0%BF%D0%B0._Miensk._St._Joseph_Church-1.jpg"
+        }
+      ],
+      "views": [
+        {
+          "angle": 1,
+          "title": "Подъём по Герцена",
+          "query": "?visit=joseph&angle=1",
+          "pose": [
+            79.4,
+            111.4,
+            1.72,
+            63,
+            158.8,
+            3.1
+          ],
+          "lens": 1,
+          "match": "gallery/joseph-herzen.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/joseph-1.webp",
+              "sourceSHA256": "42f9f6e34acc11242bb82e09ecfe9ecbe0fe0b208489a26bbdd6b0e58c7fda6d"
+            },
+            "night": {
+              "path": "public/visits/joseph-1-night.webp",
+              "sourceSHA256": "bd7ee466a10a7992b3fff9878a7df25ad6b95346da05d881a5c7e922b6925cdc"
+            }
+          }
+        },
+        {
+          "angle": 2,
+          "title": "Без башен",
+          "query": "?visit=joseph&angle=2",
+          "pose": [
+            -54.27,
+            234.64,
+            1.72,
+            -16.2,
+            249.45,
+            12.1
+          ],
+          "lens": 1,
+          "match": "photos/joseph.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/joseph-2.webp",
+              "sourceSHA256": "830e68c1df490e1a6da1b944011833350c22088d346265325ebd2ccc36c4ec4a"
+            },
+            "night": {
+              "path": "public/visits/joseph-2-night.webp",
+              "sourceSHA256": "13ce366fe776dfb897e3c53560ae256f927eb32b36ef154183b1a6859ad8ea62"
+            }
+          }
+        },
+        {
+          "angle": 3,
+          "title": "Фасад прямо",
+          "query": "?visit=joseph&angle=3",
+          "pose": [
+            -46.3,
+            241.66,
+            1.72,
+            -16.2,
+            249.45,
+            12.32
+          ],
+          "lens": 1,
+          "match": "gallery/joseph-facade2021.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/joseph-3.webp",
+              "sourceSHA256": "f54279109a5145bf002f2f52628103693d86c19a9a3b8fa8e8c15f8d794bd893"
+            },
+            "night": {
+              "path": "public/visits/joseph-3-night.webp",
+              "sourceSHA256": "74117ce0a88a600004c77b148e87d3dc6f18b107f20ebc6cb9cbd0831e4469ce"
+            }
+          }
+        },
+        {
+          "angle": 4,
+          "title": "Скаты в три четверти",
+          "query": "?visit=joseph&angle=4",
+          "pose": [
+            -63,
+            282.8,
+            1.72,
+            -9.8,
+            254.7,
+            10.4
+          ],
+          "lens": 1,
+          "match": "gallery/joseph-oblique.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/joseph-4.webp",
+              "sourceSHA256": "d870d05e859acba98c22261f9d27587d8f3a731e64e1d6d593cdbb0af4e0b8b2"
+            },
+            "night": {
+              "path": "public/visits/joseph-4-night.webp",
+              "sourceSHA256": "5eaad6b72504b935a89ebcd293513e28263f4dca25d209282b2eb0e4246a56de"
+            }
+          }
+        },
+        {
+          "angle": 5,
+          "title": "У портала",
+          "query": "?visit=joseph&angle=5",
+          "pose": [
+            -28.9,
+            246.14,
+            1.72,
+            -16.9,
+            249.28,
+            3.81
+          ],
+          "lens": 1,
+          "match": "photos/joseph.jpg",
+          "compareCrop": "gallery/joseph-portal.jpg",
+          "posters": {
+            "day": {
+              "path": "public/visits/joseph-5.webp",
+              "sourceSHA256": "2ecfb6119c860811cb02f0d7dd7407f7551ab94d4f11068d72c8e6b781592181"
+            },
+            "night": {
+              "path": "public/visits/joseph-5-night.webp",
+              "sourceSHA256": "c4349e55aaa57d7a47950368beb1753d5de98fe478f5f919ffe445e45ca382c6"
+            }
+          }
+        },
+        {
+          "angle": 6,
+          "title": "В сторону бывшего монастыря",
+          "query": "?visit=joseph&angle=6",
+          "pose": [
+            -41.13,
+            238.1,
+            1.72,
+            -19.2,
+            233.8,
+            6.82
+          ],
+          "lens": 1,
+          "match": "gallery/joseph-monastery.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/joseph-6.webp",
+              "sourceSHA256": "cfd8fd1b2f5df44a69ce259c2c5955e3ddcb7cb51633d30809d92db8e59ee1b9"
+            },
+            "night": {
+              "path": "public/visits/joseph-6-night.webp",
+              "sourceSHA256": "f63258fce2a86bbcacf9bba846673d35fcc568d13414c9d81796d8447a65e57d"
+            }
+          }
+        },
+        {
+          "angle": 7,
+          "title": "Поворот у торговых рядов",
+          "query": "?visit=joseph&angle=7",
+          "pose": [
+            -61,
+            298.8,
+            1.72,
+            -12,
+            274.5,
+            6.9
+          ],
+          "lens": 1,
+          "match": "gallery/joseph-rows.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/joseph-7.webp",
+              "sourceSHA256": "b5219000183201ce2d28c218a5d4e4d654befc5be5cb56e4af48cf86f93845fc"
+            },
+            "night": {
+              "path": "public/visits/joseph-7-night.webp",
+              "sourceSHA256": "1829af34a5efd2b9780eebfb8478d77fbb68b7f5f5624d9cc79c3dab9a92e11c"
+            }
+          }
+        }
+      ],
+      "videos": [
+        {
+          "title": "11:52 · округлый фронтон и малый осевой проём. В 12:04 камера уже смотрит на другое здание.",
+          "publisher": "Бытовая космическая операция · прогулка 20.06.2026",
+          "url": "https://rutube.ru/video/4be80f1ec3bec7184246660bbffe3280/?t=712"
+        },
+        {
+          "title": "13:11 · отдельная глава об улице Герцена. Это не запись непрерывного пути к костёлу.",
+          "publisher": "Бытовая космическая операция",
+          "url": "https://rutube.ru/video/4be80f1ec3bec7184246660bbffe3280/?t=791"
+        }
+      ]
+    },
+    {
+      "id": "vankovich",
+      "baseHEAD": "723b4b6b3ec61b7139e38c5f4f0a18de9f013cdf",
+      "identicalCardSHA256": "804f2b7789f6d11e7adb9c47fdbff6a1a890ebe5548182a77ed1045b350b6dd1",
+      "photos": [
+        {
+          "id": "vank-gate",
+          "title": "Граница усадьбы",
+          "photo": "gallery/vank-gate.jpg",
+          "credit": "Чаховіч Уладзіслаў",
+          "date": "2020-04-07",
+          "year": 2020,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%86%D0%BD%D1%82%D1%8D%D1%80%D0%BD%D0%B0%D1%86%D1%8B%D1%8F%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F,_%D0%BA%D1%80%D0%B0%D1%81%D0%B0%D0%B2%D1%96%D0%BA_2020_(18).jpg"
+        },
+        {
+          "id": "vank-setback",
+          "title": "Уличный вход",
+          "photo": "gallery/vank-setback.jpg",
+          "credit": "Чаховіч Уладзіслаў",
+          "date": "2020-04-07",
+          "year": 2020,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%86%D0%BD%D1%82%D1%8D%D1%80%D0%BD%D0%B0%D1%86%D1%8B%D1%8F%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F,_%D0%BA%D1%80%D0%B0%D1%81%D0%B0%D0%B2%D1%96%D0%BA_2020_(19).jpg"
+        },
+        {
+          "id": "vank-side",
+          "title": "Вдоль портика",
+          "photo": "gallery/vank-side.jpg",
+          "credit": "Чаховіч Уладзіслаў",
+          "date": "2019-08-31",
+          "year": 2019,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%92%D0%B5%D1%80%D1%85%D0%BD%D1%96_%D0%B3%D0%BE%D1%80%D0%B0%D0%B4_(%D0%B6%D0%BD%D1%96%D0%B2%D0%B5%D0%BD%D1%8C_2019)_(16).jpg"
+        },
+        {
+          "id": "vank-detail",
+          "title": "Вход прямо перед нами",
+          "photo": "gallery/vank-detail.jpg",
+          "credit": "This is Andy",
+          "date": "2018-01-04",
+          "year": 2018,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA,_%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0,_33%D0%B0_(1).jpg"
+        },
+        {
+          "id": "vank-front",
+          "title": "Дом из сада",
+          "photo": "gallery/vank-front.jpg",
+          "credit": "Zala",
+          "date": "2018-09-20",
+          "year": 2018,
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Mi%C5%84sk_Dw%C3%B3r_Wa%C5%84kowicz%C3%B3w_01.jpg"
+        }
+      ],
+      "views": [
+        {
+          "angle": 1,
+          "title": "С Интернациональной",
+          "query": "?visit=vankovich&angle=1",
+          "pose": [
+            240.538,
+            265.963,
+            1.7,
+            241.186,
+            261.911,
+            1.55
+          ],
+          "lens": 1,
+          "match": "gallery/vank-setback.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/vankovich-1.webp",
+              "sourceSHA256": "55bde70c8b4e3565fa03eca08447babb137000c440124497fa7064018dd55ef0"
+            },
+            "night": {
+              "path": "public/visits/vankovich-1-night.webp",
+              "sourceSHA256": "e7bc50045f9a0bb90c07fd8abbd30985a7ca29fe6aa4b863b32e05fd20627a90"
+            }
+          }
+        },
+        {
+          "angle": 2,
+          "title": "По участку",
+          "query": "?visit=vankovich&angle=2",
+          "pose": [
+            228.259,
+            239.035,
+            1.7,
+            206.654,
+            223.708,
+            3.7
+          ],
+          "lens": 1,
+          "match": "gallery/vank-front.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/vankovich-2.webp",
+              "sourceSHA256": "ff23a089ea29e8dd17424ada65d623f6717a0043d4eddaa54486291bcf762fdd"
+            },
+            "night": {
+              "path": "public/visits/vankovich-2-night.webp",
+              "sourceSHA256": "aac00285c8304dbd63e8e6c87513c8a9dc4d7fbcdbe2bcf04cda82375117192e"
+            }
+          }
+        },
+        {
+          "angle": 3,
+          "title": "Вдоль колонн",
+          "query": "?visit=vankovich&angle=3",
+          "pose": [
+            203.777,
+            235.083,
+            1.65,
+            205.068,
+            225.65,
+            3.65
+          ],
+          "lens": 1,
+          "match": "gallery/vank-side.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/vankovich-3.webp",
+              "sourceSHA256": "4e6bc9d71b8343f5cefade07fac7e6e9dc2527a2d395ce1901d96790a7c301e2"
+            },
+            "night": {
+              "path": "public/visits/vankovich-3-night.webp",
+              "sourceSHA256": "8e97271e7933114da0a9b59e1b06027910971896cb6eb5a8e4df3711ce445804"
+            }
+          }
+        },
+        {
+          "angle": 4,
+          "title": "Полукруглый свет",
+          "query": "?visit=vankovich&angle=4",
+          "pose": [
+            210.01,
+            226.927,
+            1.67,
+            208.061,
+            225.058,
+            5.64
+          ],
+          "lens": 1,
+          "match": "gallery/vank-detail.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/vankovich-4.webp",
+              "sourceSHA256": "44a0b564ae61de9e134f143cada74a18ae92536a32f90f2c949d9d2729b106b4"
+            },
+            "night": {
+              "path": "public/visits/vankovich-4-night.webp",
+              "sourceSHA256": "62e07d97a6fa55a6888547dfea07b62f0c505c0edcca0631a351930023f4ab1b"
+            }
+          }
+        },
+        {
+          "angle": 5,
+          "title": "Наличник и свес",
+          "query": "?visit=vankovich&angle=5",
+          "pose": [
+            217.631,
+            220.936,
+            1.69,
+            212.398,
+            217.578,
+            3.65
+          ],
+          "lens": 1,
+          "match": "gallery/vank-side.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/vankovich-5.webp",
+              "sourceSHA256": "3d17070ca46366acf8b370d021e8edb9bc2582960e9b5cc4af6753c65b25ba15"
+            },
+            "night": {
+              "path": "public/visits/vankovich-5-night.webp",
+              "sourceSHA256": "f7bc54c31edd927ceaf81fe297391e165f412eeef3ca09d5b2c9ac00bbc77028"
+            }
+          }
+        },
+        {
+          "angle": 6,
+          "title": "Назад к улице",
+          "query": "?visit=vankovich&angle=6",
+          "pose": [
+            234.073,
+            253.484,
+            1.69,
+            241.831,
+            262.731,
+            1.45
+          ],
+          "lens": 1,
+          "match": "gallery/vank-gate.jpg",
+          "compareCrop": null,
+          "posters": {
+            "day": {
+              "path": "public/visits/vankovich-6.webp",
+              "sourceSHA256": "6cc05d7dd6d2c73142fe3666f93cc2456bf27a86b52d8e4043b4f62774b31534"
+            },
+            "night": {
+              "path": "public/visits/vankovich-6-night.webp",
+              "sourceSHA256": "87bc2f40bc71ebf55f6c935f5f01eb489509f85ad82c8d1cb0fb7ea47a1ad3c4"
+            }
+          }
+        }
+      ],
+      "videos": [
+        {
+          "title": "01:41 · подход к дому; 01:45 · поворот вдоль газона и дерева",
+          "publisher": "EVA Beauty · авторская прогулка, 3 мая 2026",
+          "url": "https://rutube.ru/video/b2379406d65f658ccfbf9e1418932250/?t=101"
+        }
+      ]
+    }
+  ]
+}

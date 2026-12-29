@@ -1,0 +1,248 @@
+{
+  "limited": false,
+  "profile": "390-static",
+  "size": [
+    390,
+    844
+  ],
+  "sha256": "202c97caa3bcc864cba9d7ba792a7e1c31ffa18d7eb3d2171183ad04ab9633a1",
+  "fileBytes": 5393425,
+  "comparisons": [
+    {
+      "visit": "freedom",
+      "angle": 1,
+      "credit": "Два здания с тротуара"
+    },
+    {
+      "visit": "freedom",
+      "angle": 2,
+      "credit": "Портик Ратуши"
+    },
+    {
+      "visit": "freedom",
+      "angle": 3,
+      "credit": "Гостиный двор"
+    },
+    {
+      "visit": "freedom",
+      "angle": 4,
+      "credit": "На высоте циферблатов"
+    },
+    {
+      "visit": "freedom",
+      "angle": 5,
+      "credit": "Площадь Свободы"
+    },
+    {
+      "visit": "gostiny-dvor",
+      "angle": 1,
+      "credit": "Корпуса у площади"
+    },
+    {
+      "visit": "gostiny-dvor",
+      "angle": 2,
+      "credit": "Четыре колонны"
+    },
+    {
+      "visit": "gostiny-dvor",
+      "angle": 3,
+      "credit": "Угол у Ратуши"
+    },
+    {
+      "visit": "gostiny-dvor",
+      "angle": 4,
+      "credit": "Торговый фасад № 4 с другого тротуара"
+    },
+    {
+      "visit": "gostiny-dvor",
+      "angle": 5,
+      "credit": "Вдоль витрин ночью"
+    },
+    {
+      "visit": "holy-spirit",
+      "angle": 1,
+      "credit": "С площади Свободы"
+    },
+    {
+      "visit": "holy-spirit",
+      "angle": 2,
+      "credit": "С берега Свислочи"
+    },
+    {
+      "visit": "holy-spirit",
+      "angle": 3,
+      "credit": "Фасад с мощёной площади · 2018"
+    },
+    {
+      "visit": "holy-spirit",
+      "angle": 4,
+      "credit": "Сбоку от собора"
+    },
+    {
+      "visit": "holy-spirit",
+      "angle": 5,
+      "credit": "Крыльцо и площадка · 2011"
+    },
+    {
+      "visit": "mary",
+      "angle": 1,
+      "credit": "Ратуша и костёл"
+    },
+    {
+      "visit": "mary",
+      "angle": 2,
+      "credit": "Костёл Девы Марии"
+    },
+    {
+      "visit": "mary",
+      "angle": 3,
+      "credit": "Вход под балконом"
+    },
+    {
+      "visit": "mary",
+      "angle": 4,
+      "credit": "Вверх между башнями"
+    },
+    {
+      "visit": "mary",
+      "angle": 5,
+      "credit": "Ближний угол колокольного яруса"
+    },
+    {
+      "visit": "joseph",
+      "angle": 1,
+      "credit": "Подъём по Герцена"
+    },
+    {
+      "visit": "joseph",
+      "angle": 2,
+      "credit": "Костёл Святого Иосифа"
+    },
+    {
+      "visit": "joseph",
+      "angle": 3,
+      "credit": "Главный фасад до ремонта"
+    },
+    {
+      "visit": "joseph",
+      "angle": 4,
+      "credit": "Боковая стена за торговыми рядами"
+    },
+    {
+      "visit": "joseph",
+      "angle": 5,
+      "credit": "Костёл Святого Иосифа"
+    },
+    {
+      "visit": "joseph",
+      "angle": 6,
+      "credit": "Монастырский корпус и костёл"
+    },
+    {
+      "visit": "joseph",
+      "angle": 7,
+      "credit": "Торговые ряды под зелёной крышей"
+    },
+    {
+      "visit": "vankovich",
+      "angle": 1,
+      "credit": "Уличный вход"
+    },
+    {
+      "visit": "vankovich",
+      "angle": 2,
+      "credit": "Дом из сада"
+    },
+    {
+      "visit": "vankovich",
+      "angle": 3,
+      "credit": "Вдоль портика"
+    },
+    {
+      "visit": "vankovich",
+      "angle": 4,
+      "credit": "Вход прямо перед нами"
+    },
+    {
+      "visit": "vankovich",
+      "angle": 5,
+      "credit": "Вдоль портика"
+    },
+    {
+      "visit": "vankovich",
+      "angle": 6,
+      "credit": "Граница усадьбы"
+    }
+  ],
+  "transitions": [
+    {
+      "path": "walk→visit→photo→same visit→walk",
+      "url": "offline/index.html?walk=preview-upper-town#town-hall",
+      "title": "Минская ратуша",
+      "metres": "0"
+    }
+  ],
+  "screens": [
+    "390-static-walk.jpg",
+    "390-static-map.jpg",
+    "390-static-freedom-1-day.jpg",
+    "390-static-freedom-1-day-no-labels.jpg",
+    "390-static-freedom-1-night-no-labels.jpg",
+    "390-static-freedom-1-night.jpg",
+    "390-static-freedom-5-day.jpg",
+    "390-static-freedom-5-day-no-labels.jpg",
+    "390-static-freedom-5-night-no-labels.jpg",
+    "390-static-freedom-5-night.jpg",
+    "390-static-gostiny-dvor-1-day.jpg",
+    "390-static-gostiny-dvor-1-day-no-labels.jpg",
+    "390-static-gostiny-dvor-1-night-no-labels.jpg",
+    "390-static-gostiny-dvor-1-night.jpg",
+    "390-static-gostiny-dvor-5-day.jpg",
+    "390-static-gostiny-dvor-5-day-no-labels.jpg",
+    "390-static-gostiny-dvor-5-night-no-labels.jpg",
+    "390-static-gostiny-dvor-5-night.jpg",
+    "390-static-holy-spirit-1-day.jpg",
+    "390-static-holy-spirit-1-day-no-labels.jpg",
+    "390-static-holy-spirit-1-night-no-labels.jpg",
+    "390-static-holy-spirit-1-night.jpg",
+    "390-static-holy-spirit-5-day.jpg",
+    "390-static-holy-spirit-5-day-no-labels.jpg",
+    "390-static-holy-spirit-5-night-no-labels.jpg",
+    "390-static-holy-spirit-5-night.jpg",
+    "390-static-mary-1-day.jpg",
+    "390-static-mary-1-day-no-labels.jpg",
+    "390-static-mary-1-night-no-labels.jpg",
+    "390-static-mary-1-night.jpg",
+    "390-static-mary-5-day.jpg",
+    "390-static-mary-5-day-no-labels.jpg",
+    "390-static-mary-5-night-no-labels.jpg",
+    "390-static-mary-5-night.jpg",
+    "390-static-joseph-1-day.jpg",
+    "390-static-joseph-1-day-no-labels.jpg",
+    "390-static-joseph-1-night-no-labels.jpg",
+    "390-static-joseph-1-night.jpg",
+    "390-static-joseph-7-day.jpg",
+    "390-static-joseph-7-day-no-labels.jpg",
+    "390-static-joseph-7-night-no-labels.jpg",
+    "390-static-joseph-7-night.jpg",
+    "390-static-vankovich-1-day.jpg",
+    "390-static-vankovich-1-day-no-labels.jpg",
+    "390-static-vankovich-1-night-no-labels.jpg",
+    "390-static-vankovich-1-night.jpg",
+    "390-static-vankovich-6-day.jpg",
+    "390-static-vankovich-6-day-no-labels.jpg",
+    "390-static-vankovich-6-night-no-labels.jpg",
+    "390-static-vankovich-6-night.jpg"
+  ],
+  "errors": [],
+  "walkMetrics": {
+    "frameP95Ms": 16.700000000000273,
+    "drawCallsPerFrame": 0,
+    "frameSamples": 80,
+    "firstVisibleControlMs": 1720.8999999999069,
+    "v8HeapBytes": 20501996
+  },
+  "firstStop": "Минская ратуша",
+  "search": "Гостиный двор\nпл. Свободы, 4",
+  "status": "passed"
+}

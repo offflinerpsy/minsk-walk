@@ -1,0 +1,18 @@
+{
+  "limited": true,
+  "profile": "390-webgl",
+  "size": [
+    390,
+    844
+  ],
+  "sha256": "54a7730ec1f9725d758332c317368aad61ab873abd0f2cf9eda41ff28ef9e53d",
+  "fileBytes": 5393400,
+  "comparisons": [],
+  "transitions": [],
+  "screens": [
+    "390-webgl-last-state.jpg"
+  ],
+  "errors": [],
+  "status": "blocked",
+  "failedAt": "offline/index.html?walk=preview-upper-town#town-hall: Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#trailPanel\") to be visible\n"
+}
