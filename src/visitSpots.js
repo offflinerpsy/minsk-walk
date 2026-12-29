@@ -4,6 +4,7 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  "minsk-planetarium": {"1": [{"to": 10, "label": "За кроной", "at": [1086, 289.2, 5.8]}], "2": [{"to": 8, "label": "Лестница", "at": [1088.4, 273.15, 6.2]}], "3": [{"to": 4, "label": "Фойе", "at": [1086.9, 308.5, 5.8]}], "4": [{"to": 5, "label": "К порогу", "at": [1084.445, 288.8092, 1.5]}], "5": [{"to": 9, "label": "С юга", "at": [1084.445, 288.8092, 0.82]}], "6": [{"to": 5, "label": "Ко входу", "at": [1088.9719, 295.7671, 2.5]}], "7": [{"to": 2, "label": "Витраж", "at": [1088.4, 273.15, 8.6]}], "8": [{"to": 7, "label": "Купол", "at": [1088.4, 273.15, 4.5]}], "9": [{"to": 6, "label": "Остекление", "at": [1084.445, 288.8092, 1.06]}], "10": [{"to": 2, "label": "К башне", "at": [1088.4,273.15,7.6]}]},
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },

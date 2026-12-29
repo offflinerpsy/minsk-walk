@@ -465,5 +465,29 @@
     "photoCollection": "https://commons.wikimedia.org/wiki/Category:Opera_and_Ballet_Theatre,_Minsk",
     "photoTitle": "Minsk ParizhskoyKommuny1 001 4213.jpg",
     "photoAlt": "Центральный вход, широкая лестница и ступенчатый силуэт Большого театра."
+  },
+  {
+    "id": "minsk-planetarium",
+    "title": "Планетарий и обсерватория",
+    "lat": 53.90421653189578,
+    "lon": 27.573555555555554,
+    "address": "Парк Горького, ул. Фрунзе, 2",
+    "district": "Парк Горького",
+    "text": "В низком здании небо показывают на экране, в высокой башне на него смотрят через телескоп. Это прогулка снаружи. Учреждение сообщало о модернизации и не подтверждало доступ внутрь на дату картографической основы.",
+    "sources": [
+      "https://planetarium.by/about-us/",
+      "https://minsknews.by/teleskop-vernulsya-na-mesto-kupol-vrashhaetsya-na-360-kak-obnovili-minskij-planetarij-i-observatoriyu/"
+    ],
+    "photo": "photos/minsk-planetarium.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Planetarium.jpg",
+    "photoCredit": "Hanna Zelenko · CC BY-SA 3.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoTitle": "Belarus-Minsk-Planetarium.jpg",
+    "photoAlt": "Архив 02.07.2005: чешуйчатый купол над низким остеклённым фойе.",
+    "aliases": [
+      "Мінскі планетарый",
+      "обсерватория",
+      "звёздный зал"
+    ]
   }
 ]

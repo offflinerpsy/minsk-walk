@@ -1,0 +1,72 @@
+{
+  "buildSha256": "eb2ab3f1349f93cfa52c868b7002b1a0a2e7c4d63bb73f1f4d426657de8b5795",
+  "offlineBytes": 51443641,
+  "profiles": [
+    {
+      "kind": "webgl",
+      "viewport": [
+        390,
+        844
+      ],
+      "comparisons": 30,
+      "markersPointerAndKeyboard": 30,
+      "turnAndRestore": 1,
+      "routeReturnDelta": 0.0,
+      "search": true,
+      "map": true,
+      "network": "blocked outside loopback",
+      "report": "docs/evidence/minsk-planetarium/browser/webgl-390x844.json"
+    },
+    {
+      "kind": "webgl",
+      "viewport": [
+        1350,
+        875
+      ],
+      "comparisons": 30,
+      "markersPointerAndKeyboard": 30,
+      "turnAndRestore": 1,
+      "routeReturnDelta": 0.0,
+      "search": true,
+      "map": true,
+      "network": "blocked outside loopback",
+      "report": "docs/evidence/minsk-planetarium/browser/webgl-1350x875.json"
+    },
+    {
+      "kind": "fallback",
+      "viewport": [
+        390,
+        844
+      ],
+      "comparisons": 30,
+      "markersPointerAndKeyboard": 30,
+      "turnAndRestore": 1,
+      "routeReturnDelta": 0,
+      "search": true,
+      "map": true,
+      "network": "blocked outside loopback",
+      "report": "docs/evidence/minsk-planetarium/browser/fallback-390x844.json"
+    },
+    {
+      "kind": "fallback",
+      "viewport": [
+        1350,
+        875
+      ],
+      "comparisons": 30,
+      "markersPointerAndKeyboard": 30,
+      "turnAndRestore": 1,
+      "routeReturnDelta": 0,
+      "search": true,
+      "map": true,
+      "network": "blocked outside loopback",
+      "report": "docs/evidence/minsk-planetarium/browser/fallback-1350x875.json"
+    }
+  ],
+  "comparisons": 120,
+  "restoredRoutes": 4,
+  "visitRenderFiles": 30,
+  "walkingPostcards": 18,
+  "mainStopPostcards": 6,
+  "sources": "docs/minsk-planetarium-photos.json"
+}

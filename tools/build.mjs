@@ -18,6 +18,9 @@ for (const asset of visitAssets)
 
 for (let f of [
   ...visitAssets,
+  ...visits.filter(v=>v.duskFrames).flatMap(v=>v.views.map((_,i)=>'visits/'+v.id+'-'+(i+1)+'-dusk.webp')),
+  ...tracks.filter(t=>visits.some(v=>v.duskFrames&&v.walk===t.key)).flatMap(t=>t.stops.map(s=>t.frame(s)+'-dusk.webp')),
+  ...visits.filter(v=>v.duskFrames).flatMap(v=>['street','views'].map(k=>'dusk/'+k+'/'+v.id+'.jpg')),
   ...tracks.flatMap((t) => t.stops.flatMap((s) => [t.frame(s) + '.webp', t.frame(s) + '-night.webp'])),
   ...gallery.map((p) => p.photo),
   ...shots.flatMap((s) => [shotImage(s, false), shotImage(s, true)]),

@@ -1,0 +1,30 @@
+{
+  "sourceDigest": {
+    "parkGeo": "069ba7f22509355e75b104c12ee72764a471c748522b213529d3098a8bfe95ad",
+    "planetariumGeo": "57b34311f176254885f8be4664c4b4c6ac9e08d90b5ce68ce9aed353feee3e5f"
+  },
+  "path": [
+    [
+      1087.7,
+      244.1
+    ],
+    [
+      1081.4,
+      248.8
+    ],
+    [
+      1083.3,
+      255.3
+    ]
+  ],
+  "floorMaxDeltaM": 0,
+  "probes": 6012,
+  "blocked": 0,
+  "offsets": [
+    -0.35,
+    0,
+    0.35
+  ],
+  "floorAtJoin": 7.805599999999998,
+  "eyeWorldY": 9.575599999999998
+}

@@ -1,0 +1,332 @@
+{
+  "id": "minsk-planetarium",
+  "duskFrames": true,
+  "walk": "minsk-planetarium",
+  "intro": "В низком здании небо показывают на экране, в высокой башне на него смотрят через телескоп. Это прогулка снаружи. Учреждение сообщало о модернизации и не подтверждало доступ внутрь на дату картографической основы.",
+  "chapters": [
+    {
+      "title": "Почему здесь два здания",
+      "text": "В низком здании небо показывают на экране, в высокой башне на него смотрят через телескоп. Это прогулка снаружи. Учреждение сообщало о модернизации и не подтверждало доступ внутрь на дату картографической основы.",
+      "source": 0
+    },
+    {
+      "title": "Окно в космос",
+      "text": "Под широким куполом находится зал проекций. У башни другая задача: щель в подвижном куполе открывает телескопу настоящий участок неба. Поворачивая металлическую оболочку, наблюдатель совмещает щель с направлением трубы.",
+      "source": 1
+    },
+    {
+      "title": "Что изменилось в 2026 году",
+      "text": "После модернизации сохранились круглый объём и винтовая лестница башни, но купол заменили алюминиевой конструкцией с электроприводом. Снаружи обращают на себя внимание обновлённые витражи. У планетария заново облицевали купол и часть стены. В ноябре открытие для посетителей ещё только планировали на 2027 год.",
+      "source": 2
+    }
+  ],
+  "sources": [
+    {
+      "title": "Минский планетарий: о проекторе и телескопе",
+      "url": "https://planetarium.by/about-us/"
+    },
+    {
+      "title": "Обсерватория: наблюдения и реконструкция",
+      "url": "https://observatory.planetarium.by/"
+    },
+    {
+      "title": "Минск-Новости: выезд на объект, 28.11.2026",
+      "url": "https://minsknews.by/teleskop-vernulsya-na-mesto-kupol-vrashhaetsya-na-360-kak-obnovili-minskij-planetarij-i-observatoriyu/"
+    },
+    {
+      "title": "Минскстрой: ход работ, 28.10.2026",
+      "url": "https://t.me/minskstroybelarus/9698"
+    },
+    {
+      "title": "Минский планетарий: что такое планетарий и чем отличается обсерватория",
+      "url": "https://planetarium.by/faq/"
+    }
+  ],
+  "videos": [
+    {
+      "title": "01:20–01:26 · Купол и низкая крыша до ремонта",
+      "publisher": "Добрай раніцы, Беларусь · 25.05.2025",
+      "url": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=80s"
+    },
+    {
+      "title": "01:28–01:32 · Два яруса обсерватории и подход",
+      "publisher": "Добрай раніцы, Беларусь · 25.05.2025",
+      "url": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=88s"
+    },
+    {
+      "title": "02:18 · Вход и витражи фойе до ремонта",
+      "publisher": "Добрай раніцы, Беларусь · 25.05.2025",
+      "url": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=138s"
+    }
+  ],
+  "photos": [
+    {
+      "photo": "gallery/minsk-observatory.jpg",
+      "title": "Башня в 2005 году",
+      "alt": "Архив: цилиндрическая башня со щелью в куполе и винтовой лестницей.",
+      "caption": "Снято до модернизации; старые цветные панели не перенесены в современную модель.",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Educational_Observatory.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "license": "CC BY-SA 3.0",
+      "credit": "Hanna Zelenko",
+      "year": "02.07.2005"
+    },
+    {
+      "photo": "gallery/minsk-planetarium-stair.jpg",
+      "title": "Спираль и витражи",
+      "alt": "Угол с началом винтового подъёма слева и двумя уровнями окон.",
+      "caption": "Угол с началом винтового подъёма слева и двумя уровнями окон. Вид до модернизации.",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_01.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "credit": "Andrej Hurynovič",
+      "year": "04.04.2021"
+    },
+    {
+      "photo": "gallery/minsk-planetarium-tower.jpg",
+      "title": "Ширина верхнего яруса",
+      "alt": "Видна разница диаметров и ограждение площадки.",
+      "caption": "Видна разница диаметров и ограждение площадки. Вид до модернизации.",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_03.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "credit": "Andrej Hurynovič",
+      "year": "04.04.2021"
+    },
+    {
+      "photo": "gallery/minsk-planetarium-tower-park.jpg",
+      "title": "Башня за деревьями",
+      "alt": "Вид сбоку с парковой дорожки, без скрытия реальных деревьев на фотографии.",
+      "caption": "Вид сбоку с парковой дорожки, без скрытия реальных деревьев на фотографии. Вид до модернизации.",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_04.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "credit": "Andrej Hurynovič",
+      "year": "04.04.2021"
+    },
+    {
+      "photo": "gallery/minsk-planetarium-foyer.jpg",
+      "title": "Кромка фойе",
+      "alt": "Облицовка торца, вынос плоской кровли и длинная полоса окон.",
+      "caption": "Облицовка торца, вынос плоской кровли и длинная полоса окон. Вид до модернизации.",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_01.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "credit": "Andrej Hurynovič",
+      "year": "04.04.2021"
+    },
+    {
+      "photo": "gallery/minsk-planetarium-hall.jpg",
+      "title": "Силуэт звёздного зала",
+      "alt": "Круглая задняя стена с окнами, купол и соседняя плоская крыша.",
+      "caption": "Круглая задняя стена с окнами, купол и соседняя плоская крыша. Вид до модернизации.",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Planetarium_02.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "credit": "Andrej Hurynovič",
+      "year": "04.04.2021"
+    }
+  ],
+  "views": [
+    {
+      "title": "Два силуэта",
+      "detail": "С развилки верх башни частично перекрывает крона. На следующем изгибе оба объёма распадаются на два силуэта: высокий колпак обсерватории и широкий купол зала.",
+      "pose": [
+        1081.4,
+        248.8,
+        1.77,
+        1086,
+        289.2,
+        5.8
+      ],
+      "match": "gallery/minsk-planetarium-tower-park.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Офлайн: Andrej Hurynovič, 04.04.2021, до модернизации. Сравнивайте указанную деталь, а не цвет новой облицовки или точку съёмки.",
+      "reference": {
+        "url": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
+        "label": "Фотодеталь 2026 · нужна сеть",
+        "note": "Репортаж Ирины Малиновской, «Минск-Новости». Ракурс и сезон не полностью совпадают."
+      }
+    },
+    {
+      "title": "Круглая башня",
+      "detail": "Внизу тянутся высокие стёкла. Над ними выступает пояс наблюдательной площадки, ещё выше находится отдельный поворотный купол.",
+      "pose": [
+        1062.3,
+        281.7,
+        1.77,
+        1088.4,
+        273.15,
+        6.2
+      ],
+      "match": "gallery/minsk-planetarium-tower.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Офлайн: Andrej Hurynovič, 04.04.2021, до модернизации. Сравнивайте указанную деталь, а не цвет новой облицовки или точку съёмки.",
+      "reference": {
+        "url": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya12-kopiya.jpg",
+        "label": "Фотодеталь 2026 · нужна сеть",
+        "note": "Репортаж Ирины Малиновской, «Минск-Новости». Ракурс и сезон не полностью совпадают."
+      }
+    },
+    {
+      "title": "Купол звёздного зала",
+      "detail": "С этой стороны видно, как выпуклая кровля поднимается над низким корпусом. Сравните контур с архивом, а облицовку — с репортажем после замены покрытия.",
+      "pose": [
+        1063.7,
+        295.2,
+        1.77,
+        1086.9,
+        308.5,
+        5.8
+      ],
+      "match": "gallery/minsk-planetarium-hall.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Офлайн: Andrej Hurynovič, 04.04.2021, до модернизации. Сравнивайте указанную деталь, а не цвет новой облицовки или точку съёмки.",
+      "reference": {
+        "url": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+        "label": "Фотодеталь 2026 · нужна сеть",
+        "note": "Репортаж Ирины Малиновской, «Минск-Новости». Ракурс и сезон не полностью совпадают."
+      }
+    },
+    {
+      "title": "К входу с севера",
+      "detail": "Видна линия остекления под выносом кровли. При подходе с севера дверь ещё под углом; следующий ракурс показывает её нижний край.",
+      "pose": [
+        1081.1,
+        279.3,
+        1.77,
+        1084.445,
+        288.8092,
+        1.5
+      ],
+      "match": "gallery/minsk-planetarium-foyer.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Офлайн: Andrej Hurynovič, 04.04.2021, до модернизации. Сравнивайте указанную деталь, а не цвет новой облицовки или точку съёмки.",
+      "reference": {
+        "url": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+        "label": "Фотодеталь 2026 · нужна сеть",
+        "note": "Репортаж показывает обновлённый корпус, но не подтверждает точное положение порога. Деталь до ремонта — на отдельной открытой фотографии."
+      }
+    },
+    {
+      "title": "У входа",
+      "detail": "Здесь видны кромка порога и переплёты. Модель передаёт переход от дорожки к зданию, но не подтверждает число ступеней после реконструкции.",
+      "pose": [
+        1083.3,
+        283.4,
+        1.77,
+        1084.445,
+        288.8092,
+        0.82
+      ],
+      "match": "gallery/minsk-planetarium-foyer.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Офлайн: Andrej Hurynovič, 04.04.2021, до модернизации. Сравнивайте указанную деталь, а не цвет новой облицовки или точку съёмки.",
+      "reference": {
+        "url": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=138s",
+        "label": "Вход в 2025 · нужна сеть",
+        "note": "Кадр издателя с 02:18; не подтверждает состояние порога после модернизации."
+      }
+    },
+    {
+      "title": "Вдоль боковой стены",
+      "detail": "С дорожки посмотрите вдоль боковой стены. Скруглённый барабан выступает за стеклянную плоскость фойе и заслоняет её по мере движения.",
+      "pose": [
+        1100.6,
+        310.7,
+        1.77,
+        1088.9719,
+        295.7671,
+        2.5
+      ],
+      "match": "gallery/minsk-planetarium-hall.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Офлайн: Andrej Hurynovič, 04.04.2021, до модернизации. Сравнивайте указанную деталь, а не цвет новой облицовки или точку съёмки.",
+      "reference": {
+        "url": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya15-kopiya.jpg",
+        "label": "Фотодеталь 2026 · нужна сеть",
+        "note": "В репортаже 2026 года видна округлая стена с группами окон; сравниваем её с состоянием в 2021 году, не со строительными лесами."
+      }
+    },
+    {
+      "title": "Обратный взгляд на башню",
+      "detail": "У обсерватории узкая вертикальная полоса разделяет части нового металлического купола. Сравните её с архивной фотографией, не принимая старую отделку за современную.",
+      "pose": [
+        1085.4,
+        286.7,
+        1.77,
+        1088.4,
+        273.15,
+        8.6
+      ],
+      "match": "gallery/minsk-planetarium-stair.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Офлайн: Andrej Hurynovič, 04.04.2021, до модернизации. Сравнивайте указанную деталь, а не цвет новой облицовки или точку съёмки.",
+      "reference": {
+        "url": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
+        "label": "Фотодеталь 2026 · нужна сеть",
+        "note": "Репортаж Ирины Малиновской, «Минск-Новости». Ракурс и сезон не полностью совпадают."
+      }
+    },
+    {
+      "title": "Лестница и граница визита",
+      "detail": "Винтовой подъём снаружи ведёт к верхней площадке. Разрешения подниматься из этого вида не следует: остаёмся на парковой дорожке.",
+      "pose": [
+        1073.8,
+        264.8,
+        1.77,
+        1088.4,
+        273.15,
+        4.5
+      ],
+      "match": "gallery/minsk-planetarium-tower.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Офлайн: Andrej Hurynovič, 04.04.2021, до модернизации. Сравнивайте указанную деталь, а не цвет новой облицовки или точку съёмки.",
+      "reference": {
+        "url": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya21-kopiya.jpg",
+        "label": "Фотодеталь 2026 · нужна сеть",
+        "note": "Репортаж Ирины Малиновской, «Минск-Новости». Ракурс и сезон не полностью совпадают."
+      }
+    },
+    {
+      "title": "Обратная сторона входа",
+      "detail": "С юга нижний край двери оказывается справа от ближней кромки ступеней. Свет здесь задан общей вечерней сценой, не подсветкой самого входа.",
+      "pose": [
+        1088.144,
+        291.0414,
+        1.77,
+        1084.445,
+        288.8092,
+        1.06
+      ],
+      "match": "photos/minsk-planetarium.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Ханна Зеленко, 2005: витраж под навесом, иной угол. Прямая видеодеталь входа перед работами — 02:18.",
+      "reference": {
+        "url": "https://www.youtube.com/watch?v=4_LP1VmviXM&t=138s",
+        "label": "Вход в 2025 · нужна сеть",
+        "note": "Кадр издателя с 02:18; не подтверждает состояние порога после модернизации."
+      }
+    },
+    {
+      "title": "Между кронами на изгибе",
+      "detail": "На изгибе между кронами появляется верх башни. Дальше, в стороне от неё в кадре, ниже садится большой купол звёздного зала; два корпуса не соединены переходом для посетителей.",
+      "pose": [
+        1078.4,
+        260.2,
+        1.77,
+        1088.4,
+        273.15,
+        7.6
+      ],
+      "match": "gallery/minsk-planetarium-tower-park.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Офлайн: Andrej Hurynovič, 04.04.2021, до модернизации. Сравнивайте указанную деталь, а не цвет новой облицовки или точку съёмки.",
+      "reference": {
+        "url": "https://minsknews.by/wp-content/uploads/2026/11/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya23-kopiya.jpg",
+        "label": "Фотодеталь 2026 · нужна сеть",
+        "note": "Репортаж Ирины Малиновской, «Минск-Новости». Ракурс и сезон не полностью совпадают."
+      }
+    }
+  ]
+}

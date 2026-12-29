@@ -1,0 +1,21 @@
+{"length":115.3451342911492,"checks":6930,"maxFloorDeltaPer10cm":0.005090926350252545,"problemCount":0,"examples":[]}
+blocked object-bound free walks: 70
+{"stepContacts":264,"minVisibleTreadM":0.0600000000000005,"highestFoundationVsGroundM":-0.29171457115254285}
+{"ways":[6519,5188,5419],"courseSamples":2308,"maxPathCentreErrorM":0.007410099263189988,"joinErrorM":0.014712714290327911}
+{"exteriorLandingRays":15,"maxLastTreadToLandingMetres":3.433227746540979e-8,"bays":2,"roofEaveRadiusM":4.56}
+✔ both mapped objects are replaced separately, tower rises above a distinct dome (9.346663ms)
+✔ two-way eye/foot and path clearance against both final object meshes (239.784828ms)
+✔ continuous park junction and camera directions are reproducible without neighbouring code (0.547309ms)
+✔ walkStep refuses diagonal and straight approaches through the hall or sealed tower (117.939725ms)
+✔ all three steps and the landing rest on ground across their full width (16.786048ms)
+✔ all ten lenses hit their intended built object; the three door shots actually see glass (50.023661ms)
+✔ the entire walk tracks source footways and joins the perpendicular main alley (50.719684ms)
+✔ the exposed last tread reaches a real two-sided lookout landing; second bay is physically separate (2.374272ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1645.525119
