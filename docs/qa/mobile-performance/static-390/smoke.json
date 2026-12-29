@@ -1,0 +1,41 @@
+{
+  "mode": "static",
+  "class": "Chromium desktop, touch and viewport emulation; NOT a physical phone",
+  "manifest": {
+    "commit": "fd101374449796ccd32cf3bbcdc13c1880e3b138",
+    "indexSHA256": "ae8245a5bf77376c2300c6ada777e277d56fe55b801ebe24fa98a73582c3a027",
+    "bytes": 5261634,
+    "assetLayout": "online HTML + original public/"
+  },
+  "size": [
+    390,
+    844
+  ],
+  "steps": {
+    "towers": "Город начинается здесь",
+    "clock": "На высоте часов",
+    "photoBefore": [
+      "tower-clock.jpg",
+      960,
+      720
+    ],
+    "photoAfterRotate": [
+      "tower-clock.jpg",
+      960,
+      720
+    ],
+    "zoomReturnedTo": "На высоте часов",
+    "tourRestored": true
+  },
+  "screens": {
+    "both-towers-day": "82b93184edb7abc8b344107f36e6e0a90ea9b31f43d5e82224c0cf93a63bd8f9",
+    "both-towers-night": "81f9807418672ad9852a9a44561691655953db5939787db376a4bdeced6ca776",
+    "clock-night": "8f51a433b33a1e5744844ede9ab9a678b77526cd47166d5e53e149bec4c0bc1e",
+    "clock-day": "8e0909e233a1917a6b29aa686b0f190833428bccc3842ae0a7b8d791c1d99dc0",
+    "gallery-rotated": "f0cd8276e9e35f81b77b311ea19364f237fb7095200a02012ebfa710878a8a2f"
+  },
+  "exceptions": [],
+  "captureDateUTC": "2026-12-28T23:53:03.221095+00:00",
+  "status": "pass",
+  "engine": "159.0.8154.112"
+}

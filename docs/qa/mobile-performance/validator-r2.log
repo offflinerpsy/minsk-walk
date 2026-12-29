@@ -1,0 +1,88 @@
+PR 63, review 8170692817; source before fix e300385002436dae6df6add540f9f0a531eb1b77
+
+Before: four exact synthetic counterexamples incorrectly accepted. Expected OPEN, actual five operator-attested physical runs.
+✖ review 8170692817: five rows missing sampleMs remain OPEN with an explicit reason (8.42847ms)
+✖ review 8170692817: five rows missing firstFingerMoveMs remain OPEN with an explicit reason (2.322985ms)
+✖ review 8170692817: five rows missing events remain OPEN with an explicit reason (2.203564ms)
+✖ review 8170692817: a fourth run with coldStartConfirmed "false" leaves the series OPEN (2.518741ms)
+ℹ pass 0
+ℹ fail 4
+
+After: node --test tests/mobile-performance.test.mjs; fabricated fixtures for unit validation only.
+✔ no motion from loading, untrusted/mouse gestures, camera transition or unchanged pose (1.2288ms)
+✔ 30-second window is not approximated by frame count; nearest-rank contains slow frames (0.518585ms)
+✔ backgrounding or context loss invalidates the timing, no zero FPS in fallback (1.544607ms)
+✔ renderer hooks refuse to instrument a duplicate or removed seam (1.237317ms)
+✔ five complete same-device synthetic fixtures produce both expected medians (16.048968ms)
+✔ a five-launch receipt never counts emulation, duplicates, missing metadata or a different binary (9.560926ms)
+✔ review 8170692817: five rows missing sampleMs remain OPEN with an explicit reason (0.849946ms)
+✔ review 8170692817: five rows missing firstFingerMoveMs remain OPEN with an explicit reason (0.925521ms)
+✔ review 8170692817: five rows missing events remain OPEN with an explicit reason (0.850757ms)
+✔ review 8170692817: a fourth run with coldStartConfirmed "false" leaves the series OPEN (1.390474ms)
+✔ duration, frame interval sum and timestamps must be coherent finite numbers, not coercions (30.988076ms)
+✔ no submitted device means no summary or context-loss count, not a passing zero (0.45613ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 272.105534
+
+Full npm test:
+ℹ tests 164
+ℹ suites 0
+ℹ pass 164
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3856.48299
+
+Full npm run build:
+
+> minsk-walk@0.9.0 build
+> node tools/build.mjs
+
+Built offline HTML 44538666 bytes
+
+SHA-256 of the unchanged ordinary build:
+9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778  index.html
+44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6  dist/index.html
+
+Actual phone status with no physical receipts supplied:
+{
+  "device": "physical-android",
+  "submitted": 0,
+  "eligible": 0,
+  "missing": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "issues": [],
+  "status": "OPEN",
+  "medianNavigationToCameraMs": null,
+  "medianOfRunP95Ms": null,
+  "contextLossEvents": null
+}
+{
+  "device": "physical-ios",
+  "submitted": 0,
+  "eligible": 0,
+  "missing": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "issues": [],
+  "status": "OPEN",
+  "medianNavigationToCameraMs": null,
+  "medianOfRunP95Ms": null,
+  "contextLossEvents": null
+}

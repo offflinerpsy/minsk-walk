@@ -1,0 +1,26 @@
+{
+  "mode": "webgl",
+  "class": "Chromium desktop, touch and viewport emulation; NOT a physical phone",
+  "manifest": {
+    "commit": "fd101374449796ccd32cf3bbcdc13c1880e3b138",
+    "indexSHA256": "ae8245a5bf77376c2300c6ada777e277d56fe55b801ebe24fa98a73582c3a027",
+    "bytes": 5261634,
+    "assetLayout": "online HTML + original public/"
+  },
+  "size": [
+    1350,
+    875
+  ],
+  "steps": {
+    "trustedSingleFingerToDraw": {
+      "firstDrawMs": 74751,
+      "firstFingerMoveMs": 97889,
+      "navigationToCameraMs": 97893.5,
+      "inputToCameraMs": 4.5,
+      "events": []
+    }
+  },
+  "exceptions": [],
+  "captureDateUTC": "2026-12-28T23:54:47.984390+00:00",
+  "scope": "first movement only; saved before the independent direct-Gates visual verification"
+}

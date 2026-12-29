@@ -1,0 +1,18 @@
+{
+  "purpose": "visual inspection only, real app draw advanced on demand; not a speed test",
+  "viewport": [
+    1350,
+    875
+  ],
+  "manifest": {
+    "commit": "fd101374449796ccd32cf3bbcdc13c1880e3b138",
+    "indexSHA256": "ae8245a5bf77376c2300c6ada777e277d56fe55b801ebe24fa98a73582c3a027",
+    "bytes": 5261634,
+    "assetLayout": "online HTML + original public/"
+  },
+  "screens": {},
+  "exceptions": [],
+  "status": "OPEN",
+  "observed": "direct Gates visit #1 entered in live WebGL, but no compositor screenshot captured",
+  "error": "CDPSession.send: Protocol error (Page.captureScreenshot): Unable to capture screenshot"
+}

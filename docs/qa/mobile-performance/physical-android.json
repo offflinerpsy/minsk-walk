@@ -1,0 +1,17 @@
+{
+  "device": "physical-android",
+  "submitted": 0,
+  "eligible": 0,
+  "missing": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "issues": [],
+  "status": "OPEN",
+  "medianNavigationToCameraMs": null,
+  "medianOfRunP95Ms": null,
+  "contextLossEvents": null
+}
