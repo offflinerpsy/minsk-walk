@@ -1,0 +1,51 @@
+{
+  "standalone": "b00b7a65b3842ff1e4e975178e2607a7acca27dd490b2533c50ea5e2f862eb19",
+  "standaloneBytes": 50606741,
+  "browserModes": [
+    {
+      "screenshots": 16,
+      "mode": "fallback",
+      "width": 390,
+      "height": 844,
+      "angleChecks": 8,
+      "arrivals": 2,
+      "success": true
+    },
+    {
+      "screenshots": 16,
+      "mode": "fallback",
+      "width": 1350,
+      "height": 875,
+      "angleChecks": 8,
+      "arrivals": 2,
+      "success": true
+    },
+    {
+      "screenshots": 16,
+      "mode": "webgl",
+      "width": 390,
+      "height": 844,
+      "angleChecks": 8,
+      "arrivals": 2,
+      "success": true
+    },
+    {
+      "screenshots": 16,
+      "mode": "webgl",
+      "width": 1350,
+      "height": 875,
+      "angleChecks": 8,
+      "arrivals": 2,
+      "success": true
+    }
+  ],
+  "zipSha256": "4f98f5459c51e556e587ecdc7a728a05e091e64d921a10fb53e8640a20390ad5",
+  "newPosters": {
+    "visits/circus-2.webp": "b3972584db4a484af82a2e1bb73ad575448bac5b320a59d37673bc419cc2e15c",
+    "visits/circus-2-night.webp": "a51056b271f2eb7979d7b38048413325e26566eea8df61cf1dcc02c96ece4481",
+    "trail/circus-walk-2.webp": "0f6fe5f4794a01727e7360fe24dd1af3e145b92c49ee52af2a4a6fc53801177c",
+    "trail/circus-walk-2-night.webp": "8ef40fd0c4d644c340288e0eb00ce42b46d7ca6c53ffe5dd2d9e5089b7f00431",
+    "trail/circus-walk-4.webp": "2db636eb1a81d5c73710dfc3c3a50484aa03fd984ec4f442954751736a909386",
+    "trail/circus-walk-4-night.webp": "9abed4431e8cd43a6f2c28c04da0ae7ebd83cd83964774c823fcfef3f38bc8af"
+  }
+}

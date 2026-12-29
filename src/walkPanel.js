@@ -110,6 +110,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     document.body.classList.remove('walking')
     map.follow(null)
     getWorld()?.reset()
+    if (track.key === 'circus') getWorld()?.finishShot()
     after(nearest(d).point)
     topic = null
   }

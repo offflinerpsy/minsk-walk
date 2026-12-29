@@ -24,7 +24,7 @@ const out = await build({
 import{startWorld}from'./src/world.js';import{points}from'./src/geo.js';import{visitFor}from'./src/visitData.js';import{circusTrail as track}from'./src/trail.js';
 console.log('RENDER_BOOT');const w=startWorld(document.createElement('canvas'),()=>{},null,true),p=points.find(a=>a.id==='circus'),v=visitFor('circus');
 const vframes=v.views.map((s,i)=>({id:'visit-'+(i+1),pose:s.pose,opticalZoom:s.opticalZoom,air:false}));
-const stops=track.stops.map(s=>({id:s.frame,pose:track.focus(s),air:false}));
+const stops=track.stops.map(s=>({id:s.frame,pose:track.focus(s),horizontalFov:s.horizontalFov,air:false}));
 const include=${JSON.stringify(include)};console.log('RENDER_SCENE_READY');
 for(const f of [...vframes,...stops].filter(p=>!include.length||include.includes(p.id))){await w.renderFrames([f],true,phase);await new Promise(ok=>setTimeout(ok,50))}
 if(!include.length||include.includes("main"))await w.renderFrames([{...p,id:'circus'}],false,phase);

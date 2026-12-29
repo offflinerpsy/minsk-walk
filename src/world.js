@@ -108,17 +108,21 @@ export function startWorld(canvas, frame, ready, offline = false) {
   const quality = qualityWindow()
   let covered = false
   let tier = 0,
-    shotId = null
+    shotId = null,
+    walkFov = 0
   function fitLens() {
     // Preserve both towers when the phone is held vertically.
     const wide = shotId === 'arrival' || shotId === 'skyline' || shotId === 'return'
     const normal = camera.aspect < 1 ? 68 : 55
-    const fov =
+    const ordinaryFov =
       shotId === 'visit'
         ? Math.min(97, Math.max(55, (2 * Math.atan(0.735 / camera.aspect) * 180) / Math.PI))
         : wide
           ? Math.min(102, Math.max(normal, (2 * Math.atan(0.605 / camera.aspect) * 180) / Math.PI))
           : normal
+    const fov = walkFov
+      ? Math.min(138, Math.max(ordinaryFov, (2 * Math.atan(Math.tan(walkFov * Math.PI / 360) / camera.aspect) * 180) / Math.PI))
+      : ordinaryFov
     if (camera.fov !== fov) {
       camera.fov = fov
       camera.updateProjectionMatrix()
@@ -126,6 +130,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   }
   function finishShot() {
     shotId = null
+    walkFov = 0
     fitLens()
   }
   function resize() {
@@ -190,18 +195,23 @@ export function startWorld(canvas, frame, ready, offline = false) {
     let [xx, zz] = landing(u, v)
     go(flying ? position(x, z, h) : position(xx, zz, eye), position(a, b, flying ? t : k), immediate)
   }
-  function present([x, z, h, a, b, t], air, id = null) {
-    if (shotId !== id) {
+  function present([x, z, h, a, b, t], air, id = null, horizontalFov = 0) {
+    if (shotId !== id || walkFov !== horizontalFov) {
       shotId = id
+      walkFov = horizontalFov
       fitLens()
     }
     flying = !!air
     go(position(x, z, h), position(a, b, t), true)
   }
-  function walkAt({ x, z, heading, pitch, floor }) {
+  function walkAt({ x, z, heading, pitch, floor, viewX = x, viewZ = z, viewFloor = floor, horizontalFov = 0 }) {
     flying = false
     trip = null
-    camera.position.set(x, (floor ?? ground(x, z)) + eye, z)
+    if (walkFov !== horizontalFov) {
+      walkFov = horizontalFov
+      fitLens()
+    }
+    camera.position.set(viewX, (viewFloor ?? ground(viewX, viewZ)) + eye, viewZ)
     camera.rotation.set(pitch, heading, 0, 'YXZ')
   }
   function jump(x, z) {
@@ -374,7 +384,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
         for (const p of list) {
           camera.zoom = p.opticalZoom ?? 1
           camera.updateProjectionMatrix()
-          if (p.pose) present(p.pose, p.air)
+          if (p.pose) present(p.pose, p.air, null, p.horizontalFov)
           else visit(p, true)
           update(4200)
           console.log(

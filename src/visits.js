@@ -185,6 +185,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       panel.innerHTML = `<div class="vFilm">${v.views.map((s, i) => `<button data-camera="${i}" title="${esc(s.title)}" aria-label="${esc(s.title)}"><img src="${poster(i)}" alt=""><small>${i + 1}</small></button>`).join('')}</div>
       <div class="vActions">${inside >= 0 ? '<button id="vInside"></button>' : ''}<button id="vPair">${icon('camera')}Сравнить с фото</button></div>
       <p id="vHintMobile"></p>
+      <div id="vFieldLinks" hidden></div>
       ${v.id==='circus' ? '<a class="circusTrailLink" href="?walk=circus#circus">Пройти по дорожкам от входа до Свислочи ↗</a>':''}
       <p class="vIntro">${esc(v.intro)}</p>
       ${
@@ -292,6 +293,12 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     $('vTitle').textContent = current.title
     if (current.interior) $('vCounter').textContent = 'Реконструкция · ' + count(angle, v.views.length)
     if ($('vHintMobile')) $('vHintMobile').textContent = current.detail
+    const links = (items = []) => items.map((ref) => link(esc(ref.url), esc(ref.label))).join('')
+    const field = $('vFieldLinks')
+    if (field) {
+      field.hidden = !current.fieldLinks?.length
+      field.innerHTML = field.hidden ? '' : links(current.fieldLinks)
+    }
     if ($('vInside'))
       $('vInside').innerHTML = icon('museum') + (current.interior ? 'К фасаду' : 'Войти внутрь')
     $('vHint').textContent = photo()
@@ -315,7 +322,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       for (const b of shell.querySelectorAll('[data-photo]'))
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
       $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
-        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>${current.external ? '<p>'+link(current.external,'План из издания, рис. 7 · нужна сеть')+'</p>':''}`
+        <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>${current.external ? '<p>'+link(current.external,'План из издания, рис. 7 · нужна сеть')+'</p>':''}${current.fieldLinks?.length?'<p class="vFieldRefs">'+links(current.fieldLinks)+'</p>':''}`
       if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {
