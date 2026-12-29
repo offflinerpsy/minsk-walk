@@ -1,12 +1,21 @@
 // Compare true scene planting against the ground colour map before it receives
 // shadows. A separate canvas sampling oracle: no polygons or turfMask inside it.
 import {build} from 'esbuild'
-import {spawn} from 'node:child_process'
+import {spawn,spawnSync} from 'node:child_process'
 import {createInterface} from 'node:readline'
 import fs from 'node:fs'
 import {tmpdir} from 'node:os'
 import {join} from 'node:path'
 import {pathToFileURL} from 'node:url'
+// Measure the whole mapped deck, not only the separate landing test below.
+if(process.argv.includes('--full-span')){
+ const worker=new URL('green-light-r2-sources.mjs',import.meta.url),probe=new URL('green-light-r2-bridge-probe.js',import.meta.url)
+ const p=spawnSync(process.execPath,[worker.pathname,probe.pathname,process.cwd()],{encoding:'utf8',env:{...process.env,CANVAS_BACKEND:'swift'},maxBuffer:4e6})
+ if(p.status!==0)throw Error(p.stderr||'span oracle failed')
+ const r=JSON.parse(p.stdout);console.log(JSON.stringify(r,null,2))
+ if(r.length<52.9||r.width!==4.8||r.tracks.length!==6||r.matchedTarget.length||r.stamps.atlas||r.stamps.near||r.tracks.some(t=>t.samples<21200||t.trunkHits||t.blocked||t.supportMismatch||t.edgeCross))process.exit(2)
+ process.exit(0)
+}
 const source=`
  import {drawMap} from './src/map.js'
  import {city,walkStep,surface,houseAt,islandSpan,spanWidth} from './src/geo.js'

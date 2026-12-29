@@ -1,3 +1,4 @@
+import { removeDeckPlantings } from './bridgePlanting.js'
 import { paintCurbs } from './curbs.js'
 import { studied, rasterBed } from './greenLight.js'
 import { shadeStreet } from './paving.js'
@@ -284,6 +285,8 @@ export function drawMap(detail = false) {
     if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26)
       add(x, z, 5 + r() * 10)
   }
+  // Preserve all seeding/occupancy decisions before removing crowns and both baked / close-up shadows.
+  removeDeckPlantings(planted)
   shadows(c, planted, 0, 0, R)
   return { image: c.canvas, planted }
 }

@@ -1,0 +1,15 @@
+node:fs:1286
+  return binding.rmSync(getValidatedPath(path), opts.maxRetries, opts.recursive, opts.retryDelay);
+                 ^
+
+Error: ENOTEMPTY, Directory not empty: '<temporary-profile>'
+    at rmSync (node:fs:1286:18)
+    at file://<worktree>/tools/.r2-render-108.mjs:88:21
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  errno: 39,
+  code: 'ENOTEMPTY',
+  path: '<temporary-profile>',
+  syscall: 'rm'
+}
+
+Node.js v24.24.0

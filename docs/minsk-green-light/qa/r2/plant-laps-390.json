@@ -1,0 +1,118 @@
+{
+  "revision": "post-82fe67c/R2",
+  "viewport": [
+    390,
+    844
+  ],
+  "scope": "warm-up lap then ten complete round trips; actual groves() scene+instance buffers; JS heap is browser-reported, may be quantized and is not GPU VRAM; these do not replace the original whole-world SwiftShader p95",
+  "A": [
+    -114.9,
+    -168.7
+  ],
+  "B": [
+    -114.77797731843249,
+    -159.70082723439631
+  ],
+  "passes": 20,
+  "snapshots": [
+    {
+      "rep": 0,
+      "maxSceneObjects": 106,
+      "instances": 4910,
+      "geometries": 10,
+      "materials": 7,
+      "liveRootBytes": 381920,
+      "jsHeapBytes": 103000000
+    },
+    {
+      "rep": 1,
+      "maxSceneObjects": 106,
+      "instances": 4910,
+      "geometries": 10,
+      "materials": 7,
+      "liveRootBytes": 381920,
+      "jsHeapBytes": 103000000
+    },
+    {
+      "rep": 2,
+      "maxSceneObjects": 106,
+      "instances": 4910,
+      "geometries": 10,
+      "materials": 7,
+      "liveRootBytes": 381920,
+      "jsHeapBytes": 103000000
+    },
+    {
+      "rep": 3,
+      "maxSceneObjects": 106,
+      "instances": 4910,
+      "geometries": 10,
+      "materials": 7,
+      "liveRootBytes": 381920,
+      "jsHeapBytes": 103000000
+    },
+    {
+      "rep": 4,
+      "maxSceneObjects": 106,
+      "instances": 4910,
+      "geometries": 10,
+      "materials": 7,
+      "liveRootBytes": 381920,
+      "jsHeapBytes": 103000000
+    },
+    {
+      "rep": 5,
+      "maxSceneObjects": 106,
+      "instances": 4910,
+      "geometries": 10,
+      "materials": 7,
+      "liveRootBytes": 381920,
+      "jsHeapBytes": 103000000
+    },
+    {
+      "rep": 6,
+      "maxSceneObjects": 106,
+      "instances": 4910,
+      "geometries": 10,
+      "materials": 7,
+      "liveRootBytes": 381920,
+      "jsHeapBytes": 103000000
+    },
+    {
+      "rep": 7,
+      "maxSceneObjects": 106,
+      "instances": 4910,
+      "geometries": 10,
+      "materials": 7,
+      "liveRootBytes": 381920,
+      "jsHeapBytes": 103000000
+    },
+    {
+      "rep": 8,
+      "maxSceneObjects": 106,
+      "instances": 4910,
+      "geometries": 10,
+      "materials": 7,
+      "liveRootBytes": 381920,
+      "jsHeapBytes": 103000000
+    },
+    {
+      "rep": 9,
+      "maxSceneObjects": 106,
+      "instances": 4910,
+      "geometries": 10,
+      "materials": 7,
+      "liveRootBytes": 381920,
+      "jsHeapBytes": 103000000
+    },
+    {
+      "rep": 10,
+      "maxSceneObjects": 106,
+      "instances": 4910,
+      "geometries": 10,
+      "materials": 7,
+      "liveRootBytes": 381920,
+      "jsHeapBytes": 103000000
+    }
+  ]
+}
