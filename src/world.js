@@ -372,9 +372,10 @@ export function startWorld(canvas, frame, ready, offline = false) {
         flying = !street
 
         for (const p of list) {
+          if (p.phase !== undefined) light(p.phase)
           if (p.pose) present(p.pose, p.air)
           else visit(p, true)
-          update(4200)
+          update(p.clock === undefined ? 4200 : p.clock * 1000)
           console.log(
             'FRAME ' +
               p.id +

@@ -1,0 +1,127 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=27.55740,53.89970,27.56030,53.90112",
+  "license": "ODbL / OpenStreetMap contributors",
+  "rawSha256": "385ab19e2c31035b2d1e211a5f4e91b93018aba567dfac7802ed5edc74b7a41e",
+  "localFilter": {
+    "x": [
+      90,
+      175
+    ],
+    "z": [
+      650,
+      792
+    ]
+  },
+  "signalNodes": [
+    {
+      "id": 13479109232,
+      "lat": 53.9003798,
+      "lon": 27.5588059,
+      "tags": {
+        "highway": "traffic_signals",
+        "traffic_signals": "signal"
+      }
+    },
+    {
+      "id": 13479109231,
+      "lat": 53.900705,
+      "lon": 27.5591467,
+      "tags": {
+        "highway": "traffic_signals",
+        "traffic_signals": "signal"
+      }
+    },
+    {
+      "id": 13479109230,
+      "lat": 53.9007576,
+      "lon": 27.5587479,
+      "tags": {
+        "highway": "traffic_signals",
+        "traffic_signals": "signal"
+      }
+    },
+    {
+      "id": 13479109229,
+      "lat": 53.9003661,
+      "lon": 27.5592979,
+      "tags": {
+        "highway": "traffic_signals",
+        "traffic_signals": "signal",
+        "traffic_signals:direction": "forward"
+      }
+    }
+  ],
+  "crossingOrStopLineNodes": [],
+  "crossingOrStopLineWays": [],
+  "mouths": [
+    {
+      "id": 25444973,
+      "tags": {
+        "foot": "yes",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "yes",
+        "ramp:stroller": "yes",
+        "surface": "paving_stones"
+      }
+    },
+    {
+      "id": 28473428,
+      "tags": {
+        "foot": "yes",
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "yes",
+        "ramp:stroller": "yes",
+        "step_count": "30",
+        "surface": "paving_stones"
+      }
+    },
+    {
+      "id": 53039877,
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "lit": "yes",
+        "ramp": "yes",
+        "ramp:stroller": "yes",
+        "step_count": "31",
+        "surface": "paving_stones"
+      }
+    },
+    {
+      "id": 109372948,
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "ramp": "yes",
+        "ramp:stroller": "yes",
+        "surface": "paving_stones"
+      }
+    },
+    {
+      "id": 281771022,
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "no",
+        "step_count": "28",
+        "surface": "paving_stones"
+      }
+    },
+    {
+      "id": 1454668464,
+      "tags": {
+        "handrail": "yes",
+        "highway": "steps",
+        "incline": "down",
+        "surface": "paving_stones"
+      }
+    }
+  ]
+}

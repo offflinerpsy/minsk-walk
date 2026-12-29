@@ -1,0 +1,45 @@
+[1228/181425.092489:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/181425.094285:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/181425.094524:ERROR:net/base/address_tracker_linux.cc:224] Could not create NETLINK socket: Operation not permitted (1)
+[1228/181425.095607:ERROR:device/udev_linux/udev_watcher.cc:51] Failed to initialize a udev monitor.
+[1228/181425.096480:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/181425.096509:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to open socket: Operation not permitted
+[1228/181425.097651:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/181425.097690:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+[1228/181425.097702:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/181425.097709:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/181425.136349:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:
+[1228/181425.136507:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[1228/181425.136584:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.
+[1228/181425.143329:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type:
+[1228/181425.146011:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+[1228/181425.149817:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+[1228/181425.237436:INFO:CONSOLE:1] "loading", source: local-preview/frames.html (1)
+[1228/181427.005091:INFO:CONSOLE:4700] "geometry", source: local-preview/frames.html (4700)
+[1228/181450.741263:INFO:CONSOLE:4700] "drawing", source: local-preview/frames.html (4700)
+top-green 111468
+top-night 77824
+left-approach 82236
+left-approach-night 43796
+cycle-top-8 111824
+cycle-street-8 82236
+down 76670
+cycle-top-17p5 107950
+cycle-street-17p5 78454
+top-lenina 110752
+cycle-top-26 110752
+cycle-street-26 81350
+hall 99592
+cycle-top-44 112422
+cycle-street-44 81582
+cycle-top-53p5 109050
+cycle-street-53p5 78938
+cycle-top-62 111984
+cycle-street-62 82132
+cycle-top-80 112562
+cycle-street-80 82092
+up-night 38664
+cycle-top-89p5 108766
+cycle-street-89p5 78898
+cycle-top-98 112762
+cycle-street-98 81126

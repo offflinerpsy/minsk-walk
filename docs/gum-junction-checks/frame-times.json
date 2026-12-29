@@ -1,0 +1,938 @@
+[
+  {
+    "id": "top-green",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 8,
+    "phase": 0,
+    "air": true,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 260,
+    "fieldOfViewTopCounts": {
+      "Car paint": 17,
+      "Estate paint": 8,
+      "Brake lights": 10,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 102.82741196494776,
+      "y": 14.729094515622275,
+      "z": 720.3489945597744,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "top-night",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 8,
+    "phase": 2,
+    "air": true,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 260,
+    "fieldOfViewTopCounts": {
+      "Car paint": 17,
+      "Estate paint": 8,
+      "Brake lights": 10,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 102.82741196494776,
+      "y": 14.729094515622275,
+      "z": 720.3489945597744,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "left-approach",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 8,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 260,
+    "fieldOfViewTopCounts": {
+      "Car paint": 17,
+      "Estate paint": 8,
+      "Brake lights": 10,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 102.82741196494776,
+      "y": 14.729094515622275,
+      "z": 720.3489945597744,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "left-approach-night",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 8,
+    "phase": 2,
+    "air": false,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 260,
+    "fieldOfViewTopCounts": {
+      "Car paint": 17,
+      "Estate paint": 8,
+      "Brake lights": 10,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 102.82741196494776,
+      "y": 14.729094515622275,
+      "z": 720.3489945597744,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "cycle-top-8",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 8,
+    "phase": 0,
+    "air": true,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 260,
+    "fieldOfViewTopCounts": {
+      "Car paint": 17,
+      "Estate paint": 8,
+      "Brake lights": 10,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 102.82741196494776,
+      "y": 14.729094515622275,
+      "z": 720.3489945597744,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "cycle-street-8",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 8,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 260,
+    "fieldOfViewTopCounts": {
+      "Car paint": 17,
+      "Estate paint": 8,
+      "Brake lights": 10,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 102.82741196494776,
+      "y": 14.729094515622275,
+      "z": 720.3489945597744,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "down",
+    "pose": [
+      97.8,
+      723.8,
+      1.77,
+      103.2,
+      720,
+      -0.8
+    ],
+    "clock": 9,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 258,
+    "fieldOfViewTopCounts": {
+      "Car paint": 17,
+      "Estate paint": 8,
+      "Brake lights": 10,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 103.22458100247258,
+      "y": 14.433966954372496,
+      "z": 720.0290621362353,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "cycle-top-17p5",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 17.5,
+    "phase": 0,
+    "air": true,
+    "aspects": [
+      "red",
+      "red"
+    ],
+    "occupied": [
+      false,
+      false
+    ],
+    "moving": 258,
+    "fieldOfViewTopCounts": {
+      "Car paint": 11,
+      "Estate paint": 4,
+      "Brake lights": 10,
+      "MAZ-203 / Paintwork": 0
+    },
+    "walker": {
+      "x": 106.60051782143357,
+      "y": 13.293456709373366,
+      "z": 717.3096365361529,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "cycle-street-17p5",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 17.5,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "red",
+      "red"
+    ],
+    "occupied": [
+      false,
+      false
+    ],
+    "moving": 258,
+    "fieldOfViewTopCounts": {
+      "Car paint": 11,
+      "Estate paint": 4,
+      "Brake lights": 10,
+      "MAZ-203 / Paintwork": 0
+    },
+    "walker": {
+      "x": 106.60051782143357,
+      "y": 13.293456709373366,
+      "z": 717.3096365361529,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "top-lenina",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 26,
+    "phase": 0,
+    "air": true,
+    "aspects": [
+      "red",
+      "green"
+    ],
+    "occupied": [
+      false,
+      true
+    ],
+    "moving": 252,
+    "fieldOfViewTopCounts": {
+      "Car paint": 18,
+      "Estate paint": 7,
+      "Brake lights": 15,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 109.97645464039456,
+      "y": 11.419127561249782,
+      "z": 714.5902109360705,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "cycle-top-26",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 26,
+    "phase": 0,
+    "air": true,
+    "aspects": [
+      "red",
+      "green"
+    ],
+    "occupied": [
+      false,
+      true
+    ],
+    "moving": 252,
+    "fieldOfViewTopCounts": {
+      "Car paint": 18,
+      "Estate paint": 7,
+      "Brake lights": 15,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 109.97645464039456,
+      "y": 11.419127561249782,
+      "z": 714.5902109360705,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "cycle-street-26",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 26,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "red",
+      "green"
+    ],
+    "occupied": [
+      false,
+      true
+    ],
+    "moving": 252,
+    "fieldOfViewTopCounts": {
+      "Car paint": 18,
+      "Estate paint": 7,
+      "Brake lights": 15,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 109.97645464039456,
+      "y": 11.419127561249782,
+      "z": 714.5902109360705,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "hall",
+    "pose": [
+      112.7,
+      710.3,
+      -2.62,
+      118.72,
+      707.54,
+      -3.35
+    ],
+    "clock": 42,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 262,
+    "fieldOfViewTopCounts": {
+      "Car paint": 14,
+      "Estate paint": 7,
+      "Brake lights": 6,
+      "MAZ-203 / Paintwork": 2
+    },
+    "walker": {
+      "x": 118.72145830608095,
+      "y": 11.132,
+      "z": 707.5458294453645,
+      "speed": 0.72,
+      "surface": "hall"
+    }
+  },
+  {
+    "id": "cycle-top-44",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 44,
+    "phase": 0,
+    "air": true,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 260,
+    "fieldOfViewTopCounts": {
+      "Car paint": 16,
+      "Estate paint": 7,
+      "Brake lights": 8,
+      "MAZ-203 / Paintwork": 2
+    },
+    "walker": {
+      "x": 119.84287676497456,
+      "y": 11.132,
+      "z": 706.6424908377246,
+      "speed": 0.72,
+      "surface": "hall"
+    }
+  },
+  {
+    "id": "cycle-street-44",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 44,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 260,
+    "fieldOfViewTopCounts": {
+      "Car paint": 16,
+      "Estate paint": 7,
+      "Brake lights": 8,
+      "MAZ-203 / Paintwork": 2
+    },
+    "walker": {
+      "x": 119.84287676497456,
+      "y": 11.132,
+      "z": 706.6424908377246,
+      "speed": 0.72,
+      "surface": "hall"
+    }
+  },
+  {
+    "id": "cycle-top-53p5",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 53.5,
+    "phase": 0,
+    "air": true,
+    "aspects": [
+      "red",
+      "red"
+    ],
+    "occupied": [
+      false,
+      false
+    ],
+    "moving": 258,
+    "fieldOfViewTopCounts": {
+      "Car paint": 12,
+      "Estate paint": 3,
+      "Brake lights": 9,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 125.16961444471926,
+      "y": 11.132,
+      "z": 702.3516324514354,
+      "speed": 0.72,
+      "surface": "hall"
+    }
+  },
+  {
+    "id": "cycle-street-53p5",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 53.5,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "red",
+      "red"
+    ],
+    "occupied": [
+      false,
+      false
+    ],
+    "moving": 258,
+    "fieldOfViewTopCounts": {
+      "Car paint": 12,
+      "Estate paint": 3,
+      "Brake lights": 9,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 125.16961444471926,
+      "y": 11.132,
+      "z": 702.3516324514354,
+      "speed": 0.72,
+      "surface": "hall"
+    }
+  },
+  {
+    "id": "cycle-top-62",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 62,
+    "phase": 0,
+    "air": true,
+    "aspects": [
+      "red",
+      "green"
+    ],
+    "occupied": [
+      false,
+      true
+    ],
+    "moving": 252,
+    "fieldOfViewTopCounts": {
+      "Car paint": 17,
+      "Estate paint": 8,
+      "Brake lights": 16,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 129.93564289501714,
+      "y": 11.132,
+      "z": 698.5124433689662,
+      "speed": 0.72,
+      "surface": "hall"
+    }
+  },
+  {
+    "id": "cycle-street-62",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 62,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "red",
+      "green"
+    ],
+    "occupied": [
+      false,
+      true
+    ],
+    "moving": 252,
+    "fieldOfViewTopCounts": {
+      "Car paint": 17,
+      "Estate paint": 8,
+      "Brake lights": 16,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 129.93564289501714,
+      "y": 11.132,
+      "z": 698.5124433689662,
+      "speed": 0.72,
+      "surface": "hall"
+    }
+  },
+  {
+    "id": "cycle-top-80",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 80,
+    "phase": 0,
+    "air": true,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 260,
+    "fieldOfViewTopCounts": {
+      "Car paint": 15,
+      "Estate paint": 10,
+      "Brake lights": 9,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 138.59209441264875,
+      "y": 13.073609852705259,
+      "z": 691.5393934793167,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "cycle-street-80",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 80,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "green",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 260,
+    "fieldOfViewTopCounts": {
+      "Car paint": 15,
+      "Estate paint": 10,
+      "Brake lights": 9,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 138.59209441264875,
+      "y": 13.073609852705259,
+      "z": 691.5393934793167,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "up-night",
+    "pose": [
+      136.9,
+      691.2,
+      -2.43,
+      140.98,
+      689.62,
+      -0.8
+    ],
+    "clock": 86,
+    "phase": 2,
+    "air": false,
+    "aspects": [
+      "amber",
+      "red"
+    ],
+    "occupied": [
+      true,
+      false
+    ],
+    "moving": 258,
+    "fieldOfViewTopCounts": {
+      "Car paint": 10,
+      "Estate paint": 6,
+      "Brake lights": 9,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 140.97510863779766,
+      "y": 13.82838287297651,
+      "z": 689.6197989380821,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "cycle-top-89p5",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 89.5,
+    "phase": 0,
+    "air": true,
+    "aspects": [
+      "red",
+      "red"
+    ],
+    "occupied": [
+      false,
+      false
+    ],
+    "moving": 258,
+    "fieldOfViewTopCounts": {
+      "Car paint": 7,
+      "Estate paint": 7,
+      "Brake lights": 9,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 142.36520026913456,
+      "y": 14.575155893247764,
+      "z": 688.5000354556952,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "cycle-street-89p5",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 89.5,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "red",
+      "red"
+    ],
+    "occupied": [
+      false,
+      false
+    ],
+    "moving": 258,
+    "fieldOfViewTopCounts": {
+      "Car paint": 7,
+      "Estate paint": 7,
+      "Brake lights": 9,
+      "MAZ-203 / Paintwork": 1
+    },
+    "walker": {
+      "x": 142.36520026913456,
+      "y": 14.575155893247764,
+      "z": 688.5000354556952,
+      "speed": 0.51,
+      "surface": "stair"
+    }
+  },
+  {
+    "id": "cycle-top-98",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 98,
+    "phase": 0,
+    "air": true,
+    "aspects": [
+      "red",
+      "green"
+    ],
+    "occupied": [
+      false,
+      true
+    ],
+    "moving": 253,
+    "fieldOfViewTopCounts": {
+      "Car paint": 16,
+      "Estate paint": 8,
+      "Brake lights": 15,
+      "MAZ-203 / Paintwork": 2
+    },
+    "walker": {
+      "x": 146.56438920017433,
+      "y": 15.651791506320544,
+      "z": 685.1174538224979,
+      "speed": 0.82,
+      "surface": "approach"
+    }
+  },
+  {
+    "id": "cycle-street-98",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 98,
+    "phase": 0,
+    "air": false,
+    "aspects": [
+      "red",
+      "green"
+    ],
+    "occupied": [
+      false,
+      true
+    ],
+    "moving": 253,
+    "fieldOfViewTopCounts": {
+      "Car paint": 16,
+      "Estate paint": 8,
+      "Brake lights": 15,
+      "MAZ-203 / Paintwork": 2
+    },
+    "walker": {
+      "x": 146.56438920017433,
+      "y": 15.651791506320544,
+      "z": 685.1174538224979,
+      "speed": 0.82,
+      "surface": "approach"
+    }
+  }
+]

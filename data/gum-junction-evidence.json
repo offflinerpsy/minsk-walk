@@ -1,0 +1,366 @@
+[
+  {
+    "id": "top-green",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 8,
+    "phase": 0,
+    "air": true
+  },
+  {
+    "id": "top-night",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 8,
+    "phase": 2,
+    "air": true
+  },
+  {
+    "id": "top-lenina",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 26,
+    "phase": 0,
+    "air": true
+  },
+  {
+    "id": "left-approach",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 8,
+    "phase": 0,
+    "air": false
+  },
+  {
+    "id": "left-approach-night",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 8,
+    "phase": 2,
+    "air": false
+  },
+  {
+    "id": "down",
+    "pose": [
+      97.8,
+      723.8,
+      1.77,
+      103.2,
+      720,
+      -0.8
+    ],
+    "clock": 9,
+    "phase": 0,
+    "air": false
+  },
+  {
+    "id": "hall",
+    "pose": [
+      112.7,
+      710.3,
+      -2.62,
+      118.72,
+      707.54,
+      -3.35
+    ],
+    "clock": 42,
+    "phase": 0,
+    "air": false
+  },
+  {
+    "id": "up-night",
+    "pose": [
+      136.9,
+      691.2,
+      -2.43,
+      140.98,
+      689.62,
+      -0.8
+    ],
+    "clock": 86,
+    "phase": 2,
+    "air": false
+  },
+  {
+    "id": "cycle-top-8",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 8,
+    "phase": 0,
+    "air": true
+  },
+  {
+    "id": "cycle-top-17p5",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 17.5,
+    "phase": 0,
+    "air": true
+  },
+  {
+    "id": "cycle-top-26",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 26,
+    "phase": 0,
+    "air": true
+  },
+  {
+    "id": "cycle-top-44",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 44,
+    "phase": 0,
+    "air": true
+  },
+  {
+    "id": "cycle-top-53p5",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 53.5,
+    "phase": 0,
+    "air": true
+  },
+  {
+    "id": "cycle-top-62",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 62,
+    "phase": 0,
+    "air": true
+  },
+  {
+    "id": "cycle-top-80",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 80,
+    "phase": 0,
+    "air": true
+  },
+  {
+    "id": "cycle-top-89p5",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 89.5,
+    "phase": 0,
+    "air": true
+  },
+  {
+    "id": "cycle-top-98",
+    "pose": [
+      120,
+      762,
+      44,
+      132,
+      714,
+      1
+    ],
+    "clock": 98,
+    "phase": 0,
+    "air": true
+  },
+  {
+    "id": "cycle-street-8",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 8,
+    "phase": 0,
+    "air": false
+  },
+  {
+    "id": "cycle-street-17p5",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 17.5,
+    "phase": 0,
+    "air": false
+  },
+  {
+    "id": "cycle-street-26",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 26,
+    "phase": 0,
+    "air": false
+  },
+  {
+    "id": "cycle-street-44",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 44,
+    "phase": 0,
+    "air": false
+  },
+  {
+    "id": "cycle-street-53p5",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 53.5,
+    "phase": 0,
+    "air": false
+  },
+  {
+    "id": "cycle-street-62",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 62,
+    "phase": 0,
+    "air": false
+  },
+  {
+    "id": "cycle-street-80",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 80,
+    "phase": 0,
+    "air": false
+  },
+  {
+    "id": "cycle-street-89p5",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 89.5,
+    "phase": 0,
+    "air": false
+  },
+  {
+    "id": "cycle-street-98",
+    "pose": [
+      94.5,
+      730.3,
+      1.77,
+      121,
+      726.3,
+      2.1
+    ],
+    "clock": 98,
+    "phase": 0,
+    "air": false
+  }
+]

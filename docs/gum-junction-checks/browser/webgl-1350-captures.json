@@ -1,0 +1,45 @@
+{
+  "buildSHA256": "c9eef756883c15fcc7ccf4e0b74a8ffa429909cc56e1f5f677de86bcbc37b5d7",
+  "captures": [
+    {
+      "file": "webgl-1350-street-day.jpg",
+      "mode": "WebGL / Chromium 159 with SwiftShader",
+      "size": [
+        1350,
+        875
+      ],
+      "sha256": "06ec0058874ee94d2f854f482bc1da660913f762600804e1c775cb47d747ef5c",
+      "browserLog": "mw9-ui-webgl-1350.log"
+    },
+    {
+      "file": "webgl-1350-street-night.jpg",
+      "mode": "WebGL / Chromium 159 with SwiftShader",
+      "size": [
+        1350,
+        875
+      ],
+      "sha256": "a7080a0ab3807480852adf04e26d4a6fc4391d653f809ab4067dda9b853d1ac2",
+      "browserLog": "mw9-ui-webgl-1350.log"
+    },
+    {
+      "file": "webgl-1350-top-day.jpg",
+      "mode": "WebGL / Chromium 159 with SwiftShader",
+      "size": [
+        1350,
+        875
+      ],
+      "sha256": "d1fcfc6c966be02c847c32b63a2c6d2fb3aadbcc91dd8bff518e2ee8e12fb49d",
+      "browserLog": "mw9-ui-webgl-1350.log"
+    },
+    {
+      "file": "webgl-1350-top-night.jpg",
+      "mode": "WebGL / Chromium 159 with SwiftShader",
+      "size": [
+        1350,
+        875
+      ],
+      "sha256": "4d27e5406d1e678d7171c1be72f276944636c6b8715ee3271d76cace849e1ad6",
+      "browserLog": "mw9-ui-webgl-1350.log"
+    }
+  ]
+}

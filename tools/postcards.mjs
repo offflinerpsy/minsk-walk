@@ -9,6 +9,7 @@ import { shots as stationShots, poseAt } from '../src/square.js'
 import { prospectShots } from '../src/prospectShots.js'
 import { streetShots } from '../src/streetShots.js'
 import { visits } from '../src/visitData.js'
+import gumScenes from '../data/gum-junction-evidence.json' with { type: 'json' }
 const shots =
   {
     street: streetShots,
@@ -20,9 +21,10 @@ const track = tracks.find((t) => t.key === process.env.TRAIL) ?? oldTown
 const trail = !!process.env.TRAIL
 const square = !!process.env.SQUARE
 const visit = process.env.VISIT
+const junction = process.env.JUNCTION === 'gum'
 const monuments = visits.filter((v) => visit === 'all' || v.id === visit)
 if (visit && !monuments.length) throw Error('Unknown visit')
-const views = visit
+const views = junction ? gumScenes.slice().sort((a,b)=>a.clock-b.clock) : visit
   ? monuments.flatMap(({ id, views }) =>
       views.map((s, i) => ({
         id: id + '-' + (i + 1),
@@ -60,7 +62,7 @@ const chosen = process.argv.length > 2 ? process.argv.slice(2) : ids,
   phase = Number(process.env.PHASE || 0)
 const out =
   process.env.FRAMES ||
-  (visit
+  (junction ? 'docs/gum-junction-checks/frames' : visit
     ? 'public/visits'
     : trail
       ? 'public/trail'
@@ -111,7 +113,7 @@ for await (const line of createInterface({ input: proc.stderr })) {
     join(
       out,
       result[1] +
-        (square || trail || visit
+        (junction ? '.webp' : square || trail || visit
           ? phase === 2
             ? '-night.webp'
             : '.webp'

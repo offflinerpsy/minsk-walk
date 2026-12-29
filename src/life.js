@@ -2,7 +2,8 @@ import { pass, blockedSurface, city as map, islandSpan, spanWidth } from './geo.
 import { createBus } from './additions/maz203.js'
 import * as models from './lifeModels.js'
 import { shape } from './lifeModels.js'
-import { gumStreams, gumDistance, gumSignal } from './lifeJunction.js'
+import { gumStreams, gumTraffic, gumSignal } from './lifeJunction.js'
+import { gumWalker } from './junctionWalker.js'
 import * as T from 'three'
 
 // Some residential ways in the old town are part of the pedestrian precinct.
@@ -131,7 +132,7 @@ export function stepPose(cycle, grade = 0, out = {}) {
   return out
 }
 
-export function addLife(scene, city, ground) {
+export function addLife(scene, city, ground, { speedFactor=1, closedMouths=[] }={}) {
   const group = new T.Group(),
     batches = [],
     dummy = new T.Object3D(),
@@ -384,6 +385,7 @@ export function addLife(scene, city, ground) {
   }
 
   const signals = city === map ? gumStreams(paths) : []
+  const traffic = signals.length ? gumTraffic(paths,speedFactor) : null
   // Expand the lookup once so each moving walker needs one cell query.
   const posts = new Map()
   const cell = (x, z) => Math.floor(x / 12) * 1000 + Math.floor(z / 12)
@@ -418,6 +420,7 @@ export function addLife(scene, city, ground) {
     [280, 96, 3],
   ]
   const pose = {}
+  const slowActor={scale:1.02,color:0xd09f48,skin:0xeac9a9,trousers:0x4c5061,style:1,pack:0x344759,phase:.13}
   body.name = 'Car paint'
   estate.name = 'Estate paint'
   brakes.name = 'Brake lights'
@@ -432,7 +435,7 @@ export function addLife(scene, city, ground) {
   pools.name = 'Headlamp pools'
   farTorso.name = 'Distant pedestrians'
   rims.name = 'Rolling wheels'
-  let phase = 0
+  let phase = 0, observedJunction = null
   const update = (seconds, camera) => {
     for (const mesh of batches) mesh.count = 0
     cars.length = people.length = 0
@@ -440,10 +443,11 @@ export function addLife(scene, city, ground) {
     clip.setFromProjectionMatrix(m.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse))
     const { x: cx, y: cy, z: cz } = pos.setFromMatrixPosition(camera.matrixWorld)
     reveal = 1
+    const junction = observedJunction = traffic?.(seconds)
     for (const { axis, x, z, yaw } of signals) {
       if ((x - cx) ** 2 + (z - cz) ** 2 > 165 ** 2) continue
       const y = ground(x, z),
-        aspect = gumSignal(seconds, axis)
+        aspect = junction?.aspects[axis] ?? gumSignal(seconds, axis)
       draw(signalCase, x, y, z, yaw)
       draw(
         signalLight,
@@ -462,7 +466,9 @@ export function addLife(scene, city, ground) {
       const radius = car ? 340 : 190
       if (cx + radius < minX || cx - radius > maxX || cz + radius < minZ || cz - radius > maxZ) continue
       for (const a of actors) {
-        let d = controlled ? gumDistance(seconds, a) : (seconds * a.speed + a.offset) % len
+        const driver = controlled ? junction.poses[a.junctionSlot] : null
+        if (driver) a.braking = driver.braking
+        let d = driver ? driver.d : (seconds * a.speed + a.offset) % len
         if (d < 0) d += len
         let i = 0
         while (i < edges.length - 1 && edges[i].end < d) i++
@@ -538,6 +544,15 @@ export function addLife(scene, city, ground) {
         else people.push(a)
       }
     }
+    if (junction && Math.hypot(cx-120,cz-711)<120) {
+      const slow=gumWalker(seconds,{closedMouths})
+      if(slow&&slow.reveal){
+        const dist=(slow.x-cx)**2+(slow.y+.8-cy)**2+(slow.z-cz)**2
+        pos.set(slow.x,slow.y+.8,slow.z)
+        if(dist>1 && !clip.planes.some(p=>p.distanceToPoint(pos)< -1.1))
+          people.push(Object.assign(slowActor,slow,{dist,slow:true}))
+      }
+    }
     for (const list of [cars, people]) {
       const car = list === cars
       list.sort((a, b) => a.dist - b.dist)
@@ -546,7 +561,7 @@ export function addLife(scene, city, ground) {
         const { x, y, z, u, v, d, scale: s, color, bus: isBus, dir, dist } = actor
         const angle = Math.atan2(u, v)
         reveal = actor.reveal
-        const grade = (ground(x + u, z + v) - ground(x - u, z - v)) * 0.5
+        const grade = actor.slow ? actor.grade : (ground(x + u, z + v) - ground(x - u, z - v)) * 0.5
         const pitch = -Math.atan(grade)
         draw(
           shadow,
@@ -752,6 +767,8 @@ export function addLife(scene, city, ground) {
       }
     }
   }
+  // Diagnostic readback from exactly the same frame the scene rendered.
+  update.junctionSnapshot = () => observedJunction
   update.dusk = (mode) => {
     phase = mode
     pools.material.opacity = mode === 2 ? 0.33 : 0.17
