@@ -1,0 +1,7 @@
+
+> minsk-walk@0.9.0 build
+> node tools/build.mjs
+
+Built offline HTML 48064977 bytes
+5b5f9c658bbba95f6962157fb511a1f6e64513bf8a5ac3ac0bc336234e4a925d  dist/index.html
+48064977 dist/index.html

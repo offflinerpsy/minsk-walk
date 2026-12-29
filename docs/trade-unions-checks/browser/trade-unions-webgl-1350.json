@@ -1,0 +1,833 @@
+{
+  "buildSHA256": "f5a1960d4512a5c9aea778c4bdf18dc0eaaec5a9dc872ae962178d3aa2cffc32",
+  "slug": "trade-unions",
+  "width": 1350,
+  "height": 875,
+  "renderer": "webgl",
+  "runs": [
+    {
+      "url": "?visit=trade-unions#trade-unions",
+      "angle": "1",
+      "title": "С проспекта",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Колонны",
+          "to": "2",
+          "pos": [
+            364,
+            426,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9766373038291931,
+        -0.015918467193841934,
+        -0.21430398523807526,
+        0,
+        -3.469446951953614e-18,
+        0.9972526431083679,
+        -0.07407576590776443,
+        0,
+        0.2148943841457367,
+        0.07234515994787216,
+        0.9739540815353394,
+        0,
+        -472.9273986816406,
+        -48.72944259643555,
+        -409.1209411621094,
+        1
+      ],
+      "drawSequence": 38,
+      "maxPositionErrorXZ": 1.046419291744583e-05,
+      "drawAfterInput": false,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "pointerAndKeyboardTo": "2"
+    },
+    {
+      "url": "?visit=trade-unions&angle=2#trade-unions",
+      "angle": "2",
+      "title": "Десять колонн с площади",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Капитель",
+          "to": "5",
+          "pos": [
+            510,
+            389,
+            42,
+            42
+          ]
+        },
+        {
+          "s": "Фронтон",
+          "to": "6",
+          "pos": [
+            403,
+            332,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.6386949419975281,
+        -0.1227101981639862,
+        -0.7596123814582825,
+        0,
+        -1.3877787807814457e-17,
+        0.9872018694877625,
+        -0.15947572886943817,
+        0,
+        0.7694600224494934,
+        0.10185634344816208,
+        0.6305208206176758,
+        0,
+        -579.1279907226562,
+        -20.91153335571289,
+        -25.39227867126465,
+        1
+      ],
+      "drawSequence": 49,
+      "maxPositionErrorXZ": 4.228050057812656e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:20260915_Minsk_97.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "markerActivationTo": 5
+    },
+    {
+      "url": "?visit=trade-unions&angle=3#trade-unions",
+      "angle": "3",
+      "title": "У лестницы наискосок",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Три арки",
+          "to": "4",
+          "pos": [
+            486,
+            432,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9913030862808228,
+        -0.019128357991576195,
+        -0.13020102679729462,
+        0,
+        -3.469446951953614e-18,
+        0.9893797636032104,
+        -0.145353764295578,
+        0,
+        0.13159863650798798,
+        0.14408963918685913,
+        0.9807751774787903,
+        0,
+        -442.6572265625,
+        -75.957275390625,
+        -399.3258056640625,
+        1
+      ],
+      "drawSequence": 60,
+      "maxPositionErrorXZ": 1.9507302547013943e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "markerActivationTo": 4
+    },
+    {
+      "url": "?visit=trade-unions&angle=4#trade-unions",
+      "angle": "4",
+      "title": "Три двери и три фрамуги",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Колонна",
+          "to": "5",
+          "pos": [
+            530,
+            321,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.6387788653373718,
+        -0.2041628211736679,
+        -0.7418079972267151,
+        0,
+        -2.7755575615628914e-17,
+        0.9641503095626831,
+        -0.2653566002845764,
+        0,
+        0.7693904042243958,
+        0.16950418055057526,
+        0.6158788204193115,
+        0,
+        -579.3135986328125,
+        -12.893439292907715,
+        15.516395568847656,
+        1
+      ],
+      "drawSequence": 72,
+      "maxPositionErrorXZ": 9.357959839279022e-06,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "pointerAndKeyboardTo": "5"
+    },
+    {
+      "url": "?visit=trade-unions&angle=5#trade-unions",
+      "angle": "5",
+      "title": "Листья капители",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Фронтон",
+          "to": "6",
+          "pos": [
+            363,
+            278,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.6193347573280334,
+        -0.5816440582275391,
+        -0.5273656845092773,
+        0,
+        0,
+        0.6716947555541992,
+        -0.7408280372619629,
+        0,
+        0.7851270437240601,
+        0.45882055163383484,
+        0.416003942489624,
+        0,
+        -588.5319213867188,
+        9.64808177947998,
+        31.45610237121582,
+        1
+      ],
+      "drawSequence": 81,
+      "maxPositionErrorXZ": 2.764171692175291e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "markerActivationTo": 6
+    },
+    {
+      "url": "?visit=trade-unions&angle=6#trade-unions",
+      "angle": "6",
+      "title": "Фронтон снизу",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Ряд колонн",
+          "to": "2",
+          "pos": [
+            387,
+            546,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.5282955765724182,
+        -0.5034335255622864,
+        -0.6837093234062195,
+        0,
+        5.551115123125783e-17,
+        0.8052539229393005,
+        -0.5929300785064697,
+        0,
+        0.8490605354309082,
+        0.3132423758506775,
+        0.425412118434906,
+        0,
+        -570.6883544921875,
+        32.933349609375,
+        72.46395874023438,
+        1
+      ],
+      "drawSequence": 90,
+      "maxPositionErrorXZ": 3.1026728667080176e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti25_001_1581.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "pointerAndKeyboardTo": "2"
+    },
+    {
+      "url": "?visit=trade-unions&time=night#trade-unions",
+      "angle": "1",
+      "title": "С проспекта",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Колонны",
+          "to": "2",
+          "pos": [
+            364,
+            426,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9766373038291931,
+        -0.015918467193841934,
+        -0.21430398523807526,
+        0,
+        -3.469446951953614e-18,
+        0.9972526431083679,
+        -0.07407576590776443,
+        0,
+        0.2148943841457367,
+        0.07234515994787216,
+        0.9739540815353394,
+        0,
+        -472.9273986816406,
+        -48.72944259643555,
+        -409.1209411621094,
+        1
+      ],
+      "drawSequence": 101,
+      "maxPositionErrorXZ": 1.046419291744583e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "pointerAndKeyboardTo": "2"
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=2#trade-unions",
+      "angle": "2",
+      "title": "Десять колонн с площади",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Капитель",
+          "to": "5",
+          "pos": [
+            510,
+            389,
+            42,
+            42
+          ]
+        },
+        {
+          "s": "Фронтон",
+          "to": "6",
+          "pos": [
+            403,
+            332,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.6386949419975281,
+        -0.1227101981639862,
+        -0.7596123814582825,
+        0,
+        -1.3877787807814457e-17,
+        0.9872018694877625,
+        -0.15947572886943817,
+        0,
+        0.7694600224494934,
+        0.10185634344816208,
+        0.6305208206176758,
+        0,
+        -579.1279907226562,
+        -20.91153335571289,
+        -25.39227867126465,
+        1
+      ],
+      "drawSequence": 113,
+      "maxPositionErrorXZ": 4.228050057812656e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:20260915_Minsk_97.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "markerActivationTo": 5
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=3#trade-unions",
+      "angle": "3",
+      "title": "У лестницы наискосок",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Три арки",
+          "to": "4",
+          "pos": [
+            486,
+            432,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.9913030862808228,
+        -0.019128357991576195,
+        -0.13020102679729462,
+        0,
+        -3.469446951953614e-18,
+        0.9893797636032104,
+        -0.145353764295578,
+        0,
+        0.13159863650798798,
+        0.14408963918685913,
+        0.9807751774787903,
+        0,
+        -442.6572265625,
+        -75.957275390625,
+        -399.3258056640625,
+        1
+      ],
+      "drawSequence": 124,
+      "maxPositionErrorXZ": 1.9507302547013943e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "markerActivationTo": 4
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=4#trade-unions",
+      "angle": "4",
+      "title": "Три двери и три фрамуги",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Колонна",
+          "to": "5",
+          "pos": [
+            530,
+            321,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.6387788653373718,
+        -0.2041628211736679,
+        -0.7418079972267151,
+        0,
+        -2.7755575615628914e-17,
+        0.9641503095626831,
+        -0.2653566002845764,
+        0,
+        0.7693904042243958,
+        0.16950418055057526,
+        0.6158788204193115,
+        0,
+        -579.3135986328125,
+        -12.893439292907715,
+        15.516395568847656,
+        1
+      ],
+      "drawSequence": 136,
+      "maxPositionErrorXZ": 9.357959839279022e-06,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "pointerAndKeyboardTo": "5"
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=5#trade-unions",
+      "angle": "5",
+      "title": "Листья капители",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Фронтон",
+          "to": "6",
+          "pos": [
+            363,
+            278,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.6193347573280334,
+        -0.5816440582275391,
+        -0.5273656845092773,
+        0,
+        0,
+        0.6716947555541992,
+        -0.7408280372619629,
+        0,
+        0.7851270437240601,
+        0.45882055163383484,
+        0.416003942489624,
+        0,
+        -588.5319213867188,
+        9.64808177947998,
+        31.45610237121582,
+        1
+      ],
+      "drawSequence": 145,
+      "maxPositionErrorXZ": 2.764171692175291e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "markerActivationTo": 6
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=6#trade-unions",
+      "angle": "6",
+      "title": "Фронтон снизу",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Ряд колонн",
+          "to": "2",
+          "pos": [
+            387,
+            546,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": true,
+      "viewMatrix": [
+        0.5282955765724182,
+        -0.5034335255622864,
+        -0.6837093234062195,
+        0,
+        5.551115123125783e-17,
+        0.8052539229393005,
+        -0.5929300785064697,
+        0,
+        0.8490605354309082,
+        0.3132423758506775,
+        0.425412118434906,
+        0,
+        -570.6883544921875,
+        32.933349609375,
+        72.46395874023438,
+        1
+      ],
+      "drawSequence": 154,
+      "maxPositionErrorXZ": 3.1026728667080176e-05,
+      "drawAfterInput": true,
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti25_001_1581.jpg",
+        "asset": "photos/trade-unions.jpg"
+      },
+      "pointerAndKeyboardTo": "2"
+    }
+  ],
+  "consoleExceptions": [],
+  "runner": "compact: native drawing/real controls, screenshots sampled rather than all combinations",
+  "engine": "159.0.8154.112",
+  "manualDragVerified": true,
+  "routeBefore": {
+    "url": "?walk=avenue&back=1#october",
+    "d": 1439.59534188583,
+    "title": "Октябрьская площадь",
+    "matrix": [
+      0.8515186905860901,
+      0.027194177731871605,
+      0.5236185789108276,
+      0,
+      -6.938893903907228e-18,
+      0.9986540675163269,
+      -0.051865190267562866,
+      0,
+      -0.5243242979049683,
+      0.044164177030324936,
+      0.8503726124763489,
+      0,
+      7.889323711395264,
+      -49.158912658691406,
+      -594.6715087890625,
+      1
+    ],
+    "vp": [
+      1350,
+      875
+    ]
+  },
+  "matrixMaxDelta": 0.0,
+  "routeAfter": {
+    "url": "?walk=avenue&back=1#october",
+    "d": 1439.59534188583,
+    "title": "Октябрьская площадь",
+    "matrix": [
+      0.8515186905860901,
+      0.027194177731871605,
+      0.5236185789108276,
+      0,
+      -6.938893903907228e-18,
+      0.9986540675163269,
+      -0.051865190267562866,
+      0,
+      -0.5243242979049683,
+      0.044164177030324936,
+      0.8503726124763489,
+      0,
+      7.889323711395264,
+      -49.158912658691406,
+      -594.6715087890625,
+      1
+    ],
+    "vp": [
+      1350,
+      875
+    ]
+  },
+  "success": true
+}
