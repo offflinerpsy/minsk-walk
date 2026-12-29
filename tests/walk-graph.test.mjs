@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {anchors,graph,buildGraph,segmentOK,locateOnPath,recoverRoute} from '../src/walkGraph.js'
-import {trackFor,readPlan} from '../src/routePlanner.js'
+import {trackFor,readPlan,canContinue,continuePlan} from '../src/routePlanner.js'
 import {surface,walkStep,wet,houseAt} from '../src/geo.js'
 const g=graph()
 for(const [a,b,len] of [[0,1,683.9134],[2,4,649.8033],[5,6,75.9939]]) for(const dir of [1,-1]){
@@ -51,14 +51,49 @@ test('OSM fence crossings retain both way IDs, coordinates and barrier type',asy
  }
  assert.equal(d.obstructed.length,11)
 })
-test('resume halfway along a real bridge edge; no teleport; share the rebuilt route',()=>{
- const base=trackFor('bridge','island'),i=base.edges.findIndex(e=>e.way===258255181&&e.length>10),e=base.edges[i]
- const p=e.aPos.map((v,k)=>(v+e.bPos[k])/2),goal=anchors.at(-1)[2]
- const r=recoverRoute(g,p,goal,'walk',base.edges)
- assert.ok(r.ok);assert.deepEqual(r.path[0],p);assert.ok(r.length<base.length)
- const t=readPlan(new URLSearchParams({walk:base.track.key,rgx:p[0],rgz:p[1]}))
- assert.ok(Math.abs(t.length-r.length)<.001);assert.deepEqual(t.path[0],p)
- assert.equal(readPlan(new URLSearchParams({walk:base.track.key,rgx:'999999',rgz:'0'})),null)
+test('legacy coordinate links migrate onto the same full route without advertising a fake stop',()=>{
+ const base=trackFor('bridge','island'),p=base.track.sample(25)
+ assert.deepEqual(p,[-94.88802703503009,-304.5928598346157])
+ const old=new URLSearchParams({walk:base.track.key,rgx:p[0],rgz:p[1]})
+ const t=readPlan(old)
+ assert.equal(t.startMetres,25)
+ assert.deepEqual(t.path,base.track.path);assert.deepEqual(t.sample(t.startMetres),p)
+ assert.equal(t.stops[0].id,'bridge');assert.equal(t.stops[0].at,0)
+ assert.equal(t.ahead(t.startMetres,1).id,'island')
+ assert.equal(t.staticPhoto(t.ahead(t.startMetres,1),false),'street/island.jpg')
+ old.set('metres','3.5');assert.equal(readPlan(old)?.startMetres,28.5)
+ old.delete('metres');old.set('walk','plan-station--island');assert.equal(readPlan(old),null)
+ old.set('walk',base.track.key);old.set('rgx','999999');assert.equal(readPlan(old),null)
+ old.delete('rgx');assert.equal(readPlan(old),null)
+})
+
+for(const [from,to,d,other] of [
+ ['station','gates',25,'bridge'],
+ ['town-hall','trinity',25,'holy-spirit'],
+ ['bridge','island',25,'station'],
+]) test('Keep route/photo/camera and reject start or mode changes in '+from+' → '+to,()=>{
+ const base=trackFor(from,to),expected=base.track.sample(d),previous=base.track.planner
+ const same=continuePlan(previous,from,to,'walk',expected)
+ assert.ok(same.ok)
+ assert.ok(Math.abs(same.resumeMetres-d)<1e-10)
+ assert.equal(same.track.stops[0].id,from);assert.equal(same.track.stops.at(-1).id,to)
+ assert.deepEqual(same.track.path,base.track.path)
+ const next=readPlan(new URLSearchParams({walk:same.track.key,metres:same.resumeMetres}))
+ assert.deepEqual(next.trailView(next.startMetres,1,null,0),same.track.trailView(same.resumeMetres,1,null,0))
+ assert.equal(canContinue(previous,other,to,'walk'),false)
+ assert.equal(continuePlan(previous,other,to,'walk',expected).ok,false)
+ assert.equal(continuePlan(previous,from,to,'step-free',expected).ok,false)
+ assert.equal(continuePlan(previous,from,to,'walk',[expected[0]+200,expected[1]]).ok,false)
+})
+
+test('Canonical graph link accepts exact along-line progress and rejects partial or out-of-range coordinates',()=>{
+ const params=new URLSearchParams({walk:'plan-bridge--island',metres:'0.526125723544'})
+ assert.equal(readPlan(params).startMetres,.526125723544)
+ for(const s of ['','Infinity','NaN','0x10','-1','200','10x']){
+   params.set('metres',s);assert.equal(readPlan(params),null)
+ }
+ params.set('metres','25');params.set('rgx','');params.set('rgz','0');assert.equal(readPlan(params),null)
+ params.delete('rgx');params.delete('rgz');params.set('rgmode','bogus');assert.equal(readPlan(params),null)
 })
 
 test('water requires the actual bridge edge, not an unrelated line below the same deck',()=>{const e=g.edges.find(e=>e.way===258255181&&e.length>30);assert.ok(e);assert.ok(segmentOK(e.aPos,e.bPos,true));assert.equal(segmentOK(e.aPos,e.bPos,false),false)})

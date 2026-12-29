@@ -93,8 +93,10 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     speed.setAttribute('aria-label', 'Скорость · 1×')
     panel.hidden = false
     map.follow(player)
-    if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
-    else visit(stops.find((s) => s.id === id) ?? stops[0])
+    if (Number.isFinite(distance) && distance >= 0 && distance <= length && (getWorld()||track.graphMode)) {
+      if (getWorld()) seek(distance,!track.graphMode)
+      else visit(nearest(distance))
+    } else visit(stops.find((s) => s.id === id) ?? stops[0])
     if (d === forwardEnd()) dir *= -1
     refresh(true)
     last = performance.now()
@@ -135,7 +137,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
   function visit(stop) {
     seek(stop.at)
   }
-  function seek(distance) {
+  function seek(distance,snapToStop=true) {
     if (!active) return
     playing = false
     dwell = 0
@@ -143,7 +145,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     focused = 0
     d = clamp(distance, 0, length)
     const near = nearest(d)
-    atStop = Math.abs(near.at - d) < 3 || !getWorld() ? near : null
+    atStop = Math.abs(near.at - d) < (snapToStop?3:0.000001) || !getWorld() ? near : null
     if (atStop) d = atStop.at
     look = trailView(d, dir, null, 0, atStop)
     refresh(true)

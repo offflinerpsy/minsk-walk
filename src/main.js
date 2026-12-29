@@ -79,7 +79,7 @@ function address(view, position, dir) {
     url.hash = place.id
     for (const key of ['visit', 'angle', 'tab', 'image']) url.searchParams.delete(key)
     url.searchParams.delete('walk')
-    url.searchParams.delete('rgx');url.searchParams.delete('rgz')
+    for(const key of ['rgx','rgz','rgmode'])url.searchParams.delete(key)
     url.searchParams.delete('view')
     url.searchParams.delete('photos')
     if (view) url.searchParams.set('view', view)
@@ -87,8 +87,8 @@ function address(view, position, dir) {
     url.searchParams.delete('back')
     if (trail.active) {
       url.searchParams.set('walk', trail.track.key)
-      const resume=trail.track.planner?.resume;if(resume){url.searchParams.set('rgx',resume[0]);url.searchParams.set('rgz',resume[1])}
-      if (Number.isFinite(position)) url.searchParams.set('metres', position.toFixed(1))
+      if(trail.track.planner?.mode==='step-free')url.searchParams.set('rgmode','step-free')
+      if (Number.isFinite(position)) url.searchParams.set('metres', trail.track.graphMode?String(position):position.toFixed(1))
       if (dir === -1) url.searchParams.set('back', '1')
     }
     history.replaceState(null, '', url)
@@ -252,7 +252,11 @@ function chooseWalk() {
       'Проспект за 1 мин 40 с</button></section>',
     'routes',
   )
-  $('buildOwnRoute').onclick=()=>planner({popup,previous:lastPlan,position:world&&!world.flying?[world.camera.position.x,world.camera.position.z]:null,start(track){lastPlan=track.planner;trail.start(null,false,null,track)}})
+  $('buildOwnRoute').onclick=()=>{
+    const active=trail.active&&trail.track.graphMode?trail.track.planner:null
+    planner({popup,previous:active??lastPlan,active,position:active&&world&&!world.flying?[world.camera.position.x,world.camera.position.z]:null,
+      start(track,metres){lastPlan=track.planner;trail.start(null,false,metres,track)}})
+  }
   $('showStreet').onclick = () => enterShot(0, !reduceMotion.matches, streetTour)
   $('showArchitecture').onclick = () =>
     enterShot(
@@ -271,7 +275,7 @@ function openLink() {
     trail.start(
       place.id,
       launch.get('back') === '1',
-      launch.has('metres') ? Number(launch.get('metres')) : null,
+      initialTrack.graphMode?initialTrack.startMetres:launch.has('metres')?Number(launch.get('metres')):null,
       initialTrack,
     )
   else if (launch.get('walk') === 'architecture')

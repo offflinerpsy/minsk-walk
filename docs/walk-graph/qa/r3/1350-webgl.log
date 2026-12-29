@@ -1,0 +1,186 @@
+ok 1350-webgl exact viewport at DPR 1
+ok 1350-webgl actual rendering mode
+ok 1350-webgl resume available only in active WebGL mode station / gates
+ok 1350-webgl changed start disables continuation station / gates
+ok 1350-webgl new start evaluated only as an independent pair station / gates
+ok 1350-webgl no fabricated continuation distance station / gates
+ok 1350-webgl reselecting original start restores the current point station / gates
+ok 1350-webgl preview retains every verified path coordinate station / gates
+ok 1350-webgl blue map marker is the actual camera position station / gates
+ok 1350-webgl displayed remainder uses full-route chainage station / gates
+ok 1350-webgl continuation starts at the exact same camera station / gates
+ok 1350-webgl canonical URL identifies actual start, end and chainage station / gates
+ok 1350-webgl actual atlas and path labels open station / gates
+photo input  station / gates
+ok 1350-webgl real photo opens  station / gates
+ok 1350-webgl photo uses real named stop  station / gates · Ворота Минска
+ok 1350-webgl same XYZ / bearing / pitch / metres after photo  station / gates
+ok 1350-webgl resume available only in active WebGL mode town-hall / trinity
+ok 1350-webgl changed start disables continuation town-hall / trinity
+ok 1350-webgl new start evaluated only as an independent pair town-hall / trinity
+ok 1350-webgl separate valid new plan starts at its chosen real anchor town-hall / trinity
+ok 1350-webgl alternate is a fresh route at 0 m, not continuation town-hall / trinity
+photo input new route holy-spirit
+ok 1350-webgl real photo opens new route holy-spirit
+ok 1350-webgl photo uses real named stop new route holy-spirit · Свято-Духов собор
+ok 1350-webgl same XYZ / bearing / pitch / metres after photo new route holy-spirit
+ok 1350-webgl alternate camera is at its own real start town-hall / trinity
+ok 1350-webgl reselecting original start restores the current point town-hall / trinity
+ok 1350-webgl preview retains every verified path coordinate town-hall / trinity
+ok 1350-webgl blue map marker is the actual camera position town-hall / trinity
+ok 1350-webgl displayed remainder uses full-route chainage town-hall / trinity
+ok 1350-webgl continuation starts at the exact same camera town-hall / trinity
+ok 1350-webgl canonical URL identifies actual start, end and chainage town-hall / trinity
+ok 1350-webgl actual atlas and path labels open town-hall / trinity
+photo input  town-hall / trinity
+ok 1350-webgl real photo opens  town-hall / trinity
+ok 1350-webgl photo uses real named stop  town-hall / trinity · Троицкое предместье
+ok 1350-webgl same XYZ / bearing / pitch / metres after photo  town-hall / trinity
+ok 1350-webgl resume available only in active WebGL mode bridge / island
+ok 1350-webgl changed start disables continuation bridge / island
+ok 1350-webgl new start evaluated only as an independent pair bridge / island
+ok 1350-webgl no fabricated continuation distance bridge / island
+ok 1350-webgl reselecting original start restores the current point bridge / island
+ok 1350-webgl preview retains every verified path coordinate bridge / island
+ok 1350-webgl blue map marker is the actual camera position bridge / island
+ok 1350-webgl displayed remainder uses full-route chainage bridge / island
+ok 1350-webgl continuation starts at the exact same camera bridge / island
+ok 1350-webgl canonical URL identifies actual start, end and chainage bridge / island
+ok 1350-webgl actual atlas and path labels open bridge / island
+photo input  bridge / island
+ok 1350-webgl real photo opens  bridge / island
+ok 1350-webgl photo uses real named stop  bridge / island · Остров слёз
+ok 1350-webgl same XYZ / bearing / pitch / metres after photo  bridge / island
+photo input bridge reloaded bridge / island
+ok 1350-webgl real photo opens bridge reloaded bridge / island
+ok 1350-webgl photo uses real named stop bridge reloaded bridge / island · Остров слёз
+ok 1350-webgl same XYZ / bearing / pitch / metres after photo bridge reloaded bridge / island
+ok 1350-webgl bridge reload preserves exact gaze and position
+ok 1350-webgl legacy wrong start URL rejected safely
+ok 1350-webgl no page exception
+{
+  "key": "1350-webgl",
+  "buildSha256": "a956f371c4565bc80d6b0131843ab8a512297c096b45523b8f26fe58ca6bb5d0",
+  "checks": [
+    "exact viewport at DPR 1",
+    "actual rendering mode",
+    "resume available only in active WebGL mode station / gates",
+    "changed start disables continuation station / gates",
+    "new start evaluated only as an independent pair station / gates",
+    "no fabricated continuation distance station / gates",
+    "reselecting original start restores the current point station / gates",
+    "preview retains every verified path coordinate station / gates",
+    "blue map marker is the actual camera position station / gates",
+    "displayed remainder uses full-route chainage station / gates",
+    "continuation starts at the exact same camera station / gates",
+    "canonical URL identifies actual start, end and chainage station / gates",
+    "actual atlas and path labels open station / gates",
+    "real photo opens  station / gates",
+    "photo uses real named stop  station / gates · Ворота Минска",
+    "same XYZ / bearing / pitch / metres after photo  station / gates",
+    "resume available only in active WebGL mode town-hall / trinity",
+    "changed start disables continuation town-hall / trinity",
+    "new start evaluated only as an independent pair town-hall / trinity",
+    "separate valid new plan starts at its chosen real anchor town-hall / trinity",
+    "alternate is a fresh route at 0 m, not continuation town-hall / trinity",
+    "real photo opens new route holy-spirit",
+    "photo uses real named stop new route holy-spirit · Свято-Духов собор",
+    "same XYZ / bearing / pitch / metres after photo new route holy-spirit",
+    "alternate camera is at its own real start town-hall / trinity",
+    "reselecting original start restores the current point town-hall / trinity",
+    "preview retains every verified path coordinate town-hall / trinity",
+    "blue map marker is the actual camera position town-hall / trinity",
+    "displayed remainder uses full-route chainage town-hall / trinity",
+    "continuation starts at the exact same camera town-hall / trinity",
+    "canonical URL identifies actual start, end and chainage town-hall / trinity",
+    "actual atlas and path labels open town-hall / trinity",
+    "real photo opens  town-hall / trinity",
+    "photo uses real named stop  town-hall / trinity · Троицкое предместье",
+    "same XYZ / bearing / pitch / metres after photo  town-hall / trinity",
+    "resume available only in active WebGL mode bridge / island",
+    "changed start disables continuation bridge / island",
+    "new start evaluated only as an independent pair bridge / island",
+    "no fabricated continuation distance bridge / island",
+    "reselecting original start restores the current point bridge / island",
+    "preview retains every verified path coordinate bridge / island",
+    "blue map marker is the actual camera position bridge / island",
+    "displayed remainder uses full-route chainage bridge / island",
+    "continuation starts at the exact same camera bridge / island",
+    "canonical URL identifies actual start, end and chainage bridge / island",
+    "actual atlas and path labels open bridge / island",
+    "real photo opens  bridge / island",
+    "photo uses real named stop  bridge / island · Остров слёз",
+    "same XYZ / bearing / pitch / metres after photo  bridge / island",
+    "real photo opens bridge reloaded bridge / island",
+    "photo uses real named stop bridge reloaded bridge / island · Остров слёз",
+    "same XYZ / bearing / pitch / metres after photo bridge reloaded bridge / island",
+    "bridge reload preserves exact gaze and position",
+    "legacy wrong start URL rejected safely",
+    "no page exception"
+  ],
+  "errors": [],
+  "navigator": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.112 Safari/537.36",
+  "viewport": [
+    1350,
+    875,
+    1
+  ],
+  "captureMethod": "Real SwiftShader camera and canvas; animation queue paused between capture frames only. No FPS scored.",
+  "scenarios": [
+    {
+      "from": "station",
+      "to": "gates",
+      "alternate": "bridge",
+      "alternateReachable": false,
+      "remainingLabel": "От текущей точки на линии 659 м до финиша (пройдено 25 м).",
+      "url": "?walk=plan-station--gates&metres=25#gates",
+      "photo": {
+        "p": "-361.55095 / 19.72765 / 1767.72483 / -1.90760 / 0.03397 / 25.00000 / 1.00000",
+        "stage": "Ворота Минска"
+      }
+    },
+    {
+      "from": "town-hall",
+      "to": "trinity",
+      "alternate": "holy-spirit",
+      "alternateReachable": true,
+      "alternatePhoto": {
+        "p": "-107.56000 / 7.11832 / 208.38000 / -1.78444 / 0.22593 / 0.00000 / 1.00000",
+        "stage": "Свято-Духов собор"
+      },
+      "remainingLabel": "От текущей точки на линии 625 м до финиша (пройдено 25 м).",
+      "url": "?walk=plan-town-hall--trinity&metres=25#trinity",
+      "photo": {
+        "p": "-91.51249 / 12.80336 / 354.16938 / 0.48609 / 0.04263 / 25.00000 / 1.00000",
+        "stage": "Троицкое предместье"
+      }
+    },
+    {
+      "from": "bridge",
+      "to": "island",
+      "alternate": "station",
+      "alternateReachable": false,
+      "remainingLabel": "От текущей точки на линии 51 м до финиша (пройдено 25 м).",
+      "url": "?walk=plan-bridge--island&metres=25#island",
+      "photo": {
+        "p": "-94.88803 / 4.36008 / -304.59286 / 1.24917 / 0.03766 / 25.00000 / 1.00000",
+        "stage": "Остров слёз"
+      },
+      "reload": {
+        "p": "-94.88803 / 4.36008 / -304.59286 / 1.24917 / 0.03766 / 25.00000 / 1.00000",
+        "stage": "Остров слёз"
+      }
+    }
+  ],
+  "captures": [
+    {
+      "name": "bridge-day",
+      "fromSurface": true
+    },
+    {
+      "name": "bridge-night",
+      "fromSurface": true
+    }
+  ],
+  "status": "pass"
+}
