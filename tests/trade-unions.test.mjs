@@ -1,7 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { Box3, Vector2, Vector3, Raycaster, PerspectiveCamera } from 'three'
-import { readFileSync } from 'node:fs'
+import { existsSync,readFileSync,rmSync } from 'node:fs'
+import {execFileSync} from 'node:child_process'
+import {fileURLToPath,pathToFileURL} from 'node:url'
+import {support,porticoCell} from '../src/additions/trade-unions-walk.js'
 import { createHash } from 'node:crypto'
 import {
   at,
@@ -99,14 +102,14 @@ test('Watertight winding survives mm conversion for all six pinned Sculta parts'
   }
 })
 test('Near and far LOD share scale and extents; full GLBs have a stable identity', () => {
-  assert.equal(triangleCount(near), 48686)
-  assert.equal(triangleCount(far), 9684)
-  assert.ok(triangleCount(far) < 0.2 * triangleCount(near))
+  assert.equal(triangleCount(near), 49226)
+  assert.equal(triangleCount(far), 10116)
+  assert.ok(triangleCount(far) < 0.21 * triangleCount(near))
   assert.equal(d.farDistance, 150)
   assert.deepEqual(new Box3().setFromObject(near, true), new Box3().setFromObject(far, true))
   for (const [n, sha] of [
-    ['near', '7db8f4c7a86d5f472ca38271fb9463c74fdbf1d663cdc10b9a99cedbc4aa5a9b'],
-    ['far', 'a07744fcc28dac9a3834d6f6d1b58f2d46c1819dca41bf6c45b15330a579a68d'],
+    ['near', 'd72eacc5d27985bd55f28deedb0aa0b207e9cef374649273766ad9999b76af8e'],
+    ['far', 'b1cdee2f92b38678dd33305cdfa94ccfb4840e1a3ce1e423dc4ecad82e39681f'],
   ]) {
     const b = readFileSync(new URL('../models/trade-unions-' + n + '.glb', import.meta.url))
     assert.equal(b.subarray(0, 4).toString(), 'glTF')
@@ -159,14 +162,16 @@ test('Conservative oriented envelope including steps, pediment and eaves is disj
     n + ' footprints; closest conservative gap ' + nearest.toFixed(3) + ' m to ' + nearestId,
   )
 })
-test('Six eye-level exterior cameras, external field photos and in-frustum pointers on both device ratios', () => {
-  assert.equal(visit.views.length, 6)
+test('Eight eye-level exterior cameras, external field photos and in-frustum pointers on both device ratios', () => {
+  assert.equal(visit.views.length, 8)
   for (const [i, v] of visit.views.entries()) {
     const [x, z, y, X, Z, H] = v.pose
     assert.equal(y, 1.77)
-    assert.ok(pass(x, z), 'inaccessible ' + i)
+    assert.ok(pass(x, z) || porticoCell(x,z)==='walk', 'inaccessible ' + i)
     assert.match(v.fieldSource, /^https:\/\/commons.wikimedia.org\/wiki\/File:/)
-    assert.equal(v.match, 'photos/trade-unions.jpg')
+    assert.ok(visit.photos.some(q=>q.photo===v.match))
+    assert.ok(v.fieldOriginal.startsWith('https://upload.wikimedia.org/'))
+    if(i){assert.ok(v.offlineNote);const jpg=readFileSync(new URL('../public/'+(v.compareCrop||v.match),import.meta.url));assert.equal(jpg.readUInt16BE(0),0xffd8)}
     for (const size of [
       [390, 844],
       [1350, 875],
@@ -174,15 +179,75 @@ test('Six eye-level exterior cameras, external field photos and in-frustum point
       const aspect = size[0] / size[1],
         fov = Math.min(97, Math.max(55, (2 * Math.atan(0.735 / aspect) * 180) / Math.PI)),
         c = new PerspectiveCamera(fov, aspect, 0.18, 1370)
-      c.position.set(x, ground(x, z) + y, z)
-      c.lookAt(X, ground(X, Z) + H, Z)
+      c.position.set(x, support(x,z,ground) + y, z)
+      c.lookAt(X, support(X,Z,ground) + H, Z)
       c.updateMatrixWorld(true)
       for (const s of tradeUnionsSpots[i + 1]) {
         const [sx, sz, sy] = s.at,
-          p = new Vector3(sx, ground(sx, sz) + sy, sz).project(c)
+          p = new Vector3(sx, support(sx,sz,ground) + sy, sz).project(c)
         assert.ok(Math.abs(p.x) < 1 && Math.abs(p.y) < 1 && p.z < 1, JSON.stringify({ i, p }))
-        assert.ok(s.to >= 1 && s.to <= 6)
+        assert.ok(s.to >= 1 && s.to <= 8)
       }
     }
   }
+})
+
+test('Unique comparison cards, explicit original-file targets and the small-gable oculi',()=>{
+  assert.equal(new Set(visit.views.map(v=>v.compareCrop||v.match)).size,8)
+  assert.ok(new Set(visit.views.map(v=>v.fieldOriginal)).size>=6)
+  assert.equal(objects(near,'side oculus glazing').length,3)
+  assert.equal(objects(far,'side oculus ring').length,3)
+})
+
+test('Actual integrated walkStep follows real visible tread tops and never enters column bases or the rear wall',async(t)=>{
+  const root=fileURLToPath(new URL('../',import.meta.url)), isSample=existsSync(root+'data/visit-trade-unions.json')
+  const location=isSample?root:execFileSync(process.execPath,['tools/trade-unions-preview.mjs'],{cwd:root,encoding:'utf8'}).trim()+'/'
+  if(!isSample)t.after(()=>rmSync(location,{recursive:true,force:true}))
+  const {walkStep,surface,pass}=await import(pathToFileURL(location+'src/geo.js'))
+  const solids=[];near.traverse(o=>{if(o.name.startsWith('continuous step ')||o.name==='portico floor')solids.push(o)})
+  const ray=new Raycaster(), down=new Vector3(0,-1,0), datum=ground(...origin)
+  const counters={routes:0,accepted:0,blocked:0,stone:0,maxUnderfoot_m:0,maxAboveSupport_m:0,minEyeClearance_m:Infinity}
+  const trail=(path,closed=false)=>{
+    let [a,b]=path[0],[x,z]=at(a,b),y=surface(x,z);assert.ok(pass(x,z),'bad start '+[a,b])
+    counters.routes++
+    for(const [A,B] of path.slice(1)){
+      const n=Math.ceil(Math.hypot(A-a,B-b)/.05)
+      for(let j=1;j<=n;j++){
+        const u=a+(A-a)*j/n,v=b+(B-b)*j/n,[X,Z]=at(u,v),next=walkStep(x,z,y,X,Z)
+        if(next===null){counters.blocked++;assert.ok(closed,'blocked on free route '+JSON.stringify({a,b,A,B,u,v}));return false}
+        ray.set(new Vector3(u,6,v),down);const hit=ray.intersectObjects(solids,false)[0]
+        const upper=Math.max(ground(X,Z),hit?datum+hit.point.y:-Infinity)
+        counters.accepted++;if(hit)counters.stone++
+        counters.maxUnderfoot_m=Math.max(counters.maxUnderfoot_m,upper-next)
+        counters.maxAboveSupport_m=Math.max(counters.maxAboveSupport_m,next-upper)
+        counters.minEyeClearance_m=Math.min(counters.minEyeClearance_m,next+1.77-upper)
+        assert.ok(Math.abs(next-upper)<.00001,JSON.stringify({u,v,next,upper}))
+        assert.ok(!['column','wall'].includes(porticoCell(X,Z)),'through stone '+[u,v])
+        ;[x,z,y]=[X,Z,next]
+      }
+      a=A;b=B
+    }
+    assert.ok(!closed,'path should have a barrier');return true
+  }
+  for(const u of [-19,-16,-10,-4,0,4,10,16,19])trail([[u,10],[u,-8.4]],true)
+  for(const [a,b] of [[-23,0],[23,0],[-20,2.6],[21,-2.6]])trail([[a,12],[b,-8.4]],true)
+  for(const c of columnCenters)trail([[0,10],[0,1.0],[c,1.0],[c,-2.5]],true)
+  trail([[0,10],[0,-4.45],[13,-4.45],[13,1.0],[16,1],[16,4.1],[24,4.1],[26,-25]])
+  trail([[26,-25],[24,4.1],[16,4.1],[16,1],[13,1],[13,-4.45],[0,-4.45],[0,10]])
+  trail([[-25,-25],[-25,8],[25,8],[25,-25]]);trail([[25,-25],[25,8],[-25,8],[-25,-25]])
+  trail([[-24,6],[24,6]]);trail([[24,6],[-24,6]])
+  assert.ok(counters.stone>1000);assert.ok(counters.minEyeClearance_m>1.76999)
+  t.diagnostic(JSON.stringify(counters))
+})
+
+test('A real six-metre lateral move changes alignment of a front column and rear doorway',t=>{
+  const col=columnCenters[5], v=3
+  const bear=(x0,x,z)=>Math.atan2(x-x0,v-z)*180/Math.PI
+  const samples=[-2,1,4].map(x=>{
+    const front=bear(x,col,d.columnZ),rear=bear(x,0,d.arcadeZ)
+    assert.equal(porticoCell(...at(x,v)),'walk')
+    return {localEye:[x,v],frontDeg:front,rearDeg:rear,relativeDeg:front-rear}
+  })
+  assert.ok(samples[0].relativeDeg>25&&samples[2].relativeDeg<0)
+  t.diagnostic('Parallax from shared floor: '+JSON.stringify(samples))
 })

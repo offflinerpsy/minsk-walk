@@ -1,0 +1,118 @@
+{
+  "slug": "trade-unions",
+  "buildSHA256": "5b5f9c658bbba95f6962157fb511a1f6e64513bf8a5ac3ac0bc336234e4a925d",
+  "localWebBuildSHA256": "c137816c57c73a87453993040a1e356554c2f790d98bdbc3b334cc67d3a76a48",
+  "sameBuildParity": {
+    "localWebPackageSHA256": "c137816c57c73a87453993040a1e356554c2f790d98bdbc3b334cc67d3a76a48",
+    "offlinePackageSHA256": "5b5f9c658bbba95f6962157fb511a1f6e64513bf8a5ac3ac0bc336234e4a925d",
+    "codeCSSMarkupAndFontsExcludingOnlyAssetTableSHA256": "8a4e2273bc822bb4a226b7ebf3f56cca4e255f1a09191d07373bf30dffb58f94",
+    "everyOtherByteIdentical": true,
+    "exactMatchingPublicImages": 304,
+    "assetNameAndContentManifestSHA256": "5aa46adfe170ada41ce55458dbad9b3f17e3eafc03e9a2101cb4479c40a37a17"
+  },
+  "fourProfilesPassed": true,
+  "profiles": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "renderer": "webgl",
+      "visits": 8,
+      "comparisons": 16,
+      "seenImageSHA256Count": 8,
+      "distinctPrimaryPhotoPageCount": 4,
+      "screenshots": 0,
+      "extraActualStageRasters": 0,
+      "mouseAndKeyboardTransitions": 4,
+      "markerTransitions": 16,
+      "exactReturn": 0.0,
+      "restoredMetres": 1439.59534188583,
+      "buildSHA256": "c137816c57c73a87453993040a1e356554c2f790d98bdbc3b334cc67d3a76a48",
+      "gpu": "SwiftShader",
+      "observedViewport": null,
+      "testedDocument": "web (loopback)",
+      "chromium": "159.0.8154.112"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "renderer": "fallback",
+      "visits": 8,
+      "comparisons": 16,
+      "seenImageSHA256Count": 8,
+      "distinctPrimaryPhotoPageCount": 4,
+      "screenshots": 24,
+      "extraActualStageRasters": 0,
+      "mouseAndKeyboardTransitions": 10,
+      "markerTransitions": 16,
+      "exactReturn": "54d162e7452d82ddfd570b779c8beb18c8b6d32021df86eeaf5e7caf6d0729af",
+      "restoredMetres": 1439.59534188583,
+      "buildSHA256": "5b5f9c658bbba95f6962157fb511a1f6e64513bf8a5ac3ac0bc336234e4a925d",
+      "gpu": null,
+      "observedViewport": null,
+      "testedDocument": "offline (file)",
+      "chromium": "159.0.8154.112"
+    },
+    {
+      "viewport": [
+        1350,
+        875
+      ],
+      "renderer": "webgl",
+      "visits": 8,
+      "comparisons": 16,
+      "seenImageSHA256Count": 8,
+      "distinctPrimaryPhotoPageCount": 4,
+      "screenshots": 0,
+      "extraActualStageRasters": 0,
+      "mouseAndKeyboardTransitions": 4,
+      "markerTransitions": 16,
+      "exactReturn": 0.0,
+      "restoredMetres": 1439.59534188583,
+      "buildSHA256": "c137816c57c73a87453993040a1e356554c2f790d98bdbc3b334cc67d3a76a48",
+      "gpu": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+      "observedViewport": [
+        1350,
+        875,
+        1350,
+        1
+      ],
+      "testedDocument": "web (loopback)",
+      "chromium": "159.0.8154.112"
+    },
+    {
+      "viewport": [
+        1350,
+        875
+      ],
+      "renderer": "fallback",
+      "visits": 8,
+      "comparisons": 16,
+      "seenImageSHA256Count": 8,
+      "distinctPrimaryPhotoPageCount": 4,
+      "screenshots": 24,
+      "extraActualStageRasters": 0,
+      "mouseAndKeyboardTransitions": 10,
+      "markerTransitions": 16,
+      "exactReturn": "54d162e7452d82ddfd570b779c8beb18c8b6d32021df86eeaf5e7caf6d0729af",
+      "restoredMetres": 1439.59534188583,
+      "buildSHA256": "5b5f9c658bbba95f6962157fb511a1f6e64513bf8a5ac3ac0bc336234e4a925d",
+      "gpu": null,
+      "observedViewport": null,
+      "testedDocument": "offline (file)",
+      "chromium": "159.0.8154.112"
+    }
+  ],
+  "fileBasedOffline": false,
+  "externalHTTPBlockedByTest": true,
+  "independentDirectLinkActivations": 16,
+  "independentlyVerifiedGPUMatrices": 32,
+  "maxGPUCameraXYZError_m": 2.475606237115118e-05,
+  "maxGPUCameraAimError_deg": 2.1275797520973533e-06,
+  "totalPhotoOpens": 64,
+  "totalScreenshots": 48,
+  "sourceLimits": "External restricted photographs were not mirrored or fetched in this offline browser test. A locator crop and its external original are deliberately separate."
+}

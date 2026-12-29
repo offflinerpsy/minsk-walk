@@ -1,0 +1,940 @@
+{
+ "rows": [
+  {
+   "name": "straight -19",
+   "A": [
+    -19,
+    10
+   ],
+   "B": [
+    -19,
+    -13
+   ],
+   "increments": 461,
+   "slideCount": 334,
+   "stalls": 333,
+   "actualPositions": 128,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -19.024320293361683,
+    3.644379739147456
+   ]
+  },
+  {
+   "name": "straight -16",
+   "A": [
+    -16,
+    10
+   ],
+   "B": [
+    -16,
+    -13
+   ],
+   "increments": 461,
+   "slideCount": 334,
+   "stalls": 333,
+   "actualPositions": 128,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -16.024320293361686,
+    3.644379739147472
+   ]
+  },
+  {
+   "name": "straight -10",
+   "A": [
+    -10,
+    10
+   ],
+   "B": [
+    -10,
+    -13
+   ],
+   "increments": 460,
+   "slideCount": 333,
+   "stalls": 333,
+   "actualPositions": 127,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -9.999999999999964,
+    3.6500000000027066
+   ]
+  },
+  {
+   "name": "straight -4",
+   "A": [
+    -4,
+    10
+   ],
+   "B": [
+    -4,
+    -13
+   ],
+   "increments": 460,
+   "slideCount": 333,
+   "stalls": 333,
+   "actualPositions": 127,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -4.0000000000000115,
+    3.650000000002703
+   ]
+  },
+  {
+   "name": "straight 0",
+   "A": [
+    0,
+    10
+   ],
+   "B": [
+    0,
+    -13
+   ],
+   "increments": 461,
+   "slideCount": 121,
+   "stalls": 120,
+   "actualPositions": 341,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    0.024320293363460088,
+    -6.993620520045538
+   ]
+  },
+  {
+   "name": "straight 4",
+   "A": [
+    4,
+    10
+   ],
+   "B": [
+    4,
+    -13
+   ],
+   "increments": 460,
+   "slideCount": 120,
+   "stalls": 120,
+   "actualPositions": 340,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    4.000000000000007,
+    -6.999999999992678
+   ]
+  },
+  {
+   "name": "straight 10",
+   "A": [
+    10,
+    10
+   ],
+   "B": [
+    10,
+    -13
+   ],
+   "increments": 460,
+   "slideCount": 250,
+   "stalls": 249,
+   "actualPositions": 211,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    10.02437316356508,
+    -0.5305631733549321
+   ]
+  },
+  {
+   "name": "straight 16",
+   "A": [
+    16,
+    10
+   ],
+   "B": [
+    16,
+    -13
+   ],
+   "increments": 461,
+   "slideCount": 121,
+   "stalls": 120,
+   "actualPositions": 341,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    16.024320293363456,
+    -6.99362052004555
+   ]
+  },
+  {
+   "name": "straight 19",
+   "A": [
+    19,
+    10
+   ],
+   "B": [
+    19,
+    -13
+   ],
+   "increments": 461,
+   "slideCount": 250,
+   "stalls": 250,
+   "actualPositions": 211,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    19.000000000000785,
+    -0.5271149674561784
+   ]
+  },
+  {
+   "name": "side -1 -5.7",
+   "A": [
+    -25,
+    -5.7
+   ],
+   "B": [
+    25,
+    -5.7
+   ],
+   "increments": 1001,
+   "slideCount": 901,
+   "stalls": 900,
+   "actualPositions": 101,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -19.985577595764198,
+    -5.724348814747486
+   ]
+  },
+  {
+   "name": "side 1 -5.7",
+   "A": [
+    25,
+    -5.7
+   ],
+   "B": [
+    -25,
+    -5.7
+   ],
+   "increments": 1001,
+   "slideCount": 901,
+   "stalls": 900,
+   "actualPositions": 101,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    19.98557759576421,
+    -5.675651185252517
+   ]
+  },
+  {
+   "name": "side -1 -1.64",
+   "A": [
+    -25,
+    -1.64
+   ],
+   "B": [
+    25,
+    -1.64
+   ],
+   "increments": 1001,
+   "slideCount": 901,
+   "stalls": 901,
+   "actualPositions": 100,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -20.00499500499553,
+    -1.6399999999971318
+   ]
+  },
+  {
+   "name": "side 1 -1.64",
+   "A": [
+    25,
+    -1.64
+   ],
+   "B": [
+    -25,
+    -1.64
+   ],
+   "increments": 1001,
+   "slideCount": 901,
+   "stalls": 901,
+   "actualPositions": 100,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    20.00499500499548,
+    -1.6400000000028836
+   ]
+  },
+  {
+   "name": "side -1 1",
+   "A": [
+    -25,
+    1
+   ],
+   "B": [
+    25,
+    1
+   ],
+   "increments": 1001,
+   "slideCount": 901,
+   "stalls": 901,
+   "actualPositions": 100,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -20.004995004995497,
+    1.0000000000028866
+   ]
+  },
+  {
+   "name": "side 1 1",
+   "A": [
+    25,
+    1
+   ],
+   "B": [
+    -25,
+    1
+   ],
+   "increments": 1001,
+   "slideCount": 901,
+   "stalls": 901,
+   "actualPositions": 100,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    20.004995004995514,
+    0.9999999999971347
+   ]
+  },
+  {
+   "name": "side -1 2",
+   "A": [
+    -25,
+    2
+   ],
+   "B": [
+    25,
+    2
+   ],
+   "increments": 1001,
+   "slideCount": 901,
+   "stalls": 901,
+   "actualPositions": 100,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -20.00499500499553,
+    2.0000000000028635
+   ]
+  },
+  {
+   "name": "side 1 2",
+   "A": [
+    25,
+    2
+   ],
+   "B": [
+    -25,
+    2
+   ],
+   "increments": 1001,
+   "slideCount": 102,
+   "stalls": 100,
+   "actualPositions": 902,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -19.974462364271975,
+    2.0243488147245206
+   ]
+  },
+  {
+   "name": "side -1 4.55",
+   "A": [
+    -25,
+    4.55
+   ],
+   "B": [
+    25,
+    4.55
+   ],
+   "increments": 1001,
+   "slideCount": 0,
+   "stalls": 0,
+   "actualPositions": 1001,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    24.999999999995232,
+    4.550000000028737
+   ]
+  },
+  {
+   "name": "side 1 4.55",
+   "A": [
+    25,
+    4.55
+   ],
+   "B": [
+    -25,
+    4.55
+   ],
+   "increments": 1001,
+   "slideCount": 0,
+   "stalls": 0,
+   "actualPositions": 1001,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -24.99999999999519,
+    4.549999999971284
+   ]
+  },
+  {
+   "name": "diagonal -1 -18",
+   "A": [
+    -23,
+    10
+   ],
+   "B": [
+    -18,
+    -10
+   ],
+   "increments": 413,
+   "slideCount": 80,
+   "stalls": 13,
+   "actualPositions": 400,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -20.054303927443268,
+    -6.991783917866629
+   ]
+  },
+  {
+   "name": "diagonal 1 -18",
+   "A": [
+    -13,
+    10
+   ],
+   "B": [
+    -18,
+    -10
+   ],
+   "increments": 413,
+   "slideCount": 282,
+   "stalls": 282,
+   "actualPositions": 131,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -14.58595641646456,
+    3.656174334141042
+   ]
+  },
+  {
+   "name": "diagonal -1 -9",
+   "A": [
+    -14,
+    10
+   ],
+   "B": [
+    -9,
+    -10
+   ],
+   "increments": 413,
+   "slideCount": 282,
+   "stalls": 281,
+   "actualPositions": 132,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -12.430249268980722,
+    3.643250812834668
+   ]
+  },
+  {
+   "name": "diagonal 1 -9",
+   "A": [
+    -4,
+    10
+   ],
+   "B": [
+    -9,
+    -10
+   ],
+   "increments": 413,
+   "slideCount": 282,
+   "stalls": 282,
+   "actualPositions": 131,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -5.585956416464538,
+    3.6561743341409656
+   ]
+  },
+  {
+   "name": "diagonal -1 0",
+   "A": [
+    -5,
+    10
+   ],
+   "B": [
+    0,
+    -10
+   ],
+   "increments": 413,
+   "slideCount": 196,
+   "stalls": 194,
+   "actualPositions": 219,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -2.4052927268243565,
+    -0.5343216188830577
+   ]
+  },
+  {
+   "name": "diagonal 1 0",
+   "A": [
+    5,
+    10
+   ],
+   "B": [
+    0,
+    -10
+   ],
+   "increments": 413,
+   "slideCount": 196,
+   "stalls": 195,
+   "actualPositions": 218,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    2.391781072063535,
+    -0.5321742203071987
+   ]
+  },
+  {
+   "name": "diagonal -1 9",
+   "A": [
+    4,
+    10
+   ],
+   "B": [
+    9,
+    -10
+   ],
+   "increments": 413,
+   "slideCount": 196,
+   "stalls": 194,
+   "actualPositions": 219,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    6.594707273175709,
+    -0.5343216188830997
+   ]
+  },
+  {
+   "name": "diagonal 1 9",
+   "A": [
+    14,
+    10
+   ],
+   "B": [
+    9,
+    -10
+   ],
+   "increments": 413,
+   "slideCount": 71,
+   "stalls": 53,
+   "actualPositions": 360,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    10.199759055003202,
+    -6.988336934068229
+   ]
+  },
+  {
+   "name": "diagonal -1 18",
+   "A": [
+    13,
+    10
+   ],
+   "B": [
+    18,
+    -10
+   ],
+   "increments": 413,
+   "slideCount": 62,
+   "stalls": 62,
+   "actualPositions": 351,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    17.249394673130364,
+    -6.997578692491245
+   ]
+  },
+  {
+   "name": "diagonal 1 18",
+   "A": [
+    23,
+    10
+   ],
+   "B": [
+    18,
+    -10
+   ],
+   "increments": 413,
+   "slideCount": 87,
+   "stalls": 36,
+   "actualPositions": 377,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    20.017154287802065,
+    -6.995606785351163
+   ]
+  },
+  {
+   "name": "column -18.27",
+   "A": [
+    -18.27,
+    10
+   ],
+   "B": [
+    -18.27,
+    -10
+   ],
+   "increments": 400,
+   "slideCount": 273,
+   "stalls": 273,
+   "actualPositions": 127,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -18.270000000000003,
+    3.650000000002702
+   ]
+  },
+  {
+   "name": "column -14.209999999999999",
+   "A": [
+    -14.209999999999999,
+    10
+   ],
+   "B": [
+    -14.209999999999999,
+    -10
+   ],
+   "increments": 400,
+   "slideCount": 273,
+   "stalls": 273,
+   "actualPositions": 127,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -14.210000000000008,
+    3.6500000000027297
+   ]
+  },
+  {
+   "name": "column -10.149999999999999",
+   "A": [
+    -10.149999999999999,
+    10
+   ],
+   "B": [
+    -10.149999999999999,
+    -10
+   ],
+   "increments": 401,
+   "slideCount": 274,
+   "stalls": 273,
+   "actualPositions": 128,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -10.174312382611287,
+    3.646447055718871
+   ]
+  },
+  {
+   "name": "column -6.09",
+   "A": [
+    -6.09,
+    10
+   ],
+   "B": [
+    -6.09,
+    -10
+   ],
+   "increments": 401,
+   "slideCount": 274,
+   "stalls": 273,
+   "actualPositions": 128,
+   "maxSink": 0,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -6.114312382611336,
+    3.6464470557188644
+   ]
+  },
+  {
+   "name": "column -2.03",
+   "A": [
+    -2.03,
+    10
+   ],
+   "B": [
+    -2.03,
+    -10
+   ],
+   "increments": 400,
+   "slideCount": 190,
+   "stalls": 189,
+   "actualPositions": 211,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    -2.0056268364348777,
+    -0.5305631733549488
+   ]
+  },
+  {
+   "name": "column 2.03",
+   "A": [
+    2.03,
+    10
+   ],
+   "B": [
+    2.03,
+    -10
+   ],
+   "increments": 400,
+   "slideCount": 190,
+   "stalls": 189,
+   "actualPositions": 211,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    2.0543731635651166,
+    -0.5305631733549196
+   ]
+  },
+  {
+   "name": "column 6.09",
+   "A": [
+    6.09,
+    10
+   ],
+   "B": [
+    6.09,
+    -10
+   ],
+   "increments": 401,
+   "slideCount": 190,
+   "stalls": 190,
+   "actualPositions": 211,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    6.089999999995597,
+    -0.5236907730694513
+   ]
+  },
+  {
+   "name": "column 10.149999999999999",
+   "A": [
+    10.149999999999999,
+    10
+   ],
+   "B": [
+    10.149999999999999,
+    -10
+   ],
+   "increments": 401,
+   "slideCount": 190,
+   "stalls": 190,
+   "actualPositions": 211,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    10.149999999995547,
+    -0.5236907730694575
+   ]
+  },
+  {
+   "name": "column 14.209999999999999",
+   "A": [
+    14.209999999999999,
+    10
+   ],
+   "B": [
+    14.209999999999999,
+    -10
+   ],
+   "increments": 400,
+   "slideCount": 190,
+   "stalls": 189,
+   "actualPositions": 211,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    14.234373163565127,
+    -0.5305631733549561
+   ]
+  },
+  {
+   "name": "column 18.27",
+   "A": [
+    18.27,
+    10
+   ],
+   "B": [
+    18.27,
+    -10
+   ],
+   "increments": 400,
+   "slideCount": 190,
+   "stalls": 189,
+   "actualPositions": 211,
+   "maxSink": 1.7763568394002505e-15,
+   "sunk": 0,
+   "eyes": 0,
+   "enteredPlinth": 0,
+   "behindWall": 0,
+   "endUV": [
+    18.29437316356512,
+    -0.5305631733549259
+   ]
+  }
+ ]
+}

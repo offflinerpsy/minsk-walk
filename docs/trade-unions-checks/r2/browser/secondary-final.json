@@ -1,0 +1,909 @@
+{
+ "steps": 9,
+ "columns": 10,
+ "rows": [
+  {
+   "name": "axial -19",
+   "waypoints": [
+    [
+     -19,
+     10
+    ],
+    [
+     -19,
+     -12
+    ]
+   ],
+   "attempts": 128,
+   "reached": 127,
+   "blocked": {
+    "u": -19,
+    "v": 3.6000000000000005,
+    "atStep": 128
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "axial -16",
+   "waypoints": [
+    [
+     -16,
+     10
+    ],
+    [
+     -16,
+     -12
+    ]
+   ],
+   "attempts": 128,
+   "reached": 127,
+   "blocked": {
+    "u": -16,
+    "v": 3.6000000000000005,
+    "atStep": 128
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "axial -10",
+   "waypoints": [
+    [
+     -10,
+     10
+    ],
+    [
+     -10,
+     -12
+    ]
+   ],
+   "attempts": 128,
+   "reached": 127,
+   "blocked": {
+    "u": -10,
+    "v": 3.6000000000000005,
+    "atStep": 128
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "axial -4",
+   "waypoints": [
+    [
+     -4,
+     10
+    ],
+    [
+     -4,
+     -12
+    ]
+   ],
+   "attempts": 128,
+   "reached": 127,
+   "blocked": {
+    "u": -4,
+    "v": 3.6000000000000005,
+    "atStep": 128
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "axial 0",
+   "waypoints": [
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     -12
+    ]
+   ],
+   "attempts": 340,
+   "reached": 339,
+   "blocked": {
+    "u": 0,
+    "v": -7,
+    "atStep": 340
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 1.7763568394002505e-15,
+   "points": [
+    {
+     "u": 0,
+     "v": 2,
+     "Y": 15.760752000000004,
+     "top": 15.582752000000005,
+     "neighbour0p1mm": [
+      15.760752000000004,
+      15.582752000000005,
+      15.582752000000005
+     ],
+     "delta": 0.17799999999999905
+    }
+   ]
+  },
+  {
+   "name": "axial 4",
+   "waypoints": [
+    [
+     4,
+     10
+    ],
+    [
+     4,
+     -12
+    ]
+   ],
+   "attempts": 340,
+   "reached": 339,
+   "blocked": {
+    "u": 4,
+    "v": -7,
+    "atStep": 340
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 1.7763568394002505e-15,
+   "points": [
+    {
+     "u": 4,
+     "v": 2,
+     "Y": 15.760752000000004,
+     "top": 15.582752000000005,
+     "neighbour0p1mm": [
+      15.760752000000004,
+      15.582752000000005,
+      15.582752000000005
+     ],
+     "delta": 0.17799999999999905
+    }
+   ]
+  },
+  {
+   "name": "axial 10",
+   "waypoints": [
+    [
+     10,
+     10
+    ],
+    [
+     10,
+     -12
+    ]
+   ],
+   "attempts": 211,
+   "reached": 210,
+   "blocked": {
+    "u": 10,
+    "v": -0.5500000000000007,
+    "atStep": 211
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 1.7763568394002505e-15,
+   "points": [
+    {
+     "u": 10,
+     "v": 2,
+     "Y": 15.760752000000004,
+     "top": 15.582752000000005,
+     "neighbour0p1mm": [
+      15.760752000000004,
+      15.582752000000005,
+      15.582752000000005
+     ],
+     "delta": 0.17799999999999905
+    }
+   ]
+  },
+  {
+   "name": "axial 16",
+   "waypoints": [
+    [
+     16,
+     10
+    ],
+    [
+     16,
+     -12
+    ]
+   ],
+   "attempts": 340,
+   "reached": 339,
+   "blocked": {
+    "u": 16,
+    "v": -7,
+    "atStep": 340
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 1.7763568394002505e-15,
+   "points": [
+    {
+     "u": 16,
+     "v": 2,
+     "Y": 15.760752000000004,
+     "top": 15.582752000000005,
+     "neighbour0p1mm": [
+      15.760752000000004,
+      15.582752000000005,
+      15.582752000000005
+     ],
+     "delta": 0.17799999999999905
+    }
+   ]
+  },
+  {
+   "name": "axial 19",
+   "waypoints": [
+    [
+     19,
+     10
+    ],
+    [
+     19,
+     -12
+    ]
+   ],
+   "attempts": 211,
+   "reached": 210,
+   "blocked": {
+    "u": 19,
+    "v": -0.5500000000000007,
+    "atStep": 211
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 1.7763568394002505e-15,
+   "points": [
+    {
+     "u": 19,
+     "v": 2,
+     "Y": 15.760752000000004,
+     "top": 15.582752000000005,
+     "neighbour0p1mm": [
+      15.760752000000004,
+      15.582752000000005,
+      15.582752000000005
+     ],
+     "delta": 0.17799999999999905
+    }
+   ]
+  },
+  {
+   "name": "diag-1:-18.4",
+   "waypoints": [
+    [
+     -22.4,
+     10
+    ],
+    [
+     -18.4,
+     -4
+    ],
+    [
+     -18.4,
+     -12
+    ]
+   ],
+   "attempts": 177,
+   "reached": 176,
+   "blocked": {
+    "u": -19.975342465753425,
+    "v": 1.513698630136986,
+    "atStep": 177
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "diag-1:-10",
+   "waypoints": [
+    [
+     -14,
+     10
+    ],
+    [
+     -10,
+     -4
+    ],
+    [
+     -10,
+     -12
+    ]
+   ],
+   "attempts": 133,
+   "reached": 132,
+   "blocked": {
+    "u": -12.178082191780822,
+    "v": 3.6232876712328768,
+    "atStep": 133
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "diag-1:0",
+   "waypoints": [
+    [
+     -4,
+     10
+    ],
+    [
+     0,
+     -4
+    ],
+    [
+     0,
+     -12
+    ]
+   ],
+   "attempts": 220,
+   "reached": 219,
+   "blocked": {
+    "u": -0.9863013698630136,
+    "v": -0.5479452054794525,
+    "atStep": 220
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 1.7763568394002505e-15,
+   "points": []
+  },
+  {
+   "name": "diag-1:10",
+   "waypoints": [
+    [
+     6,
+     10
+    ],
+    [
+     10,
+     -4
+    ],
+    [
+     10,
+     -12
+    ]
+   ],
+   "attempts": 223,
+   "reached": 222,
+   "blocked": {
+    "u": 9.054794520547945,
+    "v": -0.6917808219178099,
+    "atStep": 223
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 1.7763568394002505e-15,
+   "points": []
+  },
+  {
+   "name": "diag-1:18.4",
+   "waypoints": [
+    [
+     14.399999999999999,
+     10
+    ],
+    [
+     18.4,
+     -4
+    ],
+    [
+     18.4,
+     -12
+    ]
+   ],
+   "attempts": 220,
+   "reached": 219,
+   "blocked": {
+    "u": 17.413698630136984,
+    "v": -0.5479452054794525,
+    "atStep": 220
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 1.7763568394002505e-15,
+   "points": []
+  },
+  {
+   "name": "diag1:-18.4",
+   "waypoints": [
+    [
+     -14.399999999999999,
+     10
+    ],
+    [
+     -18.4,
+     -4
+    ],
+    [
+     -18.4,
+     -12
+    ]
+   ],
+   "attempts": 133,
+   "reached": 132,
+   "blocked": {
+    "u": -16.221917808219178,
+    "v": 3.6232876712328768,
+    "atStep": 133
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "diag1:-10",
+   "waypoints": [
+    [
+     -6,
+     10
+    ],
+    [
+     -10,
+     -4
+    ],
+    [
+     -10,
+     -12
+    ]
+   ],
+   "attempts": 133,
+   "reached": 132,
+   "blocked": {
+    "u": -7.821917808219178,
+    "v": 3.6232876712328768,
+    "atStep": 133
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "diag1:0",
+   "waypoints": [
+    [
+     4,
+     10
+    ],
+    [
+     0,
+     -4
+    ],
+    [
+     0,
+     -12
+    ]
+   ],
+   "attempts": 220,
+   "reached": 219,
+   "blocked": {
+    "u": 0.9863013698630136,
+    "v": -0.5479452054794525,
+    "atStep": 220
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 1.7763568394002505e-15,
+   "points": []
+  },
+  {
+   "name": "diag1:10",
+   "waypoints": [
+    [
+     14,
+     10
+    ],
+    [
+     10,
+     -4
+    ],
+    [
+     10,
+     -12
+    ]
+   ],
+   "attempts": 220,
+   "reached": 219,
+   "blocked": {
+    "u": 10.986301369863014,
+    "v": -0.5479452054794525,
+    "atStep": 220
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 1.7763568394002505e-15,
+   "points": []
+  },
+  {
+   "name": "diag1:18.4",
+   "waypoints": [
+    [
+     22.4,
+     10
+    ],
+    [
+     18.4,
+     -4
+    ],
+    [
+     18.4,
+     -12
+    ]
+   ],
+   "attempts": 177,
+   "reached": 176,
+   "blocked": {
+    "u": 19.975342465753425,
+    "v": 1.513698630136986,
+    "atStep": 177
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "cross-5.7,-1",
+   "waypoints": [
+    [
+     -25,
+     -5.7
+    ],
+    [
+     25,
+     -5.7
+    ]
+   ],
+   "attempts": 101,
+   "reached": 100,
+   "blocked": {
+    "u": -19.95,
+    "v": -5.7,
+    "atStep": 101
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "cross-5.7,1",
+   "waypoints": [
+    [
+     25,
+     -5.7
+    ],
+    [
+     -25,
+     -5.7
+    ]
+   ],
+   "attempts": 101,
+   "reached": 100,
+   "blocked": {
+    "u": 19.95,
+    "v": -5.7,
+    "atStep": 101
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "cross-1.64,-1",
+   "waypoints": [
+    [
+     -25,
+     -1.64
+    ],
+    [
+     25,
+     -1.64
+    ]
+   ],
+   "attempts": 101,
+   "reached": 100,
+   "blocked": {
+    "u": -19.95,
+    "v": -1.64,
+    "atStep": 101
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "cross-1.64,1",
+   "waypoints": [
+    [
+     25,
+     -1.64
+    ],
+    [
+     -25,
+     -1.64
+    ]
+   ],
+   "attempts": 101,
+   "reached": 100,
+   "blocked": {
+    "u": 19.95,
+    "v": -1.64,
+    "atStep": 101
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "cross1.1,-1",
+   "waypoints": [
+    [
+     -25,
+     1.1
+    ],
+    [
+     25,
+     1.1
+    ]
+   ],
+   "attempts": 101,
+   "reached": 100,
+   "blocked": {
+    "u": -19.95,
+    "v": 1.1,
+    "atStep": 101
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "cross1.1,1",
+   "waypoints": [
+    [
+     25,
+     1.1
+    ],
+    [
+     -25,
+     1.1
+    ]
+   ],
+   "attempts": 101,
+   "reached": 100,
+   "blocked": {
+    "u": 19.95,
+    "v": 1.1,
+    "atStep": 101
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "cross2.8,-1",
+   "waypoints": [
+    [
+     -25,
+     2.8
+    ],
+    [
+     25,
+     2.8
+    ]
+   ],
+   "attempts": 101,
+   "reached": 100,
+   "blocked": {
+    "u": -19.95,
+    "v": 2.8,
+    "atStep": 101
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "cross2.8,1",
+   "waypoints": [
+    [
+     25,
+     2.8
+    ],
+    [
+     -25,
+     2.8
+    ]
+   ],
+   "attempts": 900,
+   "reached": 899,
+   "blocked": {
+    "u": -20,
+    "v": 2.8,
+    "atStep": 900
+   },
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "cross4.7,-1",
+   "waypoints": [
+    [
+     -25,
+     4.7
+    ],
+    [
+     25,
+     4.7
+    ]
+   ],
+   "attempts": 1000,
+   "reached": 1000,
+   "blocked": null,
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "cross4.7,1",
+   "waypoints": [
+    [
+     25,
+     4.7
+    ],
+    [
+     -25,
+     4.7
+    ]
+   ],
+   "attempts": 1000,
+   "reached": 1000,
+   "blocked": null,
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "external bypass -1",
+   "waypoints": [
+    [
+     0,
+     10
+    ],
+    [
+     -26,
+     10
+    ],
+    [
+     -26,
+     -28
+    ]
+   ],
+   "attempts": 1280,
+   "reached": 1280,
+   "blocked": null,
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  },
+  {
+   "name": "external bypass 1",
+   "waypoints": [
+    [
+     0,
+     10
+    ],
+    [
+     26,
+     10
+    ],
+    [
+     26,
+     -28
+    ]
+   ],
+   "attempts": 1280,
+   "reached": 1280,
+   "blocked": null,
+   "under": 0,
+   "eyes": 0,
+   "hover": 0,
+   "cols": 0,
+   "maxSink": 0,
+   "points": []
+  }
+ ]
+}

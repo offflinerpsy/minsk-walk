@@ -1,0 +1,1542 @@
+{
+  "buildSHA256": "5b5f9c658bbba95f6962157fb511a1f6e64513bf8a5ac3ac0bc336234e4a925d",
+  "slug": "trade-unions",
+  "width": 1350,
+  "height": 875,
+  "renderer": "fallback",
+  "runs": [
+    {
+      "url": "?visit=trade-unions#trade-unions",
+      "angle": "1",
+      "title": "С проспекта",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "К площади",
+          "to": "2",
+          "pos": [
+            373,
+            435,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "398a9a87305ec22d6646f39db10003f87c9e534ff3e97461cecbfe03440af1e8",
+      "screen": {
+        "file": "trade-unions-01-day-fallback-1350x875.jpg",
+        "bytes": 152889,
+        "sha256": "a9026847618e8b7d1960799d95a1466e9932add02b60ce447b319345790b29d0",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photoScreen": {
+        "file": "trade-unions-01-photo-fallback-1350x875.jpg",
+        "bytes": 160823,
+        "sha256": "3e809f1e65c31d3d139a0d93337cfc26c774f1dbeb1021343ac7eee7754cc847",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "offlineNote": null,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Дворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Homoatrox",
+            "href": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/1/14/Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg"
+          }
+        ],
+        "asset": "photos/trade-unions.jpg"
+      },
+      "pointerAndKeyboardTo": "2",
+      "allMarkerTargets": [
+        {
+          "label": "К площади",
+          "to": 2
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&angle=2#trade-unions",
+      "angle": "2",
+      "title": "Десять колонн с площади",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "К ступеням",
+          "to": "3",
+          "pos": [
+            547,
+            473,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "bcd20e5ef4167efee9d9d4754304ce538b581678ab0e2eb68edd5142231b9d71",
+      "screen": {
+        "file": "trade-unions-02-day-fallback-1350x875.jpg",
+        "bytes": 156915,
+        "sha256": "a85148af2f3639adcf0f1a1155be1ec62f021dacae318a785d25448b8dc8b4f5",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photoScreen": {
+        "file": "trade-unions-02-photo-fallback-1350x875.jpg",
+        "bytes": 162210,
+        "sha256": "14e8e470abaa2058a414d758e6813b94dd15a37c89e993edae42d6d6a900ee02",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 762,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "offlineNote": "Офлайн: отмечен весь передний ряд. По ссылке F1 — вид спереди.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/20260915_Minsk_97.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Дворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "58ba7f4fd85d3193cc554f26e9a92f7f5b87c11a8baf8cf302abf6baaf133a09",
+        "field": "https://commons.wikimedia.org/wiki/File:20260915_Minsk_97.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Homoatrox",
+            "href": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/4/4b/20260915_Minsk_97.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:20260915_Minsk_97.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-2.jpg"
+      },
+      "markerActivationTo": 3,
+      "allMarkerTargets": [
+        {
+          "label": "К ступеням",
+          "to": 3
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&angle=3#trade-unions",
+      "angle": "3",
+      "title": "У основания колонны",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "За колонны",
+          "to": "4",
+          "pos": [
+            438,
+            416,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "c66b32d825d1c74a8096682f14e850a3a6065e22f51f40d795287803ba4093fb",
+      "screen": {
+        "file": "trade-unions-03-day-fallback-1350x875.jpg",
+        "bytes": 146241,
+        "sha256": "125537a830ea760ba838183b8be8d415a2b2a9b94317deb6665897f5be391ac5",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photoScreen": {
+        "file": "trade-unions-03-photo-fallback-1350x875.jpg",
+        "bytes": 143970,
+        "sha256": "7419df46976f75b71dd32e860d894e39cab1b374a5119dd0dbde2edacdfe94ac",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 700,
+        "height": 382,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "credit": "Каменные базы и анфилада у дверей\nЧаховіч Уладзіслаў · 2019 · CC BY-SA 3.0\n\nКосой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "offlineNote": "Офлайн: кроп D3 с квадратными постаментами и профилем круглых баз. Натурная точка находится ближе к ряду, не на самой лестнице.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Косой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "sha256": "4947ae8368ad67065b4e5e6c96ea45575a3ac2e6ddf9404503019b6c449f08f8",
+        "field": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-3.jpg"
+      },
+      "pointerAndKeyboardTo": "4",
+      "allMarkerTargets": [
+        {
+          "label": "За колонны",
+          "to": 4
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&angle=4#trade-unions",
+      "angle": "4",
+      "title": "Арка в глубине портика",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "К капители",
+          "to": "5",
+          "pos": [
+            438,
+            342,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "d3b2d540541fa85acdc8543a01da5aedda57f0067f8b6649667933e4c56e94ae",
+      "screen": {
+        "file": "trade-unions-04-day-fallback-1350x875.jpg",
+        "bytes": 159185,
+        "sha256": "5f723e1d69b339fb37cec15973a7ff2daf91fd073731a53899638cca7d5a5012",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photoScreen": {
+        "file": "trade-unions-04-photo-fallback-1350x875.jpg",
+        "bytes": 160631,
+        "sha256": "d50d88180c3281353af61441f834204fc42bd154b2074b8336d343b6b99c2527",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 500,
+        "height": 667,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg",
+        "credit": "У входа: дверь, козырёк и фрамуга\nЧаховіч Уладзіслаў · 2019 · CC BY-SA 3.0\n\nС уровня человека: над двухстворчатой дверью выступает горизонтальный каменный козырёк. Над ним прямоугольные переплёты и полукруглая фрамуга. Работы на момент съёмки не перенесены в модель.",
+        "offlineNote": "Офлайн: целый снимок D4 из-под портика. Виден козырёк и арочная фрамуга этой серии дверей; отдельную створку не идентифицируем.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "С уровня человека: над двухстворчатой дверью выступает горизонтальный каменный козырёк. Над ним прямоугольные переплёты и полукруглая фрамуга. Работы на момент съёмки не перенесены в модель.",
+        "sha256": "37b0526c70b2f2096ebfa6f9ec4d4abdec0bf0703f400a52c5cf434dac8fde13",
+        "field": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-repair-04.jpg"
+      },
+      "markerActivationTo": 5,
+      "allMarkerTargets": [
+        {
+          "label": "К капители",
+          "to": 5
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&angle=5#trade-unions",
+      "angle": "5",
+      "title": "Капитель снизу",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "К скульптурам",
+          "to": "6",
+          "pos": [
+            438,
+            417,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "a61c9b86fda4144ed23a67f65e2d21390e7bff7ef79498e27922e9446280ec50",
+      "screen": {
+        "file": "trade-unions-05-day-fallback-1350x875.jpg",
+        "bytes": 156351,
+        "sha256": "66f25ff17d1b9d1b1c201e4b8c4b4bc7c2ba934f7b3cd32d6fb4e0049e24b8c9",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photoScreen": {
+        "file": "trade-unions-05-photo-fallback-1350x875.jpg",
+        "bytes": 132085,
+        "sha256": "80aa40b417b4b27520b46d1ac3a8dc2c19ff22e92399d00859b4b2923cc5a7dd",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 540,
+        "height": 427,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "credit": "Каменные базы и анфилада у дверей\nЧаховіч Уладзіслаў · 2019 · CC BY-SA 3.0\n\nКосой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "offlineNote": "Офлайн: кроп D3 показывает пристенную капитель, не ту же свободно стоящую колонну. Косой натурный снимок F2 показывает внешний ряд.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Косой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "sha256": "4030155e7bbc66b41602892e0504bcd1a479317d2512e547b54e56894a4082c3",
+        "field": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Trade_Unions_Palace_of_Culture,_Minsk.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-5.jpg"
+      },
+      "pointerAndKeyboardTo": "6",
+      "allMarkerTargets": [
+        {
+          "label": "К скульптурам",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&angle=6#trade-unions",
+      "angle": "6",
+      "title": "Скульптуры фронтона",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Вдоль портика",
+          "to": "7",
+          "pos": [
+            438,
+            416,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "bc63f5f0dbccdd95351509601eddb5755430568c5a162e381a3e58e8d7550d02",
+      "screen": {
+        "file": "trade-unions-06-day-fallback-1350x875.jpg",
+        "bytes": 156784,
+        "sha256": "4f3da3dab240a1b2664c230b79b7e5eb6638078e5e7e0cbde70c1881929642ad",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photoScreen": {
+        "file": "trade-unions-06-photo-fallback-1350x875.jpg",
+        "bytes": 209393,
+        "sha256": "ef5e655543d592b3550f83dc17f59156fe10fcf0a853c4b88bf4d5c5761b0268",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 762,
+        "src": "https://commons.wikimedia.org/wiki/File:Belarus-2000-Bill-500-Reverse.jpg",
+        "credit": "Группа фронтона на 500 рублях\nНациональный банк Республики Беларусь; версия скана Tigran Mitr am · 2000 · Public domain / PD-BY-exempt\n\nЦелая оборотная сторона банкноты: свободная документальная замена крупному изображению отдельных скульптур. Не подтверждает их объём или положение камеры.",
+        "offlineNote": "Офлайн: отмечена центральная группа на исторической банкноте. Это рисунок, не натурное фото. Скульптуру вблизи показывает F3.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Minsk_Nezavisimosti25_001_1581.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "На оборотной стороне банкноты показана группа фигур центрального фронтона.",
+        "sha256": "c187cb4aa84ab143e50c221fe84d72bc5a906b2e413ebb80a038223824485550",
+        "field": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti25_001_1581.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Национальный банк Республики Беларусь; версия скана Tigran Mitr am",
+            "href": "https://commons.wikimedia.org/wiki/File:Belarus-2000-Bill-500-Reverse.jpg"
+          },
+          {
+            "text": "Public domain / PD-BY-exempt",
+            "href": "https://commons.wikimedia.org/wiki/Template:PD-BY-exempt"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/2/27/Minsk_Nezavisimosti25_001_1581.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti25_001_1581.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-6.jpg"
+      },
+      "markerActivationTo": 7,
+      "allMarkerTargets": [
+        {
+          "label": "Вдоль портика",
+          "to": 7
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&angle=7#trade-unions",
+      "angle": "7",
+      "title": "Вдоль портика к углу",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "За угол",
+          "to": "8",
+          "pos": [
+            491,
+            391,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "36ba596143b8ac71865fb42b83489d8681d6a422d3e260c9b0a6f87960337ff3",
+      "screen": {
+        "file": "trade-unions-07-day-fallback-1350x875.jpg",
+        "bytes": 149290,
+        "sha256": "1f936f4caa35bbe42a06996e674de57b815f05a18a96b8b73c3c2ccaee98b9c0",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photoScreen": {
+        "file": "trade-unions-07-photo-fallback-1350x875.jpg",
+        "bytes": 163596,
+        "sha256": "32c438bb1ef02a7cede3c3312c1c4ccd215c8581114f01205b5854ae3f9b08c3",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 700,
+        "height": 502,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "credit": "Каменные базы и анфилада у дверей\nЧаховіч Уладзіслаў · 2019 · CC BY-SA 3.0\n\nКосой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "offlineNote": "Офлайн: косой снимок D3 вдоль реального портика с видимым рядом дверей. Фотограф не стоял в точности на игровой точке.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Косой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "sha256": "a114b428104e3e888101ca7114a5136394fe1a78c39c055b14db6fad819fe283",
+        "field": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-7.jpg"
+      },
+      "pointerAndKeyboardTo": "8",
+      "allMarkerTargets": [
+        {
+          "label": "За угол",
+          "to": 8
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&angle=8#trade-unions",
+      "angle": "8",
+      "title": "Малый фронтон с проспекта",
+      "phase": "Время суток · День",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "К проспекту",
+          "to": "1",
+          "pos": [
+            438,
+            366,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "b4e04013236de11448205e367f8706456ffee19c298a332b5871c9e815922cc7",
+      "screen": {
+        "file": "trade-unions-08-day-fallback-1350x875.jpg",
+        "bytes": 139240,
+        "sha256": "84cd1778a6e9646553a330757f728bf91b24bb07af18dc5a3415afe11caaabdc",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photoScreen": {
+        "file": "trade-unions-08-photo-fallback-1350x875.jpg",
+        "bytes": 162132,
+        "sha256": "a586664c358e1159eddefe5c58c232d69d5918e1d9ca54b42c62b709ca7e60c0",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 762,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "offlineNote": "Офлайн: стрелка ведёт к первому малому фронтону со стороны проспекта. F5 показывает тот же фасад издали.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Trade_unions_palace_of_culture_%28Minsk%29.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Дворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "388675b32fecb79d7f644fccfc74e3ccd37af0d5ab364063cc13570d43572cf4",
+        "field": "https://commons.wikimedia.org/wiki/File:Trade_unions_palace_of_culture_(Minsk).jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Homoatrox",
+            "href": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/7/73/Trade_unions_palace_of_culture_%28Minsk%29.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:Trade_unions_palace_of_culture_(Minsk).jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-8.jpg"
+      },
+      "pointerAndKeyboardTo": "1",
+      "allMarkerTargets": [
+        {
+          "label": "К проспекту",
+          "to": 1
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&time=night#trade-unions",
+      "angle": "1",
+      "title": "С проспекта",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "К площади",
+          "to": "2",
+          "pos": [
+            373,
+            435,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "f5909e11d3bd67cee3a3595ed632d908d0c07b541ade08d47633fbb1c36b08d6",
+      "screen": {
+        "file": "trade-unions-01-night-fallback-1350x875.jpg",
+        "bytes": 129892,
+        "sha256": "f9082f9f0bd9e13ae83341b40f474a678b0e368ff6644989a6ae7ff429de3ff6",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 640,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "offlineNote": null,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Дворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "6c4dc07b73f31060446b4d6749e7dc1667385c27b349c065a43694e3fb7bf81a",
+        "field": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Homoatrox",
+            "href": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/1/14/Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg"
+          }
+        ],
+        "asset": "photos/trade-unions.jpg"
+      },
+      "pointerAndKeyboardTo": "2",
+      "allMarkerTargets": [
+        {
+          "label": "К площади",
+          "to": 2
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=2#trade-unions",
+      "angle": "2",
+      "title": "Десять колонн с площади",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "К ступеням",
+          "to": "3",
+          "pos": [
+            547,
+            473,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "dad130cefd37d6799ad41e15aad21d9fee8364f1758fc1dbf5a5397452868eee",
+      "screen": {
+        "file": "trade-unions-02-night-fallback-1350x875.jpg",
+        "bytes": 130038,
+        "sha256": "8ee233d4947e6fadce9baab9aadaa8486760194807e0163cebb75cd31591f491",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 762,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "offlineNote": "Офлайн: отмечен весь передний ряд. По ссылке F1 — вид спереди.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/20260915_Minsk_97.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Дворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "58ba7f4fd85d3193cc554f26e9a92f7f5b87c11a8baf8cf302abf6baaf133a09",
+        "field": "https://commons.wikimedia.org/wiki/File:20260915_Minsk_97.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Homoatrox",
+            "href": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/4/4b/20260915_Minsk_97.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:20260915_Minsk_97.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-2.jpg"
+      },
+      "markerActivationTo": 3,
+      "allMarkerTargets": [
+        {
+          "label": "К ступеням",
+          "to": 3
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=3#trade-unions",
+      "angle": "3",
+      "title": "У основания колонны",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "За колонны",
+          "to": "4",
+          "pos": [
+            438,
+            416,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "b1ad716b2b650d5c25739ef978eb735d8d9cfabc3b27344058980ccfb576d0f6",
+      "screen": {
+        "file": "trade-unions-03-night-fallback-1350x875.jpg",
+        "bytes": 122844,
+        "sha256": "93e5a091474f45da6aa4b8f61a4362c3613f7ad608b209dc9563e63a31a8cced",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 700,
+        "height": 382,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "credit": "Каменные базы и анфилада у дверей\nЧаховіч Уладзіслаў · 2019 · CC BY-SA 3.0\n\nКосой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "offlineNote": "Офлайн: кроп D3 с квадратными постаментами и профилем круглых баз. Натурная точка находится ближе к ряду, не на самой лестнице.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Косой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "sha256": "4947ae8368ad67065b4e5e6c96ea45575a3ac2e6ddf9404503019b6c449f08f8",
+        "field": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-3.jpg"
+      },
+      "pointerAndKeyboardTo": "4",
+      "allMarkerTargets": [
+        {
+          "label": "За колонны",
+          "to": 4
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=4#trade-unions",
+      "angle": "4",
+      "title": "Арка в глубине портика",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "К капители",
+          "to": "5",
+          "pos": [
+            438,
+            342,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "faa1f5476d7dc432abf8b2df6e59c00dcca4e22c1a1bfca732db4222cb25f05c",
+      "screen": {
+        "file": "trade-unions-04-night-fallback-1350x875.jpg",
+        "bytes": 133421,
+        "sha256": "2b3ce0f261de26f8a250d6894262f1040d937f3eaaeb293519f6eb095419bf55",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 500,
+        "height": 667,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg",
+        "credit": "У входа: дверь, козырёк и фрамуга\nЧаховіч Уладзіслаў · 2019 · CC BY-SA 3.0\n\nС уровня человека: над двухстворчатой дверью выступает горизонтальный каменный козырёк. Над ним прямоугольные переплёты и полукруглая фрамуга. Работы на момент съёмки не перенесены в модель.",
+        "offlineNote": "Офлайн: целый снимок D4 из-под портика. Виден козырёк и арочная фрамуга этой серии дверей; отдельную створку не идентифицируем.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "С уровня человека: над двухстворчатой дверью выступает горизонтальный каменный козырёк. Над ним прямоугольные переплёты и полукруглая фрамуга. Работы на момент съёмки не перенесены в модель.",
+        "sha256": "37b0526c70b2f2096ebfa6f9ec4d4abdec0bf0703f400a52c5cf434dac8fde13",
+        "field": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-repair-04.jpg"
+      },
+      "markerActivationTo": 5,
+      "allMarkerTargets": [
+        {
+          "label": "К капители",
+          "to": 5
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=5#trade-unions",
+      "angle": "5",
+      "title": "Капитель снизу",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "К скульптурам",
+          "to": "6",
+          "pos": [
+            438,
+            417,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "5a617625aa19b6c03bd4d11fa639d9a2a4510d4d0c8e10c6d2f0dde5b524177b",
+      "screen": {
+        "file": "trade-unions-05-night-fallback-1350x875.jpg",
+        "bytes": 127847,
+        "sha256": "5fa52fdf34e9a1e4b10219956b9375a4de442d68f191928197cc1ba0aaa5e8fa",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 540,
+        "height": 427,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "credit": "Каменные базы и анфилада у дверей\nЧаховіч Уладзіслаў · 2019 · CC BY-SA 3.0\n\nКосой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "offlineNote": "Офлайн: кроп D3 показывает пристенную капитель, не ту же свободно стоящую колонну. Косой натурный снимок F2 показывает внешний ряд.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Косой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "sha256": "4030155e7bbc66b41602892e0504bcd1a479317d2512e547b54e56894a4082c3",
+        "field": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Trade_Unions_Palace_of_Culture,_Minsk.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-5.jpg"
+      },
+      "pointerAndKeyboardTo": "6",
+      "allMarkerTargets": [
+        {
+          "label": "К скульптурам",
+          "to": 6
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=6#trade-unions",
+      "angle": "6",
+      "title": "Скульптуры фронтона",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        629.546875,
+        918,
+        245.453125
+      ],
+      "labels": [
+        {
+          "s": "Вдоль портика",
+          "to": "7",
+          "pos": [
+            438,
+            416,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "22030b8ae146613210d0dde9ec52d273f838109f53a3c869e9f695d7231941e5",
+      "screen": {
+        "file": "trade-unions-06-night-fallback-1350x875.jpg",
+        "bytes": 130428,
+        "sha256": "8a3bd34fd3604438fa5809067d6eb67faf15d134794e04e990527213bd72a22e",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 762,
+        "src": "https://commons.wikimedia.org/wiki/File:Belarus-2000-Bill-500-Reverse.jpg",
+        "credit": "Группа фронтона на 500 рублях\nНациональный банк Республики Беларусь; версия скана Tigran Mitr am · 2000 · Public domain / PD-BY-exempt\n\nЦелая оборотная сторона банкноты: свободная документальная замена крупному изображению отдельных скульптур. Не подтверждает их объём или положение камеры.",
+        "offlineNote": "Офлайн: отмечена центральная группа на исторической банкноте. Это рисунок, не натурное фото. Скульптуру вблизи показывает F3.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Minsk_Nezavisimosti25_001_1581.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "На оборотной стороне банкноты показана группа фигур центрального фронтона.",
+        "sha256": "c187cb4aa84ab143e50c221fe84d72bc5a906b2e413ebb80a038223824485550",
+        "field": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti25_001_1581.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Национальный банк Республики Беларусь; версия скана Tigran Mitr am",
+            "href": "https://commons.wikimedia.org/wiki/File:Belarus-2000-Bill-500-Reverse.jpg"
+          },
+          {
+            "text": "Public domain / PD-BY-exempt",
+            "href": "https://commons.wikimedia.org/wiki/Template:PD-BY-exempt"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/2/27/Minsk_Nezavisimosti25_001_1581.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti25_001_1581.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-6.jpg"
+      },
+      "markerActivationTo": 7,
+      "allMarkerTargets": [
+        {
+          "label": "Вдоль портика",
+          "to": 7
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=7#trade-unions",
+      "angle": "7",
+      "title": "Вдоль портика к углу",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "За угол",
+          "to": "8",
+          "pos": [
+            491,
+            391,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "6f78fadbd3e37acea2e680431b9648ba2289580ca9cd0c54a3e61078953ae416",
+      "screen": {
+        "file": "trade-unions-07-night-fallback-1350x875.jpg",
+        "bytes": 127944,
+        "sha256": "e5a1a681ebaedfa740a3fdcc0c6bf0acf637cecc83d38ef13d9d89fc84792985",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 700,
+        "height": 502,
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "credit": "Каменные базы и анфилада у дверей\nЧаховіч Уладзіслаў · 2019 · CC BY-SA 3.0\n\nКосой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "offlineNote": "Офлайн: косой снимок D3 вдоль реального портика с видимым рядом дверей. Фотограф не стоял в точности на игровой точке.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Косой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+        "sha256": "a114b428104e3e888101ca7114a5136394fe1a78c39c055b14db6fad819fe283",
+        "field": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Чаховіч Уладзіслаў",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-7.jpg"
+      },
+      "pointerAndKeyboardTo": "8",
+      "allMarkerTargets": [
+        {
+          "label": "За угол",
+          "to": 8
+        }
+      ]
+    },
+    {
+      "url": "?visit=trade-unions&time=night&angle=8#trade-unions",
+      "angle": "8",
+      "title": "Малый фронтон с проспекта",
+      "phase": "Время суток · Ночь",
+      "stage": [
+        0,
+        0,
+        918,
+        875
+      ],
+      "caption": [
+        0,
+        607.65625,
+        918,
+        267.34375
+      ],
+      "labels": [
+        {
+          "s": "К проспекту",
+          "to": "1",
+          "pos": [
+            438,
+            366,
+            42,
+            42
+          ]
+        }
+      ],
+      "live": false,
+      "viewMatrix": null,
+      "drawSequence": null,
+      "maxPositionErrorXZ": null,
+      "drawAfterInput": false,
+      "posterSHA256": "f4607a344bbcdd400041ac212a392a24f7af8874883c20e61e4949fc24154b8b",
+      "screen": {
+        "file": "trade-unions-08-night-fallback-1350x875.jpg",
+        "bytes": 129968,
+        "sha256": "ceba34e7a7065c551691e07ebcc10a59e60374348e54cda006e7d25b0fb3853c",
+        "size": [
+          1350,
+          875
+        ]
+      },
+      "photo": {
+        "width": 960,
+        "height": 762,
+        "src": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+        "credit": "Дворец культуры профсоюзов\nHomoatrox · CC BY-SA 3.0\n\nДворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "offlineNote": "Офлайн: стрелка ведёт к первому малому фронтону со стороны проспекта. F5 показывает тот же фасад издали.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Trade_unions_palace_of_culture_%28Minsk%29.jpg",
+        "originalText": "Открыть фото детали ↗ (нужна сеть)",
+        "alt": "Дворец виден с противоположной стороны проспекта вместе с соседней застройкой, проезжей частью и тротуаром.",
+        "sha256": "388675b32fecb79d7f644fccfc74e3ccd37af0d5ab364063cc13570d43572cf4",
+        "field": "https://commons.wikimedia.org/wiki/File:Trade_unions_palace_of_culture_(Minsk).jpg",
+        "transformBefore": "translate(0px, 0px) scale(1)",
+        "transformZoom": "translate(0px, 0px) scale(1.38)",
+        "transformReset": "translate(0px, 0px) scale(1)",
+        "networkLinks": [
+          {
+            "text": "проспект Независимости, 25",
+            "href": "https://www.openstreetmap.org/?mlat=53.9031204&mlon=27.5628828#map=18/53.9031204/27.5628828"
+          },
+          {
+            "text": "Homoatrox",
+            "href": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg"
+          },
+          {
+            "text": "CC BY-SA 3.0",
+            "href": "https://creativecommons.org/licenses/by-sa/3.0/"
+          },
+          {
+            "text": "Открыть фото детали ↗ (нужна сеть)",
+            "href": "https://upload.wikimedia.org/wikipedia/commons/7/73/Trade_unions_palace_of_culture_%28Minsk%29.jpg"
+          },
+          {
+            "text": "Автор и права ↗ (сеть)",
+            "href": "https://commons.wikimedia.org/wiki/File:Trade_unions_palace_of_culture_(Minsk).jpg"
+          }
+        ],
+        "asset": "gallery/trade-unions-guide-8.jpg"
+      },
+      "pointerAndKeyboardTo": "1",
+      "allMarkerTargets": [
+        {
+          "label": "К проспекту",
+          "to": 1
+        }
+      ]
+    }
+  ],
+  "consoleExceptions": [],
+  "runner": "compact: native drawing/real controls, screenshots all viewport/day/night/pose frames saved independently",
+  "engine": "159.0.8154.112",
+  "manualDragVerified": false,
+  "routeBefore": {
+    "url": "?walk=avenue&back=1#october",
+    "d": 1439.59534188583,
+    "title": "Октябрьская площадь",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "54d162e7452d82ddfd570b779c8beb18c8b6d32021df86eeaf5e7caf6d0729af"
+  },
+  "routeAfter": {
+    "url": "?walk=avenue&back=1#october",
+    "d": 1439.59534188583,
+    "title": "Октябрьская площадь",
+    "matrix": null,
+    "vp": null,
+    "stillSHA256": "54d162e7452d82ddfd570b779c8beb18c8b6d32021df86eeaf5e7caf6d0729af"
+  },
+  "success": true
+}

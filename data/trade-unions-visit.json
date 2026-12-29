@@ -30,6 +30,17 @@
         6
       ],
       "illustration": "gallery/trade-unions-bank-group.jpg"
+    },
+    {
+      "title": "Что меняется за углом",
+      "text": "Пройдите вдоль портика до ближайшего к проспекту торца. Спереди арки скрываются за стволами, но с площадки вы видите их на дальней стене. За углом остаётся другой фасад: три малых фронтона, каждый с круглым окном. Глубина рельефа и размеры окон в модели оценочные. В фотосравнении стрелка сохраняется без сети; оригинал крупного кадра открывается отдельной ссылкой.",
+      "source": 10,
+      "also": [
+        0,
+        5,
+        11,
+        12
+      ]
     }
   ],
   "sources": [
@@ -72,6 +83,18 @@
     {
       "title": "Банк России · сообщение Нацбанка Беларуси о банкноте 500 000 рублей",
       "url": "https://www.cbr.ru/press/pr/?file=990407_0819_belor.htm"
+    },
+    {
+      "title": "Фасад и малые фронтоны вдоль проспекта · Homoatrox, 16.11.2019",
+      "url": "https://commons.wikimedia.org/wiki/File:Trade_unions_palace_of_culture_(Minsk).jpg"
+    },
+    {
+      "title": "Каменные базы и анфилада у дверей · Чаховіч Уладзіслаў, 31.08.2019",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg"
+    },
+    {
+      "title": "У входа: дверь, козырёк и фрамуга · Чаховіч Уладзіслаў, 31.08.2019",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg"
     }
   ],
   "videos": [
@@ -126,14 +149,45 @@
       "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Belarus-2000-Bill-500-Reverse.jpg",
       "date": "2000; скан 2015-07-05",
       "processing": "Целый кадр в производной версии Wikimedia шириной 960 px, без дальнейшего кадрирования, фильтров или дорисовки."
+    },
+    {
+      "id": "trade-unions-repair-01",
+      "photo": "gallery/trade-unions-repair-01.jpg",
+      "title": "Каменные базы и анфилада у дверей",
+      "alt": "Косой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+      "caption": "Косой вид между рядами: квадратные постаменты под округлыми базами, верхние окна и пристенные опоры. Правая часть кадра показывает работы у входа.",
+      "credit": "Чаховіч Уладзіслаў",
+      "year": 2019,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+      "date": "2019-08-31",
+      "processing": "Весь авторский кадр без ретуши, 960×720 px; раздельные кропы для сравнения описаны в путеводителе и доступны на условиях CC BY-SA 3.0."
+    },
+    {
+      "id": "trade-unions-repair-04",
+      "photo": "gallery/trade-unions-repair-04.jpg",
+      "title": "У входа: дверь, козырёк и фрамуга",
+      "alt": "С уровня человека: над двухстворчатой дверью выступает горизонтальный каменный козырёк. Над ним прямоугольные переплёты и полукруглая фрамуга. Работы на момент съёмки не перенесены в модель.",
+      "caption": "С уровня человека: над двухстворчатой дверью выступает горизонтальный каменный козырёк. Над ним прямоугольные переплёты и полукруглая фрамуга. Работы на момент съёмки не перенесены в модель.",
+      "credit": "Чаховіч Уладзіслаў",
+      "year": 2019,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg",
+      "date": "2019-08-31",
+      "processing": "Весь авторский кадр без ретуши, 500×667 px; раздельные кропы для сравнения описаны в путеводителе и доступны на условиях CC BY-SA 3.0."
     }
   ],
   "views": [
     {
       "title": "С проспекта",
-      "detail": "Вид через площадь: найдите треугольник фронтона и отделите светлый дворец от соседних домов.",
+      "detail": "Через площадь видны одновременно большой фронтон и обращённый к проспекту бок с тремя меньшими фронтонами.",
       "match": "photos/trade-unions.jpg",
       "fieldSource": "https://commons.wikimedia.org/wiki/File:Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
+      "fieldOriginal": "https://upload.wikimedia.org/wikipedia/commons/1/14/Kastry%C4%8Dnickaja_square_(Minsk)_p1.jpg",
       "pose": [
         373.4266,
         503.6198,
@@ -145,72 +199,120 @@
     },
     {
       "title": "Десять колонн с площади",
-      "detail": "Слева направо пересчитайте свободные колонны. Над капителями проходит прямая балка, а не арка.",
+      "detail": "Прямо перед вами десять свободных колонн. Сравните промежутки с тремя арочными фрамугами, расположенными глубже.",
       "match": "photos/trade-unions.jpg",
       "fieldSource": "https://commons.wikimedia.org/wiki/File:20260915_Minsk_97.jpg",
+      "fieldOriginal": "https://upload.wikimedia.org/wikipedia/commons/4/4b/20260915_Minsk_97.jpg",
+      "compareCrop": "gallery/trade-unions-guide-2.jpg",
+      "offlineNote": "Офлайн: отмечен весь передний ряд. По ссылке F1 — вид спереди.",
       "pose": [
-        348.0318,
-        463.7562,
+        347.4083,
+        462.9744,
         1.77,
-        387.2818,
-        431.1765,
-        9.9897
+        387.7822,
+        430.7775,
+        5.84
       ]
     },
     {
-      "title": "У лестницы наискосок",
-      "detail": "От края ступеней посмотрите вдоль ряда: три арочных окна остаются на задней стене, а не в линии капителей.",
-      "match": "photos/trade-unions.jpg",
-      "fieldSource": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+      "title": "У основания колонны",
+      "detail": "С края лестницы найдите квадратный цоколь под круглой базой. По соседнему просвету пройдите за передний ряд.",
+      "match": "gallery/trade-unions-repair-01.jpg",
+      "fieldSource": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+      "fieldOriginal": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+      "compareCrop": "gallery/trade-unions-guide-3.jpg",
+      "offlineNote": "Офлайн: кроп D3 с квадратными постаментами и профилем круглых баз. Натурная точка находится ближе к ряду, не на самой лестнице.",
       "pose": [
-        385.3619,
-        460.8466,
+        386.7662,
+        441.4363,
         1.77,
-        389.5967,
-        428.9468,
-        6.9643
+        391.5792,
+        435.5388,
+        0.64
       ]
     },
     {
-      "title": "Три двери и три фрамуги",
-      "detail": "Между колоннами видны двери и полукруглые фрамуги; выше них расположены прямоугольные окна.",
-      "match": "photos/trade-unions.jpg",
-      "fieldSource": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+      "title": "Арка в глубине портика",
+      "detail": "Вы за передними колоннами. Найдите плоский козырёк над дверью, квадратные переплёты над ним и полукруг фрамуги ещё выше. Металлическое оснащение ремонта на фото относится к 2019 году.",
+      "match": "gallery/trade-unions-repair-04.jpg",
+      "fieldSource": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg",
+      "fieldOriginal": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2804%29.jpg",
+      "offlineNote": "Офлайн: целый снимок D4 из-под портика. Виден козырёк и арочная фрамуга этой серии дверей; отдельную створку не идентифицируем.",
       "pose": [
-        378.9311,
-        438.3476,
+        389.4508,
+        430.3678,
         1.77,
-        392.5904,
-        427.0071,
-        6.5307
+        392.3638,
+        427.1238,
+        3.94
       ]
     },
     {
-      "title": "Листья капители",
-      "detail": "Взгляд с тротуара вверх: два венца листьев и угловые завитки несут квадратную плиту. Лепнина передана условно.",
-      "match": "photos/trade-unions.jpg",
+      "title": "Капитель снизу",
+      "detail": "Снизу видны силуэт капители, два пояса листьев и выступающая плита. Мелкая резьба в модели условна.",
+      "match": "gallery/trade-unions-repair-01.jpg",
       "fieldSource": "https://commons.wikimedia.org/wiki/File:Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+      "fieldOriginal": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Trade_Unions_Palace_of_Culture,_Minsk.jpg",
+      "compareCrop": "gallery/trade-unions-guide-5.jpg",
+      "offlineNote": "Офлайн: кроп D3 показывает пристенную капитель, не ту же свободно стоящую колонну. Косой натурный снимок F2 показывает внешний ряд.",
       "pose": [
-        386.6989,
-        444.5597,
+        389.8698,
+        444.2054,
         1.77,
         394.1106,
         438.7131,
-        12.1521
+        10.99
       ]
     },
     {
-      "title": "Фронтон снизу",
-      "detail": "Сравните арочное поле фигур, горизонтальный нижний карниз и венчающие кровлю силуэты. Это схема, не копия скульптур.",
-      "match": "photos/trade-unions.jpg",
+      "title": "Скульптуры фронтона",
+      "detail": "Отойдите от карниза, чтобы увидеть центральную группу под дугой и скульптуры над кровлей. Объём фигур передан условно.",
+      "match": "gallery/trade-unions-bank-group.jpg",
       "fieldSource": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti25_001_1581.jpg",
+      "fieldOriginal": "https://upload.wikimedia.org/wikipedia/commons/2/27/Minsk_Nezavisimosti25_001_1581.jpg",
+      "compareCrop": "gallery/trade-unions-guide-6.jpg",
+      "offlineNote": "Офлайн: отмечена центральная группа на исторической банкноте. Это рисунок, не натурное фото. Скульптуру вблизи показывает F3.",
       "pose": [
-        367.6162,
-        443.4058,
+        376.9834,
+        445.5286,
         1.77,
-        387.3209,
-        431.1453,
-        18.6892
+        389.2315,
+        432.8194,
+        15.74
+      ]
+    },
+    {
+      "title": "Вдоль портика к углу",
+      "detail": "У торца обернитесь назад: из промежутка между рядами вдоль портика видны свободные колонны с одной стороны и окна над дверями с другой. Отсюда свободный обход ведёт за угол к проспекту.",
+      "match": "gallery/trade-unions-repair-01.jpg",
+      "fieldSource": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+      "fieldOriginal": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD%D1%82_%D0%B4%D0%B7%D0%B2%D1%8F%D1%80%D1%8D%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%B0_%D0%BF%D1%80%D0%B0%D1%84%D1%81%D0%B0%D1%8E%D0%B7%D0%B0%D1%9E_%2801%29.jpg",
+      "compareCrop": "gallery/trade-unions-guide-7.jpg",
+      "offlineNote": "Офлайн: косой снимок D3 вдоль реального портика с видимым рядом дверей. Фотограф не стоял в точности на игровой точке.",
+      "pose": [
+        398.0845,
+        439.1893,
+        1.77,
+        388.3843,
+        425.1811,
+        2.94
+      ]
+    },
+    {
+      "title": "Малый фронтон с проспекта",
+      "detail": "За углом на боковом фасаде найдите круглое окно под скатами и маленькие прямоугольные окна ниже карниза. Этот фронтон меньше главного и не несёт его группы фигур.",
+      "match": "photos/trade-unions.jpg",
+      "fieldSource": "https://commons.wikimedia.org/wiki/File:Trade_unions_palace_of_culture_(Minsk).jpg",
+      "fieldOriginal": "https://upload.wikimedia.org/wikipedia/commons/7/73/Trade_unions_palace_of_culture_%28Minsk%29.jpg",
+      "compareCrop": "gallery/trade-unions-guide-8.jpg",
+      "offlineNote": "Офлайн: стрелка ведёт к первому малому фронтону со стороны проспекта. F5 показывает тот же фасад издали.",
+      "pose": [
+        421.2866,
+        457.7786,
+        1.77,
+        414.7561,
+        435.1546,
+        14.2215
       ]
     }
   ]

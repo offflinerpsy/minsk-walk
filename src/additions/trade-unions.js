@@ -1,13 +1,14 @@
 import * as T from 'three'
 import parts from '../../models/trade-unions.json' with { type: 'json' }
 import { ground } from '../geo.js'
+import { xy0, angle, span, stepsSpec, support } from './trade-unions-walk.js'
 
 // OSM way 25327558. The short southwest edge looks towards October Square.
 // Local +X runs along the front, +Z out to the square, +Y up; metres throughout.
 export const way = 25327558
-export const origin = [386.5, 431.8]
-export const yaw = Math.atan2(-31.6, 25.2)
-const W = Math.hypot(25.2, 31.6),
+export const origin = xy0
+export const yaw = angle
+const W = span,
   D = Math.hypot(65.5, 52)
 export const dimensions = Object.freeze({
   width: W,
@@ -31,7 +32,7 @@ export const at = (x, z) => [
 const rounded = (v) => +v.toFixed(4),
   datum = ground(...origin)
 export const pose = (x, z, a, b, h) =>
-  [...at(x, z), 1.77, ...at(a, b), datum + h - ground(...at(a, b))].map(rounded)
+  [...at(x, z), 1.77, ...at(a, b), datum + h - support(...at(a, b),ground)].map(rounded)
 const mats = new Map(),
   glbParts = new Map(),
   cube = new T.BoxGeometry()
@@ -152,9 +153,7 @@ function column(g, x, near) {
 function steps(g) {
   // Each lower tread has a ground-return skirt. Do not suspend it off the middle datum on a slope.
   for (let i = 0; i < 8; i++) {
-    const top = deck - (7 - i) * 0.178,
-      front = 3.64 - i * 0.41,
-      far = -4.1
+    const {top,front,back:far,width} = stepsSpec[i]
     const floor = -2.25
     box(
       g,
@@ -163,7 +162,7 @@ function steps(g) {
       0,
       (top + floor) / 2,
       (front + far) / 2,
-      W - 0.44,
+      width,
       top - floor,
       front - far,
     )
@@ -193,6 +192,15 @@ function arch(g, x, width = 1, side = false, near = true) {
       0.045,
     )
     box(bay, 'stone jamb', C.cream, sg * (edge + 0.12 * s), (spr + y0) / 2, 0.33, 0.2 * s, b, 0.36)
+  }
+  if (!side) {
+    // The 2019 door-repair photographs show a square-paned transom over a
+    // projecting straight door hood, below the curved lunette. Not a tall doorway.
+    const hood = 4.30
+    box(bay, 'glazed panel over door', C.glass, 0, (hood + spr) / 2, .324, edge * 1.89, spr - hood, .07)
+    for (const n of [-1, 0, 1]) box(bay, 'rectangular transom mullion', C.frame, n * edge * .46, (hood + spr) / 2, .369, .064, spr - hood, .055)
+    box(bay, 'projecting stone door hood', C.cream, 0, hood - .025, .55, (edge + .30) * 2, .14, .81)
+    box(bay, 'door hood moulding', C.cream, 0, hood + .070, .57, (edge + .35) * 2, .07, .92)
   }
   const face = new T.Shape()
   face.moveTo(-edge, 0)
@@ -316,6 +324,13 @@ function shell(g, near) {
           0.2,
           0.33,
         )
+      if (s === 1) {
+        // F5, the avenue side: each little gable has one circular eye and
+        // rectangular lights below its lower cornice. Relief depth is estimated.
+        mesh(flank,'side oculus glazing',C.glass,new T.CircleGeometry(.42,near?24:12),u,17.63,.644)
+        mesh(flank,'side oculus ring',C.cream,new T.RingGeometry(.42,.54,near?24:12),u,17.63,.652)
+        for(const du of [-4.2,0,4.2])box(flank,'small attic light',C.glass,u+du,15.72,.55,.71,.77,.08)
+      }
       box(flank, 'side entablature', C.cream, u, 16.41, 0.28, 2 * hw + 0.5, 0.49, 0.82)
     }
     for (let i = 0; i < 14; i++) {
@@ -525,15 +540,14 @@ export const triangleCount = (g) => {
 }
 tradeUnions.makeFar = () => createTradeUnions({ detail: 'far' })
 tradeUnions.switchDistance = dimensions.farDistance
-const pin = (x, z, h) => [...at(x, z), datum + h - ground(...at(x, z))].map(rounded)
+const pin = (x, z, h) => [...at(x, z), datum + h - support(...at(x, z),ground)].map(rounded)
 export const tradeUnionsSpots = {
-  1: [{ label: 'Колонны', to: 2, at: pin(-10.15, -1.64, 8.2) }],
-  2: [
-    { label: 'Капитель', to: 5, at: pin(6.09, -1.64, 12.45) },
-    { label: 'Фронтон', to: 6, at: pin(-3, -1.15, 17.3) },
-  ],
-  3: [{ label: 'Три арки', to: 4, at: pin(0, -7.75, 6.5) }],
-  4: [{ label: 'Колонна', to: 5, at: pin(2.03, -1.64, 6.9) }],
-  5: [{ label: 'Фронтон', to: 6, at: pin(8, -1.35, 18.0) }],
-  6: [{ label: 'Ряд колонн', to: 2, at: pin(-2.03, -1.64, 12.42) }],
+  1:[{label:'К площади',to:2,at:pin(-10.15,-1.64,8.2)}],
+  2:[{label:'К ступеням',to:3,at:pin(10.15,-1.64,2.0)}],
+  3:[{label:'За колонны',to:4,at:pin(6.09,-1.64,2.1)}],
+  4:[{label:'К капители',to:5,at:pin(0,-7.5,6.19)}],
+  5:[{label:'К скульптурам',to:6,at:pin(10.15,-1.64,12.45)}],
+  6:[{label:'Вдоль портика',to:7,at:pin(2.5,-1.5,17.2)}],
+  7:[{label:'За угол',to:8,at:pin(-4.0,-7.25,5.20)}],
+  8:[{label:'К проспекту',to:1,at:pin(20.24,-20,17.63)}]
 }
