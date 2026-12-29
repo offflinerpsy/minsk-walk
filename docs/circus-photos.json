@@ -1,0 +1,251 @@
+[
+  {
+    "id": "avenue",
+    "photo": "photos/circus.jpg",
+    "author": "Unomano",
+    "date": "14 April 2018 (according to Exif data)",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Circus_in_Minsk.jpg",
+    "sourceSHA256": "ce57494bb98af38ac90d46f9b17db139680bb869d72deaa229711a80498d7147",
+    "originalDimensions": [
+      4048,
+      3036
+    ],
+    "processing": "resize; JPEG Q85; metadata omitted",
+    "result": [
+      1333,
+      1000
+    ],
+    "resultSHA256": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b"
+  },
+  {
+    "id": "front",
+    "photo": "gallery/circus-front.jpg",
+    "author": "Natalia Semenova",
+    "date": "Taken on 13 August 2014",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%86%D0%B8%D1%80%D0%BA_-_panoramio.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%86%D0%B8%D1%80%D0%BA_-_panoramio.jpg",
+    "sourceSHA256": "f7de2b6c3416abfb1f151ef2bb77cc28e3a2a0bb2c30dee37bc039fd79f9bf09",
+    "originalDimensions": [
+      2816,
+      1971
+    ],
+    "processing": "resize; JPEG Q85; metadata omitted",
+    "result": [
+      1350,
+      945
+    ],
+    "resultSHA256": "1dc31495aef8d3524a5f8d3a8bfb095f362ebf4b31f892fcd503f0350f58b565"
+  },
+  {
+    "id": "front2019",
+    "photo": "gallery/circus-front2019.jpg",
+    "author": "Suicasmo",
+    "date": "2019-05-02 22:47:50",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belarus_State_Circus_20190502.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/20/Belarus_State_Circus_20190502.jpg",
+    "sourceSHA256": "5e3a72a93223bf68359fd5114022af8468aee0e5c996c354e4d87629f216000e",
+    "originalDimensions": [
+      5184,
+      3456
+    ],
+    "processing": "crop, fractional box:(0.18, 0.32, 0.77, 1.0); resize; JPEG Q85; metadata omitted",
+    "result": [
+      1302,
+      1000
+    ],
+    "resultSHA256": "0f52d2de98c38957ac766f9a807aa5609db3f4309e9a723a292d111a84eff6f7"
+  },
+  {
+    "id": "dome2019",
+    "photo": "gallery/circus-dome2019.jpg",
+    "author": "Rakoon",
+    "date": "2019-05-25 13:29:18",
+    "license": "CC0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:4352_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D1%96_%D0%B4%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D1%86%D1%8B%D1%80%D0%BA_May_2019.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/15/4352_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D1%96_%D0%B4%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D1%86%D1%8B%D1%80%D0%BA_May_2019.jpg",
+    "sourceSHA256": "4596b51e40c46fb8a3d0be9c199cf4d36548278268279b14268b889dc77a1045",
+    "originalDimensions": [
+      5520,
+      3680
+    ],
+    "processing": "crop, fractional box:(0.04, 0, 0.97, 0.6); resize; JPEG Q85; metadata omitted",
+    "result": [
+      1350,
+      581
+    ],
+    "resultSHA256": "3d47efd5abbcb011d448cd72ad482ea4ed3d04ca974e84adc0508fc84dcc320e"
+  },
+  {
+    "id": "oblique",
+    "photo": "gallery/circus-oblique.jpg",
+    "author": "Herbert wie",
+    "date": "2019-08-18",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+    "sourceSHA256": "a5a936564d45cc732406ef21a4feb3caf76cb791f606498ebd2e90230579994a",
+    "originalDimensions": [
+      2592,
+      1944
+    ],
+    "processing": "resize; JPEG Q85; metadata omitted",
+    "result": [
+      1333,
+      1000
+    ],
+    "resultSHA256": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd"
+  },
+  {
+    "id": "kupala1",
+    "photo": "gallery/circus-kupala1.jpg",
+    "author": "Дмитрий Ванькевич",
+    "date": "Taken on 29 June 2011",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B%2C_Minsk%2C_Belarus_-_panoramio_%281%29.jpg",
+    "sourceSHA256": "11f942e63a0698db3d7ea561b386c96b9f1060f85c54b36da7e35bdc569ea536",
+    "originalDimensions": [
+      1600,
+      900
+    ],
+    "processing": "resize; JPEG Q85; metadata omitted",
+    "result": [
+      1350,
+      759
+    ],
+    "resultSHA256": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2"
+  },
+  {
+    "id": "ticket",
+    "photo": "gallery/circus-ticket.jpg",
+    "author": "Herbert wie",
+    "date": "2019-08-18",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ticketshop_Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/96/Ticketshop_Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+    "sourceSHA256": "25616e5b534ebccba747ddbfe6814632b352fb7c3c7a626a99c1eb95957ecb85",
+    "originalDimensions": [
+      2592,
+      1944
+    ],
+    "processing": "resize; JPEG Q85; metadata omitted",
+    "result": [
+      1333,
+      1000
+    ],
+    "resultSHA256": "78441b280bcfc10257e01875b415bc7a2d73e1d7ac5f2756420dbfef001976d4"
+  },
+  {
+    "id": "kupala3",
+    "photo": "gallery/circus-kupala3.jpg",
+    "author": "Dmitrij M",
+    "date": "26 August 2013 (original upload date)",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(3).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B%2C_Minsk%2C_Belarus_-_panoramio_%283%29.jpg",
+    "sourceSHA256": "ce6759421fb118325a27e1398acb7aecbdd8cb44a86c9640e41e29a3c95edf1d",
+    "originalDimensions": [
+      2400,
+      1800
+    ],
+    "processing": "crop, fractional box:(0.1, 0.24, 0.58, 0.77); resize; JPEG Q85; metadata omitted",
+    "result": [
+      1152,
+      954
+    ],
+    "resultSHA256": "e54d6e8b20e927330ae767d77c809892241f5c5fb20f9649d2c82f5678e45250"
+  },
+  {
+    "id": "riverpark14",
+    "photo": "gallery/circus-riverpark14.jpg",
+    "author": "Pracar",
+    "date": "2014",
+    "license": "CC0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Svisloch_river_in_Minsk_-_3_-_2014_AD.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Svisloch_river_in_Minsk_-_3_-_2014_AD.jpg",
+    "sourceSHA256": "d77023342ea032a60313b27f74cca890ada8671b4a67307e86c740e3de63b75d",
+    "originalDimensions": [
+      3166,
+      2374
+    ],
+    "processing": "resize; JPEG Q85; metadata omitted",
+    "result": [
+      1334,
+      1000
+    ],
+    "resultSHA256": "063d2d449c33155c5dc0ae769ddcca36e7d0e273bd190b878fc557ee5a947a90"
+  },
+  {
+    "id": "parkbridge",
+    "photo": "gallery/circus-parkbridge.jpg",
+    "author": "Bestalex",
+    "date": "2016-10-14 15:20:44",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg",
+    "sourceSHA256": "90ab2fd72e764b0d700f3be8959fe018f04154c5cd85fbb0f871c80f157d9e82",
+    "originalDimensions": [
+      3778,
+      2631
+    ],
+    "processing": "resize; JPEG Q85; metadata omitted",
+    "result": [
+      1350,
+      940
+    ],
+    "resultSHA256": "981971e6a8cb49139cd2c9b6d78c271329ecbc882be78727bafd50aac9a8b138"
+  },
+  {
+    "id": "underbridge",
+    "photo": "gallery/circus-underbridge.jpg",
+    "author": "Антон Субоч",
+    "date": "2012-09-02",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D1%85%D0%B0%D1%80%27%D0%B5%D1%9E%D1%81%D0%BA%D1%96_%D0%BC%D0%BE%D1%81%D1%82.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%97%D0%B0%D1%85%D0%B0%D1%80%27%D0%B5%D1%9E%D1%81%D0%BA%D1%96_%D0%BC%D0%BE%D1%81%D1%82.jpg",
+    "sourceSHA256": "3ecc5d087218d4c049efd3347ec56918297cbca057dc96676f0637e10aa0e6f3",
+    "originalDimensions": [
+      3264,
+      2448
+    ],
+    "processing": "resize; JPEG Q85; metadata omitted",
+    "result": [
+      1333,
+      1000
+    ],
+    "resultSHA256": "251b372a1e6708971c2bbb8d2a0d445e1dae44e701ba74fbd549d872ea2b9037"
+  },
+  {
+    "id": "east-orientation",
+    "photo": "gallery/circus-east-orientation.jpg",
+    "author": "Minsk Walk · © OpenStreetMap contributors",
+    "date": "2026-12-28 (сборка схемы)",
+    "license": "Open Database License (ODbL) 1.0, OSM cartographic data",
+    "licenseURL": "https://www.openstreetmap.org/copyright",
+    "page": "https://www.openstreetmap.org/?mlat=53.903891&mlon=27.569186#map=18/53.903891/27.569186",
+    "original": "https://api.openstreetmap.org/api/0.6/map.json?bbox=27.5665,53.9032,27.5712,53.9068",
+    "sourceSHA256": "995a0ae26b18342a98c3edf7112566d17747495d11251a92c9fa326533bb879e",
+    "processing": "Offline project datum: projected OSM rings, walk, camera and view arrow; no aerial imagery. Not a photograph.",
+    "result": [
+      1440,
+      984
+    ],
+    "resultSHA256": "0995f144e60fb73a5912a5b2ef73e6d3ac2512f16f636839177692fefc14fe9d",
+    "externalEvidence": "https://eesa-journal.com/wp-content/uploads/EESA_153_jan_2020_part_3-3.pdf#page=33"
+  }
+]

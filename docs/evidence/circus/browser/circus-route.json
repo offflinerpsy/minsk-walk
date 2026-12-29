@@ -1,0 +1,72 @@
+{
+  "route": "data/circus-walk.json",
+  "waypoints": 62,
+  "rows": [
+    {
+      "length_m": 1176.9427482753706,
+      "direction": 1,
+      "offset_m": 0,
+      "steps": 23570,
+      "blocked": 0,
+      "water": 0,
+      "floorJump": 0,
+      "maxJump_m": 0.25681809315821624,
+      "firstProblems": []
+    },
+    {
+      "length_m": 1176.9427482753706,
+      "direction": 1,
+      "offset_m": -0.18,
+      "steps": 23570,
+      "blocked": 0,
+      "water": 0,
+      "floorJump": 0,
+      "maxJump_m": 0.25779687155472875,
+      "firstProblems": []
+    },
+    {
+      "length_m": 1176.9427482753706,
+      "direction": 1,
+      "offset_m": 0.18,
+      "steps": 23570,
+      "blocked": 0,
+      "water": 0,
+      "floorJump": 0,
+      "maxJump_m": 0.25779687155472875,
+      "firstProblems": []
+    },
+    {
+      "length_m": 1176.9427482753706,
+      "direction": -1,
+      "offset_m": 0,
+      "steps": 23570,
+      "blocked": 0,
+      "water": 0,
+      "floorJump": 0,
+      "maxJump_m": 0.25681809315821624,
+      "firstProblems": []
+    },
+    {
+      "length_m": 1176.9427482753706,
+      "direction": -1,
+      "offset_m": -0.18,
+      "steps": 23570,
+      "blocked": 0,
+      "water": 0,
+      "floorJump": 0,
+      "maxJump_m": 0.25779687155472875,
+      "firstProblems": []
+    },
+    {
+      "length_m": 1176.9427482753706,
+      "direction": -1,
+      "offset_m": 0.18,
+      "steps": 23570,
+      "blocked": 0,
+      "water": 0,
+      "floorJump": 0,
+      "maxJump_m": 0.25779687155472875,
+      "firstProblems": []
+    }
+  ]
+}

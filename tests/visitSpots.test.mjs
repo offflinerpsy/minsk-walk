@@ -1,14 +1,14 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { visits, pairedView, visitFor } from '../src/visitData.js'
-import { locations, projectSpot, stillLens } from '../src/visitSpots.js'
+import { locations, projectSpot, visitLens } from '../src/visitSpots.js'
 
 for (const [id, scenes] of Object.entries(locations)) {
   test(id + ' labels lead to valid views and sit inside the matching day / night frame', () => {
     const v = visitFor(id)
     assert.ok(v)
     for (const [index, spots] of Object.entries(scenes)) {
-      const lens = stillLens(v.views[index - 1].pose)
+      const lens = visitLens(v, index - 1)
       for (const spot of spots) {
         assert.ok(spot.label.length && v.views[spot.to - 1])
         assert.notEqual(+index, spot.to)

@@ -1123,3 +1123,5 @@ body.vWide {
     max-height: 22dvh;
   }
 }
+
+.circusTrailLink{display:inline-flex;align-items:center;padding:0 12px;min-height:44px;color:#28221a;background:#f5ead0;border-radius:5px}.circusTrailLink:focus-visible{outline:3px solid #503d12}

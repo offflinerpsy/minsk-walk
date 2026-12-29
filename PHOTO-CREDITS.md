@@ -102,3 +102,20 @@
 | Ворота Минска | [Если встать под карнизом](public/gallery/gates-sculptures.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2.jpg>) |
 | Ворота Минска | [Из зала вокзала](public/gallery/gates-through-glass.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2_%D0%B2%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4_%D0%B7_%D0%B2%D0%B0%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0.jpg>) |
 | Ворота Минска | [Улица перед башнями](public/gallery/gates-square.jpg) | Wowan1978 · 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:Gate_of_Minsk_architectural_ensemble_at_Pryvakzalnaya_Square.jpg>) |
+
+## Белгосцирк
+
+Оригиналы, точные даты, авторы, обработка и лицензии каждого локального снимка — [реестр фотографий](docs/circus-photos.json).
+- Unomano, 14 April 2018 (according to Exif data) · CC BY-SA 4.0 · [photos/circus.jpg](https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg)
+- Natalia Semenova, Taken on 13 August 2014 · CC BY 3.0 · [gallery/circus-front.jpg](https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%86%D0%B8%D1%80%D0%BA_-_panoramio.jpg)
+- Suicasmo, 2019-05-02 22:47:50 · CC BY-SA 4.0 · [gallery/circus-front2019.jpg](https://commons.wikimedia.org/wiki/File:Belarus_State_Circus_20190502.jpg)
+- Rakoon, 2019-05-25 13:29:18 · CC0 · [gallery/circus-dome2019.jpg](https://commons.wikimedia.org/wiki/File:4352_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D1%96_%D0%B4%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D1%86%D1%8B%D1%80%D0%BA_May_2019.jpg)
+- Herbert wie, 2019-08-18 · CC BY-SA 4.0 · [gallery/circus-oblique.jpg](https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG)
+- Дмитрий Ванькевич, Taken on 29 June 2011 · CC BY-SA 3.0 · [gallery/circus-kupala1.jpg](https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg)
+- Herbert wie, 2019-08-18 · CC BY-SA 4.0 · [gallery/circus-ticket.jpg](https://commons.wikimedia.org/wiki/File:Ticketshop_Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG)
+- Dmitrij M, 26 August 2013 (original upload date) · CC BY 3.0 · [gallery/circus-kupala3.jpg](https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(3).jpg)
+- Pracar, 2014 · CC0 · [gallery/circus-riverpark14.jpg](https://commons.wikimedia.org/wiki/File:Svisloch_river_in_Minsk_-_3_-_2014_AD.jpg)
+- Bestalex, 2016-10-14 15:20:44 · CC BY-SA 4.0 · [gallery/circus-parkbridge.jpg](https://commons.wikimedia.org/wiki/File:Minsk._Pedestrian_bridge_across_the_Svisloch_River_in_Gorky_Park.jpg)
+- Антон Субоч, 2012-09-02 · CC BY-SA 3.0 · [gallery/circus-underbridge.jpg](https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D1%85%D0%B0%D1%80%27%D0%B5%D1%9E%D1%81%D0%BA%D1%96_%D0%BC%D0%BE%D1%81%D1%82.jpg)
+
+- Вид 7: [офлайн-схема восточного подхода](public/gallery/circus-east-orientation.jpg), не фото. © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright); положение и направление камеры добавлены проектом, 28 декабря 2026. [Соответствующий участок карты](https://www.openstreetmap.org/?mlat=53.903891&mlon=27.569186#map=18/53.903891/27.569186).

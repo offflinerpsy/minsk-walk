@@ -1,5 +1,6 @@
 // World metres, in walking order. Interpolate the position along the verified
 // pavement, never along a camera spline that could cut across a river bend.
+import circusWalk from '../data/circus-walk.json' with {type:'json'}
 import route from '../data/old-town-walk.json' with { type: 'json' }
 import { points, clamp, surface } from './geo.js'
 import { views } from './views.js'
@@ -12,7 +13,7 @@ function makeTrail(route) {
   const path = route.path ?? [...route.before, ...passage, ...route.after]
   const from = route.before?.length,
     to = from + passage.length - 1
-  const frame = (s) => 'trail/' + (key === 'plaza' ? 'plaza-' : '') + s.id
+  const frame = (s) => 'trail/' + (key === 'plaza' ? 'plaza-' : '')  + (s.frame ?? s.id)
   const below = (d) => !!tunnel && d >= marks[from] && d <= marks[to]
   const floorAt = (d, x, z) => (below(d) ? underpassFloor(x, z) : surface(x, z))
 
@@ -152,7 +153,8 @@ export const oldTown = makeTrail({
   ends: ['К Ратуше', 'К Острову слёз'],
 })
 export const [avenue, plaza] = walks.map(makeTrail)
-export const tracks = [avenue, plaza, oldTown]
+export const circusTrail=makeTrail(circusWalk)
+export const tracks = [avenue, plaza, oldTown, circusTrail]
 export const {
   path,
   marks,

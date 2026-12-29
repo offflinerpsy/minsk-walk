@@ -465,5 +465,30 @@
     "photoCollection": "https://commons.wikimedia.org/wiki/Category:Opera_and_Ballet_Theatre,_Minsk",
     "photoTitle": "Minsk ParizhskoyKommuny1 001 4213.jpg",
     "photoAlt": "Центральный вход, широкая лестница и ступенчатый силуэт Большого театра."
+  },
+  {
+    "id": "circus",
+    "title": "Белорусский государственный цирк",
+    "lat": 53.90406867,
+    "lon": 27.56781446,
+    "district": "Центр · Свислочь",
+    "address": "пр. Независимости, 32",
+    "aliases": [
+      "Белгосцирк",
+      "Беларускі дзяржаўны цырк",
+      "Свислочь"
+    ],
+    "text": "Над светлым закруглённым фасадом видна металлическая кровля с короной. За воротами служебного двора маршрута нет: дорожки обходят арену снаружи и ведут к Свислочи.",
+    "sources": [
+      "https://circus.by/o-tsirke.htm",
+      "https://ais.by/story/5936"
+    ],
+    "photo": "photos/circus.jpg",
+    "photoCredit": "Unomano · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Belarus_State_Circus",
+    "photoAlt": "Общий силуэт с другого тротуара; корпус за кассами относится к другому комплексу.",
+    "photoTitle": "Цирк через проспект"
   }
 ]
