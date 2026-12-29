@@ -1,0 +1,94 @@
+{
+  "HTML_SHA256": "3f2463debbcac46eed14cdd00cee3a3b85e26d5266776bb83a9df402400b9b9d",
+  "trials": [
+    {
+      "width": 390,
+      "height": 844,
+      "track": "preview-avenue",
+      "side": "west",
+      "firstMetres": 0.0,
+      "returnMetres": 178.222814341484,
+      "returnsToDiscreteScene": "Октябрьская площадь",
+      "input": "touch",
+      "file": "390-preview-avenue-west.jpg"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "track": "preview-avenue",
+      "side": "east",
+      "firstMetres": 457.640892631192,
+      "returnMetres": 376.328126242229,
+      "returnsToDiscreteScene": "Внутри портика",
+      "input": "touch",
+      "file": "390-preview-avenue-east.jpg"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "track": "victory-rim",
+      "side": "west",
+      "firstMetres": 0.0,
+      "returnMetres": 61.2929652258878,
+      "returnsToDiscreteScene": "Перспектива проспекта",
+      "input": "touch",
+      "file": "390-victory-rim-west.jpg"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "track": "victory-rim",
+      "side": "east",
+      "firstMetres": 61.2929652258878,
+      "returnMetres": 0.0,
+      "returnsToDiscreteScene": "Внешний тротуар",
+      "input": "touch",
+      "file": "390-victory-rim-east.jpg"
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "track": "preview-avenue",
+      "side": "west",
+      "firstMetres": 0.0,
+      "returnMetres": 178.222814341484,
+      "returnsToDiscreteScene": "Октябрьская площадь",
+      "input": "keyboard Enter",
+      "file": "1350-preview-avenue-west.jpg"
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "track": "preview-avenue",
+      "side": "east",
+      "firstMetres": 457.640892631192,
+      "returnMetres": 376.328126242229,
+      "returnsToDiscreteScene": "Внутри портика",
+      "input": "keyboard Enter",
+      "file": "1350-preview-avenue-east.jpg"
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "track": "victory-rim",
+      "side": "west",
+      "firstMetres": 0.0,
+      "returnMetres": 61.2929652258878,
+      "returnsToDiscreteScene": "Перспектива проспекта",
+      "input": "keyboard Enter",
+      "file": "1350-victory-rim-west.jpg"
+    },
+    {
+      "width": 1350,
+      "height": 875,
+      "track": "victory-rim",
+      "side": "east",
+      "firstMetres": 61.2929652258878,
+      "returnMetres": 0.0,
+      "returnsToDiscreteScene": "Внешний тротуар",
+      "input": "keyboard Enter",
+      "file": "1350-victory-rim-east.jpg"
+    }
+  ],
+  "errors": []
+}

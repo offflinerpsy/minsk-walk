@@ -1,0 +1,185 @@
+{
+  "scope": "CPU fallback, Chromium native executable, viewport emulation, independent context each trial. No GPU rendering. Measured waits include file read and parse. V8 usedJSHeapSize is not peak and may be rounded. Both positions in October vicinity; base and segment route types differ. CUA and real phones not used.",
+  "runs": [
+    {
+      "group": "main",
+      "fileBytes": 44538666,
+      "w": 390,
+      "h": 844,
+      "trial": 0,
+      "toVisibleControlMs": 1986.05,
+      "verifiedCommandMs": 105.95,
+      "rafIdle": {
+        "p95": 150,
+        "n": 36,
+        "heapBytes": 116000000
+      },
+      "drawCalls": null
+    },
+    {
+      "group": "main",
+      "fileBytes": 44538666,
+      "w": 390,
+      "h": 844,
+      "trial": 1,
+      "toVisibleControlMs": 2565.78,
+      "verifiedCommandMs": 145.86,
+      "rafIdle": {
+        "p95": 16.700000000000273,
+        "n": 36,
+        "heapBytes": 116000000
+      },
+      "drawCalls": null
+    },
+    {
+      "group": "main",
+      "fileBytes": 44538666,
+      "w": 390,
+      "h": 844,
+      "trial": 2,
+      "toVisibleControlMs": 2937.51,
+      "verifiedCommandMs": 132.65,
+      "rafIdle": {
+        "p95": 50,
+        "n": 36,
+        "heapBytes": 116000000
+      },
+      "drawCalls": null
+    },
+    {
+      "group": "section",
+      "fileBytes": 51647713,
+      "w": 390,
+      "h": 844,
+      "trial": 0,
+      "toVisibleControlMs": 3486.21,
+      "verifiedCommandMs": 159.46,
+      "rafIdle": {
+        "p95": 33.30000000000018,
+        "n": 36,
+        "heapBytes": 131000000
+      },
+      "drawCalls": null
+    },
+    {
+      "group": "section",
+      "fileBytes": 51647713,
+      "w": 390,
+      "h": 844,
+      "trial": 1,
+      "toVisibleControlMs": 5668.72,
+      "verifiedCommandMs": 293.88,
+      "rafIdle": {
+        "p95": 16.800000000000182,
+        "n": 36,
+        "heapBytes": 131000000
+      },
+      "drawCalls": null
+    },
+    {
+      "group": "section",
+      "fileBytes": 51647713,
+      "w": 390,
+      "h": 844,
+      "trial": 2,
+      "toVisibleControlMs": 4224.03,
+      "verifiedCommandMs": 89.68,
+      "rafIdle": {
+        "p95": 16.800000000000182,
+        "n": 36,
+        "heapBytes": 131000000
+      },
+      "drawCalls": null
+    },
+    {
+      "group": "main",
+      "fileBytes": 44538666,
+      "w": 1350,
+      "h": 875,
+      "trial": 0,
+      "toVisibleControlMs": 3456.11,
+      "verifiedCommandMs": 110.38,
+      "rafIdle": {
+        "p95": 16.800000000000182,
+        "n": 36,
+        "heapBytes": 116000000
+      },
+      "drawCalls": null
+    },
+    {
+      "group": "main",
+      "fileBytes": 44538666,
+      "w": 1350,
+      "h": 875,
+      "trial": 1,
+      "toVisibleControlMs": 3446.18,
+      "verifiedCommandMs": 78.21,
+      "rafIdle": {
+        "p95": 49.899999999999636,
+        "n": 36,
+        "heapBytes": 116000000
+      },
+      "drawCalls": null
+    },
+    {
+      "group": "main",
+      "fileBytes": 44538666,
+      "w": 1350,
+      "h": 875,
+      "trial": 2,
+      "toVisibleControlMs": 2804.3,
+      "verifiedCommandMs": 158.98,
+      "rafIdle": {
+        "p95": 100,
+        "n": 36,
+        "heapBytes": 116000000
+      },
+      "drawCalls": null
+    },
+    {
+      "group": "section",
+      "fileBytes": 51647713,
+      "w": 1350,
+      "h": 875,
+      "trial": 0,
+      "toVisibleControlMs": 2772.93,
+      "verifiedCommandMs": 1661.59,
+      "rafIdle": {
+        "p95": 16.800000000000182,
+        "n": 36,
+        "heapBytes": 131000000
+      },
+      "drawCalls": null
+    },
+    {
+      "group": "section",
+      "fileBytes": 51647713,
+      "w": 1350,
+      "h": 875,
+      "trial": 1,
+      "toVisibleControlMs": 2898.55,
+      "verifiedCommandMs": 127.5,
+      "rafIdle": {
+        "p95": 16.799999999999727,
+        "n": 36,
+        "heapBytes": 131000000
+      },
+      "drawCalls": null
+    },
+    {
+      "group": "section",
+      "fileBytes": 51647713,
+      "w": 1350,
+      "h": 875,
+      "trial": 2,
+      "toVisibleControlMs": 3163.44,
+      "verifiedCommandMs": 98.72,
+      "rafIdle": {
+        "p95": 16.800000000000182,
+        "n": 36,
+        "heapBytes": 131000000
+      },
+      "drawCalls": null
+    }
+  ]
+}

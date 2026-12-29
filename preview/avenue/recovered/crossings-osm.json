@@ -1,0 +1,15 @@
+{
+  "provider":"OpenStreetMap feature and tag pages, © OpenStreetMap contributors, ODbL 1.0",
+  "observedUTC":"2026-12-29",
+  "scope":"Topological evidence only. Shared IDs with road and crossing way indicate an at-grade tagged crossing. No on-site availability, permission to walk, lane phase timing or metric height inferred.",
+  "crossings":[
+    {"record":47,"name":"улица Янки Купалы","node":359068746,"nodeVersion":20,"lat":53.9044095,"lon":27.5662403,"road":387474467,"footway":144310174,"footwayVersion":16,"crossing":"traffic_signals","surface":"asphalt","kerb":null,"footwayTags":{"footway":"crossing","highway":"footway","lit":"yes"},"layerTag":null},
+    {"record":456,"name":"проспект Независимости","node":1541942235,"nodeVersion":15,"lat":53.9043089,"lon":27.5666861,"road":33337316,"footway":25484008,"footwayVersion":27,"crossing":"traffic_signals","surface":"asphalt","kerb":null,"footwayTags":{"footway":"crossing","highway":"footway","lit":"yes"},"layerTag":null},
+    {"record":457,"name":"проспект Независимости","node":1541942236,"nodeVersion":15,"lat":53.9043931,"lon":27.5665567,"road":691600812,"footway":25484008,"footwayVersion":27,"crossing":"traffic_signals","surface":"asphalt","kerb":null,"footwayTags":{"footway":"crossing","highway":"footway","lit":"yes"},"layerTag":null},
+    {"record":499,"name":"без названия","node":1575521890,"nodeVersion":6,"lat":53.9079688,"lon":27.5754932,"road":80436505,"footway":122146440,"footwayVersion":16,"crossing":"uncontrolled","surface":"asphalt","kerb":null,"footwayTags":{"footway":"crossing","highway":"footway","crossing:markings":"yes","crossing":"uncontrolled"},"layerTag":null},
+    {"record":486,"name":"улица Захарова","node":1575521712,"nodeVersion":14,"lat":53.9073351,"lon":27.5769243,"road":708972771,"footway":253498642,"footwayVersion":5,"crossing":"traffic_signals","surface":"paving_stones","kerb":null,"footwayTags":{"footway":"crossing","highway":"footway","crossing":"traffic_signals"},"layerTag":null},
+    {"record":500,"name":"улица Румянцева","node":1575521912,"nodeVersion":10,"lat":53.9075329,"lon":27.5769912,"road":34233684,"footway":253498637,"footwayVersion":5,"crossing":"traffic_signals","surface":"paving_stones","kerb":null,"footwayTags":{"footway":"crossing","highway":"footway","crossing":"traffic_signals"},"layerTag":null}
+  ],
+  "bridge":{"way":144310145,"version":8,"changeset":192018703,"nodes":[938592433,938592471],"layer":1,"tags":{"bridge":"yes","footway":"sidewalk","highway":"footway","lit":"yes","surface":"paving_stones"},"metricDeckHeight":null},
+  "limitations":"The primary browser query uses rendered public map feature pages, not a full current extract. Official XML read failed with ERR_BLOCKED_BY_CLIENT, Overpass returned 406; this record transcribes public details. Five signals and one marked uncontrolled crossing never substitute for simulated controlled traffic or current access. №16 not reviewed or opened."
+}

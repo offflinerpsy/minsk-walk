@@ -1,0 +1,308 @@
+{
+  "arcadeToVictory": {
+    "geometryToCandidateEndpoint": {
+      "xyz": [
+        1236.3,
+        6.58776,
+        -155
+      ],
+      "yaw": 0.665335
+    },
+    "requiresRoadEvidence": false,
+    "intersections": [
+      {
+        "name": "улица Янки Купалы",
+        "xz": [
+          607.113239,
+          288.318331
+        ],
+        "nearestMappedCrossingXZ": [
+          607.1,
+          288.3
+        ],
+        "deltaToMappedCrossing": 0.022612,
+        "id": "city.crossings:47",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      },
+      {
+        "name": "проспект Независимости",
+        "xz": [
+          636.255949,
+          299.417606
+        ],
+        "nearestMappedCrossingXZ": [
+          636.4,
+          299.5
+        ],
+        "deltaToMappedCrossing": 0.165951,
+        "id": "city.crossings:456",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      },
+      {
+        "name": "проспект Независимости",
+        "xz": [
+          627.853869,
+          290.142583
+        ],
+        "nearestMappedCrossingXZ": [
+          627.9,
+          290.1
+        ],
+        "deltaToMappedCrossing": 0.06278,
+        "id": "city.crossings:457",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      },
+      {
+        "name": "Unnamed",
+        "xz": [
+          1215.084912,
+          -107.869201
+        ],
+        "nearestMappedCrossingXZ": [
+          1215,
+          -107.8
+        ],
+        "deltaToMappedCrossing": 0.109539,
+        "id": "city.crossings:499",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      },
+      {
+        "name": "улица Захарова",
+        "xz": [
+          1308.9587,
+          -37.350931
+        ],
+        "nearestMappedCrossingXZ": [
+          1309,
+          -37.3
+        ],
+        "deltaToMappedCrossing": 0.065572,
+        "id": "city.crossings:486",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      },
+      {
+        "name": "улица Румянцева",
+        "xz": [
+          1313.426732,
+          -59.322549
+        ],
+        "nearestMappedCrossingXZ": [
+          1313.4,
+          -59.3
+        ],
+        "deltaToMappedCrossing": 0.034972,
+        "id": "city.crossings:500",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      }
+    ],
+    "trials": [
+      {
+        "dir": 1,
+        "samples": 14802,
+        "rejects": 0,
+        "blocked": 0,
+        "waterSamples": 465,
+        "meshSurfaceMaxDifference": 0.04997750536711454,
+        "waterMeshSurfaceMaxDifference": 0.01519634778180266
+      },
+      {
+        "dir": -1,
+        "samples": 14802,
+        "rejects": 0,
+        "blocked": 0,
+        "waterSamples": 465,
+        "meshSurfaceMaxDifference": 0.04997750536711454,
+        "waterMeshSurfaceMaxDifference": 0.01519634778180266
+      }
+    ],
+    "ready": false
+  },
+  "arcadeToCircus": {
+    "geometryToCandidateEndpoint": {
+      "xyz": [
+        692.629,
+        5.775999,
+        264.849
+      ],
+      "yaw": -2.607197
+    },
+    "requiresRoadEvidence": false,
+    "intersections": [
+      {
+        "name": "улица Янки Купалы",
+        "xz": [
+          607.113239,
+          288.318331
+        ],
+        "nearestMappedCrossingXZ": [
+          607.1,
+          288.3
+        ],
+        "deltaToMappedCrossing": 0.022612,
+        "id": "city.crossings:47",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      },
+      {
+        "name": "проспект Независимости",
+        "xz": [
+          636.255949,
+          299.417606
+        ],
+        "nearestMappedCrossingXZ": [
+          636.4,
+          299.5
+        ],
+        "deltaToMappedCrossing": 0.165951,
+        "id": "city.crossings:456",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      },
+      {
+        "name": "проспект Независимости",
+        "xz": [
+          627.853869,
+          290.142583
+        ],
+        "nearestMappedCrossingXZ": [
+          627.9,
+          290.1
+        ],
+        "deltaToMappedCrossing": 0.06278,
+        "id": "city.crossings:457",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      }
+    ],
+    "trials": [
+      {
+        "dir": 1,
+        "samples": 4035,
+        "rejects": 0,
+        "blocked": 0,
+        "waterSamples": 0,
+        "meshSurfaceMaxDifference": 0.04997750536711454,
+        "waterMeshSurfaceMaxDifference": 0
+      },
+      {
+        "dir": -1,
+        "samples": 4035,
+        "rejects": 0,
+        "blocked": 0,
+        "waterSamples": 0,
+        "meshSurfaceMaxDifference": 0.04997750536711454,
+        "waterMeshSurfaceMaxDifference": 0
+      }
+    ],
+    "ready": false
+  },
+  "victoryToCircus": {
+    "geometryToCandidateEndpoint": {
+      "xyz": [
+        692.629,
+        5.775999,
+        264.849
+      ],
+      "yaw": -2.607197
+    },
+    "requiresRoadEvidence": false,
+    "intersections": [
+      {
+        "name": "улица Румянцева",
+        "xz": [
+          1313.426732,
+          -59.322549
+        ],
+        "nearestMappedCrossingXZ": [
+          1313.4,
+          -59.3
+        ],
+        "deltaToMappedCrossing": 0.034972,
+        "id": "city.crossings:500",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      },
+      {
+        "name": "улица Захарова",
+        "xz": [
+          1308.9587,
+          -37.350931
+        ],
+        "nearestMappedCrossingXZ": [
+          1309,
+          -37.3
+        ],
+        "deltaToMappedCrossing": 0.065572,
+        "id": "city.crossings:486",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      },
+      {
+        "name": "Unnamed",
+        "xz": [
+          1215.084912,
+          -107.869201
+        ],
+        "nearestMappedCrossingXZ": [
+          1215,
+          -107.8
+        ],
+        "deltaToMappedCrossing": 0.109539,
+        "id": "city.crossings:499",
+        "levelInModel": "surface",
+        "osmNodeId": null,
+        "osmLevel": null,
+        "passesStrictCentreCut": true
+      }
+    ],
+    "trials": [
+      {
+        "dir": 1,
+        "samples": 10770,
+        "rejects": 0,
+        "blocked": 0,
+        "waterSamples": 465,
+        "meshSurfaceMaxDifference": 0.02470050275533353,
+        "waterMeshSurfaceMaxDifference": 0.01519634778180266
+      },
+      {
+        "dir": -1,
+        "samples": 10770,
+        "rejects": 0,
+        "blocked": 0,
+        "waterSamples": 465,
+        "meshSurfaceMaxDifference": 0.02470050275533353,
+        "waterMeshSurfaceMaxDifference": 0.01519634778180266
+      }
+    ],
+    "ready": false
+  }
+}

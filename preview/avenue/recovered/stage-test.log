@@ -1,0 +1,255 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> minsk-walk@0.9.0 test
+> node --test tests/*.test.mjs
+
+✔ Avenue relief matches only the intended street edges and fits the triangle budget (483.05645ms)
+✔ The three additional avenue photographs are local, distinct and attributable (8.885907ms)
+✔ Four pendant shades sit over a grounded mast within 3,000 triangles (73.269802ms)
+✔ Avenue lamp instancing preserves mapped positions, glow centres and twilight state (79.418333ms)
+✔ Only kerb-side lamps on the named avenue can replace a generic pole (27.462308ms)
+✔ avenue uses a continuous walking surface in both directions, including the stairs (226.755084ms)
+✔ avenue visits each stop at all speeds and has day and night posters (15.860763ms)
+✔ plaza uses a continuous walking surface in both directions, including the stairs (49.893692ms)
+✔ plaza visits each stop at all speeds and has day and night posters (11.692584ms)
+✖ The avenue album has documented local photographs and original viewpoints (3.11269ms)
+✔ The bridge is tied to its OSM way and the full deck can be walked above water (2.949704ms)
+✔ The precomputed Sculta railing has finite nondegenerate closed triangles (13.899824ms)
+✔ Map data has local buildings, roads, water, terrain and pitched roofs (3.647449ms)
+✔ All stops, image credits, URL schemes, authored scenes and landing points (32.106856ms)
+✔ Static models have finite bounds and real geometry (620.626523ms)
+✔ Reach every pedestrian camera from Minsk station on a 2 m grid without crossing walls or the river (2678.957747ms)
+✔ Every authored view has a daytime JPEG and a nighttime WebP for the fallback (160.261272ms)
+✔ every new curb follows the outer road edge and leaves driveways and walking lines open (1474.667139ms)
+✔ bevels, dropped ends and ironwork follow the terrain in a bounded set of batches (28.143073ms)
+✔ both paint passes preserve map transforms and avoid unrelated ground patches (1.065562ms)
+✔ Sculta stonework retains closed, outward-facing solids after rounding to mm (20.505019ms)
+✔ Both Gates have a sculpted crown and the ensemble stays within the triangle budget (509.671982ms)
+✔ Gates visits leave the street axis open and put the dial, figures and arms in view (137.934624ms)
+✔ Each corner has a separate cast figure with a head, hands and a foot on its pedestal (6.246432ms)
+✔ No zero-area faces after conversion of the Gates reliefs to Float32 (25.357533ms)
+✔ City Hall retains the 32 m tower, four dials and three Ionic porticoes within its static mesh budget (118.062991ms)
+✔ Each visit frames its subject without an intervening column or roof (100.144508ms)
+✔ City Hall pairs a historical drawing with modern photographs, museum notes and a timed TV chapter (2.910024ms)
+✔ The three roses and the belfry preserve the church silhouette (77.908216ms)
+✔ The underground mall has 17 glazed roofs plus the stork fountain (27.507055ms)
+✔ Forecourt pavers follow the terrain and leave planted islands uncovered (5.743552ms)
+✔ Both landmarks fit the static mesh budget and have pedestrian approaches (5.399241ms)
+✔ Local Independence Square photographs carry credits and distinct Commons sources (17.671782ms)
+✔ Approximate promenade lamps leave the old-town walking corridor clear (172.754391ms)
+✔ Architectural pools fit the existing 512px light texture padding (0.414137ms)
+✔ Deck lighting shares day/night and map position with the shore, without additional meshes (19.735566ms)
+✔ Vehicles use the centre of each permitted lane, including one-way roads (1.302ms)
+✔ Knees bend and shoes stay planted in stance on flat ground and sloping bridge (1.561613ms)
+✔ All stops have bounded crowds, valid matrices and no placements inside mapped buildings (1769.016278ms)
+✔ Depth reconstruction matches portrait and landscape projections (1.546441ms)
+✔ Walking gets finer shadows and modest devices use the direct path (0.191981ms)
+✔ Lamp halos share one depth-tested layer and switch off in daytime (1.190702ms)
+✔ Frame budget ignores pauses, tolerates one stall and recovers gradually (3.904168ms)
+✔ MAZ-203 follows the dimensional drawing, with three doors and four ground contacts (154.052465ms)
+✔ MAZ-203 stays within its triangle and draw budgets, with separate glass, lighting and LED meshes (20.99454ms)
+✔ A moving city bus uses a shared near model and falls back at a distance (87.291797ms)
+✔ The old town walk has six linked stops with no repeated vertices or detours (11.899395ms)
+✔ Every 20 cm in both directions stays on a mapped path and clears buildings and water (422.620391ms)
+✔ The island section follows the raised deck, from the first post to the last (0.751437ms)
+✔ The walk misses lamps, mapped trunks, benches and ornamental pools (63.290877ms)
+✔ Railings cover the water without cutting across the lower promenade (130.477282ms)
+✔ Old Town studies each replace one outward-facing OSM wall and reject stale dimensions (14.303112ms)
+✔ Museum camera faces the seven-bay elevation and can see the main entrance (1.556184ms)
+✔ Relief geometry stays within a 23,000 triangle budget before batching (70.330567ms)
+✔ Opera portico has three entrances, two box offices, bronze group and warm lamps within the bake budget (40.287644ms)
+✔ Opera cameras see the landmarks described in their captions through the actual portico geometry (201.135896ms)
+✔ station lamps replace 16 mapped pole nodes without orphaned night effects (90.006821ms)
+✔ station detail stays instanced, bounded and reproducible (64.982885ms)
+✔ both kerbs sit on the rendered terrain and leave mapped crossings clear (136.590621ms)
+✔ road paint skips unrelated patches and restores canvas state (10.599107ms)
+✔ Nezavisimosti and Lenina have exclusive greens, amber and a clearance interval (16.735943ms)
+✔ Approach, dwell and release are continuous and reproducible after a time jump (0.33029ms)
+✔ GUM vehicle footprints clear other vehicles and the stair openings for three cycles (2306.880792ms)
+✔ Walkers pass the avenue lamp, use a phone, and walk in pairs at the shopfront (450.11968ms)
+✔ Post office faces the avenue and fits the original entrance projections (133.980437ms)
+✔ The five Sculta arch parts have no open edges and transom sits within reveal (9.854841ms)
+✔ Every replacement resolves to mapped geometry and belongs to one scene (1.865453ms)
+✔ station has a georeferenced stop and two valid cameras (2.038615ms)
+✔ station has finite triangles near the replaced footprints (312.175141ms)
+✔ gates has a georeferenced stop and two valid cameras (0.240344ms)
+✔ gates has finite triangles near the replaced footprints (649.837996ms)
+✔ red-church has a georeferenced stop and two valid cameras (0.278682ms)
+✔ red-church has finite triangles near the replaced footprints (787.137725ms)
+✔ independence has a georeferenced stop and two valid cameras (7.863949ms)
+✔ independence has finite triangles near the replaced footprints (423.883177ms)
+✔ gum has a georeferenced stop and two valid cameras (0.246603ms)
+✔ gum has finite triangles near the replaced footprints (64.791155ms)
+✔ post-office has a georeferenced stop and two valid cameras (0.209407ms)
+✔ post-office has finite triangles near the replaced footprints (30.507672ms)
+✔ october has a georeferenced stop and two valid cameras (0.450401ms)
+✔ october has finite triangles near the replaced footprints (93.048232ms)
+✔ victory has a georeferenced stop and two valid cameras (0.192802ms)
+✔ victory has finite triangles near the replaced footprints (250.515146ms)
+✔ trade-unions has a georeferenced stop and two valid cameras (0.209487ms)
+✔ trade-unions has finite triangles near the replaced footprints (42.140969ms)
+✔ Building tags, outlines, roof skeletons and surface polygons are well formed (24.967579ms)
+✔ Street markings, crossings and rail lines use local metre coordinates (14.091072ms)
+✔ Terrain uses the full square grid and bilinear interpolation in metres (1.187296ms)
+✔ All four exterior views have a sightline to the church from outside its collision volume (149.875729ms)
+✔ The fixed camera in the central aisle can see the entrance rose, vault and sanctuary (64.094631ms)
+✔ Nave uses finite geometry and the four finishes supported by the landmark shader (13.169297ms)
+✔ Archive image and both nave photos are local JPEGs with their individual credits (8.100737ms)
+✔ Two avenue edges, finite geometry and a bounded display budget (163.244826ms)
+✔ Entrances stay at the mapped nodes, with steps above street level (55.004809ms)
+✔ An unobstructed ray reaches books and the café counter through the glazing (24.727606ms)
+✔ The glass batch shares sky and clock phase and never writes depth (0.563944ms)
+✔ Station tour views have distinct URLs and two baked lighting modes (90.427431ms)
+✔ Station gallery metadata and local JPEGs keep each photograph attributable (39.129277ms)
+✔ The station facade, portal and roof occlude the interior from the square (131.756688ms)
+✔ The visitor stands on the atrium floor and sees stairs, trusses and departures (277.720957ms)
+✔ The station interior stays within the shared geometry and surface budget (6.447956ms)
+✔ Bark uses a repeatable colour atlas and linear normal data (464.05802ms)
+✔ Root collars taper below ground with a bounded per-tree cost (11.021968ms)
+✔ Shadow refresh adapts to viewport, quality tier, night and flight (6.293023ms)
+✔ Walking stride settles at rest and respects reduced motion (0.856656ms)
+✔ Six street views clear the terrain, preserve photo albums and have local fallback pairs (18.265698ms)
+✔ Both walking directions reach every stop at every speed without skipping markers (208.334031ms)
+✔ Station cameras lie at walking coordinates and have local day and night images (5.986369ms)
+✔ The first turn has opposite directions on the two approaches (0.450602ms)
+✔ Tree profiles are distinct, deterministic and fit the nearby triangle budget (60.277746ms)
+✔ Each near foliage card stays in one quadrant of its twig atlas (5.751532ms)
+✔ square descends, traverses and climbs in both directions (24.938886ms)
+✔ plaza descends, traverses and climbs in both directions (26.79251ms)
+✔ gum descends, traverses and climbs in both directions (17.615292ms)
+✔ lenina descends, traverses and climbs in both directions (30.728866ms)
+✔ avenue descends, traverses and climbs in both directions (21.10241ms)
+✔ street and tunnel retain distinct heights and solid walls (7.404444ms)
+✔ all branches of the GUM junction can be reached on foot (9.823173ms)
+✔ OSM stair counts, unbroken landings and ramp rails (0.408669ms)
+✔ terrain actually opens over each stair and retains the street above the halls (1738.832704ms)
+✔ trade-unions labels lead to valid views and sit inside the matching day / night frame (3.953392ms)
+✖ october labels lead to valid views and sit inside the matching day / night frame (1.184252ms)
+✔ victory labels lead to valid views and sit inside the matching day / night frame (0.329579ms)
+✔ station labels lead to valid views and sit inside the matching day / night frame (0.316409ms)
+✔ gates labels lead to valid views and sit inside the matching day / night frame (0.192451ms)
+✔ red-church labels lead to valid views and sit inside the matching day / night frame (0.317701ms)
+✔ town-hall labels lead to valid views and sit inside the matching day / night frame (0.148785ms)
+✔ opera labels lead to valid views and sit inside the matching day / night frame (0.174775ms)
+✔ Switching to a photograph preserves the selected view if it shares a reference with other angles (0.622071ms)
+✔ An archive photo without a matching pose is not paired with unrelated geometry (0.282828ms)
+✖ Every visit file has a unique registered destination (20.571977ms)
+✔ trade-unions has a sourced narrative, map and credited videos (4.781385ms)
+✔ trade-unions photographs have distinct originals, credits, licenses and local JPEGs (9.223096ms)
+✔ trade-unions camera poses have distinct daytime and nighttime WebP files (23.673331ms)
+✔ trade-unions shared URLs round-trip all views, tabs and photos without stale walk state (22.822764ms)
+✔ trade-unions invalid query parameters fall back to the first view and image (0.482601ms)
+✔ station has a sourced narrative, map and credited videos (0.254635ms)
+✔ station photographs have distinct originals, credits, licenses and local JPEGs (14.932805ms)
+✔ station camera poses have distinct daytime and nighttime WebP files (21.687716ms)
+✔ station shared URLs round-trip all views, tabs and photos without stale walk state (7.348138ms)
+✔ station invalid query parameters fall back to the first view and image (0.405493ms)
+✔ gates has a sourced narrative, map and credited videos (0.184339ms)
+✔ gates photographs have distinct originals, credits, licenses and local JPEGs (11.196782ms)
+✔ gates camera poses have distinct daytime and nighttime WebP files (7.169839ms)
+✔ gates shared URLs round-trip all views, tabs and photos without stale walk state (3.560568ms)
+✔ gates invalid query parameters fall back to the first view and image (0.336198ms)
+✔ red-church has a sourced narrative, map and credited videos (0.155865ms)
+✔ red-church photographs have distinct originals, credits, licenses and local JPEGs (2.303836ms)
+✔ red-church camera poses have distinct daytime and nighttime WebP files (4.930451ms)
+✔ red-church shared URLs round-trip all views, tabs and photos without stale walk state (4.362922ms)
+✔ red-church invalid query parameters fall back to the first view and image (0.213894ms)
+✔ town-hall has a sourced narrative, map and credited videos (0.213063ms)
+✔ town-hall photographs have distinct originals, credits, licenses and local JPEGs (2.246845ms)
+✔ town-hall camera poses have distinct daytime and nighttime WebP files (5.04251ms)
+✔ town-hall shared URLs round-trip all views, tabs and photos without stale walk state (3.100141ms)
+✔ town-hall invalid query parameters fall back to the first view and image (0.130357ms)
+✔ opera has a sourced narrative, map and credited videos (0.063376ms)
+✔ opera photographs have distinct originals, credits, licenses and local JPEGs (2.851199ms)
+✔ opera camera poses have distinct daytime and nighttime WebP files (2.418094ms)
+✔ opera shared URLs round-trip all views, tabs and photos without stale walk state (1.328049ms)
+✔ opera invalid query parameters fall back to the first view and image (0.076847ms)
+✔ october has a sourced narrative, map and credited videos (0.072009ms)
+✔ october photographs have distinct originals, credits, licenses and local JPEGs (3.185541ms)
+✔ october camera poses have distinct daytime and nighttime WebP files (5.060903ms)
+✔ october shared URLs round-trip all views, tabs and photos without stale walk state (3.375478ms)
+✔ october invalid query parameters fall back to the first view and image (0.480026ms)
+✔ victory has a sourced narrative, map and credited videos (0.169787ms)
+✔ victory photographs have distinct originals, credits, licenses and local JPEGs (5.326069ms)
+✔ victory camera poses have distinct daytime and nighttime WebP files (4.728705ms)
+✔ victory shared URLs round-trip all views, tabs and photos without stale walk state (2.676786ms)
+✔ victory invalid query parameters fall back to the first view and image (0.180143ms)
+✔ Missing and unknown visit IDs do not open the viewer (0.292162ms)
+ℹ tests 172
+ℹ suites 0
+ℹ pass 169
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8417.620286
+
+✖ failing tests:
+
+test at tests/avenue-walk.test.mjs:64:1
+✖ The avenue album has documented local photographs and original viewpoints (3.11269ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  5 !== 3
+  
+      at TestContext.<anonymous> (file:///workspace/scratch/11760c050629/mw86-revalidated/tests/avenue-walk.test.mjs:69:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 5,
+    expected: 3,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/visitSpots.test.mjs:7:3
+✖ october labels lead to valid views and sit inside the matching day / night frame (1.184252ms)
+  AssertionError [ERR_ASSERTION]: К знаку дорог
+      at TestContext.<anonymous> (file:///workspace/scratch/11760c050629/mw86-revalidated/tests/visitSpots.test.mjs:16:16)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/visits.test.mjs:22:1
+✖ Every visit file has a unique registered destination (20.571977ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      'visit-gates.json',
+      'visit-october.json',
+      'visit-opera.json',
+      'visit-red-church.json',
+      'visit-station.json',
+      'visit-town-hall.json',
+  +   'visit-trade-unions.json',
+      'visit-victory.json'
+    ]
+  
+      at TestContext.<anonymous> (file:///workspace/scratch/11760c050629/mw86-revalidated/tests/visits.test.mjs:27:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'visit-gates.json', 'visit-october.json', 'visit-opera.json', 'visit-red-church.json', 'visit-station.json', 'visit-town-hall.json', 'visit-trade-unions.json', 'visit-victory.json' ],
+    expected: [ 'visit-gates.json', 'visit-october.json', 'visit-opera.json', 'visit-red-church.json', 'visit-station.json', 'visit-town-hall.json', 'visit-victory.json' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

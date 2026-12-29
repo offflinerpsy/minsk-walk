@@ -1,0 +1,110 @@
+[
+  {
+    "id": "preview-avenue",
+    "dir": 1,
+    "metres": 457.640893,
+    "samples": 6555,
+    "blocked": 0,
+    "rejected": 0,
+    "wrongSupport": 0,
+    "maxStepRise": 0.246654,
+    "from": {
+      "xyz": [
+        230.03,
+        19.065362,
+        614.29
+      ],
+      "yaw": -0.881275
+    },
+    "to": {
+      "xyz": [
+        421.8,
+        17.649533,
+        451.4
+      ],
+      "yaw": -1.49921
+    },
+    "details": []
+  },
+  {
+    "id": "preview-avenue",
+    "dir": -1,
+    "metres": 457.640893,
+    "samples": 6555,
+    "blocked": 0,
+    "rejected": 0,
+    "wrongSupport": 0,
+    "maxStepRise": 0.246654,
+    "from": {
+      "xyz": [
+        421.8,
+        17.649533,
+        451.4
+      ],
+      "yaw": 1.642382
+    },
+    "to": {
+      "xyz": [
+        230.03,
+        19.065362,
+        614.29
+      ],
+      "yaw": 2.260318
+    },
+    "details": []
+  },
+  {
+    "id": "victory-rim",
+    "dir": 1,
+    "metres": 61.292965,
+    "samples": 880,
+    "blocked": 0,
+    "rejected": 0,
+    "wrongSupport": 0,
+    "maxStepRise": 0.000521,
+    "from": {
+      "xyz": [
+        1236.3,
+        6.58776,
+        -155
+      ],
+      "yaw": -0.346286
+    },
+    "to": {
+      "xyz": [
+        1237.2,
+        6.5828,
+        -215
+      ],
+      "yaw": 0.235545
+    },
+    "details": []
+  },
+  {
+    "id": "victory-rim",
+    "dir": -1,
+    "metres": 61.292965,
+    "samples": 880,
+    "blocked": 0,
+    "rejected": 0,
+    "wrongSupport": 0,
+    "maxStepRise": 0.000521,
+    "from": {
+      "xyz": [
+        1237.2,
+        6.5828,
+        -215
+      ],
+      "yaw": -2.906048
+    },
+    "to": {
+      "xyz": [
+        1236.3,
+        6.58776,
+        -155
+      ],
+      "yaw": 2.795307
+    },
+    "details": []
+  }
+]

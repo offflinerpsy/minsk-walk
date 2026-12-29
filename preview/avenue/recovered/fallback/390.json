@@ -1,0 +1,39 @@
+{
+  "mode": "fallback",
+  "viewport": [
+    390,
+    844
+  ],
+  "screens": [
+    "route-day",
+    "route-map",
+    "october-view4-day",
+    "october-photopair",
+    "october-view4-night",
+    "trade-unions-view4-day",
+    "trade-unions-photopair",
+    "trade-unions-view4-night",
+    "victory-view4-day",
+    "victory-photopair",
+    "victory-view4-night"
+  ],
+  "checks": [
+    "discrete fallback: direction button is intentionally unavailable",
+    "map opened and captured",
+    "route to visit, paired photo, same route metre on return",
+    "search returns new landmark",
+    "photo return to october same camera",
+    "photo return to trade-unions same camera",
+    "photo return to victory same camera"
+  ],
+  "firstVisibleTrailMs": 4348.231500999873,
+  "gl": null,
+  "frameTiming": {
+    "p95": 16.800000000000182,
+    "n": 30,
+    "usedHeap": 188000000
+  },
+  "status": "pass",
+  "errors": [],
+  "externalRequests": []
+}

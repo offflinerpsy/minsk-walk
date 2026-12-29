@@ -1,0 +1,68 @@
+[
+  {
+    "factor": 0.62,
+    "polls": 721,
+    "periods": 5,
+    "sampleInterval": 0.25,
+    "footprintPairs": 32824,
+    "blockedVehiclePoints": 0,
+    "intersections": 0,
+    "bothGreen": 0,
+    "occupiedConflict": 0,
+    "nominalConflicts": 0,
+    "green": [
+      280,
+      232
+    ],
+    "bodiesSeen": [
+      4322,
+      1789,
+      248
+    ],
+    "examples": []
+  },
+  {
+    "factor": 1,
+    "polls": 721,
+    "periods": 5,
+    "sampleInterval": 0.25,
+    "footprintPairs": 49729,
+    "blockedVehiclePoints": 0,
+    "intersections": 0,
+    "bothGreen": 0,
+    "occupiedConflict": 0,
+    "nominalConflicts": 0,
+    "green": [
+      281,
+      280
+    ],
+    "bodiesSeen": [
+      5465,
+      2357,
+      259
+    ],
+    "examples": []
+  },
+  {
+    "factor": 1.24,
+    "polls": 721,
+    "periods": 5,
+    "sampleInterval": 0.25,
+    "footprintPairs": 58368,
+    "blockedVehiclePoints": 0,
+    "intersections": 0,
+    "bothGreen": 0,
+    "occupiedConflict": 0,
+    "nominalConflicts": 0,
+    "green": [
+      280,
+      261
+    ],
+    "bodiesSeen": [
+      6127,
+      2669,
+      319
+    ],
+    "examples": []
+  }
+]

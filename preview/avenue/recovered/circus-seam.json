@@ -1,0 +1,988 @@
+{
+  "scope": "Exact pinned anchors. Strict graph only: no crossing or projection connector inferred from proximity; public access not inferred.",
+  "pins": {
+    "circus": "87a84d76de1828803ccf72d7cb968cc0f599a623",
+    "center": "67a9485a0c5ecea16d5a7e778ae2a79f51d7d40f"
+  },
+  "sequences": {
+    "arcadeToVictory": {
+      "from": [
+        421.8,
+        451.4
+      ],
+      "to": [
+        1236.3,
+        -155
+      ],
+      "distanceAsCrowFliesNotRoute": 1015.446,
+      "nearestGraphNodesA": [
+        {
+          "xz": [
+            421.8,
+            451.4
+          ],
+          "metres": 0.0,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            418.4,
+            447.4
+          ],
+          "metres": 5.25,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            413.1,
+            440.9
+          ],
+          "metres": 13.636,
+          "component": 1,
+          "componentSize": 19879
+        }
+      ],
+      "nearestGraphNodesB": [
+        {
+          "xz": [
+            1236.3,
+            -155.0
+          ],
+          "metres": 0.0,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            1234.7,
+            -160.8
+          ],
+          "metres": 6.017,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            1239.8,
+            -164.7
+          ],
+          "metres": 10.312,
+          "component": 1,
+          "componentSize": 19879
+        }
+      ],
+      "commonComponent": [
+        1
+      ],
+      "edgeEnabled": false,
+      "candidate": {
+        "line": [
+          [
+            421.8,
+            451.4
+          ],
+          [
+            502.8,
+            384.1
+          ],
+          [
+            525.3,
+            364.6
+          ],
+          [
+            576.6,
+            318.7
+          ],
+          [
+            597.5,
+            302.0
+          ],
+          [
+            599.7,
+            295.0
+          ],
+          [
+            614.9,
+            281.3
+          ],
+          [
+            619.3,
+            280.7
+          ],
+          [
+            642.4,
+            306.2
+          ],
+          [
+            666.9,
+            284.9
+          ],
+          [
+            678.5,
+            276.9
+          ],
+          [
+            692.6,
+            264.8
+          ],
+          [
+            804.9,
+            169.6
+          ],
+          [
+            861.3,
+            121.2
+          ],
+          [
+            886.4,
+            98.2
+          ],
+          [
+            891.6,
+            93.4
+          ],
+          [
+            905.0,
+            75.1
+          ],
+          [
+            955.9,
+            30.5
+          ],
+          [
+            967.8,
+            24.6
+          ],
+          [
+            1040.9,
+            -40.1
+          ],
+          [
+            1084.1,
+            -74.9
+          ],
+          [
+            1116.7,
+            -101.6
+          ],
+          [
+            1122.9,
+            -105.0
+          ],
+          [
+            1125.9,
+            -105.4
+          ],
+          [
+            1146.1,
+            -104.9
+          ],
+          [
+            1168.9,
+            -105.5
+          ],
+          [
+            1179.9,
+            -112.4
+          ],
+          [
+            1183.5,
+            -115.5
+          ],
+          [
+            1194.2,
+            -120.5
+          ],
+          [
+            1205.0,
+            -119.8
+          ],
+          [
+            1210.4,
+            -113.4
+          ],
+          [
+            1217.6,
+            -104.9
+          ],
+          [
+            1232.6,
+            -117.1
+          ],
+          [
+            1257.4,
+            -86.6
+          ],
+          [
+            1302.1,
+            -31.4
+          ],
+          [
+            1322.5,
+            -49.1
+          ],
+          [
+            1307.5,
+            -66.0
+          ],
+          [
+            1277.2,
+            -103.3
+          ],
+          [
+            1252.7,
+            -134.1
+          ],
+          [
+            1236.3,
+            -155.0
+          ]
+        ],
+        "lengthOfMappedEdges": 1330.244,
+        "startGap": 0.0,
+        "endGap": 0.0,
+        "exactConnectorApproved": false,
+        "roadEdges": [
+          {
+            "roadIndex": 327,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 327,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 327,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 327,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 327,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3138,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 15040,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 293,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 17217,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 17217,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 17217,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3137,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3137,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3137,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 17226,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 17226,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3128,
+            "osmId": 144310145,
+            "bridge": true
+          },
+          {
+            "roadIndex": 17227,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7025,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7025,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7025,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 2769,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7221,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7221,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1926,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 4412,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 4407,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3257,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7219,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 16914,
+            "osmId": null,
+            "bridge": false
+          }
+        ]
+      }
+    },
+    "arcadeToCircus": {
+      "from": [
+        421.8,
+        451.4
+      ],
+      "to": [
+        692.629,
+        264.849
+      ],
+      "distanceAsCrowFliesNotRoute": 328.861,
+      "nearestGraphNodesA": [
+        {
+          "xz": [
+            421.8,
+            451.4
+          ],
+          "metres": 0.0,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            418.4,
+            447.4
+          ],
+          "metres": 5.25,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            413.1,
+            440.9
+          ],
+          "metres": 13.636,
+          "component": 1,
+          "componentSize": 19879
+        }
+      ],
+      "nearestGraphNodesB": [
+        {
+          "xz": [
+            692.6,
+            264.8
+          ],
+          "metres": 0.057,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            678.5,
+            276.9
+          ],
+          "metres": 18.57,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            704.9,
+            284.0
+          ],
+          "metres": 22.745,
+          "component": 1,
+          "componentSize": 19879
+        }
+      ],
+      "commonComponent": [
+        1
+      ],
+      "edgeEnabled": false,
+      "candidate": {
+        "line": [
+          [
+            421.8,
+            451.4
+          ],
+          [
+            502.8,
+            384.1
+          ],
+          [
+            525.3,
+            364.6
+          ],
+          [
+            576.6,
+            318.7
+          ],
+          [
+            597.5,
+            302.0
+          ],
+          [
+            599.7,
+            295.0
+          ],
+          [
+            614.9,
+            281.3
+          ],
+          [
+            619.3,
+            280.7
+          ],
+          [
+            642.4,
+            306.2
+          ],
+          [
+            666.9,
+            284.9
+          ],
+          [
+            678.5,
+            276.9
+          ],
+          [
+            692.6,
+            264.8
+          ]
+        ],
+        "lengthOfMappedEdges": 362.458,
+        "startGap": 0.0,
+        "endGap": 0.057,
+        "exactConnectorApproved": false,
+        "roadEdges": [
+          {
+            "roadIndex": 327,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 327,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 327,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 327,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 327,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3138,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 15040,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 293,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 17217,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 17217,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 17217,
+            "osmId": null,
+            "bridge": false
+          }
+        ]
+      }
+    },
+    "victoryToCircus": {
+      "from": [
+        1236.3,
+        -155
+      ],
+      "to": [
+        692.629,
+        264.849
+      ],
+      "distanceAsCrowFliesNotRoute": 686.914,
+      "nearestGraphNodesA": [
+        {
+          "xz": [
+            1236.3,
+            -155.0
+          ],
+          "metres": 0.0,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            1234.7,
+            -160.8
+          ],
+          "metres": 6.017,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            1239.8,
+            -164.7
+          ],
+          "metres": 10.312,
+          "component": 1,
+          "componentSize": 19879
+        }
+      ],
+      "nearestGraphNodesB": [
+        {
+          "xz": [
+            692.6,
+            264.8
+          ],
+          "metres": 0.057,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            678.5,
+            276.9
+          ],
+          "metres": 18.57,
+          "component": 1,
+          "componentSize": 19879
+        },
+        {
+          "xz": [
+            704.9,
+            284.0
+          ],
+          "metres": 22.745,
+          "component": 1,
+          "componentSize": 19879
+        }
+      ],
+      "commonComponent": [
+        1
+      ],
+      "edgeEnabled": false,
+      "candidate": {
+        "line": [
+          [
+            1236.3,
+            -155.0
+          ],
+          [
+            1252.7,
+            -134.1
+          ],
+          [
+            1277.2,
+            -103.3
+          ],
+          [
+            1307.5,
+            -66.0
+          ],
+          [
+            1322.5,
+            -49.1
+          ],
+          [
+            1302.1,
+            -31.4
+          ],
+          [
+            1257.4,
+            -86.6
+          ],
+          [
+            1232.6,
+            -117.1
+          ],
+          [
+            1217.6,
+            -104.9
+          ],
+          [
+            1210.4,
+            -113.4
+          ],
+          [
+            1205.0,
+            -119.8
+          ],
+          [
+            1194.2,
+            -120.5
+          ],
+          [
+            1183.5,
+            -115.5
+          ],
+          [
+            1179.9,
+            -112.4
+          ],
+          [
+            1168.9,
+            -105.5
+          ],
+          [
+            1146.1,
+            -104.9
+          ],
+          [
+            1125.9,
+            -105.4
+          ],
+          [
+            1122.9,
+            -105.0
+          ],
+          [
+            1116.7,
+            -101.6
+          ],
+          [
+            1084.1,
+            -74.9
+          ],
+          [
+            1040.9,
+            -40.1
+          ],
+          [
+            967.8,
+            24.6
+          ],
+          [
+            955.9,
+            30.5
+          ],
+          [
+            905.0,
+            75.1
+          ],
+          [
+            891.6,
+            93.4
+          ],
+          [
+            886.4,
+            98.2
+          ],
+          [
+            861.3,
+            121.2
+          ],
+          [
+            804.9,
+            169.6
+          ],
+          [
+            692.6,
+            264.8
+          ]
+        ],
+        "lengthOfMappedEdges": 967.786,
+        "startGap": 0.0,
+        "endGap": 0.057,
+        "exactConnectorApproved": false,
+        "roadEdges": [
+          {
+            "roadIndex": 16914,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7219,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3257,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 4407,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 4412,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1926,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7221,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7221,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 2769,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 1917,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7025,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7025,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 7025,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 17227,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3128,
+            "osmId": 144310145,
+            "bridge": true
+          },
+          {
+            "roadIndex": 17226,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 17226,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3137,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3137,
+            "osmId": null,
+            "bridge": false
+          },
+          {
+            "roadIndex": 3137,
+            "osmId": null,
+            "bridge": false
+          }
+        ]
+      }
+    }
+  },
+  "acceptedCircusToParkJoin": {
+    "circusEndXZ": [
+      901.21,
+      290.004
+    ],
+    "gatesStartXZ": [
+      901.21019,
+      290.00328
+    ],
+    "deltaXYZ_m": [
+      -0.00018999999997504347,
+      2.4652743320537074e-06,
+      0.0007200000000011642
+    ],
+    "note": "This is the accepted far end of the circus route, not the entry from avenue."
+  }
+}
