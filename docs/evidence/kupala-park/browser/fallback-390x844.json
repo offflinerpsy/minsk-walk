@@ -1,0 +1,1293 @@
+{
+  "width": 390,
+  "height": 844,
+  "mode": "fallback",
+  "success": true,
+  "profiles": [
+    [
+      "day",
+      "День"
+    ],
+    [
+      "dusk",
+      "Закат"
+    ],
+    [
+      "night",
+      "Ночь"
+    ]
+  ],
+  "buildSha256": "512c0651b3a75dbed764c11327dc3f0654c0ad339acdc7b4f2352a704ca0a6f1",
+  "runs": [
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=kupala-park#kupala-park",
+      "title": "Войти с проспекта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "b162b43aebd6e20cd873d913fe72455c55b9b5d81f675201444c95fbb32b675b",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-1.jpg",
+        "sha256": "ac485dcc4d697eca40d2a1e32278a4d90dc5f81df1ba8061b74bee1cb9c80352",
+        "size": 44358
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoMarker": "Шар светильника",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 20.59375,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=kupala-park&angle=2#kupala-park",
+      "title": "Памятник с проспекта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "4c3fb28088dc3e6c9cd51bff35ac06e4a8926fbf6815357fb8b0b9a45f80ff9f",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-2.jpg",
+        "sha256": "3aaa388b329fc79e2336aff0862705df793b5eef17a8edbff0bf946de248cba2",
+        "size": 45160
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%B0_%28%D0%BF%D0%BE%D0%BC%D0%BDi%D0%BA%29.jpg",
+      "photoMarker": "Гранит",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 19.5625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%B0_%28%D0%BF%D0%BE%D0%BC%D0%BDi%D0%BA%29.jpg",
+        "sha": "88ba73ee34bc16807cb19ffdb2f7e4ff623874ad1f4943b2801127e86bfd31f4",
+        "w": 880,
+        "h": 99
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=kupala-park&angle=3#kupala-park",
+      "title": "Профиль с боковой аллеи",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "06393502f7ed42833dcb19feb07b1b46b5bb47c7027e482c0879ace8bf851901",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-3.jpg",
+        "sha256": "e2d21eb6fae805c7ca65567ae68008bce2a156967c64f18df712a21a367f5ef1",
+        "size": 46476
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_(52757991153).jpg",
+      "photoMarker": "Грань постамента",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 36.6875,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_(52757991153).jpg",
+        "sha": "308a7a171412129db145da704b9c1e86816e9b17c2dc6db06d5d318b2e77e040",
+        "w": 220,
+        "h": 154
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": true
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-park&angle=4#kupala-park",
+      "title": "От воды к проспекту",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "7bf2fcdd6088380feb74a56de2876621f56f35a102568c1455f0eda8e3628743",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-4.jpg",
+        "sha256": "ae40ad506dc72ee5d98a89394b192a23e6706f193669dedbe6fb95aa00b21a31",
+        "size": 44449
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+      "photoMarker": "Край аллеи",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 44.765625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+        "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+        "w": 299,
+        "h": 587
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=kupala-park&angle=5#kupala-park",
+      "title": "Развилка у «Венка»",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "a0684b0a95503b4ea8dfb54cf1c4f43c55365dd04403ce0b6d8d426292dd112a",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-5.jpg",
+        "sha256": "881f799071e0f6dcdfcd17c4e142410fb207d2efc3cd0b5acf08a768d6c853ac",
+        "size": 44851
+      },
+      "motionReference": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=155",
+      "photoMarker": "Борт чаши",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 51.8125,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 6,
+      "detailChain": {
+        "pin": 6,
+        "title": "Скамья на тенистой развилке",
+        "photo": "gallery/kupala-lamps.jpg",
+        "sha256": "37ceb3220ca3cfe9fefba3faf41ea1414cbe03c3053dd3994b95a33ed6b9a6ea",
+        "input": "touch",
+        "returned": 6
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+        "sha": "3ac0a115da5aa9164674e839d47701ce4e932dba94b16117eb2bd10c3c4e5adb",
+        "w": 711,
+        "h": 772
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-park&angle=6#kupala-park",
+      "title": "Скамья на тенистой развилке",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "954c3d0adec451bf76ac83ac9af178223be1e68b0cd25afc4b3bb09c4b177441",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-6.jpg",
+        "sha256": "ffe9a5db51ff4762ccc4129a6aa5b4d9fe74adbe25b46927fc6a6294bfad484d",
+        "size": 45933
+      },
+      "photoMarker": "Стойка фонаря",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 48.796875,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 7,
+      "detailChain": {
+        "pin": 7,
+        "title": "К изгибу Свислочи",
+        "photo": "gallery/kupala-water.jpg",
+        "sha256": "28ecb069e17a1451f6aa52023882711e8aaa5d4f89df4f052f6ce074407607fc",
+        "input": "touch",
+        "returned": 7
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%80%D0%BA_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B%2C_%D1%87%D1%8D%D1%80%D0%B2%D0%B5%D0%BD%D1%8C_2020_%2802%29.jpg",
+        "sha": "37ceb3220ca3cfe9fefba3faf41ea1414cbe03c3053dd3994b95a33ed6b9a6ea",
+        "w": 500,
+        "h": 668
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=kupala-park&angle=7#kupala-park",
+      "title": "К изгибу Свислочи",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "94217aa4559b9b08723f0992eacf0625c0f95be4ed45212ec27a5dbd87208c32",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-7.jpg",
+        "sha256": "f06e87b844faca1baca30f0ba2cc389c025850de9715f8ed0db60075da6c1c5f",
+        "size": 44432
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Kupala%2C_boats.JPG",
+      "photoMarker": "Парапет",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 45.265625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 8,
+      "detailChain": {
+        "pin": 8,
+        "title": "Возвращение: поворот к музею",
+        "photo": "gallery/kupala-museum-junction.jpg",
+        "sha256": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "input": "touch",
+        "returned": 8
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_boats.JPG",
+        "sha": "28ecb069e17a1451f6aa52023882711e8aaa5d4f89df4f052f6ce074407607fc",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=kupala-park&angle=8#kupala-park",
+      "title": "Возвращение: поворот к музею",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "ec8ff3ebdebbb8b4f9b14a7f7462155151f7e3f4fa5abefab981c6c680b758ac",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-8.jpg",
+        "sha256": "b5f0ef1c5785f8b2408e8be878666b0c0cf61a48f47f89f007ccad2bfde41f8c",
+        "size": 42751
+      },
+      "photoMarker": "Вход со стороны аллеи",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 28.640625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 9,
+      "detailChain": {
+        "pin": 9,
+        "title": "Обратный подход к входу",
+        "photo": "photos/kupala-park.jpg",
+        "sha256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "input": "touch",
+        "returned": 9
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+        "sha": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "w": 900,
+        "h": 432
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=kupala-park&angle=9#kupala-park",
+      "title": "Обратный подход к входу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "1d990e7f9131de1be081126b61f022f45279e331a433b3a3c4ee70119d537e92",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-day-view-9.jpg",
+        "sha256": "54a0b1548b12b138b9df3b583b709be36f701ba54ed4ef5f2d805e28b18da2e4",
+        "size": 43392
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoMarker": "Полоса мощения",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 49.296875,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 1,
+      "detailChain": {
+        "pin": 1,
+        "title": "Войти с проспекта",
+        "photo": "photos/kupala-park.jpg",
+        "sha256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "input": "touch",
+        "returned": 1
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=kupala-park&time=dusk#kupala-park",
+      "title": "Войти с проспекта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "633bdb4dd0601ab35cdc921f5f5f68ad537945781d7393b64fbe90551c73d8c4",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-1.jpg",
+        "sha256": "6b5c84a1d90f747b45b7c4b1b499350db2f0a4dae92beba86cce511d35c648c1",
+        "size": 42491
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoMarker": "Шар светильника",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 20.59375,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=kupala-park&time=dusk&angle=2#kupala-park",
+      "title": "Памятник с проспекта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "90b9b9bf3e3c0c8b50efe3e9f892a83de09f9402a36268a062c5666130486837",
+      "overflow": false,
+      "pins": 1,
+      "motionReference": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%B0_%28%D0%BF%D0%BE%D0%BC%D0%BDi%D0%BA%29.jpg",
+      "photoMarker": "Гранит",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 19.5625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%B0_%28%D0%BF%D0%BE%D0%BC%D0%BDi%D0%BA%29.jpg",
+        "sha": "88ba73ee34bc16807cb19ffdb2f7e4ff623874ad1f4943b2801127e86bfd31f4",
+        "w": 880,
+        "h": 99
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=kupala-park&time=dusk&angle=3#kupala-park",
+      "title": "Профиль с боковой аллеи",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "bfa6dd2040b9a8962b5aefab1dd946f4014c1cebee2ab8bdecf89ff021f975d5",
+      "overflow": false,
+      "pins": 1,
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_(52757991153).jpg",
+      "photoMarker": "Грань постамента",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 36.6875,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_(52757991153).jpg",
+        "sha": "308a7a171412129db145da704b9c1e86816e9b17c2dc6db06d5d318b2e77e040",
+        "w": 220,
+        "h": 154
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-park&time=dusk&angle=4#kupala-park",
+      "title": "От воды к проспекту",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "0e5024ac5181c41a623a988f786b134514055ec90e208aa9e04fe43a804dc404",
+      "overflow": false,
+      "pins": 1,
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+      "photoMarker": "Край аллеи",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 44.765625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+        "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+        "w": 299,
+        "h": 587
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=kupala-park&time=dusk&angle=5#kupala-park",
+      "title": "Развилка у «Венка»",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "3bdb1219f31923c12ed6385a7b53406918c043a61bc43c3e8efe5a7bc0e888c0",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-5.jpg",
+        "sha256": "bf1285e7d55ebe2cb792cf265f9e735418888599d97e3bd880c069cdee4820fa",
+        "size": 42637
+      },
+      "motionReference": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=155",
+      "photoMarker": "Борт чаши",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 51.8125,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 6,
+      "detailChain": {
+        "pin": 6,
+        "title": "Скамья на тенистой развилке",
+        "photo": "gallery/kupala-lamps.jpg",
+        "sha256": "37ceb3220ca3cfe9fefba3faf41ea1414cbe03c3053dd3994b95a33ed6b9a6ea",
+        "input": "touch",
+        "returned": 6
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+        "sha": "3ac0a115da5aa9164674e839d47701ce4e932dba94b16117eb2bd10c3c4e5adb",
+        "w": 711,
+        "h": 772
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-park&time=dusk&angle=6#kupala-park",
+      "title": "Скамья на тенистой развилке",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "5de8953ddb965d550759143ed085a62df41d31210e1ee110d691b7a1013dab99",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-6.jpg",
+        "sha256": "45c60e45d65d3dae51d4d27c4d44be132bf59e1d52bc4f3d4fff55f2c750f063",
+        "size": 43926
+      },
+      "photoMarker": "Стойка фонаря",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 48.796875,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 7,
+      "detailChain": {
+        "pin": 7,
+        "title": "К изгибу Свислочи",
+        "photo": "gallery/kupala-water.jpg",
+        "sha256": "28ecb069e17a1451f6aa52023882711e8aaa5d4f89df4f052f6ce074407607fc",
+        "input": "touch",
+        "returned": 7
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%80%D0%BA_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B%2C_%D1%87%D1%8D%D1%80%D0%B2%D0%B5%D0%BD%D1%8C_2020_%2802%29.jpg",
+        "sha": "37ceb3220ca3cfe9fefba3faf41ea1414cbe03c3053dd3994b95a33ed6b9a6ea",
+        "w": 500,
+        "h": 668
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=kupala-park&time=dusk&angle=7#kupala-park",
+      "title": "К изгибу Свислочи",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "14c780d2262df8671e3eb93c2a1baf8044088476a3657f81e4039230f13785df",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-dusk-view-7.jpg",
+        "sha256": "563e459ce7f09b1f46a4ec9d2d2b1a0c8bdb509cbe75f0fc629554a04cf5c6c8",
+        "size": 44483
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Kupala%2C_boats.JPG",
+      "photoMarker": "Парапет",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 45.265625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 8,
+      "detailChain": {
+        "pin": 8,
+        "title": "Возвращение: поворот к музею",
+        "photo": "gallery/kupala-museum-junction.jpg",
+        "sha256": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "input": "touch",
+        "returned": 8
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_boats.JPG",
+        "sha": "28ecb069e17a1451f6aa52023882711e8aaa5d4f89df4f052f6ce074407607fc",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=kupala-park&time=dusk&angle=8#kupala-park",
+      "title": "Возвращение: поворот к музею",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "034a49b02c6b14d4d26dd1f932d33a333481abec365045787917840853ad891f",
+      "overflow": false,
+      "pins": 1,
+      "photoMarker": "Вход со стороны аллеи",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 28.640625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 9,
+      "detailChain": {
+        "pin": 9,
+        "title": "Обратный подход к входу",
+        "photo": "photos/kupala-park.jpg",
+        "sha256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "input": "touch",
+        "returned": 9
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+        "sha": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "w": 900,
+        "h": 432
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=kupala-park&time=dusk&angle=9#kupala-park",
+      "title": "Обратный подход к входу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "ed0f6f416e8b1de59eb8b057d24dc4149d7100cf7bbb358cbf1823aadf309630",
+      "overflow": false,
+      "pins": 1,
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoMarker": "Полоса мощения",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 49.296875,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 1,
+      "detailChain": {
+        "pin": 1,
+        "title": "Войти с проспекта",
+        "photo": "photos/kupala-park.jpg",
+        "sha256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "input": "touch",
+        "returned": 1
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 1,
+      "angle": 1,
+      "hash": "?visit=kupala-park&time=night#kupala-park",
+      "title": "Войти с проспекта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "3af8de4d84097764f644897f180e7bf1235d6478541cf1d5e0cef05f74efd90d",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-1.jpg",
+        "sha256": "2515696b4276a1345612b5fd7b6e5924af4cd93686101c3009b1d207cf3d13c3",
+        "size": 38755
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoMarker": "Шар светильника",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 20.59375,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 2,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 2,
+      "angle": 2,
+      "hash": "?visit=kupala-park&time=night&angle=2#kupala-park",
+      "title": "Памятник с проспекта",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "24067eabcd77a7fc74ec73ae0491ad31e888b1efb99d6488d44757cfe05b5973",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-2.jpg",
+        "sha256": "3a7b49ae92c4d0eba298ae304893c178e71c9b5cbae96e2ad22df10a2dc38d7a",
+        "size": 39306
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%B0_%28%D0%BF%D0%BE%D0%BC%D0%BDi%D0%BA%29.jpg",
+      "photoMarker": "Гранит",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 19.5625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 3,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%B0_%28%D0%BF%D0%BE%D0%BC%D0%BDi%D0%BA%29.jpg",
+        "sha": "88ba73ee34bc16807cb19ffdb2f7e4ff623874ad1f4943b2801127e86bfd31f4",
+        "w": 880,
+        "h": 99
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 3,
+      "angle": 3,
+      "hash": "?visit=kupala-park&time=night&angle=3#kupala-park",
+      "title": "Профиль с боковой аллеи",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "2d0a7f2f53123826b57c7ecebc3e3e0a1d1b592b970ebab6470181c711edba61",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-3.jpg",
+        "sha256": "d3687441bc3338d1a4a6f4c9277508914f9f9d7a278dc5be6ef62dbc3d7870d7",
+        "size": 40890
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_(52757991153).jpg",
+      "photoMarker": "Грань постамента",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 36.6875,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_(52757991153).jpg",
+        "sha": "308a7a171412129db145da704b9c1e86816e9b17c2dc6db06d5d318b2e77e040",
+        "w": 220,
+        "h": 154
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-park&time=night&angle=4#kupala-park",
+      "title": "От воды к проспекту",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "b6b709ac4f44ae3761bc12dfd1b1579ec5a3ef6e673351697b25bfafcb3c1820",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-4.jpg",
+        "sha256": "849656cdf147a6f4462c8bdc416a0d88f361f5788fccc70d2c13a9a5054dc553",
+        "size": 38999
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+      "photoMarker": "Край аллеи",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 44.765625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 5,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+        "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+        "w": 299,
+        "h": 587
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 5,
+      "angle": 5,
+      "hash": "?visit=kupala-park&time=night&angle=5#kupala-park",
+      "title": "Развилка у «Венка»",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "bab9a94305b2bb0be97bc3a3b66c53307779a4e87d4f2af75deeb48cc9dd2488",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-5.jpg",
+        "sha256": "2e64716fdec3e9ad600691ac11b4d9b79ce5ed93f2e2ca1a43af720795ca1b83",
+        "size": 38794
+      },
+      "motionReference": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=155",
+      "photoMarker": "Борт чаши",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 51.8125,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 6,
+      "detailChain": {
+        "pin": 6,
+        "title": "Скамья на тенистой развилке",
+        "photo": "gallery/kupala-lamps.jpg",
+        "sha256": "37ceb3220ca3cfe9fefba3faf41ea1414cbe03c3053dd3994b95a33ed6b9a6ea",
+        "input": "touch",
+        "returned": 6
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+        "sha": "3ac0a115da5aa9164674e839d47701ce4e932dba94b16117eb2bd10c3c4e5adb",
+        "w": 711,
+        "h": 772
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-park&time=night&angle=6#kupala-park",
+      "title": "Скамья на тенистой развилке",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "c0e1a740919c1a7c7ff8913e7e511689054b1c6be2703940f04ff8416370a100",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-6.jpg",
+        "sha256": "d7a544abafda85834c87796b68e27e9773441fe41e86c2d1324060b78513dc60",
+        "size": 39736
+      },
+      "photoMarker": "Стойка фонаря",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 48.796875,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 7,
+      "detailChain": {
+        "pin": 7,
+        "title": "К изгибу Свислочи",
+        "photo": "gallery/kupala-water.jpg",
+        "sha256": "28ecb069e17a1451f6aa52023882711e8aaa5d4f89df4f052f6ce074407607fc",
+        "input": "touch",
+        "returned": 7
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%80%D0%BA_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B%2C_%D1%87%D1%8D%D1%80%D0%B2%D0%B5%D0%BD%D1%8C_2020_%2802%29.jpg",
+        "sha": "37ceb3220ca3cfe9fefba3faf41ea1414cbe03c3053dd3994b95a33ed6b9a6ea",
+        "w": 500,
+        "h": 668
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 7,
+      "angle": 7,
+      "hash": "?visit=kupala-park&time=night&angle=7#kupala-park",
+      "title": "К изгибу Свислочи",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "ea916d6b0ebe5c2614708427d2cd7eede4c08087cac751f3d1ee89bb929ab4af",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-7.jpg",
+        "sha256": "3312cbad087368925bbb8269630db958fc5f247f49c2eef3fcf1d26d855e1e11",
+        "size": 39839
+      },
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Kupala%2C_boats.JPG",
+      "photoMarker": "Парапет",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 45.265625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 8,
+      "detailChain": {
+        "pin": 8,
+        "title": "Возвращение: поворот к музею",
+        "photo": "gallery/kupala-museum-junction.jpg",
+        "sha256": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "input": "touch",
+        "returned": 8
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_boats.JPG",
+        "sha": "28ecb069e17a1451f6aa52023882711e8aaa5d4f89df4f052f6ce074407607fc",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=kupala-park&time=night&angle=8#kupala-park",
+      "title": "Возвращение: поворот к музею",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "787e6a19da6c46de1448325b055d569d04a672616d9f24649a9b43df47c33d7d",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-8.jpg",
+        "sha256": "a3b927c62436748db22b27e4d53c951a4d435eff3ab721ae5dae610aadd62c58",
+        "size": 39479
+      },
+      "photoMarker": "Вход со стороны аллеи",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 28.640625,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 9,
+      "detailChain": {
+        "pin": 9,
+        "title": "Обратный подход к входу",
+        "photo": "photos/kupala-park.jpg",
+        "sha256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "input": "touch",
+        "returned": 9
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+        "sha": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "w": 900,
+        "h": 432
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 9,
+      "angle": 9,
+      "hash": "?visit=kupala-park&time=night&angle=9#kupala-park",
+      "title": "Обратный подход к входу",
+      "gl": false,
+      "look": null,
+      "posErr": 0,
+      "headingErr": 0,
+      "image": "80aca8fb980e2e94ddd93e83b10f27e61b8ad3436d221211b8f1e55adda5cf70",
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "fallback-390x844-night-view-9.jpg",
+        "sha256": "6430d7db53544ed0efa9a079b27c9399ea03e318f2fdacf3e5049f905a560540",
+        "size": 39782
+      },
+      "motionReference": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+      "photoMarker": "Полоса мощения",
+      "subjectClearance": {
+        "point": [
+          195,
+          182
+        ],
+        "labelClearancePx": 49.296875,
+        "buttonCenterOffsetPx": 80,
+        "pointHasControl": false
+      },
+      "pin": 1,
+      "detailChain": {
+        "pin": 1,
+        "title": "Войти с проспекта",
+        "photo": "photos/kupala-park.jpg",
+        "sha256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "input": "touch",
+        "returned": 1
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+        "sha": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "w": 640,
+        "h": 480
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    }
+  ],
+  "errors": [],
+  "method": "Real offline build in Chromium. WebGL loop is stepped for deterministic input and GPU camera matrices, not device FPS.",
+  "engine": "159.0.8154.112",
+  "renderer": null,
+  "routeBefore": {
+    "url": "?walk=kupala-park&metres=85.9#kupala-park",
+    "d": 85.9099522926461,
+    "phase": null,
+    "step": "Остановка 3 из 10",
+    "matrix": null,
+    "tile": "06393502f7ed42833dcb19feb07b1b46b5bb47c7027e482c0879ace8bf851901"
+  },
+  "routeAfter": {
+    "url": "?walk=kupala-park&metres=85.9#kupala-park",
+    "d": 85.9099522926461,
+    "phase": null,
+    "step": "Остановка 3 из 10",
+    "matrix": null,
+    "tile": "06393502f7ed42833dcb19feb07b1b46b5bb47c7027e482c0879ace8bf851901"
+  },
+  "rotatedAndReturned": true,
+  "atlasAndSearch": {
+    "profile": [
+      390,
+      844,
+      "fallback"
+    ],
+    "buildSHA256": "512c0651b3a75dbed764c11327dc3f0654c0ad339acdc7b4f2352a704ca0a6f1",
+    "stops": [
+      {
+        "stop": 1,
+        "screenXY": [
+          261.39,
+          616.3
+        ],
+        "target": "bigmap",
+        "metres": 0.0,
+        "caption": "ОСТАНОВКА 1 ИЗ 10"
+      },
+      {
+        "stop": 2,
+        "screenXY": [
+          265.79,
+          568.15
+        ],
+        "target": "bigmap",
+        "metres": 38.1081479333962,
+        "caption": "ОСТАНОВКА 2 ИЗ 10"
+      },
+      {
+        "stop": 3,
+        "screenXY": [
+          284.23,
+          510.36
+        ],
+        "target": "bigmap",
+        "metres": 85.9099522926461,
+        "caption": "ОСТАНОВКА 3 ИЗ 10"
+      },
+      {
+        "stop": 4,
+        "screenXY": [
+          276.44,
+          451.09
+        ],
+        "target": "bigmap",
+        "metres": 133.991079742631,
+        "caption": "ОСТАНОВКА 4 ИЗ 10"
+      },
+      {
+        "stop": 5,
+        "screenXY": [
+          273.25,
+          380.48
+        ],
+        "target": "bigmap",
+        "metres": 198.910021402237,
+        "caption": "ОСТАНОВКА 5 ИЗ 10"
+      },
+      {
+        "stop": 6,
+        "screenXY": [
+          229.26,
+          324.58
+        ],
+        "target": "bigmap",
+        "metres": 274.071574970275,
+        "caption": "ОСТАНОВКА 6 ИЗ 10"
+      },
+      {
+        "stop": 7,
+        "screenXY": [
+          179.7,
+          227.7
+        ],
+        "target": "bigmap",
+        "metres": 359.94491335149,
+        "caption": "ОСТАНОВКА 7 ИЗ 10"
+      },
+      {
+        "stop": 8,
+        "screenXY": [
+          190.14,
+          464.48
+        ],
+        "target": "bigmap",
+        "metres": 686.069479030144,
+        "caption": "ОСТАНОВКА 8 ИЗ 10"
+      },
+      {
+        "stop": 9,
+        "screenXY": [
+          340.0,
+          569.49
+        ],
+        "target": "bigmap",
+        "metres": 854.724655099473,
+        "caption": "ОСТАНОВКА 9 ИЗ 10"
+      },
+      {
+        "stop": 10,
+        "screenXY": [
+          261.39,
+          616.3
+        ],
+        "target": "bigmap",
+        "metres": 929.757682394831,
+        "caption": "ОСТАНОВКА 10 ИЗ 10"
+      }
+    ],
+    "searchSelection": "Парк Янки Купалы",
+    "routeAfterSearch": "#kupala-park"
+  },
+  "staticDuskDirect": [
+    {
+      "query": "?visit=kupala-park&angle=4&time=dusk",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "0e5024ac5181c41a623a988f786b134514055ec90e208aa9e04fe43a804dc404"
+    },
+    {
+      "query": "?visit=kupala-park&angle=4&time=dusk#kupala-park",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "0e5024ac5181c41a623a988f786b134514055ec90e208aa9e04fe43a804dc404"
+    },
+    {
+      "query": "?walk=kupala-park&time=dusk",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "633bdb4dd0601ab35cdc921f5f5f68ad537945781d7393b64fbe90551c73d8c4"
+    },
+    {
+      "query": "?walk=kupala-park&time=dusk#kupala-park",
+      "timeLabel": "Время суток · Закат",
+      "imageSha256": "633bdb4dd0601ab35cdc921f5f5f68ad537945781d7393b64fbe90551c73d8c4"
+    }
+  ]
+}

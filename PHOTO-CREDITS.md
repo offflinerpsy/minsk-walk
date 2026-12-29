@@ -102,3 +102,12 @@
 | Ворота Минска | [Если встать под карнизом](public/gallery/gates-sculptures.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2.jpg>) |
 | Ворота Минска | [Из зала вокзала](public/gallery/gates-through-glass.jpg) | Kotjara kamenskaja · 2007 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2_%D0%B2%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4_%D0%B7_%D0%B2%D0%B0%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0.jpg>) |
 | Ворота Минска | [Улица перед башнями](public/gallery/gates-square.jpg) | Wowan1978 · 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Страница файла](<https://commons.wikimedia.org/wiki/File:Gate_of_Minsk_architectural_ensemble_at_Pryvakzalnaya_Square.jpg>) |
+
+### Парк Янки Купалы (#76)
+
+[Реестр фотографий: автор, дата съёмки, исходный файл, лицензия и обработка.](docs/kupala-park-photos.json) [Привязка видов и ограничения](docs/kupala-park.md).
+
+### Minsk Walk №76 R2. Скамья на северной развилке
+
+- Homoatrox, 16 ноября 2019, 14:05, [Park Janki Kupaly (Minsk) p04](https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg), [оригинальные байты](https://upload.wikimedia.org/wikipedia/commons/2/26/Park_Janki_Kupaly_%28Minsk%29_p04.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Локально: gallery/kupala-bench.jpg; уменьшение до 1400×933 без кадрирования; отметка интерфейса отдельно. Источник формы, а не геопривязки именно этой лавки.
+- Крупный передне-боковой ракурс Homoatrox в 14:04, [файл p03](https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg), CC BY-SA 3.0, только ссылка. Северный ракурс плаща: Bufak, 10.02.2012, [Panoramio на Wikimedia](https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg), лицензия фотографии CC BY 3.0; скульптура отдельно не распространяется. Оба исходника для внешнего просмотра не изменены.

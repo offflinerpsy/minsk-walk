@@ -1,0 +1,70 @@
+{
+  "method": "Same native runtime, alternating 4 trials with / without park model. Memory is geometry buffer size, not total process memory. With scene includes the source museum mesh, before its static bake into one draw call. CPU measures object creation, not FPS.",
+  "node": "v24.24.0",
+  "trials": [
+    {
+      "mode": "without",
+      "ms": 1394.935235,
+      "meshes": 21745,
+      "triangles": 359995,
+      "bytes": 13649538,
+      "materials": 391
+    },
+    {
+      "mode": "with",
+      "ms": 616.2051140000001,
+      "meshes": 22083,
+      "triangles": 372219,
+      "bytes": 14250090,
+      "materials": 420
+    },
+    {
+      "mode": "with",
+      "ms": 890.8768719999999,
+      "meshes": 22083,
+      "triangles": 372219,
+      "bytes": 14250090,
+      "materials": 420
+    },
+    {
+      "mode": "without",
+      "ms": 864.1982459999999,
+      "meshes": 21745,
+      "triangles": 359995,
+      "bytes": 13649538,
+      "materials": 391
+    },
+    {
+      "mode": "without",
+      "ms": 652.3616690000001,
+      "meshes": 21745,
+      "triangles": 359995,
+      "bytes": 13649538,
+      "materials": 391
+    },
+    {
+      "mode": "with",
+      "ms": 860.703919,
+      "meshes": 22083,
+      "triangles": 372219,
+      "bytes": 14250090,
+      "materials": 420
+    },
+    {
+      "mode": "with",
+      "ms": 703.6144320000001,
+      "meshes": 22083,
+      "triangles": 372219,
+      "bytes": 14250090,
+      "materials": 420
+    },
+    {
+      "mode": "without",
+      "ms": 799.7042630000001,
+      "meshes": 21745,
+      "triangles": 359995,
+      "bytes": 13649538,
+      "materials": 391
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "license": "OpenStreetMap contributors · ODbL 1.0",
+  "readUTC": "2026-12-29",
+  "query": "https://api.openstreetmap.org/api/0.6/map.json?bbox=27.56628,53.90552,27.56685,53.90591",
+  "way": {
+    "id": 689916462,
+    "version": 4,
+    "timestamp": "2025-10-11T19:28:38Z",
+    "tags": {
+      "highway": "footway",
+      "surface": "sett"
+    },
+    "nodes": [
+      6472549556,
+      13016574428,
+      4281714197,
+      378828548,
+      6472519339
+    ]
+  },
+  "segment": [
+    {
+      "id": 378828548,
+      "lat": 53.9055144,
+      "lon": 27.5664059,
+      "version": 5,
+      "timestamp": "2019-05-14T12:09:42Z"
+    },
+    {
+      "id": 6472519339,
+      "lat": 53.9057283,
+      "lon": 27.5664525,
+      "version": 1,
+      "timestamp": "2019-05-14T11:58:45Z"
+    }
+  ],
+  "segmentXZ": [
+    [
+      617.9676300000561,
+      165.34727999946597
+    ],
+    [
+      621.0292500001224,
+      141.54020999962782
+    ]
+  ],
+  "fractionFromRouteNode": 0.7,
+  "cameraWGS84": [
+    53.90566413000898,
+    27.566438519939116
+  ],
+  "cameraPose": [
+    620.11076,
+    148.68233,
+    1.77,
+    627.25,
+    139.94,
+    2.23
+  ],
+  "opticalZoom": 2.2,
+  "routeToMuseumUnchanged": true
+}

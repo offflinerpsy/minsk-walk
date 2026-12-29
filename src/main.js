@@ -209,8 +209,9 @@ function chooseWalk() {
     'Дом правительства, Красный костёл, Главпочтамт, ГУМ и Октябрьская площадь',
     'С южной стороны проспекта через подземный переход к Красному костёлу',
     'Через Верхний город и набережную Свислочи к Троицкому предместью',
+    'К памятнику, через аллеи к набережной и обратно мимо музея',
   ]
-  const covers = ['gum', 'red-church', 'trinity']
+  const covers = ['gum', 'red-church', 'trinity', 'kupala-park']
   const cards = tracks.map((track, i) => {
     const km =
       track.length < 1000
@@ -324,7 +325,7 @@ function story() {
       (trail.active ? 'Вернуться на маршрут' : fly ? 'Посмотреть с улицы' : 'Подняться над городом') +
       '</button></div>',
   )
-  if (v) $('openVisit').onclick = () => portal.open(v)
+  if (v) $('openVisit').onclick = () => portal.open(v, trail.active && trail.track.key === 'kupala-park' ? {angle: Number(trail.track.nearest(trail.position().d).frame.split('-').at(-1))-1} : {})
   $('there').onclick = () => {
     close()
     if (trail.active) return
@@ -357,6 +358,7 @@ const trail = walkPanel({
   map,
   getWorld: () => world,
   night: () => phase === 2,
+  dusk: () => phase === 1,
   before() {
     close()
     endSearch()
@@ -385,15 +387,16 @@ const portal = visitPanel({
   getPhase: () => phase,
   changeTime: () => $('time').click(),
   playSquare: () => enterShot(0, !reduceMotion.matches, tours[0]),
+  startWalk: key => trail.start(null, false, null, tracks.find(t => t.key === key)),
   popup,
   esc,
   prepare(id) {
     if (!portal.active) {
       if (trail.active) {
-        const { d, dir } = trail.position(),
+        const state = trail.snapshot(),
           route = trail.track,
           origin = place.id
-        resumeVisit = () => trail.start(origin, dir === -1, d, route)
+        resumeVisit = () => trail.start(origin, state.dir === -1, state.d, route, state)
       } else if (reel) {
         const { idx, tour, ms } = reel
         resumeVisit = () => {
@@ -483,7 +486,7 @@ function card() {
     const base = (fly ? 'views/' : 'street/') + p.id
     const night = ASSETS['night/' + base + '.webp']
     $('time').hidden = !night
-    $('still').src = (phase === 2 && night) || ASSETS[base + '.jpg'] || ASSETS[p.photo]
+    $('still').src = (phase === 2 && night) || (phase === 1 && ASSETS['dusk/'+base+'.jpg']) || ASSETS[base + '.jpg'] || ASSETS[p.photo]
     $('still').alt = p.title
     map.update(a, b, Math.atan2(a - X, b - Z), p, true)
   }
@@ -560,7 +563,7 @@ function updateLight() {
     icon(['sun', 'dusk', 'night'][phase]) + '<span>' + ['День', 'Закат', 'Ночь'][phase] + '</span>'
 }
 $('time').onclick = () => {
-  phase = world ? (phase + 1) % 3 : phase === 2 ? 0 : 2
+  phase = world || place.id === 'kupala-park' || (trail.active && trail.track.key === 'kupala-park') ? (phase + 1) % 3 : phase === 2 ? 0 : 2
   updateLight()
   if (!world) {
     if (trail.active) trail.still()
@@ -855,7 +858,7 @@ function stillMode() {
   $('walk').innerHTML = icon('walk') + 'С улицы'
   query.placeholder = 'Найти место'
   world = null
-  if (phase === 1) phase = 0
+  if (phase === 1 && ![launch.get('visit'),launch.get('walk'),place.id].includes('kupala-park')) phase = 0
   updateLight()
   document.body.classList.remove('live')
   $('pins').hidden = true
@@ -909,12 +912,12 @@ const firstShot =
   (launch.get('walk') === 'street' ? streetTour.shots[0] : null) ??
   (launch.get('walk') === 'architecture' ? tours.find((t) => t.key === 'avenue').shots[0] : null)
 const poster =
-  (initialVisit && ASSETS[visitPoster(initialVisit.v.id, initialVisit.angle, phase === 2)]) ||
+  (initialVisit && ASSETS[visitPoster(initialVisit.v.id, initialVisit.angle, initialVisit.v.dusk && phase===1 ? 'dusk' : phase===2)]) ||
   (firstShot && ASSETS[shotImage(firstShot, phase === 2)]) ||
   (initialTrack &&
     ASSETS[
       initialTrack.frame(initialTrack.stops.find((s) => s.id === place.id) ?? initialTrack.stops[0]) +
-        (phase === 2 ? '-night' : '') +
+        (phase === 2 ? '-night' : phase===1 && initialTrack.key==='kupala-park' ? '-dusk' : '') +
         '.webp'
     ]) ||
   $('still').src

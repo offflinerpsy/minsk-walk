@@ -626,6 +626,7 @@ body.vWide {
   gap: 6px;
   flex: auto;
 }
+#vContinue[hidden] { display: none; }
 .vActions button svg {
   width: 18px;
 }
@@ -871,7 +872,8 @@ body.vWide {
   .vActions button {
     gap: 4px;
   }
-  .vActions button svg {
+  #vContinue[hidden] { display: none; }
+.vActions button svg {
     width: 16px;
   }
   .vHeading h1 {
@@ -1123,3 +1125,22 @@ body.vWide {
     max-height: 22dvh;
   }
 }
+
+/* An orientation point on a licensed photo. Its centre tracks the image, not the viewport. */
+#vPhotoMark { position:absolute; z-index:1; pointer-events:none; color:#fff; background:#163a36;
+  border:1px solid #fff; border-radius:10px; padding:4px 7px; font:650 11px/1.15 Manrope,sans-serif;
+  box-shadow:0 1px 5px #0007; white-space:nowrap; transform:translate(7px,-50%); }
+#vPhotoMark:not([hidden])::before { content:""; position:absolute; width:7px;height:7px; top:50%;
+  left:-13px; transform:translateY(-50%); border:2px solid #fff; border-radius:100%; background:#923e23;
+  box-shadow:0 0 0 1px #163a36; }
+#vPhotoMark.pointLeft { transform:translate(calc(-100% - 7px),-50%); }
+#vPhotoMark.pointLeft::before { left:auto; right:-13px; }
+#vPhotoMark[hidden] {display:none}
+
+/* Park-only leader: never put an opaque control on a small landscape detail. */
+.vSpot[data-leader]::after {
+  content: ''; position: absolute; top: 50%; height: 1px; width: var(--park-leader);
+  background: #fff9; box-shadow: 0 1px 1px #1025229c; pointer-events: none;
+}
+.vSpot[data-leader="right"]::after { left: calc(50% + 8px); }
+.vSpot[data-leader="left"]::after { right: calc(50% + 8px); }

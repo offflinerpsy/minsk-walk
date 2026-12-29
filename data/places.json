@@ -465,5 +465,30 @@
     "photoCollection": "https://commons.wikimedia.org/wiki/Category:Opera_and_Ballet_Theatre,_Minsk",
     "photoTitle": "Minsk ParizhskoyKommuny1 001 4213.jpg",
     "photoAlt": "Центральный вход, широкая лестница и ступенчатый силуэт Большого театра."
+  },
+  {
+    "id": "kupala-park",
+    "title": "Парк Янки Купалы",
+    "lat": 53.9057427,
+    "lon": 27.5665631,
+    "address": "Парк Янки Купалы, вход со стороны проспекта Независимости",
+    "district": "Набережная Свислочи",
+    "aliases": [
+      "Парк імя Янкі Купалы",
+      "памятник Янке Купале",
+      "Kupala Park"
+    ],
+    "text": "От проспекта аллея выводит к фигуре поэта. За ней дорожка расходится у «Венка»; к реке и обратно можно пройти разными путями.",
+    "sources": [
+      "https://bsa.by/news/BUA/park-i-praspekt-ab-parku-mya-yank-kupalyi-kryihu-ab-praspektse-nezalejnasts",
+      "https://www.openstreetmap.org/node/255410011"
+    ],
+    "photo": "photos/kupala-park.jpg",
+    "photoTitle": "Свет и тень в аллее",
+    "photoAlt": "Светильник с белым шаром стоит у мощения; кроны пересекают дорожку, расположение отдельных деревьев меняется.",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+    "photoCredit": "Gruszecki · CC0 1.0",
+    "photoLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Janka_Kupala_Park"
   }
 ]

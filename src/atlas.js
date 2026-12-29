@@ -156,7 +156,7 @@ export function atlas(select, jump) {
       const p = points[i],
         button = labels[i],
         anchor = stops.find((t) => t.id === p.id)
-      if (trail && !anchor) {
+      if (trail && (!anchor || trail.track.key === 'kupala-park')) {
         button.hidden = true
         continue
       }
@@ -230,7 +230,16 @@ export function atlas(select, jump) {
     s = 1.8
     draw()
   }
+  // On touch browsers pointerup is followed by a compatibility click. If
+  // the park map closes on pointerup, that click can hit the minimap behind
+  // it and reopen the overlay (notably stop 9 on a 390 px screen).
+  let parkTouchSelection = false
+  canvas.addEventListener('touchend', (event) => {
+    if (parkTouchSelection && event.cancelable) event.preventDefault()
+    parkTouchSelection = false
+  }, { passive: false })
   canvas.onpointerdown = (e) => {
+    parkTouchSelection = false
     canvas.setPointerCapture(e.pointerId)
     drag = { x, z, u: e.clientX, v: e.clientY }
   }
@@ -242,17 +251,23 @@ export function atlas(select, jump) {
     }
   }
   canvas.onpointerup = (e) => {
-    if (drag && Math.hypot(e.clientX - drag.u, e.clientY - drag.v) < 6) {
+    const press = drag; drag = null
+    if (press && Math.hypot(e.clientX - press.u, e.clientY - press.v) < 6) {
       let xx = x + (e.clientX - innerWidth / 2) / s,
         zz = z + (e.clientY - innerHeight / 2) / s
       if (Math.abs(xx) > edge || Math.abs(zz) > edge) {
         el('atlasTop').querySelector('span').textContent = 'За границами прогулки'
       } else {
         if (trail) {
-          const found = stops.find(
-            (t) => Math.hypot(path[t.index][0] - xx, path[t.index][1] - zz) * s < 18,
-          )
+          // A circular route can share a marker for beginning and end. Pick
+          // the visit nearest the traveller's current progress when coordinates tie.
+          const distance = (t) => Math.hypot(path[t.index][0] - xx, path[t.index][1] - zz)
+          const current = trail.position().d
+          const found = [...stops].filter(t => distance(t) * s < 18).sort(
+            (a,b) => distance(a)-distance(b) || Math.abs(current-a.at)-Math.abs(current-b.at)
+          )[0]
           if (found) {
+            parkTouchSelection = e.pointerType === 'touch' && trail.track.key === 'kupala-park'
             hide()
             trail.visit(found)
           }

@@ -1,0 +1,22 @@
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "width": 1280,
+            "height": 800,
+            "r_frame_rate": "12/1",
+            "duration": "2.666667",
+            "nb_read_frames": "32",
+            "side_data_list": [
+                {
+
+                }
+            ]
+        }
+    ]
+}

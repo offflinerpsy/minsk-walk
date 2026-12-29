@@ -1,0 +1,21 @@
+{
+  "mappedObject": "https://www.openstreetmap.org/node/255410011",
+  "side": "North/back in both camera directions; colour and snow not transferred to model.",
+  "originalLinkOnly": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+  "originalMedia": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Yanka_Kupala_mounument_-_panoramio.jpg",
+  "sha256Original": "cae98214753b35679431312e60a85f9194b3ec17cb7e72608bd4f2525d4175c1",
+  "author": "Bufak",
+  "date": "2012-02-10 17:56",
+  "licenseOnPhotograph": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "redistribution": "Photographer licence alone does not establish independent sculptural rights. Full photograph is not shipped as an asset. Existing open crop of north approach by Homoatrox excludes sculpture.",
+  "photoCameraWGS84": [
+    53.905909,
+    27.566623
+  ],
+  "modelCameraWGS84": [
+    53.9060301,
+    27.5666212
+  ],
+  "differenceM": 13.478948797889064
+}

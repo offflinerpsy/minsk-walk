@@ -1,3 +1,4 @@
+import { kupalaMuseum } from './additions/kupala-museum.js'
 import { architecturalLight } from './lighting.js'
 import { independenceLight } from './independenceLight.js'
 import { stationHallLight } from './stationHall.js'
@@ -716,6 +717,15 @@ export function blocks(scene, skies, clock = { value: 0 }) {
     phase = { value: 0 },
     stonework = landmarkMaterial(sky, phase, clock)
   const replaced = new Set(prospect.flatMap((m) => m.skip))
+  // The shared #76/#78 junction must show the actual two-storey building even
+  // in this park-only branch. If the museum visit is installed, it owns this OSM
+  // footprint and its normal model loop below; never render it twice.
+  if (!replaced.has(kupalaMuseum.skip[0])) {
+    const g = kupalaMuseum.make()
+    g.position.y = ground(g.position.x, g.position.z)
+    bake(scene, g, stonework)
+    replaced.add(kupalaMuseum.skip[0])
+  }
   for (const model of prospect) {
     const g = model.make()
     g.position.y = ground(g.position.x, g.position.z)

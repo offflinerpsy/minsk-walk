@@ -1,0 +1,325 @@
+{
+  "scope": "Ten actual rendered views. Common central lower image region x160..1120, y480..760 contains paving, planting or river depending on the view; medians are scene digital brightness, not physical illumination. Dusk river highlights may exceed daylight because the reflected sky is different; only night must be below the other phases. A lower region median is not an accessibility verdict.",
+  "views": [
+    {
+      "view": 1,
+      "files": {
+        "day": {
+          "path": "public/visits/kupala-park-1.webp",
+          "sha256": "86f8f888c91221e439adc75b3995e187f15bcfbe2cf3d2d1a60d91acff0e239d",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 110
+        },
+        "dusk": {
+          "path": "public/visits/kupala-park-1-dusk.webp",
+          "sha256": "71c8f962e7094fa0221de7d93bbc11327553aa756792a8f47ac5076ff81c3bcb",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 60
+        },
+        "night": {
+          "path": "public/visits/kupala-park-1-night.webp",
+          "sha256": "2541f82feb250426ec3dc4f07563e0d4992124c2178b4bef4f595005b2a9e341",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 41
+        }
+      }
+    },
+    {
+      "view": 2,
+      "files": {
+        "day": {
+          "path": "public/visits/kupala-park-2.webp",
+          "sha256": "8fbb39de69f3658defdc3ba6223a2d602d723afe4f4549e8e92f5dcdbba27325",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 168
+        },
+        "dusk": {
+          "path": "public/visits/kupala-park-2-dusk.webp",
+          "sha256": "1a51e52be39d71e0aafc83de64c777b066206a6cb25bcb97cfac2a3730aec913",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 113
+        },
+        "night": {
+          "path": "public/visits/kupala-park-2-night.webp",
+          "sha256": "2df7e60fe542e620486207d2fc4abdfa1074422f193fa1d4ecb2e6b3196758d2",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 73
+        }
+      }
+    },
+    {
+      "view": 3,
+      "files": {
+        "day": {
+          "path": "public/visits/kupala-park-3.webp",
+          "sha256": "9ba8dfdd2bbd27eca4414d00a3da53f86e1d02a053e9a5deb8419690448cc9f8",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 161
+        },
+        "dusk": {
+          "path": "public/visits/kupala-park-3-dusk.webp",
+          "sha256": "9a3e846a5124bfe96b124a8093eb8587589c2c6e4a8085f617e503a21f184ee8",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 102
+        },
+        "night": {
+          "path": "public/visits/kupala-park-3-night.webp",
+          "sha256": "0e403c4633b438a63ef34255ad236800f7074b3ff93388ca486efd2d890f125e",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 62
+        }
+      }
+    },
+    {
+      "view": 4,
+      "files": {
+        "day": {
+          "path": "public/visits/kupala-park-4.webp",
+          "sha256": "1ca461853ab9228a391e18a3c9246172d4a49273bdc858b07f2e7065f7ba38fe",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 170
+        },
+        "dusk": {
+          "path": "public/visits/kupala-park-4-dusk.webp",
+          "sha256": "92c5b339013dddd7a7c2440bd350af216fc3c3527776d5c10ed7e1adba26773b",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 96
+        },
+        "night": {
+          "path": "public/visits/kupala-park-4-night.webp",
+          "sha256": "5ceac6e470918795d426a2795ba922d91906d952d8be3b0506962e4f4ca99b4c",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 64
+        }
+      }
+    },
+    {
+      "view": 5,
+      "files": {
+        "day": {
+          "path": "public/visits/kupala-park-5.webp",
+          "sha256": "d993185d5f9e4187fd2ab772e1531e62b209c075e157acbe8039242b0f2273e6",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 164
+        },
+        "dusk": {
+          "path": "public/visits/kupala-park-5-dusk.webp",
+          "sha256": "e921589c70f94f25a7cd2619e9e073fa04e8f0386da65a8c4f9895d5aaced093",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 87
+        },
+        "night": {
+          "path": "public/visits/kupala-park-5-night.webp",
+          "sha256": "8e97549090e1bc358058cece2820650db77a15e011759972e4b0c9fc11e933ba",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 63
+        }
+      }
+    },
+    {
+      "view": 6,
+      "files": {
+        "day": {
+          "path": "public/visits/kupala-park-6.webp",
+          "sha256": "954c3d0adec451bf76ac83ac9af178223be1e68b0cd25afc4b3bb09c4b177441",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 115
+        },
+        "dusk": {
+          "path": "public/visits/kupala-park-6-dusk.webp",
+          "sha256": "5de8953ddb965d550759143ed085a62df41d31210e1ee110d691b7a1013dab99",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 80
+        },
+        "night": {
+          "path": "public/visits/kupala-park-6-night.webp",
+          "sha256": "c0e1a740919c1a7c7ff8913e7e511689054b1c6be2703940f04ff8416370a100",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 44
+        }
+      }
+    },
+    {
+      "view": 7,
+      "files": {
+        "day": {
+          "path": "public/visits/kupala-park-7.webp",
+          "sha256": "94217aa4559b9b08723f0992eacf0625c0f95be4ed45212ec27a5dbd87208c32",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 107
+        },
+        "dusk": {
+          "path": "public/visits/kupala-park-7-dusk.webp",
+          "sha256": "14c780d2262df8671e3eb93c2a1baf8044088476a3657f81e4039230f13785df",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 127
+        },
+        "night": {
+          "path": "public/visits/kupala-park-7-night.webp",
+          "sha256": "ea916d6b0ebe5c2614708427d2cd7eede4c08087cac751f3d1ee89bb929ab4af",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 53
+        }
+      }
+    },
+    {
+      "view": 8,
+      "files": {
+        "day": {
+          "path": "public/visits/kupala-park-8.webp",
+          "sha256": "ec8ff3ebdebbb8b4f9b14a7f7462155151f7e3f4fa5abefab981c6c680b758ac",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 122
+        },
+        "dusk": {
+          "path": "public/visits/kupala-park-8-dusk.webp",
+          "sha256": "034a49b02c6b14d4d26dd1f932d33a333481abec365045787917840853ad891f",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 82
+        },
+        "night": {
+          "path": "public/visits/kupala-park-8-night.webp",
+          "sha256": "787e6a19da6c46de1448325b055d569d04a672616d9f24649a9b43df47c33d7d",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 45
+        }
+      }
+    },
+    {
+      "view": 9,
+      "files": {
+        "day": {
+          "path": "public/visits/kupala-park-9.webp",
+          "sha256": "1d990e7f9131de1be081126b61f022f45279e331a433b3a3c4ee70119d537e92",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 122
+        },
+        "dusk": {
+          "path": "public/visits/kupala-park-9-dusk.webp",
+          "sha256": "ed0f6f416e8b1de59eb8b057d24dc4149d7100cf7bbb358cbf1823aadf309630",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 80
+        },
+        "night": {
+          "path": "public/visits/kupala-park-9-night.webp",
+          "sha256": "80aca8fb980e2e94ddd93e83b10f27e61b8ad3436d221211b8f1e55adda5cf70",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 45
+        }
+      }
+    },
+    {
+      "view": 10,
+      "files": {
+        "day": {
+          "path": "public/visits/kupala-park-10.webp",
+          "sha256": "b1739089a046caab78767e8509760d892164f3db4d24f41d26db30621489fe63",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 93
+        },
+        "dusk": {
+          "path": "public/visits/kupala-park-10-dusk.webp",
+          "sha256": "bf1b11ea6506aef1f6022bda249d8a6e9137162e63e358fe8fdce44017a783b1",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 68
+        },
+        "night": {
+          "path": "public/visits/kupala-park-10-night.webp",
+          "sha256": "15249fa3c475d6dcb0c804cd2a09adcae199f60146b3a33081568843a71edbe6",
+          "size": [
+            1280,
+            800
+          ],
+          "groundRegionMedian8Bit": 34
+        }
+      }
+    }
+  ]
+}

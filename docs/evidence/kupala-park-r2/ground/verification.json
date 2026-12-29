@@ -1,0 +1,44 @@
+{
+  "photo": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+  "credit": "Homoatrox, 2019-11-16 14:05, CC BY-SA 3.0",
+  "photoNote": "Front-side park bench and masonry reference. No GPS; correspondence is side and type of view, not an assertion that the photograph uses the exact same station. Ancient or recent paving styles were not inferred from this 2019 photograph.",
+  "sheetOrder": [
+    "open side reference 2019",
+    "prior Draft RAW scene",
+    "after RAW scene"
+  ],
+  "beforeParent": "9e5e41655fd72eadd4f54f912639deb0b22a6c0a",
+  "identicalBeforeAfterProjection": [
+    594.93,
+    8.25,
+    1.77,
+    598.1,
+    -2.2,
+    0.64
+  ],
+  "beforeByteSHA256": "954c3d0adec451bf76ac83ac9af178223be1e68b0cd25afc4b3bb09c4b177441",
+  "afterByteSHA256": "954c3d0adec451bf76ac83ac9af178223be1e68b0cd25afc4b3bb09c4b177441",
+  "differentPixelsThreshold12": 0,
+  "differentPixelsGroundCropThreshold12": 0,
+  "motion": {
+    "file": "path-turn.mp4",
+    "sha256": "7b6f3c54384a848f422dd8f9772370bd5b1c0f98022dc047a51a03434585336c",
+    "size": [
+      960,
+      600
+    ],
+    "fps": 12,
+    "frames": 32,
+    "audioTracks": 0,
+    "firstRouteMetres": 272.1,
+    "lastRouteMetres": 275.975,
+    "maxXZStepMetres": 0.1250000000000389,
+    "capture": "32 adjacent modeled poses with the actual renderer, observer height 1.77m, 12° down, no UI, captions, retouch or interpolation.",
+    "originalSha256": "da2be9df9e54a435ccc7751cb2ec450e12e6f067f9cef8f9df1831ba14566a1c",
+    "originalSize": [
+      1280,
+      800
+    ],
+    "deliveryEncoding": "H.264, 32 source rendered frames at 12 fps, no interpolation. Original in verified evidence bundle."
+  }
+}

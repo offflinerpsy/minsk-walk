@@ -1,0 +1,134 @@
+{
+  "mode": "one Chromium process, WebGL disabled, 390×844 DPR 1, eight new browser contexts in balanced order. Both URLs use avenue start; tested same unchanged view to avoid measuring different artwork. CPU timings are descriptive.",
+  "inputs": {
+    "main": {
+      "htmlBytes": 44538666,
+      "sha256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6"
+    },
+    "park": {
+      "htmlBytes": 49370055,
+      "sha256": "512c0651b3a75dbed764c11327dc3f0654c0ad339acdc7b4f2352a704ca0a6f1"
+    }
+  },
+  "trials": [
+    {
+      "variant": "main",
+      "domContentLoadedMs": 2326.4000000003725,
+      "wallToDecodedMs": 2531.100000000559,
+      "image": [
+        1280,
+        800
+      ],
+      "gl": false,
+      "route": "?walk=avenue",
+      "jsHeapUsedMiB": 61.4987907409668,
+      "taskMs": 2444.739
+    },
+    {
+      "variant": "park",
+      "domContentLoadedMs": 2464.7999999998137,
+      "wallToDecodedMs": 2784.9000000003725,
+      "image": [
+        1280,
+        800
+      ],
+      "gl": false,
+      "route": "?walk=avenue",
+      "jsHeapUsedMiB": 67.5586929321289,
+      "taskMs": 2714.988
+    },
+    {
+      "variant": "park",
+      "domContentLoadedMs": 2224.2000000001863,
+      "wallToDecodedMs": 2413.5999999996275,
+      "image": [
+        1280,
+        800
+      ],
+      "gl": false,
+      "route": "?walk=avenue",
+      "jsHeapUsedMiB": 65.9918441772461,
+      "taskMs": 2372.9460000000004
+    },
+    {
+      "variant": "main",
+      "domContentLoadedMs": 2051.0999999996275,
+      "wallToDecodedMs": 2241.7999999998137,
+      "image": [
+        1280,
+        800
+      ],
+      "gl": false,
+      "route": "?walk=avenue",
+      "jsHeapUsedMiB": 62.60199737548828,
+      "taskMs": 2181.397
+    },
+    {
+      "variant": "park",
+      "domContentLoadedMs": 1889.9000000003725,
+      "wallToDecodedMs": 2109.100000000559,
+      "image": [
+        1280,
+        800
+      ],
+      "gl": false,
+      "route": "?walk=avenue",
+      "jsHeapUsedMiB": 66.92239379882812,
+      "taskMs": 2039.532
+    },
+    {
+      "variant": "main",
+      "domContentLoadedMs": 2310.100000000559,
+      "wallToDecodedMs": 2660.800000000745,
+      "image": [
+        1280,
+        800
+      ],
+      "gl": false,
+      "route": "?walk=avenue",
+      "jsHeapUsedMiB": 61.97502136230469,
+      "taskMs": 2622.7459999999996
+    },
+    {
+      "variant": "main",
+      "domContentLoadedMs": 2243.5,
+      "wallToDecodedMs": 2551,
+      "image": [
+        1280,
+        800
+      ],
+      "gl": false,
+      "route": "?walk=avenue",
+      "jsHeapUsedMiB": 61.9598274230957,
+      "taskMs": 2474.0820000000003
+    },
+    {
+      "variant": "park",
+      "domContentLoadedMs": 1858.199999999255,
+      "wallToDecodedMs": 1991.699999999255,
+      "image": [
+        1280,
+        800
+      ],
+      "gl": false,
+      "route": "?walk=avenue",
+      "jsHeapUsedMiB": 66.89651107788086,
+      "taskMs": 1951.935
+    }
+  ],
+  "chromium": "159.0.8154.112",
+  "medians": {
+    "main": {
+      "domContentLoadedMs": 2276.8000000002794,
+      "wallToDecodedMs": 2541.0500000002794,
+      "jsHeapUsedMiB": 61.967424392700195,
+      "taskMs": 2459.4105
+    },
+    "park": {
+      "domContentLoadedMs": 2057.0500000002794,
+      "wallToDecodedMs": 2261.350000000093,
+      "jsHeapUsedMiB": 66.90945243835449,
+      "taskMs": 2206.239
+    }
+  }
+}

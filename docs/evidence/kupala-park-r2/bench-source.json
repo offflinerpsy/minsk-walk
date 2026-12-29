@@ -1,0 +1,33 @@
+{
+  "license": "OpenStreetMap contributors · ODbL 1.0",
+  "readUTC": "2026-12-29",
+  "osmSource": "https://api.openstreetmap.org/api/0.6/node/14098215175.json",
+  "node": {
+    "id": 14098215175,
+    "lat": 53.90702,
+    "lon": 27.5661031,
+    "version": 1,
+    "timestamp": "2026-08-16T03:46:43Z",
+    "tags": {
+      "amenity": "bench"
+    }
+  },
+  "baseExtractXZ": [
+    598.1,
+    -2.2
+  ],
+  "modelFromWgs84XZ": [
+    598.0736700000531,
+    -2.226000000706563
+  ],
+  "limitations": "Node locates bench, not camera angle, colour, current condition or exact style. Open historical photo is an explicitly separate same-side design reference.",
+  "references": {
+    "overview": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+    "detail": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+    "detailOriginal": "https://upload.wikimedia.org/wikipedia/commons/7/75/Park_Janki_Kupaly_%28Minsk%29_p03.jpg",
+    "detailAuthor": "Homoatrox",
+    "detailDate": "2019-11-16 14:04",
+    "detailLicense": "CC BY-SA 3.0",
+    "detailFullSourceSha256": "fd60a806fe35ac6fe68902a7ef488611475d0564aa42962ba92521325f5eee37"
+  }
+}

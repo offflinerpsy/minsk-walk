@@ -1,0 +1,31 @@
+{
+  "benchmarkOnlyNotFieldSurvey": true,
+  "view10Raw": {
+    "day": {
+      "path": "public/visits/kupala-park-10.webp",
+      "sha256": "b1739089a046caab78767e8509760d892164f3db4d24f41d26db30621489fe63"
+    },
+    "dusk": {
+      "path": "public/visits/kupala-park-10-dusk.webp",
+      "sha256": "bf1b11ea6506aef1f6022bda249d8a6e9137162e63e358fe8fdce44017a783b1"
+    },
+    "night": {
+      "path": "public/visits/kupala-park-10-night.webp",
+      "sha256": "15249fa3c475d6dcb0c804cd2a09adcae199f60146b3a33081568843a71edbe6"
+    }
+  },
+  "tagFreeBrowserFrames": 8,
+  "verifiedObjectCloseOpenReturnTriggers": 72,
+  "placedAtRouteMetres": 686.069479030144,
+  "exactCameraXZBeforeAndAfterInBothWebGLProfiles": [
+    [
+      564.1000109733734,
+      118.4999927985092
+    ],
+    [
+      564.1000109733734,
+      118.4999927985092
+    ]
+  ],
+  "staticCardSHAUnchangedAtMuseum": true
+}

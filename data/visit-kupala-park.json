@@ -1,0 +1,500 @@
+{
+  "id": "kupala-park",
+  "intro": "Пройдите от шумного проспекта к фигуре Янки Купалы. Обойдите её справа, повернитесь обратно у фонтана, затем выйдите к излучине и вернитесь другой дорожкой мимо музейной развилки.",
+  "chapters": [
+    {
+      "title": "Почему именно здесь памятник Купале?",
+      "text": "Это был квартал, в котором Купала жил с семьёй с 1927 по 1941 год. Деревянный дом погиб в войну. Не ищите его под постаментом: место дома связано с музеем на соседней аллее, куда ведёт обратный путь. Перед вами другой памятник этой истории: к 90-летию поэта в 1972 году здесь установили бронзовую фигуру. Посмотрите на неё с проспекта, а затем найдите на боковой фотографии низкий длинный камень.",
+      "source": 0,
+      "also": [
+        1,
+        6,
+        7,
+        8,
+        9
+      ],
+      "illustration": "gallery/kupala-profile-edge.jpg"
+    },
+    {
+      "title": "Светлой полосой между деревьями",
+      "text": "По описанию Белорусского союза архитекторов парные столбы со светильниками отмечали вход у проспекта; тот же мотив повторяется дальше у аллей. Подойдите с двух сторон к памятнику и посмотрите, как просвет крон отделяет голову и трость. Схема зелени в модели условна. Архивный снимок 2010 года показывает прежнюю клумбу, но не доказывает сегодняшний состав посадок. У памятника карта выделяет газоны и подпорные кромки. На модели показаны их контуры, не скопирован старый рисунок цветника.",
+      "source": 0,
+      "also": [
+        3,
+        5
+      ],
+      "illustration": "gallery/kupala-flowerbed.jpg"
+    },
+    {
+      "title": "Обратно не тем же путём",
+      "text": "После фонтана маршрут уходит к западной части излучины. Водные сооружения и берег в этом парке менялись: не принимайте ступени на старой фотографии за действующий спуск. Возвращайтесь по отдельной нанесённой на карту пешеходной дорожке, мимо ответвления к музею. С музейной развилки раскройте фотографию: она показывает фасад, а не интерьер. На кольце карта отмечает четыре короткие лестницы; число и высота ступеней не измерены. Это не подтверждённый безбарьерный маршрут.",
+      "source": 0,
+      "also": [
+        2
+      ],
+      "illustration": "gallery/kupala-water.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Белорусский союз архитекторов · очерк «Парк і праспект»",
+      "url": "https://bsa.by/news/BUA/park-i-praspekt-ab-parku-mya-yank-kupalyi-kryihu-ab-praspektse-nezalejnasts"
+    },
+    {
+      "title": "OpenStreetMap · центральный памятник, узел 255410011",
+      "url": "https://www.openstreetmap.org/node/255410011"
+    },
+    {
+      "title": "Схема дорожек у входа · узел 378828710",
+      "url": "https://www.openstreetmap.org/node/378828710"
+    },
+    {
+      "title": "Успеть всё · вид оси со стороны проспекта, 06:00",
+      "url": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s"
+    },
+    {
+      "title": "Прогулка 27 июня 2026 · парк с 00:55, фонтан «Венок» с 02:34",
+      "url": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/"
+    },
+    {
+      "title": "OpenStreetMap · центральный газон у памятника",
+      "url": "https://www.openstreetmap.org/way/685089700"
+    },
+    {
+      "title": "Архивные виды: гранитный постамент, фигура и ракурс от боковой дорожки (Thomas Vogt, 2006)",
+      "url": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_(52757991153).jpg"
+    },
+    {
+      "title": "Общий вид протяжённого постамента: карточка автора Cherryyyxxx (2026)",
+      "url": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_Monument_(01).jpg"
+    },
+    {
+      "title": "История места: дом семьи Купалы, утраченный в войну, и переезд музея в 1959 году (городской портал Барановичей)",
+      "url": "https://baranovichi.by/poet-belorysskoi-zemli-k-140-letiu-so-dnia-rojdeniia-ianki-kypaly/"
+    },
+    {
+      "title": "Довоенный снимок дома на Садовой (1920–1941), не памятник и не сегодняшнее здание музея",
+      "url": "https://commons.wikimedia.org/wiki/File:Miensk,_Sadovaja,_%C5%81ucevi%C4%8D._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA,_%D0%A1%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D1%8F,_%D0%9B%D1%83%D1%86%D1%8D%D0%B2%D1%96%D1%87_(1920-41).jpg"
+    },
+    {
+      "title": "OpenStreetMap · скамья на северной развилке, узел 14098215175",
+      "url": "https://www.openstreetmap.org/node/14098215175"
+    },
+    {
+      "title": "Bufak · плащ со стороны реки, 10 февраля 2012 · координаты съёмки",
+      "url": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg"
+    },
+    {
+      "title": "Крупный вид · мощёный пешеходный подход с юго-запада, OSM 689916462",
+      "url": "https://www.openstreetmap.org/way/689916462"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Парк со стороны проспекта · 06:00 (вид подхода)",
+      "publisher": "Успеть всё",
+      "url": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s"
+    },
+    {
+      "title": "Съёмка 27.06.2026: 00:55 парк; в 02:35 видны борт и струи фонтана",
+      "publisher": "Развитие навыков · опубликовано 01.11.2026",
+      "url": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=155"
+    },
+    {
+      "title": "00:00 — парк; 01:57 — музей (главы автора)",
+      "publisher": "Dr. Zucchini · 7 мая 2026",
+      "url": "https://www.youtube.com/watch?v=ApWWvj_xXrQ&t=117s"
+    }
+  ],
+  "photos": [
+    {
+      "id": "kupala-portrait",
+      "photo": "gallery/kupala-granite.jpg",
+      "title": "Гранит и мощение у памятника",
+      "alt": "Фрагмент мощения у края памятника. Полная композиция доступна по внешней ссылке.",
+      "caption": "Фрагмент мощения у края памятника. Полная композиция доступна по внешней ссылке. 4 July 2022, 14:21:25.",
+      "credit": "DBatura",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%B0_%28%D0%BF%D0%BE%D0%BC%D0%BDi%D0%BA%29.jpg",
+      "year": 2022
+    },
+    {
+      "id": "kupala-reverse",
+      "photo": "gallery/kupala-reverse.jpg",
+      "title": "С парковой стороны на проспект",
+      "alt": "Край аллеи и кроны с тыльной стороны памятника; фигура вне кадра.",
+      "caption": "Край аллеи и кроны с тыльной стороны памятника; фигура вне кадра. 16 November 2019, 14:07.",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+      "year": 2019
+    },
+    {
+      "id": "kupala-flowerbed",
+      "photo": "gallery/kupala-flowerbed.jpg",
+      "title": "Клумба у памятника · архив",
+      "alt": "Посадка у памятника снята в июне 2010 года; снимок не подтверждает сегодняшний рисунок клумбы.",
+      "caption": "Посадка у памятника снята в июне 2010 года; снимок не подтверждает сегодняшний рисунок клумбы. June 2010.",
+      "credit": "Gruszecki",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kupala%2C_flowerbed.JPG",
+      "year": 2010
+    },
+    {
+      "id": "kupala-water",
+      "photo": "gallery/kupala-water.jpg",
+      "title": "Набережная и лодочная · архив",
+      "alt": "Поворот берега, парапет и ограждение у лодочной. Фото показывает тип примыкания, а не доступность береговой лестницы сегодня.",
+      "caption": "Поворот берега, парапет и ограждение у лодочной. Фото показывает тип примыкания, а не доступность береговой лестницы сегодня. June 2010.",
+      "credit": "Gruszecki",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kupala%2C_boats.JPG",
+      "year": 2010
+    },
+    {
+      "id": "kupala-canopy",
+      "photo": "gallery/kupala-canopy.jpg",
+      "title": "Ярусы зелени",
+      "alt": "Низкие ветви и просветы между стволами; пример растительности, а не привязка отдельных деревьев.",
+      "caption": "Низкие ветви и просветы между стволами; пример растительности, а не привязка отдельных деревьев. 6 June 2013, 12:16:25.",
+      "credit": "Хомелка",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kupala_park_01.JPG",
+      "year": 2013
+    },
+    {
+      "id": "kupala-lamps",
+      "photo": "gallery/kupala-lamps.jpg",
+      "title": "Фонарь у аллеи",
+      "alt": "Ближайший фонарь в тенистом коридоре.",
+      "caption": "Ближайший фонарь в тенистом коридоре. 10 June 2020.",
+      "credit": "Чаховіч Уладзіслаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%80%D0%BA_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B%2C_%D1%87%D1%8D%D1%80%D0%B2%D0%B5%D0%BD%D1%8C_2020_%2802%29.jpg",
+      "year": 2020
+    },
+    {
+      "id": "kupala-riverwalk",
+      "photo": "gallery/kupala-riverwalk.jpg",
+      "title": "Открытая набережная",
+      "alt": "Покрытие открытой береговой аллеи; не утверждается совпадение точки съёмки.",
+      "caption": "Покрытие открытой береговой аллеи; не утверждается совпадение точки съёмки. 8 July 2020.",
+      "credit": "Чаховіч Уладзіслаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%80%D0%BA_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_%D1%9E_%D0%BB%D1%96%D0%BF%D0%B5%D0%BD%D1%96_2020_%2804%29.jpg",
+      "year": 2020
+    },
+    {
+      "id": "kupala-fountain-junction",
+      "photo": "gallery/kupala-fountain-junction.jpg",
+      "title": "Обод чаши со стороны оси",
+      "alt": "Кромка чаши и струи с юго-западной стороны. Фигуры не включены.",
+      "caption": "Кромка чаши и струи с юго-западной стороны. Фигуры не включены. 2014-08-13.",
+      "credit": "Natalia Semenova",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+      "year": 2014
+    },
+    {
+      "id": "kupala-museum-junction",
+      "photo": "gallery/kupala-museum-junction.jpg",
+      "title": "Вход с парковой оси",
+      "alt": "Вход с парковой оси. Летний общий вид: мощение и скамьи по бокам аллеи, затем лестница и деревянная дверь.",
+      "caption": "Вход с парковой оси. Летний общий вид: мощение и скамьи по бокам аллеи, затем лестница и деревянная дверь. 2013-07-29.",
+      "credit": "Вікэнцыкляпэдыст",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+      "year": 2013
+    },
+    {
+      "id": "kupala-profile-edge",
+      "photo": "gallery/kupala-profile-edge.jpg",
+      "title": "Боковой край камня · юго-восток",
+      "alt": "Заснеженная гранитная плоскость у дальнего края основания; фигура вне кадра.",
+      "caption": "Юго-восток. Слева в кадре камень, справа переход к снежному покрытию. Полный оригинал с фигурой открывается отдельно.",
+      "credit": "Thomas Vogt",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_(52757991153).jpg",
+      "year": 2006
+    },
+    {
+      "id": "kupala-bench",
+      "photo": "gallery/kupala-bench.jpg",
+      "title": "Деревянная скамья в парке: вид спереди слева",
+      "alt": "Деревянные планки и две чугунные боковины; слева урна, справа клумба.",
+      "caption": "Деревянные планки и две чугунные боковины. Homoatrox, 16.11.2019, 14:05. Точка съёмки не геопривязана; это сопоставимый тип, не опознание лавки по номеру карты.",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+      "year": 2019
+    }
+  ],
+  "views": [
+    {
+      "title": "Войти с проспекта",
+      "detail": "Смотрите вдоль оси между парными столбами. Отсюда фигуру можно увидеть только через просветы крон.",
+      "match": "photos/kupala-park.jpg",
+      "pose": [
+        620.24742,
+        238.14861,
+        1.77,
+        624,
+        194,
+        2.4
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "Архивная аллея, не доказательство точного положения входных колонн.",
+      "reference": {
+        "url": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+        "label": "Оригинал • нужна сеть",
+        "note": "Документальный подход со стороны проспекта."
+      },
+      "photoMarker": {
+        "x": 0.86,
+        "y": 0.29,
+        "label": "Шар светильника"
+      },
+      "source": 0
+    },
+    {
+      "title": "Памятник с проспекта",
+      "detail": "На просвете аллеи найдите голову и широкий силуэт плаща; при подходе различимы трость и край гранитного основания.",
+      "match": "gallery/kupala-granite.jpg",
+      "pose": [
+        623.72,
+        200.2,
+        1.77,
+        628.3,
+        139.94,
+        2.8
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "Без сети доступен гранитный край; полная фигура только на оригинале.",
+      "reference": {
+        "url": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%B0_%28%D0%BF%D0%BE%D0%BC%D0%BDi%D0%BA%29.jpg",
+        "label": "Оригинал • нужна сеть",
+        "note": "Открывается на сайте автора; не обмер с виртуальной точки."
+      },
+      "photoMarker": {
+        "x": 0.31,
+        "y": 0.5,
+        "label": "Гранит"
+      },
+      "source": 0
+    },
+    {
+      "title": "Профиль с боковой аллеи",
+      "detail": "С юго-восточной дорожки виден низкий вытянутый постамент. Поэт стоит не посередине, а ближе к его высокому краю. Полный профиль есть на снимке Томаса Фогта.",
+      "match": "gallery/kupala-profile-edge.jpg",
+      "pose": [
+        638.25,
+        154.66,
+        1.77,
+        628.3,
+        139.94,
+        2.2
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "Зимний кадр сделан 16.02.2006 с юго-востока (53.905633, 27.566683), примерно в 3 м от камеры модели. Без сети виден боковой край камня и мощение, полный профиль — по ссылке.",
+      "reference": {
+        "label": "Профиль · нужна сеть",
+        "url": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_(52757991153).jpg",
+        "note": "Thomas Vogt, 16 февраля 2006. Такая же сторона; зимнее покрытие не переносится в модель."
+      },
+      "photoMarker": {
+        "x": 0.24,
+        "y": 0.33,
+        "label": "Грань постамента"
+      },
+      "source": 6
+    },
+    {
+      "title": "От воды к проспекту",
+      "detail": "Фигура повернута спиной к реке. В просвете между стволами за плащом виден выход к проспекту.",
+      "match": "gallery/kupala-reverse.jpg",
+      "pose": [
+        632.11,
+        107.95,
+        1.77,
+        628.3,
+        139.94,
+        2.65
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "Без сети показан подход с северной аллеи. Плащ и направление на проспект сопоставлены с отдельным крупным фото со стороны воды, где видна спина. Снимок 2012 года не подтверждает нынешнее состояние.",
+      "reference": {
+        "label": "Плащ со стороны воды · нужна сеть",
+        "url": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+        "note": "Bufak, 10.02.2012, 53.905909, 27.566623. С той же северной стороны, приблизительно на 13,48 м ближе к памятнику; зимний снимок."
+      },
+      "photoMarker": {
+        "x": 0.7,
+        "y": 0.7,
+        "label": "Край аллеи"
+      },
+      "source": 1
+    },
+    {
+      "title": "Развилка у «Венка»",
+      "detail": "Пешеходная ветвь проходит снаружи чаши. Здесь начинается самостоятельный осмотр фонтана; это не спуск к реке.",
+      "match": "gallery/kupala-fountain-junction.jpg",
+      "pose": [
+        629.6,
+        52.3,
+        1.77,
+        639.9,
+        39.8,
+        0.72
+      ],
+      "comparisonNote": "Фото 13.08.2014 примерно в восьми метрах юго-западнее стыка; сторона совпадает, точка не идентична. Современную кромку сверяйте с видео 02:35.",
+      "reference": {
+        "label": "Видео 02:35 • нужна сеть",
+        "url": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=155",
+        "note": "Съёмка 27 июня 2026; форма борта, не высотная съёмка."
+      },
+      "photoMarker": {
+        "x": 0.27,
+        "y": 0.63,
+        "label": "Борт чаши"
+      },
+      "source": 4
+    },
+    {
+      "title": "Скамья на тенистой развилке",
+      "detail": "Скамья стоит у края дорожки на нанесённой развилке. Метка указывает на деревянное сиденье, ниже спинки. Положение подтверждает карта; форма и направление в модели приблизительны.",
+      "match": "gallery/kupala-bench.jpg",
+      "pose": [
+        594.93,
+        8.25,
+        1.77,
+        598.1,
+        -2.2,
+        0.64
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "На снимке скамья именно в парке, с той же передне-боковой стороны. У снимка нет GPS, поэтому совпадение именно с узлом 14098215175 не установлено.",
+      "photoMarker": {
+        "x": 0.487,
+        "y": 0.548,
+        "label": "Планки сиденья"
+      },
+      "source": 10,
+      "reference": {
+        "label": "Крупно: скамья · нужна сеть",
+        "url": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+        "note": "Homoatrox, 16.11.2019 14:04. Передний левый угол; форма типовой скамьи, не полевой обмер данного узла."
+      }
+    },
+    {
+      "title": "К изгибу Свислочи",
+      "detail": "С верхней дорожки видны береговая кромка и вода. Не спускайтесь за ограждение: проход к лодочной здесь не подтверждён.",
+      "match": "gallery/kupala-water.jpg",
+      "pose": [
+        555.87,
+        -68.1,
+        1.77,
+        538,
+        -91,
+        0.4
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "Архивная набережная: не доказательство, что старый спуск сегодня открыт.",
+      "reference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Kupala%2C_boats.JPG",
+        "label": "Оригинал • нужна сеть",
+        "note": "Открывается на сайте автора; не обмер с виртуальной точки."
+      },
+      "photoMarker": {
+        "x": 0.4,
+        "y": 0.64,
+        "label": "Парапет"
+      },
+      "source": 0
+    },
+    {
+      "title": "Возвращение: поворот к музею",
+      "detail": "На обратном пути отдельная ветвь уходит к музею. Основной маршрут проходит через эту же развилку и возвращается к проспекту.",
+      "match": "gallery/kupala-museum-junction.jpg",
+      "pose": [
+        564.1,
+        118.5,
+        1.77,
+        548.1,
+        101.5,
+        3.0
+      ],
+      "photoMarker": {
+        "x": 0.5,
+        "y": 0.61,
+        "label": "Вход со стороны аллеи"
+      },
+      "source": 2
+    },
+    {
+      "title": "Обратный подход к входу",
+      "detail": "По боковой дорожке видны граница газона и выход к проспекту; в конце развернитесь у той самой входной аллеи.",
+      "match": "photos/kupala-park.jpg",
+      "pose": [
+        682.2,
+        201.26,
+        1.77,
+        640.95,
+        236.52,
+        1.77
+      ],
+      "referenceOnly": true,
+      "comparisonNote": "Ориентир по мощению и кронам; иной участок аллеи.",
+      "reference": {
+        "url": "https://www.youtube.com/watch?v=IbyETDCgcog&t=360s",
+        "label": "Оригинал • нужна сеть",
+        "note": "Документальный подход со стороны проспекта."
+      },
+      "photoMarker": {
+        "x": 0.45,
+        "y": 0.69,
+        "label": "Полоса мощения"
+      },
+      "source": 2
+    },
+    {
+      "title": "Кисти, плащ и опора трости",
+      "detail": "Правая кисть держит трость, слева для зрителя. Левая придерживает складку плаща у груди. Трость стоит на длинном неровном камне. Камера остаётся на мощёной дорожке, кадр приближен объективом.",
+      "match": "gallery/kupala-granite.jpg",
+      "pose": [
+        620.11076,
+        148.68233,
+        1.77,
+        627.25,
+        139.94,
+        2.23
+      ],
+      "opticalZoom": 2.2,
+      "referenceOnly": true,
+      "reference": {
+        "label": "Исходник: кисти и трость · нужна сеть",
+        "url": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%B0_%28%D0%BF%D0%BE%D0%BC%D0%BDi%D0%BA%29.jpg",
+        "note": "DBatura, 4 июля 2022. Передняя сторона с обеими кистями; камера автора без GPS, угол не выдается за совпадение. В офлайне виден край камня, полная фотография оставлена по ссылке."
+      },
+      "comparisonNote": "Офлайн отмечена гранитная грань. Хват и складка проверяются по открытому фронтальному оригиналу DBatura и боковому снимку Thomas Vogt; изображения скульптуры отдельно не распространяются.",
+      "photoMarker": {
+        "x": 0.31,
+        "y": 0.5,
+        "label": "Профиль гранита"
+      },
+      "source": 12
+    }
+  ],
+  "dusk": true,
+  "walk": "kupala-park"
+}

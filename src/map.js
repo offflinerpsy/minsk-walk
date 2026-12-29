@@ -1,3 +1,5 @@
+import parkTrail from '../data/kupala-park-walk.json' with {type:'json'}
+import {pointSeg,lawns} from './kupalaParkLayout.js'
 import { paintCurbs } from './curbs.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
@@ -16,6 +18,7 @@ export const roads = city.roads
       : way,
   )
   .sort((a, b) => a[2] - b[2] || a[0] - b[0])
+const mappedParkLawns=lawns.map(b=>b.xz.flat())
 const bounds = new WeakMap()
 function visible(p, x, z, r) {
   let b = bounds.get(p)
@@ -162,6 +165,7 @@ export function paint(c, x, z, r, detail, planted) {
   c.lineJoin = c.lineCap = 'round'
   for (const p of city.grass) if (show(p[0])) area(c, p, detail ? '#849951' : '#b3cda0')
   for (const p of city.paved) if (show(p[0])) area(c, p, detail ? '#beb6aa' : '#fcfaf6')
+  for (const ring of mappedParkLawns) if(show(ring))area(c,[ring],detail?'#899952':'#b3cda0')
   for (const p of city.pools) if (show(p[0])) area(c, p, detail ? '#548892' : '#8cc5cf', '#ded6c4', 1)
   for (const p of city.water)
     if (show(p[0])) {
@@ -253,6 +257,7 @@ export function drawMap(detail = false) {
   function add(x, z, h) {
     const k = Math.floor(x / 4) * 10000 + Math.floor(z / 4)
     if (
+      (x>445 && x<690 && z> -76 && z<246 && parkTrail.path.some((b,i,p)=>i && pointSeg(x,z,p[i-1],b)<1.45)) ||
       occupied.has(k) ||
       Math.hypot(x - 1188, z + 186) < 55 ||
       !clearView(x, z) ||
@@ -264,6 +269,13 @@ export function drawMap(detail = false) {
     planted.push([x, z, h])
   }
   for (const [x, z] of city.trees) add(x, z, 5.5 + r() * 6.5)
+  // Alternate high and low crowns along existing paths. Heights are visual estimates;
+  // parkTrail's swept corridor above suppresses trunks, not overhanging leaves.
+  for (const [x,z,h] of [[611,223,10],[630,214,8],[614,194,12],[637,188,7.2],[608,180,9],
+    [614,150,11.4],[646.7,147.1,10.2],[616,122,9],[641,112,11],[642,95,8],[622,88,12],
+    [626,75,9],[650,71,10],[606,15,8.5],[589,6,9],[574,-12,10.6],[580,-29,8],
+    [563,-28,10],[558,-50,8],[570,-59,7],[541,142,7],[565,127,9],[562,106,11]])
+    add(x,z,h)
   for (let i = 0; i < 9; i++) {
     add(-67 + i * 5.8, 414 - i * 2.9, 8 + r() * 3)
     add(-61 + i * 5.8, 427 - i * 2.9, 9 + r() * 4)

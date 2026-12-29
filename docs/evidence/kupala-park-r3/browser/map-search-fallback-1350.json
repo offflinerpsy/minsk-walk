@@ -1,0 +1,112 @@
+{
+  "profile": [
+    1350,
+    875,
+    "fallback"
+  ],
+  "buildSHA256": "d5008a512d3f83168dae0daee442671e75eb797da6b066f829485a8b66d34082",
+  "stops": [
+    {
+      "stop": 1,
+      "screenXY": [
+        792.02,
+        780.0
+      ],
+      "target": "bigmap",
+      "metres": 0.0,
+      "caption": "ОСТАНОВКА 1 ИЗ 10"
+    },
+    {
+      "stop": 2,
+      "screenXY": [
+        799.79,
+        695.12
+      ],
+      "target": "bigmap",
+      "metres": 38.1081479333962,
+      "caption": "ОСТАНОВКА 2 ИЗ 10"
+    },
+    {
+      "stop": 3,
+      "screenXY": [
+        832.29,
+        593.26
+      ],
+      "target": "bigmap",
+      "metres": 85.9099522926461,
+      "caption": "ОСТАНОВКА 3 ИЗ 10"
+    },
+    {
+      "stop": 4,
+      "screenXY": [
+        818.55,
+        488.78
+      ],
+      "target": "bigmap",
+      "metres": 133.991079742631,
+      "caption": "ОСТАНОВКА 4 ИЗ 10"
+    },
+    {
+      "stop": 5,
+      "screenXY": [
+        812.94,
+        364.3
+      ],
+      "target": "bigmap",
+      "metres": 198.910021402237,
+      "caption": "ОСТАНОВКА 5 ИЗ 10"
+    },
+    {
+      "stop": 6,
+      "screenXY": [
+        735.39,
+        265.78
+      ],
+      "target": "bigmap",
+      "metres": 274.071574970275,
+      "caption": "ОСТАНОВКА 6 ИЗ 10"
+    },
+    {
+      "stop": 7,
+      "screenXY": [
+        648.02,
+        95.0
+      ],
+      "target": "bigmap",
+      "metres": 359.94491335149,
+      "caption": "ОСТАНОВКА 7 ИЗ 10"
+    },
+    {
+      "stop": 8,
+      "screenXY": [
+        666.43,
+        512.38
+      ],
+      "target": "bigmap",
+      "metres": 686.069479030144,
+      "caption": "ОСТАНОВКА 8 ИЗ 10"
+    },
+    {
+      "stop": 9,
+      "screenXY": [
+        930.59,
+        697.49
+      ],
+      "target": "bigmap",
+      "metres": 854.724655099473,
+      "caption": "ОСТАНОВКА 9 ИЗ 10"
+    },
+    {
+      "stop": 10,
+      "screenXY": [
+        792.02,
+        780.0
+      ],
+      "target": "bigmap",
+      "metres": 929.757682394831,
+      "caption": "ОСТАНОВКА 10 ИЗ 10"
+    }
+  ],
+  "searchSelection": "Парк Янки Купалы",
+  "routeAfterSearch": "#kupala-park"
+}

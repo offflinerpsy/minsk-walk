@@ -1,0 +1,17 @@
+✔ 55 source nodes and 54 adjacent segments on mapped pedestrian ways, no straight-line shortcuts (2.58417ms)
+✔ Ordinary walking line with 90 cm swept corridor: both directions, no water, supports or abrupt floor steps (304.228367ms)
+✔ All camera controls are eye-level on the track; independently named three neighbouring joins are navigable (0.99799ms)
+✔ Landmarks block trunks, bench and water-side lip; geometry is finite and night lighting is scoped (35.366889ms)
+✔ Photo and per-view reference register links only known originals and matching local bytes (3.731886ms)
+✔ Each mapped stair flight: rendered treads and three footing rays per tread match within 1 mm (37.321246ms)
+✔ All six retaining runs are solid at straight and oblique approaches, and the fountain interior is not a walkable shortcut (28.244233ms)
+✔ Continuous ordinary 1.5-m/s walk in both directions reaches all ten stops without teleporting (24.582201ms)
+✔ Museum junction sights the two-storey southeast front; its mapped way is not a generic office block (12.285618ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 945.246717
