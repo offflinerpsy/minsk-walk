@@ -118,6 +118,10 @@ def adapt(changes,known,bases,route):
     const angle = Number(frame?.match(/-(\\d+)$/)?.[1] ?? '1')-1
     if (visit) portal.open(visit, {angle})
   },""")
+    # The point ID identifies the building, not its occurrence on this loop.
+    # A static return has a valid distance/direction but no WebGL camera.
+    s=once(s,'trail.start(origin, dir === -1, d, route, view)',
+           "trail.start(origin, dir === -1, d, route, view, route.key === 'preview-upper-town')")
     put(p,s)
     p='src/guide.js';put(p,src(p,37))
     p='src/walkPanel.js';s=src(p,41)
@@ -128,8 +132,11 @@ def adapt(changes,known,bases,route):
     s=once(s,"    const next = atStop ?? ahead(d, dir)","    const next = atStop ?? ahead(d, dir)\n    gallery.hidden = track.key !== 'preview-upper-town'")
     # The normal progress control snaps within three metres; a gallery return
     # must not do that or switch direction at an endpoint it did not leave from.
-    s=once(s,'seek(distance)\n    else visit','seek(distance, !restoreView)\n    else visit')
-    s=once(s,'if (d === forwardEnd()) dir *= -1\n    if (getWorld() && restoreView)','if (!restoreView && d === forwardEnd()) dir *= -1\n    if (getWorld() && restoreView)')
+    s=once(s,'restoreView = null) {','restoreView = null, resumeUpperTown = false) {')
+    s=once(s,'if (getWorld() && Number.isFinite(distance)',
+           'const restoring = resumeUpperTown || !!restoreView\n    if ((getWorld() || resumeUpperTown) && Number.isFinite(distance)')
+    s=once(s,'seek(distance)\n    else visit','seek(distance, !restoring)\n    else visit')
+    s=once(s,'if (d === forwardEnd()) dir *= -1\n    if (getWorld() && restoreView)','if (!restoring && d === forwardEnd()) dir *= -1\n    if (getWorld() && restoreView)')
     s=once(s,'function seek(distance) {','function seek(distance, snap = true) {')
     s=once(s,'Math.abs(near.at - d) < 3 || !getWorld()','Math.abs(near.at - d) < (snap ? 3 : 1e-8) || !getWorld()')
     put(p,s)

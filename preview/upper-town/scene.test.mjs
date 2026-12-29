@@ -54,3 +54,46 @@ test('each pair of manor treads joins, with the same 11cm vertical change in bot
    assert.equal(walkStep(...u,y,...v),Y);assert.equal(walkStep(...v,Y,...u),y)
  }
 })
+test('gallery re-entry keeps each occurrence of Town Hall, heading and the next stop', async ctx => {
+ // A route end and its start share a place ID, but not a distance or marker.
+ const elements = new Map()
+ const node = () => ({
+   children: [], dataset: {}, style: {setProperty() {}},
+   classList: {add() {}, remove() {}, toggle() {}}, setAttribute() {},
+   append(child) { this.children.push(child) }, replaceChildren() { this.children.length = 0 },
+ })
+ const el = id => { if (!elements.has(id)) elements.set(id, node()); return elements.get(id) }
+ const globals = {document: {getElementById: el, body: node(), createElement: node, querySelectorAll: () => []},
+   ASSETS: {}, requestAnimationFrame: () => 1, cancelAnimationFrame: () => {}}
+ for (const [key, val] of Object.entries(globals)) {
+   const old = Object.getOwnPropertyDescriptor(globalThis, key)
+   Object.defineProperty(globalThis, key, {value: val, configurable: true})
+   ctx.after(() => { if (old) Object.defineProperty(globalThis, key, old); else delete globalThis[key] })
+ }
+ const {walkPanel} = await import('../src/walkPanel.js')
+ const noop = () => {}, world = {walkAt: noop, reset: noop}, map = {follow: noop, update: noop, show: noop}
+ const last = t.stops.length - 1
+ assert.equal(t.stops[0].point.id, t.stops[last].point.id)
+ for (const live of [false, true]) for (const index of [last, 0]) for (const dir of [1, -1]) {
+   const trail = walkPanel({getWorld: () => live ? world : null, map, before: noop, after: noop,
+     changePlace: noop, night: () => false, openPhoto: noop, openJoseph: noop, openUpperTown: noop})
+   trail.start('town-hall', false, null, t)
+   el('trailMarks').children[index].onclick()
+   if (trail.position().dir !== dir) trail.reverse()
+   const before = trail.position(), camera = trail.viewState()
+   assert.deepEqual(before, {d: t.stops[index].at, dir})
+   trail.leave()
+   trail.start(t.stops[index].point.id, dir === -1, before.d, t, camera, true)
+   ctx.diagnostic(JSON.stringify({rendererDouble:live ? "world" : "static", marker:index+1, before, after:trail.position()}))
+   assert.deepEqual(trail.position(), before)
+   assert.deepEqual(trail.viewState(), camera)
+   assert.equal(Number(el('trailBar').value), before.d)
+   assert.equal(el('trailStage').textContent, `Остановка ${index+1} из ${last+1}`)
+   const inward = index === 0 ? 1 : -1
+   const stepButton = el(dir === inward ? 'trailNext' : 'trailPrev')
+   assert.equal(stepButton.disabled, false)
+   stepButton.onclick()
+   assert.deepEqual(trail.position(), {d:t.stops[index+inward].at,dir})
+   trail.leave()
+ }
+})
