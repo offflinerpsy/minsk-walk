@@ -1,0 +1,11 @@
+{
+  "pr": 95,
+  "head": "906d7b4d5778631726f6245a96cb18540833458d",
+  "viewport": [1350, 875],
+  "renderer": "Canvas (no WebGL)",
+  "appSha256": "a3d386c54e4832110468e09a8d02150275049d2c9cdd62706da09b593ec0e554",
+  "reproduction": "Open ?nogl=1&s=575, approach in local footsteps to s=650 and set yaw=110, then open a fresh page at the old URL.",
+  "oldUrl": "?nogl=1&s=650.000&yaw=110.000",
+  "approach": {"s":650,"x":2685.505757843617,"y":15.761312003224774,"z":-1649.023084724949,"heading":175.91260286042757,"readyInIterationOrder":[2,1],"features":1031},
+  "direct": {"s":650,"x":2685.505757843617,"y":15.761312003224774,"z":-1649.023084724949,"heading":175.91260286042757,"readyInIterationOrder":[2],"features":607}
+}

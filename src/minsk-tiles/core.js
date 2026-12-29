@@ -2,6 +2,16 @@
 export const clamp=(v,lo,hi)=>Math.min(hi,Math.max(lo,v));
 export const mix=(a,b,t)=>a+(b-a)*t;
 export const degrees=(r)=>(r*180/Math.PI+360)%360;
+const number=(q,k)=>{const n=Number(q.get(k));return Number.isFinite(n)?n:0;};
+const angle=y=>((y%360)+360)%360;
+export function restoreView(w,p){
+ const a=w.at(number(p,'s'),number(p,'offset'));
+ w.s=a.s;w.offset=a.offset;w.yaw=angle(number(p,'yaw'));w.day=p.get('light')!=='night';
+}
+export function shareView(w,fallback){
+ const q=new URLSearchParams({s:String(w.s),yaw:String(angle(w.yaw)),offset:String(w.offset)});
+ if(!w.day)q.set('light','night');if(fallback)q.set('nogl','1');return '?'+q;
+}
 export function routeLine(rows){
  let length=0;
  const seg=rows.slice(1).map((row,i)=>{const a=rows[i],b=row,dx=b.p[0]-a.p[0],dz=b.p[1]-a.p[1],
@@ -35,8 +45,13 @@ export class TileWalk{
  floor(x,z){let t=this.loaded.get(this.tileAt(x));if(!t){t=[...this.loaded.values()].find(t=>x>=t.box[0]&&x<=t.box[2]);}return t?heightOf(t,x,z):null;}
  pose(){const a=this.at();const floor=this.floor(a.x,a.z);return {...a,y:floor===null?null:floor+1.68,heading:(a.heading+this.yaw+720)%360};}
  schedule(dir=this.dir){
-  this.dir=Math.sign(dir)||this.dir;const cur=this.tileAt(this.at().x),distance=100;
-  const wanted=new Set([cur,this.tileAt(this.at(this.s+this.dir*distance).x),...this.m.tiles.filter(t=>this.loaded.has(t.id)&&Math.min(Math.abs(this.at().x-t.box[0]),Math.abs(this.at().x-t.box[2]))<80).map(t=>t.id)]);wanted.delete(undefined);this.wanted=wanted;
+  this.dir=Math.sign(dir)||this.dir;
+  // Tile residency depends on the pose, not on the previous route, read order or facing.
+  // Cover both approaches and the local side view before the camera reaches a seam.
+  const {x}=this.at(),cur=this.tileAt(x),before=this.at(this.s-100).x,after=this.at(this.s+100).x;
+  const lo=Math.min(x-80,before,after),hi=Math.max(x+80,before,after);
+  const wanted=new Set([cur,...this.m.tiles.filter(t=>t.box[0]<=hi&&t.box[2]>=lo).map(t=>t.id)]);
+  wanted.delete(undefined);this.wanted=wanted;
   for(const id of [...this.loaded.keys()])if(!wanted.has(id)){this.loaded.delete(id);this.events.push(['evict',id]);this.version++;}
   for(const id of wanted)if(!this.loaded.has(id)&&!this.pending.has(id)&&!this.errors.has(id)){
    this.events.push(['read',id]);const row=this.m.tiles[id];
@@ -49,8 +64,11 @@ export class TileWalk{
  }
  async settle(){await Promise.all([...this.pending.values()]);}
  retry(){this.errors.clear();this.schedule();}
- features(){const unique=new Map();for(const t of this.loaded.values())for(const f of t.features)unique.set(f.id,f);return unique;}
- blocked(x,z){for(const t of this.loaded.values())for(const f of t.features){if(f.k==='building'&&(!f.minH||f.minH<2.1)&&insidePoly(x,z,f.p))return f.id;if(f.k==='lamp'&&Math.hypot(x-f.p[0],z-f.p[1])<.28)return f.id;}return false;}
+ *residentTiles(){for(const row of this.m.tiles)if(this.loaded.has(row.id))yield this.loaded.get(row.id);}
+ features(){const unique=new Map();for(const t of this.residentTiles())for(const f of t.features)if(!unique.has(f.id))unique.set(f.id,f);return unique;}
+ blocked(x,z){const seen=new Set();for(const t of this.residentTiles())for(const f of t.features){if(seen.has(f.id))continue;seen.add(f.id);if(f.k==='building'&&(!f.minH||f.minH<2.1)&&insidePoly(x,z,f.p))return f.id;if(f.k==='lamp'&&Math.hypot(x-f.p[0],z-f.p[1])<.28)return f.id;}return false;}
+ facing(){return Math.cos(this.yaw*Math.PI/180)>=0?1:-1;}
+ move(forward,side=0){const s=this.facing();return this.step(forward*s,side*s);}
  step(delta,lateral=0){
   if(!Number.isFinite(delta)||Math.abs(delta)>4||!Number.isFinite(lateral)||Math.abs(lateral)>2)return false;
   if(delta)this.schedule(Math.sign(delta));

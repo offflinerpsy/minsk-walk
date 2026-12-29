@@ -4,7 +4,9 @@ import {clamp} from './core.js';
 function color(hex,shade=1){return [16,8,0].map(v=>clamp(Math.round(((hex>>v)&255)*shade),0,255));}
 const palette={ground:0x9eac8b,green:0x779065,water:0x7a9ead,road:0x637078,path:0xd8c7ad,paving:0xb9b5a6,wall:[0xcfb698,0xd7c9af,0xd8b9a0,0xcac3af],roof:0x746e69,lamp:0x4b5556,trunk:0x66564a,leaf:0x68805c};
 export function buildScene(walk,earcut,viewport=800){
- const tris=[];const pose=walk.pose();
+ const tris=[];
+ // Canonical sample for each LOD band; approach and restored links bake the same scene.
+ const pose=walk.at(Math.floor(walk.s/65)*65+32.5,0);
  function floor(x,z){const exact=walk.floor(x,z);if(exact!==null)return exact;
   const ov=walk.m.overview,id=x<walk.m.tiles[0].box[0]?0:x>=walk.m.tiles.at(-1).box[2]?ov.length-1:walk.tileAt(x),g=ov[id];if(!g)return 0;
   const i=clamp(g.xs.findLastIndex(n=>n<=x),0,g.xs.length-2),j=clamp(g.zs.findLastIndex(n=>n<=z),0,g.zs.length-2),a=clamp((x-g.xs[i])/(g.xs[i+1]-g.xs[i]),0,1),b=clamp((z-g.zs[j])/(g.zs[j+1]-g.zs[j]),0,1),k=j*g.xs.length+i,n=g.xs.length;
@@ -18,7 +20,7 @@ export function buildScene(walk,earcut,viewport=800){
   for(let i=1;i<t.length-1;i++)tri(t[0],t[i],t[i+1],color(top));
  }
  const point=(x,z,h=0)=>[x,floor(x,z)+h,z];
- for(const t of walk.loaded.values()){layer=t.id;
+ for(const t of walk.residentTiles()){layer=t.id;
   // Clip ground exactly at the shared seam. Distinct tiles share the boundary row.
   for(let x=t.box[0];x<t.box[2];x+=10)for(let z=t.box[1];z<t.box[3];z+=10){const x1=Math.min(t.box[2],x+10),z1=Math.min(t.box[3],z+10);
    quad(point(x,z),point(x1,z),point(x1,z1),point(x,z1),[255,255,255]);}

@@ -1,4 +1,4 @@
-import {TileWalk,clamp} from './core.js';
+import {TileWalk,clamp,restoreView,shareView} from './core.js';
 import {View} from './view.js';
 (async()=>{
  const $=s=>document.getElementById(s),p=new URLSearchParams(location.search),fail=p.get('fault'),faultTile=Number(p.get('tile')??1),delay=+p.get('delay')||0;
@@ -12,7 +12,7 @@ import {View} from './view.js';
   const sr=await fetch('./data/'+row.surface.file);if(!sr.ok)throw Error('Нет покрытия');const bb=await sr.arrayBuffer(),sh=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bb))].map(x=>x.toString(16).padStart(2,'0')).join('');if(sh!==row.surface.sha256)throw Error('Повреждено покрытие');
   const im=await createImageBitmap(new Blob([bb],{type:'image/png'})),scratch=document.createElement('canvas');scratch.width=im.width;scratch.height=im.height;const cx=scratch.getContext('2d',{willReadFrequently:true});cx.drawImage(im,0,0);im.close();const pixels=cx.getImageData(0,0,scratch.width,scratch.height);
   hist.push({id:row.id,bytes:bytes.length,ms:performance.now()-tick});return {...JSON.parse(new TextDecoder().decode(bytes)),atlas:{surface:scratch,data:pixels.data,w:scratch.width,h:scratch.height,scale:row.surface.scale}};}
- const w=new TileWalk(manifest,read),restore=Number(p.get('s'))||0;w.s=clamp(restore,0,w.line.length);w.yaw=Number(p.get('yaw'))||0;w.day=p.get('light')!=='night';w.schedule();await w.settle();
+ const w=new TileWalk(manifest,read);restoreView(w,p);w.schedule(w.facing());await w.settle();
  const view=new View($('scene'),w,p.has('nogl'));let t0=performance.now(),frames=[],running=true,keys=new Set(),returnPose=null,prevVersion=-1;
  const academy=manifest.skyline.find(f=>f.id==='w25528665'),target=academy.p.slice(0,-1).reduce((r,[x,z])=>[r[0]+x/(academy.p.length-1),r[1]+z/(academy.p.length-1)],[0,0]);
  function details(){const a=w.pose(),dx=target[0]-a.x,dz=target[1]-a.z,theta=Math.atan2(dx,-dz)*180/Math.PI,rel=((theta-a.heading+540)%360)-180;
@@ -20,17 +20,17 @@ import {View} from './view.js';
  function next(dt){if($('info').open)return;
   const fb=(keys.has('w')||keys.has('ArrowUp')?1:0)-(keys.has('s')||keys.has('ArrowDown')?1:0),side=Number(keys.has('d'))-Number(keys.has('a'));
   if(keys.has('ArrowLeft'))w.yaw-=dt*68;if(keys.has('ArrowRight'))w.yaw+=dt*68;
-  if(fb||side){const facing=Math.cos(w.yaw*Math.PI/180)>=0?1:-1;w.step(fb*facing*2*dt,side*dt);}
+  if(fb||side)w.move(fb*2*dt,side*dt);
  }
  function frame(now){const dt=now-t0;t0=now;if(dt>0){frames.push(dt);if(frames.length>260)frames.shift();}next(Math.min(.075,dt/1000));view.render();details();if(running)requestAnimationFrame(frame);}
  function down(e){const k=e.key.length===1?e.key.toLowerCase():e.key;if(['w','a','s','d','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(k)&&!$('info').open){e.preventDefault();if(e.type==='keydown')keys.add(k);else keys.delete(k);}}
  addEventListener('keydown',down);addEventListener('keyup',down);addEventListener('blur',()=>keys.clear());addEventListener('resize',()=>view.resize());
  for(const b of document.querySelectorAll('[data-key]')){b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys.add(b.dataset.key);});for(const type of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(type,()=>keys.delete(b.dataset.key));b.addEventListener('click',e=>{if(e.detail===0){keys.add(b.dataset.key);setTimeout(()=>keys.delete(b.dataset.key),220);}});}
- let drag=null;$('scene').onpointerdown=e=>{drag=[e.clientX,e.clientY];e.target.setPointerCapture(e.pointerId);};$('scene').onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag[0],dy=e.clientY-drag[1];w.yaw+=dx*.28;if(Math.abs(dy)>1)w.step(clamp(-dy*.03,-2,2));drag=[e.clientX,e.clientY];};$('scene').onpointerup=$('scene').onpointercancel=()=>drag=null;
- $('turn').onclick=()=>{w.yaw=(w.yaw+180)%360;w.schedule(-w.dir)};$('night').onclick=()=>{w.day=!w.day;};$('retry').onclick=()=>{w.retry();w.barrier='';};
+ let drag=null;$('scene').onpointerdown=e=>{drag=[e.clientX,e.clientY];e.target.setPointerCapture(e.pointerId);};$('scene').onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag[0],dy=e.clientY-drag[1];w.yaw+=dx*.28;if(Math.abs(dy)>1)w.move(clamp(-dy*.03,-2,2));drag=[e.clientX,e.clientY];};$('scene').onpointerup=$('scene').onpointercancel=()=>drag=null;
+ $('turn').onclick=()=>{w.yaw=(w.yaw+180)%360;w.schedule(w.facing())};$('night').onclick=()=>{w.day=!w.day;};$('retry').onclick=()=>{w.retry();w.barrier='';};
  const make=(n,html)=>{returnPose=JSON.stringify(w.pose());keys.clear();$('dt').textContent=n;$('dc').innerHTML=html;$('info').showModal();$('close').focus();};
  $('close').onclick=()=>$('info').close();
- $('help').onclick=()=>make('Прогулка вдоль проспекта','<p>Идите кнопками, клавишами ↑ ↓ или W S. A D смещают на тротуаре. Поворачивайте взгляд ← → или перетаскиванием. Кнопка «Разворот» меняет направление. Сохраните <a id="same">этот ракурс</a>.</p><p>Старый предел управления: X=2260 м; предел данных центра: X=2400 м. Показан коридор, а не весь Минск. Длина и высоты зданий не являются натурным обмером.</p><p>Карта © участники OpenStreetMap, ODbL 1.0; рельеф Mapzen / EU-DEM / USGS. Ни одна внешняя карта не запрашивается.</p><p><a href="../index.html">Открыть неизменённый автономный центр</a></p>');$('help').addEventListener('click',()=>{$('same').href='?s='+w.s.toFixed(3)+'&yaw='+w.yaw.toFixed(3)+(w.day?'':'&light=night')+(view.canvas2d?'&nogl':'');});
+ $('help').onclick=()=>make('Прогулка вдоль проспекта','<p>Идите кнопками, клавишами ↑ ↓ или W S. A D смещают на тротуаре. Поворачивайте взгляд ← → или перетаскиванием. Кнопка «Разворот» меняет направление. Сохраните <a id="same">этот ракурс</a>.</p><p>Старый предел управления: X=2260 м; предел данных центра: X=2400 м. Показан коридор, а не весь Минск. Длина и высоты зданий не являются натурным обмером.</p><p>Карта © участники OpenStreetMap, ODbL 1.0; рельеф Mapzen / EU-DEM / USGS. Ни одна внешняя карта не запрашивается.</p><p><a href="../index.html">Открыть неизменённый автономный центр</a></p>');$('help').addEventListener('click',()=>{$('same').href=shareView(w,view.canvas2d);});
  $('photo').onclick=()=>make('Национальная академия наук','<img src="./data/academy.webp" alt="Историческая фотография главного корпуса Национальной академии наук Беларуси"><p>Архивная фотография главного корпуса, не подтверждение сегодняшнего состояния или точного азимута. Sckeeter, 15.09.2012, CC BY-SA 3.0. Изменения: ориентация EXIF, уменьшение и WebP.</p><p><a target="_blank" rel="noreferrer" href="https://commons.wikimedia.org/wiki/File:Акадэмія_навук_4.jpg">Оригинал (требует сети)</a> · <a target="_blank" rel="noreferrer" href="https://creativecommons.org/licenses/by-sa/3.0/">Условия лицензии</a></p>');
  $('bearing').onclick=()=>$('photo').click();
  function map(){const a=w.pose(),grid=walkx=>walkx-1980,z=z=>z+2090;let poly='';

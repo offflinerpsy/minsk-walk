@@ -1,0 +1,363 @@
+{
+  "app": "c379a46851e04847a965ed5408fbf125e1f947f2ff2e09ebe6d2f7998f433762",
+  "baseline": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6",
+  "testsPassed": 162,
+  "profiles": {
+    "390-fallback": {
+      "pairs": 10,
+      "figures": [
+        {
+          "scene": "academy650",
+          "light": "day",
+          "approach": "390-fallback-academy650-day-approach.jpg",
+          "direct": "390-fallback-academy650-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": false
+        },
+        {
+          "scene": "academy650",
+          "light": "night",
+          "approach": "390-fallback-academy650-night-approach.jpg",
+          "direct": "390-fallback-academy650-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-west",
+          "light": "day",
+          "approach": "390-fallback-2400-west-day-approach.jpg",
+          "direct": "390-fallback-2400-west-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-west",
+          "light": "night",
+          "approach": "390-fallback-2400-west-night-approach.jpg",
+          "direct": "390-fallback-2400-west-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-east",
+          "light": "day",
+          "approach": "390-fallback-2400-east-day-approach.jpg",
+          "direct": "390-fallback-2400-east-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-east",
+          "light": "night",
+          "approach": "390-fallback-2400-east-night-approach.jpg",
+          "direct": "390-fallback-2400-east-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": false
+        },
+        {
+          "scene": "2680-west",
+          "light": "day",
+          "approach": "390-fallback-2680-west-day-approach.jpg",
+          "direct": "390-fallback-2680-west-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": false
+        },
+        {
+          "scene": "2680-west",
+          "light": "night",
+          "approach": "390-fallback-2680-west-night-approach.jpg",
+          "direct": "390-fallback-2680-west-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": false
+        },
+        {
+          "scene": "2680-east",
+          "light": "day",
+          "approach": "390-fallback-2680-east-day-approach.jpg",
+          "direct": "390-fallback-2680-east-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-east",
+          "light": "night",
+          "approach": "390-fallback-2680-east-night-approach.jpg",
+          "direct": "390-fallback-2680-east-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        }
+      ],
+      "realInputFrames": 60,
+      "maxStepMetres": 0.24,
+      "faults": 16,
+      "academyFeatureCount": 1031
+    },
+    "1350-fallback": {
+      "pairs": 10,
+      "figures": [
+        {
+          "scene": "academy650",
+          "light": "day",
+          "approach": "1350-fallback-academy650-day-approach.jpg",
+          "direct": "1350-fallback-academy650-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": false
+        },
+        {
+          "scene": "academy650",
+          "light": "night",
+          "approach": "1350-fallback-academy650-night-approach.jpg",
+          "direct": "1350-fallback-academy650-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": false
+        },
+        {
+          "scene": "2400-west",
+          "light": "day",
+          "approach": "1350-fallback-2400-west-day-approach.jpg",
+          "direct": "1350-fallback-2400-west-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": false
+        },
+        {
+          "scene": "2400-west",
+          "light": "night",
+          "approach": "1350-fallback-2400-west-night-approach.jpg",
+          "direct": "1350-fallback-2400-west-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-east",
+          "light": "day",
+          "approach": "1350-fallback-2400-east-day-approach.jpg",
+          "direct": "1350-fallback-2400-east-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": false
+        },
+        {
+          "scene": "2400-east",
+          "light": "night",
+          "approach": "1350-fallback-2400-east-night-approach.jpg",
+          "direct": "1350-fallback-2400-east-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-west",
+          "light": "day",
+          "approach": "1350-fallback-2680-west-day-approach.jpg",
+          "direct": "1350-fallback-2680-west-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-west",
+          "light": "night",
+          "approach": "1350-fallback-2680-west-night-approach.jpg",
+          "direct": "1350-fallback-2680-west-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-east",
+          "light": "day",
+          "approach": "1350-fallback-2680-east-day-approach.jpg",
+          "direct": "1350-fallback-2680-east-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-east",
+          "light": "night",
+          "approach": "1350-fallback-2680-east-night-approach.jpg",
+          "direct": "1350-fallback-2680-east-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": false
+        }
+      ],
+      "realInputFrames": 60,
+      "maxStepMetres": 0.24,
+      "faults": 16,
+      "academyFeatureCount": 1031
+    },
+    "390-webgl": {
+      "pairs": 10,
+      "figures": [
+        {
+          "scene": "academy650",
+          "light": "day",
+          "approach": "390-webgl-academy650-day-approach.jpg",
+          "direct": "390-webgl-academy650-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "academy650",
+          "light": "night",
+          "approach": "390-webgl-academy650-night-approach.jpg",
+          "direct": "390-webgl-academy650-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-west",
+          "light": "day",
+          "approach": "390-webgl-2400-west-day-approach.jpg",
+          "direct": "390-webgl-2400-west-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-west",
+          "light": "night",
+          "approach": "390-webgl-2400-west-night-approach.jpg",
+          "direct": "390-webgl-2400-west-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-east",
+          "light": "day",
+          "approach": "390-webgl-2400-east-day-approach.jpg",
+          "direct": "390-webgl-2400-east-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-east",
+          "light": "night",
+          "approach": "390-webgl-2400-east-night-approach.jpg",
+          "direct": "390-webgl-2400-east-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-west",
+          "light": "day",
+          "approach": "390-webgl-2680-west-day-approach.jpg",
+          "direct": "390-webgl-2680-west-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-west",
+          "light": "night",
+          "approach": "390-webgl-2680-west-night-approach.jpg",
+          "direct": "390-webgl-2680-west-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-east",
+          "light": "day",
+          "approach": "390-webgl-2680-east-day-approach.jpg",
+          "direct": "390-webgl-2680-east-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-east",
+          "light": "night",
+          "approach": "390-webgl-2680-east-night-approach.jpg",
+          "direct": "390-webgl-2680-east-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        }
+      ],
+      "realInputFrames": 60,
+      "maxStepMetres": 0.24,
+      "faults": 16,
+      "academyFeatureCount": 1031
+    },
+    "1350-webgl": {
+      "pairs": 10,
+      "figures": [
+        {
+          "scene": "academy650",
+          "light": "day",
+          "approach": "1350-webgl-academy650-day-approach.jpg",
+          "direct": "1350-webgl-academy650-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "academy650",
+          "light": "night",
+          "approach": "1350-webgl-academy650-night-approach.jpg",
+          "direct": "1350-webgl-academy650-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-west",
+          "light": "day",
+          "approach": "1350-webgl-2400-west-day-approach.jpg",
+          "direct": "1350-webgl-2400-west-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-west",
+          "light": "night",
+          "approach": "1350-webgl-2400-west-night-approach.jpg",
+          "direct": "1350-webgl-2400-west-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-east",
+          "light": "day",
+          "approach": "1350-webgl-2400-east-day-approach.jpg",
+          "direct": "1350-webgl-2400-east-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2400-east",
+          "light": "night",
+          "approach": "1350-webgl-2400-east-night-approach.jpg",
+          "direct": "1350-webgl-2400-east-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-west",
+          "light": "day",
+          "approach": "1350-webgl-2680-west-day-approach.jpg",
+          "direct": "1350-webgl-2680-west-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-west",
+          "light": "night",
+          "approach": "1350-webgl-2680-west-night-approach.jpg",
+          "direct": "1350-webgl-2680-west-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-east",
+          "light": "day",
+          "approach": "1350-webgl-2680-east-day-approach.jpg",
+          "direct": "1350-webgl-2680-east-day-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        },
+        {
+          "scene": "2680-east",
+          "light": "night",
+          "approach": "1350-webgl-2680-east-night-approach.jpg",
+          "direct": "1350-webgl-2680-east-night-direct.jpg",
+          "canvasBandDifferentPixels": 0,
+          "fullJpegByteIdentical": true
+        }
+      ],
+      "realInputFrames": 60,
+      "maxStepMetres": 0.24,
+      "faults": 16,
+      "academyFeatureCount": 1031
+    }
+  }
+}

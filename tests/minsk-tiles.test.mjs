@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {createHash} from 'node:crypto';
-import {TileWalk,heightOf,validate,insidePoly} from '../src/minsk-tiles/core.js';
+import {TileWalk,heightOf,validate,insidePoly,restoreView,shareView} from '../src/minsk-tiles/core.js';
 const root=new URL('../data/minsk-tiles/',import.meta.url),load=name=>fs.readFileSync(new URL(name,root)),m=JSON.parse(load('manifest.json'));
 const tiles=m.tiles.map(r=>JSON.parse(load(r.file))),boot=async(read=r=>Promise.resolve(tiles[r.id]))=>{const w=new TileWalk(m,read);w.schedule();await w.settle();return w;};
 test('3 disjoint boxes, fixed OSM/DEM, actual shared OSM node chain, no remote tiles',()=>{assert.equal(m.tiles.length,3);assert.equal(m.tiles[0].box[2],m.tiles[1].box[0]);assert.equal(m.tiles[1].box[2],m.tiles[2].box[0]);
@@ -16,3 +16,44 @@ test('OSM academy entablature is above the eye, mapped colonnade meets soffit',(
 test('true vertical triangle rays along the sidewalk in both directions at left/centre/right soles',async()=>{const {Ray,Vector3}=await import('three'),w=await boot(),shoot=(t,x,z)=>{const i=Math.min(t.nx-2,Math.floor((x-t.box[0])/10)),j=Math.min(t.nz-2,Math.floor((z-t.z0)/10)),vertex=(a,b)=>new Vector3(t.box[0]+a*10,t.heights[b*t.nx+a]/1000,t.z0+b*10),A=vertex(i,j),B=vertex(i+1,j),C=vertex(i+1,j+1),D=vertex(i,j+1),ray=new Ray(new Vector3(x,300,z),new Vector3(0,-1,0));return (ray.intersectTriangle(A,B,C,false,new Vector3())||ray.intersectTriangle(A,C,D,false,new Vector3()))?.y;};let count=0;
  for(const dir of [1,-1])for(let ix=0;ix<=Math.ceil(w.line.length/.125);ix++){const s=clampForTest(dir>0?ix*.125:w.line.length-ix*.125,0,w.line.length);for(const off of [-.18,0,.18]){const a=w.line.at(s,off),t=tiles[w.tileAt(a.x)],actual=shoot(t,a.x,a.z);assert(Number.isFinite(actual));assert(Math.abs(actual-heightOf(t,a.x,a.z))<1e-8);count++;}}assert(count>41000);
  function clampForTest(v,a,b){return Math.max(a,Math.min(b,v));}});
+
+test('both sides of both seams: equal resident set, ordered scene and collision under direct links or approach',async()=>{
+ const snap=w=>({pose:w.pose(),tiles:[...w.residentTiles()].map(t=>t.id),ids:[...w.features().keys()]});
+ const direct=async(s,offset,yaw=110)=>{const w=new TileWalk(m,r=>tiles[r.id]);restoreView(w,new URLSearchParams({s,offset,yaw}));w.schedule(w.facing());await w.settle();return w;};
+ for(const [edge,s0] of [[2400,311.721875],[2680,643.87418]])for(const side of [-1,1]){
+  const s=s0+side*5,dir=-side;
+  const reference=await direct(s,side*.6),w=await direct(s+side*105,side*.6);
+  while(Math.abs(w.s-s)>.000001){assert(w.step(Math.sign(dir)*Math.min(2,Math.abs(s-w.s))));await w.settle();}
+  assert.deepEqual(snap(w),snap(reference));
+  assert.equal(reference.loaded.size,2);
+  for(const x of [edge-.11,edge+.11]){
+   const z=w.pose().z;for(let k=-20;k<=20;k++)assert.equal(w.blocked(x,z+k*2.5),reference.blocked(x,z+k*2.5));
+  }
+  w.yaw+=180;w.schedule(w.facing());await w.settle();w.yaw-=180;
+  assert.deepEqual(snap(w),snap(reference));
+ }
+ const old=await direct(650,0);assert.equal(old.features().size,1031);
+});
+test('share/restore uses exact sideways pose and light; old and malformed links are safe',async()=>{
+ for(const offset of [-1.6,1.6]){
+  const w=await boot();restoreView(w,new URLSearchParams({s:454.882,offset,yaw:'110',light:'night'}));w.schedule();await w.settle();
+  assert.equal(w.offset,offset);
+  const r=await boot();const q=new URLSearchParams(shareView(w,true));restoreView(r,q);r.schedule();await r.settle();
+  assert.deepEqual(r.pose(),w.pose());assert.equal(r.day,false);assert.equal(q.get('nogl'),'1');
+ }
+ const w=await boot();restoreView(w,new URLSearchParams('s=650&yaw=110'));w.schedule();await w.settle();assert.equal(w.offset,0);assert.equal(w.features().size,1031);
+ restoreView(w,new URLSearchParams('s=NaN&yaw=Infinity&offset=-Infinity'));assert.equal(w.s,0);assert.equal(w.yaw,0);assert.equal(w.offset,0);assert.equal(w.day,true);
+ restoreView(w,new URLSearchParams('s=-4&yaw=-180&offset=999'));assert.equal(w.s,0);assert.equal(w.yaw,180);assert(w.offset<=1.6);
+});
+test('forward and lateral movement share the view direction and can retreat on both sides of each seam',async()=>{
+ for(const [edge,n] of [[2400,1],[2680,2]])for(const before of [2.5,-2.5]){
+  const forbidden=before>0?n-1:n,seed=before>0?edge+2:edge-2;
+  const w=new TileWalk(m,r=>r.id===forbidden?Promise.reject(Error('unavailable')):tiles[r.id]);
+  let s=0;while(w.line.at(s).x<seed)s+=.1;
+  w.s=s;w.yaw=before>0?180:0;w.schedule();await w.settle();
+  for(let i=0;i<22;i++)w.move(.22);const p=w.pose();
+  assert.equal(w.move(.22),false);assert.deepEqual(w.pose(),p);
+  w.yaw+=180;assert(w.move(.22));assert((w.s-p.s)*Math.sign(before)>0);
+  assert(Math.abs(w.s-p.s-.22*Math.sign(before))<1e-8);
+ }
+});
