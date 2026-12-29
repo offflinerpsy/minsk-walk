@@ -1,0 +1,173 @@
+{
+  "schema": "source tags excerpt, not full response",
+  "endpoint": "https://api.openstreetmap.org/api/0.6/map?bbox=27.544,53.8902,27.554,53.8968",
+  "license": "ODbL 1.0 · © OpenStreetMap contributors",
+  "responseSHA256": "169f25f55e61e3a6c9f4e175616214fc2628b26f7ae93c7ba8b2e1cf083df037",
+  "objects": {
+    "node": [
+      {
+        "id": "320718946",
+        "visible": "true",
+        "version": "28",
+        "changeset": "166552683",
+        "timestamp": "2025-05-21T06:52:53Z",
+        "user": "Reinkarnator",
+        "uid": "3091348",
+        "lat": "53.8913798",
+        "lon": "27.5501732",
+        "tags": {
+          "bench": "yes",
+          "highway": "bus_stop",
+          "name": "Вакзал",
+          "name:ru": "Вокзал",
+          "operator": "ГП \"Столичный транспорт и связь\"",
+          "public_transport": "platform",
+          "ref:minsktrans": "15894",
+          "shelter": "yes"
+        }
+      },
+      {
+        "id": "1574108949",
+        "visible": "true",
+        "version": "10",
+        "changeset": "136844243",
+        "timestamp": "2023-06-01T19:28:40Z",
+        "user": "::::",
+        "uid": "648920",
+        "lat": "53.8916274",
+        "lon": "27.5495264",
+        "tags": {}
+      },
+      {
+        "id": "5086754219",
+        "visible": "true",
+        "version": "16",
+        "changeset": "162304068",
+        "timestamp": "2025-02-09T07:56:01Z",
+        "user": "Refl_ex",
+        "uid": "3275506",
+        "lat": "53.8914974",
+        "lon": "27.5502346",
+        "tags": {
+          "bus": "yes",
+          "name": "Вакзал",
+          "name:ru": "Вокзал",
+          "operator": "ДП \"Сталічны транспарт і сувязь\"",
+          "public_transport": "stop_position",
+          "ref:minsktrans": "15894",
+          "trolleybus": "yes"
+        }
+      },
+      {
+        "id": "5137786385",
+        "visible": "true",
+        "version": "11",
+        "changeset": "162304068",
+        "timestamp": "2025-02-09T07:56:01Z",
+        "user": "Refl_ex",
+        "uid": "3275506",
+        "lat": "53.8913829",
+        "lon": "27.5508333",
+        "tags": {
+          "bus": "yes",
+          "name": "Вакзал",
+          "name:ru": "Вокзал",
+          "public_transport": "stop_position"
+        }
+      },
+      {
+        "id": "9529558873",
+        "visible": "true",
+        "version": "6",
+        "changeset": "166552683",
+        "timestamp": "2025-05-21T06:52:53Z",
+        "user": "Reinkarnator",
+        "uid": "3091348",
+        "lat": "53.8914159",
+        "lon": "27.5501944",
+        "tags": {}
+      }
+    ],
+    "way": [
+      {
+        "id": "524884107",
+        "visible": "true",
+        "version": "19",
+        "changeset": "187175641",
+        "timestamp": "2026-08-09T11:59:32Z",
+        "user": "HantDX",
+        "uid": "21865792",
+        "tags": {
+          "highway": "primary",
+          "lanes": "3",
+          "name": "Бабруйская вуліца",
+          "name:ru": "Бобруйская улица",
+          "oneway": "yes"
+        },
+        "nodes": [
+          "1574108951",
+          "5140044863",
+          "4781893283",
+          "1574108949",
+          "5086754219",
+          "5137786385",
+          "5107165307"
+        ]
+      },
+      {
+        "id": "1066668664",
+        "visible": "true",
+        "version": "5",
+        "changeset": "139085423",
+        "timestamp": "2023-07-27T12:51:04Z",
+        "user": "Yaroha",
+        "uid": "2050363",
+        "tags": {
+          "highway": "footway"
+        },
+        "nodes": [
+          "320718946",
+          "9529558873",
+          "5086754219"
+        ]
+      }
+    ],
+    "relation": [
+      {
+        "id": "9418654",
+        "visible": "true",
+        "version": "46",
+        "changeset": "172060953",
+        "timestamp": "2025-09-17T11:59:08Z",
+        "user": "HantDX",
+        "uid": "21865792",
+        "tags": {
+          "from": "Каменная горка-5",
+          "name": "Аўтобус №78 - Каменная горка-5 - Бабруйская",
+          "name:ru": "Автобус №78 - Каменная горка-5 - Бобруйская",
+          "operator": "ДП \"Сталічны транспарт і сувязь\"",
+          "ref": "78",
+          "route": "bus",
+          "to": "Бабруйская"
+        },
+        "stopPair": [
+          {
+            "type": "node",
+            "ref": "5086754219",
+            "role": "stop"
+          },
+          {
+            "type": "node",
+            "ref": "320718946",
+            "role": "platform"
+          },
+          {
+            "type": "way",
+            "ref": "524884107",
+            "role": ""
+          }
+        ]
+      }
+    ]
+  }
+}

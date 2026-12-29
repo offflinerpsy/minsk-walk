@@ -1,0 +1,311 @@
+{
+  "route": {
+    "stopped": [
+      -445.6046303274749,
+      1728.966476631135
+    ],
+    "motionAzimuthDeg": 107.58508261183849,
+    "laneOffsetMetres": 3.7,
+    "curbRelativeMetres": -1.55,
+    "bodyToCurbNominalGapMetres": 0.27500000000000013,
+    "minimumQueueCapsuleFromCurbMetres": 0.8699999999999999
+  },
+  "actualDemo": {
+    "seconds": 67.39318181818182,
+    "samplesAt50Hz": 3370,
+    "openDoorSamples": 1979,
+    "movingWithDoorsOpen": 0,
+    "completeDepartureSamples": 600,
+    "cycleChecks": [
+      {
+        "i": 0,
+        "phases": [
+          "approach",
+          "brake",
+          "opening",
+          "boarding",
+          "closing",
+          "departure",
+          "headway"
+        ]
+      },
+      {
+        "i": 1,
+        "phases": [
+          "approach",
+          "brake",
+          "opening",
+          "boarding",
+          "closing",
+          "departure",
+          "headway"
+        ]
+      }
+    ]
+  },
+  "cycles": [
+    {
+      "queuePerCycle": 4,
+      "secondsPerCycle": 36.42454545454545,
+      "samplesAt50Hz": 3643,
+      "openDoorSamples": 2252,
+      "motionWithDoorsOpen": 0,
+      "stationaryEvenOpening": true,
+      "waitPersonRoadPenetrationMetres": 0,
+      "passengerMinCenterSpacingMetres": 0.5499999999999302,
+      "lowerBoundTyreGapMetres": 1.5307499999999998,
+      "inboundSamples": 701,
+      "outboundSamples": 600,
+      "departureSamplesWithAllAboard": 600,
+      "phaseTrace": [
+        {
+          "firstSample": 0,
+          "phase": "approach",
+          "cycle": 0
+        },
+        {
+          "firstSample": 4.000000000000003,
+          "phase": "brake",
+          "cycle": 0
+        },
+        {
+          "firstSample": 7.019999999999938,
+          "phase": "opening",
+          "cycle": 0
+        },
+        {
+          "firstSample": 8.41999999999991,
+          "phase": "boarding",
+          "cycle": 0
+        },
+        {
+          "firstSample": 28.239999999999487,
+          "phase": "closing",
+          "cycle": 0
+        },
+        {
+          "firstSample": 29.53999999999946,
+          "phase": "departure",
+          "cycle": 0
+        },
+        {
+          "firstSample": 35.53999999999996,
+          "phase": "headway",
+          "cycle": 0
+        },
+        {
+          "firstSample": 0.015454545454645086,
+          "phase": "approach",
+          "cycle": 1
+        },
+        {
+          "firstSample": 4.01545454545527,
+          "phase": "brake",
+          "cycle": 1
+        },
+        {
+          "firstSample": 7.015454545455739,
+          "phase": "opening",
+          "cycle": 1
+        },
+        {
+          "firstSample": 8.415454545455958,
+          "phase": "boarding",
+          "cycle": 1
+        },
+        {
+          "firstSample": 28.235454545458822,
+          "phase": "closing",
+          "cycle": 1
+        },
+        {
+          "firstSample": 29.535454545458563,
+          "phase": "departure",
+          "cycle": 1
+        },
+        {
+          "firstSample": 35.53545454545737,
+          "phase": "headway",
+          "cycle": 1
+        }
+      ]
+    },
+    {
+      "queuePerCycle": 3,
+      "secondsPerCycle": 30.968636363636364,
+      "samplesAt50Hz": 3097,
+      "openDoorSamples": 1706,
+      "motionWithDoorsOpen": 0,
+      "stationaryEvenOpening": true,
+      "waitPersonRoadPenetrationMetres": 0,
+      "passengerMinCenterSpacingMetres": 0.5499999999999302,
+      "lowerBoundTyreGapMetres": 1.5307499999999998,
+      "inboundSamples": 701,
+      "outboundSamples": 600,
+      "departureSamplesWithAllAboard": 600,
+      "phaseTrace": [
+        {
+          "firstSample": 0,
+          "phase": "approach",
+          "cycle": 0
+        },
+        {
+          "firstSample": 4.000000000000003,
+          "phase": "brake",
+          "cycle": 0
+        },
+        {
+          "firstSample": 7.019999999999938,
+          "phase": "opening",
+          "cycle": 0
+        },
+        {
+          "firstSample": 8.41999999999991,
+          "phase": "boarding",
+          "cycle": 0
+        },
+        {
+          "firstSample": 22.779999999999603,
+          "phase": "closing",
+          "cycle": 0
+        },
+        {
+          "firstSample": 24.079999999999576,
+          "phase": "departure",
+          "cycle": 0
+        },
+        {
+          "firstSample": 30.079999999999448,
+          "phase": "headway",
+          "cycle": 0
+        },
+        {
+          "firstSample": 0.0113636363630647,
+          "phase": "approach",
+          "cycle": 1
+        },
+        {
+          "firstSample": 4.011363636363505,
+          "phase": "brake",
+          "cycle": 1
+        },
+        {
+          "firstSample": 7.011363636363974,
+          "phase": "opening",
+          "cycle": 1
+        },
+        {
+          "firstSample": 8.411363636364193,
+          "phase": "boarding",
+          "cycle": 1
+        },
+        {
+          "firstSample": 22.771363636366438,
+          "phase": "closing",
+          "cycle": 1
+        },
+        {
+          "firstSample": 24.07136363636664,
+          "phase": "departure",
+          "cycle": 1
+        },
+        {
+          "firstSample": 30.07136363636758,
+          "phase": "headway",
+          "cycle": 1
+        }
+      ]
+    },
+    {
+      "queuePerCycle": 6,
+      "secondsPerCycle": 50.54090909090908,
+      "samplesAt50Hz": 5055,
+      "openDoorSamples": 3664,
+      "motionWithDoorsOpen": 0,
+      "stationaryEvenOpening": true,
+      "waitPersonRoadPenetrationMetres": 0,
+      "passengerMinCenterSpacingMetres": 0.5499999999999302,
+      "lowerBoundTyreGapMetres": 1.5307499999999998,
+      "inboundSamples": 701,
+      "outboundSamples": 600,
+      "departureSamplesWithAllAboard": 600,
+      "phaseTrace": [
+        {
+          "firstSample": 0,
+          "phase": "approach",
+          "cycle": 0
+        },
+        {
+          "firstSample": 4.000000000000003,
+          "phase": "brake",
+          "cycle": 0
+        },
+        {
+          "firstSample": 7.019999999999938,
+          "phase": "opening",
+          "cycle": 0
+        },
+        {
+          "firstSample": 8.41999999999991,
+          "phase": "boarding",
+          "cycle": 0
+        },
+        {
+          "firstSample": 42.36000000000102,
+          "phase": "closing",
+          "cycle": 0
+        },
+        {
+          "firstSample": 43.660000000001226,
+          "phase": "departure",
+          "cycle": 0
+        },
+        {
+          "firstSample": 49.660000000002164,
+          "phase": "headway",
+          "cycle": 0
+        },
+        {
+          "firstSample": 0.019090909093222308,
+          "phase": "approach",
+          "cycle": 1
+        },
+        {
+          "firstSample": 4.019090909093848,
+          "phase": "brake",
+          "cycle": 1
+        },
+        {
+          "firstSample": 7.0190909090943165,
+          "phase": "opening",
+          "cycle": 1
+        },
+        {
+          "firstSample": 8.419090909094535,
+          "phase": "boarding",
+          "cycle": 1
+        },
+        {
+          "firstSample": 42.35909090908957,
+          "phase": "closing",
+          "cycle": 1
+        },
+        {
+          "firstSample": 43.659090909089315,
+          "phase": "departure",
+          "cycle": 1
+        },
+        {
+          "firstSample": 49.65909090908812,
+          "phase": "headway",
+          "cycle": 1
+        }
+      ]
+    }
+  ],
+  "referenceFiles": {
+    "moduleSHA256": "fe294efa4a26352dff927d473aec4585460d7621016175fee4040bf9132c264a",
+    "riderPoseSHA256": "44ff7d518e94644ca73719a243df62661d7f06075c06dbe4ad0779007cfabc8e",
+    "busBaseSHA256": "68fe994aa03e80738bcda8acf0ec4b22896e2222cc73ec4c3770f5fa2896df44"
+  }
+}
