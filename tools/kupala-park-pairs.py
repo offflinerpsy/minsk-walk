@@ -1,10 +1,10 @@
 """Assemble confirmed local scene cards and open images without stretching/cropping.
 Pair strips are a review aid: originals, limitations and pose remain in the catalogue."""
-import json
+import json,os
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
 root=Path(__file__).resolve().parents[1];v=json.loads((root/'data/visit-kupala-park.json').read_text());reg={r['photo']:r for r in json.loads((root/'docs/kupala-park-photos.json').read_text())}
-out=root/'docs/evidence/kupala-park/pairs';out.mkdir(exist_ok=True,parents=True)
+out=root/os.environ.get('KUPALA_EVIDENCE','docs/evidence/kupala-park')/'pairs';out.mkdir(exist_ok=True,parents=True)
 font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',13);head=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',17)
 for k,c in enumerate(v['views'],1):
  p=reg[c['match']]; W=320;H=206;sheet=Image.new('RGB',(W*2,(H+21)*2+56),'#162222');d=ImageDraw.Draw(sheet)

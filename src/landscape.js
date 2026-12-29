@@ -1,3 +1,4 @@
+import { bench as parkBench } from './kupalaParkLayout.js'
 import { installCurbs, roadHeight } from './curbs.js'
 import { lamps as parkFixtures, piers as parkPiers } from './kupalaParkLayout.js'
 import { cutStairs } from './underpassTerrain.js'
@@ -198,11 +199,13 @@ export function landscape(scene) {
     add(x, y + 0.85, z, 0.195, 0.075, 0.195, 0, iron)
   }
   for (let [x, z] of city.benches) {
-    if(x===598.1 && z===-2.2) continue
+    // Every source bench has a reserved random draw, including replacements.
+    // Otherwise one local bench shifts the orientation of all later instances.
+    const angle = r() * Math.PI
+    if (x === parkBench[0] && z === parkBench[1]) continue
     const y = roadHeight(x, z)
     const street = Math.hypot(x - 169, z - 747) < 22
     const close = street || Math.hypot(x + 60, z - 385) < 48 || Math.hypot(x + 144, z + 131) < 62
-    const angle = r() * Math.PI
     // The benches beside Lenina face the road. Keep the existing orientations
     // elsewhere, where the map usually only supplies a point.
     const a = street ? Math.PI - 0.91 : angle

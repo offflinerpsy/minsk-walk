@@ -8,9 +8,9 @@ export const locations = {
     1: [{ label: 'Памятник впереди', to: 2, at: [624, 194, 2.4] }],
     2: [{ label: 'Ближе к памятнику', to: 3, at: [628.3, 139.94, 2.8] }],
     3: [{ label: 'Вокруг поэта', to: 4, at: [628.3, 139.94, 2.2] }],
-    4: [{ label: 'К «Венку»', to: 5, at: [628.3, 139.94, 2.65] }],
+    4: [{ label: 'Плащ памятника', detail: true, at: [628.35509, 139.47743, 2.78510984] }],
     5: [{ label: 'За чашу', to: 6, at: [639.9, 39.8, 0.72] }],
-    6: [{ label: 'К берегу', to: 7, at: [598.1, -2.2, 0.64] }],
+    6: [{ label: 'Скамья', detail: true, at: [598.06141, -1.91250, .48616027416] }],
     7: [{ label: 'От берега', to: 8, at: [538, -91, 0.4] }],
     8: [{ label: 'Обратная аллея', to: 9, at: [548.1, 101.5, 3.0] }],
     9: [{ label: 'К началу', to: 1, at: [640.95, 236.52, 1.77] }],
@@ -70,7 +70,7 @@ export function projectSpot(v, spot, camera) {
   return point(spot.at ?? v.views[(spot.via ?? spot.to) - 1].pose.slice(3)).project(camera)
 }
 
-export function placeSpots(host, v, index, camera, choose) {
+export function placeSpots(host, v, index, camera, choose, compare) {
   host.replaceChildren()
   const spots = locations[v.id]?.[index + 1]
   if (!spots) return
@@ -108,12 +108,17 @@ export function placeSpots(host, v, index, camera, choose) {
     }
     b.style.left = labelX + 'px'
     b.style.top = y + 'px'
-    b.dataset.spot = s.to
-    b.setAttribute('aria-label', s.label + ' · ' + v.views[s.to - 1].title)
+    if (s.detail) {
+      b.dataset.detail = String(index + 1)
+      b.setAttribute('aria-label', s.label + ' · сравнить с фото')
+    } else {
+      b.dataset.spot = s.to
+      b.setAttribute('aria-label', s.label + ' · ' + v.views[s.to - 1].title)
+    }
     const label = document.createElement('span')
     label.textContent = s.label
     b.append(label)
-    b.onclick = () => choose(s.to - 1)
+    b.onclick = s.detail ? compare : () => choose(s.to - 1)
     host.append(b)
     used.push({ x, y })
   }

@@ -4,14 +4,20 @@ import { visits, pairedView, visitFor } from '../src/visitData.js'
 import { locations, projectSpot, stillLens } from '../src/visitSpots.js'
 
 for (const [id, scenes] of Object.entries(locations)) {
-  test(id + ' labels lead to valid views and sit inside the matching day / night frame', () => {
+  test(id + ' labels lead to a matched detail or valid view and sit within matching frames', () => {
     const v = visitFor(id)
     assert.ok(v)
     for (const [index, spots] of Object.entries(scenes)) {
       const lens = stillLens(v.views[index - 1].pose)
       for (const spot of spots) {
-        assert.ok(spot.label.length && v.views[spot.to - 1])
-        assert.notEqual(+index, spot.to)
+        assert.ok(spot.label.length)
+        if (spot.detail) {
+          assert.equal(spot.to, undefined)
+          assert.ok(spot.at && v.photos.some(p => p.photo === v.views[index - 1].match))
+        } else {
+          assert.ok(v.views[spot.to - 1])
+          assert.notEqual(+index, spot.to)
+        }
         const p = projectSpot(v, spot, lens)
         assert.ok(Math.abs(p.x) < 0.96 && Math.abs(p.y) < 0.94 && p.z > 0 && p.z < 1, spot.label)
         // Turning around must not place a clickable marker on the far side.

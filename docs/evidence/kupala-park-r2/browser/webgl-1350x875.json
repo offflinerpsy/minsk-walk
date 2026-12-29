@@ -1,0 +1,912 @@
+{
+  "width": 1350,
+  "height": 875,
+  "mode": "webgl",
+  "success": true,
+  "profiles": [
+    [
+      "day",
+      "День"
+    ],
+    [
+      "dusk",
+      "Закат"
+    ],
+    [
+      "night",
+      "Ночь"
+    ]
+  ],
+  "selectedViews": [
+    4,
+    6,
+    8
+  ],
+  "buildSha256": "95bbbe61755fda8dde34e6fe11cbc204b65fd8ef71bcb4397651cd7c68aa8f93",
+  "runs": [
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-park&angle=4#kupala-park",
+      "title": "От воды к проспекту",
+      "gl": true,
+      "look": [
+        -0.9929822087287903,
+        0.004055636934936047,
+        0.1181943416595459,
+        0,
+        0,
+        0.9994118213653564,
+        -0.03429311141371727,
+        0,
+        -0.11826390027999878,
+        -0.03405245020985603,
+        -0.9923981428146362,
+        0,
+        640.4405517578125,
+        -5.97395658493042,
+        32.660709381103516,
+        1
+      ],
+      "posErr": 9.670454552369664e-06,
+      "headingErr": 2.0363627291446176e-09,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-4.jpg",
+        "sha256": "07d3a1559bf0a36f9e47505b623fc00a67e2b9373503c314a3672999d59cc1e5",
+        "size": 130498
+      },
+      "sourceGeoURL": "https://www.openstreetmap.org/node/255410011",
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+      "photoMarker": "Край аллеи",
+      "subjectClearance": {
+        "point": [
+          459,
+          435
+        ],
+        "labelClearancePx": 48.140625,
+        "buttonCenterOffsetPx": 108,
+        "pointHasControl": false
+      },
+      "detailChain": {
+        "detail": 4,
+        "triggers": [
+          {
+            "input": "pointer",
+            "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+            "photo": "С парковой стороны на проспект",
+            "marker": "Край аллеи",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+            "screenshot": {
+              "file": "webgl-1350x875-day-detail-4.jpg",
+              "sha256": "6e2a1c7dfb2adfc551d99bb0a1617750ba1204345a2435bc1252b6d953a8b444",
+              "size": 126411
+            },
+            "returnScreenshot": {
+              "file": "webgl-1350x875-day-from-detail-4.jpg",
+              "sha256": "14476587e07e3aed3c1d6f951a4d1f31430667d190bc491442742672f035e56f",
+              "size": 130230
+            },
+            "returned": 4
+          },
+          {
+            "input": "Enter",
+            "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+            "photo": "С парковой стороны на проспект",
+            "marker": "Край аллеи",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+            "returned": 4
+          }
+        ],
+        "separateNext": 5
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+        "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+        "w": 299,
+        "h": 587
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": true
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-park&angle=6#kupala-park",
+      "title": "Скамья на тенистой развилке",
+      "gl": true,
+      "look": [
+        0.9569396376609802,
+        0.030808379873633385,
+        -0.28864747285842896,
+        0,
+        1.0408340855860843e-17,
+        0.9943521618843079,
+        0.10613077133893967,
+        0,
+        0.29028695821762085,
+        -0.10156074911355972,
+        0.9515350461006165,
+        0,
+        -571.7069702148438,
+        -23.21333122253418,
+        163.26409912109375,
+        1
+      ],
+      "posErr": 4.76089019023361e-06,
+      "headingErr": 4.3914146580681264e-10,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-6.jpg",
+        "sha256": "06ea02e0640b45d4bd7f74c38df00c99fb835540b4ce497c4c1539b22e19d76f",
+        "size": 157598
+      },
+      "sourceGeoURL": "https://www.openstreetmap.org/node/14098215175",
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+      "photoMarker": "Планки сиденья",
+      "subjectClearance": {
+        "point": [
+          462,
+          448
+        ],
+        "labelClearancePx": 74.84375,
+        "buttonCenterOffsetPx": 108,
+        "pointHasControl": false
+      },
+      "detailChain": {
+        "detail": 6,
+        "triggers": [
+          {
+            "input": "pointer",
+            "sha": "51f71ad4a560b6edde8322886d73db7b6268333c4b0b5cde16e1f17fbddd5c67",
+            "photo": "Деревянная скамья в парке: вид спереди слева",
+            "marker": "Планки сиденья",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+            "screenshot": {
+              "file": "webgl-1350x875-day-detail-6.jpg",
+              "sha256": "dd25328cbcabd7f5991a75be408d92fc90e7c63b30c3b1023b8c4ea2e7c2512a",
+              "size": 181676
+            },
+            "returnScreenshot": {
+              "file": "webgl-1350x875-day-from-detail-6.jpg",
+              "sha256": "9d2de1734305ca68cf83a279574f236a49a0ee4baf7d564472fe113b96ec93bf",
+              "size": 159185
+            },
+            "returned": 6
+          },
+          {
+            "input": "Enter",
+            "sha": "51f71ad4a560b6edde8322886d73db7b6268333c4b0b5cde16e1f17fbddd5c67",
+            "photo": "Деревянная скамья в парке: вид спереди слева",
+            "marker": "Планки сиденья",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+            "returned": 6
+          }
+        ],
+        "separateNext": 7
+      },
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+        "sha": "51f71ad4a560b6edde8322886d73db7b6268333c4b0b5cde16e1f17fbddd5c67",
+        "w": 1400,
+        "h": 933
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=kupala-park&angle=8#kupala-park",
+      "title": "Возвращение: поворот к музею",
+      "gl": true,
+      "look": [
+        0.7282000184059143,
+        0.02384241111576557,
+        0.6849498748779297,
+        0,
+        -3.469446951953614e-18,
+        0.9993947148323059,
+        -0.034787919372320175,
+        0,
+        -0.6853647232055664,
+        0.025332562625408173,
+        0.7277592420578003,
+        0,
+        -329.5618896484375,
+        -22.89111328125,
+        -472.3955383300781,
+        1
+      ],
+      "posErr": 2.4456792197499515e-05,
+      "headingErr": 0,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-day-view-8.jpg",
+        "sha256": "431b3a088d9b41f519141e0562b2c61fa0ac31c1fb0053ac1359c5c28807c530",
+        "size": 142767
+      },
+      "photoMarker": "Вход со стороны аллеи",
+      "subjectClearance": {
+        "point": [
+          459,
+          437
+        ],
+        "labelClearancePx": 50.140625,
+        "buttonCenterOffsetPx": 108,
+        "pointHasControl": false
+      },
+      "pin": 9,
+      "detailChain": {
+        "pin": 9,
+        "title": "Обратный подход к входу",
+        "photo": "photos/kupala-park.jpg",
+        "sha256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "input": "mouse",
+        "returned": 9
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+        "sha": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "w": 900,
+        "h": 432
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-park&time=dusk&angle=4#kupala-park",
+      "title": "От воды к проспекту",
+      "gl": true,
+      "look": [
+        -0.9929822087287903,
+        0.004055636934936047,
+        0.1181943416595459,
+        0,
+        0,
+        0.9994118213653564,
+        -0.03429311141371727,
+        0,
+        -0.11826390027999878,
+        -0.03405245020985603,
+        -0.9923981428146362,
+        0,
+        640.4405517578125,
+        -5.97395658493042,
+        32.660709381103516,
+        1
+      ],
+      "posErr": 9.670454552369664e-06,
+      "headingErr": 2.0363627291446176e-09,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "sourceGeoURL": "https://www.openstreetmap.org/node/255410011",
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+      "photoMarker": "Край аллеи",
+      "subjectClearance": {
+        "point": [
+          459,
+          435
+        ],
+        "labelClearancePx": 48.140625,
+        "buttonCenterOffsetPx": 108,
+        "pointHasControl": false
+      },
+      "detailChain": {
+        "detail": 4,
+        "triggers": [
+          {
+            "input": "pointer",
+            "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+            "photo": "С парковой стороны на проспект",
+            "marker": "Край аллеи",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+            "returned": 4
+          },
+          {
+            "input": "Enter",
+            "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+            "photo": "С парковой стороны на проспект",
+            "marker": "Край аллеи",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+            "returned": 4
+          }
+        ],
+        "separateNext": 5
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+        "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+        "w": 299,
+        "h": 587
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-park&time=dusk&angle=6#kupala-park",
+      "title": "Скамья на тенистой развилке",
+      "gl": true,
+      "look": [
+        0.9569396376609802,
+        0.030808379873633385,
+        -0.28864747285842896,
+        0,
+        1.0408340855860843e-17,
+        0.9943521618843079,
+        0.10613077133893967,
+        0,
+        0.29028695821762085,
+        -0.10156074911355972,
+        0.9515350461006165,
+        0,
+        -571.7069702148438,
+        -23.21333122253418,
+        163.26409912109375,
+        1
+      ],
+      "posErr": 4.76089019023361e-06,
+      "headingErr": 4.3914146580681264e-10,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-dusk-view-6.jpg",
+        "sha256": "356bc511199f4c678d52b70280f899652fe5e9086466060956d78ae42388e5c4",
+        "size": 143661
+      },
+      "sourceGeoURL": "https://www.openstreetmap.org/node/14098215175",
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+      "photoMarker": "Планки сиденья",
+      "subjectClearance": {
+        "point": [
+          462,
+          448
+        ],
+        "labelClearancePx": 74.84375,
+        "buttonCenterOffsetPx": 108,
+        "pointHasControl": false
+      },
+      "detailChain": {
+        "detail": 6,
+        "triggers": [
+          {
+            "input": "pointer",
+            "sha": "51f71ad4a560b6edde8322886d73db7b6268333c4b0b5cde16e1f17fbddd5c67",
+            "photo": "Деревянная скамья в парке: вид спереди слева",
+            "marker": "Планки сиденья",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+            "returned": 6
+          },
+          {
+            "input": "Enter",
+            "sha": "51f71ad4a560b6edde8322886d73db7b6268333c4b0b5cde16e1f17fbddd5c67",
+            "photo": "Деревянная скамья в парке: вид спереди слева",
+            "marker": "Планки сиденья",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+            "returned": 6
+          }
+        ],
+        "separateNext": 7
+      },
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+        "sha": "51f71ad4a560b6edde8322886d73db7b6268333c4b0b5cde16e1f17fbddd5c67",
+        "w": 1400,
+        "h": 933
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=kupala-park&time=dusk&angle=8#kupala-park",
+      "title": "Возвращение: поворот к музею",
+      "gl": true,
+      "look": [
+        0.7282000184059143,
+        0.02384241111576557,
+        0.6849498748779297,
+        0,
+        -3.469446951953614e-18,
+        0.9993947148323059,
+        -0.034787919372320175,
+        0,
+        -0.6853647232055664,
+        0.025332562625408173,
+        0.7277592420578003,
+        0,
+        -329.5618896484375,
+        -22.89111328125,
+        -472.3955383300781,
+        1
+      ],
+      "posErr": 2.4456792197499515e-05,
+      "headingErr": 0,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "photoMarker": "Вход со стороны аллеи",
+      "subjectClearance": {
+        "point": [
+          459,
+          437
+        ],
+        "labelClearancePx": 50.140625,
+        "buttonCenterOffsetPx": 108,
+        "pointHasControl": false
+      },
+      "pin": 9,
+      "detailChain": {
+        "pin": 9,
+        "title": "Обратный подход к входу",
+        "photo": "photos/kupala-park.jpg",
+        "sha256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "input": "mouse",
+        "returned": 9
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+        "sha": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "w": 900,
+        "h": 432
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 4,
+      "angle": 4,
+      "hash": "?visit=kupala-park&time=night&angle=4#kupala-park",
+      "title": "От воды к проспекту",
+      "gl": true,
+      "look": [
+        -0.9929822087287903,
+        0.004055636934936047,
+        0.1181943416595459,
+        0,
+        0,
+        0.9994118213653564,
+        -0.03429311141371727,
+        0,
+        -0.11826390027999878,
+        -0.03405245020985603,
+        -0.9923981428146362,
+        0,
+        640.4405517578125,
+        -5.97395658493042,
+        32.660709381103516,
+        1
+      ],
+      "posErr": 9.670454552369664e-06,
+      "headingErr": 2.0363627291446176e-09,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-4.jpg",
+        "sha256": "8432d5cfa70dd1cf8f1bec4fa6d33e1f760ed8e7d2224798a249645c5e419ce7",
+        "size": 103620
+      },
+      "sourceGeoURL": "https://www.openstreetmap.org/node/255410011",
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+      "photoMarker": "Край аллеи",
+      "subjectClearance": {
+        "point": [
+          459,
+          435
+        ],
+        "labelClearancePx": 48.140625,
+        "buttonCenterOffsetPx": 108,
+        "pointHasControl": false
+      },
+      "detailChain": {
+        "detail": 4,
+        "triggers": [
+          {
+            "input": "pointer",
+            "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+            "photo": "С парковой стороны на проспект",
+            "marker": "Край аллеи",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+            "screenshot": {
+              "file": "webgl-1350x875-night-detail-4.jpg",
+              "sha256": "ebfb4b9e700f126eef194510d337f8df6f6515a76131f6ac49749ad363e693f9",
+              "size": 122528
+            },
+            "returnScreenshot": {
+              "file": "webgl-1350x875-night-from-detail-4.jpg",
+              "sha256": "34ace5f49333ac94bd0a214a6a3960f4536b078469d064ca498472afd03e6666",
+              "size": 103082
+            },
+            "returned": 4
+          },
+          {
+            "input": "Enter",
+            "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+            "photo": "С парковой стороны на проспект",
+            "marker": "Край аллеи",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+            "returned": 4
+          }
+        ],
+        "separateNext": 5
+      },
+      "pin": 4,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+        "sha": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+        "w": 299,
+        "h": 587
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 6,
+      "angle": 6,
+      "hash": "?visit=kupala-park&time=night&angle=6#kupala-park",
+      "title": "Скамья на тенистой развилке",
+      "gl": true,
+      "look": [
+        0.9569396376609802,
+        0.030808379873633385,
+        -0.28864747285842896,
+        0,
+        1.0408340855860843e-17,
+        0.9943521618843079,
+        0.10613077133893967,
+        0,
+        0.29028695821762085,
+        -0.10156074911355972,
+        0.9515350461006165,
+        0,
+        -571.7069702148438,
+        -23.21333122253418,
+        163.26409912109375,
+        1
+      ],
+      "posErr": 4.76089019023361e-06,
+      "headingErr": 4.3914146580681264e-10,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-6.jpg",
+        "sha256": "7d4af6eeba05cc6bafd6becb41823cc5cdddf2df83105e84f80d46522a402a32",
+        "size": 117435
+      },
+      "sourceGeoURL": "https://www.openstreetmap.org/node/14098215175",
+      "motionReference": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+      "photoMarker": "Планки сиденья",
+      "subjectClearance": {
+        "point": [
+          462,
+          448
+        ],
+        "labelClearancePx": 74.84375,
+        "buttonCenterOffsetPx": 108,
+        "pointHasControl": false
+      },
+      "detailChain": {
+        "detail": 6,
+        "triggers": [
+          {
+            "input": "pointer",
+            "sha": "51f71ad4a560b6edde8322886d73db7b6268333c4b0b5cde16e1f17fbddd5c67",
+            "photo": "Деревянная скамья в парке: вид спереди слева",
+            "marker": "Планки сиденья",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+            "screenshot": {
+              "file": "webgl-1350x875-night-detail-6.jpg",
+              "sha256": "ffe96efeecbc2c7441e557f802a61034b2204014e03686cc34dd0c0aa49e3d64",
+              "size": 177263
+            },
+            "returnScreenshot": {
+              "file": "webgl-1350x875-night-from-detail-6.jpg",
+              "sha256": "692c7d410f05e105037bb7332c2f0a2c58d958a07275aa76e3cca7d57f4787dc",
+              "size": 117477
+            },
+            "returned": 6
+          },
+          {
+            "input": "Enter",
+            "sha": "51f71ad4a560b6edde8322886d73db7b6268333c4b0b5cde16e1f17fbddd5c67",
+            "photo": "Деревянная скамья в парке: вид спереди слева",
+            "marker": "Планки сиденья",
+            "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+            "online": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+            "returned": 6
+          }
+        ],
+        "separateNext": 7
+      },
+      "pin": 6,
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+        "sha": "51f71ad4a560b6edde8322886d73db7b6268333c4b0b5cde16e1f17fbddd5c67",
+        "w": 1400,
+        "h": 933
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    },
+    {
+      "i": 8,
+      "angle": 8,
+      "hash": "?visit=kupala-park&time=night&angle=8#kupala-park",
+      "title": "Возвращение: поворот к музею",
+      "gl": true,
+      "look": [
+        0.7282000184059143,
+        0.02384241111576557,
+        0.6849498748779297,
+        0,
+        -3.469446951953614e-18,
+        0.9993947148323059,
+        -0.034787919372320175,
+        0,
+        -0.6853647232055664,
+        0.025332562625408173,
+        0.7277592420578003,
+        0,
+        -329.5618896484375,
+        -22.89111328125,
+        -472.3955383300781,
+        1
+      ],
+      "posErr": 2.4456792197499515e-05,
+      "headingErr": 0,
+      "image": null,
+      "overflow": false,
+      "pins": 1,
+      "shot": {
+        "file": "webgl-1350x875-night-view-8.jpg",
+        "sha256": "0e39f1adf058dd886a71223549758806f968a56dde41094988a1bbd951e23305",
+        "size": 114186
+      },
+      "photoMarker": "Вход со стороны аллеи",
+      "subjectClearance": {
+        "point": [
+          459,
+          437
+        ],
+        "labelClearancePx": 50.140625,
+        "buttonCenterOffsetPx": 108,
+        "pointHasControl": false
+      },
+      "pin": 9,
+      "detailChain": {
+        "pin": 9,
+        "title": "Обратный подход к входу",
+        "photo": "photos/kupala-park.jpg",
+        "sha256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+        "input": "mouse",
+        "returned": 9
+      },
+      "photo": {
+        "src": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+        "sha": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+        "w": 900,
+        "h": 432
+      },
+      "sameAngle": true,
+      "exactUserViewRestoration": false
+    }
+  ],
+  "errors": [],
+  "method": "Real offline build in Chromium. WebGL loop is stepped for deterministic input and GPU camera matrices, not device FPS.",
+  "engine": "159.0.8154.112",
+  "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+  "firstRouteInteractiveMs": 50087.10000000056,
+  "junctionXZ": [
+    564.1,
+    118.5
+  ],
+  "measuredJunctionBeforeXZ": [
+    564.1000109733734,
+    118.4999927985092
+  ],
+  "junctionBeforeScreenshot": {
+    "file": "webgl-1350x875-museum-junction-before.jpg",
+    "sha256": "fd619d25d232de2bde83a65a072a31b0429414417d178f978c1415e7b4ff4642",
+    "size": 132884
+  },
+  "routeBefore": {
+    "url": "?walk=kupala-park&metres=686.1#kupala-park",
+    "d": 686.069479030144,
+    "phase": null,
+    "step": "Остановка 8 из 10",
+    "matrix": [
+      0.8026303052902222,
+      -0.005490528419613838,
+      0.5964515805244446,
+      0,
+      -8.673617379884035e-19,
+      0.9999576210975647,
+      0.009204930625855923,
+      0,
+      -0.5964768528938293,
+      -0.007388156373053789,
+      0.8025962710380554,
+      0,
+      -382.08123779296875,
+      -2.47062349319458,
+      -431.62530517578125,
+      1
+    ]
+  },
+  "routeAfter": {
+    "url": "?walk=kupala-park&metres=686.1#kupala-park",
+    "d": 686.069479030144,
+    "phase": null,
+    "step": "Остановка 8 из 10",
+    "matrix": [
+      0.8026303052902222,
+      -0.005490528419613838,
+      0.5964515805244446,
+      0,
+      -8.673617379884035e-19,
+      0.9999576210975647,
+      0.009204930625855923,
+      0,
+      -0.5964768528938293,
+      -0.007388156373053789,
+      0.8025962710380554,
+      0,
+      -382.08123779296875,
+      -2.47062349319458,
+      -431.62530517578125,
+      1
+    ]
+  },
+  "measuredJunctionAfterXZ": [
+    564.1000109733734,
+    118.4999927985092
+  ],
+  "junctionAfterScreenshot": {
+    "file": "webgl-1350x875-museum-junction-after.jpg",
+    "sha256": "d3ceb7296ca6a4623db8b7e1310d75f61e23671bf14cac9c9e7c02c73bf4202f",
+    "size": 132854
+  },
+  "rotatedAndReturned": true,
+  "atlasAndSearch": {
+    "profile": [
+      1350,
+      875,
+      "webgl"
+    ],
+    "buildSHA256": "95bbbe61755fda8dde34e6fe11cbc204b65fd8ef71bcb4397651cd7c68aa8f93",
+    "stops": [
+      {
+        "stop": 1,
+        "screenXY": [
+          792.02,
+          780.0
+        ],
+        "target": "bigmap",
+        "metres": 0.0,
+        "caption": "ОСТАНОВКА 1 ИЗ 10"
+      },
+      {
+        "stop": 2,
+        "screenXY": [
+          799.79,
+          695.12
+        ],
+        "target": "bigmap",
+        "metres": 38.1081479333962,
+        "caption": "ОСТАНОВКА 2 ИЗ 10"
+      },
+      {
+        "stop": 3,
+        "screenXY": [
+          832.29,
+          593.26
+        ],
+        "target": "bigmap",
+        "metres": 85.9099522926461,
+        "caption": "ОСТАНОВКА 3 ИЗ 10"
+      },
+      {
+        "stop": 4,
+        "screenXY": [
+          818.55,
+          488.78
+        ],
+        "target": "bigmap",
+        "metres": 133.991079742631,
+        "caption": "ОСТАНОВКА 4 ИЗ 10"
+      },
+      {
+        "stop": 5,
+        "screenXY": [
+          812.94,
+          364.3
+        ],
+        "target": "bigmap",
+        "metres": 198.910021402237,
+        "caption": "ОСТАНОВКА 5 ИЗ 10"
+      },
+      {
+        "stop": 6,
+        "screenXY": [
+          735.39,
+          265.78
+        ],
+        "target": "bigmap",
+        "metres": 274.071574970275,
+        "caption": "ОСТАНОВКА 6 ИЗ 10"
+      },
+      {
+        "stop": 7,
+        "screenXY": [
+          648.02,
+          95.0
+        ],
+        "target": "bigmap",
+        "metres": 359.94491335149,
+        "caption": "ОСТАНОВКА 7 ИЗ 10"
+      },
+      {
+        "stop": 8,
+        "screenXY": [
+          666.43,
+          512.38
+        ],
+        "target": "bigmap",
+        "metres": 686.069479030144,
+        "caption": "ОСТАНОВКА 8 ИЗ 10"
+      },
+      {
+        "stop": 9,
+        "screenXY": [
+          930.59,
+          697.49
+        ],
+        "target": "bigmap",
+        "metres": 854.724655099473,
+        "caption": "ОСТАНОВКА 9 ИЗ 10"
+      },
+      {
+        "stop": 10,
+        "screenXY": [
+          792.02,
+          780.0
+        ],
+        "target": "bigmap",
+        "metres": 929.757682394831,
+        "caption": "ОСТАНОВКА 10 ИЗ 10"
+      }
+    ],
+    "searchSelection": "Парк Янки Купалы",
+    "routeAfterSearch": "#kupala-park"
+  }
+}

@@ -626,6 +626,7 @@ body.vWide {
   gap: 6px;
   flex: auto;
 }
+#vContinue[hidden] { display: none; }
 .vActions button svg {
   width: 18px;
 }
@@ -871,7 +872,8 @@ body.vWide {
   .vActions button {
     gap: 4px;
   }
-  .vActions button svg {
+  #vContinue[hidden] { display: none; }
+.vActions button svg {
     width: 16px;
   }
   .vHeading h1 {

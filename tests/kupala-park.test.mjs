@@ -10,7 +10,7 @@ import { pass, ground, surface, project, inRiver } from '../src/geo.js'
 import { visitFor } from '../src/visitData.js'
 const read=p=>JSON.parse(readFileSync(new URL('../'+p,import.meta.url)))
 const dataset=read('data/kupala-park-walk.json'),o=read('docs/evidence/kupala-park/osm-route-extract.json')
-const tr=tracks.find(t=>t.key==='kupala-park'),v=visitFor(tr.key), joins=read('docs/evidence/kupala-park/route-sources.json')
+const tr=tracks.find(t=>t.key==='kupala-park'),v=visitFor(tr.key), joins=read('docs/evidence/kupala-park-r2/route-sources.json')
 test('55 source nodes and 54 adjacent segments on mapped pedestrian ways, no straight-line shortcuts',()=>{
  assert.equal(dataset.sourceWays.length,54);assert.equal(dataset.sourceNodes.length,55)
  for(const [i,id] of dataset.sourceWays.entries()){
@@ -104,4 +104,20 @@ test('Museum junction sights the two-storey southeast front; its mapped way is n
  const view=v.views[7].pose;assert.deepEqual(view.slice(0,2),[564.1,118.5])
  const [x,z]=world(0,0),dx=x-view[0],dz=z-view[1],ax=view[3]-view[0],az=view[4]-view[1]
  assert.ok((ax*dx+az*dz)/(Math.hypot(ax,az)*Math.hypot(dx,dz))>.998)
+})
+
+test('Park detail pins hit a wooden seat slat and the back of the bronze cloak rather than empty air', async()=>{
+ const {locations,stillLens}=await import('../src/visitSpots.js')
+ const g=new Scene();installKupalaPark(g);g.updateMatrixWorld(true)
+ for(const [number,name] of [[4,'kupala-park-515449'],[6,'kupala-park-955f3a']]){
+  const pin=locations[tr.key][number][0]
+  assert.equal(pin.detail,true);assert.equal(pin.to,undefined)
+  const [x,z,h]=pin.at,p=new Vector3(x,ground(x,z)+h,z)
+  const eye=stillLens(v.views[number-1].pose).position
+  const ray=new Raycaster(eye,p.clone().sub(eye).normalize())
+  const hit=ray.intersectObjects(g.children)[0]
+  assert.equal(hit.object.name,name);assert.ok(hit.point.distanceTo(p)<.004)
+ }
+ assert.equal(v.views[5].match,'gallery/kupala-bench.jpg')
+ assert.match(v.sources[v.views[5].source].url,/14098215175$/)
 })

@@ -3,8 +3,8 @@ from pathlib import Path
 from hashlib import sha256
 from PIL import Image,ImageDraw,ImageOps,ImageStat,ImageChops
 from statistics import median
-import json
-root=Path(__file__).resolve().parents[1]; output=root/'docs/evidence/kupala-park'; arr=[]
+import json,os
+root=Path(__file__).resolve().parents[1]; output=root/os.environ.get('KUPALA_EVIDENCE','docs/evidence/kupala-park'); arr=[]
 Q=[('day',''),('dusk','-dusk'),('night','-night')]
 for i in range(1,10):
  row={'view':i,'files':{}}

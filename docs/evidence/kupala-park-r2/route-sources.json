@@ -1,0 +1,259 @@
+{
+  "source": "OpenStreetMap contributors · ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright",
+  "nodesAndWays": "../../../data/kupala-park-walk.json",
+  "joins": [
+    {
+      "peer": 75,
+      "node": "378828710",
+      "wgs84": [
+        53.9048603,
+        27.5664406
+      ],
+      "xz": [
+        620.24742,
+        238.14861
+      ],
+      "level": 0,
+      "url": "https://www.openstreetmap.org/node/378828710"
+    },
+    {
+      "peer": 77,
+      "node": "378828542",
+      "wgs84": [
+        53.906530099,
+        27.566582953
+      ],
+      "xz": [
+        629.6,
+        52.3
+      ],
+      "level": 0,
+      "url": "https://www.openstreetmap.org/node/378828542"
+    },
+    {
+      "peer": 78,
+      "node": "378828709",
+      "wgs84": [
+        53.90593531,
+        27.565585997
+      ],
+      "xz": [
+        564.1,
+        118.5
+      ],
+      "level": 0,
+      "url": "https://www.openstreetmap.org/node/378828709"
+    }
+  ],
+  "cameras": [
+    {
+      "view": 1,
+      "url": "?visit=kupala-park&angle=1#kupala-park",
+      "positionWgs84": [
+        53.9048603,
+        27.5664406
+      ],
+      "targetWgs84": [
+        53.905256963,
+        27.566497717
+      ],
+      "pose": [
+        620.24742,
+        238.14861,
+        1.77,
+        624,
+        194,
+        2.4
+      ],
+      "bearing": 4.86,
+      "offlinePhoto": "photos/kupala-park.jpg",
+      "referenceOnly": true
+    },
+    {
+      "view": 2,
+      "url": "?visit=kupala-park&angle=2#kupala-park",
+      "positionWgs84": [
+        53.905201258,
+        27.566493455
+      ],
+      "targetWgs84": [
+        53.905742677,
+        27.566563166
+      ],
+      "pose": [
+        623.72,
+        200.2,
+        1.77,
+        628.3,
+        139.94,
+        2.8
+      ],
+      "bearing": 4.35,
+      "offlinePhoto": "gallery/kupala-granite.jpg",
+      "referenceOnly": true
+    },
+    {
+      "view": 3,
+      "url": "?visit=kupala-park&angle=3#kupala-park",
+      "positionWgs84": [
+        53.905610422,
+        27.566714612
+      ],
+      "targetWgs84": [
+        53.905742677,
+        27.566563166
+      ],
+      "pose": [
+        638.25,
+        154.66,
+        1.77,
+        628.3,
+        139.94,
+        2.2
+      ],
+      "bearing": 325.94,
+      "offlinePhoto": "gallery/kupala-profile-edge.jpg",
+      "referenceOnly": true
+    },
+    {
+      "view": 4,
+      "url": "?visit=kupala-park&angle=4#kupala-park",
+      "positionWgs84": [
+        53.906030099,
+        27.566621157
+      ],
+      "targetWgs84": [
+        53.905742677,
+        27.566563166
+      ],
+      "pose": [
+        632.11,
+        107.95,
+        1.77,
+        628.3,
+        139.94,
+        2.65
+      ],
+      "bearing": 186.79,
+      "offlinePhoto": "gallery/kupala-reverse.jpg",
+      "referenceOnly": true
+    },
+    {
+      "view": 5,
+      "url": "?visit=kupala-park&angle=5#kupala-park",
+      "positionWgs84": [
+        53.906530099,
+        27.566582953
+      ],
+      "targetWgs84": [
+        53.906642408,
+        27.566739726
+      ],
+      "pose": [
+        629.6,
+        52.3,
+        1.77,
+        639.9,
+        39.8,
+        0.72
+      ],
+      "bearing": 39.49,
+      "offlinePhoto": "gallery/kupala-fountain-junction.jpg",
+      "referenceOnly": false
+    },
+    {
+      "view": 6,
+      "url": "?visit=kupala-park&angle=6#kupala-park",
+      "positionWgs84": [
+        53.906925876,
+        27.566055251
+      ],
+      "targetWgs84": [
+        53.907019766,
+        27.566103501
+      ],
+      "pose": [
+        594.93,
+        8.25,
+        1.77,
+        598.1,
+        -2.2,
+        0.64
+      ],
+      "bearing": 16.88,
+      "offlinePhoto": "gallery/kupala-bench.jpg",
+      "referenceOnly": true,
+      "provenance": "Скамья: OSM v1 node 14098215175; фото Homoatrox — передне-боковой ориентир, не снимок гарантированно той же лавки."
+    },
+    {
+      "view": 7,
+      "url": "?visit=kupala-park&angle=7#kupala-park",
+      "positionWgs84": [
+        53.90761186,
+        27.565460731
+      ],
+      "targetWgs84": [
+        53.90781761,
+        27.565188737
+      ],
+      "pose": [
+        555.87,
+        -68.1,
+        1.77,
+        538,
+        -91,
+        0.4
+      ],
+      "bearing": 322.03,
+      "offlinePhoto": "gallery/kupala-water.jpg",
+      "referenceOnly": true
+    },
+    {
+      "view": 8,
+      "url": "?visit=kupala-park&angle=8#kupala-park",
+      "positionWgs84": [
+        53.90593531,
+        27.565585997
+      ],
+      "targetWgs84": [
+        53.90608805,
+        27.565342466
+      ],
+      "pose": [
+        564.1,
+        118.5,
+        1.77,
+        548.1,
+        101.5,
+        3.0
+      ],
+      "bearing": 316.74,
+      "offlinePhoto": "gallery/kupala-museum-junction.jpg",
+      "referenceOnly": false
+    },
+    {
+      "view": 9,
+      "url": "?visit=kupala-park&angle=9#kupala-park",
+      "positionWgs84": [
+        53.905191734,
+        27.567383562
+      ],
+      "targetWgs84": [
+        53.904874933,
+        27.566755708
+      ],
+      "pose": [
+        682.2,
+        201.26,
+        1.77,
+        640.95,
+        236.52,
+        1.77
+      ],
+      "bearing": 229.48,
+      "offlinePhoto": "photos/kupala-park.jpg",
+      "referenceOnly": true
+    }
+  ]
+}

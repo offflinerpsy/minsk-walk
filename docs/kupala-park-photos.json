@@ -175,5 +175,22 @@
     "cameraDate": "16 February 2006, 12:24",
     "processing": "Нижний правый фрагмент открытого снимка; x54–98%, y66–89% на предварительном JPG Commons, JPEG. Сама фигура не воспроизводится.",
     "sha256": "308a7a171412129db145da704b9c1e86816e9b17c2dc6db06d5d318b2e77e040"
+  },
+  {
+    "id": "kupala-bench",
+    "photo": "gallery/kupala-bench.jpg",
+    "title": "Деревянная скамья в парке: вид спереди слева",
+    "alt": "Деревянные планки и две чугунные боковины; слева урна, справа клумба.",
+    "caption": "Деревянные планки и две чугунные боковины. Homoatrox, 16.11.2019, 14:05. Точка съёмки не геопривязана; это сопоставимый тип, не опознание лавки по номеру карты.",
+    "credit": "Homoatrox",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+    "year": 2019,
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Park_Janki_Kupaly_%28Minsk%29_p04.jpg",
+    "cameraDate": "16 November 2019, 14:05",
+    "processing": "Уменьшение 5472×3648 до 1400×933, без кадрирования/ретуши. Передний левый угол, GPS не указан.",
+    "sha256": "51f71ad4a560b6edde8322886d73db7b6268333c4b0b5cde16e1f17fbddd5c67",
+    "originalSha256": "a754428cb56dfa0940b4512819b336ee2ebaa3409b29bab25d09de48a9b3f9c7"
   }
 ]

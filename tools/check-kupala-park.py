@@ -11,10 +11,12 @@ root=Path(__file__).resolve().parents[1]
 build=root/os.environ.get("KUPALA_BUILD","dist/index.html")
 w=int(sys.argv[2]);h={390:844,1350:875}[w];live=sys.argv[3]=='webgl'
 dayonly='day-only' in sys.argv[4:]
+focused='r2-targets' in sys.argv[4:]
+selected=(4,6,8) if focused else tuple(range(1,10))
 mesa=live and 'mesa' in sys.argv[4:]
 mode=sys.argv[3];phase_set=[('day','День')] if dayonly else [('day','День'),('dusk','Закат'),('night','Ночь')]
-dump=root/'docs/evidence/kupala-park/browser';dump.mkdir(exist_ok=True,parents=True)
-D={'width':w,'height':h,'mode':mode,'success':False,'profiles':phase_set,'buildSha256':hashlib.sha256(build.read_bytes()).hexdigest(),'runs':[],'errors':[]}
+dump=root/os.environ.get('KUPALA_EVIDENCE','docs/evidence/kupala-park')/'browser';dump.mkdir(exist_ok=True,parents=True)
+D={'width':w,'height':h,'mode':mode,'success':False,'profiles':phase_set,'selectedViews':selected,'buildSha256':hashlib.sha256(build.read_bytes()).hexdigest(),'runs':[],'errors':[]}
 data=json.loads((root/'data/visit-kupala-park.json').read_text());photos=json.loads((root/'docs/kupala-park-photos.json').read_text());by={i['photo']:i for i in photos}
 probe="""(()=>{const P=WebGL2RenderingContext.prototype,L=new WeakMap(),VP=new WeakMap(),g=P.getUniformLocation,z=P.viewport,m=P.uniformMatrix4fv;
  P.getUniformLocation=function(a,n){let o=g.call(this,a,n);if(o&&n==='viewMatrix')L.set(o,n);return o};
@@ -67,9 +69,10 @@ def run():
   assert page.evaluate("document.body.classList.contains('live')")==live
   D['engine']=b.version
   D['renderer']=page.evaluate('''()=>{const c=document.getElementById('world'),g=c?.getContext('webgl2'),e=g?.getExtension('WEBGL_debug_renderer_info');return e ? g.getParameter(e.UNMASKED_RENDERER_WEBGL) : null}''') if live else None
+  junction=686.0694790301436
   if live:
    D['firstRouteInteractiveMs']=page.evaluate('performance.now()')
-   if w==390:
+   if w==390 and not focused:
     segments=[]
     for lab,start in [('sun',51.5),('canopy',264.0),('shore',346.0)]:
      page.evaluate("m=>{const s=Q.k('trailBar');s.value=m;s.dispatchEvent(new Event('input'));Q.k('trailPlay').click()}",start)
@@ -81,22 +84,33 @@ def run():
      page.evaluate("Q.k('trailPlay').click()")
      segments.append({'name':lab,'startMetres':start,'frames':frames})
     D['ordinaryApproachSamples']=segments
-   page.evaluate("()=>{let s=Q.k('trailBar');s.value='91.34';s.dispatchEvent(new Event('input'))}")
+   page.evaluate("m=>{let s=Q.k('trailBar');s.value=m;s.dispatchEvent(new Event('input'))}",junction)
    old=page.evaluate("async()=>{await Q.frame();return Q.route()}")
    drag(page,'world')
    before=page.evaluate("async()=>{await Q.frame();return Q.route()}")
-   assert not same(old['matrix'],before['matrix'],.001) and abs(before['d']-91.34)<1e-5,(old,before)
+   assert not same(old['matrix'],before['matrix'],.001) and abs(before['d']-junction)<1e-5,(old,before)
   else:
-   page.locator('#trailNext').click();page.locator('#trailNext').click()
+   for _ in range(7):click('#trailNext')
    before=page.evaluate("async()=>{const r=Q.route(),s=Q.k('still');await s.decode();return {...r,tile:await Q.digest(s.src)}}")
-   assert before['d']>0
+  assert abs(before['d']-junction)<1e-7 and '8' in before['step'],before
+  D['junctionXZ']=[564.1,118.5]
+  if live:
+   def fromMatrix(m):return [-sum(m[i+j]*m[12+j] for j in range(3)) for i in (0,8)]
+   def atJunction(m):
+    point=fromMatrix(m)
+    assert max(abs(x-y) for x,y in zip(point,D['junctionXZ']))<.001,point
+    return point
+   D['measuredJunctionBeforeXZ']=atJunction(before['matrix'])
+  else:assert before['tile']==sha('visits/kupala-park-8.webp')
+  D['junctionBeforeScreenshot']=record(page,'museum-junction-before')
   D['routeBefore']=before
   click('#trailPhoto');click('#openVisit')
   page.locator('#vCounter').wait_for()
   assert page.evaluate("new URL(location.href).searchParams.get('visit')")=='kupala-park'
   for phase,tag in phase_set:
    page.evaluate("""tag=>{for(let i=0;i<4&&!Q.k('vTime').title.includes(tag);i++)Q.k('vTime').click();if(!Q.k('vTime').title.includes(tag))throw Error(tag)}""",tag)
-   for i,view in enumerate(data['views'],1):
+   for i in selected:
+    view=data['views'][i-1]
     page.evaluate("i=>Q.cam(i)",i)
     before_view=page.evaluate("""async([i,gl,x,z,targetX,targetZ])=>{
       const {k,digest}=Q
@@ -117,7 +131,7 @@ def run():
     else:assert before_view['image']==sha(f"visits/kupala-park-{i}{'-night' if phase=='night' else '-dusk' if phase=='dusk' else ''}.webp")
     if phase!='dusk' or i in (1,5,6,7):before_view['shot']=record(page,phase+'-view-'+str(i))
     manual=None
-    if i==3 and phase=='day':
+    if i==(4 if focused else 3) and phase=='day':
      if live:
       drag(page,'vFrame')
       manual=page.evaluate("async()=>{await Q.frame();return window.__view?.slice()}")
@@ -130,6 +144,10 @@ def run():
      ref=page.locator('#vViewReference a')
      assert ref.count()==1 and ('нужна сеть' in page.locator('#vViewReference').inner_text())
      assert ref.get_attribute('href')==view['reference']['url']
+     if i in (4,6):
+      fact=page.locator('#vViewFact a')
+      assert fact.is_visible() and fact.get_attribute('href')==data['sources'][view['source']]['url']
+      before_view['sourceGeoURL']=fact.get_attribute('href')
      before_view['motionReference']=ref.get_attribute('href')
     # Click the actual button (with touch-sized layout at 390 px), read the
     # displayed image checksum and credited original, then hit the return.
@@ -151,25 +169,50 @@ def run():
     if not pins.count():
      D.setdefault('pinMiss',[]).append([phase,i])
     else:
-     pin=pins.first;to=int(pin.get_attribute('data-spot'))
+     pin=pins.first;detail=pin.get_attribute('data-detail');to=i if detail else int(pin.get_attribute('data-spot'))
      hit=pin.evaluate("""e=>{const r=e.getBoundingClientRect();return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===e}""")
      assert hit,(phase,i,to)
      clearance=pin.evaluate("""e=>{const a=e.parentNode.getBoundingClientRect(),px=a.x+Number(e.dataset.subjectX),py=a.y+Number(e.dataset.subjectY),r=e.getBoundingClientRect(),t=e.querySelector('span').getBoundingClientRect(),dx=Math.max(t.left-px,0,px-t.right);return {point:[px,py],labelClearancePx:dx,buttonCenterOffsetPx:Math.abs((r.left+r.right)/2-px),pointHasControl:!!document.elementFromPoint(px,py)?.closest('.vSpot')}}""")
      assert not clearance['pointHasControl'] and clearance['labelClearancePx']>=9 and clearance['buttonCenterOffsetPx']>=65,clearance
      before_view['subjectClearance']=clearance
-     pointer(pin)
-     assert page.evaluate('Q.angle()')==to
-     page.evaluate("i=>Q.cam(i)",i);page.locator('#vSpots button').first.evaluate('(e)=>e.focus()');page.keyboard.press('Enter')
-     assert page.evaluate('Q.angle()')==to
-     before_view['pin']=to
-     if i in (5,6,7,8,9):
-      # Exercise the actual on-screen destination, its *own* comparison and
-      # return. A target view number alone did not catch the original mistake.
-      expected=data['views'][to-1]; assert page.locator('#vTitle').inner_text()==expected['title']
-      pointer(page.locator('#vPair')); image_info=page.locator('#vImage').evaluate('async e=>{await e.decode(); return Q.digest(e.src)}')
-      assert image_info==sha(expected.get('locator',{}).get('photo',expected['match']))
-      pointer(page.locator('#vReturn'));assert page.evaluate('Q.angle()')==to
-      before_view['detailChain']={'pin':to,'title':expected['title'],'photo':expected.get('locator',{}).get('photo',expected['match']),'sha256':image_info,'input':'touch' if w==390 else 'mouse','returned':to}
+     if detail:
+      assert int(detail)==i and i in (4,6) and pin.get_attribute('data-spot') is None
+      before_detail=page.evaluate("async()=>{await Q.frame();return{angle:Q.angle(),hash:location.search+location.hash,look:window.__view?.slice(),transform:Q.k('vImage').style.transform}}")
+      triggers=[]
+      for method in ('pointer','Enter'):
+       pin=page.locator('#vSpots button[data-detail]')
+       if method=='pointer':pointer(pin)
+       else:pin.evaluate('(e)=>e.focus()');page.keyboard.press('Enter')
+       assert page.locator('#vReturn').is_visible(),(phase,i,method)
+       assert not page.locator('#vSpots button').count()
+       close=page.evaluate("""async()=>{const j=Q.k('vImage');await j.decode();return {sha:await Q.digest(j.src),photo:Q.k('vTitle').textContent,marker:Q.k('vPhotoMark').textContent,source:Q.k('vCredit').querySelector('a').href,online:[...Q.k('vCredit').querySelectorAll('a')].at(-1)?.href}}""")
+       assert close['sha']==sha(view['match']) and unquote(close['source'])==unquote(by[view['match']]['source']) and close['marker']==view['photoMarker']['label'],(i,close)
+       assert unquote(close['online'])==unquote(view['reference']['url'])
+       if phase in ('day','night') and method=='pointer':close['screenshot']=record(page,phase+'-detail-'+str(i))
+       pointer(page.locator('#vReturn'))
+       back=page.evaluate("async()=>{await Q.frame();return{angle:Q.angle(),hash:location.search+location.hash,look:window.__view?.slice(),transform:Q.k('vImage').style.transform}}")
+       assert back['angle']==i and back['hash']==before_detail['hash']
+       assert same(before_detail['look'],back['look']) if live else back['transform']==before_detail['transform'],(phase,i,back,before_detail)
+       if phase in ('day','night') and method=='pointer':close['returnScreenshot']=record(page,phase+'-from-detail-'+str(i))
+       triggers.append({'input':method,**close,'returned':i})
+      nav=page.locator('#vContinue')
+      assert nav.is_visible() and 'Далее:' in nav.inner_text() and nav.evaluate("e=>e.closest('#vSpots')===null")
+      pointer(nav); assert page.evaluate('Q.angle()')==i+1
+      before_view['detailChain']={'detail':i,'triggers':triggers,'separateNext':i+1}
+      before_view['pin']=i
+     else:
+      assert not page.locator('#vContinue').is_visible()
+      pointer(pin)
+      assert page.evaluate('Q.angle()')==to
+      page.evaluate("i=>Q.cam(i)",i);page.locator('#vSpots button').first.evaluate('(e)=>e.focus()');page.keyboard.press('Enter')
+      assert page.evaluate('Q.angle()')==to
+      before_view['pin']=to
+      if i in (5,7,8,9):
+       expected=data['views'][to-1]; assert page.locator('#vTitle').inner_text()==expected['title']
+       pointer(page.locator('#vPair')); image_info=page.locator('#vImage').evaluate('async e=>{await e.decode(); return Q.digest(e.src)}')
+       assert image_info==sha(expected.get('locator',{}).get('photo',expected['match']))
+       pointer(page.locator('#vReturn'));assert page.evaluate('Q.angle()')==to
+       before_view['detailChain']={'pin':to,'title':expected['title'],'photo':expected.get('locator',{}).get('photo',expected['match']),'sha256':image_info,'input':'touch' if w==390 else 'mouse','returned':to}
     D['runs'].append({**before_view,'photo':photo,'sameAngle':True,'exactUserViewRestoration':manual is not None})
     (dump/f'{mode}-{w}x{h}.json').write_text(json.dumps(D,ensure_ascii=False,indent=2)+'\n')
     print(mode,w,phase,i,'ok',flush=True)
@@ -177,6 +220,9 @@ def run():
   click('#vClose')
   after=page.evaluate("""async gl=>{const r=Q.route(),s=Q.k('still');if(gl){await Q.frame();return Q.route()}await s.decode();return {...r,tile:await Q.digest(s.src)}}""",live)
   D['routeAfter']=after
+  if live:D['measuredJunctionAfterXZ']=atJunction(after['matrix'])
+  else:assert after['tile']==sha('visits/kupala-park-8.webp')
+  D['junctionAfterScreenshot']=record(page,'museum-junction-after')
   assert before['url']==after['url'] and abs(before['d']-after['d'])<1e-5 and before['step']==after['step'],(before,after)
   assert same(before['matrix'],after['matrix']) if live else before['tile']==after['tile']
   page.set_viewport_size({'width':h,'height':w})

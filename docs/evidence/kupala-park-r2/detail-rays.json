@@ -1,0 +1,125 @@
+{
+  "scope": "First ray hit against all non-terrain park meshes. Browser captures verify projection and legible UI, not actual path wear or photographic scale.",
+  "hits": [
+    {
+      "number": 4,
+      "mesh": "kupala-park-515449",
+      "part": "back of bronze cloak",
+      "camXYZ": [
+        632.11,
+        7.090479999999998,
+        107.95
+      ],
+      "declaredAt": [
+        628.35509,
+        139.47743,
+        2.78510984
+      ],
+      "firstHitXYZ": [
+        628.3550899613532,
+        8.32777001273463,
+        139.47743032449154
+      ],
+      "worldPointErrorM": 3.2703288102604103e-7,
+      "eyeToSurfaceM": 31.77434655251956,
+      "coordinates": [
+        {
+          "w": 390,
+          "h": 844,
+          "gl": true,
+          "subjectPx": [
+            195.00004957530768,
+            418.23049755012613
+          ]
+        },
+        {
+          "w": 390,
+          "h": 844,
+          "gl": false,
+          "subjectPx": [
+            195.00001431751332,
+            420.91135518701805
+          ]
+        },
+        {
+          "w": 1350,
+          "h": 875,
+          "gl": true,
+          "subjectPx": [
+            675.0000513962017,
+            433.5920442610905
+          ]
+        },
+        {
+          "w": 1350,
+          "h": 875,
+          "gl": false,
+          "subjectPx": [
+            675.0000495606231,
+            433.7316141089087
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "mesh": "kupala-park-955f3a",
+      "part": "front edge of wooden seat slat",
+      "camXYZ": [
+        594.93,
+        5.754880000000002,
+        8.25
+      ],
+      "declaredAt": [
+        598.06141,
+        -1.9125,
+        0.48616027416
+      ],
+      "firstHitXYZ": [
+        598.0614100073465,
+        4.437469996909273,
+        -1.9125000238418561
+      ],
+      "worldPointErrorM": 2.5138753303599275e-8,
+      "eyeToSurfaceM": 10.715302351540958,
+      "coordinates": [
+        {
+          "w": 390,
+          "h": 844,
+          "gl": true,
+          "subjectPx": [
+            198.52065318139523,
+            435.72456128583235
+          ]
+        },
+        {
+          "w": 390,
+          "h": 844,
+          "gl": false,
+          "subjectPx": [
+            196.016776318679,
+            425.9636988310683
+          ]
+        },
+        {
+          "w": 1350,
+          "h": 875,
+          "gl": true,
+          "subjectPx": [
+            678.649966272181,
+            451.72866247050155
+          ]
+        },
+        {
+          "w": 1350,
+          "h": 875,
+          "gl": false,
+          "subjectPx": [
+            678.5196103338889,
+            451.22049595369793
+          ]
+        }
+      ]
+    }
+  ]
+}

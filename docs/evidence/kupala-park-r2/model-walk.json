@@ -1,0 +1,73 @@
+{
+  "scope": "Model coordinates only, 1.77 m eye reference, not a field-accessibility assessment.",
+  "track": "kupala-park",
+  "lengthM": 929.7576823948311,
+  "stops": 10,
+  "distinctViews": 9,
+  "routeWayCount": 21,
+  "edges": 54,
+  "routeNodeCount": 55,
+  "distinctNodes": 53,
+  "level": 0,
+  "routeSamples": {
+    "stepM": 0.1,
+    "lateralOffsetsM": [
+      -0.45,
+      0,
+      0.45
+    ],
+    "directions": [
+      "forward",
+      "reverse"
+    ],
+    "probes": 55788,
+    "blocked": 0,
+    "wet": 0,
+    "maxCenterFloorChangeM": 0.04773176088323172,
+    "nearestSweptSampleToRetainingAxisM": 0.4882055748942745
+  },
+  "geometry": {
+    "lawns": 6,
+    "retainingWalls": 6,
+    "flights": 4,
+    "treads": 17,
+    "footRays": 51,
+    "missingHits": 0,
+    "maxModelTreadHeightErrorM": 2.2918684905448572e-7
+  },
+  "joints": [
+    {
+      "peer": 75,
+      "node": "378828710",
+      "position": [
+        620.24742,
+        238.14861
+      ],
+      "d": 0,
+      "pass": true,
+      "y": 6.702453805384849
+    },
+    {
+      "peer": 77,
+      "node": "378828542",
+      "position": [
+        629.6,
+        52.3
+      ],
+      "d": 198.91002140223745,
+      "pass": true,
+      "y": 4.7619712
+    },
+    {
+      "peer": 78,
+      "node": "378828709",
+      "position": [
+        564.1,
+        118.5
+      ],
+      "d": 686.0694790301436,
+      "pass": true,
+      "y": 4.673599999999996
+    }
+  ]
+}

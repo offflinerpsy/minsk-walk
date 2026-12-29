@@ -75,6 +75,14 @@
     {
       "title": "Довоенный снимок дома на Садовой (1920–1941), не памятник и не сегодняшнее здание музея",
       "url": "https://commons.wikimedia.org/wiki/File:Miensk,_Sadovaja,_%C5%81ucevi%C4%8D._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA,_%D0%A1%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D1%8F,_%D0%9B%D1%83%D1%86%D1%8D%D0%B2%D1%96%D1%87_(1920-41).jpg"
+    },
+    {
+      "title": "OpenStreetMap · скамья на северной развилке, узел 14098215175",
+      "url": "https://www.openstreetmap.org/node/14098215175"
+    },
+    {
+      "title": "Bufak · плащ со стороны реки, 10 февраля 2012 · координаты съёмки",
+      "url": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg"
     }
   ],
   "videos": [
@@ -214,6 +222,18 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_(52757991153).jpg",
       "year": 2006
+    },
+    {
+      "id": "kupala-bench",
+      "photo": "gallery/kupala-bench.jpg",
+      "title": "Деревянная скамья в парке: вид спереди слева",
+      "alt": "Деревянные планки и две чугунные боковины; слева урна, справа клумба.",
+      "caption": "Деревянные планки и две чугунные боковины. Homoatrox, 16.11.2019, 14:05. Точка съёмки не геопривязана; это сопоставимый тип, не опознание лавки по номеру карты.",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+      "year": 2019
     }
   ],
   "views": [
@@ -308,18 +328,18 @@
         2.65
       ],
       "referenceOnly": true,
-      "comparisonNote": "Аллея в обратном направлении; исходник показывает полную фигуру.",
+      "comparisonNote": "Без сети показан подход с северной аллеи. Плащ и направление на проспект сопоставлены с отдельным крупным фото со стороны воды, где видна спина. Снимок 2012 года не подтверждает нынешнее состояние.",
       "reference": {
-        "url": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
-        "label": "Оригинал • нужна сеть",
-        "note": "Открывается на сайте автора; не обмер с виртуальной точки."
+        "label": "Плащ со стороны воды · нужна сеть",
+        "url": "https://commons.wikimedia.org/wiki/File:Yanka_Kupala_mounument_-_panoramio.jpg",
+        "note": "Bufak, 10.02.2012, 53.905909, 27.566623. С той же северной стороны, приблизительно на 13,48 м ближе к памятнику; зимний снимок."
       },
       "photoMarker": {
         "x": 0.7,
         "y": 0.7,
         "label": "Край аллеи"
       },
-      "source": 0
+      "source": 1
     },
     {
       "title": "Развилка у «Венка»",
@@ -348,8 +368,8 @@
     },
     {
       "title": "Скамья на тенистой развилке",
-      "detail": "Справа на краю дорожки стоит скамья. Сверьте светильник и переход к траве. Форма скамьи приблизительна, её положение взято из карты.",
-      "match": "gallery/kupala-lamps.jpg",
+      "detail": "Скамья стоит у края дорожки на нанесённой развилке. Метка указывает на деревянное сиденье, ниже спинки. Положение подтверждает карта; форма и направление в модели приблизительны.",
+      "match": "gallery/kupala-bench.jpg",
       "pose": [
         594.93,
         8.25,
@@ -359,13 +379,18 @@
         0.64
       ],
       "referenceOnly": true,
-      "comparisonNote": "Фото иллюстрирует фонарь и зелень, а не именно эту скамью.",
+      "comparisonNote": "На снимке скамья именно в парке, с той же передне-боковой стороны. У снимка нет GPS, поэтому совпадение именно с узлом 14098215175 не установлено.",
       "photoMarker": {
-        "x": 0.46,
-        "y": 0.64,
-        "label": "Стойка фонаря"
+        "x": 0.487,
+        "y": 0.548,
+        "label": "Планки сиденья"
       },
-      "source": 2
+      "source": 10,
+      "reference": {
+        "label": "Крупно: скамья · нужна сеть",
+        "url": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p03.jpg",
+        "note": "Homoatrox, 16.11.2019 14:04. Передний левый угол; форма типовой скамьи, не полевой обмер данного узла."
+      }
     },
     {
       "title": "К изгибу Свислочи",
