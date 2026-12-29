@@ -171,6 +171,26 @@ def run():
      row['screen']=capture(nm);D['arrivalR2'][nm]=row
     D['arrivalR2']['mode']='Static stop with exact build assets. Movement and turning are available only in the WebGL renderer.'
    print('arrival at 98.435 m: verified',flush=True)
+  if slug=='kupala-theatre' and os.environ.get('QA_KUPALA_R3')=='1':
+   # Actual traversal UI. Sample the same map stations in reverse and forward order.
+   direction="async rev=>{const k=Q.k;if(k('trailPanel').classList.contains('inReverse')!==rev)k('trailReverse').click();await Q.frame();return k('trailPanel').classList.contains('inReverse')}"
+   r3=[]
+   for rev in [False,True]:
+    assert p.evaluate(direction,rev)==rev
+    distance=[0,20.529664248947142,54.731257939038585,60.0,64.0,84.1648348538627]
+    if not live:distance=[0,20.529664248947142,54.731257939038585,84.1648348538627]
+    if rev: distance.reverse()
+    series=[]
+    for d in distance:
+     row=p.evaluate("""async(d)=>{const k=Q.k,bar=k('trailBar');bar.value=d;bar.dispatchEvent(new Event('input'));await Q.frame();const m=window.__view||[];return {d:+bar.value,label:k('trailStage').innerText,reverse:k('trailPanel').classList.contains('inReverse'),camera:window.__view?{x:-(m[0]*m[12]+m[1]*m[13]+m[2]*m[14]),z:-(m[8]*m[12]+m[9]*m[13]+m[10]*m[14])}:null}}""",d)
+     assert abs(row['d']-d)<.0001 and row['reverse']==rev,row
+     if not live:row['posterSHA256']=p.evaluate("async()=>{let e=Q.k('still');await e.decode();return Q.digest(e.src)}")
+     series.append(row)
+    if live:assert sum(((b['camera']['x']-a['camera']['x'])**2+(b['camera']['z']-a['camera']['z'])**2)**.5 for a,b in zip(series,series[1:]))>55,series
+    else:assert len(set(s['posterSHA256'] for s in series))>=3,series
+    series[-1]['screen']=ss(p,c,f'trail-{"return" if rev else "out"}-{mode}-{w}.jpg')
+    r3.append(series)
+   D['squareToCornerAndBack']=r3
   assert not D['consoleExceptions'];D['routeAfter']=after;D['success']=True;print('verified route return',flush=True);(out/f'{slug}-{mode}-{w}.json').write_text(json.dumps(D,ensure_ascii=False,indent=2)+'\n')
   if live and os.environ.get('QA_EXTRA_SHOTS')=='1':
    D['supplementalScreens']=[]
@@ -182,6 +202,19 @@ def run():
    except Exception as e:D['supplementalCaptureLimit']=str(e).splitlines()[0];print('optional compositor capture:',D['supplementalCaptureLimit'],flush=True)
   b.close()
   print('browser closed',flush=True)
+# Two independent workers may share a capture slot handoff. Never replace a
+# completed identical run with stale/interleaved output.
+if os.environ.get('QA_KUPALA_R3')=='1' and w==1350 and live:
+ import fcntl
+ import tempfile
+ key=sha(str(out).encode())[:16]
+ lock=open(Path(tempfile.gettempdir())/('kupala-r3-1350-'+key+'.lock'),'a+')
+ fcntl.flock(lock,fcntl.LOCK_EX)
+ receipt=out/f'{slug}-{mode}-{w}.json'
+ if receipt.exists():
+  prev=json.loads(receipt.read_text())
+  if prev.get('success') and prev.get('buildSHA256')==D['buildSHA256'] and prev.get('squareToCornerAndBack'):
+   print('Same completed rendering and route receipts; see 1350-live.log');sys.exit(0)
 try:run()
 except Exception as e:D['failure']=repr(e);raise
 finally:(out/f'{slug}-{mode}-{w}.json').write_text(json.dumps(D,ensure_ascii=False,indent=2)+'\n')

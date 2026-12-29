@@ -1,0 +1,79 @@
+{
+  "model": "original transformed triangle meshes; sorted highest unique vertices, coordinates rounded to 1 cm for deduplication; double-sided primary ray; sky is not a hit; first-hit group counts do not imply that an individual back-face vertex is itself visible",
+  "profiles": [
+    {
+      "x": 401.49927,
+      "z": 625.90668,
+      "pass": true,
+      "counts": {
+        "OSM 401636922": 120
+      },
+      "stageRays": 120,
+      "eyeAboveSurface_m": 1.77,
+      "visibleStageRaySample": null,
+      "marker": {
+        "label": "Боковое крыло",
+        "group": "OSM 401636922",
+        "range_m": 32.1769,
+        "world": [
+          395.9211,
+          30.51697,
+          656.68638
+        ],
+        "detailGroup": null,
+        "pixel": [
+          546.95053,
+          354.92387
+        ]
+      },
+      "trim": [
+        null,
+        null,
+        null
+      ],
+      "OSMcamera": {
+        "way": 261703286,
+        "node": 980269348,
+        "displacement_m": 164.46596
+      }
+    },
+    {
+      "x": 404.73828,
+      "z": 677.51649,
+      "pass": true,
+      "counts": {
+        "OSM 401636922": 120
+      },
+      "stageRays": 120,
+      "eyeAboveSurface_m": 1.77,
+      "visibleStageRaySample": null,
+      "marker": {
+        "label": "Дальше вдоль крыла",
+        "group": "OSM 401636922",
+        "range_m": 6.59003,
+        "world": [
+          399.56124,
+          26.92136,
+          678.85581
+        ],
+        "detailGroup": null,
+        "pixel": [
+          544.34314,
+          400.3431
+        ]
+      },
+      "trim": [
+        null,
+        null,
+        null
+      ],
+      "OSMcamera": {
+        "way": 396836616,
+        "from": 2673014365,
+        "to": 6468106254,
+        "along": 13,
+        "displacement_m": 30.95672
+      }
+    }
+  ]
+}

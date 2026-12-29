@@ -30,7 +30,7 @@ const out = await build({
     contents: `
 import{startWorld}from'./src/world.js';import{points}from'./src/geo.js';import{visitFor}from'./src/visitData.js';import{kupalaTrail as track}from'./src/trail.js';
 console.log('RENDER_BOOT');const w=startWorld(document.createElement('canvas'),()=>{},null,true),p=points.find(a=>a.id==='kupala-theatre'),v=visitFor('kupala-theatre');
-const vframes=v.views.map((s,i)=>({id:'visit-'+(i+1),pose:s.pose,frameTime:s.trafficMs??s.frameTime,air:false}));
+const vframes=v.views.map((s,i)=>({id:'visit-'+(i+1),pose:s.pose,zoom:s.lens??1,frameTime:s.trafficMs??s.frameTime,air:false}));
 const stops=track.stops.map(s=>({id:s.frame,pose:track.focus(s),air:false}));
 const include=${JSON.stringify(include)};console.log('RENDER_SCENE_READY');
 await w.renderFrames([...vframes,...stops].filter(p=>!include.length||include.includes(p.id)),true,phase);

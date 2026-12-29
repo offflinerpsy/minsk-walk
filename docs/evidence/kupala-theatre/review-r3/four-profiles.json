@@ -1,0 +1,124 @@
+{
+  "fallback-390": {
+    "comparisons": 16,
+    "screens": 26,
+    "size": [
+      390,
+      844
+    ],
+    "actualEngine": "WebGL disabled, actual stills matched SHA-256",
+    "exactReturn": true,
+    "matrixMaxDelta": null,
+    "fallbackStillEqual": true,
+    "overlaysTested": 16,
+    "recordedDistances_m": [
+      [
+        0,
+        20.5296642489471,
+        54.7312579390386,
+        84.1648348538627
+      ],
+      [
+        84.1648348538627,
+        54.7312579390386,
+        20.5296642489471,
+        0
+      ]
+    ]
+  },
+  "fallback-1350": {
+    "comparisons": 16,
+    "screens": 26,
+    "size": [
+      1350,
+      875
+    ],
+    "actualEngine": "WebGL disabled, actual stills matched SHA-256",
+    "exactReturn": true,
+    "matrixMaxDelta": null,
+    "fallbackStillEqual": true,
+    "overlaysTested": 18,
+    "recordedDistances_m": [
+      [
+        0,
+        20.5296642489471,
+        54.7312579390386,
+        84.1648348538627
+      ],
+      [
+        84.1648348538627,
+        54.7312579390386,
+        20.5296642489471,
+        0
+      ]
+    ]
+  },
+  "webgl-390": {
+    "comparisons": 16,
+    "screens": 19,
+    "size": [
+      390,
+      844
+    ],
+    "actualEngine": {
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+    },
+    "exactReturn": true,
+    "matrixMaxDelta": 0.0,
+    "fallbackStillEqual": null,
+    "overlaysTested": 16,
+    "recordedDistances_m": [
+      [
+        0,
+        20.5296642489471,
+        54.7312579390386,
+        60,
+        64,
+        84.1648348538627
+      ],
+      [
+        84.1648348538627,
+        64,
+        60,
+        54.7312579390386,
+        20.5296642489471,
+        0
+      ]
+    ]
+  },
+  "webgl-1350": {
+    "comparisons": 16,
+    "screens": 19,
+    "size": [
+      1350,
+      875
+    ],
+    "actualEngine": {
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)"
+    },
+    "exactReturn": true,
+    "matrixMaxDelta": 0.0,
+    "fallbackStillEqual": null,
+    "overlaysTested": 18,
+    "recordedDistances_m": [
+      [
+        0,
+        20.5296642489471,
+        54.7312579390386,
+        60,
+        64,
+        84.1648348538627
+      ],
+      [
+        84.1648348538627,
+        64,
+        60,
+        54.7312579390386,
+        20.5296642489471,
+        0
+      ]
+    ]
+  }
+}

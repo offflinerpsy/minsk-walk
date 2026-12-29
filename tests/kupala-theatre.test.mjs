@@ -113,7 +113,7 @@ test('Model uses only the theatre parts; actual 3D rises agree with walking surf
   world.updateMatrixWorld(true)
   const box = new Box3().setFromObject(world)
   assert.ok(
-    box.max.y - world.position.y > 18.1 && box.max.y - world.position.y < 18.6,
+    box.max.y - world.position.y > 21.9 && box.max.y - world.position.y < 22.1,
   )
   const treads = []
   world.traverse((n) => {
@@ -156,10 +156,35 @@ test('All eight eye views, marked details, board geometry and comparison assets 
     const pins = locations[v.id][i + 1]
     assert.ok(pins?.length)
     for (const pin of pins) {
-      const q = projectSpot(v, pin, stillLens(s.pose, surface))
+      const q = projectSpot(v, pin, stillLens(s.pose, surface, s.lens ?? 1))
       assert.ok(Number.isFinite(q.z))
     }
   }
   assert.deepEqual(v.views.at(-1).pose.slice(0, 2), trail.path[0])
   assert.ok(toKupala(...v.views[3].pose.slice(0, 2))[0] < -12)
+})
+
+test('R3: five- and four-level mapped sections share a height convention; 3 triangular surrounds only on photographed return', () => {
+  const g=makeKupalaTheatre()
+  g.updateMatrixWorld(true)
+  assert.equal(kupalaParts[401636922].levels,'4')
+  assert.equal(kupalaParts[401636925].levels,'5')
+  const hoods=[]
+  g.traverse(n=>{if(n.name.startsWith('east-return-pediment-'))hoods.push(n)})
+  assert.equal(hoods.length,3)
+  for(const h of hoods){
+    assert.equal(h.parent.name,'perimeter-3')
+    assert.equal(h.parent.parent.name,'OSM 401636933')
+  }
+})
+test('R3: both view cameras on surveyed pedestrian paths; focal magnification changes neither eye nor position', () => {
+  const [stage,trim]=visitFor('kupala-theatre').views
+  assert.ok(d(stage.pose,xy(980269348))<.00003)
+  assert.ok(ways.get(261703286).nodes.includes(980269348))
+  const a=xy(2673014365),b=xy(6468106254),len=d(a,b)
+  assert.ok(d(trim.pose,a.map((x,i)=>x+(b[i]-x)*13/len))<.001)
+  assert.ok(ways.get(396836616).nodes.includes(2673014365))
+  const orig=stillLens(stage.pose,surface),zoomed=stillLens(stage.pose,surface,stage.lens)
+  assert.deepEqual(orig.position.toArray(),zoomed.position.toArray())
+  assert.ok(Math.abs(zoomed.projectionMatrix.elements[0]/orig.projectionMatrix.elements[0]-3.4)<1e-10)
 })

@@ -1,0 +1,227 @@
+{
+  "model": "original transformed triangle meshes; sorted highest unique vertices, coordinates rounded to 1 cm for deduplication; double-sided primary ray; sky is not a hit; first-hit group counts do not imply that an individual back-face vertex is itself visible",
+  "profiles": [
+    {
+      "x": 422.05023,
+      "z": 789.08361,
+      "pass": true,
+      "counts": {
+        "OSM 401636925": 76,
+        "sky": 14,
+        "OSM 401636922": 6,
+        "OSM 401636933": 24
+      },
+      "stageRays": 120,
+      "eyeAboveSurface_m": 1.77,
+      "visibleStageRaySample": {
+        "group": "OSM 401636925",
+        "range_m": 115.44186,
+        "world": [
+          384.36161,
+          41.57574,
+          681.7317
+        ],
+        "relativeY": 20.34118,
+        "pixel": [
+          757.50722,
+          328.77756
+        ]
+      },
+      "marker": {
+        "label": "Крыша → к окнам",
+        "group": "OSM 401636925",
+        "range_m": 115.44185,
+        "world": [
+          384.36161,
+          41.57574,
+          681.73171
+        ],
+        "detailGroup": null,
+        "pixel": [
+          757.50708,
+          328.77745
+        ]
+      },
+      "trim": [
+        {
+          "name": "east-return-pediment-1",
+          "elevation": "perimeter-3",
+          "worldCenter": [
+            391.97079,
+            27.86805,
+            715.55708
+          ],
+          "pixel": [
+            626.67644,
+            582.3891
+          ],
+          "firstHitThisPediment": true,
+          "hit": {
+            "group": "OSM 401636933",
+            "range_m": 79.24108,
+            "world": [
+              392.12724,
+              27.83769,
+              715.93952
+            ]
+          }
+        },
+        {
+          "name": "east-return-pediment-2",
+          "elevation": "perimeter-3",
+          "worldCenter": [
+            392.67792,
+            27.86805,
+            712.25163
+          ],
+          "pixel": [
+            687.2269,
+            588.92544
+          ],
+          "firstHitThisPediment": true,
+          "hit": {
+            "group": "OSM 401636933",
+            "range_m": 82.03286,
+            "world": [
+              392.8307,
+              27.83769,
+              712.65127
+            ]
+          }
+        },
+        {
+          "name": "east-return-pediment-3",
+          "elevation": "perimeter-3",
+          "worldCenter": [
+            393.38505,
+            27.86805,
+            708.94618
+          ],
+          "pixel": [
+            743.82738,
+            595.03538
+          ],
+          "firstHitThisPediment": true,
+          "hit": {
+            "group": "OSM 401636933",
+            "range_m": 84.72893,
+            "world": [
+              393.58022,
+              27.82831,
+              709.49182
+            ]
+          }
+        }
+      ],
+      "OSMcamera": {
+        "way": 261703286,
+        "node": 980269348,
+        "displacement_m": 0
+      }
+    },
+    {
+      "x": 405.93855,
+      "z": 708.4496,
+      "pass": true,
+      "counts": {
+        "OSM 401636922": 120
+      },
+      "stageRays": 120,
+      "eyeAboveSurface_m": 1.77,
+      "visibleStageRaySample": null,
+      "marker": {
+        "label": "Сандрик",
+        "group": "OSM 401636933",
+        "range_m": 13.26088,
+        "world": [
+          393.62195,
+          27.7911,
+          708.95257
+        ],
+        "detailGroup": "east-return-pediment-3",
+        "pixel": [
+          801.02326,
+          363.99375
+        ]
+      },
+      "trim": [
+        {
+          "name": "east-return-pediment-1",
+          "elevation": "perimeter-3",
+          "worldCenter": [
+            391.97079,
+            27.86805,
+            715.55708
+          ],
+          "pixel": [
+            485.92983,
+            420.13643
+          ],
+          "firstHitThisPediment": true,
+          "hit": {
+            "group": "OSM 401636933",
+            "range_m": 16.12526,
+            "world": [
+              392.23817,
+              27.77299,
+              715.42102
+            ]
+          }
+        },
+        {
+          "name": "east-return-pediment-2",
+          "elevation": "perimeter-3",
+          "worldCenter": [
+            392.67792,
+            27.86805,
+            712.25163
+          ],
+          "pixel": [
+            628.30565,
+            395.22399
+          ],
+          "firstHitThisPediment": true,
+          "hit": {
+            "group": "OSM 401636933",
+            "range_m": 14.38077,
+            "world": [
+              392.93176,
+              27.77299,
+              712.17885
+            ]
+          }
+        },
+        {
+          "name": "east-return-pediment-3",
+          "elevation": "perimeter-3",
+          "worldCenter": [
+            393.38505,
+            27.86805,
+            708.94618
+          ],
+          "pixel": [
+            802.04295,
+            364.82404
+          ],
+          "firstHitThisPediment": true,
+          "hit": {
+            "group": "OSM 401636933",
+            "range_m": 13.25046,
+            "world": [
+              393.62535,
+              27.77299,
+              708.93668
+            ]
+          }
+        }
+      ],
+      "OSMcamera": {
+        "way": 396836616,
+        "from": 2673014365,
+        "to": 6468106254,
+        "along": 13,
+        "displacement_m": 0.00033
+      }
+    }
+  ]
+}

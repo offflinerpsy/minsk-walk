@@ -557,7 +557,7 @@ function exteriorSection(parent, id, h, rise) {
     if (id === '401636926' && z > -0.7) continue // The detailed wall above owns the only main entrance.
     if (id === '401636922' && z > -29 && Math.abs(dx) > 21) continue // This line is shared with the southern part.
     const side = at(g, 'perimeter-' + i, x, 0, z, -Math.atan2(dz, dx))
-    const H = id === '401636925' ? 15.91 : h,
+    const H = h,
       base = id === '401636925' ? 12.85 : -0.7
     if (id === '401636925') {
       wallrow(side, -L / 2, L / 2, base, H - base, [], wing)
@@ -598,6 +598,19 @@ function exteriorSection(parent, id, h, rise) {
         }
       }
       wallrow(side, -L / 2, L / 2, y, cap0 - y, bays, back ? wing : cream)
+      // Three pedimented openings only on the short east return visible beyond the
+      // roundel in Bladyniec's September 2016 photograph. Not repeated on other rows.
+      if (id === '401636933' && i === 3 && f === 1) {
+        for (const [j, bay] of bays.entries()) {
+          const hood = at(side, 'east-return-pediment-' + (j+1), bay.x,
+            bay.y + bay.height + 0.19, 0.074)
+          poly(hood, stone, [[-0.84,0],[0.84,0],[0,0.49]], -0.046,0.185)
+          poly(hood, cream, [[-0.66,0.07],[0.66,0.07],[0,0.431]],0.14,0.038)
+          for (const sign of [-1,1])
+            stroke(hood, alabaster,sign*0.87,0.035,0,0.55,0.165,0.107,0.17)
+          box(hood, ivory, 0,0.014,0.17,1.74,0.084,0.21)
+        }
+      }
       if (f !== floors - 1 && !(pointTowardFront && f === 1))
         for (const [dy, w, c] of [
           [-0.12, 0.17, stone],
@@ -626,7 +639,17 @@ function exteriorSection(parent, id, h, rise) {
       baluster(side, 0, 4.41, 0.141, L - 0.39)
     }
   }
-  if (id === '401636925') flyRoof(g, p, h + 0.09, rise)
+  if (id === '401636925') {
+    flyRoof(g, p, h + 0.09, rise)
+    // The narrow raised ridge is visible from both southeast (Bladyniec)
+    // and northwest (Homoatrox). No invented rear windows or signage.
+    const cx=p.reduce((sum,a)=>sum+a[0],0)/p.length,
+      cz=p.reduce((sum,a)=>sum+a[1],0)/p.length
+    const monitor=p.map(([x,z])=>[cx+(x-cx)*0.43,cz+(z-cz)*0.83])
+    const lantern=at(g,'upper stage roof monitor')
+    strip(lantern,wing,monitor,h+rise-0.49,1.42)
+    flyRoof(lantern,monitor,h+rise+0.93,0.71)
+  }
   else roof(g, 'hipped ' + id, p, h + 0.09, rise)
 }
 function flyRoof(g, p, h, rise) {
@@ -680,7 +703,9 @@ export function makeKupalaTheatre() {
   // The shared shell decks are only at roof/floor elevations, not a front plane over the entrance.
   exteriorSection(g, '401636922', 14.88, 1.22)
   exteriorSection(g, '401636933', 11.94, 1.19)
-  exteriorSection(g, '401636925', 15.91, 2.2)
+  // OSM gives 5 levels, not a height. Use the adjoining four-storey model's
+  // 14.88 / 4 metre storey module; roof profiles are visual estimates.
+  exteriorSection(g, '401636925', (14.88 / 4) * 5, 1.70)
   const gate = at(g, 'entrance risalit and lower returns')
   exteriorSection(gate, '401636926', 10.62, 0.34)
   mainFacade(gate)

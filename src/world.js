@@ -381,6 +381,8 @@ export function startWorld(canvas, frame, ready, offline = false) {
         flying = !street
 
         for (const p of list) {
+          camera.zoom = p.zoom ?? 1
+          camera.updateProjectionMatrix()
           if (p.pose) present(p.pose, p.air)
           else visit(p, true)
           update(p.frameTime ?? 4200)

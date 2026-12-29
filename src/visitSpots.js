@@ -5,8 +5,8 @@ import { ground, surface } from './geo.js'
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
   'kupala-theatre': {
-    1: [{label:'Боковое крыло',to:2,at:[394.38,665.19,11.3]}],
-    2: [{label:'Дальше вдоль крыла',to:3,at:[390.5,681.2,12.4]}],
+    1: [{label:'Крыша → к окнам',to:2,at:[384.36161,681.73170,20.34118]}],
+    2: [{label:'Сандрик',to:3,at:[393.44,708.96,6.735]}],
     3: [{label:'Парадная дверь',to:6,at:[376.05366,718.79766,2.4]}],
     4: [{label:'Взгляд по оси',to:5,at:[375.05,718.25,6.72]}],
     5: [{label:'Балкон и капители',to:7,at:[375.5,718.7,9.05]},{label:'Порог',to:6,at:[376.05366,718.79766,2.0]}],
@@ -56,10 +56,12 @@ export const locations = {
   },
 }
 const point = ([x, z, h], floor=ground) => new Vector3(x, floor(x, z) + h, z)
-export function stillLens(pose, floor=ground) {
+export function stillLens(pose, floor=ground, zoom=1) {
   // Match the postcards rendered by world.js, including the ground height
   // under each end of the sightline.
   const c = new PerspectiveCamera(55, 1.6, 0.18, 1370)
+  c.zoom = zoom
+  c.updateProjectionMatrix()
   c.position.copy(point(pose, floor))
   c.lookAt(point(pose.slice(3), floor))
   c.updateMatrixWorld()
@@ -73,7 +75,7 @@ export function placeSpots(host, v, index, camera, choose) {
   host.replaceChildren()
   const spots = locations[v.id]?.[index + 1]
   if (!spots) return
-  const lens = camera ?? stillLens(v.views[index].pose, v.id==='kupala-theatre' ? surface : ground)
+  const lens = camera ?? stillLens(v.views[index].pose, v.id==='kupala-theatre' ? surface : ground, v.views[index].lens ?? 1)
   lens.updateMatrixWorld()
   const width = host.clientWidth,
     height = host.clientHeight

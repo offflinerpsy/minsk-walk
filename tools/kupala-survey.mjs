@@ -160,7 +160,7 @@ const displays = visitFor('kupala-theatre').views.map((v, i) => {
 const lineLevels = {
   'edge-wing-below-scalene': 14.88,
   'south-wing-cornice': 11.94,
-  'scene-roof-apex-estimate': 18.2,
+  'scene-roof-apex-estimate': +(bounds.max.y-g.position.y).toFixed(3),
   'front-gable-apex-estimate': 15.19,
   'front-portal-recess': 0.398,
   'ground-floor-window-recess': 0.29,
