@@ -1,0 +1,50 @@
+{
+  "method": "Final project drawMap(true) in Chromium canvas2D, independently of WebGL; centreline distances in metres, not crown tests. OSM point furniture + seeded tree placement.",
+  "countsWithin55m": {
+    "planted": 35,
+    "lamps": 0,
+    "benches": 1
+  },
+  "routeNearestToCentre": {
+    "planted": 8.764568517459853,
+    "lamps": null,
+    "benches": 32.71256868940537
+  },
+  "cameraNearest": [
+    {
+      "planted": 8.40582455185019,
+      "lamps": null,
+      "benches": 66.47179853140729
+    },
+    {
+      "planted": 19.095422590439775,
+      "lamps": null,
+      "benches": 54.92868103277194
+    },
+    {
+      "planted": 21.390715735334705,
+      "lamps": null,
+      "benches": 59.43483826847676
+    },
+    {
+      "planted": 14.248430504952646,
+      "lamps": null,
+      "benches": 43.819287990564106
+    },
+    {
+      "planted": 24.211004959890424,
+      "lamps": null,
+      "benches": 53.2490375499877
+    },
+    {
+      "planted": 10.842134582892582,
+      "lamps": null,
+      "benches": 40.00112498418013
+    },
+    {
+      "planted": 12.537807645525024,
+      "lamps": null,
+      "benches": 60.331500892982866
+    }
+  ]
+}

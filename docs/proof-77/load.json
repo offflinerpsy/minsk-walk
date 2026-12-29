@@ -1,0 +1,75 @@
+{
+  "device": "x64 linux",
+  "node": "v24.24.0",
+  "method": "Same-machine interleaved isolated cold Node subprocesses. Immutable base-city Opera mesh fixture, plus or minus the fountain. GPU buffer footprint is CPU-side allocated typed arrays incl. mirror. Not full-city FPS or physical handset.",
+  "trials": [
+    {
+      "mode": "without",
+      "creationMs": 57.363436999999976,
+      "drawBatches": 3291,
+      "triangles": 59500,
+      "positions": 98086,
+      "bufferBytes": 171936
+    },
+    {
+      "mode": "with",
+      "creationMs": 146.29562900000008,
+      "drawBatches": 3301,
+      "triangles": 74444,
+      "positions": 119393,
+      "bufferBytes": 697696
+    },
+    {
+      "mode": "with",
+      "creationMs": 135.49183299999999,
+      "drawBatches": 3301,
+      "triangles": 74444,
+      "positions": 119393,
+      "bufferBytes": 697696
+    },
+    {
+      "mode": "without",
+      "creationMs": 65.597824,
+      "drawBatches": 3291,
+      "triangles": 59500,
+      "positions": 98086,
+      "bufferBytes": 171936
+    },
+    {
+      "mode": "without",
+      "creationMs": 102.01454700000005,
+      "drawBatches": 3291,
+      "triangles": 59500,
+      "positions": 98086,
+      "bufferBytes": 171936
+    },
+    {
+      "mode": "with",
+      "creationMs": 418.448267,
+      "drawBatches": 3301,
+      "triangles": 74444,
+      "positions": 119393,
+      "bufferBytes": 697696
+    }
+  ],
+  "medianCreateMs": {
+    "before": 65.597824,
+    "after": 146.29562900000008,
+    "delta": 80.69780500000007
+  },
+  "drawBatches": {
+    "before": 3291,
+    "after": 3301,
+    "delta": 10
+  },
+  "triangles": {
+    "before": 59500,
+    "after": 74444,
+    "delta": 14944
+  },
+  "bufferBytes": {
+    "before": 171936,
+    "after": 697696,
+    "delta": 525760
+  }
+}

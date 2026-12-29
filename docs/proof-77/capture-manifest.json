@@ -1,0 +1,331 @@
+{
+  "engine": "Google Chrome for Testing 159.0.8154.112",
+  "sceneSha256": "71ef5243cf9218f19662a08badbfa7a4f91b3edf06044b3252c49dcc0eead697",
+  "frames": {
+    "run-0-0": {
+      "path": "public/visits/vianok-fountain-1.webp",
+      "bytes": 121804,
+      "sha256": "f47bbbaae89bed6a5363e8ad91688f194126db791c2736c7111506b9633d92dc"
+    },
+    "run-0-1": {
+      "path": "public/visits/vianok-fountain-2.webp",
+      "bytes": 73936,
+      "sha256": "2b989f2d90c479f85009aba4d4a0ce5b027ad7eb0a915d1966434006c636d33b"
+    },
+    "run-0-2": {
+      "path": "public/visits/vianok-fountain-3.webp",
+      "bytes": 96110,
+      "sha256": "df9b426e848652f1ffb8fe3ce3fb97a4261fa48ba73066884c35532c61838ad9"
+    },
+    "run-0-3": {
+      "path": "public/visits/vianok-fountain-4.webp",
+      "bytes": 94556,
+      "sha256": "4bb8477b080816f9022867260820159a418e78d5744dfef65c6c16a09055cbcd"
+    },
+    "run-0-4": {
+      "path": "public/visits/vianok-fountain-5.webp",
+      "bytes": 82876,
+      "sha256": "2bc60c55caadac8b182ca8107d31ebbd860fee4e91bf31a9b96bff0a07ee5ad0"
+    },
+    "run-0-5": {
+      "path": "public/visits/vianok-fountain-6.webp",
+      "bytes": 93384,
+      "sha256": "79213e60ddc90840c46f02c88c8aa18e59800c607b79cfa603c1dc4f0801c465"
+    },
+    "run-0-6": {
+      "path": "public/visits/vianok-fountain-7.webp",
+      "bytes": 112330,
+      "sha256": "844361521b11751ccd5d59c6d34e37b3a0fcd96e3693da2ef60c6525af4488b6"
+    },
+    "run-1-0": {
+      "path": "public/visits/vianok-fountain-1-dusk.webp",
+      "bytes": 96792,
+      "sha256": "9120396a71653fc5aa44855f3afd24650211d7da326a01463f959422b2aa1ab3"
+    },
+    "run-1-1": {
+      "path": "public/visits/vianok-fountain-2-dusk.webp",
+      "bytes": 73652,
+      "sha256": "dddd408317153410b88ad7022897dd77501f1da9f662f4377ee001f3e26cf3ef"
+    },
+    "run-1-2": {
+      "path": "public/visits/vianok-fountain-3-dusk.webp",
+      "bytes": 78042,
+      "sha256": "1bbba9873fa1e9dec5bbdcb671e6d34532076a4dc3e8b27b59e93fc76992455a"
+    },
+    "run-1-3": {
+      "path": "public/visits/vianok-fountain-4-dusk.webp",
+      "bytes": 75090,
+      "sha256": "0a2a394876cab1f266ef252e5382c5f9c2c72a9d604a8155d03fd3feed6f0638"
+    },
+    "run-1-4": {
+      "path": "public/visits/vianok-fountain-5-dusk.webp",
+      "bytes": 76562,
+      "sha256": "0ae9e85cd050b6499e2b2dd203b40fa7da22309a24c5d34597bbb9e51196469e"
+    },
+    "run-1-5": {
+      "path": "public/visits/vianok-fountain-6-dusk.webp",
+      "bytes": 76232,
+      "sha256": "3b66412a39543918ebe45b6a6ef9e8f0d78ae766aa3966ef6af8b7e2596c63fa"
+    },
+    "run-1-6": {
+      "path": "public/visits/vianok-fountain-7-dusk.webp",
+      "bytes": 87214,
+      "sha256": "f540b3a9ae7bc68606adbe3ddc7e49b491115d5eb162d5ef08df84ca5d6f22fc"
+    },
+    "run-2-0": {
+      "path": "public/visits/vianok-fountain-1-night.webp",
+      "bytes": 50510,
+      "sha256": "e0fee59710d706a3b58bbcd1a869048221b319960a0d60cce17d8da08e82b706"
+    },
+    "run-2-1": {
+      "path": "public/visits/vianok-fountain-2-night.webp",
+      "bytes": 69126,
+      "sha256": "7a02da408afd9415b61333892bda200faaef2d899eaac5f9fb2a9a926633320e"
+    },
+    "run-2-2": {
+      "path": "public/visits/vianok-fountain-3-night.webp",
+      "bytes": 54286,
+      "sha256": "3865173dc576c24f793a828b32ddd7df050c83e6ad9b2db34607ab7ed6c0fc9e"
+    },
+    "run-2-3": {
+      "path": "public/visits/vianok-fountain-4-night.webp",
+      "bytes": 56036,
+      "sha256": "0d511ff95d4fc0af56440b2478581b7fb2195eeb35ddded27ea231c9558efe61"
+    },
+    "run-2-4": {
+      "path": "public/visits/vianok-fountain-5-night.webp",
+      "bytes": 64600,
+      "sha256": "4fa039aa3d7cc1a07d0fb8373c9cf46db4a74c6257dc2a940e718718aa2c3443"
+    },
+    "run-2-5": {
+      "path": "public/visits/vianok-fountain-6-night.webp",
+      "bytes": 61090,
+      "sha256": "0116acb4fc5c57bbdf861124185b5ec872cca1ef7da857c77acb067472e7788b"
+    },
+    "run-2-6": {
+      "path": "public/visits/vianok-fountain-7-night.webp",
+      "bytes": 42718,
+      "sha256": "0bb9e3a30a0e86f10790a01f03b0e61d020b94eb0179de3998cfabcdd1871dae"
+    },
+    "still-0-0": {
+      "path": "public/visits/vianok-fountain-1-still.webp",
+      "bytes": 118024,
+      "sha256": "934d46e41eeb8785ce3d6efff5cb5289eabcee876d86ac077d1322d0e0953638"
+    },
+    "still-0-1": {
+      "path": "public/visits/vianok-fountain-2-still.webp",
+      "bytes": 58550,
+      "sha256": "7ab6b87c82057c8d892799ef0f357f20e5ac63e7315937515409345f11f3a0d8"
+    },
+    "still-0-2": {
+      "path": "public/visits/vianok-fountain-3-still.webp",
+      "bytes": 85202,
+      "sha256": "609de3b21a27f46f778d85fa5ac77e954f8ebbef0a8319ff6856fbb267b174e2"
+    },
+    "still-0-3": {
+      "path": "public/visits/vianok-fountain-4-still.webp",
+      "bytes": 78830,
+      "sha256": "70ae1788caa71c1af8818a2d079961f110e8c32e0c73b87446d5f834f62f3581"
+    },
+    "still-0-4": {
+      "path": "public/visits/vianok-fountain-5-still.webp",
+      "bytes": 65284,
+      "sha256": "7578a47c8f40ab8a5c48ae292592b789df714b32765d3eab4e20bf4bbf87ed85"
+    },
+    "still-0-5": {
+      "path": "public/visits/vianok-fountain-6-still.webp",
+      "bytes": 73174,
+      "sha256": "22327008a472a0b932a3f770364596601fc9c42e397d18897eb8e1cd2286a718"
+    },
+    "still-0-6": {
+      "path": "public/visits/vianok-fountain-7-still.webp",
+      "bytes": 112330,
+      "sha256": "844361521b11751ccd5d59c6d34e37b3a0fcd96e3693da2ef60c6525af4488b6"
+    },
+    "still-1-0": {
+      "path": "public/visits/vianok-fountain-1-still-dusk.webp",
+      "bytes": 91400,
+      "sha256": "43e2183adb11c7c750ab36c2ad4166d1ac90fe1b803325426305f1a3061f75a7"
+    },
+    "still-1-1": {
+      "path": "public/visits/vianok-fountain-2-still-dusk.webp",
+      "bytes": 49906,
+      "sha256": "574579b676a167eb6e37315ced5d00a4cb6fb4a48525dc068f34f1a0399e0863"
+    },
+    "still-1-2": {
+      "path": "public/visits/vianok-fountain-3-still-dusk.webp",
+      "bytes": 63880,
+      "sha256": "fb704973c197b08a8260aabb19925675927bb271b274921ea00747bee1966462"
+    },
+    "still-1-3": {
+      "path": "public/visits/vianok-fountain-4-still-dusk.webp",
+      "bytes": 57290,
+      "sha256": "c3413a5ff4109cb9a1f7c3b1b575698690bee3af7bb388bb74e497540048caee"
+    },
+    "still-1-4": {
+      "path": "public/visits/vianok-fountain-5-still-dusk.webp",
+      "bytes": 55686,
+      "sha256": "1b73ba5ea0c0bc3010fc6533148bee16fcd82e3b4b14f13febc2bc9859f39e18"
+    },
+    "still-1-5": {
+      "path": "public/visits/vianok-fountain-6-still-dusk.webp",
+      "bytes": 53732,
+      "sha256": "059f1eecb0d17c1fb2f98160f1c8d16de78d90f1975c7eb97775616b06a4461c"
+    },
+    "still-1-6": {
+      "path": "public/visits/vianok-fountain-7-still-dusk.webp",
+      "bytes": 87214,
+      "sha256": "f540b3a9ae7bc68606adbe3ddc7e49b491115d5eb162d5ef08df84ca5d6f22fc"
+    },
+    "still-2-0": {
+      "path": "public/visits/vianok-fountain-1-still-night.webp",
+      "bytes": 42776,
+      "sha256": "2d4cbe3be585dc21fe761627713cb83b227a1f641f2fb01b1bf9940435e588e9"
+    },
+    "still-2-1": {
+      "path": "public/visits/vianok-fountain-2-still-night.webp",
+      "bytes": 30034,
+      "sha256": "cd7712e6535ef38fa9646a66272629759c0b3cd444b546589de75cc1ab0417b4"
+    },
+    "still-2-2": {
+      "path": "public/visits/vianok-fountain-3-still-night.webp",
+      "bytes": 35070,
+      "sha256": "790d006ab20b135de894d8d2bc225f33e9c1c5929afaf41cd0d49100427327d9"
+    },
+    "still-2-3": {
+      "path": "public/visits/vianok-fountain-4-still-night.webp",
+      "bytes": 33260,
+      "sha256": "7a6792ac6768a7648bbc69292f404cb10d4b6c6b837231b84e90505f5d4444a5"
+    },
+    "still-2-4": {
+      "path": "public/visits/vianok-fountain-5-still-night.webp",
+      "bytes": 32410,
+      "sha256": "ded9bcfd2c54dcc31647e83a9ab248a5126edb2a985e3ccdcc9be65a2a14ddf1"
+    },
+    "still-2-5": {
+      "path": "public/visits/vianok-fountain-6-still-night.webp",
+      "bytes": 32966,
+      "sha256": "ff961954621d243200325a88160831e207f22f00e2212d414898f16c73eac0a9"
+    },
+    "still-2-6": {
+      "path": "public/visits/vianok-fountain-7-still-night.webp",
+      "bytes": 42718,
+      "sha256": "0bb9e3a30a0e86f10790a01f03b0e61d020b94eb0179de3998cfabcdd1871dae"
+    },
+    "vianok-loop-1": {
+      "path": "public/trail/vianok-loop-1.webp",
+      "bytes": 96618,
+      "sha256": "1a87e162e7415a23b64eaa2ae707b41c347fde83cad9f724543e66a4baa70e06"
+    },
+    "vianok-loop-2": {
+      "path": "public/trail/vianok-loop-2.webp",
+      "bytes": 97804,
+      "sha256": "c7028b3a4876c062a627d7d20b5edc77c250732387e9ad79ad1c937bd21b4d07"
+    },
+    "vianok-loop-3": {
+      "path": "public/trail/vianok-loop-3.webp",
+      "bytes": 94466,
+      "sha256": "8cd1e465d5a10174b98fc6bf39ceeba20b61cca998c673b1a2bae72b04be57e3"
+    },
+    "vianok-loop-4": {
+      "path": "public/trail/vianok-loop-4.webp",
+      "bytes": 94796,
+      "sha256": "b5a42754f35410ffb627babe6be3061ea4ead13724bdbfcbdb7c39a3b3ab61cf"
+    },
+    "vianok-loop-5": {
+      "path": "public/trail/vianok-loop-5.webp",
+      "bytes": 113566,
+      "sha256": "0dd19e4c36054940938ea34dc125b9670a24e0e0b7f8230d18a40eacb97ad97a"
+    },
+    "vianok-loop-1-dusk": {
+      "path": "public/trail/vianok-loop-1-dusk.webp",
+      "bytes": 80094,
+      "sha256": "3498b9468450243454d575540309892f846c5a74a83b15a0bcb316bbe7b7c0d8"
+    },
+    "vianok-loop-2-dusk": {
+      "path": "public/trail/vianok-loop-2-dusk.webp",
+      "bytes": 79350,
+      "sha256": "4f4b118b50aeb7ff1cb8789e3c66aa1346e4b90568deb2f9738004046ddabc07"
+    },
+    "vianok-loop-3-dusk": {
+      "path": "public/trail/vianok-loop-3-dusk.webp",
+      "bytes": 76410,
+      "sha256": "78ad982d81769bce5bd403566952954078f0f8726accdffc13ba60487cbc0a54"
+    },
+    "vianok-loop-4-dusk": {
+      "path": "public/trail/vianok-loop-4-dusk.webp",
+      "bytes": 84100,
+      "sha256": "c5045dc5db889b041f7341faa8dd7aa247e49a97e0015eacc9230939b1d78759"
+    },
+    "vianok-loop-5-dusk": {
+      "path": "public/trail/vianok-loop-5-dusk.webp",
+      "bytes": 87422,
+      "sha256": "4925e3bb7c9849fd870b048a1c4cc3105d83265e6564077ec6760e6482dfc9d6"
+    },
+    "vianok-loop-1-night": {
+      "path": "public/trail/vianok-loop-1-night.webp",
+      "bytes": 60816,
+      "sha256": "8cab406ab7d25da9689f26a2060411fd5e7b7f243b3d38e71cb07a8e165d386b"
+    },
+    "vianok-loop-2-night": {
+      "path": "public/trail/vianok-loop-2-night.webp",
+      "bytes": 54996,
+      "sha256": "823c98cdd907168cd95810bd6b04fb140d7be25b2c9320f5e884aae1a491079f"
+    },
+    "vianok-loop-3-night": {
+      "path": "public/trail/vianok-loop-3-night.webp",
+      "bytes": 57424,
+      "sha256": "ba2e4ce539e16236664167b4c935114327204492c3d61cd70e668b3371af57c3"
+    },
+    "vianok-loop-4-night": {
+      "path": "public/trail/vianok-loop-4-night.webp",
+      "bytes": 67410,
+      "sha256": "56d921803c0799b77a8fb4720302ee53c99be44b65b8a582e431a4ed208afea1"
+    },
+    "vianok-loop-5-night": {
+      "path": "public/trail/vianok-loop-5-night.webp",
+      "bytes": 43760,
+      "sha256": "9f2baf58adb0885051e5d8d466028036e4544a7133d8dc9539b9dc8706dc918d"
+    },
+    "low-on": {
+      "path": "docs/proof-77/low-on.webp",
+      "bytes": 39820,
+      "sha256": "88fa5d6649e21486fffe34b9dd1f28175542decf545218814f34eddf3247679f"
+    },
+    "low-off": {
+      "path": "docs/proof-77/low-off.webp",
+      "bytes": 37552,
+      "sha256": "ef0870c6abaa14c8b3bff087cb5d873cfd06099b9484a26c5fc0ed9ca5ede834"
+    },
+    "main-0-1": {
+      "path": "public/street/vianok-fountain.jpg",
+      "bytes": 147913,
+      "sha256": "3ba4fc5d01dc47d27d210012dc6d6b5378bba1dcc6efcdb87895adfea0d94b84"
+    },
+    "main-0-0": {
+      "path": "public/views/vianok-fountain.jpg",
+      "bytes": 189876,
+      "sha256": "4429578015ad2301c6839083cd03059b4f9445a9e1f228acc3fb006e42e2386a"
+    },
+    "main-1-1": {
+      "path": "public/dusk/street/vianok-fountain.jpg",
+      "bytes": 128569,
+      "sha256": "fa78f4cd8e3236e6a4541a69e0be57caf0c4cce0d93863509736c6728371e976"
+    },
+    "main-1-0": {
+      "path": "public/dusk/views/vianok-fountain.jpg",
+      "bytes": 138410,
+      "sha256": "9f141da7f6f3cc1e91ea8acea0b8a3bff5cb9af6a2be18ff14c50104c9c6dce3"
+    },
+    "main-2-1": {
+      "path": "public/night/street/vianok-fountain.webp",
+      "bytes": 44306,
+      "sha256": "88281bac9974307bbe12553aaaa30e9d5df51859af437622c2508fa96f8f82ff"
+    },
+    "main-2-0": {
+      "path": "public/night/views/vianok-fountain.webp",
+      "bytes": 51664,
+      "sha256": "007e4ad82673890a451fe9ce5449d4babdb1ac465a5a9947ff95716023ca9e2e"
+    }
+  }
+}

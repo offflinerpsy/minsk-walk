@@ -4,6 +4,12 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  'vianok-fountain': {
+    1:[{label:'Венок',to:5,at:[635.1,37.2,2.59]},{label:'Борт',to:2,at:[646.0,42.9,.51]}],
+    2:[{label:'Группа',to:3,at:[635.3,36.2,1.75]}],
+    3:[{label:'Верхний венок',to:5,at:[635.1,37.2,2.59]}],
+    4:[{label:'Группа',to:3,at:[635.3,36.2,1.75]}],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },

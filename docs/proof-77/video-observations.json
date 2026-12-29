@@ -1,0 +1,51 @@
+{
+  "publisher": "Развитие навыков, Rutube",
+  "video": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/",
+  "published": "2026-11-01",
+  "recordedAccordingToPublisher": "2026-06-27 19:30",
+  "frameMethod": "decoded requested visual frames from publicly offered HLS 848×480, only image stream mapped to temporary comparison JPEG 512 px; no audio or third-party frames committed",
+  "frames": [
+    {
+      "timecode": "02:35",
+      "seconds": 155,
+      "url": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=155",
+      "evidence": "Чаша круглая в перспективе (эллипс), тёмная кромка, струи дугой, покрытие аллеи впереди.",
+      "decodedFrameSHA256": "1089731bf0938a971d99f09c2154966f8b60300e956f4592ab354f875b0dd2eb"
+    },
+    {
+      "timecode": "02:45",
+      "seconds": 165,
+      "url": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=165",
+      "evidence": "Через передний борт видны наклонённые струи, нейтральные блики и высокий центральный всплеск. Не установлено точное число сопел.",
+      "decodedFrameSHA256": "eaa868ecfbad6c27af88dcefe620698ae8c469cb935f5c8af474925c19e46ce7"
+    },
+    {
+      "timecode": "02:56",
+      "seconds": 176,
+      "url": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=176",
+      "evidence": "Слева за ближними дугами видно основание скульптурной группы; струи выходят с периферии.",
+      "decodedFrameSHA256": "4e093952131e7fab16c7f45c55d3e59ccf2e5a67dbe859c7754a98897e9c5629"
+    },
+    {
+      "timecode": "03:12",
+      "seconds": 192,
+      "url": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=192",
+      "evidence": "Обход меняет перекрытие. Одна фигура на коленях вытягивает обе руки вверх; другая ниже. Обе у одной стороны, не в центре.",
+      "decodedFrameSHA256": "c13b89b53e14716250596bb9b00cb86cc4096c966f09b82e9b147be3ffdb71dd"
+    },
+    {
+      "timecode": "03:24",
+      "seconds": 204,
+      "url": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=204",
+      "evidence": "Поворот на дорожку с фонарями, парк, не крупное изображение чаши.",
+      "decodedFrameSHA256": "93a530f3c0b50c23397389cab5f6db83d514b355575e9db3bb84c43ea0069394"
+    },
+    {
+      "timecode": "06:47",
+      "seconds": 407,
+      "url": "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=407",
+      "evidence": "Другая ступенчатая площадка; не источник формы и света этой чаши. Глава 06:46 обозначена издателем как фонтан возле Waldorf Astoria.",
+      "decodedFrameSHA256": "6c57b2ca079549c8ea9bcf89694351ed3517156752ace7046d32ea8e411c78b7"
+    }
+  ]
+}

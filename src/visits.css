@@ -1123,3 +1123,5 @@ body.vWide {
     max-height: 22dvh;
   }
 }
+
+.vParkControls{display:grid;grid-template-columns:auto 1fr;gap:9px;align-items:center;margin:12px 0;font-size:.81rem}.vParkControls button{border-radius:9px;padding:8px;color:#fafbfd;background:#364a42;border:1px solid #a4bdab}.vParkControls label,.vParkControls output{color:inherit}.vParkControls input,.vParkControls output{grid-column:1/-1;width:100%}.vParkControls :focus-visible{outline:3px solid #c95029;outline-offset:2px}

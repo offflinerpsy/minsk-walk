@@ -1,3 +1,4 @@
+import {stillName, ringLength, ringPose, cameraViews} from './additions/vianok-layout.js'
 import { icon } from './icons.js'
 import { pairedView, tabs, visits, visitPoster, visitUrl } from './visitData.js'
 import { placeSpots } from './visitSpots.js'
@@ -42,7 +43,9 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       history.replaceState(null, '', visitUrl(state, location.href))
     } catch {}
   }
+  let parkJets=true, ringMetres=null
   function open(v, settings = {}) {
+    parkJets=true;ringMetres=null;getWorld()?.setParkJets?.(true)
     const returnToRoute = prepare(v.id)
     state = { v, tab: 'story', angle: 0, photo: 0, ...settings }
     body.add('visiting')
@@ -103,6 +106,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
   function exit(street = false) {
     if (!state) return
     state = null
+    getWorld()?.setParkJets?.(true)
     pointers.clear()
     body.remove('visiting', 'vWide', 'photoVisit')
     shell.hidden = true
@@ -131,8 +135,9 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     magnify(zoom)
   }
   const photo = () => state?.tab === 'photos'
-  const poster = (i) => ASSETS[visitPoster(state.v.id, i, getPhase() === 2)]
+  const poster = (i) => ASSETS[state.v.id==='vianok-fountain' ? stillName(i,getPhase(),parkJets) : visitPoster(state.v.id, i, getPhase() === 2)]
   function selectAngle(i) {
+    ringMetres=null
     state.angle = i
     display()
   }
@@ -148,6 +153,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       host.replaceChildren()
       return
     }
+    if(state.v.id==='vianok-fountain'&&ringMetres!==null){host.replaceChildren();return}
     placeSpots(host, state.v, state.angle, getWorld()?.camera, selectAngle)
   }
   addEventListener('resize', () => {
@@ -182,6 +188,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       }
       panel.innerHTML = `<div class="vFilm">${v.views.map((s, i) => `<button data-camera="${i}" title="${esc(s.title)}" aria-label="${esc(s.title)}"><img src="${poster(i)}" alt=""><small>${i + 1}</small></button>`).join('')}</div>
       <div class="vActions">${inside >= 0 ? '<button id="vInside"></button>' : ''}<button id="vPair">${icon('camera')}Сравнить с фото</button></div>
+      ${v.id==='vianok-fountain'?`<section class="vParkControls" aria-label="Обход чаши"><button id="vWater" aria-pressed="${parkJets}"></button><label for="vRing">Круг по дорожке</label><input type="range" id="vRing" min="0" max="${ringLength}" value="${ringMetres??0}" step="0.18"><output id="vRingOut"></output></section>`:''}
       <p id="vHintMobile"></p>
       <p class="vIntro">${esc(v.intro)}</p>
       ${
@@ -198,6 +205,10 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       <button class="vMore" id="vRefs">Все источники ${icon('right')}</button>`
       for (const b of panel.querySelectorAll('[data-camera]'))
         b.onclick = () => selectAngle(+b.dataset.camera)
+      if(v.id==='vianok-fountain'){
+        $('vWater').onclick=()=>{parkJets=!parkJets;getWorld()?.setParkJets?.(parkJets);display(false)}
+        $('vRing').oninput=e=>{ringMetres=+e.target.value;const p=ringPose(ringMetres);state.angle=cameraViews.reduce((best,v,i,a)=>Math.hypot(p[0]-v[1][0],p[1]-v[1][1])<Math.hypot(p[0]-a[best][1][0],p[1]-a[best][1][1])?i:best,0);display(true)}
+      }
       if (opposite) {
         $('vCross').onclick = () => open(opposite)
         $('vRoute').onclick = () => {
@@ -257,6 +268,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       { v, angle, photo: index } = state
     const current = photo() ? v.photos[index] : v.views[angle]
     const item = photo() ? index : angle
+    if($('vWater')){ $('vWater').textContent=parkJets?'Струи включены':'Струи выключены';$('vWater').setAttribute('aria-pressed',String(parkJets));$('vRingOut').textContent=ringMetres===null?'Выберите положение или используйте стрелки':ringMetres.toFixed(1)+' м · '+(w?'уровень глаз':'ближайший статичный вид');$('vRing').value=ringMetres??0 }
     const image = $('vImage')
     image.hidden = !photo() && !!w
     $('vTime').hidden = photo()
@@ -269,6 +281,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       count(item, photo() ? v.photos.length : v.views.length)
     $('vTitle').textContent = current.title
     if (current.interior) $('vCounter').textContent = 'Реконструкция · ' + count(angle, v.views.length)
+    if(v.id==='vianok-fountain' && $('vPair')) $('vPair').innerHTML=icon('camera')+'Сравнить с ориентиром'
     if ($('vHintMobile')) $('vHintMobile').textContent = current.detail
     if ($('vInside'))
       $('vInside').innerHTML = icon('museum') + (current.interior ? 'К фасаду' : 'Войти внутрь')
@@ -294,13 +307,15 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
       $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
         <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>`
+      if(v.id==='vianok-fountain') $('vCredit').insertAdjacentHTML('beforeend',
+        '<p>'+ link(v.sources[v.views[angle].reference??2].url,'Полный кадр детали · нужна сеть')+'</p>')
       if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {
       image.alt = current.alt ?? current.title
       image.src = photo() ? ASSETS[current.photo] : poster(angle)
     } else if (reset) {
-      w.present(current.pose, current.pose[2] > 5 && !current.interior, 'visit')
+      w.present(v.id==='vianok-fountain' && ringMetres!==null ? ringPose(ringMetres) : current.pose, current.pose[2] > 5 && !current.interior, 'visit')
     }
     if (reset) {
       shiftX = shiftY = 0
@@ -309,6 +324,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     address()
   }
   function step(direction) {
+    if(!photo())ringMetres=null
     const key = photo() ? 'photo' : 'angle'
     const n = photo() ? state.v.photos.length : state.v.views.length
     state[key] = (state[key] + n + direction) % n
@@ -382,6 +398,7 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
       body.contains('vWide') ? wide() : exit()
       return
     }
+    if(e.target?.id==='vRing') return
     if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
       e.preventDefault()
       step(e.key === 'ArrowLeft' ? -1 : 1)

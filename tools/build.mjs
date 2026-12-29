@@ -1,3 +1,4 @@
+import {stillName} from '../src/additions/vianok-layout.js'
 import { visits, visitPoster } from '../src/visitData.js'
 import { build, transform } from 'esbuild'
 import { cpSync, existsSync, readFileSync as read, writeFileSync as write, mkdirSync } from 'node:fs'
@@ -10,6 +11,7 @@ const points = JSON.parse(read('data/places.json', 'utf8'))
 const inline = (p, type) => 'data:' + type + ';base64,' + read(p).toString('base64')
 const ASSETS = {}
 const visitAssets = visits.flatMap((v) => [
+  ...(v.id==='vianok-fountain'?v.views.flatMap((_,i)=>[stillName(i,1), ...[0,1,2].map(p=>stillName(i,p,false))]):[]),
   ...v.photos.map((p) => p.photo),
   ...v.views.flatMap((s, i) => [visitPoster(v.id, i), visitPoster(v.id, i, true)]),
 ])
@@ -19,6 +21,8 @@ for (const asset of visitAssets)
 for (let f of [
   ...visitAssets,
   ...tracks.flatMap((t) => t.stops.flatMap((s) => [t.frame(s) + '.webp', t.frame(s) + '-night.webp'])),
+  ...tracks.filter(t=>t.staticDusk).flatMap(t=>t.stops.map(s=>t.frame(s)+'-dusk.webp')),
+  ...visits.filter(v=>v.staticDusk).flatMap(v=>['dusk/views/'+v.id+'.jpg','dusk/street/'+v.id+'.jpg']),
   ...gallery.map((p) => p.photo),
   ...shots.flatMap((s) => [shotImage(s, false), shotImage(s, true)]),
   ...points.flatMap((p) => [p.photo, 'views/' + p.id + '.jpg', 'street/' + p.id + '.jpg']),

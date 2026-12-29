@@ -1,3 +1,4 @@
+import { installVianok } from './additions/vianok-fountain.js'
 import { stepMotion, strideSpeed } from './steps.js'
 import { installFountain } from './fountain.js'
 import * as T from 'three'
@@ -69,6 +70,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
   let solarMode = 0
   const time = { value: 0 },
     spray = installFountain(scene, time),
+    vianok = installVianok(scene,ground,skies),
     groundLayer = landscape(scene),
     sunset = blocks(scene, skies, time),
     move = addLife(scene, city, ground)
@@ -340,6 +342,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     if (renderer.shadowMap.needsUpdate) shadowTime = now
     time.value = now / 1000
     spray(camera, canvas.height, solarMode)
+    vianok.tick(camera,canvas.height,solarMode,time.value,tier)
     // Apply the step only to the view, never the collision or route position.
     const lift = stride(
       Math.hypot(cp.x - oldX, cp.z - oldZ),
@@ -372,6 +375,9 @@ export function startWorld(canvas, frame, ready, offline = false) {
         flying = !street
 
         for (const p of list) {
+          if (tier !== (p.tier ?? 0)) { tier = p.tier ?? 0; resize() }
+          if (p.phase !== undefined && p.phase !== solarMode) light(p.phase)
+          if (p.jets !== undefined) vianok.set(p.jets)
           if (p.pose) present(p.pose, p.air)
           else visit(p, true)
           update(4200)
@@ -394,6 +400,7 @@ export function startWorld(canvas, frame, ready, offline = false) {
     present,
     walkAt,
     finishShot,
+    setParkJets:vianok.set,
     jump,
     light,
     mode,
