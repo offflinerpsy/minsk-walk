@@ -4,6 +4,8 @@ import { cpSync, existsSync, readFileSync as read, writeFileSync as write, mkdir
 import { shotImage } from '../src/square.js'
 import { tracks } from '../src/trail.js'
 import { tours } from '../src/tours.js'
+const mobileBench = process.env.MW_BENCH === '1'
+const benchModule = mobileBench ? await import('./mobile-bench/build.mjs') : null
 const gallery = tours.flatMap((t) => t.photos),
   shots = tours.flatMap((t) => t.shots)
 const points = JSON.parse(read('data/places.json', 'utf8'))
@@ -30,6 +32,7 @@ for (let f of [
 const js = (
   await build({
     entryPoints: ['src/main.js'],
+    plugins: mobileBench ? [benchModule.instrument()] : [],
     bundle: true,
     minify: true,
     write: false,
@@ -75,6 +78,9 @@ const assemble = () =>
       ('const ASSETS=' + JSON.stringify(ASSETS) + ';' + js).replace(/<\/script/gi, '<\\/script'),
     )
 const online = assemble()
+if (mobileBench) {
+  benchModule.output(online)
+} else {
 write('index.html', online)
 for (let f of Object.keys(ASSETS))
   ASSETS[f] = inline('public/' + f, f.endsWith('.webp') ? 'image/webp' : 'image/jpeg')
@@ -83,3 +89,4 @@ mkdirSync('dist', { recursive: true })
 if (process.env.SITE === '1') cpSync('public', 'dist/public', { recursive: true })
 write('dist/index.html', process.env.SITE === '1' ? online : html)
 console.log('Built offline HTML', Buffer.byteLength(html), 'bytes')
+}

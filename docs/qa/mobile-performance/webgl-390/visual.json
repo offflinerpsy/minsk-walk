@@ -1,0 +1,75 @@
+{
+  "purpose": "visual inspection only, real app draw advanced on demand; not a speed test",
+  "viewport": [
+    390,
+    844
+  ],
+  "manifest": {
+    "commit": "fd101374449796ccd32cf3bbcdc13c1880e3b138",
+    "indexSHA256": "ae8245a5bf77376c2300c6ada777e277d56fe55b801ebe24fa98a73582c3a027",
+    "bytes": 5261634,
+    "assetLayout": "online HTML + original public/"
+  },
+  "screens": {
+    "both-towers-day": {
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "3a5b44b2d3ae3766a6548ed6cc701c338a2d7f8fc75595bf19591a0d1c035d25",
+      "view": "Город начинается здесь",
+      "phase": "Время суток · День"
+    },
+    "both-towers-night": {
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "eaa5ccc79d3735d202d832b887259193f9750a75c94e3d59f62db41abc080275",
+      "view": "Город начинается здесь",
+      "phase": "Время суток · Ночь"
+    },
+    "clock-night": {
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "4300557cb639a9306a41f715525b33fe2dcf60011219814f2d13581f8eaafc61",
+      "view": "На высоте часов",
+      "phase": "Время суток · Ночь"
+    },
+    "clock-day": {
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "1e131e2c05f935fb7e3014b6e882417aded0bcec955172ea5730a2e883c8adf4",
+      "view": "На высоте часов",
+      "phase": "Время суток · День"
+    },
+    "gallery-rotated": {
+      "size": [
+        844,
+        390
+      ],
+      "sha256": "1a726c306622c923199f8611e42a65779faeadee262c14fd34ad4961b18f9f6b",
+      "view": "Часы на левой башне",
+      "phase": "Время суток · День"
+    }
+  },
+  "exceptions": [],
+  "status": "pass",
+  "photo": [
+    "tower-clock.jpg",
+    960,
+    720
+  ],
+  "photoAfterRotation": [
+    "tower-clock.jpg",
+    960,
+    720
+  ],
+  "returnedTo": "На высоте часов",
+  "tourRestored": true,
+  "engine": "159.0.8154.112"
+}
