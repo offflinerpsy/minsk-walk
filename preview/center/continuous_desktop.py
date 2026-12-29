@@ -1,0 +1,81 @@
+"""Evidence only: one Chromium page crosses both seams and checks four visit round trips."""
+import ast,functools,hashlib,http.server,json,math,os,sys,threading
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+root,out,parpth=map(lambda s:Path(s).resolve(),sys.argv[1:4]);variant=sys.argv[4] if len(sys.argv)>4 else 'loopback'
+assert variant in ['loopback','standalone']
+parity=json.loads(parpth.read_text());sha=lambda b:hashlib.sha256(b).hexdigest()
+file=root/'dist/index.html';assert parity['everyOtherByteIdentical'] and sha(file.read_bytes())==parity['offlinePackageSHA256'] and sha((root/'index.html').read_bytes())==parity['localWebPackageSHA256']
+assert parity['exactMatchingPublicImages']==465
+constants={n.targets[0].id:ast.literal_eval(n.value) for n in ast.parse(Path(__file__).with_name('browser.py').read_text()).body if isinstance(n,ast.Assign) and isinstance(n.targets[0],ast.Name) and n.targets[0].id in ('pace','matrix_probe')}
+class Quiet(http.server.SimpleHTTPRequestHandler):
+ def log_message(self,*args):pass
+srv=None;url=file.as_uri();prefix=None
+if variant=='loopback':
+ srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,directory=str(root)));threading.Thread(target=srv.serve_forever,daemon=True).start()
+ prefix=f'http://127.0.0.1:{srv.server_port}/';url=prefix+'index.html'
+report={'viewport':[1350,875],'variant':variant,'sha256Standalone':parity['offlinePackageSHA256'],'sha256LocalEntry':parity['localWebPackageSHA256'],'runs':[],'errors':[],'crashes':[],'singleSessionComplete':False,'viewportUsesDpr':1,'method':'Real WebGL drawing; animation advanced from the browser harness only to avoid queued frames, no application modifications. One Chromium process, one document, neither reloads nor programmatic camera edits.'}
+def flush():out.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+with sync_playwright() as w:
+ b=w.chromium.launch(executable_path=os.environ.get('CHROME','/tmp/chromium'),args=['--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--disable-gpu-watchdog','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-extensions','--js-flags=--max-old-space-size=2048','--disable-gpu-shader-disk-cache'])
+ ctx=b.new_context(viewport={'width':1350,'height':875},device_scale_factor=1,reduced_motion='reduce')
+ ctx.route('http**://**/*',lambda r:r.continue_() if prefix and r.request.url.startswith(prefix) else r.abort());p=ctx.new_page();p.set_default_timeout(90000)
+ p.on('pageerror',lambda e:report['errors'].append(str(e)));p.on('crash',lambda _:report['crashes'].append('Chromium page crashed'))
+ p.add_init_script(constants['pace']);p.add_init_script(constants['matrix_probe'])
+ p.add_init_script("""window._oneRunNonce=String(performance.timeOrigin);const f=setInterval(()=>{const l=document.getElementById('loading');if(document.body?.classList.contains('live')&&l?.hidden){window.__qaHold=true;clearInterval(f)}},40)""")
+ try:
+  p.goto(url+'?walk=square-theatre#alexander-square',wait_until='domcontentloaded',timeout=230000)
+  p.wait_for_function('window.__qaHold',polling=80,timeout=230000)
+  assert p.evaluate("[innerWidth,innerHeight,document.body.classList.contains('live')]")==[1350,875,True]
+  report['document']=p.evaluate('window._oneRunNonce');report['chromium']=b.version
+  report['gpu']=p.evaluate("()=>{const c=document.querySelector('#world').getContext('webgl2'),r=c.getExtension('WEBGL_debug_renderer_info');return c.getParameter(r.UNMASKED_RENDERER_WEBGL)}")
+  print('chapter loaded',flush=True);flush()
+  def click(id):p.evaluate("id=>{const e=document.getElementById(id);if(!e||e.disabled||!e.getClientRects().length)throw Error('button unavailable: '+id);e.click()}",id)
+  def frame(ms=20):p.evaluate('ms=>window.__qaAdvance(ms)',ms)
+  def state():
+   return p.evaluate("""()=>{const m=window.__view?.slice()||[];if(m.length!==16)throw Error('no native view matrix');const [x,y,z]=[0,4,8].map(i=>-(m[i]*m[12]+m[i+1]*m[13]+m[i+2]*m[14]));return {matrix:m,drawFrame:window.__seq,d:+trailBar.value,x,y,z,heading:Math.atan2(m[2],m[10]),route:new URL(location.href).searchParams.get('walk'),query:location.search+location.hash,back:trailPanel.classList.contains('inReverse'),title:trailTitle.textContent,doc:window._oneRunNonce}}""")
+  def seek(d):p.evaluate("v=>{trailBar.value=String(v);trailBar.dispatchEvent(new Event('input',{bubbles:true}))}",d)
+  def wait_pose():frame();return state()
+  def along(a,center,unit):return (a['x']-center[0])*unit[0]+(a['z']-center[1])*unit[1]
+  for i,(route,seam,center,unit,names) in enumerate([
+    ('square-theatre',260.6945918059616,[409.2716,657.4936],[0,1],['alexander-square','kupala-theatre']),
+    ('circus-gates',1176.9427482753706,[901.21,290.004],[0.8458,0.5334],['circus','gorky-park-gates'])]):
+   if i:click('trailExit');click('trailEntry');click('route-'+route)
+   rec={'route':route,'seam_m':seam,'seamXZ':center,'passes':[],'visits':[]};report['runs'].append(rec)
+   for direction in [1,-1]:
+    if direction==-1:click('trailReverse')
+    seek(seam-direction*3.38)
+    a=wait_pose();a['alongSide_m']=along(a,center,unit);assert a['alongSide_m']*direction < -2 and a['back']==(direction<0),(route,a)
+    if direction==1:click('trailSpeed');click('trailSpeed');click('trailSpeed')
+    click('trailPlay');samples=[];skipDwell=False
+    for j in range(12):
+     frame(250);s=state();s['alongSide_m']=along(s,center,unit);samples.append(s)
+     if abs(s['d']-seam)<0.0002 and not skipDwell:
+      click('trailPlay');click('trailPlay');skipDwell=True
+     if s['alongSide_m']*direction > 1.5 and (s['d']-seam)*direction > 1.5:break
+    click('trailPlay')
+    q=wait_pose()
+    for s in [a,*samples,q]:assert s['route']==route and s['doc']==report['document'] and s['back']==(direction<0)
+    assert samples[-1]['alongSide_m']*direction>1.5, (route,direction,[s['alongSide_m'] for s in samples])
+    assert max(math.dist([a['x'],a['y'],a['z']],[b['x'],b['y'],b['z']]) for a,b in zip([a,*samples],samples))<3.3
+    rec['passes'].append({'dir':direction,'start':a,'trail':samples,'end':q,'skippedStationDwellByTogglingPlay':skipDwell});flush();print(route,'crossed',direction,flush=True)
+   # Exercise preserved travel direction as well as camera/route. Open original through UI.
+   for index,slug in enumerate(reversed(names)):
+    p.evaluate("idx=>{const a=document.querySelectorAll('#trailMarks button');a[idx?a.length-1:0].click()}",1-index)
+    before=wait_pose();click('trailPhoto')
+    assert p.evaluate("new URL(location.href).searchParams.get('visit')")==slug
+    p.evaluate("()=>document.querySelector('#vSpots button').click()");angle=p.evaluate("location.search+location.hash")
+    click('vPair');size=p.evaluate("async()=>{const i=document.getElementById('vImage');await i.decode();return [i.naturalWidth,i.naturalHeight]}");assert min(size)>0
+    original=p.locator('#vCredit a').first.get_attribute('href');assert original.startswith('https://');click('vReturn')
+    assert p.evaluate("location.search+location.hash")==angle
+    click('vClose');after=wait_pose();delta=max(abs(a-b) for a,b in zip(before['matrix'],after['matrix']))
+    assert before['doc']==after['doc']==report['document'] and before['query']==after['query'] and before['d']==after['d'] and before['back']==after['back']==True and delta<1e-5, (slug,delta)
+    rec['visits'].append({'id':slug,'routeBefore':before,'routeAfter':after,'poseDelta':delta,'visitUrl':angle,'source':original,'decodedPixels':size})
+    flush();print(route,slug,'same frame matrix on return',delta,flush=True)
+  assert not report['errors'] and not report['crashes'] and len(ctx.pages)==1 and all(len(a['visits'])==len(a['passes'])==2 for a in report['runs'])
+  report['singleSessionComplete']=True;print('PASS: both joins both ways and all four exact photo round trips in one document',flush=True)
+ except Exception as exc:
+  report['failure']=str(exc);raise
+ finally:
+  flush();ctx.close();b.close()
+if srv:srv.shutdown()

@@ -1,0 +1,67 @@
+{
+  "slug": "gorky-park-gates",
+  "variant": "Loopback companion from the same npm build; every payload, all code, markup and styles identical except asset URL table. New Chromium process for this exhibit.",
+  "parity": "9fe462caecd5e2868f684ec0e8f135c6797471360138a6a19e82b7004578c3ba",
+  "errors": [],
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "directLinkReload": "Вдоль колоннады: ближняя точка",
+  "mapMarkerCount": 13,
+  "search": "Белорусский государственный цирк\nпр. Независимости, 32",
+  "visit": {
+    "slug": "gorky-park-gates",
+    "before": [
+      "?walk=circus-gates&metres=1524.6#gorky-park-gates",
+      1524.64024541175,
+      "Ворота парка Горького"
+    ],
+    "after": [
+      "?walk=circus-gates&metres=1524.6#gorky-park-gates",
+      1524.64024541175,
+      "Ворота парка Горького"
+    ],
+    "renderedRouteBefore": [
+      -0.6323109865188599,
+      0.39598608016967773,
+      0.6658661961555481,
+      0,
+      2.7755575615628914e-17,
+      0.8594986796379089,
+      -0.5111379623413086,
+      0,
+      -0.7747146487236023,
+      -0.3231981694698334,
+      -0.5434704422950745,
+      0,
+      687.7570190429688,
+      -415.00531005859375,
+      -687.8834228515625,
+      1
+    ],
+    "renderedRouteAfter": [
+      -0.6323109865188599,
+      0.39598608016967773,
+      0.6658661961555481,
+      0,
+      2.7755575615628914e-17,
+      0.8594986796379089,
+      -0.5111379623413086,
+      0,
+      -0.7747146487236023,
+      -0.3231981694698334,
+      -0.5434704422950745,
+      0,
+      687.7570190429688,
+      -415.00531005859375,
+      -687.8834228515625,
+      1
+    ],
+    "poseDelta": 0.0,
+    "markerTarget": "7",
+    "photo": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p20.jpg",
+    "decodedPixels": [
+      330,
+      220
+    ],
+    "directLink": "?visit=gorky-park-gates&angle=7#gorky-park-gates"
+  }
+}

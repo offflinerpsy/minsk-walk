@@ -1,0 +1,155 @@
+{
+  "chromium": "158.0.8127.0",
+  "viewport": [
+    1350,
+    875
+  ],
+  "method": "Software Chromium; actual offline HTML. One fresh context per build at ?walk=old-town#town-hall; DOM time to first route control, 12 consecutive RAF intervals and GL draw calls, CDP JS heap usage. Not physical performance.",
+  "errors": [],
+  "baseline": {
+    "firstUsable_ms": 60038.39999999991,
+    "frame_ms": [
+      9.700000000186265,
+      12.699999999720603,
+      19.300000000279397,
+      18.699999999720603,
+      5.300000000279397,
+      14.399999999906868,
+      5493.5,
+      156.70000000018626,
+      1856.1999999997206,
+      1697.5,
+      13181.80000000028,
+      3818.0999999996275
+    ],
+    "draws": [
+      98,
+      98,
+      128,
+      98,
+      98,
+      98,
+      129,
+      127,
+      126,
+      128,
+      125,
+      127
+    ],
+    "p95_ms": 13181.80000000028,
+    "medianLike_drawsMean": 115,
+    "jsHeapUsed_bytes": 80741780,
+    "offlineBytes": 44538666,
+    "sha256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6"
+  },
+  "combined": {
+    "firstUsable_ms": 57438.5,
+    "frame_ms": [
+      8.799999999813735,
+      27.399999999906868,
+      11.300000000279397,
+      52.6999999997206,
+      13,
+      12.600000000093132,
+      194.10000000009313,
+      2694.6999999997206,
+      4211,
+      12401.30000000028,
+      13758,
+      5840.899999999907
+    ],
+    "draws": [
+      432,
+      432,
+      462,
+      432,
+      432,
+      432,
+      462,
+      462,
+      462,
+      461,
+      461,
+      462
+    ],
+    "p95_ms": 13758,
+    "medianLike_drawsMean": 449.3333333333333,
+    "jsHeapUsed_bytes": 108726984,
+    "offlineBytes": 68861409,
+    "sha256": "3828322fe9ecb492c5d9967b02082c325a6b7967b654ae1b041563ab04c2273c"
+  },
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "pairs": [
+    {
+      "route": "square-theatre",
+      "mapMarkerCount": 11,
+      "search": "Купаловский театр\nУлица Энгельса, 7",
+      "visits": [
+        {
+          "slug": "alexander-square",
+          "before": [
+            "?walk=square-theatre&metres=0.0#alexander-square",
+            0,
+            "Александровский сквер"
+          ],
+          "after": [
+            "?walk=square-theatre&metres=0.0#alexander-square",
+            0,
+            "Александровский сквер"
+          ],
+          "renderedRouteBefore": [
+            0.6438692808151245,
+            0.013860004022717476,
+            -0.7650099992752075,
+            0,
+            0,
+            0.9998359084129333,
+            0.018114443868398666,
+            0,
+            0.7651355266571045,
+            -0.011663333512842655,
+            0.6437636017799377,
+            0,
+            -662.7822265625,
+            -18.595569610595703,
+            -151.78500366210938,
+            1
+          ],
+          "renderedRouteAfter": [
+            0.6438692808151245,
+            0.013860004022717476,
+            -0.7650099992752075,
+            0,
+            0,
+            0.9998359084129333,
+            0.018114443868398666,
+            0,
+            0.7651355266571045,
+            -0.011663333512842655,
+            0.6437636017799377,
+            0,
+            -662.7822265625,
+            -18.595569610595703,
+            -151.78500366210938,
+            1
+          ],
+          "poseDelta": 0.0,
+          "markerTarget": "2",
+          "photo": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80_%D1%83_%D1%87%D1%8D%D1%80%D0%B2%D0%B5%D0%BD%D1%96_2020_(01).jpg",
+          "directLink": "?visit=alexander-square&angle=2#alexander-square"
+        }
+      ]
+    }
+  ],
+  "routeReachability": {
+    "old-town": "Минская ратуша",
+    "plaza": "Площадь Независимости",
+    "avenue": "Площадь Независимости",
+    "square-theatre": "Александровский сквер",
+    "circus-gates": "Белорусский государственный цирк",
+    "circus": "Белорусский государственный цирк",
+    "alexander-square": "Александровский сквер",
+    "kupala-theatre": "Стык со сквером",
+    "gorky-park-gates": "Ворота парка Горького"
+  }
+}

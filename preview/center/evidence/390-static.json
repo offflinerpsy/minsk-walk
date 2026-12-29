@@ -1,0 +1,186 @@
+{
+  "chromium": "158.0.8127.0",
+  "viewport": [
+    390,
+    844
+  ],
+  "method": "Software Chromium; actual offline HTML. One fresh context per build; DOM time to first route control, 12 consecutive RAF intervals and GL draw calls, CDP JS heap usage. Not physical performance.",
+  "errors": [],
+  "baseline": {
+    "firstUsable_ms": 5086.800000000279,
+    "frame_ms": [
+      12.699999999720603,
+      16.5,
+      16.800000000279397,
+      18.5,
+      14.699999999720603,
+      17.300000000279397,
+      16.09999999962747,
+      31.700000000186265,
+      10.600000000093132,
+      37.299999999813735,
+      0.3000000002793968,
+      6.2999999998137355
+    ],
+    "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p95_ms": 37.299999999813735,
+    "medianLike_drawsMean": 0,
+    "jsHeapUsed_bytes": 59556756,
+    "offlineBytes": 44538666,
+    "sha256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6"
+  },
+  "combined": {
+    "firstUsable_ms": 3716.6999999997206,
+    "frame_ms": [
+      10,
+      16.90000000037253,
+      16.799999999813735,
+      17.899999999906868,
+      15.899999999906868,
+      13.800000000279397,
+      29.399999999906868,
+      3.7000000001862645,
+      17.5,
+      19.199999999720603,
+      15.200000000186265,
+      14.699999999720603
+    ],
+    "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p95_ms": 29.399999999906868,
+    "medianLike_drawsMean": 0,
+    "jsHeapUsed_bytes": 86463356,
+    "offlineBytes": 68861409,
+    "sha256": "3828322fe9ecb492c5d9967b02082c325a6b7967b654ae1b041563ab04c2273c"
+  },
+  "pairs": [
+    {
+      "route": "square-theatre",
+      "mapMarkerCount": 11,
+      "search": true,
+      "visits": [
+        {
+          "slug": "alexander-square",
+          "before": [
+            "?walk=square-theatre&metres=0.0#alexander-square",
+            0,
+            "Александровский сквер"
+          ],
+          "after": [
+            "?walk=square-theatre&metres=0.0#alexander-square",
+            0,
+            "Александровский сквер"
+          ],
+          "renderedRouteBefore": "714eaeeee7be428274440e5a590cc5e718b1566c86b9dd7a143bf65905a9711b",
+          "renderedRouteAfter": "714eaeeee7be428274440e5a590cc5e718b1566c86b9dd7a143bf65905a9711b",
+          "poseDelta": 0,
+          "markerTarget": "2",
+          "photo": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%BB%D1%8F%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%BA%D0%B2%D0%B5%D1%80_%D1%83_%D1%87%D1%8D%D1%80%D0%B2%D0%B5%D0%BD%D1%96_2020_(01).jpg",
+          "directLink": "?visit=alexander-square&angle=2#alexander-square"
+        },
+        {
+          "slug": "kupala-theatre",
+          "before": [
+            "?walk=square-theatre&metres=359.1#kupala-theatre",
+            359.129770095252,
+            "На крыльце"
+          ],
+          "after": [
+            "?walk=square-theatre&metres=359.1#kupala-theatre",
+            359.129770095252,
+            "На крыльце"
+          ],
+          "renderedRouteBefore": "e8887754fbba89c2357c3d9e8e1c335fd265c277e1a47a8eca0f9f254f445fd5",
+          "renderedRouteAfter": "e8887754fbba89c2357c3d9e8e1c335fd265c277e1a47a8eca0f9f254f445fd5",
+          "poseDelta": 0,
+          "markerTarget": "7",
+          "photo": "https://commons.wikimedia.org/wiki/File:2019_07_17_16_52_IMG_4820.jpg",
+          "directLink": "?visit=kupala-theatre&angle=7#kupala-theatre"
+        }
+      ]
+    },
+    {
+      "route": "circus-gates",
+      "mapMarkerCount": 13,
+      "search": true,
+      "visits": [
+        {
+          "slug": "circus",
+          "before": [
+            "?walk=circus-gates&metres=0.0#circus",
+            0,
+            "Белорусский государственный цирк"
+          ],
+          "after": [
+            "?walk=circus-gates&metres=0.0#circus",
+            0,
+            "Белорусский государственный цирк"
+          ],
+          "renderedRouteBefore": "0f6fe5f4794a01727e7360fe24dd1af3e145b92c49ee52af2a4a6fc53801177c",
+          "renderedRouteAfter": "0f6fe5f4794a01727e7360fe24dd1af3e145b92c49ee52af2a4a6fc53801177c",
+          "poseDelta": 0,
+          "markerTarget": "3",
+          "photo": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%86%D0%B8%D1%80%D0%BA_-_panoramio.jpg",
+          "directLink": "?visit=circus&angle=3#circus"
+        },
+        {
+          "slug": "gorky-park-gates",
+          "before": [
+            "?walk=circus-gates&metres=1524.6#gorky-park-gates",
+            1524.64024541175,
+            "Ворота парка Горького"
+          ],
+          "after": [
+            "?walk=circus-gates&metres=1524.6#gorky-park-gates",
+            1524.64024541175,
+            "Ворота парка Горького"
+          ],
+          "renderedRouteBefore": "62d7f13bc6b3bedff41e325b5044347ed186ef2ddf2815c8b6437a713ae362c0",
+          "renderedRouteAfter": "62d7f13bc6b3bedff41e325b5044347ed186ef2ddf2815c8b6437a713ae362c0",
+          "poseDelta": 0,
+          "markerTarget": "7",
+          "photo": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p20.jpg",
+          "directLink": "?visit=gorky-park-gates&angle=7#gorky-park-gates"
+        }
+      ]
+    }
+  ],
+  "routeReachability": {
+    "old-town": "Минская ратуша",
+    "plaza": "Площадь Независимости",
+    "avenue": "Площадь Независимости",
+    "square-theatre": "Александровский сквер",
+    "circus-gates": "Белорусский государственный цирк",
+    "circus": "Белорусский государственный цирк",
+    "alexander-square": "Александровский сквер",
+    "kupala-theatre": "Стык со сквером",
+    "gorky-park-gates": "Ворота парка Горького"
+  },
+  "directLinkReload": "Вдоль колоннады: ближняя точка",
+  "complete": true
+}
