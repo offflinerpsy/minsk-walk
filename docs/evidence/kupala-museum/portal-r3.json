@@ -1,0 +1,70 @@
+{
+  "regressions": {
+    "leftJamb": null,
+    "rightJamb": null,
+    "closedDoor": null,
+    "oldDropSurface": [
+      5.082411520000001,
+      5.082411520000001
+    ],
+    "forwardStop": null,
+    "reverseOut": 5.082411520000001
+  },
+  "sweptCheck": {
+    "proposals": 139488,
+    "accepted": 137240,
+    "rejected": 2248,
+    "swept": 2248,
+    "acceptedEyeIntersections": 0,
+    "maxSupportStepMetres": 0.165,
+    "acceptedTreadChecks": 131210,
+    "maxDifferenceFromRealTreadMetres": 0
+  },
+  "routeBothDirections": 11088,
+  "supportedLanding": {
+    "back": 0.04,
+    "top": 0.825
+  },
+  "corniceCamera": {
+    "fromReview": [
+      562.499,
+      104.175
+    ],
+    "xz": [
+      568.531,
+      113.948
+    ],
+    "wgs84": [
+      53.90597620844564,
+      27.565653439878233
+    ],
+    "nearestOSMMetres": 0.1136272,
+    "previousOSMMetres": 8.62111337,
+    "permittedFromBothDirections": true,
+    "way": "33308576",
+    "version": "12"
+  },
+  "features": {
+    "facade-cornice-profile": 3,
+    "cornice-stone-run": 3,
+    "cornice-lime-run": 3,
+    "lower-relief-field": 14,
+    "relief-band": 28,
+    "pier-border-lozenge": 256,
+    "door-field-moulding": 6,
+    "door-field-raised-centre": 6,
+    "bas-relief-coat-outline": 1,
+    "bas-relief-head-outline": 1,
+    "bas-relief-hair-ridge": 1,
+    "bas-relief-cheek-plane": 1,
+    "bas-relief-coat-fold": 1,
+    "granite-bevel-edge": 5,
+    "granite-riser-joint": 30,
+    "granite-tread-joint": 30,
+    "park-paving-slab-fields": 5
+  },
+  "sources": {
+    "facade": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+    "street": "https://www.openstreetmap.org/way/33308576/history/12"
+  }
+}

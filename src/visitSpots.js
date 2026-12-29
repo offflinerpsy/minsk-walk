@@ -10,7 +10,7 @@ const museumEndWindow=[...endglass,ground(cx,cz)+7.59-ground(...endglass)]
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
   'kupala-museum': {
-    1: [{to:4,label:'Дверь',at:[548.044,101.424,2.703]}],
+    // View 1 is intentionally an unlabelled first look at the real facade.
     2: [{to:3,label:'К ступеням',at:[549.773,103.16,.462]}],
     3: [{to:4,label:'Порог',at:[548.256,101.636,.857]}],
     4: [{to:5,label:'От косяка к табличкам',at:[550.045,99.718,2.779]}],

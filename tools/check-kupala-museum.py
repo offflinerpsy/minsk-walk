@@ -140,7 +140,10 @@ def run():
     if live and manual is None:assert same(before_view['look'],result['look']),result
     pins=page.locator('#vSpots button')
     if not pins.count():
-     D.setdefault('pinMiss',[]).append([phase,i])
+     if i==1:
+      before_view['unlabelledFacade']=True
+      assert not before_view['pins']
+     else: D.setdefault('pinMiss',[]).append([phase,i])
     else:
      pin=pins.first;to=int(pin.get_attribute('data-spot'))
      hit=pin.evaluate("""e=>{const r=e.getBoundingClientRect();return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===e}""")
@@ -210,6 +213,29 @@ def run():
   assert all(alley[k]==alley_after[k] for k in ['step','phase','d','url']),(alley,alley_after)
   assert same(alley['matrix'],alley_after['matrix']) if live else alley['tile']==alley_after['tile']
   D['duskAlleyExit']={'before':alley,'after':alley_after,'shot':record(page,'dusk-alley-exit')}
+  if live:
+   # Real inputs drive the same world.translate / walkStep path as the freely controlled city.
+   # Start from the existing central porch stop and leave the route without moving the camera.
+   page.locator('#trailMarks button').nth(2).evaluate('e=>e.click()')
+   click('#trailExit')
+   assert not page.locator('#trailPanel').is_visible()
+   read_eye="""async()=>{await Q.frame();const m=window.__view,p=i=>-(m[i]*m[12]+m[i+1]*m[13]+m[i+2]*m[14]);const x=p(0), y=p(4),z=p(8),a=Math.atan2(24.6,24.7),U=(x-548.15)*Math.cos(a)-(z-101.53)*Math.sin(a),V=(x-548.15)*Math.sin(a)+(z-101.53)*Math.cos(a);return {x,y,z,u:U,v:V}}"""
+   eye_first=page.evaluate(read_eye); assert .43<eye_first['v']<.47,eye_first
+   page.keyboard.down('w')
+   forward=[page.evaluate(read_eye) for _ in range(15)]
+   page.keyboard.up('w')
+   assert .2345<forward[-1]['v']<eye_first['v']-.025,forward
+   assert all(p['v']>.2345 and abs(p['y']-eye_first['y'])<.0001 for p in forward),forward
+   page.keyboard.down('s')
+   backward=[page.evaluate(read_eye) for _ in range(5)]
+   page.keyboard.up('s')
+   assert backward[-1]['v']>forward[-1]['v']+.025 and all(abs(p['y']-eye_first['y'])<.0001 for p in backward),backward
+   D['nativeFreeApproach']={'from':eye_first,'forward':forward,'backward':backward,'dusk':True,'shot':record(page,'dusk-free-threshold')}
+   page.locator('#trailEntry').evaluate('e=>e.click()')
+   page.locator('#route-kupala-museum').evaluate('e=>e.click()')
+   page.locator('#trailPanel').wait_for()
+  else:
+   D['freeWalkModeNote']='Static fallback has no free walking by design; scoped mesh + walkStep tests run separately.'
   D['atlasAndSearch']=map_and_find(page,w,h,mode)
   if not live:
    page.close()

@@ -1,10 +1,10 @@
 {
   "localBase": "e9c43e75ee9b2eb7f4756a231c21072d0e93bb36",
   "build": {
-    "sha256": "baff4b586230125a25dfb0c317662eea9931966f11f42e3b42a90077950ada61",
-    "bytes": 50124526
+    "sha256": "d4b4a2ac254d8359231207b4b75212663b1c3418e6f184cd3b3b9ba232a67dfd",
+    "bytes": 50428691
   },
-  "testsPassed": 167,
+  "testsPassed": 168,
   "actualFrames": {
     "visits": 24,
     "route": 18,
@@ -19,8 +19,9 @@
       "distanceBefore": 23.2425255598826,
       "distanceAfter": 23.2425255598826,
       "duskAlleyDistance": 166.306227732408,
+      "nativeFreeDoorSamples": 0,
       "sameOrientationOrImage": true,
-      "markerPointerAndKeyboard": 24,
+      "markerPointerAndKeyboard": 21,
       "maxCameraPositionErrorMetres": 0,
       "maxBearingErrorRadians": 0,
       "atlasStops": 6,
@@ -37,8 +38,9 @@
       "distanceBefore": 23.2425255598826,
       "distanceAfter": 23.2425255598826,
       "duskAlleyDistance": 166.306227732408,
+      "nativeFreeDoorSamples": 0,
       "sameOrientationOrImage": true,
-      "markerPointerAndKeyboard": 24,
+      "markerPointerAndKeyboard": 21,
       "maxCameraPositionErrorMetres": 0,
       "maxBearingErrorRadians": 0,
       "atlasStops": 6,
@@ -55,14 +57,15 @@
       "distanceBefore": 45.34,
       "distanceAfter": 45.34,
       "duskAlleyDistance": 166.306227732408,
+      "nativeFreeDoorSamples": 20,
       "sameOrientationOrImage": true,
-      "markerPointerAndKeyboard": 24,
+      "markerPointerAndKeyboard": 21,
       "maxCameraPositionErrorMetres": 4.40188038240256e-05,
       "maxBearingErrorRadians": 2.9294391288641673e-08,
       "atlasStops": 6,
       "languages": 2,
       "orientationRoundTrip": true,
-      "screens": 26,
+      "screens": 27,
       "pan": "single-finger touch"
     },
     {
@@ -73,18 +76,19 @@
       "distanceBefore": 45.34,
       "distanceAfter": 45.34,
       "duskAlleyDistance": 166.306227732408,
+      "nativeFreeDoorSamples": 20,
       "sameOrientationOrImage": true,
-      "markerPointerAndKeyboard": 24,
+      "markerPointerAndKeyboard": 21,
       "maxCameraPositionErrorMetres": 4.40188038240256e-05,
       "maxBearingErrorRadians": 2.9294391288641673e-08,
       "atlasStops": 6,
       "languages": 2,
       "orientationRoundTrip": true,
-      "screens": 26,
+      "screens": 27,
       "pan": "mouse drag"
     }
   ],
-  "R2parent": "aa3a2c1c497e472f440c6250366e930b7361216e",
+  "parent": "ff87fdf813921b56287660f054a05236bf51fdec",
   "facadeEvidence": {
     "units": "model metres (not survey)",
     "photo": "Gruszecki CC0, 2010-06, 640x480, approximate pixel centres only",
@@ -158,6 +162,76 @@
         85.939017
       ],
       "distance": 34.551242
+    }
+  },
+  "portalEvidence": {
+    "regressions": {
+      "leftJamb": null,
+      "rightJamb": null,
+      "closedDoor": null,
+      "oldDropSurface": [
+        5.082411520000001,
+        5.082411520000001
+      ],
+      "forwardStop": null,
+      "reverseOut": 5.082411520000001
+    },
+    "sweptCheck": {
+      "proposals": 139488,
+      "accepted": 137240,
+      "rejected": 2248,
+      "swept": 2248,
+      "acceptedEyeIntersections": 0,
+      "maxSupportStepMetres": 0.165,
+      "acceptedTreadChecks": 131210,
+      "maxDifferenceFromRealTreadMetres": 0
+    },
+    "routeBothDirections": 11088,
+    "supportedLanding": {
+      "back": 0.04,
+      "top": 0.825
+    },
+    "corniceCamera": {
+      "fromReview": [
+        562.499,
+        104.175
+      ],
+      "xz": [
+        568.531,
+        113.948
+      ],
+      "wgs84": [
+        53.90597620844564,
+        27.565653439878233
+      ],
+      "nearestOSMMetres": 0.1136272,
+      "previousOSMMetres": 8.62111337,
+      "permittedFromBothDirections": true,
+      "way": "33308576",
+      "version": "12"
+    },
+    "features": {
+      "facade-cornice-profile": 3,
+      "cornice-stone-run": 3,
+      "cornice-lime-run": 3,
+      "lower-relief-field": 14,
+      "relief-band": 28,
+      "pier-border-lozenge": 256,
+      "door-field-moulding": 6,
+      "door-field-raised-centre": 6,
+      "bas-relief-coat-outline": 1,
+      "bas-relief-head-outline": 1,
+      "bas-relief-hair-ridge": 1,
+      "bas-relief-cheek-plane": 1,
+      "bas-relief-coat-fold": 1,
+      "granite-bevel-edge": 5,
+      "granite-riser-joint": 30,
+      "granite-tread-joint": 30,
+      "park-paving-slab-fields": 5
+    },
+    "sources": {
+      "facade": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+      "street": "https://www.openstreetmap.org/way/33308576/history/12"
     }
   },
   "limitations": [

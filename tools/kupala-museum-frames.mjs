@@ -7,6 +7,9 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import visitPlan from '../data/visit-kupala-museum.json' with { type: 'json' }
 const batch=process.argv.includes('--all');
+const motion=process.argv.includes('--motion');
+const motionDir='docs/evidence/kupala-museum/motion';
+if(motion)mkdirSync(motionDir,{recursive:true})
 if(batch || process.argv.includes('--dusk'))for(const d of ['views','street'])mkdirSync('public/dusk/'+d,{recursive:true});
 const include = (process.env.FRAMES ?? '').split(',').filter(Boolean)
 const phases=batch?[0,1,2]:[process.argv.includes('--night')?2:process.argv.includes('--dusk')?1:0];
@@ -16,17 +19,23 @@ const out = await build({
   stdin: {
     resolveDir: process.cwd(),
     contents: `
-import{startWorld}from'./src/world.js';import{points}from'./src/geo.js';import{visitFor}from'./src/visitData.js';import{kupalaWalk as track}from'./src/trail.js';
+import{startWorld}from'./src/world.js';import{points,ground,walkStep}from'./src/geo.js';import{visitFor}from'./src/visitData.js';import{kupalaWalk as track}from'./src/trail.js';
 const w=startWorld(document.createElement('canvas'),()=>{},null,true),p=points.find(a=>a.id==='kupala-museum'),v=visitFor('kupala-museum');
 
 const vframes=v.views.map((s,i)=>({id:'visit-'+(i+1),pose:s.pose,air:false}));
 const stops=track.stops.map(s=>({id:s.frame,pose:track.focus(s),air:false}));
 const include=${JSON.stringify(include)};
-const frames=[...vframes,...stops.filter(s=>!vframes.some(v=>String(v.pose)===String(s.pose)))].filter(p=>!include.length||include.includes(p.id));
+const motion=${JSON.stringify(motion)};
+const motionPlan=Array.from({length:17},(_,i)=>5.75+i*.98).map((d,i)=>{
+ const [x,z]=track.sample(d),[X,Z]=track.sample(d+.025),floor=track.floorAt(d,x,z)
+ if(walkStep(x,z,floor,X,Z)===null)throw Error('frame is not a valid step at '+d);
+ return {id:'motion-'+String(i).padStart(2,'0'),pose:[x,z,floor-ground(x,z)+1.77,548.15,101.53,4.52],air:false};
+});
+const frames=motion?motionPlan:[...vframes,...stops.filter(s=>!vframes.some(v=>String(v.pose)===String(s.pose)))].filter(p=>!include.length||include.includes(p.id));
 for(const phase of ${JSON.stringify(phases)}) {
  console.log('MUSEUM_PHASE_'+phase);
  if(frames.length)await w.renderFrames(frames,true,phase);
- if(!include.length||include.includes("main")){await w.renderFrames([{...p,id:'kupala-museum'}],false,phase);await w.renderFrames([{...p,id:'kupala-museum'}],true,phase);}
+ if(!motion&&(!include.length||include.includes("main"))){await w.renderFrames([{...p,id:'kupala-museum'}],false,phase);await w.renderFrames([{...p,id:'kupala-museum'}],true,phase);}
 }
 console.log('MUSEUM_COMPLETE');`,
   },
@@ -86,9 +95,10 @@ for await (const line of createInterface({ input: proc.stderr })) {
         'kupala-museum.' +
         (dark ? 'webp' : 'jpg')
     } else if (m[1].startsWith('visit-')) file = 'visits/kupala-museum-' + m[1].slice(6) + n + '.webp'
+    else if(m[1].startsWith('motion-')) file = 'motion/' + m[1] + n + '.webp'
     else file = 'trail/' + m[1] + n + '.webp'
     const b = Buffer.from(m[2], 'base64')
-    writeFileSync('public/' + file, b)
+    writeFileSync(motion ? motionDir+'/'+file.slice(7) : 'public/' + file, b)
     count++
     console.log(file, b.length)
     if(m[1].startsWith('visit-')){
@@ -106,4 +116,4 @@ for await (const line of createInterface({ input: proc.stderr })) {
 }
 clearTimeout(timer)
 rmSync(tmp, { recursive: true, force: true, maxRetries: 3 })
-if (!done || count !== phases.length * (include.length ? include.length + Number(include.includes('main')) : visitPlan.views.length + 8)) throw Error('Incomplete actual render: ' + count)
+if (!done || count !== phases.length * (motion ? 17 : include.length ? include.length + Number(include.includes('main')) : visitPlan.views.length + 8)) throw Error('Incomplete actual render: ' + count)

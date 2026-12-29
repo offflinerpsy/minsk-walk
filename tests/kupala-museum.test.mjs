@@ -54,3 +54,17 @@ test('Correct side photos and window detail are distinct, with true originals an
  assert.ok(picks.every(v=>v.referenceOnly&&existsSync(`public/${v.locator.photo}`)&&data.photos.some(p=>p.photo===v.match&&p.original&&p.credit&&p.licenseUrl)))
  assert.equal(picks.at(-1).match,'gallery/kupala-museum-6.jpg')
 })
+
+test('A free eye step cannot enter either jamb or cross the closed door; the platform survives the old seam',()=>{
+ for(const x of [-1.21,1.21]){
+  const a=world(x,.50),b=world(x,.45)
+  assert.equal(walkStep(...a,surface(...a),...b),null)
+ }
+ const center=v=>world(0,v)
+ assert.equal(surface(...center(.10)),surface(...center(.05)))
+ assert.equal(walkStep(...center(.26),surface(...center(.26)),...center(.21)),null)
+ assert.equal(walkStep(...center(.25),surface(...center(.25)),...center(.30)),surface(...center(.25)))
+ const left=world(-1.63,.44),right=world(-.74,.44)
+ assert.ok(pass(...left)&&pass(...right))
+ assert.equal(walkStep(...left,surface(...left),...right),null)
+})

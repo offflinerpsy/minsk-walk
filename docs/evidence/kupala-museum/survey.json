@@ -36,8 +36,8 @@
     "maxGap": 0
   },
   "geometry": {
-    "triangles": 4232,
-    "meshes": 324
+    "triangles": 36644,
+    "meshes": 860
   },
   "views": [
     {
@@ -59,7 +59,7 @@
       ],
       "bearing": 316.77469636,
       "elevationTarget": 4.7,
-      "match": "photos/kupala-museum.jpg"
+      "match": "gallery/kupala-museum-2.jpg"
     },
     {
       "angle": 2,
@@ -150,19 +150,19 @@
       "title": "К верхнему карнизу",
       "url": "?visit=kupala-museum&angle=6#kupala-museum",
       "eyeXZ": [
-        562.499,
-        104.175
+        568.531,
+        113.948
       ],
       "wgs84": [
-        53.90606402,
-        27.56556163
+        53.90597621,
+        27.56565344
       ],
       "eye": 1.77,
       "targetXZ": [
         550.772,
         98.919
       ],
-      "bearing": 294.14175414,
+      "bearing": 310.24040762,
       "elevationTarget": 8.45,
       "match": "gallery/kupala-museum-3.jpg"
     },

@@ -1,0 +1,33 @@
+{
+  "method": "Continuous native walkPanel playback, 2\u00d7, live WebGL, elapsed CDP screencast intervals (clamped only for stalled capture gaps); HUD hidden with local CSS. No interpolation of camera, supplied generated views or overlays. Software renderer is not phone performance.",
+  "renderer": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+  "buildSHA256": "cb956579fce980f1ecf0eca90f0c730e0fd56a77469b67d5d0c03b33ecd0fa47",
+  "recordingSourceViewport": [
+    1024,
+    640
+  ],
+  "distanceReadings": [
+    4.3,
+    5.05,
+    5.8,
+    6.55,
+    8.05,
+    8.8,
+    9.55,
+    11.05,
+    11.8,
+    12.55,
+    14.05,
+    14.8,
+    15.55,
+    17.05,
+    17.8
+  ],
+  "durationCaptureSeconds": 12.532831907272339,
+  "observedFrames": 17,
+  "uniqueFrameHashes": 17,
+  "clipSHA256": "95be853e8247aa8d857cf940140ade05dc1edf3b24fccd31c4d1fc54f237d939",
+  "errors": [],
+  "encodedDurationSeconds": 7.125,
+  "visualCheck": "The brief stipple on the right-hand door area is a pedestrian finishing its native screen-door fade, not overlapping door faces (src/life.js). Encoded samples at 5.0 and 6.9 s show the right leaf clear."
+}

@@ -17,7 +17,7 @@
       "Ночь"
     ]
   ],
-  "buildSha256": "baff4b586230125a25dfb0c317662eea9931966f11f42e3b42a90077950ada61",
+  "buildSha256": "d4b4a2ac254d8359231207b4b75212663b1c3418e6f184cd3b3b9ba232a67dfd",
   "runs": [
     {
       "i": 1,
@@ -28,20 +28,20 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "aa4604877b85dd7ad9ef3451733e505818f1ba0414ab4b2eb4a7122965eb7e70",
+      "image": "3e7dc29536e623ca3c7d301f7686369847db2a3c03e790fc47b144f7d74b5d28",
       "overflow": false,
-      "pins": 1,
+      "pins": 0,
       "shot": {
         "file": "fallback-390x844-day-view-1.jpg",
-        "sha256": "f80dbbef8d378acfe145cdcb33e8f8f2d64b9eb36c8b9897238c6a6bf8d24185",
-        "size": 42565
+        "sha256": "7fa28a06c2e059ff0752b887bab54fa0a2ee00fa03ccb09eae7da88954208ff1",
+        "size": 42895
       },
-      "pin": 4,
+      "unlabelledFacade": true,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_State_Literature_Museum.jpg",
-        "sha": "0913a22154c324493bca0c5284382ee20367185236e22aa45fb5a04de8a0cdf9",
-        "w": 900,
-        "h": 675
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+        "sha": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
+        "w": 640,
+        "h": 480
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -55,13 +55,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "1e622135ed8c30ce536b746eb1e10048750e720be4ecb725668d6f5ffaee22e2",
+      "image": "5c382ba248380de8f1890ee8c35c08c6a295bb00e05acb03af1bff8e7ecc2f6b",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-2.jpg",
-        "sha256": "3086742e9263e6d4160b04ffd1c2ac16e12a4d2b9c4f8dd8566a6494ec0fb921",
-        "size": 45437
+        "sha256": "035f432ecd364283170edf581d4b321ed528b21e1773839a70ac486cb01aeddf",
+        "size": 45902
       },
       "pin": 3,
       "photo": {
@@ -82,13 +82,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "619f9f5b6264008f693bc05c1799b32f74f177a339033466eab1902dbc829584",
+      "image": "78bd93fe744004e7dbf85efc190021fa5e73df00494fbe0db35f398a5181be28",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-3.jpg",
-        "sha256": "0936442c1516f0f95783e522658b70bceed6e785369689bb1041533fb840be1d",
-        "size": 38743
+        "sha256": "6bbaa3f23d6011745b793b5f2343e79fd55d453707679acb1dc19863ab97e46b",
+        "size": 39474
       },
       "pin": 4,
       "photo": {
@@ -109,13 +109,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "aaf7c7393eb2c2edc5ed0bb3efe71f56845251258f82b9bbcb5e817d9135cabc",
+      "image": "8d4162543ea0a272a02ace511d983fb21a51fb89b6428116d1c858838b1073c5",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-4.jpg",
-        "sha256": "082ad39f5a6f53421fb5243b2a83eccd1e7d6c70e11b9870c2d6dc659a9bc1a9",
-        "size": 38908
+        "sha256": "a16a1820c0e6a95dae146f24e74607b6cb5a78f6a9853be8fa2d5a1ab5d21440",
+        "size": 39349
       },
       "pin": 5,
       "photo": {
@@ -136,13 +136,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "b38c4cd02856b1a50411d4e198b1b2fe121cd636afe30221c57344b939042948",
+      "image": "f10ef65a8d28d784377987280ed7a493b7dc53e44d36fc789d57c3eee5c0781f",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-5.jpg",
-        "sha256": "8ab7467768b4194516b907d796ddfd607e775ddaead960d8592179c3697b0a95",
-        "size": 41427
+        "sha256": "512aae3d96f2d74c578e83fd3d1975d4b6e1654968dfcb4bb3d80288872e295b",
+        "size": 41839
       },
       "motionReference": "https://lori.ru/57846605",
       "pin": 4,
@@ -164,13 +164,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "7400ece98d3b20b4af2cb6c119d555ba4178fd11722f49f519383f35f0503c66",
+      "image": "38cbd120dbaecdc7e459ff0bce040a4956b428ddb40d588f9af453259c099486",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-6.jpg",
-        "sha256": "8e62f2c62bd2fcfbfdc64bf05f0046dfff03e0408539619559bf89b65b8cfddb",
-        "size": 41912
+        "sha256": "292794af27ad02fa7333fbe766b42bb2f5beecad2acab5dc9bdf2222911349df",
+        "size": 45301
       },
       "pin": 5,
       "photo": {
@@ -191,13 +191,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "3dfe076b5ecbbeaf90afe79c8b673d0af4c0c30f46e9ae96a5cbaf755126c46b",
+      "image": "a4685af84d0c4562196e0cbf02f1216374e6495a64bf9c57713fb16c474631b5",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-7.jpg",
-        "sha256": "51a305d28fd198133e1e233f15e6951d5cd13d2912a9c02c2aeb9a61af54f97a",
-        "size": 47522
+        "sha256": "c0f7544081298da8aa5ede13a02f3856c00bc0aa37c5847d9c36719a5be8f392",
+        "size": 47569
       },
       "pin": 7,
       "detailChain": {
@@ -230,13 +230,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "e45ad24e75c6b78b6c416ec72a1a0f76a6d3c94e548f0d441dc3478c118d60e3",
+      "image": "6e3fda642e506c9b73fb8b14f04c633b0b0160b670c2ee39f6a4dd8d3b22b84b",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-day-view-8.jpg",
-        "sha256": "e2986dac483d4cfa508dcb2e8c892f908e1a74bfa08f8a06f30062d8406f654e",
-        "size": 44649
+        "sha256": "1676da05ba085bc3fdafbb1adbe92afa3c7a424c01260cfbd83ef0d9edef8703",
+        "size": 44660
       },
       "pin": 4,
       "photo": {
@@ -257,20 +257,20 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "f14740537238e5ef565b15e8c760e9f46ab62cdd18d1ae5c24debba77a46431f",
+      "image": "a92826e67b5c89550429b69fa12cd8a9cec83d59caecd30fbddebe73da7dce7f",
       "overflow": false,
-      "pins": 1,
+      "pins": 0,
       "shot": {
         "file": "fallback-390x844-dusk-view-1.jpg",
-        "sha256": "c4ab4b583e711c6228addd71b9acb064b8ed6a1d26fc0c02c0c1df4ef3179ec8",
-        "size": 42092
+        "sha256": "5023f4e2499b55a896f47cafca7c8ea54e740a0f3992a62244f3976a7f939a59",
+        "size": 42278
       },
-      "pin": 4,
+      "unlabelledFacade": true,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_State_Literature_Museum.jpg",
-        "sha": "0913a22154c324493bca0c5284382ee20367185236e22aa45fb5a04de8a0cdf9",
-        "w": 900,
-        "h": 675
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+        "sha": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
+        "w": 640,
+        "h": 480
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -284,7 +284,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "c9b729ec2432d352c9d357e0b33c3fce60bd841659ba53eac178f45d56c370bb",
+      "image": "7d281deb0f9899fb30e82cf393736fb3434486f20fc82d4ac5fe48f4989ad960",
       "overflow": false,
       "pins": 1,
       "pin": 3,
@@ -306,13 +306,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "862b30bf19eacacd4025dd954cbc9b8769e11f0624e00e5abd80095b69f9af61",
+      "image": "ed64164742b73f6e92427c510f5e19e83752a8e78778be578070accc352fa541",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-dusk-view-3.jpg",
-        "sha256": "d0f336b4b12077ed0f4ec62182be61c6821c5f2180c8c27d015f3afb66026fb6",
-        "size": 38488
+        "sha256": "ea0130c608600915d0b9d16a4c60a51cd6fad6d8b1313a43a0b84db0337dba0e",
+        "size": 39061
       },
       "pin": 4,
       "photo": {
@@ -333,13 +333,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "35b459af2bff70b633a67f8c0f4167c915a36f56f89517d98014f5a08c304e37",
+      "image": "8c7f7206988d4a9a6f75b2589d6db2c631fbe21aa749bf0bb4405dbbc807d875",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-dusk-view-4.jpg",
-        "sha256": "13d438719a6079c62c4dc6e404e7aa44b8f3e2c2ae75fdce316c00b06c75bef6",
-        "size": 38557
+        "sha256": "81eb7aad0de87aab177bb03ed553b0e938719aa752b400cf8177068574d3cf19",
+        "size": 39111
       },
       "pin": 5,
       "photo": {
@@ -360,13 +360,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "62742aa463c1881fbc4d1add2bb20331748e9c7380390c7a1c72007f8c05dc6b",
+      "image": "b8bdf1b2a22c0121bf6bc2364d9ad03d683e94e12bb8c1367cded6f11c5b67ea",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-dusk-view-5.jpg",
-        "sha256": "371b8031fe4a4eef0a68528b13d15a6ca7abc69d783cd4f18a1751dba2598aa4",
-        "size": 41476
+        "sha256": "d80628e0ff0b1ff718058ebf5f37d002f414ca6d5130ec825624d0dd8019e75f",
+        "size": 41806
       },
       "motionReference": "https://lori.ru/57846605",
       "pin": 4,
@@ -388,7 +388,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "6af65f3c3722654d4f46a4d0d5867e1e3ea54efb3137114bdcecc0009d6cb347",
+      "image": "9412a5c97e4309fa40572a74c75b33cf1ca2b9307b710b2b346b9b1e408c5af9",
       "overflow": false,
       "pins": 1,
       "pin": 5,
@@ -410,13 +410,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "d31d8f34bbc4313d3655df081d4fd4077495ff1c5f1884c5f3e6849673644cba",
+      "image": "21a4fd584cfe3b16aeacdd348c9a7721a66ae5348ecaf84c5766e1c60f3a243c",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-dusk-view-7.jpg",
-        "sha256": "b3d79eedb5d36a247226593dc9c2e68969c517dd65fcb3733dbf417f98240775",
-        "size": 46586
+        "sha256": "389f54415fd66aef81f256fb2959027f0aa00ccfee6c07548249591d6bad7624",
+        "size": 46661
       },
       "pin": 7,
       "detailChain": {
@@ -432,13 +432,13 @@
         "shots": {
           "opened": {
             "file": "fallback-390x844-dusk-window-photo.jpg",
-            "sha256": "aaff1e450695365805edba4ae19a86f83514b689e7d676c4c9e446a3ba3b37ab",
-            "size": 42603
+            "sha256": "935c3f593b23eb844c91db6a92d500c3d4ab9a89695ca2b4d82cd46f742af72d",
+            "size": 42702
           },
           "returned": {
             "file": "fallback-390x844-dusk-window-return.jpg",
-            "sha256": "2958d48b99af417c7567b23a19d32fb906d877ec70e0564aa024becca6698fd3",
-            "size": 46838
+            "sha256": "a4246957036e352a5db09092fce206cbb8f27fd11786433f7b70e0891cf0d2a3",
+            "size": 46803
           }
         }
       },
@@ -460,7 +460,7 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "26775a924cd0d47dbd33d855a4b62766adc1b0da6e0c402833b589e97b6311df",
+      "image": "be37ca1386964b99b107dca2e170a51a8bb71b2c99d84bbbe54a230ed4d2e276",
       "overflow": false,
       "pins": 1,
       "pin": 4,
@@ -482,20 +482,20 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "4790d109b3ed07ead5da265286ae503a2690b9595f67419d392b5ef9d264b5fc",
+      "image": "71a676cc5f54170cc3d0e5cd9eabfbfdfd7cdacea057bdce6f70db378df9ec21",
       "overflow": false,
-      "pins": 1,
+      "pins": 0,
       "shot": {
         "file": "fallback-390x844-night-view-1.jpg",
-        "sha256": "b961fc584e15952853428f18347be4f9be6ac1b15da540043d34091b82b3d59c",
-        "size": 38920
+        "sha256": "fa6ef2dbdf8ba09f84ad8c71286d706b6ffe01bbebdcd29cf9dc92f8f4cc74b4",
+        "size": 38760
       },
-      "pin": 4,
+      "unlabelledFacade": true,
       "photo": {
-        "src": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_State_Literature_Museum.jpg",
-        "sha": "0913a22154c324493bca0c5284382ee20367185236e22aa45fb5a04de8a0cdf9",
-        "w": 900,
-        "h": 675
+        "src": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+        "sha": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
+        "w": 640,
+        "h": 480
       },
       "sameAngle": true,
       "exactUserViewRestoration": false
@@ -509,13 +509,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "a8eb7efa1dd21c5f0bb5c94fd831393facb55deeb4e6275e7af688d10d7896a0",
+      "image": "40d118ab404e9a7a99ee552408f464c483c9ba81d10eafebc5bdbb63d2aa2562",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-2.jpg",
-        "sha256": "c4c15255aa23f1c9eec41314ed3e3840ce17d014152ba9e79563988fb84359d3",
-        "size": 40808
+        "sha256": "9ba9a48942b1f75d52a5fe1b9809926909d92ded5bae4ee52abb83e5679bfa76",
+        "size": 40714
       },
       "pin": 3,
       "photo": {
@@ -536,13 +536,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "35846f27bb4f02ba276ca7caee0fb595b5d316b367378a716ca3eaeb5b7afa09",
+      "image": "f303844229fef07c1b75232654175440fe2bb18bd752e729e10a52cc5b007963",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-3.jpg",
-        "sha256": "8e23d6f95696e6f748b3cd36947aed2fc6caac687ac8a2c4a1d7e4332efba870",
-        "size": 36535
+        "sha256": "f3a4eedbc87849945a81f7aaea1b9dfa0a76b3f8f6657c85b4ee448841c07e91",
+        "size": 36703
       },
       "pin": 4,
       "photo": {
@@ -563,13 +563,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "a30e72919aa1d404e1e6ce415ee2e71c39118b482d3a004cd5906eb271e497ba",
+      "image": "f118f8ceb645c4ec1aaf1914c16fd76534398ede521307ebd3c4b4be9ec3acb8",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-4.jpg",
-        "sha256": "736c3602bf3edad0eff6d7e2bb3768774badd946975149637078665243f8decc",
-        "size": 36980
+        "sha256": "d38f54742c042f24a66d2ba3b3423792e4638f1025f374d73e92fc8b4eca9e87",
+        "size": 37052
       },
       "pin": 5,
       "photo": {
@@ -590,13 +590,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "9e3e45b15672d684254de89cb31837a29ab3acbaadcd1fb4fdca279b490a6fa5",
+      "image": "9f62ee0dddbae576fe6836ac98750e73376ae359a2a8f3c37e700bfa1fbaa17c",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-5.jpg",
-        "sha256": "25a56066cf822f58abb2f35ce331cbdcd7a68749c640c79c3f7807d681ea7b9b",
-        "size": 39064
+        "sha256": "b3f5b8bf5d3137afce644bb850d4ec4cef7766a24d43142db90d58217588b379",
+        "size": 39306
       },
       "motionReference": "https://lori.ru/57846605",
       "pin": 4,
@@ -618,13 +618,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "989b589fa2000ffc9049fd0f33695d1bb80b511d0bfe464b0d3ccd3ae72410ba",
+      "image": "9d2e3d1ab4d3964ac906c0c7b3194fdaaeaa7a202cf8bed4cb0a23bae14e17ba",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-6.jpg",
-        "sha256": "a22790234dab4aff649f2706cc425620548da72e06f8578ef4811402ec1aff14",
-        "size": 39880
+        "sha256": "bbc7b38e47d5cc7ac2a82482f7b3e147d2b65e88d32458307089bb62c2eb6160",
+        "size": 40635
       },
       "pin": 5,
       "photo": {
@@ -645,13 +645,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "00b7a9f4d83cc05346fccd5afe974f933c30c7e122f72a95e6f2c5aa780a4afd",
+      "image": "9d2c2b288906326a6dbc97a6c972b211a2c7305f556ec7518adc4106adff511d",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-7.jpg",
-        "sha256": "cacbb8d17d5c78c96d18d602675cf35191d01df62b1f32b7991d16318653161c",
-        "size": 42660
+        "sha256": "44cd3736c59a301713e16b87799c1713eeadd34c66b512d36c510a7d50708267",
+        "size": 42748
       },
       "pin": 7,
       "detailChain": {
@@ -684,13 +684,13 @@
       "look": null,
       "posErr": 0,
       "headingErr": 0,
-      "image": "35e0ff3166f0e185d6ece050d9f893de3e8be27041d0a9857704d6e65476ed0a",
+      "image": "6b54ba2d39fb8c021273e7911dc8954e6b9eadf2e9ca0e058e00c001bdbf980a",
       "overflow": false,
       "pins": 1,
       "shot": {
         "file": "fallback-390x844-night-view-8.jpg",
-        "sha256": "ced5858b2a4e7645704015a015f3247b34524fc85e8d02083857932ffe376521",
-        "size": 39878
+        "sha256": "4280f17ef7209f34f81ec27398b6c15a976997d9fe0c65c593ab9b9061e7a38d",
+        "size": 39852
       },
       "pin": 4,
       "photo": {
@@ -749,7 +749,7 @@
       "phase": "Время суток · Закат",
       "step": "Остановка 6 из 6",
       "matrix": null,
-      "tile": "a628117f77c723ee168b63a9fbf5d869c08b2dfe94622761532e285ddfcaea7d"
+      "tile": "2bf8d92e0f8a3df77b3ac3972d98bb4ba5a594568d77d4023bccc27a06a54173"
     },
     "after": {
       "url": "?time=dusk&walk=kupala-museum&metres=166.3#kupala-museum",
@@ -757,14 +757,15 @@
       "phase": "Время суток · Закат",
       "step": "Остановка 6 из 6",
       "matrix": null,
-      "tile": "a628117f77c723ee168b63a9fbf5d869c08b2dfe94622761532e285ddfcaea7d"
+      "tile": "2bf8d92e0f8a3df77b3ac3972d98bb4ba5a594568d77d4023bccc27a06a54173"
     },
     "shot": {
       "file": "fallback-390x844-dusk-alley-exit.jpg",
-      "sha256": "ce82b0e76ded4b6d005abc84249d07b911ed75662d367c3d7fda80f8180090c1",
-      "size": 34541
+      "sha256": "08598797eaf188ea13ce616f65c3c18964326bce25170fd5e51afb5ed7662322",
+      "size": 34576
     }
   },
+  "freeWalkModeNote": "Static fallback has no free walking by design; scoped mesh + walkStep tests run separately.",
   "atlasAndSearch": {
     "sixDifferentRouteDistances": [
       {
@@ -801,22 +802,22 @@
     {
       "query": "?visit=kupala-museum&angle=4&time=dusk",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "35b459af2bff70b633a67f8c0f4167c915a36f56f89517d98014f5a08c304e37"
+      "imageSha256": "8c7f7206988d4a9a6f75b2589d6db2c631fbe21aa749bf0bb4405dbbc807d875"
     },
     {
       "query": "?visit=kupala-museum&angle=4&time=dusk#kupala-museum",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "35b459af2bff70b633a67f8c0f4167c915a36f56f89517d98014f5a08c304e37"
+      "imageSha256": "8c7f7206988d4a9a6f75b2589d6db2c631fbe21aa749bf0bb4405dbbc807d875"
     },
     {
       "query": "?walk=kupala-museum&time=dusk",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "f14740537238e5ef565b15e8c760e9f46ab62cdd18d1ae5c24debba77a46431f"
+      "imageSha256": "a92826e67b5c89550429b69fa12cd8a9cec83d59caecd30fbddebe73da7dce7f"
     },
     {
       "query": "?walk=kupala-museum&time=dusk#kupala-museum",
       "timeLabel": "Время суток · Закат",
-      "imageSha256": "f14740537238e5ef565b15e8c760e9f46ab62cdd18d1ae5c24debba77a46431f"
+      "imageSha256": "a92826e67b5c89550429b69fa12cd8a9cec83d59caecd30fbddebe73da7dce7f"
     }
   ]
 }

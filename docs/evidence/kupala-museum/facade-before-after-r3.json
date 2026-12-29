@@ -1,0 +1,19 @@
+{
+  "photo": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+  "date": "2010-06",
+  "license": "CC0",
+  "photoSHA256": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
+  "baseGit": "ff87fdf813921b56287660f054a05236bf51fdec",
+  "poseBoth": [
+    564.1,
+    118.5,
+    1.77,
+    548.15,
+    101.53,
+    4.7
+  ],
+  "baselineInGameSHA256": "aa4604877b85dd7ad9ef3451733e505818f1ba0414ab4b2eb4a7122965eb7e70",
+  "candidateInGameSHA256": "3e7dc29536e623ca3c7d301f7686369847db2a3c03e790fc47b144f7d74b5d28",
+  "photoPosition": "Front-on archival reference, nearer to the entrance, not the same pose.",
+  "pairedEvidenceSHA256": "4447aec244111ac9c8b49f6c3c24363f26af0919ff8e91557ed5c733c6e0f783"
+}
