@@ -1,0 +1,1940 @@
+{
+  "size": [
+    1100,
+    800
+  ],
+  "renderer": "WebGL (SwiftShader)",
+  "exceptions": [],
+  "fileSHA256": "a9faed9f02710495a54f47380ee00a7bf3522059540b82b2816a15fca1cf901c",
+  "scriptSHA256": "27494eed856c898a97f85e448e326308698f8a2fd6a13b4aced97a5a3a720c17",
+  "browser": "159.0.8154.112",
+  "times": [
+    2.8,
+    5.1,
+    7.9,
+    10,
+    28.949999999999488,
+    31.359999999999488,
+    36.02454545454545,
+    39.22454545454545,
+    41.52454545454545,
+    44.32454545454545,
+    46.42454545454545,
+    59.914545454545056,
+    62.32454545454506,
+    66.99318181818182
+  ],
+  "proof": [
+    {
+      "file": "street-day-1.jpg",
+      "sha256": "2d7de98f976c70cea9906e2d0ea1771944440fc4e6ea03f2b626369f1fd1000d",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-day-2.jpg",
+      "sha256": "6165087ad86ce41741bc3a13adc7469658b7e34de43c9a685a411e6cbb90f58d",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666674,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-day-3.jpg",
+      "sha256": "4b4ad4a3518adc98cdfda1cc3d220b8b248f8af34337cad821a85c268579a6bf",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956269,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-day-4.jpg",
+      "sha256": "ade2def0115f639a54534642c94e8899b994d196181f61d10d223f740f840c5e",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-day-5.jpg",
+      "sha256": "bd8e37366fc69fbb3bad1a47bc32f61f5bc81db5537b2e27e100e0987918bbae",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.41332813443155314,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "street-day-6.jpg",
+      "sha256": "335b380db8d1ea908619d3c1b76404da63749188dcc58fcc19a1e0b14bdf29db",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "departure",
+        "pose": [
+          -443.59746605028283,
+          0,
+          1729.60261152598
+        ],
+        "speed": 2.2943181818175473,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "street-day-7.jpg",
+      "sha256": "026fe5d9087d0c26054a22791be8e479e986da2abc788bed71c95bf95e44a55e",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "street-day-8.jpg",
+      "sha256": "af44d01244132083e9e11497c7e6c5944837911c2d6a817b5dd1439f1f9b3baf",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-day-9.jpg",
+      "sha256": "e71dc249fd82455f33b7f290c9c986acc19e305d931f8da60ac26ef29023f1aa",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666643,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-day-10.jpg",
+      "sha256": "35e6b82c6fb96b20b7ff04dca517bb1d72fb17fbb950a9628e55685726587a2a",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956252,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-day-11.jpg",
+      "sha256": "32b7be27dd9644fc2309141d4bf5ea9ab0b588526456650fa28246cc255a9bf2",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 2,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-day-12.jpg",
+      "sha256": "c32cd18615acdce9f13a560f38e5be7eda0df023c6be611a7e1324e93536dfbe",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.4179881924403136,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "street-day-13.jpg",
+      "sha256": "509ce5fb26769b3272144da166fe161bef687df40518b5c6c636f06e09ad9c96",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "departure",
+        "pose": [
+          -443.60640331982376,
+          0,
+          1729.5997790179067
+        ],
+        "speed": 2.2892045454540577,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "street-day-14.jpg",
+      "sha256": "026fe5d9087d0c26054a22791be8e479e986da2abc788bed71c95bf95e44a55e",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "street-night-1.jpg",
+      "sha256": "4a790df77dc2efd6af8573cf57a6109905d9899956cb00d8ff7eed5bfa2fc52c",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-night-2.jpg",
+      "sha256": "c774dad961e556a3c5d9bee7111f151a4d25f6f527638cfc4a1bbad3b258bee6",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666674,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-night-3.jpg",
+      "sha256": "78e3260b65d45a1c1cecbf42ca6d3a32142ad54bcfde3a1e5ffb3c46e628e627",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956269,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-night-4.jpg",
+      "sha256": "86dda408fbd1beef2cfb0efd11947b3f098364898bae653adfc59943260b50e6",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-night-5.jpg",
+      "sha256": "977527c6a38b56f380c4aefa8cacedfd455ca16949f34ac2899f8128bb0f39d5",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.41332813443155314,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "street-night-6.jpg",
+      "sha256": "d87a594b5b1934f35c71b1982966a7fb68da36a279edcbcc35576f02c0c5c174",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "departure",
+        "pose": [
+          -443.59746605028283,
+          0,
+          1729.60261152598
+        ],
+        "speed": 2.2943181818175473,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "street-night-7.jpg",
+      "sha256": "5a5a3ee0dd1426fb1086354f42341e6baa790c966f00b405cf0ca28928cb292d",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "street-night-8.jpg",
+      "sha256": "78826e16ea376aec575b73ce2bc3a43ca776df34fa551a2adc0041ea64f1a409",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-night-9.jpg",
+      "sha256": "21ec53923b9feae58d955aa3ec34338383163ae5ff37059599808f77006e894f",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666643,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-night-10.jpg",
+      "sha256": "d9220921f314c3967496b2849fd3aa9f7a423ad4c062a8997c9c6b30f526d287",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956252,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-night-11.jpg",
+      "sha256": "3ddb8d8a7dcf575f784555e193fac3e3d235b775dca983af1f85de8d4998da51",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 2,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "street-night-12.jpg",
+      "sha256": "ceb6cd050a0ca8f981c79e92e03ef3b401cdfbbacd87c1ef858ad7fa7ac09602",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.4179881924403136,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "street-night-13.jpg",
+      "sha256": "5d9d2cd035fa4bb88184d8d35c26f50f45429fca983bbefc5e8ee8aa83a1b1ec",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "departure",
+        "pose": [
+          -443.60640331982376,
+          0,
+          1729.5997790179067
+        ],
+        "speed": 2.2892045454540577,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "street-night-14.jpg",
+      "sha256": "5a5a3ee0dd1426fb1086354f42341e6baa790c966f00b405cf0ca28928cb292d",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "door-day-1.jpg",
+      "sha256": "77db67899306fcf50dc22b7605d765fad528a1cc8a5555d2857933b9837f71d8",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-day-2.jpg",
+      "sha256": "6f62aaaa352866303b72c1eec6713c81c4bbe4d4b3639876312f701b5d490b13",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666674,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-day-3.jpg",
+      "sha256": "e8125e7ab30046e7c6340ede33dd5df10772ecfdcea4dd2853e9434b5176387a",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956269,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-day-4.jpg",
+      "sha256": "b3669061e40da8cc524256006d6b6d34dd12d8db8504935f4afb6de914a2bb99",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-day-5.jpg",
+      "sha256": "6cb839ec37a9e71d0840099baef8eeac87a8394114747219058742ae48983de4",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.41332813443155314,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "door-day-6.jpg",
+      "sha256": "c7c6c4c3ce33fec75c5cf476f90007d0f3f1bfd248d9d6c0ccf3f2f0b29239d2",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "departure",
+        "pose": [
+          -443.59746605028283,
+          0,
+          1729.60261152598
+        ],
+        "speed": 2.2943181818175473,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "door-day-7.jpg",
+      "sha256": "5e946a20e2ce8dbff69dbaf2c16fa64170906605a071b6dd216ec3d1bf577248",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "door-day-8.jpg",
+      "sha256": "50e9a56022984b093a7cad4a254f567da27cc94100261fe7b19b6a5243f1e37c",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-day-9.jpg",
+      "sha256": "bfac9a0ab0bf21d8e5fe1248a235833b1c83262766eb11750cbdd1a2fb986d9f",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666643,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-day-10.jpg",
+      "sha256": "bd5af0ca681824e1199138baff2177c715c41bb8d56563a953483c92d208f4e3",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956252,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-day-11.jpg",
+      "sha256": "05e67c1b36bdf4f048f89b4ff988d6922d17e34b8dee66b7c110d6d9ce8721ad",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 2,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-day-12.jpg",
+      "sha256": "5e564165475455cbe93df45a67d5b6d9e0d0dd7feee7a5c2a84558e2dee6649a",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.4179881924403136,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "door-day-13.jpg",
+      "sha256": "754b2280255b8053d077a67d24fbcd823eacf6866b580d357d6a7db9eb1395bd",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "departure",
+        "pose": [
+          -443.60640331982376,
+          0,
+          1729.5997790179067
+        ],
+        "speed": 2.2892045454540577,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "door-day-14.jpg",
+      "sha256": "5e946a20e2ce8dbff69dbaf2c16fa64170906605a071b6dd216ec3d1bf577248",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "door-night-1.jpg",
+      "sha256": "f30abb4e452192897c39abc54673d1f4b9efbcb4e4ba70182aa6fa028eaed642",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-night-2.jpg",
+      "sha256": "9511ea38572b0e0e0a62c0e307378c954d457c201a556c0f7b7c92cb9e116823",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666674,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-night-3.jpg",
+      "sha256": "32f3b6d85799778ab8db6cb1cd3bee10ed8f977e8525dbe284d5219309a38ea2",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956269,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-night-4.jpg",
+      "sha256": "c0fff6756a7eaa4d95109be7cb55bc117f22f09f814ac229e3c741dc86693059",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-night-5.jpg",
+      "sha256": "8a951f18a4f382f818ccc8847d263f2b06f63bbbe6d9a4f59b2f937c67e795f7",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.41332813443155314,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "door-night-6.jpg",
+      "sha256": "8a1b1b7f5fb8006fcbc1cc746516e2ea76dc5b4891c2010133a4999036f49f78",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "departure",
+        "pose": [
+          -443.59746605028283,
+          0,
+          1729.60261152598
+        ],
+        "speed": 2.2943181818175473,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "door-night-7.jpg",
+      "sha256": "c7d655202510904ffedf36ab5a2a6684b1d7b7a8a3db5cbcd96de07f421c50ce",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "door-night-8.jpg",
+      "sha256": "e888d1c06bb7abbd3a8d46e727de809858349ba5a1b503f285ac7dc0b39ded95",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-night-9.jpg",
+      "sha256": "94b1b153e37d1e7ffffd84e4ee56e9155bc9e01ebd5a490a83720199e05694a1",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666643,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-night-10.jpg",
+      "sha256": "115f70fcf58712059d9a85466fb35d521e343cd55ed042c054c8d21d3385fb62",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956252,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-night-11.jpg",
+      "sha256": "8f40839c6d7cc86a67d2a1170f1587d6e0e90e1b106cae71a785b2ae95ae059a",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 2,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "door-night-12.jpg",
+      "sha256": "f3695e7f0a9cd0a01494167fd02cf84c50256b0c3ff9f241d05b1ef68e27a884",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.4179881924403136,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "door-night-13.jpg",
+      "sha256": "6a832a2a8a08795cbcd5b22807b5a682ca9317580a12d7d7b22168798b128d40",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "departure",
+        "pose": [
+          -443.60640331982376,
+          0,
+          1729.5997790179067
+        ],
+        "speed": 2.2892045454540577,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "door-night-14.jpg",
+      "sha256": "c7d655202510904ffedf36ab5a2a6684b1d7b7a8a3db5cbcd96de07f421c50ce",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "top-day-1.jpg",
+      "sha256": "06ca5909d8b1b2b40453e76297914a053fd72974e2ba229cf5d6f574e1b7b657",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-day-2.jpg",
+      "sha256": "8c3226bcc19e635102c96aa0cb447f92926abd1add747f2b4354cc2a43de3112",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666674,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-day-3.jpg",
+      "sha256": "c720ad1ca13405a96eeed9c3c86e9ccc28050ee2b57d1bcbcc13a1f80711d142",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956269,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-day-4.jpg",
+      "sha256": "97f3856f59118d6b04b9796c7731c66c6b80632e6711309b43604835d9815ae7",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-day-5.jpg",
+      "sha256": "01721af678a4929f43b53313d2c68ac811ce8f8b0eb15e0c9f05544c809a2f72",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.41332813443155314,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "top-day-6.jpg",
+      "sha256": "59d000f8694f2cf86b28e81b5f51f5ec5a7321739c0909476c1b17d8ec83136d",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "departure",
+        "pose": [
+          -443.59746605028283,
+          0,
+          1729.60261152598
+        ],
+        "speed": 2.2943181818175473,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "top-day-7.jpg",
+      "sha256": "0630357ebf1b1a875285355faa7dc43da6681e0944599ad58e03dc84d763604a",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "top-day-8.jpg",
+      "sha256": "292e6f67b34141765f32602b31d2a13a0fd7a979459de08eef540411c49f9e73",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-day-9.jpg",
+      "sha256": "282be469e1a2904631548904bac39ccd374b9f36959a41f3ec44be6196fe7f37",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666643,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-day-10.jpg",
+      "sha256": "24e3114ac25970265f2ad9a9895c409decae54219bc817d4ad38afa53035c2a3",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956252,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-day-11.jpg",
+      "sha256": "3fb3de1e9b3a1b868bb2cafd62a4bb72cef2289e2d44344e65e54dab64962e31",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 2,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-day-12.jpg",
+      "sha256": "d7fd788f224dfedf44546518e52e02662f0773cfcd3504e25e6ea7a20059e004",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.4179881924403136,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "top-day-13.jpg",
+      "sha256": "53b3f4d138afeeb907204dd64f7b05e45fcbed41dd98f8c2af64b8f09f973262",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "departure",
+        "pose": [
+          -443.60640331982376,
+          0,
+          1729.5997790179067
+        ],
+        "speed": 2.2892045454540577,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "top-day-14.jpg",
+      "sha256": "0630357ebf1b1a875285355faa7dc43da6681e0944599ad58e03dc84d763604a",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "top-night-1.jpg",
+      "sha256": "95514f19210a123b15847b740d9b552ea044f7c2338d2a13edab55f79ce270ff",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-night-2.jpg",
+      "sha256": "3ce0a1d099355cc8aa34332588a4bcaa090a4dd5ad2402a24242b722ed6546a1",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666674,
+        "opening": 0,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-night-3.jpg",
+      "sha256": "4c56449dc3cea378fa54b1f4070bfa26a0aa74cf928a2a8bdcbeccc77f5c867c",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956269,
+        "waiting": 4,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-night-4.jpg",
+      "sha256": "c896925c16c4baa8c52bbb2ac12b1e27d75f2832a3c81160f709fe376f7b481c",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-night-5.jpg",
+      "sha256": "4fef7389acc20103b900c8bcef24811d0966a62bc6f8209ebb9d8634a4c1d1ee",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.41332813443155314,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "top-night-6.jpg",
+      "sha256": "8e08b4a1c201fc569aa07acbf24e53f8ccede4b21f887209be9f8a1e490ebcb1",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "departure",
+        "pose": [
+          -443.59746605028283,
+          0,
+          1729.60261152598
+        ],
+        "speed": 2.2943181818175473,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "top-night-7.jpg",
+      "sha256": "fb3e83e6b53e4c096c315812018a88242fee2b3c674efb88c7e4102774ae24cf",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 0,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 4
+      }
+    },
+    {
+      "file": "top-night-8.jpg",
+      "sha256": "356811248b2d9a79b0c335850fd8f7dbd4c8ca9a67eb3df814c498627a1e9f44",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "approach",
+        "pose": [
+          -458.47376668431906,
+          0,
+          1724.8878335444024
+        ],
+        "speed": 5,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-night-9.jpg",
+      "sha256": "c8db8bcba2194d05ab8944a0d8513a4ffddb74015a8776fa4400ebc1b649e291",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "brake",
+        "pose": [
+          -448.472382318105,
+          0,
+          1728.0575938198322
+        ],
+        "speed": 3.1666666666666643,
+        "opening": 0,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-night-10.jpg",
+      "sha256": "cb7e61830cfc8dabe4006cdc496a73b7419b9ae20629ed558b03fddfeb115cdc",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "opening",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.7084548104956252,
+        "waiting": 3,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-night-11.jpg",
+      "sha256": "319607ef37bca51f082481194c656c678d225177e9bb4533ef1b526eff926fa8",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "boarding",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 1,
+        "waiting": 2,
+        "boarded": 0
+      }
+    },
+    {
+      "file": "top-night-12.jpg",
+      "sha256": "da72f99d08ab3b61bf9754968a5545538de864ae1bd2618b369d20d45112a57e",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "closing",
+        "pose": [
+          -445.6046303274749,
+          0,
+          1728.966476631135
+        ],
+        "speed": 0,
+        "opening": 0.4179881924403136,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "top-night-13.jpg",
+      "sha256": "fbf5895268a319af3b40695a5c03bb4e0856d5e54fe894e09ffe5fc9c9abe2cd",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "departure",
+        "pose": [
+          -443.60640331982376,
+          0,
+          1729.5997790179067
+        ],
+        "speed": 2.2892045454540577,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    },
+    {
+      "file": "top-night-14.jpg",
+      "sha256": "fb3e83e6b53e4c096c315812018a88242fee2b3c674efb88c7e4102774ae24cf",
+      "pixels": [
+        1100,
+        504
+      ],
+      "state": {
+        "cycle": 1,
+        "phase": "headway",
+        "pose": [
+          -426.53924313215026,
+          0,
+          1735.008910833702
+        ],
+        "speed": 0,
+        "opening": 0,
+        "waiting": 0,
+        "boarded": 3
+      }
+    }
+  ],
+  "viewToCamera": {
+    "street": [
+      -6,
+      1.84,
+      14.3,
+      -1.32,
+      1.25,
+      -1.7
+    ],
+    "door": [
+      -3.56,
+      1.84,
+      3.28,
+      -1.07,
+      1.3,
+      -0.46
+    ],
+    "top": [
+      -15.5,
+      24.5,
+      4,
+      -1.5,
+      0.45,
+      -1.6
+    ],
+    "step": [
+      -2.8,
+      0.72,
+      1.35,
+      -1.35,
+      0.49,
+      -0.36
+    ]
+  },
+  "thresholdProof": [
+    {
+      "file": "threshold-1.jpg",
+      "t": 9.31,
+      "rider": {
+        "id": 0,
+        "phase": "boarding",
+        "local": [
+          -1.8373534389152344,
+          0.15770446291525983,
+          -0.39
+        ],
+        "step": 0.1269473684210528,
+        "yaw": 1.5707963267948966,
+        "position": [
+          -446.531509740859,
+          0.15770446291525983,
+          1730.600141900564
+        ],
+        "visible": true
+      },
+      "sha256": "768becd17e27d6111ef8be7986a6e75b99e275696ed949232c56a0b7cb8f7da2"
+    },
+    {
+      "file": "threshold-2.jpg",
+      "t": 9.48,
+      "rider": {
+        "id": 0,
+        "phase": "boarding",
+        "local": [
+          -1.7309717269919782,
+          0.18776885976313656,
+          -0.39
+        ],
+        "step": 0.2450526315789475,
+        "yaw": 1.5707963267948966,
+        "position": [
+          -446.49936951612636,
+          0.18776885976313656,
+          1730.4987314741481
+        ],
+        "visible": true
+      },
+      "sha256": "b78e609387cab2c03efc7f9e67c885bd3bbad51754dabed43c7f7f1d5eb36321"
+    },
+    {
+      "file": "threshold-3.jpg",
+      "t": 9.65,
+      "rider": {
+        "id": 0,
+        "phase": "boarding",
+        "local": [
+          -1.6702330439514612,
+          0.2049341397528479,
+          -0.39
+        ],
+        "step": 0.36315789473684223,
+        "yaw": 1.5707963267948966,
+        "position": [
+          -446.48101904133523,
+          0.2049341397528479,
+          1730.440831148653
+        ],
+        "visible": true
+      },
+      "sha256": "afab17634ef2c6741fd19c60c07f1c8f38645ed0d5639fb75b3ecd087945a5f1"
+    },
+    {
+      "file": "threshold-4.jpg",
+      "t": 10.0,
+      "rider": {
+        "id": 0,
+        "phase": "boarding",
+        "local": [
+          -1.2846937486113088,
+          0.3067790098007863,
+          -0.39
+        ],
+        "step": 0.606315789473684,
+        "yaw": 1.5707963267948966,
+        "position": [
+          -446.3645392501054,
+          0.3067790098007863,
+          1730.0733083514194
+        ],
+        "visible": true
+      },
+      "sha256": "bd90fb3f1fcfe19cb9696c0e01bc1d2280d746d8efb09298ec55537fae483dd1"
+    },
+    {
+      "file": "threshold-5.jpg",
+      "t": 10.5,
+      "rider": {
+        "id": 0,
+        "phase": "boarding",
+        "local": [
+          -0.7804911434959667,
+          0.34039091209610217,
+          -0.39
+        ],
+        "step": 0.9536842105263158,
+        "yaw": 1.5707963267948966,
+        "position": [
+          -446.2122086967968,
+          0.34039091209610217,
+          1729.5926674568486
+        ],
+        "visible": true
+      },
+      "sha256": "fb2f2d5400f243a09c920320bd9eb2e27562432ec3619eb3df5fb240e769da60"
+    }
+  ],
+  "status": "pass"
+}

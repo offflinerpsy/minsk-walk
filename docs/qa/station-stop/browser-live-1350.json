@@ -1,0 +1,397 @@
+{
+  "size": [
+    1350,
+    875
+  ],
+  "renderer": "WebGL (SwiftShader)",
+  "exceptions": [],
+  "fileSHA256": "a9faed9f02710495a54f47380ee00a7bf3522059540b82b2816a15fca1cf901c",
+  "scriptSHA256": "27494eed856c898a97f85e448e326308698f8a2fd6a13b4aced97a5a3a720c17",
+  "browser": "159.0.8154.112",
+  "return": {
+    "destinationHref": "../index.html?walk=square#station",
+    "actualTourOpened": false,
+    "limitation": "avoid launching the full base renderer in this isolated WebGL proof; full navigation checked separately in static"
+  },
+  "cases": [
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 0,
+      "phase": "approach",
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 0,
+      "phase": "brake",
+      "speed": 3.1666666666666674,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 0,
+      "phase": "opening",
+      "speed": 0,
+      "opening": 0.7084548104956269,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 0,
+      "phase": "boarding",
+      "speed": 0,
+      "opening": 1,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 0,
+      "phase": "closing",
+      "speed": 0,
+      "opening": 0.41332813443155314,
+      "boarded": 4
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 0,
+      "phase": "departure",
+      "speed": 2.2943181818175473,
+      "opening": 0,
+      "boarded": 4
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 0,
+      "phase": "headway",
+      "speed": 0,
+      "opening": 0,
+      "boarded": 4
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 1,
+      "phase": "approach",
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 1,
+      "phase": "brake",
+      "speed": 3.1666666666666643,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 1,
+      "phase": "opening",
+      "speed": 0,
+      "opening": 0.7084548104956252,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 1,
+      "phase": "boarding",
+      "speed": 0,
+      "opening": 1,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 1,
+      "phase": "closing",
+      "speed": 0,
+      "opening": 0.4179881924403136,
+      "boarded": 3
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 1,
+      "phase": "departure",
+      "speed": 2.2892045454540577,
+      "opening": 0,
+      "boarded": 3
+    },
+    {
+      "renderer": "webgl",
+      "view": "street",
+      "cycle": 1,
+      "phase": "headway",
+      "speed": 0,
+      "opening": 0,
+      "boarded": 3
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 0,
+      "phase": "approach",
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 0,
+      "phase": "brake",
+      "speed": 3.1666666666666674,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 0,
+      "phase": "opening",
+      "speed": 0,
+      "opening": 0.7084548104956269,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 0,
+      "phase": "boarding",
+      "speed": 0,
+      "opening": 1,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 0,
+      "phase": "closing",
+      "speed": 0,
+      "opening": 0.41332813443155314,
+      "boarded": 4
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 0,
+      "phase": "departure",
+      "speed": 2.2943181818175473,
+      "opening": 0,
+      "boarded": 4
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 0,
+      "phase": "headway",
+      "speed": 0,
+      "opening": 0,
+      "boarded": 4
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 1,
+      "phase": "approach",
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 1,
+      "phase": "brake",
+      "speed": 3.1666666666666643,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 1,
+      "phase": "opening",
+      "speed": 0,
+      "opening": 0.7084548104956252,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 1,
+      "phase": "boarding",
+      "speed": 0,
+      "opening": 1,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 1,
+      "phase": "closing",
+      "speed": 0,
+      "opening": 0.4179881924403136,
+      "boarded": 3
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 1,
+      "phase": "departure",
+      "speed": 2.2892045454540577,
+      "opening": 0,
+      "boarded": 3
+    },
+    {
+      "renderer": "webgl",
+      "view": "door",
+      "cycle": 1,
+      "phase": "headway",
+      "speed": 0,
+      "opening": 0,
+      "boarded": 3
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 0,
+      "phase": "approach",
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 0,
+      "phase": "brake",
+      "speed": 3.1666666666666674,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 0,
+      "phase": "opening",
+      "speed": 0,
+      "opening": 0.7084548104956269,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 0,
+      "phase": "boarding",
+      "speed": 0,
+      "opening": 1,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 0,
+      "phase": "closing",
+      "speed": 0,
+      "opening": 0.41332813443155314,
+      "boarded": 4
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 0,
+      "phase": "departure",
+      "speed": 2.2943181818175473,
+      "opening": 0,
+      "boarded": 4
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 0,
+      "phase": "headway",
+      "speed": 0,
+      "opening": 0,
+      "boarded": 4
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 1,
+      "phase": "approach",
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 1,
+      "phase": "brake",
+      "speed": 3.1666666666666643,
+      "opening": 0,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 1,
+      "phase": "opening",
+      "speed": 0,
+      "opening": 0.7084548104956252,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 1,
+      "phase": "boarding",
+      "speed": 0,
+      "opening": 1,
+      "boarded": 0
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 1,
+      "phase": "closing",
+      "speed": 0,
+      "opening": 0.4179881924403136,
+      "boarded": 3
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 1,
+      "phase": "departure",
+      "speed": 2.2892045454540577,
+      "opening": 0,
+      "boarded": 3
+    },
+    {
+      "renderer": "webgl",
+      "view": "top",
+      "cycle": 1,
+      "phase": "headway",
+      "speed": 0,
+      "opening": 0,
+      "boarded": 3
+    }
+  ],
+  "status": "pass"
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light"><title>№8 · Посадка на Бобруйской</title>
+<style>
+:root{font:16px system-ui, sans-serif;background:#132120;color:#f2f2e9;color-scheme:dark}
+*{box-sizing:border-box}body{min-height:100vh;margin:0}main{width:min(100%,1440px);margin:auto}
+header,section,aside{padding:.7rem clamp(.65rem,3vw,1.45rem)}header h1{margin:.1rem 0;font-size:clamp(1.35rem,3vw,2.1rem)}header p{margin:.35rem 0;color:#dfe2d2}header small{color:#f7c968}
+.stage{position:relative;background:#0d1c21;width:100%;height:clamp(235px,63dvh,680px);overflow:hidden}
+canvas,#still{display:block;width:100%;height:100%;object-fit:contain}canvas:focus-visible{outline:3px solid #ffc865;outline-offset:-3px}
+.over{position:absolute;left:.75rem;bottom:.75rem;background:#102120f1;padding:.46rem .65rem;border-radius:.5rem;width:max-content;max-width:96%}.over strong,.over span{display:block}.over span{font-size:.8rem;color:#f4e5b7}
+fieldset{min-width:0;margin:0;padding:.35rem .4rem .5rem;border:1px solid #6c7f72;border-radius:.5rem}.tools{display:flex;flex-wrap:wrap;gap:.65rem;justify-content:space-between}
+button,a,input{touch-action:manipulation}button{font:inherit;color:#f6f6ed;background:#29403b;border:1px solid #8ba898;border-radius:.35rem;padding:.45rem .62rem;min-height:44px;cursor:pointer;margin:.1rem}button[aria-pressed=true]{background:#f4cd74;color:#17221d;border-color:#f4cd74}
+:focus-visible{outline:3px solid #ffdc97;outline-offset:2px}
+.timeline{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.5rem;margin:.6rem 0}.timeline input{width:100%;min-width:10%;height:38px}
+a{color:#ffe5af}aside a{display:inline-block;padding:.5rem}details p{margin:.45rem 0} [hidden]{display:none!important}
+@media(max-width:480px){header,section,aside{padding:.52rem}.stage{height:clamp(240px,47dvh,500px)}fieldset{padding:.25rem}.over{font-size:.85rem}button{font-size:.92rem;padding:.35rem}.tools{gap:.45rem}}
+</style>
+<main><header><small>ПРИВОКЗАЛЬНАЯ ПЛОЩАДЬ · ПРОВЕРОЧНАЯ СЦЕНА №8</small>
+<h1>Посадка в МАЗ-203</h1><p>Юго-восток по Бобруйской · у вокзального бордюра. Интервалы и пассажиры условны.</p></header>
+<div class="stage"><canvas id="world" tabindex="0" aria-label="Модель остановки Вокзал"></canvas>
+<img id="still" hidden alt=""><div class="over"><strong id="phase"></strong><span id="scene"></span></div></div>
+<section aria-label="Управление сценой">
+<div class="tools">
+<fieldset id="views"><legend>Камера</legend><button type=button data-view=street>С улицы</button><button type=button data-view=door>У двери</button><button type=button data-view=top>Сверху</button></fieldset>
+<fieldset><legend>Время</legend><button type=button id=time>День</button><button type=button id=play>▶ Пуск</button><button type=button id=home>В начало</button></fieldset>
+</div>
+<label class="timeline"><input aria-label="Два цикла движения" type="range" id="scrub" min="0" step=".01" value="0"><output for="scrub" id=clock></output></label>
+<div id="chapters" aria-label="Фазы движения"></div>
+</section><aside>
+<details><summary>Источники и фото</summary><p>На схеме воспроизведена геометрия остановки на восточном направлении. Сцена не показывает актуальный рейс, транспорт на соседних полосах или правила перевозчика.</p>
+<a href="https://www.openstreetmap.org/node/320718946#map=19/53.89138/27.55017">Платформа на карте</a><a href="https://commons.wikimedia.org/wiki/File:MAZ-203_in_Minsk_(May_2021).jpg">Фото МАЗ-203 · Homoatrox</a><a href="https://commons.wikimedia.org/wiki/File:2026.03.22_Minsk_Gate_Towers,_Belarus.jpg">Бобруйская · Dina Panayotis</a>
+</details>
+<p><a id="back" href="../index.html?walk=square#station">Вернуться к Привокзальной прогулке</a></p>
+</aside></main>
+<script src="./station-stop.js"></script>
+</html>
