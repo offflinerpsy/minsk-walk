@@ -1,0 +1,25 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Минск · контроль света и зелени</title>
+<style>*{box-sizing:border-box}body{font:16px/1.5 system-ui;background:#182321;color:#edf4ec;max-width:1380px;margin:auto;padding:20px}h1{margin:0}p,legend{max-width:84ch}a{color:#b7e0bb}nav,fieldset{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}fieldset{margin:1rem 0;border:1px solid #779583}select{font:inherit;padding:.2rem;background:#eef5f0;color:#17251e}label{margin-right:1rem}article{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}figure{margin:0}img{width:100%;height:auto;display:block;background:#223532}figcaption{color:#cfdbd2}a:focus-visible,select:focus-visible{outline:3px solid #f9c76f;outline-offset:2px}@media(max-width:550px){body{padding:10px}}</style>
+<h1>Минск: свет у земли</h1><p>Сравнение одного и того же кадра из базового и изменённого рендера. Каждая пара снята из одной точки в двух версиях модели. Здесь собственные рендеры сцены Минска; реальные фотографии открываются отдельно.</p>
+<nav aria-label="Контрольные точки" id="nav"></nav>
+<fieldset><legend>Какие кадры показать</legend>
+<label>Свет <select id="time"><option value="day">День</option><option value="dusk">Закат</option><option value="night">Ночь</option></select></label><label>Экран <select id="width"><option value="390">390×844</option><option value="1350">1350×875</option></select></label></fieldset>
+<h2 id="title"></h2><p id="note"></p><p id="point"></p>
+<article><figure><figcaption>До · main e9c43e7</figcaption><a id="ab"><img id="before" alt=""></a></figure><figure><figcaption>После · из ветки №82</figcaption><a id="aa"><img id="after" alt=""></a></figure></article>
+<figure id="photo" hidden><a id="photolink"><img id="thumb" style="width:min(330px,100%);margin-top:1rem" alt=""></a><figcaption id="photocaption"></figcaption></figure>
+<p><a id="ref" target="_blank" rel="noopener">Оригинал фото для ориентира (нужна сеть)</a> · <a href="README.md">Координаты, права и измерения</a>. Модели и схемы — оценки; панорама неба — Poly Haven, CC0, не фотография минского неба. Карта © участники OpenStreetMap, ODbL 1.0.</p>
+<script>
+const shots={
+ 'avenue-kerb':['Тактильная плитка','Фасад слева, отделённая бордюром проезжая часть справа.','47.5, 769 → 72, 744','https://commons.wikimedia.org/wiki/File:Independence-Lenin_Minsk_2.jpg'],
+ 'lenina-canopy':['Улица Ленина','Посмотрите поверх ветвей и к дороге в просвете.','170.7, 749.2 → 133, 725','https://commons.wikimedia.org/wiki/File:Independence-Lenin_Minsk_2.jpg'],
+ 'trinity-alley':['Троицкое, под кроной','Ствол и край дорожки на фоне домов за Свислочью.','−158, −126 → −122, −162','https://commons.wikimedia.org/wiki/File:Summer_2021_in_Minsk_-_06.jpg'],
+ 'island-reverse':['Обратный вид','С острова направление через мост к Троицкому.','−125, −312 → −71, −297','https://commons.wikimedia.org/wiki/File:Bridge_Island_of_Tears_Ulitsa_Storozhovskaya_Minsk.JPG']
+};
+const el=id=>document.getElementById(id);
+for(const [id,s] of Object.entries(shots)){const a=document.createElement('a');a.href='#'+id;a.textContent=s[0];el('nav').append(a)}
+function route(){const id=Object.hasOwn(shots,location.hash.slice(1))?location.hash.slice(1):'avenue-kerb';const [t,n,p,u]=shots[id];el('title').textContent=t;el('note').textContent=n;el('point').textContent='X, Z камеры → X, Z цели: '+p+' м. Высота глаз 1,77 м.';el('ref').href=u;const photo={
+ 'trinity-alley':['references/trinity-embankment.jpg','Троицкая набережная, 28 м от точки камеры. Склоняющиеся над дорожкой ветви, край дорожки и вода. Фото смотрит через реку, модель вдоль аллеи. Homoatrox, 20.07.2021, CC BY-SA 3.0.'],
+ 'island-reverse':['references/island-bridge.jpg','Фото со стороны острова, в ~22 м от камеры, к материковому берегу. Совпадает сторона, не точное положение. Herbert wie, 15.08.2019, CC BY-SA 4.0.']
+}[id];el('photo').hidden=!photo;if(photo){el('thumb').src=photo[0];el('thumb').alt=photo[1];el('photolink').href=photo[0];el('photocaption').textContent=photo[1]}for(const key of ['before','after']){const url='qa/'+key+'-'+el('width').value+'/'+id+'-'+el('time').value+'.webp';el(key).src=url;el(key).alt=(key==='before'?'До: ':'После: ')+t+', '+el('time').selectedOptions[0].textContent;el(key==='before'?'ab':'aa').href=url}}
+el('time').onchange=el('width').onchange=window.onhashchange=route;route()
+</script></html>

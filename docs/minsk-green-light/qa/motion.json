@@ -1,0 +1,78 @@
+{
+  "runs": [
+    {
+      "id": "avenue across grid line x=48",
+      "from": [
+        47.5,
+        769
+      ],
+      "to": [
+        52.5,
+        765
+      ],
+      "roundTrips": 10,
+      "acceptedSamples": 1300,
+      "stops": 0,
+      "insideBuilding": 0,
+      "maxVerticalStep": 0.002064662721888766,
+      "maxEyeLift": 4.440892098500626e-16,
+      "returned": 0
+    },
+    {
+      "id": "Trinity along shore across grid line z=-96",
+      "from": [
+        -148,
+        -91
+      ],
+      "to": [
+        -154,
+        -105
+      ],
+      "roundTrips": 10,
+      "acceptedSamples": 3060,
+      "stops": 0,
+      "insideBuilding": 0,
+      "maxVerticalStep": 0.0004118210944495382,
+      "maxEyeLift": 2.220446049250313e-16,
+      "returned": 0
+    },
+    {
+      "id": "reverse from island landing",
+      "from": [
+        -125,
+        -312
+      ],
+      "to": [
+        -128.3,
+        -314
+      ],
+      "roundTrips": 10,
+      "acceptedSamples": 780,
+      "stops": 0,
+      "insideBuilding": 0,
+      "maxVerticalStep": 0,
+      "maxEyeLift": 0,
+      "returned": 0
+    },
+    {
+      "id": "canopy by Lenina",
+      "from": [
+        170.7,
+        749.2
+      ],
+      "to": [
+        167.3,
+        744.8
+      ],
+      "roundTrips": 10,
+      "acceptedSamples": 1120,
+      "stops": 0,
+      "insideBuilding": 0,
+      "maxVerticalStep": 0.0010719183673479904,
+      "maxEyeLift": 4.440892098500626e-16,
+      "returned": 0
+    }
+  ],
+  "wallChecks": 6,
+  "permittedPastWall": 0
+}

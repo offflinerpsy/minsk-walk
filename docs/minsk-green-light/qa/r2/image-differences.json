@@ -1,0 +1,170 @@
+[
+  {
+    "w": 390,
+    "phase": "day",
+    "view": "island",
+    "meanAbsoluteDifferenceRGB_0_255": 33.109,
+    "sameImageBytes": false
+  },
+  {
+    "w": 390,
+    "phase": "day",
+    "view": "shore",
+    "meanAbsoluteDifferenceRGB_0_255": 4.5777,
+    "sameImageBytes": false
+  },
+  {
+    "w": 390,
+    "phase": "day",
+    "view": "canopy",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  },
+  {
+    "w": 390,
+    "phase": "day",
+    "view": "lit",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  },
+  {
+    "w": 390,
+    "phase": "dusk",
+    "view": "island",
+    "meanAbsoluteDifferenceRGB_0_255": 28.9021,
+    "sameImageBytes": false
+  },
+  {
+    "w": 390,
+    "phase": "dusk",
+    "view": "shore",
+    "meanAbsoluteDifferenceRGB_0_255": 4.2895,
+    "sameImageBytes": false
+  },
+  {
+    "w": 390,
+    "phase": "dusk",
+    "view": "canopy",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  },
+  {
+    "w": 390,
+    "phase": "dusk",
+    "view": "lit",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  },
+  {
+    "w": 390,
+    "phase": "night",
+    "view": "island",
+    "meanAbsoluteDifferenceRGB_0_255": 13.9672,
+    "sameImageBytes": false
+  },
+  {
+    "w": 390,
+    "phase": "night",
+    "view": "shore",
+    "meanAbsoluteDifferenceRGB_0_255": 2.2512,
+    "sameImageBytes": false
+  },
+  {
+    "w": 390,
+    "phase": "night",
+    "view": "canopy",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  },
+  {
+    "w": 390,
+    "phase": "night",
+    "view": "lit",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  },
+  {
+    "w": 1350,
+    "phase": "day",
+    "view": "island",
+    "meanAbsoluteDifferenceRGB_0_255": 14.3704,
+    "sameImageBytes": false
+  },
+  {
+    "w": 1350,
+    "phase": "day",
+    "view": "shore",
+    "meanAbsoluteDifferenceRGB_0_255": 2.571,
+    "sameImageBytes": false
+  },
+  {
+    "w": 1350,
+    "phase": "day",
+    "view": "canopy",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  },
+  {
+    "w": 1350,
+    "phase": "day",
+    "view": "lit",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  },
+  {
+    "w": 1350,
+    "phase": "dusk",
+    "view": "island",
+    "meanAbsoluteDifferenceRGB_0_255": 12.39,
+    "sameImageBytes": false
+  },
+  {
+    "w": 1350,
+    "phase": "dusk",
+    "view": "shore",
+    "meanAbsoluteDifferenceRGB_0_255": 2.7483,
+    "sameImageBytes": false
+  },
+  {
+    "w": 1350,
+    "phase": "dusk",
+    "view": "canopy",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  },
+  {
+    "w": 1350,
+    "phase": "dusk",
+    "view": "lit",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  },
+  {
+    "w": 1350,
+    "phase": "night",
+    "view": "island",
+    "meanAbsoluteDifferenceRGB_0_255": 6.1412,
+    "sameImageBytes": false
+  },
+  {
+    "w": 1350,
+    "phase": "night",
+    "view": "shore",
+    "meanAbsoluteDifferenceRGB_0_255": 1.3508,
+    "sameImageBytes": false
+  },
+  {
+    "w": 1350,
+    "phase": "night",
+    "view": "canopy",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  },
+  {
+    "w": 1350,
+    "phase": "night",
+    "view": "lit",
+    "meanAbsoluteDifferenceRGB_0_255": 0.0,
+    "sameImageBytes": true
+  }
+]

@@ -1,5 +1,6 @@
 import * as T from 'three'
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
+import { bridgePlantingIntersects } from './bridgePlanting.js'
 import { rand } from './geo.js'
 import { roadHeight } from './curbs.js'
 import { treeFeet } from './treeFoot.js'
@@ -170,7 +171,10 @@ export function groves(scene, planted, wash) {
   const variants = forms.map((_, i) => specimen(i))
   const districts = new Map()
   const cell = 96
-  for (const [x, z, h] of planted) {
+  for (const [x, z, h, rasterTurf, skipped = 0] of planted) {
+    // Four draws place/style an instance. A removed tree must never reseed its district or later neighbours.
+    for (let i = 0; i < skipped * 4; i++) r()
+    if (bridgePlantingIntersects(x, z, h)) { r(); r(); r(); r(); continue }
     const i = Math.floor(x / cell),
       j = Math.floor(z / cell)
     const group = Math.floor(i / 3) * 1000 + Math.floor(j / 3),
@@ -185,7 +189,7 @@ export function groves(scene, planted, wash) {
     const n = q < 0.24 ? 1 : q < 0.52 ? 2 : 0
     tiles
       .get(key)
-      .items.push({ x, z, h, y: roadHeight(x, z), a, w, n, color: forms[n].green[Math.floor(r() * 3)] })
+      .items.push({ x, z, h, rasterTurf, y: roadHeight(x, z), a, w, n, color: forms[n].green[Math.floor(r() * 3)] })
   }
   function plant(items, [trunk, crown], near) {
     const trees = [

@@ -1,0 +1,1 @@
+All 11 per-lap receipts (warmup plus ten) and 12 real frames were captured at 390×844. The first harness did not recover the final metadata line from Chromium stderr; startup time for this run is unavailable. Laps reconstructed verbatim from ../before390.log. Other runs stream metadata separately.

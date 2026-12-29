@@ -1,0 +1,74 @@
+{
+  "totals": {
+    "BoxGeometry": {
+      "n": 16763,
+      "capacity": 26000,
+      "groups": 1
+    },
+    "SphereGeometry": {
+      "n": 1871,
+      "capacity": 4500,
+      "groups": 1
+    }
+  },
+  "geometryAndColorHash": "4260ebc120c21559d904f028c825d023dedd91a4b4790c86d8df6822fa7a11d2",
+  "records": 18634,
+  "profiles": [
+    {
+      "label": "mobile",
+      "id": "kerb",
+      "groups": 2,
+      "n": 18634,
+      "tris": 305932
+    },
+    {
+      "label": "mobile",
+      "id": "alley",
+      "groups": 2,
+      "n": 18634,
+      "tris": 305932
+    },
+    {
+      "label": "mobile",
+      "id": "reverse",
+      "groups": 2,
+      "n": 18634,
+      "tris": 305932
+    },
+    {
+      "label": "mobile",
+      "id": "outside",
+      "groups": 2,
+      "n": 18634,
+      "tris": 305932
+    },
+    {
+      "label": "desktop",
+      "id": "kerb",
+      "groups": 2,
+      "n": 18634,
+      "tris": 305932
+    },
+    {
+      "label": "desktop",
+      "id": "alley",
+      "groups": 2,
+      "n": 18634,
+      "tris": 305932
+    },
+    {
+      "label": "desktop",
+      "id": "reverse",
+      "groups": 2,
+      "n": 18634,
+      "tris": 305932
+    },
+    {
+      "label": "desktop",
+      "id": "outside",
+      "groups": 2,
+      "n": 18634,
+      "tris": 305932
+    }
+  ]
+}

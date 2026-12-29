@@ -1,0 +1,208 @@
+{
+  "viewport": [
+    1350,
+    875
+  ],
+  "stamps": {
+    "atlas": 1,
+    "near": 1
+  },
+  "way": 258255181,
+  "length": 52.90491470553563,
+  "width": 4.8,
+  "treeCount": 17428,
+  "matchedTarget": [
+    [
+      -111.88287511467934,
+      -309.5739919692278,
+      13.925299355760217
+    ]
+  ],
+  "plantedWithout": "765177fcd0db9a47f3cc277d4be18b051284aec102255d0a0060aaef70bfc56e",
+  "masks": [
+    {
+      "camera": [
+        -112,
+        -310
+      ],
+      "instancesWithoutTarget": 67,
+      "digest": "518d5d9baf1756243728a57728e1809d00ab98891e00cbb132ad8798dd007559",
+      "culpritMeshes": [
+        [
+          "BufferGeometry",
+          false,
+          false
+        ],
+        [
+          "BufferGeometry",
+          true,
+          true
+        ],
+        [
+          "BufferGeometry",
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "camera": [
+        -100,
+        -176
+      ],
+      "instancesWithoutTarget": 62,
+      "digest": "0ced75e558b95ee53ffc45d864d0c3a1ea60b09b2e324b76e7807b271b4c9766",
+      "culpritMeshes": [
+        [
+          "BufferGeometry",
+          true,
+          true
+        ],
+        [
+          "BufferGeometry",
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "camera": [
+        -112,
+        -115
+      ],
+      "instancesWithoutTarget": 62,
+      "digest": "8036439064e80848ec7dd15a583df9c2583422436f2965262fadcb7e142ce738",
+      "culpritMeshes": [
+        [
+          "CylinderGeometry",
+          false,
+          false
+        ],
+        [
+          "BufferGeometry",
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "camera": [
+        -112,
+        -75
+      ],
+      "instancesWithoutTarget": 62,
+      "digest": "03278dcc96fe8568f16067367abaa89e18ac8937423dc4d8493bd3c35efe8a53",
+      "culpritMeshes": [
+        [
+          "CylinderGeometry",
+          false,
+          false
+        ],
+        [
+          "BufferGeometry",
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "camera": [
+        -112,
+        -310
+      ],
+      "instancesWithoutTarget": 67,
+      "digest": "518d5d9baf1756243728a57728e1809d00ab98891e00cbb132ad8798dd007559",
+      "culpritMeshes": [
+        [
+          "BufferGeometry",
+          false,
+          false
+        ],
+        [
+          "BufferGeometry",
+          true,
+          true
+        ],
+        [
+          "BufferGeometry",
+          true,
+          true
+        ]
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "lateral": -1.9,
+      "length": 52.90491470553563,
+      "samples": 21200,
+      "trunkHits": 0,
+      "hitLoops": 0,
+      "blocked": 0,
+      "supportMismatch": 0,
+      "edgeCross": 0,
+      "minRoot": 2.098079902780579,
+      "minRail": 0.31499999999999995
+    },
+    {
+      "lateral": -0.95,
+      "length": 52.90491470553563,
+      "samples": 21200,
+      "trunkHits": 0,
+      "hitLoops": 0,
+      "blocked": 0,
+      "supportMismatch": 0,
+      "edgeCross": 0,
+      "minRoot": 1.1480809889787442,
+      "minRail": 1.265
+    },
+    {
+      "lateral": 0,
+      "length": 52.90491470553563,
+      "samples": 21200,
+      "trunkHits": 0,
+      "hitLoops": 0,
+      "blocked": 0,
+      "supportMismatch": 0,
+      "edgeCross": 0,
+      "minRoot": 0.19808537080452232,
+      "minRail": 2.215
+    },
+    {
+      "lateral": 0.6262105844854933,
+      "length": 52.90491470553563,
+      "samples": 21200,
+      "trunkHits": 340,
+      "hitLoops": 20,
+      "blocked": 0,
+      "supportMismatch": 0,
+      "edgeCross": 0,
+      "minRoot": -0.42511496478525596,
+      "minRail": 1.5887894155145066
+    },
+    {
+      "lateral": 0.95,
+      "length": 52.90491470553563,
+      "samples": 21200,
+      "trunkHits": 220,
+      "hitLoops": 20,
+      "blocked": 0,
+      "supportMismatch": 0,
+      "edgeCross": 0,
+      "minRoot": -0.10432900796950884,
+      "minRail": 1.265
+    },
+    {
+      "lateral": 1.9,
+      "length": 52.90491470553563,
+      "samples": 21200,
+      "trunkHits": 0,
+      "hitLoops": 0,
+      "blocked": 0,
+      "supportMismatch": 0,
+      "edgeCross": 0,
+      "minRoot": 0.8456605057626305,
+      "minRail": 0.31499999999999995
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "width": 390,
+  "height": 844,
+  "DPR": 1,
+  "buffer": [
+    390,
+    844
+  ],
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "warmup": "lap 0; four segment traversals per measured loop",
+  "rounds": 10,
+  "poses": [
+    {
+      "id": "avenue-kerb",
+      "p": [
+        47.5,
+        769,
+        1.77,
+        72,
+        744,
+        1.42
+      ],
+      "d": [
+        52.5,
+        765,
+        1.77,
+        80,
+        738,
+        1.98
+      ]
+    },
+    {
+      "id": "lenina-canopy",
+      "p": [
+        170.7,
+        749.2,
+        1.77,
+        133,
+        725,
+        3.5
+      ],
+      "d": [
+        167.3,
+        744.8,
+        1.77,
+        133,
+        725,
+        3.5
+      ]
+    },
+    {
+      "id": "trinity-alley",
+      "p": [
+        -158,
+        -126,
+        1.77,
+        -122,
+        -162,
+        3.6
+      ],
+      "d": [
+        -156,
+        -134,
+        1.77,
+        -128,
+        -166,
+        4
+      ]
+    },
+    {
+      "id": "island-reverse",
+      "p": [
+        -125,
+        -312,
+        1.77,
+        -71,
+        -297,
+        3
+      ],
+      "d": [
+        -128.3,
+        -314,
+        1.77,
+        -72,
+        -294,
+        4
+      ]
+    }
+  ],
+  "first": {
+    "ms": 8122.700000000186,
+    "calls": 115,
+    "tris": 889920,
+    "geoms": 68,
+    "tex": 14,
+    "jsHeapBytes": 386378780
+  },
+  "firstMs": 43601.69999999972
+}

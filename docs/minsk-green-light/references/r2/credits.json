@@ -1,0 +1,48 @@
+[
+  {
+    "file": "promenade-edge.jpg",
+    "title": "Мінск. Траецкае прадмесце. 2012 (07).jpg",
+    "author": "Чаховіч Уладзіслаў",
+    "date": "2012-07-13",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/fb/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A2%D1%80%D0%B0%D0%B5%D1%86%D0%BA%D0%B0%D0%B5_%D0%BF%D1%80%D0%B0%D0%B4%D0%BC%D0%B5%D1%81%D1%86%D0%B5._2012_%2807%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%A2%D1%80%D0%B0%D0%B5%D1%86%D0%BA%D0%B0%D0%B5_%D0%BF%D1%80%D0%B0%D0%B4%D0%BC%D0%B5%D1%81%D1%86%D0%B5._2012_(07).jpg",
+    "coords": [
+      {
+        "lat": 53.908546,
+        "lon": 27.555205,
+        "primary": "",
+        "globe": "earth"
+      }
+    ],
+    "description": "Мінск. Траецкае прадмесце. 2012",
+    "direction": null,
+    "processing": "Wikimedia 500 px thumbnail converted to RGB, re-encoded JPEG quality 91. No crop, LUT, markers or compositing. Same licence.",
+    "interpretation": "Public non-calibrated day comparator for grass-to-paving, street tree canopy, building line and counted neighbourhood; geotag within about 4 m of path start, not proof of heading, same individual tree, current road access or 2026 colour.",
+    "distanceFromAtoGeoTagM": 4.53
+  },
+  {
+    "file": "night-bank.jpg",
+    "title": "Minsk - Beleuchtete Altstadt (Троецкое предместье) - panoramio.jpg",
+    "author": "☃ Sascha Kohlmann",
+    "date": "2 November 2010 (original upload date)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Minsk_-_Beleuchtete_Altstadt_%28%D0%A2%D1%80%D0%BE%D0%B5%D1%86%D0%BA%D0%BE%D0%B5_%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%81%D1%82%D1%8C%D0%B5%29_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Minsk_-_Beleuchtete_Altstadt_(%D0%A2%D1%80%D0%BE%D0%B5%D1%86%D0%BA%D0%BE%D0%B5_%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%81%D1%82%D1%8C%D0%B5)_-_panoramio.jpg",
+    "coords": [
+      {
+        "lat": 53.90838623,
+        "lon": 27.5553875,
+        "primary": "",
+        "globe": "earth"
+      }
+    ],
+    "description": "Minsk - Beleuchtete Altstadt (Троецкое предместье)",
+    "direction": null,
+    "processing": "Wikimedia 500 px thumbnail converted to RGB, re-encoded JPEG quality 91. No crop, LUT, markers or compositing. Same licence.",
+    "interpretation": "Across-water photographic comparator for warm historic-quarter lighting; film and model are different viewpoints and times. Pin is not treated as the photographer position; not a lux or CCT sample.",
+    "distanceFromAtoGeoTagM": 16.97
+  }
+]

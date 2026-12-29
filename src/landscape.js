@@ -13,6 +13,7 @@ import { drawMap, canvas, paint, roads } from './map.js'
 import { texture } from './textures.js'
 import { groves } from './trees.js'
 import { river } from './river.js'
+import { furnitureBatch, studied } from './greenLight.js'
 
 function terrain(scene, image, planted, night, wash) {
   const g = new T.PlaneGeometry(2 * R, 2 * R, samples - 1, samples - 1).rotateX(-Math.PI / 2)
@@ -58,7 +59,21 @@ function terrain(scene, image, planted, night, wash) {
     diffuseColor*=texel;
     if(nightGlow>.0 && rad<.5){
      float beam=texture2D(lampMap,uv+.5).r*(1.-smoothstep(.409,.5,rad));
-     totalEmissiveRadiance+=texel.rgb*vec3(1.,.60,.25)*beam*nightGlow;
+     // Local low-angle spill from the existing lamp field: bring back the
+     // kerb and cold pavement midtones, without relighting facade materials.
+     vec2 gw=vec2(m.x,-m.y);
+     bool study=(gw.x>=-95.&&gw.x<=211.&&gw.y>=638.&&gw.y<=880.) ||
+                (gw.x>=-260.&&gw.x<=108.&&gw.y>=-360.&&gw.y<=5.);
+     vec3 spillColor=vec3(1.,.60,.25);
+     if(study){
+       // Ease to the old colour at the perimeter; phase zero adds no light.
+       vec2 nearA=min(gw-vec2(-95.,638.),vec2(211.,880.)-gw);
+       vec2 nearB=min(gw-vec2(-260.,-360.),vec2(108.,5.)-gw);
+       float edge=smoothstep(0.,18.,max(min(nearA.x,nearA.y),min(nearB.x,nearB.y)));
+       spillColor=mix(spillColor,vec3(1.04,.75,.48),edge);
+       beam+=edge*.24*beam*(1.-beam);
+     }
+     totalEmissiveRadiance+=texel.rgb*spillColor*beam*nightGlow;
     }
     vec3 col=texel.rgb;
     float dist=length(vViewPosition);
@@ -150,28 +165,13 @@ export function landscape(scene) {
     water = river(scene),
     trees = groves(scene, planted, wash)
   const r = rand(475),
-    dummy = new T.Object3D(),
-    tint = new T.Color(),
     cube = new T.BoxGeometry(),
-    lit = new T.MeshLambertMaterial()
-  function instances(geometry, material, count, shadow = true) {
-    let mesh = new T.InstancedMesh(geometry, material, count)
-    mesh.count = 0
-    mesh.castShadow = shadow
-    mesh.receiveShadow = true
-    scene.add(mesh)
-    return (x, y, z, w, h, d, a, color) => {
-      dummy.position.set(x, y, z)
-      dummy.rotation.y = a
-      dummy.scale.set(w, h, d)
-      dummy.updateMatrix()
-      mesh.setMatrixAt(mesh.count, dummy.matrix)
-      mesh.setColorAt(mesh.count++, tint.set(color))
-    }
-  }
-  const add = instances(cube, lit, 26000),
-    lamp = new T.MeshLambertMaterial({ emissive: 0xffbd73, emissiveIntensity: 0 })
-  const light = instances(new T.SphereGeometry(1, 7, 5), lamp, 4500, false)
+    lit = new T.MeshLambertMaterial(),
+    lamp = new T.MeshLambertMaterial({ emissive: 0xffbd73, emissiveIntensity: 0 }),
+    furniture = furnitureBatch(scene, cube, lit),
+    fine = furnitureBatch(scene, cube, lit, true, 48),
+    lamps = furnitureBatch(scene, new T.SphereGeometry(1, 7, 5), lamp, false),
+    add = furniture.add, light = lamps.add
   const iron = '#343f42',
     wood = '#976641'
   function pole(x, z) {
@@ -191,7 +191,7 @@ export function landscape(scene) {
     const y = ground(x, z)
     // Caps and narrow rails around each lantern share the existing street mesh.
     for (const a of [-1, 1])
-      for (const b of [-1, 1]) add(x + a * 0.157, y + 4, z + b * 0.157, 0.022, 0.57, 0.022, 0, iron)
+      for (const b of [-1, 1]) (studied(x,z) ? fine.add : add)(x + a * 0.157, y + 4, z + b * 0.157, 0.022, 0.57, 0.022, 0, iron)
     add(x, y + 4.39, z, 0.21, 0.12, 0.21, 0, iron)
     add(x, y + 4.52, z, 0.075, 0.2, 0.075, 0, iron)
     add(x, y + 0.85, z, 0.195, 0.075, 0.195, 0, iron)
@@ -256,8 +256,12 @@ export function landscape(scene) {
       }
     }
   }
+  fine.seal()
+  furniture.seal()
+  lamps.seal()
   return {
     tick(t, pos, moving) {
+      fine.near(pos.x, pos.z)
       patch(pos, moving)
       curbs(pos)
       trees(t, pos)

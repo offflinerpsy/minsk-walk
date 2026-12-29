@@ -1,4 +1,6 @@
+import { removeDeckPlantings } from './bridgePlanting.js'
 import { paintCurbs } from './curbs.js'
+import { studied, rasterBed } from './greenLight.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
 import { views } from './views.js'
@@ -261,7 +263,11 @@ export function drawMap(detail = false) {
     )
       return
     occupied.add(k)
-    planted.push([x, z, h])
+    // The actual soil texture also contains pavement from structures that
+    // aren't bare OSM paving polygons. Read before painting crowns' shadows.
+    // Only the bit survives drawMap; don't retain the 4096² CPU pixel array.
+    const bed = !studied(x,z) || rasterBed(meta,c.canvas.width,scale,R,x,z,h*.133)
+    planted.push([x, z, h, bed])
   }
   for (const [x, z] of city.trees) add(x, z, 5.5 + r() * 6.5)
   for (let i = 0; i < 9; i++) {
@@ -279,6 +285,8 @@ export function drawMap(detail = false) {
     if (meta[m + 1] === 153 && meta[m] === 132 && Math.hypot(x + 58, z - 383) > 26)
       add(x, z, 5 + r() * 10)
   }
+  // Preserve all seeding/occupancy decisions before removing crowns and both baked / close-up shadows.
+  removeDeckPlantings(planted)
   shadows(c, planted, 0, 0, R)
   return { image: c.canvas, planted }
 }

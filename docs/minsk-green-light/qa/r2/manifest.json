@@ -1,0 +1,707 @@
+{
+  "note": "Offline sampled whole-city renderer, not hardware FPS. Same eye and 18 forward increments then 18 reverse increments; no cuts, UI, fill, audio or image interpolation, 4 fps playback.",
+  "clips": [
+    {
+      "file": "before-out-back.mp4",
+      "sha256": "ae8107fc0d41f22cf63b163cb36c5434aaa3972231dcd266c941a74860ebf39f",
+      "ffprobe": {
+        "width": 390,
+        "height": 844,
+        "r_frame_rate": "4/1",
+        "nb_read_frames": "37",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "originalSha256": "d1e8e350a3193b63b8270ad3206393542558b6793c88b3c4e2da1f37a60d9a47",
+      "deliveryEncoding": "H.264 compact, all 37 frames retained, unchanged frame size and tempo; same original hashes across both recordings."
+    },
+    {
+      "file": "after-out-back.mp4",
+      "sha256": "ae8107fc0d41f22cf63b163cb36c5434aaa3972231dcd266c941a74860ebf39f",
+      "ffprobe": {
+        "width": 390,
+        "height": 844,
+        "r_frame_rate": "4/1",
+        "nb_read_frames": "37",
+        "side_data_list": [
+          {}
+        ]
+      },
+      "originalSha256": "d1e8e350a3193b63b8270ad3206393542558b6793c88b3c4e2da1f37a60d9a47",
+      "deliveryEncoding": "H.264 compact, all 37 frames retained, unchanged frame size and tempo; same original hashes across both recordings."
+    }
+  ],
+  "stillPairs": [
+    {
+      "w": 390,
+      "phase": "day",
+      "view": "island",
+      "camera": [
+        -125,
+        -312,
+        1.77,
+        -71,
+        -297,
+        3
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/island-day.webp",
+          "sha256": "fe7e43076dd62808a8bbf06b065f2b4298f20d31ce67d06ac81260eb57571b86"
+        },
+        {
+          "file": "qa/r2/after-390/island-day.webp",
+          "sha256": "43e6eef27a696e53bac94e38672ff90625ee49d6eb3807ea19f9af89744cf75d"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "phase": "day",
+      "view": "shore",
+      "camera": [
+        -68.4,
+        -295.5,
+        1.77,
+        -114.1,
+        -310.5,
+        2.2
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/shore-day.webp",
+          "sha256": "3d9b9dccf1865040d7785fd245ce8802774ede2e44139e76175f869685ce3f77"
+        },
+        {
+          "file": "qa/r2/after-390/shore-day.webp",
+          "sha256": "de126e4879fbb3f6c54c8a41590b6ceafb763f442686a444076d10e95874e105"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "phase": "day",
+      "view": "canopy",
+      "camera": [
+        -114.9,
+        -168.7,
+        1.77,
+        -124.39485614864631,
+        -171.8381055935888,
+        6
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/canopy-day.webp",
+          "sha256": "ad7c0df31d53cde272897101d71e0e93ada39401f23995db22d9f98c7f07380f"
+        },
+        {
+          "file": "qa/r2/after-390/canopy-day.webp",
+          "sha256": "ad7c0df31d53cde272897101d71e0e93ada39401f23995db22d9f98c7f07380f"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "phase": "day",
+      "view": "lit",
+      "camera": [
+        -114.77797731843249,
+        -159.70082723439631,
+        1.77,
+        -113.38254617199013,
+        -149.79866727226994,
+        0.34999999999999964
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/lit-day.webp",
+          "sha256": "083fd195cb22e59e3811587427c238641955da205742ea4f72f628046f422b9f"
+        },
+        {
+          "file": "qa/r2/after-390/lit-day.webp",
+          "sha256": "083fd195cb22e59e3811587427c238641955da205742ea4f72f628046f422b9f"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "phase": "dusk",
+      "view": "island",
+      "camera": [
+        -125,
+        -312,
+        1.77,
+        -71,
+        -297,
+        3
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/island-dusk.webp",
+          "sha256": "f42eaad46b80cebf3efbcb2ee8d099f97eac6674f751f3ae50fb576111b6c285"
+        },
+        {
+          "file": "qa/r2/after-390/island-dusk.webp",
+          "sha256": "7d294ccc1c06eac404dcaccbdc30a64fc0105261f0b618529912ebb3f79c8193"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "phase": "dusk",
+      "view": "shore",
+      "camera": [
+        -68.4,
+        -295.5,
+        1.77,
+        -114.1,
+        -310.5,
+        2.2
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/shore-dusk.webp",
+          "sha256": "a2a0ae4a9e96512a52417510202a13a5499997bc96c76e785c30a464b963d06c"
+        },
+        {
+          "file": "qa/r2/after-390/shore-dusk.webp",
+          "sha256": "594137ef61117d1e422218aa346f777db6f684d3261b57d1505d03226914223c"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "phase": "dusk",
+      "view": "canopy",
+      "camera": [
+        -114.9,
+        -168.7,
+        1.77,
+        -124.39485614864631,
+        -171.8381055935888,
+        6
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/canopy-dusk.webp",
+          "sha256": "1e35b2139de8860253729e30baa57b4dae23ba216cff50629e48a1201420f589"
+        },
+        {
+          "file": "qa/r2/after-390/canopy-dusk.webp",
+          "sha256": "1e35b2139de8860253729e30baa57b4dae23ba216cff50629e48a1201420f589"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "phase": "dusk",
+      "view": "lit",
+      "camera": [
+        -114.77797731843249,
+        -159.70082723439631,
+        1.77,
+        -113.38254617199013,
+        -149.79866727226994,
+        0.34999999999999964
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/lit-dusk.webp",
+          "sha256": "87fd24c563763b106640d41570333b27e97bc4e6400632fba00c04f9d41b86e4"
+        },
+        {
+          "file": "qa/r2/after-390/lit-dusk.webp",
+          "sha256": "87fd24c563763b106640d41570333b27e97bc4e6400632fba00c04f9d41b86e4"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "phase": "night",
+      "view": "island",
+      "camera": [
+        -125,
+        -312,
+        1.77,
+        -71,
+        -297,
+        3
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/island-night.webp",
+          "sha256": "7a1e5e0a7a43776587d9888eeaecbb4a03320dad57c3a6164af460eb728c4d07"
+        },
+        {
+          "file": "qa/r2/after-390/island-night.webp",
+          "sha256": "c19ed45660fdb52cdbfe0a6db609ed41ce77488946df31f6b50ec255ce8a44d9"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "phase": "night",
+      "view": "shore",
+      "camera": [
+        -68.4,
+        -295.5,
+        1.77,
+        -114.1,
+        -310.5,
+        2.2
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/shore-night.webp",
+          "sha256": "99384ce94eb51e4b00c8f7ffe7e60e8e53124eac584502093ead670039e64781"
+        },
+        {
+          "file": "qa/r2/after-390/shore-night.webp",
+          "sha256": "13b503c4e692585e279a9944f0a2581cd5c747d9e386db4bd49d98cbc0f643db"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "phase": "night",
+      "view": "canopy",
+      "camera": [
+        -114.9,
+        -168.7,
+        1.77,
+        -124.39485614864631,
+        -171.8381055935888,
+        6
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/canopy-night.webp",
+          "sha256": "9edb5e6daf32b64a372ce085abc1f88afba47bdcb9e86d0346a57a537db63ad4"
+        },
+        {
+          "file": "qa/r2/after-390/canopy-night.webp",
+          "sha256": "9edb5e6daf32b64a372ce085abc1f88afba47bdcb9e86d0346a57a537db63ad4"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "phase": "night",
+      "view": "lit",
+      "camera": [
+        -114.77797731843249,
+        -159.70082723439631,
+        1.77,
+        -113.38254617199013,
+        -149.79866727226994,
+        0.34999999999999964
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-390/lit-night.webp",
+          "sha256": "a9778e3b85d74c49fd6f604422763540722a92fa371e9da260f07033a22632bb"
+        },
+        {
+          "file": "qa/r2/after-390/lit-night.webp",
+          "sha256": "a9778e3b85d74c49fd6f604422763540722a92fa371e9da260f07033a22632bb"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "day",
+      "view": "island",
+      "camera": [
+        -125,
+        -312,
+        1.77,
+        -71,
+        -297,
+        3
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/island-day.webp",
+          "sha256": "0655aab21f8691b0c2bce37c6a72214dbcbee0e43df1604f149f98187d5b1232"
+        },
+        {
+          "file": "qa/r2/after-1350/island-day.webp",
+          "sha256": "635b5f608bca02846054a08cb7e3268a9200d6c98b607f64f853d185cf94ca0b"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "day",
+      "view": "shore",
+      "camera": [
+        -68.4,
+        -295.5,
+        1.77,
+        -114.1,
+        -310.5,
+        2.2
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/shore-day.webp",
+          "sha256": "df7be10e1a5e21f7a7400d81dbbf7e4b3515250eec67ce3f6c98326a0c6e5737"
+        },
+        {
+          "file": "qa/r2/after-1350/shore-day.webp",
+          "sha256": "8088e0433813d0bc40be66092094ee4cad3e8d521b95181bf2244dfb50eca56f"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "day",
+      "view": "canopy",
+      "camera": [
+        -114.9,
+        -168.7,
+        1.77,
+        -124.39485614864631,
+        -171.8381055935888,
+        6
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/canopy-day.webp",
+          "sha256": "c98757c3c72415267e97af80d84d9ed9316c6d728d1cb837dfba81c6092a19f4"
+        },
+        {
+          "file": "qa/r2/after-1350/canopy-day.webp",
+          "sha256": "c98757c3c72415267e97af80d84d9ed9316c6d728d1cb837dfba81c6092a19f4"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "day",
+      "view": "lit",
+      "camera": [
+        -114.77797731843249,
+        -159.70082723439631,
+        1.77,
+        -113.38254617199013,
+        -149.79866727226994,
+        0.34999999999999964
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/lit-day.webp",
+          "sha256": "2ddebb63bf3c5bb239b8a94c8a72d68de7ff7d63816e9ba4784066a2ee30c379"
+        },
+        {
+          "file": "qa/r2/after-1350/lit-day.webp",
+          "sha256": "2ddebb63bf3c5bb239b8a94c8a72d68de7ff7d63816e9ba4784066a2ee30c379"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "dusk",
+      "view": "island",
+      "camera": [
+        -125,
+        -312,
+        1.77,
+        -71,
+        -297,
+        3
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/island-dusk.webp",
+          "sha256": "c0cd7ce4259df339d520c600542a5411ba91fec6d327d82aa0b00f3bd9afe8ac"
+        },
+        {
+          "file": "qa/r2/after-1350/island-dusk.webp",
+          "sha256": "451252816224fee2a360b28645d6464656edf2bdfb5dd082d869d2f8e9cdd91c"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "dusk",
+      "view": "shore",
+      "camera": [
+        -68.4,
+        -295.5,
+        1.77,
+        -114.1,
+        -310.5,
+        2.2
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/shore-dusk.webp",
+          "sha256": "722c33b543ed90eb63266d7ad22b3c8b7d37a467358e3651fb9f99b76695ed46"
+        },
+        {
+          "file": "qa/r2/after-1350/shore-dusk.webp",
+          "sha256": "02118f7e58b76e7220977271f8e460657017ef20fab48b4593768fa86e402775"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "dusk",
+      "view": "canopy",
+      "camera": [
+        -114.9,
+        -168.7,
+        1.77,
+        -124.39485614864631,
+        -171.8381055935888,
+        6
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/canopy-dusk.webp",
+          "sha256": "b87885dbf1ec6b81859c9b49e88d4f5886cb44ab02ebd3d32872ee9947cad27d"
+        },
+        {
+          "file": "qa/r2/after-1350/canopy-dusk.webp",
+          "sha256": "b87885dbf1ec6b81859c9b49e88d4f5886cb44ab02ebd3d32872ee9947cad27d"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "dusk",
+      "view": "lit",
+      "camera": [
+        -114.77797731843249,
+        -159.70082723439631,
+        1.77,
+        -113.38254617199013,
+        -149.79866727226994,
+        0.34999999999999964
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/lit-dusk.webp",
+          "sha256": "85d7581edda9c7864659953be1fd6bf24ce14ab1421f39b8f99a70a4ee1722c0"
+        },
+        {
+          "file": "qa/r2/after-1350/lit-dusk.webp",
+          "sha256": "85d7581edda9c7864659953be1fd6bf24ce14ab1421f39b8f99a70a4ee1722c0"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "night",
+      "view": "island",
+      "camera": [
+        -125,
+        -312,
+        1.77,
+        -71,
+        -297,
+        3
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/island-night.webp",
+          "sha256": "7dd5f7572506a15424e05b624700794bfa81d7179d6e1dd6f8cf095cbe65a359"
+        },
+        {
+          "file": "qa/r2/after-1350/island-night.webp",
+          "sha256": "12c92bb68d72ff66861f79e536348fb2d720dcf3e466504cfd78e12ad5549f14"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "night",
+      "view": "shore",
+      "camera": [
+        -68.4,
+        -295.5,
+        1.77,
+        -114.1,
+        -310.5,
+        2.2
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/shore-night.webp",
+          "sha256": "b458fb3ee24902f6a4bd4761b6a47084f0eafef8aa529897701c8bb7b631d45a"
+        },
+        {
+          "file": "qa/r2/after-1350/shore-night.webp",
+          "sha256": "e78516aed13a2f37975287e4387206e15acdb5e1992fd434d26525fac37293dd"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "night",
+      "view": "canopy",
+      "camera": [
+        -114.9,
+        -168.7,
+        1.77,
+        -124.39485614864631,
+        -171.8381055935888,
+        6
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/canopy-night.webp",
+          "sha256": "11572f09bce6e4e2c27c2f64c266cee136b5c6433179ae1eac53469a63f25686"
+        },
+        {
+          "file": "qa/r2/after-1350/canopy-night.webp",
+          "sha256": "11572f09bce6e4e2c27c2f64c266cee136b5c6433179ae1eac53469a63f25686"
+        }
+      ]
+    },
+    {
+      "w": 1350,
+      "phase": "night",
+      "view": "lit",
+      "camera": [
+        -114.77797731843249,
+        -159.70082723439631,
+        1.77,
+        -113.38254617199013,
+        -149.79866727226994,
+        0.34999999999999964
+      ],
+      "pair": [
+        {
+          "file": "qa/r2/before-1350/lit-night.webp",
+          "sha256": "73b69746b725fed23f2f273cf585dd774528d273488f29561d68a340540f52b8"
+        },
+        {
+          "file": "qa/r2/after-1350/lit-night.webp",
+          "sha256": "73b69746b725fed23f2f273cf585dd774528d273488f29561d68a340540f52b8"
+        }
+      ]
+    }
+  ],
+  "nativeScenes": [
+    {
+      "version": "before",
+      "width": 390,
+      "height": 844,
+      "buffer": [
+        390,
+        844
+      ],
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "firstMs": 20027.900000000373,
+      "first": {
+        "ms": 1808.4000000003725,
+        "calls": 115,
+        "tris": 889920,
+        "geoms": 68,
+        "tex": 14,
+        "jsHeapBytes": 232199487
+      },
+      "warmupPose": [
+        47.5,
+        769,
+        1.77,
+        72,
+        744,
+        1.42
+      ],
+      "scope": "targeted R2 real scene; one warmup at the avenue, then the eye poses in frames.json. 0 timed benchmark loops here; ignore legacy warmup caption in parent harness result.json",
+      "frames": "qa/r2/before-390/frames.json"
+    },
+    {
+      "version": "after",
+      "width": 390,
+      "height": 844,
+      "buffer": [
+        390,
+        844
+      ],
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "firstMs": 19685.700000001118,
+      "first": {
+        "ms": 1445.4000000003725,
+        "calls": 115,
+        "tris": 889920,
+        "geoms": 68,
+        "tex": 14,
+        "jsHeapBytes": 243718564
+      },
+      "warmupPose": [
+        47.5,
+        769,
+        1.77,
+        72,
+        744,
+        1.42
+      ],
+      "scope": "targeted R2 real scene; one warmup at the avenue, then the eye poses in frames.json. 0 timed benchmark loops here; ignore legacy warmup caption in parent harness result.json",
+      "frames": "qa/r2/after-390/frames.json"
+    },
+    {
+      "version": "before",
+      "width": 1350,
+      "height": 875,
+      "buffer": [
+        1350,
+        875
+      ],
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "firstMs": 22626.199999999255,
+      "first": {
+        "ms": 1267.0999999996275,
+        "calls": 148,
+        "tris": 1014385,
+        "geoms": 84,
+        "tex": 16,
+        "jsHeapBytes": 213725289
+      },
+      "warmupPose": [
+        47.5,
+        769,
+        1.77,
+        72,
+        744,
+        1.42
+      ],
+      "scope": "targeted R2 real scene; one warmup at the avenue, then the eye poses in frames.json. 0 timed benchmark loops here; ignore legacy warmup caption in parent harness result.json",
+      "frames": "qa/r2/before-1350/frames.json"
+    },
+    {
+      "version": "after",
+      "width": 1350,
+      "height": 875,
+      "buffer": [
+        1350,
+        875
+      ],
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "firstMs": 18306.5,
+      "first": {
+        "ms": 1823.4000000003725,
+        "calls": 148,
+        "tris": 1014385,
+        "geoms": 84,
+        "tex": 16,
+        "jsHeapBytes": 236789558
+      },
+      "warmupPose": [
+        47.5,
+        769,
+        1.77,
+        72,
+        744,
+        1.42
+      ],
+      "scope": "targeted R2 real scene; one warmup at the avenue, then the eye poses in frames.json. 0 timed benchmark loops here; ignore legacy warmup caption in parent harness result.json",
+      "frames": "qa/r2/after-1350/frames.json"
+    }
+  ]
+}
