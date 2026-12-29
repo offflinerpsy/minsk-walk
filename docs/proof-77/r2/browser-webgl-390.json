@@ -1,0 +1,637 @@
+{
+  "width": 390,
+  "height": 844,
+  "engine": "159.0.8154.112",
+  "renderMode": "webgl",
+  "buildSHA256": "d2d733a077453428808dee046f41534176ffb6f77a03356123cf849a9c1fa73c",
+  "timeToAppReady_ms": 25512,
+  "cameras": [
+    {
+      "angle": 1,
+      "markers": [
+        [
+          "5",
+          "Венок"
+        ],
+        [
+          "2",
+          "Борт"
+        ]
+      ],
+      "viewTitle": "Ось от памятника",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 362.90625
+      },
+      "actualEyeXYZ": [
+        637.300019945483,
+        6.734582457138174,
+        73.30000099101025
+      ],
+      "poseDeltaXZ": 1.9970087484719173e-05,
+      "viewMatrix": [
+        0.996992826461792,
+        0.0015411822823807597,
+        -0.07747888565063477,
+        0,
+        0,
+        0.9998022317886353,
+        0.019887708127498627,
+        0,
+        0.07749421149492264,
+        -0.01982790231704712,
+        0.9967955946922302,
+        0,
+        -641.0638427734375,
+        -6.262060642242432,
+        -23.821762084960938,
+        1
+      ],
+      "dayScreenshot": "webgl-390-view-1-day.jpg",
+      "referenceSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
+      "nightScreenshot": "webgl-390-view-1-night.jpg"
+    },
+    {
+      "angle": 2,
+      "markers": [
+        [
+          "3",
+          "Низкая фигура"
+        ]
+      ],
+      "viewTitle": "У борта",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 362.90625
+      },
+      "actualEyeXYZ": [
+        632.7999944245481,
+        5.79200070785413,
+        46.200007393316945
+      ],
+      "poseDeltaXZ": 9.259956727186256e-06,
+      "viewMatrix": [
+        0.7878870368003845,
+        0.006045144516974688,
+        -0.615790069103241,
+        0,
+        8.673617379884035e-19,
+        0.9999518394470215,
+        0.009816418401896954,
+        0,
+        0.6158197522163391,
+        -0.007734229322522879,
+        0.7878490686416626,
+        0,
+        -527.0258178710938,
+        -9.259767532348633,
+        353.21649169921875,
+        1
+      ],
+      "dayScreenshot": "webgl-390-view-2-day.jpg",
+      "referenceSHA256": "16b7cfd1a9655ba9a44b5999b438abd9449057914008119fb9fa8659cb661003",
+      "pairUI": "webgl-390-reference.jpg",
+      "nightScreenshot": "webgl-390-view-2-night.jpg"
+    },
+    {
+      "angle": 3,
+      "markers": [
+        [
+          "5",
+          "Верхний венок"
+        ]
+      ],
+      "viewTitle": "Слева от фигур",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 362.90625
+      },
+      "actualEyeXYZ": [
+        624.700020685756,
+        6.159836882109936,
+        32.100003498613056
+      ],
+      "poseDeltaXZ": 2.0979532753268615e-05,
+      "viewMatrix": [
+        -0.363730251789093,
+        -0.010696766898036003,
+        -0.93144291639328,
+        0,
+        -1.3010426069826053e-18,
+        0.9999340772628784,
+        -0.011483324691653252,
+        0,
+        0.9315043091773987,
+        -0.004176832735538483,
+        -0.3637062609195709,
+        0,
+        197.3209991455078,
+        0.6569158434867859,
+        593.6181030273438,
+        1
+      ],
+      "dayScreenshot": "webgl-390-view-3-day.jpg",
+      "referenceSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
+      "annotatedPhoto": "webgl-390-reference-3.jpg",
+      "photoGuideUV": [
+        0.25997596153846153,
+        0.42414529914529914
+      ],
+      "publisherLinks": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/6/63/%D0%9C%D0%BE%D0%BD%D1%83%D0%BC%D0%B5%D0%BD%D1%82_%D0%BD%D0%B5%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D1%8B%D0%BC_%D0%B4%D1%8D%D0%B2%D1%83%D1%88%D0%BA%D0%B0%D0%BC_-_panoramio.jpg",
+          "Открыть западный крупный план · нужна сеть"
+        ],
+        [
+          "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%BD%D1%83%D0%BC%D0%B5%D0%BD%D1%82_%D0%BD%D0%B5%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D1%8B%D0%BC_%D0%B4%D1%8D%D0%B2%D1%83%D1%88%D0%BA%D0%B0%D0%BC_-_panoramio.jpg",
+          "Карточка источника · нужна сеть"
+        ],
+        [
+          "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=192",
+          "Проверить перекрытие в видео 03:12 · нужна сеть"
+        ]
+      ],
+      "nightScreenshot": "webgl-390-view-3-night.jpg"
+    },
+    {
+      "angle": 4,
+      "markers": [
+        [
+          "3",
+          "Низкая фигура"
+        ]
+      ],
+      "viewTitle": "Другой бок",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 362.90625
+      },
+      "actualEyeXYZ": [
+        640.0000074268775,
+        6.266799790550692,
+        24.50000273483538
+      ],
+      "poseDeltaXZ": 7.914406696593007e-06,
+      "viewMatrix": [
+        -0.9251686334609985,
+        0.0006748862215317786,
+        0.37955576181411743,
+        0,
+        -1.0842021724855044e-19,
+        0.9999983906745911,
+        -0.001778092235326767,
+        0,
+        -0.3795563578605652,
+        -0.0016450351104140282,
+        -0.9251671433448792,
+        0,
+        601.4070434570312,
+        -6.658413887023926,
+        -220.23794555664062,
+        1
+      ],
+      "dayScreenshot": "webgl-390-view-4-day.jpg",
+      "referenceSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
+      "annotatedPhoto": "webgl-390-reference-4.jpg",
+      "photoGuideUV": [
+        0.26498397435897436,
+        0.4251602564102564
+      ],
+      "publisherLinks": [
+        [
+          "https://findit-files.fra1.cdn.digitaloceanspaces.com/media/belarus/minsk/leisure/tourism/sights/157/IMG_5141.jpg",
+          "Открыть вид с перекрытием фигур · нужна сеть"
+        ],
+        [
+          "https://findit.city/belarus/minsk/leisure/tourism/sights/fontan-venok/photos",
+          "Карточка источника · нужна сеть"
+        ],
+        [
+          "https://rutube.ru/video/242c04a0cab6a3b9f9b21dc43dcf3cf7/?t=192",
+          "Проверить перекрытие в видео 03:12 · нужна сеть"
+        ]
+      ],
+      "nightScreenshot": "webgl-390-view-4-night.jpg"
+    },
+    {
+      "angle": 5,
+      "markers": [],
+      "viewTitle": "Поднятый венок",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 362.90625
+      },
+      "actualEyeXYZ": [
+        631.2999901419602,
+        6.266886475661525,
+        34.69998985304565
+      ],
+      "poseDeltaXZ": 1.4147142153375888e-05,
+      "viewMatrix": [
+        -0.3713906705379486,
+        -0.06540196388959885,
+        -0.9261703491210938,
+        0,
+        -1.3877787807814457e-17,
+        0.9975160360336304,
+        -0.07044006884098053,
+        0,
+        0.9284766912460327,
+        -0.02616078592836857,
+        -0.3704681396484375,
+        0,
+        202.2407989501953,
+        35.94471740722656,
+        597.988037109375,
+        1
+      ],
+      "dayScreenshot": "webgl-390-view-5-day.jpg",
+      "referenceSHA256": "97b707b3039a0ec903dbcd330e25c4bb26f56af9a517a707fa9782bd90837c39",
+      "annotatedPhoto": "webgl-390-reference-5.jpg",
+      "photoGuideUV": [
+        0.18497596153846152,
+        0.3371260683760684
+      ],
+      "publisherLinks": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/f/f6/Fountain_at_Kupala_Park_%2819597839588%29.jpg",
+          "Открыть крупный план поднятого венка · нужна сеть"
+        ],
+        [
+          "https://commons.wikimedia.org/wiki/File:Fountain_at_Kupala_Park_(19597839588).jpg",
+          "Карточка источника · нужна сеть"
+        ],
+        [
+          "https://lvee.org/uploads/abstract_file/file/65/img_3325.JPG",
+          "Дополнительный план LVEE · нужна сеть"
+        ]
+      ],
+      "nightScreenshot": "webgl-390-view-5-night.jpg"
+    },
+    {
+      "angle": 6,
+      "markers": [],
+      "viewTitle": "Обратно к проспекту",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 362.90625
+      },
+      "actualEyeXYZ": [
+        643.8000014742922,
+        6.306416319630344,
+        25.499991831765573
+      ],
+      "poseDeltaXZ": 8.30021634433394e-06,
+      "viewMatrix": [
+        -0.9685752987861633,
+        0.0005660827155224979,
+        0.24871991574764252,
+        0,
+        0,
+        0.9999974370002747,
+        -0.0022759786807000637,
+        0,
+        -0.24872057139873505,
+        -0.0022044565994292498,
+        -0.9685727953910828,
+        0,
+        629.9111328125,
+        -6.614630222320557,
+        -135.41293334960938,
+        1
+      ],
+      "dayScreenshot": "webgl-390-view-6-day.jpg",
+      "referenceSHA256": "16b7cfd1a9655ba9a44b5999b438abd9449057914008119fb9fa8659cb661003",
+      "nightScreenshot": "webgl-390-view-6-night.jpg"
+    },
+    {
+      "angle": 7,
+      "markers": [],
+      "viewTitle": "На аллею",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 362.90625
+      },
+      "actualEyeXYZ": [
+        629.6000309035788,
+        6.411971334184301,
+        52.30001392823668
+      ],
+      "poseDeltaXZ": 3.389730019994609e-05,
+      "viewMatrix": [
+        -0.7091071009635925,
+        -0.002993461675941944,
+        0.7050944566726685,
+        0,
+        4.336808689942018e-19,
+        0.9999909996986389,
+        0.004245437681674957,
+        0,
+        -0.7051008343696594,
+        0.0030104699544608593,
+        -0.7091006636619568,
+        0,
+        483.3305969238281,
+        -4.684677600860596,
+        -406.8687438964844,
+        1
+      ],
+      "dayScreenshot": "webgl-390-view-7-day.jpg",
+      "referenceSHA256": "2fa8a102affc0a2d7a6520379cc12df8830fea1c1e04a87f355b693401ff52b1",
+      "nightScreenshot": "webgl-390-view-7-night.jpg"
+    }
+  ],
+  "errors": [],
+  "captureMethod": "Real WebGL draw, drained one native animation queue per step while paused between scene frames. 1× ordinary walking uses actual browser performance.now; not device FPS.",
+  "mapHitTests": [
+    {
+      "id": "1",
+      "clickable": true,
+      "overlap": 0
+    },
+    {
+      "id": "2",
+      "clickable": true,
+      "overlap": 0
+    },
+    {
+      "id": "3",
+      "clickable": true,
+      "overlap": 0
+    },
+    {
+      "id": "4",
+      "clickable": true,
+      "overlap": 0
+    },
+    {
+      "id": "5",
+      "clickable": true,
+      "overlap": 0
+    }
+  ],
+  "mapScreenshot": "webgl-390-map.jpg",
+  "manualRouteLook": true,
+  "waterMarkerProof": [
+    {
+      "caption": "Венок",
+      "visible": true,
+      "withinStage": true,
+      "contrastOnWhite": 11.027884421658316,
+      "rect": [
+        136,
+        146,
+        42,
+        42
+      ],
+      "screenshot": "webgl-390-marker-1-5-on.jpg",
+      "view": 1,
+      "to": 5,
+      "jets": true,
+      "input": "touch"
+    },
+    {
+      "caption": "Борт",
+      "visible": true,
+      "withinStage": true,
+      "contrastOnWhite": 11.027884421658316,
+      "rect": [
+        211,
+        171,
+        42,
+        42
+      ],
+      "screenshot": "webgl-390-marker-1-2-on.jpg",
+      "view": 1,
+      "to": 2,
+      "jets": true,
+      "input": "touch"
+    },
+    {
+      "caption": "Низкая фигура",
+      "visible": true,
+      "withinStage": true,
+      "contrastOnWhite": 11.027884421658316,
+      "rect": [
+        77,
+        142,
+        42,
+        42
+      ],
+      "screenshot": "webgl-390-marker-2-3-on.jpg",
+      "view": 2,
+      "to": 3,
+      "jets": true,
+      "input": "touch"
+    },
+    {
+      "caption": "Верхний венок",
+      "visible": true,
+      "withinStage": true,
+      "contrastOnWhite": 11.027884421658316,
+      "rect": [
+        195,
+        124,
+        42,
+        42
+      ],
+      "screenshot": "webgl-390-marker-3-5-on.jpg",
+      "view": 3,
+      "to": 5,
+      "jets": true,
+      "input": "touch"
+    },
+    {
+      "caption": "Низкая фигура",
+      "visible": true,
+      "withinStage": true,
+      "contrastOnWhite": 11.027884421658316,
+      "rect": [
+        160,
+        147,
+        42,
+        42
+      ],
+      "screenshot": "webgl-390-marker-4-3-on.jpg",
+      "view": 4,
+      "to": 3,
+      "jets": true,
+      "input": "touch"
+    },
+    {
+      "caption": "Венок",
+      "visible": true,
+      "withinStage": true,
+      "contrastOnWhite": 11.027884421658316,
+      "rect": [
+        136,
+        146,
+        42,
+        42
+      ],
+      "screenshot": "webgl-390-marker-1-5-off.jpg",
+      "view": 1,
+      "to": 5,
+      "jets": false,
+      "input": "touch"
+    },
+    {
+      "caption": "Борт",
+      "visible": true,
+      "withinStage": true,
+      "contrastOnWhite": 11.027884421658316,
+      "rect": [
+        211,
+        171,
+        42,
+        42
+      ],
+      "screenshot": "webgl-390-marker-1-2-off.jpg",
+      "view": 1,
+      "to": 2,
+      "jets": false,
+      "input": "touch"
+    },
+    {
+      "caption": "Низкая фигура",
+      "visible": true,
+      "withinStage": true,
+      "contrastOnWhite": 11.027884421658316,
+      "rect": [
+        77,
+        142,
+        42,
+        42
+      ],
+      "screenshot": "webgl-390-marker-2-3-off.jpg",
+      "view": 2,
+      "to": 3,
+      "jets": false,
+      "input": "touch"
+    },
+    {
+      "caption": "Верхний венок",
+      "visible": true,
+      "withinStage": true,
+      "contrastOnWhite": 11.027884421658316,
+      "rect": [
+        195,
+        124,
+        42,
+        42
+      ],
+      "screenshot": "webgl-390-marker-3-5-off.jpg",
+      "view": 3,
+      "to": 5,
+      "jets": false,
+      "input": "touch"
+    },
+    {
+      "caption": "Низкая фигура",
+      "visible": true,
+      "withinStage": true,
+      "contrastOnWhite": 11.027884421658316,
+      "rect": [
+        160,
+        147,
+        42,
+        42
+      ],
+      "screenshot": "webgl-390-marker-4-3-off.jpg",
+      "view": 4,
+      "to": 3,
+      "jets": false,
+      "input": "touch"
+    }
+  ],
+  "wreathToPairScreenshot": "webgl-390-wreath-to-pair.jpg",
+  "wreathToPairAndBack": true,
+  "screens": [
+    "webgl-390-day.jpg",
+    "webgl-390-dusk.jpg",
+    "webgl-390-night-still.jpg"
+  ],
+  "tappedMarker": "Венок · Поднятый венок",
+  "rangeKeyboardMetres": 95.04,
+  "routeReturn": [
+    {
+      "distance": "40.8417986603789",
+      "dir": true,
+      "matrix": [
+        -0.8711205720901489,
+        -0.027343640103936195,
+        0.4903073310852051,
+        0,
+        0,
+        0.9984485507011414,
+        0.05568184703588486,
+        0,
+        -0.4910691976547241,
+        0.04850560054183006,
+        -0.8697690963745117,
+        0,
+        569.54833984375,
+        9.934651374816895,
+        -292.8429870605469,
+        1
+      ]
+    },
+    {
+      "distance": "40.8417986603789",
+      "dir": true,
+      "matrix": [
+        -0.8711205720901489,
+        -0.027343640103936195,
+        0.4903073310852051,
+        0,
+        0,
+        0.9984485507011414,
+        0.05568184703588486,
+        0,
+        -0.4910691976547241,
+        0.04850560054183006,
+        -0.8697690963745117,
+        0,
+        569.54833984375,
+        9.934651374816895,
+        -292.8429870605469,
+        1
+      ]
+    }
+  ],
+  "matrixMaxDelta": 0.0,
+  "normalSpeedForwardAndBack": [
+    {
+      "startM": 40.8417986603789,
+      "endM": 40.4667986603789,
+      "direction": -1,
+      "rate": "1×"
+    },
+    {
+      "startM": 40.4667986603789,
+      "endM": 40.8417986603789,
+      "direction": 1,
+      "rate": "1×"
+    }
+  ],
+  "search": [
+    "Венок",
+    "Вянок"
+  ],
+  "mapStops": 5,
+  "lostContexts": 0
+}

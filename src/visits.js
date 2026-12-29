@@ -141,9 +141,28 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
     state.angle = i
     display()
   }
+  function photoPin() {
+    $('vPhotoMark')?.remove()
+    const view = state.v.views[state.angle], f = state.v.photos[state.photo]
+    const hint = view.photoGuide
+    if (state.v.id !== 'vianok-fountain' || !hint || f.photo !== view.match || pointers.size) return
+    const img = $('vImage')
+    if (!img.complete || !img.naturalWidth) return
+    const frame = $('vFrame')
+    const fit = Math.min(frame.clientWidth / img.naturalWidth, frame.clientHeight / img.naturalHeight)
+    const [u, v] = hint.at
+    const mark = document.createElement('div')
+    mark.id = 'vPhotoMark'
+    mark.style.left = frame.clientWidth/2 + shiftX + (u-.5)*img.naturalWidth*fit*zoom + 'px'
+    mark.style.top = frame.clientHeight/2 + shiftY + (v-.5)*img.naturalHeight*fit*zoom + 'px'
+    mark.setAttribute('aria-hidden', 'true')
+    frame.append(mark)
+  }
   function pin() {
     if (!state) return
     const host = $('vSpots')
+    if (photo()) photoPin()
+    else $('vPhotoMark')?.remove()
     if (
       state.tab !== 'story' ||
       body.contains('vWide') ||
@@ -307,12 +326,25 @@ export function visitPanel({ getWorld, getPhase, changeTime, prepare, leave, pop
         b.setAttribute('aria-pressed', +b.dataset.photo === index)
       $('vCredit').innerHTML = `<h3>${esc(current.title)}</h3>
         <div>${link(current.source, esc(current.credit))}${current.year ? ' · ' + esc(current.year) : ''} · ${link(current.licenseUrl, esc(current.license))}</div><p>${esc(current.caption)}</p>`
-      if(v.id==='vianok-fountain') $('vCredit').insertAdjacentHTML('beforeend',
-        '<p>'+ link(v.sources[v.views[angle].reference??2].url,'Полный кадр детали · нужна сеть')+'</p>')
+      if (v.id === 'vianok-fountain') {
+        const photoView = v.views[angle], guide = photoView.photoGuide
+        if (guide && photoView.match === current.photo) {
+          const source = v.sources[photoView.reference]
+          $('vCredit').insertAdjacentHTML('afterbegin', `<p class="vPhotoPrimary">
+            ${link(guide.direct, esc(guide.directLabel + ' · нужна сеть'))}</p>`)
+          $('vCredit').insertAdjacentHTML('beforeend', `<p class="vPhotoGuide">${esc(guide.caption)}</p>
+            <p>${esc(guide.caveat)}</p><div class="vPhotoOriginals">
+            ${link(source.url, 'Карточка источника · нужна сеть')}
+            ${link(guide.secondary, esc(guide.secondaryLabel + ' · нужна сеть'))}</div>`)
+        } else if (photoView.match === current.photo) {
+          $('vCredit').insertAdjacentHTML('beforeend', '<p>'+link(v.sources[photoView.reference??2].url,'Исходное фото · нужна сеть')+'</p>')
+        }
+      }
       if (reset) $('vBody').scrollTop = 0
     }
     if (!image.hidden) {
       image.alt = current.alt ?? current.title
+      image.onload = photo() ? () => { if (state && photo()) photoPin() } : null
       image.src = photo() ? ASSETS[current.photo] : poster(angle)
     } else if (reset) {
       w.present(v.id==='vianok-fountain' && ringMetres!==null ? ringPose(ringMetres) : current.pose, current.pose[2] > 5 && !current.interior, 'visit')

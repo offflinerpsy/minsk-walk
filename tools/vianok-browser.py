@@ -5,7 +5,7 @@ import os, sys, json, hashlib, time, statistics, base64
 from PIL import Image
 from io import BytesIO
 root=Path(__file__).resolve().parents[1]
-out=root/'docs/proof-77';out.mkdir(exist_ok=True)
+out=root/'docs/proof-77/r2';out.mkdir(exist_ok=True,parents=True)
 chrome=os.environ.get('CHROME','/usr/bin/chromium')
 mode=sys.argv[1]; gl=mode=='webgl'; widths=[int(x) for x in sys.argv[2:]] or [390,1350]
 build=root/'dist/index.html';buildhash=hashlib.sha256(build.read_bytes()).hexdigest();good=lambda b:hashlib.sha256(b).hexdigest()
@@ -97,11 +97,46 @@ with sync_playwright() as pw:
    if i==1:k('vPair')
    else:p.locator('#vPair').evaluate('e=>e.click()')
    p.locator('#vImage').evaluate('e=>e.decode()');raw=p.locator('#vImage').get_attribute('src');bdata=base64.b64decode(raw.split(',')[1]);assert good(bdata)==good((root/'public'/v['match']).read_bytes()),v['title']
-   entry['referenceSHA256']=good(bdata);assert p.locator('#vCredit a').last.get_attribute('href')==vars['sources'][v['reference']]['url']
+   entry['referenceSHA256']=good(bdata)
+   assert vars['sources'][v['reference']]['url'] in p.locator('#vCredit a').evaluate_all("els=>els.map(e=>e.href)")
+   if guide:=v.get('photoGuide'):
+    mark=p.locator('#vPhotoMark');mark.wait_for()
+    anch=p.evaluate("()=>{const a=document.getElementById('vPhotoMark'),i=document.getElementById('vImage'),r=i.getBoundingClientRect(),s=Math.min(r.width/i.naturalWidth,r.height/i.naturalHeight),b=a.getBoundingClientRect();return [.5+(b.x+b.width/2-(r.x+r.width/2))/(i.naturalWidth*s),.5+(b.y+b.height/2-(r.y+r.height/2))/(i.naturalHeight*s)]}")
+    assert all(abs(x-y)<.003 for x,y in zip(anch,guide['at'])),anch
+    links=p.locator('#vCredit .vPhotoPrimary a, #vCredit .vPhotoOriginals a').evaluate_all("els=>els.map(a=>[a.href,a.innerText])")
+    assert [x[0] for x in links]==[guide['direct'],vars['sources'][v['reference']]['url'],guide['secondary']] and all('нужна сеть' in x[1] for x in links),links
+    entry.update(annotatedPhoto=shot(f'reference-{i+1}'),photoGuideUV=anch,publisherLinks=links)
    if i==1:entry['pairUI']=shot('reference');k('vReturn')
    else:p.locator('#vReturn').evaluate('e=>e.click()')
    assert gotAngle(i);rec['cameras'].append(entry)
   assert {x[1] for x in rec['cameras'][0]['markers']}=={'Венок','Борт'},rec['cameras'][0]
+  expected={1:{'Венок':5,'Борт':2},2:{'Низкая фигура':3},3:{'Верхний венок':5},4:{'Низкая фигура':3}}
+  rec['waterMarkerProof']=[]
+  for jets in [True,False]:
+   if (p.locator('#vWater').get_attribute('aria-pressed')=='true')!=jets:k('vWater')
+   for view,spots in expected.items():
+    for name,to in spots.items():
+     p.locator(f'[data-camera="{view-1}"]').evaluate('e=>e.click()');frame(1)
+     buttons=p.locator('#vSpots button:visible');assert buttons.count()==len(spots),(view,jets,D(p))
+     btn=buttons.filter(has_text=name);assert btn.count()==1
+     if width!=390:btn.focus()
+     vals=btn.evaluate("""e=>{const span=e.querySelector('span'),r=span.getBoundingClientRect(),b=e.getBoundingClientRect(),h=document.getElementById('vStage').getBoundingClientRect(),s=getComputedStyle(span),vis=e.contains(document.elementFromPoint(b.x+b.width/2,b.y+b.height/2)),rgb=t=>t.match(/[.0-9]+/g).map(Number),lin=x=>(x<.04045?x/12.92:((x+.055)/1.055)**2.4),l=c=>c[0]*.2126+c[1]*.7152+c[2]*.0722,[R,G,B,a=1]=rgb(s.backgroundColor);return {caption:span.innerText,visible:vis,withinStage:r.left>=h.left&&r.right<=h.right&&r.top>=h.top&&r.bottom<=h.bottom,contrastOnWhite:(l(rgb(s.color).slice(0,3).map(x=>lin(x/255)))+.05)/(l([R,G,B].map(c=>lin((c*a+255*(1-a))/255)))+.05),rect:[b.x,b.y,b.width,b.height]}}""")
+     assert vals['visible'] and vals['withinStage'] and vals['contrastOnWhite']>=4.5,(view,jets,name,vals)
+     vals['screenshot']=shot(f'marker-{view}-{to}-'+('on' if jets else 'off'))
+     if width==390:mouseEvent(btn)
+     else:p.keyboard.press('Enter')
+     assert gotAngle(to-1),(view,to,jets);vals.update(view=view,to=to,jets=jets,input='touch' if width==390 else 'keyboard')
+     rec['waterMarkerProof'].append(vals)
+  k('vWater');assert p.locator('#vWater').get_attribute('aria-pressed')=='true'
+  p.locator('[data-camera="0"]').evaluate('e=>e.click()');frame(1)
+  t=p.locator('#vSpots button[data-spot="5"]')
+  if width==390:mouseEvent(t)
+  else:t.focus();p.keyboard.press('Enter')
+  assert gotAngle(4)
+  k('vPair');p.locator('#vImage').evaluate('e=>e.decode()');p.locator('#vPhotoMark').wait_for()
+  rec['wreathToPairScreenshot']=shot('wreath-to-pair')
+  k('vReturn');assert gotAngle(4);assert p.locator('#vPhotoMark').count()==0
+  rec['wreathToPairAndBack']=True
   if not gl:
    # All 42 fallback files are decoded by the real gallery, including the three light modes with no jets.
    results=p.evaluate("""async()=>{const q=id=>document.getElementById(id),v=[];for(const jets of [true,false]){

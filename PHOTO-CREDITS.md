@@ -109,3 +109,5 @@
 * [Dima Sugonyaev, 2014-06-12, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B0%D0%BD%D1%82%D0%B0%D0%BD_%22%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%BB%D0%B5%22_-_panoramio.jpg) — `public/gallery/vianok-jets.jpg`. crop x=0–89%, оставлены струи и борт, край группы исключён; resize JPEG 82; CC BY-SA для производного фрагмента.
 * [Natalia Semenova, 2014-08-13, CC BY 3.0](https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%BB%D0%B5%D0%B8_%D0%BF%D0%B0%D1%80%D0%BA%D0%B0_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg) — `public/gallery/vianok-allee.jpg`. resize JPEG 82; исторический общий ориентир аллеи без утверждения той же точки.
 Полный крупный кадр Никиты Майкова (Лори) — только внешняя ссылка, без копирования; видеокадры не распространяются.
+
+- **Вянок, необрезанный архивный вид**: Natalia Semenova, 13.08.2014, [полный оригинал](https://commons.wikimedia.org/w/index.php?oldid=629321194), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), уменьшен с 2472×1854 до 1600×1200. Векторный указатель интерфейса не встроен в файл снимка. Прямые крупные планы других авторов только по ссылкам.

@@ -5,12 +5,12 @@ import json,hashlib
 p=Path(__file__).resolve().parents[1]; out=p/'docs/proof-77/pairs';out.mkdir(exist_ok=True)
 v=json.loads((p/'data/visit-vianok-fountain.json').read_text()); reg={r['file']:r for r in json.loads((p/'docs/proof-77/photo-register.json').read_text())}
 font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',14); title=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',19)
-labels=['Ось аллеи: исторический снимок снят ближе, юго-западнее.',
+labels=['Ось аллеи: архивный снимок с юго-запада, снят ближе.',
  'Кромка и направление дуг; положение камеры не идентично.',
- 'Скульптуры за левой границей открытого фрагмента; полный оригинал по ссылке.',
- 'Открытый общий вид, обратная сторона неточна. Закрытая фотодеталь по ссылке.',
- 'Открытый общий ориентир со стрелкой. Поднятый венок крупно по ссылке автора.',
- 'Сопоставимы дуги и борт; направления съёмки на проспект различны.',
+ 'В общем фото видна низкая фигура за струями; западный план по ссылке.',
+ 'На общем фото низкая фигура; по ссылке другой бок. Точная камера не установлена.',
+ 'На общем фото поднятый венок за дугами; крупнее у Подворного.',
+ 'Сопоставимы дуги и борт; направления на проспект различны.',
  'В обоих кадрах дорожка, исторический снимок не доказывает ту же позицию.']
 def drawimg(canvas,path,box):
  im=Image.open(path).convert('RGB');im.thumbnail((box[2],box[3]),Image.Resampling.LANCZOS);canvas.paste(im,(box[0]+(box[2]-im.width)//2,box[1]+(box[3]-im.height)//2));return list(im.size)

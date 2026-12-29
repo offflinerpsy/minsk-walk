@@ -5,10 +5,15 @@ import { ground } from './geo.js'
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
   'vianok-fountain': {
-    1:[{label:'Венок',to:5,at:[635.1,37.2,2.59]},{label:'Борт',to:2,at:[646.0,42.9,.51]}],
-    2:[{label:'Группа',to:3,at:[635.3,36.2,1.75]}],
-    3:[{label:'Верхний венок',to:5,at:[635.1,37.2,2.59]}],
-    4:[{label:'Группа',to:3,at:[635.3,36.2,1.75]}],
+    // Front-facing triangle hits for each fixed camera, measured on the real
+    // merged meshes. Reproduce via node tools/vianok-anchor-rays.mjs.
+    1: [
+      {label:'Венок',to:5,at:[634.9097631,37.1722112,3.3085145],labelAbove:true},
+      {label:'Борт',to:2,at:[642.7510621,48.4147863,.3866941]},
+    ],
+    2: [{label:'Низкая фигура',to:3,at:[636.1267609,35.9496279,1.7113288]}],
+    3: [{label:'Верхний венок',to:5,at:[635.0260512,37.0950155,3.2001309],labelAbove:true}],
+    4: [{label:'Низкая фигура',to:3,at:[636.208483,35.4000611,2.1830566]}],
   },
   station: {
     1: [
@@ -83,9 +88,11 @@ export function placeSpots(host, v, index, camera, choose) {
     if (pos.z > 1 || pos.z < 0 || x < 28 || x > width - 32 || y < 24 || y > height - 69) continue
     if ((x > width - 84 && Math.abs(y - height * 0.46) < 99) || (y < 68 && (x < 163 || x > width - 175)))
       continue
-    if (used.some((p) => Math.abs(x - p.x) < 72 && Math.abs(y - p.y) < 50)) continue
+    // The fountain's two captions are on opposite sides of their dots.
+    const gap = v.id === 'vianok-fountain' ? 46 : 72
+    if (used.some((p) => Math.abs(x - p.x) < gap && Math.abs(y - p.y) < 50)) continue
     const b = document.createElement('button')
-    b.className = 'vSpot'
+    b.className = s.labelAbove ? 'vSpot vSpotAbove' : 'vSpot'
     b.style.left = x + 'px'
     b.style.top = y + 'px'
     b.dataset.spot = s.to
