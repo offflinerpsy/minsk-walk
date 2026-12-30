@@ -63,6 +63,13 @@ def install_photo_comparison(path):
       const detail = pairedDetail()""")
  patch('image.alt = crop ? v.views[angle].compareAlt : (current.alt ?? current.title)',
        'image.alt = crop ? tradeUnionsCropAlt(v.id, v.views[angle], current) : (current.alt ?? current.title)')
+ # View 1 only: the live eye belongs on the mapped opposite footway
+ # [419.2,496.5]--[294.9,603.0], not on the MAZ lane. Preserve the
+ # original postcard lens and its pin placement in the no-WebGL fallback.
+ patch('      w.present(current.pose,',"""      const livePose = v.id === 'trade-unions' && angle === 0
+        ? [374.0207, 535.2096, ...current.pose.slice(2)]
+        : current.pose
+      w.present(livePose,""")
  path.write_text(source)
 def make_route(r):
  b=json.loads((r/'data/avenue-walk.json').read_text())[0];W=b['after']
