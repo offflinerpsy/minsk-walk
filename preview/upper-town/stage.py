@@ -125,6 +125,15 @@ def adapt(changes,known,bases,route):
     put(p,s)
     p='src/guide.js';put(p,src(p,37))
     p='src/walkPanel.js';s=src(p,41)
+    s=once(s,"      mark.title = stop.point.title","""      // Separate button hit areas without changing chainage or the selected stop.
+      if (track.key === 'preview-upper-town') {
+        const i = stops.indexOf(stop), last = stops.length - 1
+        const gap = count => 'min(' + (24 * count) + 'px, ' + (100 * count / last) + '%)'
+        const candidates = stops.slice(0, i + 1).map((s, j) =>
+          'calc(' + (100 * s.at / length) + '% + ' + gap(i - j) + ')')
+        mark.style.left = 'min(calc(100% - ' + gap(last - i) + '), max(' + candidates.join(', ') + '))'
+      }
+      mark.title = stop.point.title""")
     s=once(s,"  $('trailPhoto').onclick = seePhoto", """  $('trailPhoto').onclick = seePhoto
   const gallery = $('upperTownVisit')
   gallery.onclick=()=>{ if(!active || track.key!=='preview-upper-town')return; pause(); openUpperTown(topic.id,topic.frame) }""")
