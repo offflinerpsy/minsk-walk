@@ -41,8 +41,14 @@ import {guardedEnd,snapToStop} from './p86-stop-guard.mjs'""")
  patch('src/walkPanel.js','function seek(distance) {','function seek(distance, preserveExactChainage = false) {')
  patch('src/walkPanel.js','atStop = Math.abs(near.at - d) < 3 || !getWorld() ? near : null',
        'atStop = snapToStop(d,near.at,!!getWorld(),preserveExactChainage) ? near : null')
+ # A static visit has no live camera snapshot. Explicitly distinguish a
+ # return to the avenue from an ordinary fresh start at a route endpoint.
+ patch('src/main.js','resumeVisit = () => trail.start(origin, dir === -1, d, route, view)',
+       "resumeVisit = () => trail.start(origin, dir === -1, d, route, view, route.key === 'preview-avenue')")
+ patch('src/walkPanel.js','function start(id, back = false, distance = null, next = oldTown, restoreView = null) {',
+       'function start(id, back = false, distance = null, next = oldTown, restoreView = null, resumeAvenue = false) {')
  patch('src/walkPanel.js','    if (d === forwardEnd()) dir *= -1\n    if (getWorld() && restoreView) {',
-       '    if (!restoreView && d === forwardEnd()) dir *= -1\n    if (getWorld() && restoreView) {')
+       '    if (!restoreView && !resumeAvenue && d === forwardEnd()) dir *= -1\n    if (getWorld() && restoreView) {')
  patch('src/index.html','<div class="trailActions"><button id="trailPrev"', '''<aside id="trailGuard" aria-label="Граница маршрута" hidden>
 <div role="status"><strong id="trailGuardTitle"></strong><p id="trailGuardReason"></p></div>
 <button type="button" id="trailGuardReturn">Вернуться по участку</button>
