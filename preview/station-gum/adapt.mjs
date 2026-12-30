@@ -76,6 +76,15 @@ ch('src/world.js',s=>{
  return s
 })
 ch('src/walkPanel.js',s=>{
+ s=sub(s,'      mark.title = stop.point.title',`      // Separate button hit areas without changing chainage or the selected stop.
+      if (track.key === 'preview-station-gum') {
+        const i = stops.indexOf(stop), last = stops.length - 1
+        const gap = count => 'min(' + (24 * count) + 'px, ' + (100 * count / last) + '%)'
+        const candidates = stops.slice(0, i + 1).map((s, j) =>
+          'calc(' + (100 * s.at / length) + '% + ' + gap(i - j) + ')')
+        mark.style.left = 'min(calc(100% - ' + gap(last - i) + '), max(' + candidates.join(', ') + '))'
+      }
+      mark.title = stop.point.title`)
  s=sub(s,'    if (d === forwardEnd()) dir *= -1\n    if (getWorld() && restoreView)', '    if (d === forwardEnd() && restoreView === null) dir *= -1\n    if (getWorld() && restoreView?.x !== undefined)')
  s=sub(s,"    document.body.classList.add('walking')","    document.body.classList.add('walking')\n    document.body.classList.toggle('previewStation',next.key==='preview-station-gum')")
  return sub(s,"    document.body.classList.remove('walking')","    document.body.classList.remove('walking','previewStation')\n    if($('transitHUD'))$('transitHUD').hidden=true")
