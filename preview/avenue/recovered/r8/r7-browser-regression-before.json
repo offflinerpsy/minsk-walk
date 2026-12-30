@@ -1,0 +1,93 @@
+{
+  "htmlSHA256": "c7588ac14199387374e2e3c98dae4aaa929e30ad058d62681849b5ca57c14d0b",
+  "viewport": [
+    390,
+    844
+  ],
+  "proof": "actual WebGL scene using SwiftShader with explicitly stepped renderer after boot; DOM button activation rather than timed physical tap",
+  "tests": [
+    {
+      "case": "east guard inward only",
+      "metres": [
+        457.640892631192,
+        457.640892631192,
+        457.434942631192,
+        457.434942631192
+      ],
+      "initialXYZ": [
+        421.8,
+        17.649532800000014,
+        451.4
+      ],
+      "returnedXYZ": [
+        421.59457747601954,
+        17.646383409465106,
+        451.4147305512923
+      ]
+    }
+  ],
+  "screens": [
+    "01-live-east-stop.jpg",
+    "02-live-pair-day.jpg",
+    "03-reference-photo.jpg",
+    "04-live-pair-night.jpg"
+  ],
+  "draws": [
+    {
+      "label": "east return 1",
+      "frame": 5,
+      "msForSteppedObservation": 39,
+      "callsAllPasses": 75,
+      "triangles": 1428544
+    },
+    {
+      "label": "east return 2",
+      "frame": 6,
+      "msForSteppedObservation": 57,
+      "callsAllPasses": 61,
+      "triangles": 981104
+    },
+    {
+      "label": "east paused",
+      "frame": 7,
+      "msForSteppedObservation": 72,
+      "callsAllPasses": 63,
+      "triangles": 921223
+    },
+    {
+      "label": "paired visit daytime",
+      "frame": 8,
+      "msForSteppedObservation": 643,
+      "callsAllPasses": 109,
+      "triangles": 1541862
+    },
+    {
+      "label": "paired visit exact return",
+      "frame": 9,
+      "msForSteppedObservation": 48,
+      "callsAllPasses": 118,
+      "triangles": 1549356
+    },
+    {
+      "label": "paired visit night",
+      "frame": 10,
+      "msForSteppedObservation": 381,
+      "callsAllPasses": 126,
+      "triangles": 1549946
+    },
+    {
+      "label": "same route perspective after visiting",
+      "frame": 11,
+      "msForSteppedObservation": 50,
+      "callsAllPasses": 84,
+      "triangles": 1385867
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "bootToVisibleMs": 33809,
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "checkpoint": "photo and night return rendered",
+  "status": "blocked",
+  "error": "((0.0, 0.0), 457.434942631192, 457.640892631192)"
+}

@@ -1,0 +1,12 @@
+test_duplicate_id (__main__.Checks.test_duplicate_id) ... ok
+test_duplicate_nested_resource (__main__.Checks.test_duplicate_nested_resource) ... ok
+test_inconsistent_tree_resource (__main__.Checks.test_inconsistent_tree_resource) ... ok
+test_missing_resource_bytes (__main__.Checks.test_missing_resource_bytes) ... ok
+test_missing_resource_map (__main__.Checks.test_missing_resource_map) ... ok
+test_more_than_one_provider_for_pinned_identical_bytes (__main__.Checks.test_more_than_one_provider_for_pinned_identical_bytes) ... ok
+test_wrong_pin (__main__.Checks.test_wrong_pin) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.007s
+
+OK

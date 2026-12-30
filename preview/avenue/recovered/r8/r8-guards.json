@@ -1,0 +1,107 @@
+{
+  "sourceRecords": [
+    {
+      "record": 47,
+      "node": 359068746,
+      "road": 387474467,
+      "footway": 144310174,
+      "mismatchM": 0.025769,
+      "primary": [
+        607.0877100001226,
+        288.3226499996226
+      ],
+      "local": [
+        607.1,
+        288.3
+      ],
+      "crossing": "traffic_signals"
+    },
+    {
+      "record": 456,
+      "node": 1541942235,
+      "road": 33337316,
+      "footway": 25484008,
+      "mismatchM": 0.030285,
+      "primary": [
+        636.3767699999802,
+        299.51942999998164
+      ],
+      "local": [
+        636.4,
+        299.5
+      ],
+      "crossing": "traffic_signals"
+    },
+    {
+      "record": 457,
+      "node": 1541942236,
+      "road": 691600812,
+      "footway": 25484008,
+      "mismatchM": 0.054006,
+      "primary": [
+        627.8751900000639,
+        290.14796999960095
+      ],
+      "local": [
+        627.9,
+        290.1
+      ],
+      "crossing": "traffic_signals"
+    },
+    {
+      "record": 499,
+      "node": 1575521890,
+      "road": 80436505,
+      "footway": 122146440,
+      "mismatchM": 0.027631,
+      "primary": [
+        1215.003240000116,
+        -107.8274400002833
+      ],
+      "local": [
+        1215,
+        -107.8
+      ],
+      "crossing": "uncontrolled"
+    },
+    {
+      "record": 486,
+      "node": 1575521712,
+      "road": 708972771,
+      "footway": 253498642,
+      "mismatchM": 0.026723,
+      "primary": [
+        1309.0265100002046,
+        -37.29663000010248
+      ],
+      "local": [
+        1309,
+        -37.3
+      ],
+      "crossing": "traffic_signals"
+    },
+    {
+      "record": 500,
+      "node": 1575521912,
+      "road": 34233684,
+      "footway": 253498637,
+      "mismatchM": 0.02481,
+      "primary": [
+        1313.4218399999845,
+        -59.31177000035248
+      ],
+      "local": [
+        1313.4,
+        -59.3
+      ],
+      "crossing": "traffic_signals"
+    }
+  ],
+  "bridgeLayer": 1,
+  "guarded": [
+    "victory-rim",
+    "preview-avenue"
+  ],
+  "newUnderpassExits": 0,
+  "stageTransitConnections": 0
+}

@@ -1,0 +1,404 @@
+{
+  "sourceReceipts": {
+    "A": {
+      "label": "A",
+      "originalHTMLSHA256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6",
+      "originalHTMLBytes": 44538666,
+      "instrumentedSHA256": "8abc059a46bc990be3bb86eb9b170e276911d9d2d0148e638643a7ac245f3c23",
+      "instrumentedHTMLBytes": 44541010,
+      "reproducedUninstrumentedHTMLSHA256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6",
+      "reproducibleBuildLog": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n\n> minsk-walk@0.9.0 build\n> node tools/build.mjs\n\nBuilt offline HTML 44538666 bytes\n",
+      "stationVisitSHA256": "f6e6bb4ec4175e4f26dce5bbb7c73cbd5b4a1b85c248a5add66a89e565ef929b",
+      "appDiff": "Only src/world.js private instrument. Fixed simulation clock 10.25; tier 0; deterministic shadow refresh every 6 frames; appended at world frame end.",
+      "buildLog": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n\n> minsk-walk@0.9.0 build\n> node tools/build.mjs\n\nBuilt offline HTML 44541010 bytes\n"
+    },
+    "B": {
+      "label": "B",
+      "originalHTMLSHA256": "3f2463debbcac46eed14cdd00cee3a3b85e26d5266776bb83a9df402400b9b9d",
+      "originalHTMLBytes": 51650839,
+      "instrumentedSHA256": "029535606c8b747cc570fe7e3e03742a9aff33d1c13cdb9cabd31f546f1c7d3c",
+      "instrumentedHTMLBytes": 51653106,
+      "reproducedUninstrumentedHTMLSHA256": "3f2463debbcac46eed14cdd00cee3a3b85e26d5266776bb83a9df402400b9b9d",
+      "reproducibleBuildLog": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n\n> minsk-walk@0.9.0 build\n> node tools/build.mjs\n\nBuilt offline HTML 51650839 bytes\n",
+      "stationVisitSHA256": "f6e6bb4ec4175e4f26dce5bbb7c73cbd5b4a1b85c248a5add66a89e565ef929b",
+      "appDiff": "Only src/world.js private instrument. Fixed simulation clock 10.25; tier 0; deterministic shadow refresh every 6 frames; appended at world frame end.",
+      "buildLog": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n\n> minsk-walk@0.9.0 build\n> node tools/build.mjs\n\nBuilt offline HTML 51653106 bytes\n"
+    }
+  },
+  "commonExactScene": [
+    {
+      "position": [
+        -393.2719,
+        20.38522880000001,
+        1770.1799
+      ],
+      "quaternion": [
+        0.01028326716800275,
+        0.988584181806484,
+        -0.12738435217277883,
+        0.07980474121176917
+      ],
+      "fov": 55,
+      "near": 0.18,
+      "far": 1370
+    },
+    0,
+    [
+      1350,
+      875
+    ],
+    [
+      1350,
+      875
+    ],
+    1,
+    0
+  ],
+  "engine": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+  "vendor": "Google Inc. (Mesa)",
+  "context": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "order": "AB/BA, fresh process/profile each round; serial inside round",
+  "rawFrameTotal": 72,
+  "browserExits": [
+    {
+      "exitCode": 143,
+      "signalCode": null,
+      "pid": 23
+    },
+    {
+      "exitCode": 143,
+      "signalCode": null,
+      "pid": 122
+    }
+  ],
+  "pooledDescriptiveOnly": {
+    "A": {
+      "n": 36,
+      "rafP95": 1350,
+      "cpuSubmitP95": 25,
+      "V8UsedHeapMedianTwoShots": 89216294.0,
+      "startWallMedianTwoRuns": 19287.0
+    },
+    "B": {
+      "n": 36,
+      "rafP95": 916.5999999999985,
+      "cpuSubmitP95": 10.700000000186265,
+      "V8UsedHeapMedianTwoShots": 95110700.0,
+      "startWallMedianTwoRuns": 20979.5
+    }
+  },
+  "runs": [
+    {
+      "order": "AB",
+      "label": "A",
+      "controlsWallMs": 25621,
+      "pageReadyMs": 25576.5,
+      "domInteractiveMs": 4509.600000000093,
+      "rafMs": {
+        "n": 18,
+        "min": 600,
+        "p50": 699.9000000000015,
+        "p95": 916.5999999999985,
+        "max": 916.5999999999985
+      },
+      "cpuSubmissionMs": {
+        "n": 18,
+        "min": 2.2000000001862645,
+        "p50": 3.7999999998137355,
+        "p95": 15.200000000186265,
+        "max": 15.200000000186265
+      },
+      "GLApiSubmissions": {
+        "n": 18,
+        "min": 48,
+        "p50": 48,
+        "p95": 62,
+        "max": 62
+      },
+      "ThreeLogicalDraws": {
+        "n": 18,
+        "min": 48,
+        "p50": 48,
+        "p95": 62,
+        "max": 62
+      },
+      "sampledTriangles": {
+        "normal": [
+          788832
+        ],
+        "shadow": [
+          1168068
+        ]
+      },
+      "passCount": [
+        2
+      ],
+      "GLNoShadow": {
+        "n": 15,
+        "min": 48,
+        "p50": 48,
+        "p95": 48,
+        "max": 48
+      },
+      "GLWithShadow": {
+        "n": 3,
+        "min": 62,
+        "p50": 62,
+        "p95": 62,
+        "max": 62
+      },
+      "ThreeNoShadow": {
+        "n": 15,
+        "min": 48,
+        "p50": 48,
+        "p95": 48,
+        "max": 48
+      },
+      "ThreeWithShadow": {
+        "n": 3,
+        "min": 62,
+        "p50": 62,
+        "p95": 62,
+        "max": 62
+      },
+      "V8UsedHeapBytes": 79354844,
+      "chromePssBytesObserved": 27821056,
+      "processesRead": 1,
+      "processesUnreadable": []
+    },
+    {
+      "order": "AB",
+      "label": "B",
+      "controlsWallMs": 14780,
+      "pageReadyMs": 14740.399999999907,
+      "domInteractiveMs": 3402,
+      "rafMs": {
+        "n": 18,
+        "min": 600,
+        "p50": 699.9000000000015,
+        "p95": 916.5999999999985,
+        "max": 916.5999999999985
+      },
+      "cpuSubmissionMs": {
+        "n": 18,
+        "min": 2.3000000002793968,
+        "p50": 3.1999999997206032,
+        "p95": 22.799999999813735,
+        "max": 22.799999999813735
+      },
+      "GLApiSubmissions": {
+        "n": 18,
+        "min": 48,
+        "p50": 48,
+        "p95": 62,
+        "max": 62
+      },
+      "ThreeLogicalDraws": {
+        "n": 18,
+        "min": 48,
+        "p50": 48,
+        "p95": 62,
+        "max": 62
+      },
+      "sampledTriangles": {
+        "normal": [
+          788832
+        ],
+        "shadow": [
+          1168068
+        ]
+      },
+      "passCount": [
+        2
+      ],
+      "GLNoShadow": {
+        "n": 15,
+        "min": 48,
+        "p50": 48,
+        "p95": 48,
+        "max": 48
+      },
+      "GLWithShadow": {
+        "n": 3,
+        "min": 62,
+        "p50": 62,
+        "p95": 62,
+        "max": 62
+      },
+      "ThreeNoShadow": {
+        "n": 15,
+        "min": 48,
+        "p50": 48,
+        "p95": 48,
+        "max": 48
+      },
+      "ThreeWithShadow": {
+        "n": 3,
+        "min": 62,
+        "p50": 62,
+        "p95": 62,
+        "max": 62
+      },
+      "V8UsedHeapBytes": 103683288,
+      "chromePssBytesObserved": 27335680,
+      "processesRead": 1,
+      "processesUnreadable": []
+    },
+    {
+      "order": "BA",
+      "label": "B",
+      "controlsWallMs": 27179,
+      "pageReadyMs": 27152.700000000186,
+      "domInteractiveMs": 1239.2000000001863,
+      "rafMs": {
+        "n": 18,
+        "min": 616.5,
+        "p50": 733.2999999999956,
+        "p95": 916.7000000000044,
+        "max": 916.7000000000044
+      },
+      "cpuSubmissionMs": {
+        "n": 18,
+        "min": 2.1000000000931323,
+        "p50": 3.3999999999068677,
+        "p95": 9.699999999720603,
+        "max": 9.699999999720603
+      },
+      "GLApiSubmissions": {
+        "n": 18,
+        "min": 48,
+        "p50": 48,
+        "p95": 62,
+        "max": 62
+      },
+      "ThreeLogicalDraws": {
+        "n": 18,
+        "min": 48,
+        "p50": 48,
+        "p95": 62,
+        "max": 62
+      },
+      "sampledTriangles": {
+        "normal": [
+          788832
+        ],
+        "shadow": [
+          1168068
+        ]
+      },
+      "passCount": [
+        2
+      ],
+      "GLNoShadow": {
+        "n": 15,
+        "min": 48,
+        "p50": 48,
+        "p95": 48,
+        "max": 48
+      },
+      "GLWithShadow": {
+        "n": 3,
+        "min": 62,
+        "p50": 62,
+        "p95": 62,
+        "max": 62
+      },
+      "ThreeNoShadow": {
+        "n": 15,
+        "min": 48,
+        "p50": 48,
+        "p95": 48,
+        "max": 48
+      },
+      "ThreeWithShadow": {
+        "n": 3,
+        "min": 62,
+        "p50": 62,
+        "p95": 62,
+        "max": 62
+      },
+      "V8UsedHeapBytes": 86538112,
+      "chromePssBytesObserved": 28220416,
+      "processesRead": 1,
+      "processesUnreadable": []
+    },
+    {
+      "order": "BA",
+      "label": "A",
+      "controlsWallMs": 12953,
+      "pageReadyMs": 12897.30000000028,
+      "domInteractiveMs": 2784.8000000002794,
+      "rafMs": {
+        "n": 18,
+        "min": 616.5999999999985,
+        "p50": 766.5999999999985,
+        "p95": 1466.5,
+        "max": 1466.5
+      },
+      "cpuSubmissionMs": {
+        "n": 18,
+        "min": 3.099999999627471,
+        "p50": 6.7999999998137355,
+        "p95": 65.39999999990687,
+        "max": 65.39999999990687
+      },
+      "GLApiSubmissions": {
+        "n": 18,
+        "min": 48,
+        "p50": 48,
+        "p95": 62,
+        "max": 62
+      },
+      "ThreeLogicalDraws": {
+        "n": 18,
+        "min": 48,
+        "p50": 48,
+        "p95": 62,
+        "max": 62
+      },
+      "sampledTriangles": {
+        "normal": [
+          788832
+        ],
+        "shadow": [
+          1168068
+        ]
+      },
+      "passCount": [
+        2
+      ],
+      "GLNoShadow": {
+        "n": 15,
+        "min": 48,
+        "p50": 48,
+        "p95": 48,
+        "max": 48
+      },
+      "GLWithShadow": {
+        "n": 3,
+        "min": 62,
+        "p50": 62,
+        "p95": 62,
+        "max": 62
+      },
+      "ThreeNoShadow": {
+        "n": 15,
+        "min": 48,
+        "p50": 48,
+        "p95": 48,
+        "max": 48
+      },
+      "ThreeWithShadow": {
+        "n": 3,
+        "min": 62,
+        "p50": 62,
+        "p95": 62,
+        "max": 62
+      },
+      "V8UsedHeapBytes": 99077744,
+      "chromePssBytesObserved": 27896832,
+      "processesRead": 1,
+      "processesUnreadable": []
+    }
+  ]
+}

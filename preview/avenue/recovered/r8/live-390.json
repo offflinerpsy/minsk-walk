@@ -1,0 +1,158 @@
+{
+  "htmlSHA256": "3f2463debbcac46eed14cdd00cee3a3b85e26d5266776bb83a9df402400b9b9d",
+  "viewport": [
+    390,
+    844
+  ],
+  "proof": "actual WebGL scene using SwiftShader with explicitly stepped renderer after boot; DOM button activation rather than timed physical tap",
+  "tests": [
+    {
+      "case": "east guard inward only",
+      "metres": [
+        457.640892631192,
+        457.640892631192,
+        457.442742631192,
+        457.442742631192
+      ],
+      "initialXYZ": [
+        421.8,
+        17.649532800000014,
+        451.4
+      ],
+      "returnedXYZ": [
+        421.60235749877734,
+        17.646502757752526,
+        451.4141726571429
+      ]
+    },
+    {
+      "case": "visit→photo→same frame→night→same route metre and pose",
+      "view": "С проспекта",
+      "viewDelta": [
+        0.0,
+        0.0
+      ],
+      "routeDelta": [
+        0.0,
+        0.0
+      ],
+      "distanceDeltaM": 0.0,
+      "routeDirectionBeforeAfter": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "case": "west guard inward only",
+      "metres": [
+        0,
+        0.0,
+        0.0,
+        0.200399999999441
+      ],
+      "initialXYZ": [
+        230.03,
+        19.065362368000002,
+        614.29
+      ],
+      "returnedXYZ": [
+        230.18461875722107,
+        19.068024465666337,
+        614.162511961678
+      ]
+    }
+  ],
+  "screens": [
+    "01-live-east-stop.jpg",
+    "02-live-pair-day.jpg",
+    "03-reference-photo.jpg",
+    "04-live-pair-night.jpg",
+    "05-live-west-stop.jpg"
+  ],
+  "draws": [
+    {
+      "label": "east return 1",
+      "frame": 4,
+      "msForSteppedObservation": 71,
+      "callsAllPasses": 85,
+      "triangles": 1429796
+    },
+    {
+      "label": "east return 2",
+      "frame": 5,
+      "msForSteppedObservation": 24,
+      "callsAllPasses": 66,
+      "triangles": 982276
+    },
+    {
+      "label": "east paused",
+      "frame": 6,
+      "msForSteppedObservation": 65,
+      "callsAllPasses": 72,
+      "triangles": 922475
+    },
+    {
+      "label": "paired visit daytime",
+      "frame": 7,
+      "msForSteppedObservation": 193,
+      "callsAllPasses": 109,
+      "triangles": 1539330
+    },
+    {
+      "label": "paired visit exact return",
+      "frame": 8,
+      "msForSteppedObservation": 36,
+      "callsAllPasses": 110,
+      "triangles": 1542588
+    },
+    {
+      "label": "paired visit night",
+      "frame": 9,
+      "msForSteppedObservation": 1086,
+      "callsAllPasses": 118,
+      "triangles": 1542888
+    },
+    {
+      "label": "same route perspective after visiting",
+      "frame": 10,
+      "msForSteppedObservation": 37,
+      "callsAllPasses": 84,
+      "triangles": 1385947
+    },
+    {
+      "label": "western stop at night",
+      "frame": 11,
+      "msForSteppedObservation": 135,
+      "callsAllPasses": 90,
+      "triangles": 1391249
+    },
+    {
+      "label": "west return 1",
+      "frame": 12,
+      "msForSteppedObservation": 23,
+      "callsAllPasses": 90,
+      "triangles": 1391249
+    },
+    {
+      "label": "west return 2",
+      "frame": 13,
+      "msForSteppedObservation": 54,
+      "callsAllPasses": 73,
+      "triangles": 918486
+    },
+    {
+      "label": "west paused",
+      "frame": 14,
+      "msForSteppedObservation": 28,
+      "callsAllPasses": 70,
+      "triangles": 948058
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "bootToVisibleMs": 30010,
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "checkpoint": "all three live checks",
+  "V8UsedHeapSnapshot": 342000000,
+  "status": "pass"
+}
