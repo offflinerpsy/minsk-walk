@@ -5,7 +5,12 @@ def compose(path, base, v):
   if s.count(a)!=1:raise ValueError('unexpected anchor in '+path+' '+repr(a[:100]))
   return s.replace(a,b)
  def cut(s,a,b):return s[s.index(a):s.index(b,s.index(a))]
- if path in ('src/bridge.js','src/main.js','src/walkPanel.js'):return v['bridge']
+ if path=='src/bridge.js':return v['bridge']
+ if path=='src/main.js':
+  return rep(v['bridge'],'resumeVisit = () => trail.start(origin, dir === -1, d, route, view)',"resumeVisit = () => trail.start(origin, dir === -1, d, route, view, route.key === 'preview-svislach')")
+ if path=='src/walkPanel.js':
+  s=rep(v['bridge'],'next = oldTown, restoreView = null) {','next = oldTown, restoreView = null, resumeSection = false) {')
+  return rep(s,'if (!restoreView && d === forwardEnd()) dir *= -1','if (!restoreView && !resumeSection && d === forwardEnd()) dir *= -1')
  if path in ('src/index.html','src/trail.css'):return base
  if path=='src/geo.js':
   s="import { makeCanopyCollision } from './zybLayout.js'\nimport { stairBlocks } from './trinityFootprint.js'\nimport { chapelCentre, hillPatch, hillRise, hillWeight, meetsEntryStone, onHillPatch } from './islandFootprint.js'\n"+v['bridge']
