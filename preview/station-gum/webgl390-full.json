@@ -1,0 +1,168 @@
+{
+  "profile": [
+    390,
+    844
+  ],
+  "mode": "webgl",
+  "renderer": "Mesa llvmpipe",
+  "firstControlsMs": 25346,
+  "firstMotionMsAfterClick": 605,
+  "forward": {
+    "hash": "#station-stop-preview",
+    "back": null,
+    "title": "Бобруйская · остановка МАЗ-203",
+    "metres": 0.75,
+    "view": [
+      -393.63537317682574,
+      20.38956818116307,
+      1770.0876381458663,
+      2.517989407330951,
+      0.09909460240809237
+    ],
+    "transport": {
+      "time": 0.9517000000000005,
+      "phase": "approach",
+      "cycle": 0,
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    }
+  },
+  "back": {
+    "hash": "#station-stop-preview",
+    "back": null,
+    "title": "Бобруйская · остановка МАЗ-203",
+    "metres": 0,
+    "view": [
+      -393.63537317682574,
+      20.38956818116307,
+      1770.0876381458663,
+      -1.8193802022969814,
+      0.046363084642769364
+    ],
+    "transport": {
+      "time": 1.1217000000000006,
+      "phase": "approach",
+      "cycle": 0,
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    }
+  },
+  "stationVisitFrozenTransport": {
+    "time": 1.6117000000000004,
+    "phase": "approach",
+    "cycle": 0,
+    "speed": 5,
+    "opening": 0,
+    "boarded": 0
+  },
+  "returns": [
+    {
+      "id": "station",
+      "metres": 0,
+      "drift": 0,
+      "angle": "?previewStats=1&visit=station",
+      "photo": true
+    },
+    {
+      "id": "gates",
+      "metres": 1137.65119833062,
+      "drift": 0,
+      "angle": "?previewStats=1&visit=gates",
+      "photo": true
+    },
+    {
+      "id": "independence",
+      "metres": 2238.67363603496,
+      "drift": 0,
+      "angle": "?previewStats=1&visit=independence&angle=2",
+      "photo": true
+    },
+    {
+      "id": "post-office",
+      "metres": 2887.18105645252,
+      "drift": 0,
+      "angle": "?previewStats=1&visit=post-office&angle=2",
+      "photo": true
+    },
+    {
+      "id": "gum",
+      "metres": 3534.40528694147,
+      "drift": 0,
+      "angle": "?previewStats=1&visit=gum&angle=2",
+      "photo": true
+    }
+  ],
+  "direct": true,
+  "frameMs": [
+    33.29999999999927,
+    233.29999999999927,
+    150,
+    200,
+    200,
+    166.59999999999854,
+    200,
+    183.40000000000146,
+    183.20000000000073,
+    450,
+    900.0999999999985,
+    533.2000000000007,
+    250,
+    233.29999999999927,
+    250,
+    233.40000000000146,
+    250,
+    166.59999999999854,
+    233.40000000000146,
+    166.59999999999854,
+    1016.6000000000022,
+    183.29999999999927,
+    216.70000000000073,
+    233.39999999999782,
+    216.5,
+    250.10000000000218,
+    216.6999999999971,
+    266.6000000000022,
+    250,
+    666.5999999999985,
+    250,
+    216.60000000000218,
+    266.6999999999971,
+    200,
+    250,
+    216.70000000000073,
+    199.90000000000146,
+    183.39999999999782,
+    416.7000000000007,
+    149.90000000000146
+  ],
+  "liveCounters": {
+    "camera": [
+      -339.5409,
+      22.29215407521279,
+      1086.9228,
+      2.9980880838115143,
+      0.09152246919786616
+    ],
+    "draws": 58,
+    "triangles": 1041914,
+    "frames": 43,
+    "frameMs": 85,
+    "transport": {
+      "time": 0,
+      "phase": "approach",
+      "cycle": 0,
+      "speed": 5,
+      "opening": 0,
+      "boarded": 0
+    }
+  },
+  "heap": {
+    "used": 95298788,
+    "total": 100073472
+  },
+  "p95FrameMs": 666.5999999999985,
+  "errors": [],
+  "blockedRequests": []
+}

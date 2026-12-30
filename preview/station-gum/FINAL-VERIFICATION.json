@@ -1,0 +1,169 @@
+{
+  "draftPR": "https://github.com/offflinerpsy/minsk-walk/pull/101",
+  "dashboardHEAD": "73f36a39021858b98a799830d21319e7b1322fab",
+  "appSource": "565d3eb024332d9c310fa7dcd7fddb4099a97181",
+  "appTree": "005a1f7572c20db94207834326e68d2fed87c4f3",
+  "testedBuildSHA256": "05d360483b22fe4e50e7ca847b0863cd32baef3d723bfe16a80f63469e146e4b",
+  "testedBuildBytes": 50010849,
+  "suites": [
+    {
+      "case": "static-390",
+      "profile": [
+        390,
+        844
+      ],
+      "mode": "static",
+      "photoRouteReturns": 5,
+      "actualGLxyzYawDrift": null,
+      "firstControlsMs": 2998,
+      "firstMotionMsAfterClick": null,
+      "drawsSource": "instrumented /ab only; live telemetry not used for full-frame counts",
+      "postOfficeRafP95MsNotMatchedAB": 16.700000000000728,
+      "runtimeErrors": 0,
+      "externalRequests": 0,
+      "frames": [
+        "gum-day-static-390.jpg",
+        "gum-night-static-390.jpg",
+        "map-static-390.jpg",
+        "station-day-static-390.jpg"
+      ]
+    },
+    {
+      "case": "static-1350",
+      "profile": [
+        1350,
+        875
+      ],
+      "mode": "static",
+      "photoRouteReturns": 5,
+      "actualGLxyzYawDrift": null,
+      "firstControlsMs": 2741,
+      "firstMotionMsAfterClick": null,
+      "drawsSource": "instrumented /ab only; live telemetry not used for full-frame counts",
+      "postOfficeRafP95MsNotMatchedAB": 16.800000000000182,
+      "runtimeErrors": 0,
+      "externalRequests": 0,
+      "frames": [
+        "gum-day-static-1350.jpg",
+        "gum-night-static-1350.jpg",
+        "map-static-1350.jpg",
+        "station-day-static-1350.jpg"
+      ]
+    },
+    {
+      "case": "webgl-390",
+      "profile": [
+        390,
+        844
+      ],
+      "mode": "webgl",
+      "photoRouteReturns": 5,
+      "actualGLxyzYawDrift": 0,
+      "firstControlsMs": 27057,
+      "firstMotionMsAfterClick": 1030,
+      "drawsSource": "instrumented /ab only; live telemetry not used for full-frame counts",
+      "postOfficeRafP95MsNotMatchedAB": 1083.300000000003,
+      "runtimeErrors": 0,
+      "externalRequests": 0,
+      "frames": [
+        "bus-night-webgl-390.jpg",
+        "gum-day-webgl-390.jpg",
+        "gum-night-webgl-390.jpg",
+        "map-webgl-390.jpg",
+        "station-day-webgl-390.jpg"
+      ]
+    },
+    {
+      "case": "webgl-1350",
+      "profile": [
+        1350,
+        875
+      ],
+      "mode": "webgl",
+      "photoRouteReturns": 5,
+      "actualGLxyzYawDrift": 0,
+      "firstControlsMs": 23876,
+      "firstMotionMsAfterClick": 1316,
+      "drawsSource": "instrumented /ab only; live telemetry not used for full-frame counts",
+      "postOfficeRafP95MsNotMatchedAB": 1100,
+      "runtimeErrors": 0,
+      "externalRequests": 0,
+      "frames": [
+        "bus-night-webgl-1350.jpg",
+        "gum-day-webgl-1350.jpg",
+        "gum-night-webgl-1350.jpg",
+        "map-webgl-1350.jpg",
+        "station-day-webgl-1350.jpg"
+      ]
+    }
+  ],
+  "allProfilesPhotoAndRouteReturns": 20,
+  "sameSceneAB": {
+    "verified": true,
+    "comparison": "Same Chromium tab process, two navigation runs; offline from disk, same full-canvas visit projection/view/day, 6 matched warm frames, fixed-clock diagnostic only. This is not phone performance.",
+    "attempts": [
+      "A",
+      "B"
+    ],
+    "engine": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+    "scene": [
+      {
+        "position": [
+          -393.2719,
+          20.38522880000001,
+          1770.1799
+        ],
+        "quaternion": [
+          0.01028326716800275,
+          0.988584181806484,
+          -0.12738435217277883,
+          0.07980474121176917
+        ],
+        "fov": 55,
+        "near": 0.18,
+        "far": 1370
+      },
+      0,
+      [
+        1350,
+        875
+      ],
+      [
+        1350,
+        875
+      ],
+      1,
+      0
+    ],
+    "runs": [
+      {
+        "label": "A",
+        "run": 1,
+        "controlsWallMs": 30387,
+        "firstAppCallbackMs": 30333.299999999814,
+        "rafP95": 1116.699999999997,
+        "cpuP95": 7.199999999720603,
+        "glP50": 48,
+        "glWithShadowP50": 62,
+        "glNoShadowP50": 48,
+        "threeP50": 48,
+        "heapUsed": 78735740
+      },
+      {
+        "label": "B",
+        "run": 2,
+        "controlsWallMs": 18674,
+        "firstAppCallbackMs": 18641.399999999907,
+        "rafP95": 1199.8999999999978,
+        "cpuP95": 15.5,
+        "glP50": 48,
+        "glWithShadowP50": 62,
+        "glNoShadowP50": 48,
+        "threeP50": 48,
+        "heapUsed": 99597184
+      }
+    ],
+    "coverage": "Entire frame: WebGL draw* / instanced / WEBGL_multi_draw if exposed plus cumulative Three logical draws. CPU submit is not GPU timer."
+  },
+  "browserMode": "Desktop Chromium with viewport emulation and software WebGL; not mobile hardware or GPU timing"
+}
