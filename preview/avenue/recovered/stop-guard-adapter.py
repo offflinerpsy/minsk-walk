@@ -44,11 +44,11 @@ import {guardedEnd,snapToStop} from './p86-stop-guard.mjs'""")
  # A static visit has no live camera snapshot. Explicitly distinguish a
  # return to the avenue from an ordinary fresh start at a route endpoint.
  patch('src/main.js','resumeVisit = () => trail.start(origin, dir === -1, d, route, view)',
-       "resumeVisit = () => trail.start(origin, dir === -1, d, route, view, route.key === 'preview-avenue')")
+       "resumeVisit = () => trail.start(origin, dir === -1, d, route, view, ['preview-avenue','victory-rim'].includes(route.key))")
  patch('src/walkPanel.js','function start(id, back = false, distance = null, next = oldTown, restoreView = null) {',
-       'function start(id, back = false, distance = null, next = oldTown, restoreView = null, resumeAvenue = false) {')
+       'function start(id, back = false, distance = null, next = oldTown, restoreView = null, resumeSection = false) {')
  patch('src/walkPanel.js','    if (d === forwardEnd()) dir *= -1\n    if (getWorld() && restoreView) {',
-       '    if (!restoreView && !resumeAvenue && d === forwardEnd()) dir *= -1\n    if (getWorld() && restoreView) {')
+       '    if (!restoreView && !resumeSection && d === forwardEnd()) dir *= -1\n    if (getWorld() && restoreView) {')
  patch('src/index.html','<div class="trailActions"><button id="trailPrev"', '''<aside id="trailGuard" aria-label="Граница маршрута" hidden>
 <div role="status"><strong id="trailGuardTitle"></strong><p id="trailGuardReason"></p></div>
 <button type="button" id="trailGuardReturn">Вернуться по участку</button>
