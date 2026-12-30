@@ -1,0 +1,48 @@
+{
+  "mode": "static",
+  "CSS": "1350x875",
+  "steps": [
+    {
+      "id": "bridge",
+      "angle": 6,
+      "compared": true,
+      "return": true,
+      "markerVisible": true
+    },
+    {
+      "id": "island",
+      "angle": 3,
+      "compared": true,
+      "return": true,
+      "markerVisible": false
+    }
+  ],
+  "errors": [],
+  "sha": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+  "base": {
+    "n": 30,
+    "p95Ms": 50.09999999999991,
+    "meanDrawCalls": 0,
+    "usedJSHeapSize": 109952604,
+    "activeWebGL": false,
+    "firstControlMs": 3083
+  },
+  "sameOrigin": {
+    "n": 30,
+    "p95Ms": 66.69999999999982,
+    "meanDrawCalls": 0,
+    "usedJSHeapSize": 131783894,
+    "activeWebGL": false,
+    "firstControlMs": 4038
+  },
+  "preview": {
+    "n": 30,
+    "p95Ms": 66.69999999999982,
+    "meanDrawCalls": 0,
+    "usedJSHeapSize": 151732635,
+    "activeWebGL": false,
+    "firstControlMs": 4453
+  },
+  "map": true,
+  "search": true
+}

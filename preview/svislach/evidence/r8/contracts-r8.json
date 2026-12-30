@@ -1,0 +1,32 @@
+{
+  "tracks": [
+    "avenue",
+    "plaza",
+    "old-town",
+    "preview-svislach"
+  ],
+  "visits": [
+    "station",
+    "gates",
+    "red-church",
+    "town-hall",
+    "opera",
+    "music",
+    "zybitskaya",
+    "bridge",
+    "trinity",
+    "bogdanovich",
+    "island"
+  ],
+  "guide": 30,
+  "projected": 23,
+  "numeric": {
+    "facadeReliefs": {
+      "25387223": 6478,
+      "25387268": 4362,
+      "336559337": 10496
+    },
+    "totalTriangles": 21336,
+    "recordedModelBudget": 23000
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "size": [
+    1350,
+    875
+  ],
+  "htmlSha256": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+  "htmlBytes": 57907793,
+  "plan": {
+    "music": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "zybitskaya": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "bridge": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "trinity": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "bogdanovich": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "island": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "skippedPreviouslyVerified": 0,
+  "scope": "Actual browser WebGL DPR1 software renderer; settled camera/screenshot capture separate from unthrottled short measurement.",
+  "results": [],
+  "measurements": [
+    {
+      "kind": "base",
+      "repeat": 0,
+      "firstVisibleControlMs": 28646,
+      "sourceSha256": "44fa8b21fe2103208a336a96115cdd3a8c90576413a49dfd5efddfa97ef6d0f6",
+      "bytes": 44538666,
+      "sampleCount": 15,
+      "p95Ms": null,
+      "maxObservedIntervalMs": 7199.800000000003,
+      "meanDrawsPerFrame": 161.53333333333333,
+      "v8UsedBytesSingleSample": 290960835,
+      "contextLosses": 0,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "startView": [
+        0.31737467646598816,
+        0.06410861760377884,
+        0.9461307525634766,
+        0,
+        -3.469446951953614e-18,
+        0.997712254524231,
+        -0.0676037147641182,
+        0,
+        -0.9483002424240112,
+        0.021455707028508186,
+        0.31664860248565674,
+        0,
+        -258.76361083984375,
+        8.57182502746582,
+        161.47396850585938,
+        1
+      ],
+      "endView": [
+        0.31737467646598816,
+        0.06410861760377884,
+        0.9461307525634766,
+        0,
+        -3.469446951953614e-18,
+        0.997712254524231,
+        -0.0676037147641182,
+        0,
+        -0.9483002424240112,
+        0.021455707028508186,
+        0.31664860248565674,
+        0,
+        -258.76361083984375,
+        8.57182502746582,
+        161.47396850585938,
+        1
+      ],
+      "intervals": [
+        {
+          "milliseconds": 16.599999999998545,
+          "draws": 96
+        },
+        {
+          "milliseconds": 16.700000000000728,
+          "draws": 205
+        },
+        {
+          "milliseconds": 16.700000000000728,
+          "draws": 96
+        },
+        {
+          "milliseconds": 16.599999999998545,
+          "draws": 96
+        },
+        {
+          "milliseconds": 16.700000000000728,
+          "draws": 96
+        },
+        {
+          "milliseconds": 16.700000000000728,
+          "draws": 96
+        },
+        {
+          "milliseconds": 16.69999999999709,
+          "draws": 205
+        },
+        {
+          "milliseconds": 16.600000000002183,
+          "draws": 96
+        },
+        {
+          "milliseconds": 16.599999999998545,
+          "draws": 131
+        },
+        {
+          "milliseconds": 16.700000000000728,
+          "draws": 96
+        },
+        {
+          "milliseconds": 7199.800000000003,
+          "draws": 242
+        },
+        {
+          "milliseconds": 916.5999999999985,
+          "draws": 242
+        },
+        {
+          "milliseconds": 4699.799999999996,
+          "draws": 242
+        },
+        {
+          "milliseconds": 1866.6000000000058,
+          "draws": 242
+        },
+        {
+          "milliseconds": 2733.199999999997,
+          "draws": 242
+        }
+      ],
+      "policy": "nearest-rank p95 only when sampling quota met; application RAF, not GPU frame time; single V8 heap sample, not VRAM"
+    },
+    {
+      "kind": "preview",
+      "repeat": 0,
+      "firstVisibleControlMs": 18819,
+      "sourceSha256": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+      "bytes": 57907793,
+      "sampleCount": 14,
+      "p95Ms": null,
+      "maxObservedIntervalMs": 5216.600000000002,
+      "meanDrawsPerFrame": 198.71428571428572,
+      "v8UsedBytesSingleSample": 322245456,
+      "contextLosses": 0,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "startView": [
+        0.31737467646598816,
+        0.06410861760377884,
+        0.9461307525634766,
+        0,
+        -3.469446951953614e-18,
+        0.997712254524231,
+        -0.0676037147641182,
+        0,
+        -0.9483002424240112,
+        0.021455707028508186,
+        0.31664860248565674,
+        0,
+        -258.76361083984375,
+        8.57182502746582,
+        161.47396850585938,
+        1
+      ],
+      "endView": [
+        0.31737467646598816,
+        0.06410861760377884,
+        0.9461307525634766,
+        0,
+        -3.469446951953614e-18,
+        0.997712254524231,
+        -0.0676037147641182,
+        0,
+        -0.9483002424240112,
+        0.021455707028508186,
+        0.31664860248565674,
+        0,
+        -258.76361083984375,
+        8.57182502746582,
+        161.47396850585938,
+        1
+      ],
+      "intervals": [
+        {
+          "milliseconds": 16.700000000000728,
+          "draws": 108
+        },
+        {
+          "milliseconds": 16.700000000000728,
+          "draws": 150
+        },
+        {
+          "milliseconds": 16.599999999998545,
+          "draws": 228
+        },
+        {
+          "milliseconds": 16.700000000000728,
+          "draws": 108
+        },
+        {
+          "milliseconds": 16.600000000002183,
+          "draws": 108
+        },
+        {
+          "milliseconds": 16.69999999999709,
+          "draws": 108
+        },
+        {
+          "milliseconds": 16.700000000000728,
+          "draws": 108
+        },
+        {
+          "milliseconds": 16.700000000000728,
+          "draws": 228
+        },
+        {
+          "milliseconds": 150,
+          "draws": 270
+        },
+        {
+          "milliseconds": 3433.2000000000007,
+          "draws": 272
+        },
+        {
+          "milliseconds": 2533.0999999999985,
+          "draws": 272
+        },
+        {
+          "milliseconds": 5216.600000000002,
+          "draws": 274
+        },
+        {
+          "milliseconds": 949.8999999999978,
+          "draws": 274
+        },
+        {
+          "milliseconds": 3699.7999999999993,
+          "draws": 274
+        }
+      ],
+      "policy": "nearest-rank p95 only when sampling quota met; application RAF, not GPU frame time; single V8 heap sample, not VRAM"
+    }
+  ],
+  "errors": [],
+  "matchedBenchmark": {
+    "location": "?walk=old-town#bridge",
+    "cssSize": [
+      1350,
+      875
+    ],
+    "devicePixelRatio": 1,
+    "sameRendererAtFixedView": true,
+    "maxPoseMatrixElementDelta": 0.0,
+    "fullQuota": false,
+    "anyContextLosses": false,
+    "scope": "Frame intervals at the same common Old Town bridge stop; software Chromium, not physical Android/iOS or walking performance."
+  },
+  "status": "pass"
+}

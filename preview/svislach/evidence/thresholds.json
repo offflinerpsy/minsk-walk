@@ -1,0 +1,106 @@
+{
+  "building": 25327509,
+  "scope": "isolation mesh support from model only, route stays on street and does not enter building",
+  "probes": [
+    {
+      "part": "upper-paved-apron",
+      "rays": 79,
+      "minRelativeToPaving": -0.004000256159972793,
+      "maxRelativeToPaving": -0.003999138936348956,
+      "exampleMidpoint": {
+        "world": [
+          134.84220376432873,
+          243.31303887938836
+        ],
+        "floor": 8.975026715756835,
+        "terrain": 8.979025866210646,
+        "delta": -0.003999150453811495
+      }
+    },
+    {
+      "part": "lower-landing",
+      "rays": 79,
+      "minRelativeToPaving": 0.5957081153926662,
+      "maxRelativeToPaving": 0.6700997287371155,
+      "exampleMidpoint": {
+        "world": [
+          148.4969992586798,
+          231.02321819708172
+        ],
+        "floor": 8.969250402468852,
+        "terrain": 8.337300219036582,
+        "delta": 0.63195018343227
+      }
+    },
+    {
+      "part": "lower-tread-1",
+      "rays": 79,
+      "minRelativeToPaving": 0.5236201673813188,
+      "maxRelativeToPaving": 0.5387090323521004,
+      "exampleMidpoint": {
+        "world": [
+          149.49000452151532,
+          230.19022326095904
+        ],
+        "floor": 8.821623655493617,
+        "terrain": 8.290652502613716,
+        "delta": 0.5309711528799017
+      }
+    },
+    {
+      "part": "lower-tread-2",
+      "rays": 79,
+      "minRelativeToPaving": 0.39146917935050496,
+      "maxRelativeToPaving": 0.40655804432130616,
+      "exampleMidpoint": {
+        "world": [
+          149.8194420858083,
+          229.91387042266587
+        ],
+        "floor": 8.673996908518385,
+        "terrain": 8.275176743669277,
+        "delta": 0.39882016484910743
+      }
+    },
+    {
+      "part": "lower-tread-3",
+      "rays": 79,
+      "minRelativeToPaving": 0.2593181913196698,
+      "maxRelativeToPaving": 0.2769158437484549,
+      "exampleMidpoint": {
+        "world": [
+          150.1488796501013,
+          229.6375175843727
+        ],
+        "floor": 8.52637016154315,
+        "terrain": 8.25850994752407,
+        "delta": 0.26786021401908044
+      }
+    },
+    {
+      "part": "lower-tread-4",
+      "rays": 79,
+      "minRelativeToPaving": 0.1297418782597184,
+      "maxRelativeToPaving": 0.1474003562320032,
+      "exampleMidpoint": {
+        "world": [
+          150.4783172143943,
+          229.3611647460795
+        ],
+        "floor": 8.378743414567918,
+        "terrain": 8.240398688065284,
+        "delta": 0.13834472650263407
+      }
+    }
+  ],
+  "gap": [
+    {
+      "part": "upper-paved-apron",
+      "minStraightDistanceToRouteCentre": 0.8625235515566506
+    },
+    {
+      "part": "lower-landing",
+      "minStraightDistanceToRouteCentre": 2.060870880847908
+    }
+  ]
+}

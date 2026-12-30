@@ -1,0 +1,75 @@
+{
+  "mode": "static",
+  "CSS": "390x844",
+  "steps": [
+    {
+      "id": "music",
+      "angle": 3,
+      "compared": true,
+      "return": true,
+      "markerVisible": true
+    },
+    {
+      "id": "zybitskaya",
+      "angle": 1,
+      "compared": true,
+      "return": true,
+      "markerVisible": true
+    },
+    {
+      "id": "trinity",
+      "angle": 4,
+      "compared": true,
+      "return": true,
+      "markerVisible": false
+    },
+    {
+      "id": "bogdanovich",
+      "angle": 5,
+      "compared": true,
+      "return": true,
+      "markerVisible": true
+    },
+    {
+      "id": "bridge",
+      "angle": 6,
+      "compared": true,
+      "return": true,
+      "markerVisible": true
+    },
+    {
+      "id": "island",
+      "angle": 3,
+      "compared": true,
+      "return": true,
+      "markerVisible": false
+    }
+  ],
+  "errors": [],
+  "sha": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+  "base": {
+    "n": 30,
+    "p95Ms": 16.799999999999727,
+    "meanDrawCalls": 0,
+    "usedJSHeapSize": 109633088,
+    "activeWebGL": false,
+    "firstControlMs": 2565
+  },
+  "sameOrigin": {
+    "n": 30,
+    "p95Ms": 16.700000000000273,
+    "meanDrawCalls": 0,
+    "usedJSHeapSize": 137654102,
+    "activeWebGL": false,
+    "firstControlMs": 3552
+  },
+  "preview": {
+    "n": 30,
+    "p95Ms": 16.700000000000273,
+    "meanDrawCalls": 0,
+    "usedJSHeapSize": 163542339,
+    "activeWebGL": false,
+    "firstControlMs": 3045
+  },
+  "map": true
+}

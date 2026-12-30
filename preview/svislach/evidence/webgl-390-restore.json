@@ -1,0 +1,81 @@
+{
+  "mode": "webgl",
+  "CSS": "390x844",
+  "steps": [
+    {
+      "id": "bridge",
+      "angle": 6,
+      "compared": true,
+      "return": true,
+      "markerVisible": true,
+      "markerActivated": false,
+      "maxMatrixElementOffset": 0.0
+    }
+  ],
+  "errors": [],
+  "sha": "7d4f6b63e3dfb82e30648dcdd65db8244df1fb0460b8802e5de1a580554e09f2",
+  "scope": "Limited real WebGL smoke; no matched baseline or stable p95, no claim for all 42 live frames.",
+  "preview": {
+    "sampledIntervals": 5,
+    "maxRafMs": 16.700000000000728,
+    "meanDrawCalls": 105,
+    "usedJSHeapSize": 577101066,
+    "activeWebGL": true,
+    "firstControlMs": 22663
+  },
+  "lastMatrixComparison": {
+    "id": "bridge",
+    "maxMatrixElementOffset": 0.0,
+    "before": {
+      "route": "mw84check=2118002531355&walk=preview-svislach#bridge",
+      "position": "1572.08195061417",
+      "direction": "0",
+      "viewMatrix": [
+        0.31566065549850464,
+        0.09527640044689178,
+        0.944076657295227,
+        0,
+        0,
+        0.9949461221694946,
+        -0.10041015595197678,
+        0,
+        -0.9488721489906311,
+        0.03169553726911545,
+        0.3140653371810913,
+        0,
+        -259.0553283691406,
+        13.835667610168457,
+        160.63882446289062,
+        1
+      ],
+      "poster": null
+    },
+    "after": {
+      "route": "mw84check=2118002531355&walk=preview-svislach#bridge",
+      "position": "1572.08195061417",
+      "direction": "0",
+      "viewMatrix": [
+        0.31566065549850464,
+        0.09527640044689178,
+        0.944076657295227,
+        0,
+        0,
+        0.9949461221694946,
+        -0.10041015595197678,
+        0,
+        -0.9488721489906311,
+        0.03169553726911545,
+        0.3140653371810913,
+        0,
+        -259.0553283691406,
+        13.835667610168457,
+        160.63882446289062,
+        1
+      ],
+      "poster": null
+    }
+  },
+  "map": true,
+  "search": true,
+  "status": "passed-limited"
+}

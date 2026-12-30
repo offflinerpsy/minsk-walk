@@ -1,0 +1,103 @@
+{
+  "htmlSha256": "b73b31647bbeff96d602c68d8f78d3c9cc1078a81145b0744ff47f5a9166cf47",
+  "htmlBytes": 58537789,
+  "observed": "exact",
+  "exact": 5,
+  "expected": 5,
+  "cases": [
+    {
+      "id": "music",
+      "ordinal": 5,
+      "title": "Прямо перед музеем",
+      "asset": "gallery/music-andy-portal.jpg",
+      "bytes": 74097,
+      "dimensions": [
+        650,
+        747
+      ],
+      "sha256": "a12987cadf5ed2da10153ac6a6bdf43a3e88257a3d61a8eee4466326c06de2ef",
+      "alt": "Фрагмент фотографии This is Andy: обе лампы, арочный верх и вся дверь до мощения.",
+      "sourceHead": "f9a449c00eae41b2345a5884be20865805b73861",
+      "original": "gallery/music-andy.jpg",
+      "originalSha256": "64433817bd6f78add299da20dc4a4bb90ff00db564b8094d35748bb01072d25b",
+      "embeddedSha256": "a12987cadf5ed2da10153ac6a6bdf43a3e88257a3d61a8eee4466326c06de2ef"
+    },
+    {
+      "id": "music",
+      "ordinal": 6,
+      "title": "К двери на склоне",
+      "asset": "gallery/music-door-crop.jpg",
+      "bytes": 73853,
+      "dimensions": [
+        577,
+        740
+      ],
+      "sha256": "20333b2030e1a6a23f6c43b4bb437a843703e7a3727a623bf80d468821b6d701",
+      "alt": "Фрагмент снимка Homoatrox: два фонаря, порог и мощение у двери под уклоном.",
+      "sourceHead": "f9a449c00eae41b2345a5884be20865805b73861",
+      "original": "photos/music.jpg",
+      "originalSha256": "ccbfb6db75addfc630361c2195ec69fe60e536f4a4724d6c260b3611cadd117b",
+      "embeddedSha256": "20333b2030e1a6a23f6c43b4bb437a843703e7a3727a623bf80d468821b6d701"
+    },
+    {
+      "id": "zybitskaya",
+      "ordinal": 6,
+      "title": "К витрине",
+      "asset": "gallery/zyb-shop-detail.jpg",
+      "bytes": 181739,
+      "dimensions": [
+        957,
+        860
+      ],
+      "sha256": "8f829e107ed3e563a7b72439fa1c88aaa1fde7abf27b94a920e24ecd848397b0",
+      "alt": "Фрагмент p08: тёмный навес, витрина и ряд входов за террасой.",
+      "sourceHead": "6c568e6574c8ee559ed7d9925dbeae4f236feef4",
+      "original": "gallery/zyb-s08.jpg",
+      "originalSha256": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6",
+      "embeddedSha256": "8f829e107ed3e563a7b72439fa1c88aaa1fde7abf27b94a920e24ecd848397b0"
+    },
+    {
+      "id": "zybitskaya",
+      "ordinal": 7,
+      "title": "Дверь между навесами",
+      "asset": "gallery/zyb-door-detail.jpg",
+      "bytes": 104760,
+      "dimensions": [
+        527,
+        860
+      ],
+      "sha256": "8e36ae7129d2e88623847c2f3ac99c2431e3195fc88f5844b80433360d6de8e7",
+      "alt": "Фрагмент p08: дверной участок между тёмной и светлой террасами.",
+      "sourceHead": "6c568e6574c8ee559ed7d9925dbeae4f236feef4",
+      "original": "gallery/zyb-s08.jpg",
+      "originalSha256": "f5f5c2cc162cb2607e7b65d022d48dd457938a59c0463303813cbdf3eb2618b6",
+      "embeddedSha256": "8e36ae7129d2e88623847c2f3ac99c2431e3195fc88f5844b80433360d6de8e7"
+    },
+    {
+      "id": "bridge",
+      "ordinal": 4,
+      "title": "У крепления ограды",
+      "asset": "gallery/bridge-rail-foot-detail.jpg",
+      "bytes": 37639,
+      "dimensions": [
+        343,
+        261
+      ],
+      "sha256": "86f6b4fe2e1c634aec14ccf1467eacd028d3be8c97a9c6f93a199a0b25c2a176",
+      "alt": "Фрагмент снимка Томаса Депенбуша: светлый бортик, чёрные стойки и покрытие у их основания.",
+      "sourceHead": "877c411d583de332b7b56bd5503cba46cd006381",
+      "original": "gallery/bridge-mainland-axis.jpg",
+      "originalSha256": "a83a2423b5fc5f1a75a20236c91ff7357036cc3b8c1ac9c618c1a62897f30f63",
+      "embeddedSha256": "86f6b4fe2e1c634aec14ccf1467eacd028d3be8c97a9c6f93a199a0b25c2a176"
+    }
+  ],
+  "retainedOriginalAssets": 387,
+  "existingAssetChanges": 0,
+  "additionalAssets": [
+    "gallery/bridge-rail-foot-detail.jpg",
+    "gallery/music-andy-portal.jpg",
+    "gallery/music-door-crop.jpg",
+    "gallery/zyb-door-detail.jpg",
+    "gallery/zyb-shop-detail.jpg"
+  ]
+}
