@@ -1,0 +1,22 @@
+{
+  "profile": "390-static-base",
+  "size": [
+    390,
+    844
+  ],
+  "sha256": "9c6fdbd3bbe48d3ea55c7740c573e2de79d7f4d3713ec235a999c116f430e778",
+  "fileBytes": 5258345,
+  "comparisons": [],
+  "transitions": [],
+  "screens": [],
+  "errors": [],
+  "walkMetrics": {
+    "frameP95Ms": 16.700000000000273,
+    "drawCallsPerFrame": 0,
+    "frameSamples": 80,
+    "firstVisibleControlMs": 2547.100000000093,
+    "v8HeapBytes": 20782660
+  },
+  "firstStop": "Минская ратуша",
+  "status": "passed"
+}

@@ -1,0 +1,43 @@
+{
+  "archiveSha256": "76d839132c8415026556dde6a62dda2df37cfef2e2b94dabb28a717cd680400f",
+  "files": [
+    {
+      "issue": 37,
+      "head": "a1076df6c5c908e399980e28dd25284dd04d3998",
+      "manifestFiles": 377
+    },
+    {
+      "issue": 39,
+      "head": "2b30b3c283233c2d8f3a53043ec423b1b969b8b9",
+      "manifestFiles": 384
+    },
+    {
+      "issue": 25,
+      "head": "eb14bf28d53330ee2a43dcc7ea296451895c0e61",
+      "manifestFiles": 386
+    },
+    {
+      "issue": 28,
+      "head": "fca3972e58ea50ef83872bd61b4a68e6aa2cbe69",
+      "manifestFiles": 381
+    },
+    {
+      "issue": 41,
+      "head": "6f9429a620d1f908ccf823dc53c2d8d6936d7e00",
+      "manifestFiles": 390
+    },
+    {
+      "issue": 29,
+      "head": "723b4b6b3ec61b7139e38c5f4f0a18de9f013cdf",
+      "manifestFiles": 385
+    },
+    {
+      "issue": 71,
+      "head": "67a9485a0c5ecea16d5a7e778ae2a79f51d7d40f",
+      "manifestFiles": 38
+    }
+  ],
+  "verifiedManifestEntries": 2341,
+  "treeVerification": "Earlier completed in lost sandbox: 0 mismatches across these entries; repeat using stage.py against restored pinned Git trees.",
+  "scope": "Bytes in this ZIP receipt, not integrated-scene acceptance."
+}
