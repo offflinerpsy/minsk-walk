@@ -79,3 +79,87 @@ test('the park eye sees the riser without moving route stop 4 or reusing the wro
  assert.notEqual(v[3].match,v[5].match);
  for(const i of [1,2,3])assert.equal(v[i].photoFocus,undefined);
 })
+
+
+import {crossingOccupancy,path,stepShape,crossingRoad,crossingLanding,axis as axisForTest} from '../src/additions/kupala-crossing-logic.js'
+import * as T from 'three'
+import {installKupala} from '../src/additions/kupala-crossing.js'
+import {crossingBase,surface,landing,pass,blockedSurface,walkStep} from '../src/geo.js'
+test('a 0.5 mm overshoot cannot freeze the all-red handover at 43 s',()=>{
+ for(const dir of [-1,1])for(const lane of [-2.05,0,2.05])for(const delta of [-.001,0,.001]){
+  const edge=dir>0?0:length, clock=createSignalClock();
+  let p=at(edge-dir*(.8905+delta),lane),cleared=false;
+  for(let i=0;i<=100*60;i++){
+   const t=clock(20+i/60,crossingOccupancy(...p)), s=local(...p)[0], q=at(s+dir*.027,lane);
+   if(crossingStep(...p,...q,t))p=q;
+   if(t<88)assert.ok(dir*(local(...p)[0]-edge)<=1e-8);
+   if(t>=88&&dir*(local(...p)[0]-edge)>=length)cleared=true;
+  }
+  assert.ok(cleared,`waiter trapped: ${dir}, ${lane}, ${delta}`);
+ }
+});
+test('lateral approaches from both live lanes do not intersect a vehicle; either bank remains walkable',()=>{
+ const hitTime=48.55;
+ for(const car of actors(hitTime).cars){
+  // Exact reviewer starts, 60 Hz normal W then A; no teleport after rejection.
+  const sign=car.dir,outer=sign*46.4579812582,kw=sign>0?427:348;
+  let p=sign>0?path[1].slice():at(length+1,outer),min=Infinity,foot=surface(...p);
+  const clock=createSignalClock(),yaw=Math.atan2(-axisForTest[0]*sign,-axisForTest[1]*sign);
+  let t=clock(0,false);
+  for(let i=1;i<=3100;i++){
+   const side=i>1030&&i<=2669?-1:0,fwd=i<=kw?1:0;
+   const u=p[0]+.027*(Math.cos(yaw)*side-Math.sin(yaw)*fwd),v=p[1]+.027*(-Math.sin(yaw)*side-Math.cos(yaw)*fwd);
+   if((side||fwd)&&crossingStep(...p,u,v,t)){
+    const y=walkStep(p[0],p[1],foot,u,v);
+    if(y!==null){p=[u,v];foot=y}
+    else{
+     const fx=walkStep(p[0],p[1],foot,u,p[1]);
+     if(fx!==null&&crossingStep(...p,u,p[1],t)){p[0]=u;foot=fx}
+     const fz=walkStep(p[0],p[1],foot,p[0],v);
+     if(fz!==null&&crossingStep(...p,p[0],v,t)){p[1]=v;foot=fz}
+    }
+   }
+   assert.ok(!crossingRoad(...p),'lateral path entered the live lanes');
+   t=clock(i/60,crossingOccupancy(...p));
+   const [s,n]=local(...p);for(const c of actors(t).cars)if(c.visible){
+    const gap=Math.hypot(Math.max(0,Math.abs(s-c.s)-1.02),Math.max(0,Math.abs(n-c.n)-2.45))-.29;
+    min=Math.min(min,gap);
+   }
+  }
+  assert.ok(min>2.23,`side-entry body clearance: ${min}`);
+  // A visitor admitted on green can always leave straight or diagonally on red.
+  for(const [edge,dir]of [[0,1],[length,-1]])for(const n of [-1.75,0,1.75]){
+   assert.ok(crossingStep(...at(edge+dir*.1,n),...at(edge-dir*.1,n+.18),hitTime));
+   assert.ok(crossingStep(...at(edge-dir*.2,outer),...at(edge-dir*.2,0),hitTime));
+  }
+ }
+});
+test('both sides of the single park step close to the walking surface',()=>{
+ const g=new T.Scene();installKupala(g,crossingBase);g.updateMatrixWorld(true);
+ const mesh=g.getObjectByName('single-park-step'),a=path[11],b=path[10],l=Math.hypot(b[0]-a[0],b[1]-a[1]),u=(b[0]-a[0])/l,v=(b[1]-a[1])/l;
+ const world=(s,n)=>[a[0]+u*s-v*n,a[1]+v*s+u*n];
+ for(const sign of [-1,1])for(let i=0;i<11;i++){
+  const s=l*.36+.04+i*.12,[X,Z]=world(s,sign*1.08),[x,z]=world(s,sign*1.24);
+  const r=new T.Raycaster(new T.Vector3(x,crossingBase(X,Z)+.04,z),new T.Vector3(sign*v,0,-sign*u),0,.30);
+  const hit=r.intersectObject(mesh)[0];assert.ok(hit);assert.equal(hit.face.materialIndex,1);assert.ok(Math.abs(hit.distance-.16)<.001);
+  const [ix,iz]=world(s,sign*1.07),[ox,oz]=world(s,sign*1.09);
+  assert.ok(Math.abs(stepShape(ix,iz)-.085)<1e-9);assert.equal(stepShape(ox,oz),0);
+  const top=new T.Raycaster(new T.Vector3(ix,50,iz),new T.Vector3(0,-1,0)).intersectObject(mesh)[0];
+  assert.ok(top&&Math.abs(top.point.y-surface(ix,iz))<.012);
+ }
+ // Moving into the park crosses from the raised tread to the lower surface.
+ const A=world(l*.36+.004,0),B=world(l*.36-.004,0),dy=surface(...B)-surface(...A);
+ assert.ok(dy<-.080&&dy>-.090);assert.ok(-dy>.080&&-dy<.090);
+ const views=JSON.parse(readFileSync('data/visit-kupala-crossing.json','utf8')).views;
+ assert.ok(views[3].detail.includes('в парк здесь нужно спуститься'));assert.ok(views[3].detail.includes('к цирку — подняться'));
+});
+
+test('map jumps and returning from flight land on dry ground without trapping a visitor in lanes',()=>{
+ for(const s of [.01,length*.1,length*.49,length*.51,length-.01])for(const n of [-82,-46.4579812582,-2.05,0,2.05,46.4579812582,82]){
+  const p=at(s,n),q=landing(...p);
+  assert.ok(crossingRoad(...p));assert.ok(!crossingRoad(...q));assert.ok(pass(...q)&&!blockedSurface(...q));
+ }
+ for(const [s,n] of [[-3,0],[length+3,0],[-1,47],[length+1,-47],[length/2,82.01],[length/2,-82.01]]){
+  const p=at(s,n);assert.deepEqual(crossingLanding(...p),p);
+ }
+});

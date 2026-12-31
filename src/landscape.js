@@ -1,4 +1,5 @@
 import { installCurbs, roadHeight } from './curbs.js'
+import { entranceBandShader } from './additions/kupala-entrance.js'
 import { cutStairs } from './underpassTerrain.js'
 import { installUnderpasses } from './underpassModel.js'
 import { promenade, spill, deckSpill } from './leafLight.js'
@@ -43,6 +44,9 @@ function terrain(scene, image, planted, night, wash) {
   uniform vec2 focus;
   uniform sampler2D nearby,lampMap; uniform float nightGlow;
   float grain(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+  // Same classified lawn as the map painter. This shades the existing edge;
+  // it neither invents lawn patches nor moves the pavement.
+  float kupalaLawn(vec3 c){return smoothstep(0.,.035,min(c.g-c.r*1.15,c.g-c.b*1.32));}
   float patches(vec2 p){
    vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
    return mix(mix(grain(i),grain(i+vec2(1,0)),f.x),mix(grain(i+vec2(0,1)),grain(i+1.),f.x),f.y);
@@ -73,6 +77,14 @@ function terrain(scene, image, planted, night, wash) {
     bool kupala=abs(kc.x)<58. && abs(kc.y)<68.;
     if(kupala) road=vec2(dot(kc,vec2(.741,-.671)),dot(kc,vec2(-.671,-.741)));
     vec2 pixel=max(fwidth(road),vec2(.0001));
+    if(kupala && road.y>24. && road.y<63. && abs(road.x)<32. && rad<.375 && nearFactor>.001){
+      vec2 q=uv+.5,dx=vec2(.20/256.,0.),dy=dx.yx;
+      float grass=kupalaLawn(col);
+      float nextGrass=max(max(kupalaLawn(texture2D(nearby,q+dx).rgb),kupalaLawn(texture2D(nearby,q-dx).rgb)),
+                          max(kupalaLawn(texture2D(nearby,q+dy).rgb),kupalaLawn(texture2D(nearby,q-dy).rgb)));
+      float joint=(1.-grass)*nextGrass*nearFactor*(1.-smoothstep(.06,.24,max(pixel.x,pixel.y)));
+      diffuseColor.rgb*=mix(vec3(1.),vec3(.84,.83,.78),joint);
+    }
     float grit=(grain(floor(m*85.))-.5)*(1.-smoothstep(.01,.058,max(pixel.x,pixel.y)));
     float speck=patches(m*2.)-.5,wear=patches(m*.26)-.5;
     diffuseColor.rgb*=1.+.095*wear+.05*speck+nearFactor*.15*grit;
@@ -105,7 +117,9 @@ function terrain(scene, image, planted, night, wash) {
         // Irregular aggregate at millimetres and metres; no repeating road photograph.
         float aggregate=patches(road*17.4)-.5;
         float resolved=1.-smoothstep(.013,.061,max(pixel.x,pixel.y));
-        diffuseColor.rgb*=1.+nearFactor*(.16*aggregate*resolved+.07*patches(road*vec2(.31,.83))-.035);
+        float chips=smoothstep(.68,.95,grain(floor(road*56.)))-.12;
+        float chipFade=1.-smoothstep(.005,.026,max(pixel.x,pixel.y));
+        diffuseColor.rgb*=1.+nearFactor*(.16*aggregate*resolved+.10*chips*chipFade+.07*patches(road*vec2(.31,.83))-.035);
       }
       // Recover the thin paint edge from the filtered local map. Let the
       // mipmaps take over at grazing angles and at the edge of the patch.
@@ -116,6 +130,7 @@ function terrain(scene, image, planted, night, wash) {
         diffuseColor.rgb=mix(diffuseColor.rgb,line*(1.+.15*grit+.09*speck),coverage*nearFactor*.87);
       }
     }
+    ${entranceBandShader}
   `,
       )
   }
