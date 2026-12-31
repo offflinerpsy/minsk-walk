@@ -8,7 +8,7 @@ export const locations = {
     1: [{ label: 'По аллее к стыку', to: 2, at: [978.1, 86, 1.6] }],
     2: [{ label: 'Шов у кромки', to: 2, action: 'compare', at: [965.97, 54.74, 0.04] }],
     3: [{ label: 'Просвет в кронах', to: 3, action: 'compare', at: [1004.7, 112.9, 1.6] }],
-    4: [{ label: 'Деревянная скамья', to: 4, action: 'compare', at: [1040.5, 182.3, 0.62] }],
+    4: [{ label: 'Деревянная скамья', to: 4, action: 'compare', at: [1040.424936, 182.523744, 0.786527] }],
     5: [{ label: 'Фонарь', to: 5, action: 'compare', at: [1079.5, 214, 2.0] }],
     6: [{ label: 'Ветка планетария', to: 6, action: 'compare', at: [1083.3, 255.3, 0.22] }],
     7: [{ label: 'Ветка к колесу', to: 7, action: 'compare', at: [1132.6, 421.6, 0.22] }],
