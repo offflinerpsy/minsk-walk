@@ -1,0 +1,89 @@
+{
+  "buildBytes": 50963291,
+  "buildSha256": "559624426be67903a1c66346b119febf521aa8e8d4a68461d5571b1f62cf0183",
+  "profiles": [
+    {
+      "dimensions": [
+        390,
+        844
+      ],
+      "mode": "fallback",
+      "renderer": null,
+      "engine": "158.0.8127.0",
+      "positionErrorM": 0,
+      "returnDistanceM": 147.010810806469,
+      "actualForwardMotionM": [],
+      "eveningDistancesM": [
+        99.1879284771825,
+        0
+      ]
+    },
+    {
+      "dimensions": [
+        390,
+        844
+      ],
+      "mode": "webgl",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "engine": "158.0.8127.0",
+      "positionErrorM": 0.000050248922353859824,
+      "returnDistanceM": 135.47,
+      "actualForwardMotionM": [
+        7.103,
+        9.983,
+        12.173,
+        15.743
+      ],
+      "eveningDistancesM": [
+        12.9458000000003,
+        7.99580000000028,
+        4.42580000000028,
+        0
+      ]
+    },
+    {
+      "dimensions": [
+        1350,
+        875
+      ],
+      "mode": "fallback",
+      "renderer": null,
+      "engine": "158.0.8127.0",
+      "positionErrorM": 0,
+      "returnDistanceM": 147.010810806469,
+      "actualForwardMotionM": [],
+      "eveningDistancesM": [
+        99.1879284771825,
+        0
+      ]
+    },
+    {
+      "dimensions": [
+        1350,
+        875
+      ],
+      "mode": "webgl",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "engine": "158.0.8127.0",
+      "positionErrorM": 0.000050248922353859824,
+      "returnDistanceM": 135.47,
+      "actualForwardMotionM": [
+        6.53240000000084,
+        10.1024000000008,
+        12.9824000000008,
+        15.8624000000008
+      ],
+      "eveningDistancesM": [
+        12.9638000000003,
+        8.01380000000028,
+        4.44380000000028,
+        0
+      ]
+    }
+  ],
+  "photoChecks": 108,
+  "markerMouse": 108,
+  "markerKeyboard": 108,
+  "routeReturns": 4,
+  "verifiedScreenshots": 132
+}

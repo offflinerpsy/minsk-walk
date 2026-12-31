@@ -1,0 +1,60 @@
+{
+  "planetarium": {
+    "source": "planetarium-walk.json",
+    "neighborSHA256": "e93ff4a9ab63404858b91e3f96546b6cc2aef5c19cdff9f91d740f79a7f92a5b",
+    "ourIndex": 21,
+    "incomingPath": [
+      [
+        1087.7,
+        244.1
+      ],
+      [
+        1081.4,
+        248.8
+      ]
+    ],
+    "otherFirstThree": [
+      [
+        1081.4,
+        248.8
+      ],
+      [
+        1083.3,
+        255.3
+      ],
+      [
+        1073.8,
+        264.8
+      ]
+    ]
+  },
+  "wheel": {
+    "source": "gorky-wheel-walk.json",
+    "neighborSHA256": "c6ada2a8c6e11b576303598e771c27dbf2530804d2b1e67a32a9e03d5bc79e3b",
+    "ourIndex": 34,
+    "incomingPath": [
+      [
+        1132.6,
+        421.6
+      ],
+      [
+        1109.7,
+        423.6
+      ]
+    ],
+    "otherFirstThree": [
+      [
+        1109.7,
+        423.6
+      ],
+      [
+        1132.6,
+        421.6
+      ],
+      [
+        1139.6,
+        441.4
+      ]
+    ]
+  }
+}

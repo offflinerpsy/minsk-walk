@@ -1,0 +1,203 @@
+{
+  "length": 622.249512,
+  "vertices": 35,
+  "eyeHeightM": 1.77,
+  "passes": [
+    {
+      "direction": 1,
+      "offset": 0,
+      "samples": 3662,
+      "blocked": 0,
+      "firstBlocked": [],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.009969
+    },
+    {
+      "direction": 1,
+      "offset": -0.35,
+      "samples": 3662,
+      "blocked": 0,
+      "firstBlocked": [],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.035509
+    },
+    {
+      "direction": 1,
+      "offset": 0.35,
+      "samples": 3662,
+      "blocked": 0,
+      "firstBlocked": [],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.033186
+    },
+    {
+      "direction": 1,
+      "offset": -0.5,
+      "samples": 3662,
+      "blocked": 0,
+      "firstBlocked": [],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.048833
+    },
+    {
+      "direction": 1,
+      "offset": 0.5,
+      "samples": 3662,
+      "blocked": 1,
+      "firstBlocked": [
+        [
+          1036.871677,
+          184.508291
+        ]
+      ],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.04711
+    },
+    {
+      "direction": 1,
+      "offset": -0.7,
+      "samples": 3662,
+      "blocked": 0,
+      "firstBlocked": [],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.066619
+    },
+    {
+      "direction": 1,
+      "offset": 0.7,
+      "samples": 3662,
+      "blocked": 4,
+      "firstBlocked": [
+        [
+          1037.133479,
+          184.489624
+        ],
+        [
+          1037.032902,
+          184.626639
+        ]
+      ],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.065675
+    },
+    {
+      "direction": -1,
+      "offset": 0,
+      "samples": 3662,
+      "blocked": 0,
+      "firstBlocked": [],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.009969
+    },
+    {
+      "direction": -1,
+      "offset": -0.35,
+      "samples": 3662,
+      "blocked": 0,
+      "firstBlocked": [],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.035509
+    },
+    {
+      "direction": -1,
+      "offset": 0.35,
+      "samples": 3662,
+      "blocked": 0,
+      "firstBlocked": [],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.033186
+    },
+    {
+      "direction": -1,
+      "offset": -0.5,
+      "samples": 3662,
+      "blocked": 0,
+      "firstBlocked": [],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.048833
+    },
+    {
+      "direction": -1,
+      "offset": 0.5,
+      "samples": 3662,
+      "blocked": 1,
+      "firstBlocked": [
+        [
+          1036.871677,
+          184.508291
+        ]
+      ],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.04711
+    },
+    {
+      "direction": -1,
+      "offset": -0.7,
+      "samples": 3662,
+      "blocked": 0,
+      "firstBlocked": [],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.066619
+    },
+    {
+      "direction": -1,
+      "offset": 0.7,
+      "samples": 3662,
+      "blocked": 4,
+      "firstBlocked": [
+        [
+          1036.831749,
+          184.900669
+        ],
+        [
+          1036.932326,
+          184.763654
+        ]
+      ],
+      "water": 0,
+      "roof": 0,
+      "maxDelta": 0.065675
+    }
+  ],
+  "joins": [
+    {
+      "key": "planetarium",
+      "x": 1081.4,
+      "z": 248.8,
+      "lat": 53.904765,
+      "lon": 27.57346,
+      "cases": 400,
+      "blocked": 0,
+      "maxDelta": 0.003056
+    },
+    {
+      "key": "gorky-wheel",
+      "x": 1109.7,
+      "z": 423.6,
+      "lat": 53.903194,
+      "lon": 27.57389,
+      "cases": 400,
+      "blocked": 0,
+      "maxDelta": 0.005976
+    }
+  ],
+  "benchDistance": 2.11816,
+  "gate": [
+    1025.09949,
+    50.06185
+  ],
+  "clearanceByDesign": true
+}

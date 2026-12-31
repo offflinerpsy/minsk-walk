@@ -4,6 +4,17 @@ import { ground } from './geo.js'
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
 export const locations = {
+  'gorky-alleys': {
+    1: [{ label: 'По аллее к стыку', to: 2, at: [978.1, 86, 1.6] }],
+    2: [{ label: 'Шов у кромки', to: 2, action: 'compare', at: [965.97, 54.74, 0.04] }],
+    3: [{ label: 'Просвет в кронах', to: 3, action: 'compare', at: [1004.7, 112.9, 1.6] }],
+    4: [{ label: 'Деревянная скамья', to: 4, action: 'compare', at: [1040.424936, 182.523744, 0.786527] }],
+    5: [{ label: 'Фонарь', to: 5, action: 'compare', at: [1079.5, 214, 2.0] }],
+    6: [{ label: 'Ветка планетария', to: 6, action: 'compare', at: [1083.3, 255.3, 0.22] }],
+    7: [{ label: 'Ветка к колесу', to: 7, action: 'compare', at: [1132.6, 421.6, 0.22] }],
+    8: [{ label: 'Ворота из парка', to: 8, action: 'compare', at: [1049.9372, 30.8314, 6.7] }],
+    9: [{ label: 'Стык с другой стороны', to: 2, at: [965.97, 54.74, 0.04] }],
+  },
   station: {
     1: [
       { label: 'Главный зал', to: 4, via: 2 },
@@ -59,7 +70,7 @@ export function projectSpot(v, spot, camera) {
   return point(spot.at ?? v.views[(spot.via ?? spot.to) - 1].pose.slice(3)).project(camera)
 }
 
-export function placeSpots(host, v, index, camera, choose) {
+export function placeSpots(host, v, index, camera, choose, compare) {
   host.replaceChildren()
   const spots = locations[v.id]?.[index + 1]
   if (!spots) return
@@ -83,11 +94,12 @@ export function placeSpots(host, v, index, camera, choose) {
     b.style.left = x + 'px'
     b.style.top = y + 'px'
     b.dataset.spot = s.to
-    b.setAttribute('aria-label', s.label + ' · ' + v.views[s.to - 1].title)
+    b.dataset.spotAction = s.action ?? 'view'
+    b.setAttribute('aria-label', s.label + (s.action === 'compare' ? ' · сравнить с источником' : ' · ' + v.views[s.to - 1].title))
     const label = document.createElement('span')
     label.textContent = s.label
     b.append(label)
-    b.onclick = () => choose(s.to - 1)
+    b.onclick = () => s.action === 'compare' ? compare() : choose(s.to - 1)
     host.append(b)
     used.push({ x, y })
   }

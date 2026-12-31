@@ -1,0 +1,44 @@
+{
+  "sceneConstructionMs": 11003.5,
+  "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+  "orientations": [
+    {
+      "x": 1038.79,
+      "z": 181.05,
+      "meshes": 446,
+      "instancedTriangles": 2577622,
+      "shadowCasterMeshes": 334,
+      "uniqueAttributeBytes": 155392844,
+      "coldTickMs": 36.89999999990687,
+      "warmTickMs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "x": 1081.4,
+      "z": 248.8,
+      "meshes": 450,
+      "instancedTriangles": 2647495,
+      "shadowCasterMeshes": 340,
+      "uniqueAttributeBytes": 155393452,
+      "coldTickMs": 10,
+      "warmTickMs": [
+        0.19999999972060323,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

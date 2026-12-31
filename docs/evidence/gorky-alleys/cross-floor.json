@@ -1,0 +1,49 @@
+{
+  "sharedWay": "326579615 v5",
+  "from": [
+    1109.7,
+    423.6
+  ],
+  "to": [
+    1132.6,
+    421.6
+  ],
+  "edgeLengthM": 22.98717033477574,
+  "samplesPerPass": 501,
+  "offsetsM": [
+    -0.35,
+    0,
+    0.35
+  ],
+  "directions": [
+    1,
+    -1
+  ],
+  "probes": 3006,
+  "floorDeltaMaxM": 0,
+  "blockedInEither": 0,
+  "sourceDigest": {
+    "parkGeo": "069ba7f22509355e75b104c12ee72764a471c748522b213529d3098a8bfe95ad",
+    "wheelGeo": "7cdf1a9ded858c7c61f0e1e6e69352b7d252a91359ca9cab9d5d28e5a98e73f1"
+  },
+  "entries": {
+    "alleys": {
+      "x": 1109.7,
+      "z": 423.6,
+      "heading": -1.4836811273867991,
+      "pitch": 0.019121380131763403,
+      "floor": 10.966399999999993,
+      "eyeHeightM": 1.77,
+      "eyeWorldY": 12.736399999999993
+    },
+    "wheel": {
+      "x": 1109.7,
+      "z": 423.6,
+      "heading": -0.9130887680591796,
+      "pitch": 0.6312305883425959,
+      "floor": 10.966399999999993,
+      "eyeHeightM": 1.77,
+      "eyeWorldY": 12.736399999999993
+    }
+  }
+}

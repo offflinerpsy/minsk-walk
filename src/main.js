@@ -209,8 +209,9 @@ function chooseWalk() {
     'Дом правительства, Красный костёл, Главпочтамт, ГУМ и Октябрьская площадь',
     'С южной стороны проспекта через подземный переход к Красному костёлу',
     'Через Верхний город и набережную Свислочи к Троицкому предместью',
+    'От ворот через парк к двум развилкам: к планетарию и к колесу',
   ]
-  const covers = ['gum', 'red-church', 'trinity']
+  const covers = ['gum', 'red-church', 'trinity', 'gorky-alleys']
   const cards = tracks.map((track, i) => {
     const km =
       track.length < 1000
@@ -357,6 +358,7 @@ const trail = walkPanel({
   map,
   getWorld: () => world,
   night: () => phase === 2,
+  dusk: () => phase === 1,
   before() {
     close()
     endSearch()
@@ -385,15 +387,16 @@ const portal = visitPanel({
   getPhase: () => phase,
   changeTime: () => $('time').click(),
   playSquare: () => enterShot(0, !reduceMotion.matches, tours[0]),
+  startWalk: (key) => trail.start(null, false, null, tracks.find((t) => t.key === key)),
   popup,
   esc,
   prepare(id) {
     if (!portal.active) {
       if (trail.active) {
-        const { d, dir } = trail.position(),
+        const state = trail.snapshot(),
           route = trail.track,
           origin = place.id
-        resumeVisit = () => trail.start(origin, dir === -1, d, route)
+        resumeVisit = () => trail.start(origin, state.dir === -1, state.d, route, state)
       } else if (reel) {
         const { idx, tour, ms } = reel
         resumeVisit = () => {
@@ -560,7 +563,8 @@ function updateLight() {
     icon(['sun', 'dusk', 'night'][phase]) + '<span>' + ['День', 'Закат', 'Ночь'][phase] + '</span>'
 }
 $('time').onclick = () => {
-  phase = world ? (phase + 1) % 3 : phase === 2 ? 0 : 2
+  const parkTwilight = (portal.active && place.id === 'gorky-alleys') || (trail.active && trail.track.key === 'gorky-alleys')
+  phase = world || parkTwilight ? (phase + 1) % 3 : phase === 2 ? 0 : 2
   updateLight()
   if (!world) {
     if (trail.active) trail.still()
@@ -855,7 +859,7 @@ function stillMode() {
   $('walk').innerHTML = icon('walk') + 'С улицы'
   query.placeholder = 'Найти место'
   world = null
-  if (phase === 1) phase = 0
+  if (phase === 1 && ![launch.get('walk'), launch.get('visit'), place?.id].includes('gorky-alleys')) phase = 0
   updateLight()
   document.body.classList.remove('live')
   $('pins').hidden = true
@@ -909,12 +913,12 @@ const firstShot =
   (launch.get('walk') === 'street' ? streetTour.shots[0] : null) ??
   (launch.get('walk') === 'architecture' ? tours.find((t) => t.key === 'avenue').shots[0] : null)
 const poster =
-  (initialVisit && ASSETS[visitPoster(initialVisit.v.id, initialVisit.angle, phase === 2)]) ||
+  (initialVisit && ASSETS[initialVisit.v.id === 'gorky-alleys' && phase === 1 ? visitPoster(initialVisit.v.id, initialVisit.angle).replace('.webp', '-dusk.webp') : visitPoster(initialVisit.v.id, initialVisit.angle, phase === 2)]) ||
   (firstShot && ASSETS[shotImage(firstShot, phase === 2)]) ||
   (initialTrack &&
     ASSETS[
       initialTrack.frame(initialTrack.stops.find((s) => s.id === place.id) ?? initialTrack.stops[0]) +
-        (phase === 2 ? '-night' : '') +
+        (phase === 2 ? '-night' : phase === 1 && initialTrack.key === 'gorky-alleys' ? '-dusk' : '') +
         '.webp'
     ]) ||
   $('still').src

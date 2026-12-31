@@ -1,0 +1,423 @@
+{
+  "id": "gorky-alleys",
+  "intro": "У ворот нет одной развилки «планетарий или колесо». Между поворотами надо пройти по нескольким настоящим дорожкам. Сначала загляните на стык асфальта с плиткой, затем идите к планетарию и оттуда к следующей аллее.",
+  "sources": [
+    {
+      "title": "Картирование мощения: пешеходная аллея",
+      "url": "https://www.openstreetmap.org/way/35001178"
+    },
+    {
+      "title": "OSM: асфальт, узел стыка и даты правок",
+      "url": "https://www.openstreetmap.org/way/1531432855"
+    },
+    {
+      "title": "Сетевая связь к планетарию: поперечная дорожка",
+      "url": "https://www.openstreetmap.org/way/326579607"
+    },
+    {
+      "title": "Дорожка к району колеса",
+      "url": "https://www.openstreetmap.org/way/326579615"
+    },
+    {
+      "title": "Прогулка автора: древесная тень и кромки аллей",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(63).jpg"
+    },
+    {
+      "title": "Два направления около островка деревьев",
+      "url": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p17.jpg"
+    },
+    {
+      "title": "Скамья OSM 11181054247: координаты, версия и дата правки",
+      "url": "https://www.openstreetmap.org/node/11181054247/history"
+    },
+    {
+      "title": "Фонарь OSM 11181082690: координаты, версия и дата правки",
+      "url": "https://www.openstreetmap.org/node/11181082690/history"
+    },
+    {
+      "title": "Силуэт обсерватории за деревьями",
+      "url": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_04.png"
+    },
+    {
+      "title": "Ночной подход и кромка у входа: 00:00–00:50",
+      "url": "https://www.youtube.com/watch?v=3tMb52QAyJk"
+    },
+    {
+      "title": "08:30: скамьи у края дорожки; 10:20: путь к куполу",
+      "url": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=510s"
+    },
+    {
+      "title": "Колесо над кронами: открытый ориентир",
+      "url": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Два края одного шва",
+      "text": "В видах 2 и 9 смотрим с противоположных сторон на один стык. На карте различаются асфальт и мощение, на фотографии читается зелёная кромка. Точный вид шва в натуре не подтверждён.",
+      "source": 1,
+      "illustration": "gallery/gorky-alleys-84312621.jpg",
+      "also": []
+    },
+    {
+      "title": "Тень и свет",
+      "text": "В тёплый сезон на снимке видно, как тени крон заходят на дорожку. В модели стволы остаются на месте; пятна света ночью принадлежат фонарям, а не всей поверхности.",
+      "source": 4,
+      "illustration": "photos/gorky-alleys.jpg",
+      "also": [
+        6,
+        7
+      ]
+    },
+    {
+      "title": "Две развилки",
+      "text": "Сначала отойдите с основной аллеи к пути на планетарий, затем немного вернитесь. Вторая развилка ведёт к колесу. Сама посадка, ограды аттракциона и внутренности планетария в эту прогулку не входят.",
+      "source": 2,
+      "illustration": "gallery/gorky-alleys-planetarium-orientir.jpg",
+      "also": [
+        3,
+        8
+      ]
+    }
+  ],
+  "views": [
+    {
+      "title": "Вглубь от ворот",
+      "detail": "За воротами идите вдоль зелёных кромок. Ближний ряд деревьев закрывает небо, в следующем изгибе появляются светлые участки.",
+      "pose": [
+        1025.09949,
+        50.06185,
+        1.77,
+        1011.2,
+        60.7,
+        1.53
+      ],
+      "match": "photos/gorky-alleys.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Под деревьями: смена бликов и плотной тени, тёмные фонари у края мощения. Точка съёмки автором не указана."
+    },
+    {
+      "title": "Шов и кромка с асфальта",
+      "detail": "Посмотрите вниз под углом: серый асфальт упирается в светлую плитку. Справа у дорожки узкая кромка и трава. Противоположный взгляд — вид 9.",
+      "pose": [
+        962.77,
+        51.1,
+        1.77,
+        965.97,
+        54.74,
+        0.04
+      ],
+      "match": "gallery/gorky-alleys-84312621.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Фрагмент той же авторской прогулки: в правой половине кадра виден светлый бордюр, за ним газон под деревьями. Тот же шов асфальта не подтверждён.",
+      "reference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Мінск._Ад_пл._Незалежнасці_да_Залатой_Горкі_(64).jpg",
+        "label": "Оригинал кромки · нужна сеть",
+        "note": "Ориентир на полном снимке — правый бордюр в нижней половине. Узел 382892770 подтверждает стык материалов на карте, но не является фотографией."
+      }
+    },
+    {
+      "title": "Светлый просвет",
+      "detail": "После боковой ветки смотрим вдоль изгиба. Ближние стволы смещаются быстрее дальних; дальше под ногами видны полосы света и тени.",
+      "pose": [
+        981.1,
+        93.2,
+        1.77,
+        1018.1,
+        122.8,
+        2.15
+      ],
+      "match": "gallery/gorky-alleys-84143232.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Ритм стволов и просвет в глубине парка; автор находится на другой аллее восточнее нашего пути."
+    },
+    {
+      "title": "Скамья у тени",
+      "detail": "Метка на спинке деревянной скамьи, а не на фонаре. Нажмите, чтобы сравнить с документальным ориентиром. На карте у этой скамьи указаны дерево и спинка.",
+      "pose": [
+        1038.79,
+        181.05,
+        1.77,
+        1040.5,
+        182.3,
+        0.6
+      ],
+      "match": "gallery/gorky-alleys-84143164.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "На фото у набережной видны кромка мощения и низкая металлическая ограда. Это не фотография скамьи: её положение отдельно подтверждает открытая карта, её форма условна.",
+      "reference": {
+        "url": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=510s",
+        "label": "Парковые скамьи в видео, 08:30 · нужна сеть",
+        "note": "На полном кадре скамьи справа у кромки. Это не доказательство вида именно нашей скамьи: её точка, материал и спинка документированы отдельно в OSM 11181054247."
+      }
+    },
+    {
+      "title": "У вечернего фонаря",
+      "detail": "Сумерки отделяют ближний круг света от тёмной листвы. Светильник стоит в точке карты; яркость и форма плафона условны.",
+      "pose": [
+        1069.9,
+        202.3,
+        1.77,
+        1079.5,
+        214.0,
+        2.0
+      ],
+      "match": "photos/gorky-alleys.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Под деревьями: смена бликов и плотной тени, тёмные фонари у края мощения. Точка съёмки автором не указана.",
+      "reference": {
+        "url": "https://www.openstreetmap.org/node/11181082690/history",
+        "label": "Координаты фонаря · нужна сеть",
+        "note": "OSM подтверждает точку светильника, не яркость и не рисунок подставки."
+      }
+    },
+    {
+      "title": "Поворот к планетарию",
+      "detail": "На поперечной дорожке метка смотрит в сторону планетария. Возвращайтесь к главной аллее тем же подходом, если хотите дальше к колесу.",
+      "pose": [
+        1081.4,
+        248.8,
+        1.77,
+        1083.3,
+        255.3,
+        1.6
+      ],
+      "match": "gallery/gorky-alleys-planetarium-orientir.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "За ветвями в центре видна верхняя площадка обсерватории. Снято с другой дорожки, до модернизации; направление развилки устанавливает карта.",
+      "reference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_04.png",
+        "label": "Оригинал башни за деревьями · нужна сеть",
+        "note": "Ориентир в центре полного фото — верхняя площадка башни. Сам поворот зафиксирован пересечением дорожек на карте, а не этим фото."
+      }
+    },
+    {
+      "title": "Развилка перед подходом к колесу",
+      "detail": "Впереди пересечение дорожек. Левая диагональ уходит вглубь парка, справа продолжается основная ось. Метка показывает именно пересечение.",
+      "pose": [
+        1119.2,
+        422.77,
+        1.77,
+        1132.6,
+        421.6,
+        0.52
+      ],
+      "match": "gallery/gorky-alleys-wheel-orientir.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Над деревьями слева поднимаются кабины и красно-жёлтый обод. Это вид самого колеса с другой, точно не установленной автором точки, а не фото развилки.",
+      "reference": {
+        "url": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=500s",
+        "label": "Пеший подход к колесу, 08:20–08:40 · нужна сеть",
+        "note": "В авторском видео сначала дорожка между деревьями, затем колесо; на открытом фото ориентир — кабины над кронами. Поворот в модели сверён картой, идентичный ракурс не установлен."
+      }
+    },
+    {
+      "title": "Обернуться к воротам",
+      "detail": "Это обратный взгляд из парка к воротам, завершающий обратную прогулку. Тем же маршрутом можно пройти назад на закате.",
+      "pose": [
+        1025.09949,
+        50.06185,
+        1.77,
+        1049.9372,
+        30.8314,
+        6.7
+      ],
+      "match": "gallery/gorky-reverse-2025.jpg",
+      "referenceOnly": false,
+      "comparisonNote": "Вазы и центральный пролёт за деревьями, тыльная сторона не несёт уличную вывеску."
+    },
+    {
+      "title": "Шов и кромка с плитки",
+      "detail": "Теперь смотрим с противоположной стороны: плитка внизу, асфальт за поперечным швом. Кромка ведёт вдоль той же дорожки, не обрываясь на шве.",
+      "pose": [
+        966.34,
+        57.52,
+        1.77,
+        965.97,
+        54.74,
+        0.04
+      ],
+      "match": "gallery/gorky-alleys-84312621.jpg",
+      "referenceOnly": true,
+      "comparisonNote": "Фрагмент той же авторской прогулки: в правой половине кадра виден светлый бордюр, за ним газон под деревьями. Тот же шов асфальта не подтверждён.",
+      "reference": {
+        "url": "https://commons.wikimedia.org/wiki/File:Мінск._Ад_пл._Незалежнасці_да_Залатой_Горкі_(64).jpg",
+        "label": "Оригинал кромки · нужна сеть",
+        "note": "Ориентир на полном снимке — правый бордюр в нижней половине. Узел 382892770 подтверждает стык материалов на карте, но не является фотографией."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "photo": "gallery/gorky-reverse-2025.jpg",
+      "alt": "Вазы и центральный пролёт за деревьями, тыльная сторона не несёт уличную вывеску.",
+      "title": "Вид на ворота из парка",
+      "caption": "Вазы и центральный пролёт за деревьями, тыльная сторона не несёт уличную вывеску.",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+      "credit": "EwgeniyK",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "year": "2025-08-08",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C-FASHION-000497-2025-08-08-FUJIFILM-X-T5-SIGMA_56mm_F1.4_DC_DN_-_Contemporary_018.jpg",
+      "processing": "Ориентация EXIF, уменьшение до 1440 px, RGB JPEG quality 89, без ретуши и обрезки.",
+      "sha256": "5c32de73e3fc19a55784e336ef9ab8eed89d2e966d4f6a7385c149c886859e58",
+      "dimensions": [
+        960,
+        640
+      ]
+    },
+    {
+      "photo": "gallery/gorky-alleys-84312621.jpg",
+      "title": "Граница дорожки и газона",
+      "caption": "Тень пересекает край дорожки. Положение и цвет камня на нашем узле этим снимком не доказываются.",
+      "alt": "Тень пересекает край дорожки. Положение и цвет камня на нашем узле этим снимком не доказываются.",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_(64).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_%2864%29.jpg",
+      "credit": "Чаховіч Уладзіслаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "year": "2019-05-17",
+      "processing": "Ориентация EXIF, вписано в 1152×900 без обрезки, JPEG q87; без ретуши.",
+      "originalName": "File:Мінск. Ад пл. Незалежнасці да Залатой Горкі (64).jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_%2864%29.jpg/960px-%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%90%D0%B4_%D0%BF%D0%BB._%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D0%B4%D0%B0_%D0%97%D0%B0%D0%BB%D0%B0%D1%82%D0%BE%D0%B9_%D0%93%D0%BE%D1%80%D0%BA%D1%96_%2864%29.jpg",
+      "sha256": "7e20502d7ca9f7fc029fb81e5505b528b759f422c2ba54e589c2c27c107a48f6",
+      "dimensions": [
+        960,
+        720
+      ]
+    },
+    {
+      "photo": "gallery/gorky-alleys-84143237.jpg",
+      "title": "Островок между дорожками",
+      "caption": "На фото дорожки обходят треугольник деревьев с двух сторон. Другой узел, примерно в 120 м восточнее стыка планетария.",
+      "alt": "На фото дорожки обходят треугольник деревьев с двух сторон. Другой узел, примерно в 120 м восточнее стыка планетария.",
+      "source": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p17.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p17.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "year": "2019-11-16",
+      "processing": "Ориентация EXIF, вписано в 1152×900 без обрезки, JPEG q87; без ретуши.",
+      "originalName": "File:Central childrens park (park Horkaha, Minsk) p17.jpg",
+      "coordinates": [
+        53.904815,
+        27.575265
+      ],
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p17.jpg/960px-Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p17.jpg",
+      "sha256": "43b393b53c275c556abbe5e2a1171ec2453c48fa3c588e711280555c3e2e6cc6",
+      "dimensions": [
+        960,
+        640
+      ]
+    },
+    {
+      "photo": "gallery/gorky-alleys-84143164.jpg",
+      "title": "Кромка дорожки и металлическая ограда",
+      "caption": "На фото у набережной видны кромка мощения и низкая металлическая ограда. Это не фотография скамьи: её положение отдельно подтверждает открытая карта, её форма условна.",
+      "alt": "На фото у набережной видны кромка мощения и низкая металлическая ограда. Это не фотография скамьи: её положение отдельно подтверждает открытая карта, её форма условна.",
+      "source": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p03.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p03.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "year": "2019-11-16",
+      "processing": "Ориентация EXIF, вписано в 1152×900 без обрезки, JPEG q87; без ретуши.",
+      "originalName": "File:Central childrens park (park Horkaha, Minsk) p03.jpg",
+      "coordinates": [
+        53.903046,
+        27.569187
+      ],
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p03.jpg/960px-Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p03.jpg",
+      "sha256": "fc96c0c4ab11a4c72ac050cd1907d188b95c5e2076482821092af1594cb5ee16",
+      "dimensions": [
+        960,
+        640
+      ]
+    },
+    {
+      "photo": "gallery/gorky-alleys-84143232.jpg",
+      "title": "Линия деревьев вдоль аллеи",
+      "caption": "Ритм стволов и просвет в глубине парка; автор находится на другой аллее восточнее нашего пути.",
+      "alt": "Ритм стволов и просвет в глубине парка; автор находится на другой аллее восточнее нашего пути.",
+      "source": "https://commons.wikimedia.org/wiki/File:Central_childrens_park_(park_Horkaha,_Minsk)_p16.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p16.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "year": "2019-11-16",
+      "processing": "Ориентация EXIF, вписано в 1152×900 без обрезки, JPEG q87; без ретуши.",
+      "originalName": "File:Central childrens park (park Horkaha, Minsk) p16.jpg",
+      "coordinates": [
+        53.903618,
+        27.576697
+      ],
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p16.jpg/960px-Central_childrens_park_%28park_Horkaha%2C_Minsk%29_p16.jpg",
+      "sha256": "47fa1d806757b0438518fa81480549371a2f6b68819ee17163403ccf56d0e37e",
+      "dimensions": [
+        960,
+        640
+      ]
+    },
+    {
+      "photo": "gallery/gorky-alleys-planetarium-orientir.jpg",
+      "title": "Ориентир: башня над деревьями",
+      "alt": "Ветки деревьев и верх обсерватории в парке Горького.",
+      "caption": "За ветвями в центре видна верхняя площадка обсерватории. Снято с другой дорожки, до модернизации; направление развилки устанавливает карта.",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Observatory_04.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "credit": "Andrej Hurynovič",
+      "year": "2021-04-04",
+      "processing": "Пропорционально уменьшено, JPEG; без дорисовки, кадрирования и удаления предметов.",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/be/Minsk_Observatory_04.png",
+      "originalSha256": "2203988c3b8ae64fda79b4d6ccbb9f4b45c1ef9c9df20feb526d2bb78d6fd5df",
+      "derivativeSha256": "5e89416e0488a922c790318b692be9c1ca48cca1574879ee33972a62cddf3cae",
+      "sha256": "5e89416e0488a922c790318b692be9c1ca48cca1574879ee33972a62cddf3cae",
+      "dimensions": [
+        825,
+        1100
+      ]
+    },
+    {
+      "photo": "gallery/gorky-alleys-wheel-orientir.jpg",
+      "title": "Колесо над кронами",
+      "caption": "Над деревьями слева поднимаются кабины и красно-жёлтый обод. Это вид самого колеса с другой, точно не установленной автором точки, а не фото развилки.",
+      "alt": "Колесо обозрения над зелёными кронами парка.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Minsk.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ferris_wheel_in_Minsk.jpg",
+      "credit": "texx1978",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "year": "2013-06-01",
+      "processing": "Ориентация EXIF, уменьшение до 1152 px, JPEG q88; без кадрирования, подписей и ретуши.",
+      "dimensions": [
+        1152,
+        658
+      ],
+      "sha256": "ac89d64eca248dfde7fc8498409cab87d5759df14321dc2f51467d3c5eacfee6",
+      "originalSha256": "fdbbd5f60fbcb33d9ad7c541729aed4e4e597eb23d0f21c7a755b9c17d9ad90c"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Подход к парку со стороны Свислочи, 04:30–05:10 · нужна сеть",
+      "publisher": "Успеть всё (@uspet-vsyo), издатель YouTube",
+      "url": "https://www.youtube.com/watch?v=aOnGLDloy5g&t=270s"
+    },
+    {
+      "title": "Вход и ночная дорожка, 00:00–00:50 · нужна сеть",
+      "publisher": "Dr. Zucchini, 04.01.2026 (UTC), YouTube",
+      "url": "https://www.youtube.com/watch?v=3tMb52QAyJk&t=0s"
+    },
+    {
+      "title": "Парковые скамьи и дорожка к колесу, 08:20–08:40 · нужна сеть",
+      "publisher": "Dr. Zucchini, 25.10.2025 (UTC), YouTube",
+      "url": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=500s"
+    },
+    {
+      "title": "Купол у дорожки и обсерватория, 10:20–11:00 · нужна сеть",
+      "publisher": "Dr. Zucchini, 25.10.2025 (UTC), YouTube",
+      "url": "https://www.youtube.com/watch?v=GMirjA6CvDI&t=620s"
+    }
+  ]
+}
