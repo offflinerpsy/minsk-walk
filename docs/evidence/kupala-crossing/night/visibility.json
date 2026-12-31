@@ -1,0 +1,149 @@
+[
+  {
+    "view": "circus curb — waiting",
+    "sameCameraAndTime": true,
+    "kerb": {
+      "pixels": 145852,
+      "bbox": [
+        0,
+        3,
+        1279,
+        576
+      ],
+      "meanRGBonVisiblePixels": [
+        45.1,
+        57.4,
+        79.3
+      ],
+      "maxChannelDelta": 138
+    },
+    "paint": {
+      "pixels": 4040,
+      "bbox": [
+        8,
+        3,
+        1264,
+        575
+      ],
+      "meanRGBonVisiblePixels": [
+        63.24,
+        74.2,
+        91.49
+      ],
+      "maxChannelDelta": 66
+    },
+    "walker": {
+      "pixels": 18075,
+      "bbox": [
+        54,
+        156,
+        1268,
+        575
+      ],
+      "meanRGBonVisiblePixels": [
+        34.03,
+        24.85,
+        23.84
+      ],
+      "maxChannelDelta": 128
+    }
+  },
+  {
+    "view": "park curb — waiting",
+    "sameCameraAndTime": true,
+    "kerb": {
+      "pixels": 232539,
+      "bbox": [
+        0,
+        4,
+        1279,
+        701
+      ],
+      "meanRGBonVisiblePixels": [
+        44.5,
+        57.03,
+        78.68
+      ],
+      "maxChannelDelta": 142
+    },
+    "paint": {
+      "pixels": 3628,
+      "bbox": [
+        4,
+        22,
+        1261,
+        701
+      ],
+      "meanRGBonVisiblePixels": [
+        61.63,
+        73.7,
+        91.65
+      ],
+      "maxChannelDelta": 60
+    },
+    "walker": {
+      "pixels": 21387,
+      "bbox": [
+        0,
+        3,
+        1264,
+        701
+      ],
+      "meanRGBonVisiblePixels": [
+        18.88,
+        25.05,
+        39.33
+      ],
+      "maxChannelDelta": 122
+    }
+  },
+  {
+    "view": "side — people crossing",
+    "sameCameraAndTime": true,
+    "kerb": {
+      "pixels": 1705,
+      "bbox": [
+        471,
+        418,
+        1238,
+        508
+      ],
+      "meanRGBonVisiblePixels": [
+        52.49,
+        60.68,
+        78.29
+      ],
+      "maxChannelDelta": 130
+    },
+    "paint": {
+      "pixels": 4659,
+      "bbox": [
+        0,
+        97,
+        1279,
+        768
+      ],
+      "meanRGBonVisiblePixels": [
+        59.18,
+        70.35,
+        88.64
+      ],
+      "maxChannelDelta": 61
+    },
+    "walker": {
+      "pixels": 6907,
+      "bbox": [
+        36,
+        206,
+        920,
+        563
+      ],
+      "meanRGBonVisiblePixels": [
+        27.71,
+        27.38,
+        34.13
+      ],
+      "maxChannelDelta": 85
+    }
+  }
+]

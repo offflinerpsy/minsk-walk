@@ -1,3 +1,4 @@
+import { at as crossingPoint, length as crossingSpan } from './additions/kupala-crossing-logic.js'
 import { paintCurbs } from './curbs.js'
 import { shadeStreet } from './paving.js'
 import { city, R, rand, clamp, inRiver, blockedSurface, passages, islandSpan, spanWidth } from './geo.js'
@@ -87,6 +88,9 @@ function lanes(c, roads, x, z, r) {
   }
   for (const [a, b] of city.crossings) {
     if (Math.abs(a - x) > r || Math.abs(b - z) > r) continue
+    // Here the 2026 approach shows a dashed boundary, not a solid field of zebra stripes.
+    // The two local signs and kerbs are rendered by the crossing module.
+    if (Math.hypot(a-636.377,b-299.519)<0.4 || Math.hypot(a-627.875,b-290.148)<0.4) continue
     let best = 1.6,
       heading,
       width
@@ -196,6 +200,18 @@ export function paint(c, x, z, r, detail, planted) {
     paintCurbs(c, roads, x, z, r)
     shadeStreet(c, x, z, r)
     lanes(c, paths, x, z, r + 14)
+  }
+  if(detail && Math.abs(x-631)<r+18 && Math.abs(z-294)<r+18){
+    // The generic road-width brush otherwise paints a second, false asphalt
+    // lane and its white stripe between the verified sidewalk and the mapped kerb.
+    // Alter only the short approach, feathering across rather than widening the road.
+    for(const [u,v] of [[-8,0],[crossingSpan,crossingSpan+6]]){
+      const q=[crossingPoint(u,-7.8),crossingPoint(v,-7.8),crossingPoint(v,7.8),crossingPoint(u,7.8)]
+      const ends=[crossingPoint((u+v)/2,-7.8),crossingPoint((u+v)/2,7.8)].flat()
+      const brush=c.createLinearGradient(...ends);
+      for(const [stop,opacity] of [[0,0],[.15,1],[.85,1],[1,0]])brush.addColorStop(stop,'rgba(195,184,167,'+opacity+')')
+      area(c,[q.flat()],brush)
+    }
   }
   if (detail) tracks(c, rails, close)
   for (const b of city.buildings)

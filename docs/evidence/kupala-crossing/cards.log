@@ -1,0 +1,61 @@
+[1229/125006.766096:INFO:CONSOLE:4711] "KUPALA_PHASE 0", source: file:///tmp/kupala-crossing-draw-WZ4wCc/draw.html (4711)
+visits/kupala-crossing-1.webp 62104
+visits/kupala-crossing-2.webp 60926
+visits/kupala-crossing-3.webp 55858
+visits/kupala-crossing-4.webp 94534
+visits/kupala-crossing-5.webp 105212
+visits/kupala-crossing-6.webp 105374
+trail/kupala-crossing-walk-4.webp 101528
+views/kupala-crossing.jpg 162107
+street/kupala-crossing.jpg 116186
+measured cycle frame cycle-0
+measured cycle frame cycle-10
+measured cycle frame cycle-22
+measured cycle frame cycle-51
+measured cycle frame cycle-80
+measured cycle frame cycle-90
+measured cycle frame cycle-102
+measured cycle frame cycle-131
+surface-control grip-0-0
+surface-control grip-0-1
+surface-control grip-0-2
+surface-control grip-0-3
+[1229/125204.087224:INFO:CONSOLE:4711] "KUPALA_PHASE_DONE 0", source: file:///tmp/kupala-crossing-draw-WZ4wCc/draw.html (4711)
+[1229/125204.087244:INFO:CONSOLE:4711] "KUPALA_PHASE 1", source: file:///tmp/kupala-crossing-draw-WZ4wCc/draw.html (4711)
+visits/kupala-crossing-1-dusk.webp 51088
+visits/kupala-crossing-2-dusk.webp 42142
+visits/kupala-crossing-3-dusk.webp 40074
+visits/kupala-crossing-4-dusk.webp 60096
+visits/kupala-crossing-5-dusk.webp 65510
+visits/kupala-crossing-6-dusk.webp 64962
+trail/kupala-crossing-walk-4-dusk.webp 61462
+dusk/views/kupala-crossing.jpg 133898
+dusk/street/kupala-crossing.jpg 104159
+surface-control grip-1-0
+surface-control grip-1-1
+surface-control grip-1-2
+surface-control grip-1-3
+[1229/125247.748819:INFO:CONSOLE:4711] "KUPALA_PHASE_DONE 1", source: file:///tmp/kupala-crossing-draw-WZ4wCc/draw.html (4711)
+[1229/125247.748832:INFO:CONSOLE:4711] "KUPALA_PHASE 2", source: file:///tmp/kupala-crossing-draw-WZ4wCc/draw.html (4711)
+visits/kupala-crossing-1-night.webp 34820
+visits/kupala-crossing-2-night.webp 30534
+visits/kupala-crossing-3-night.webp 29620
+visits/kupala-crossing-4-night.webp 40154
+visits/kupala-crossing-5-night.webp 39696
+visits/kupala-crossing-6-night.webp 32410
+trail/kupala-crossing-walk-4-night.webp 35908
+night/views/kupala-crossing.webp 55512
+night/street/kupala-crossing.webp 33530
+night repeat noct-0-scene
+night repeat noct-0-walker
+night repeat noct-0-kerb
+night repeat noct-0-paint
+night repeat noct-1-scene
+night repeat noct-1-walker
+night repeat noct-1-kerb
+night repeat noct-1-paint
+night repeat noct-2-scene
+night repeat noct-2-walker
+night repeat noct-2-kerb
+night repeat noct-2-paint
+[1229/125352.201104:INFO:CONSOLE:4711] "KUPALA_PHASE_DONE 2", source: file:///tmp/kupala-crossing-draw-WZ4wCc/draw.html (4711)

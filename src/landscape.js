@@ -1,4 +1,5 @@
 import { installCurbs, roadHeight } from './curbs.js'
+import { entranceBandShader } from './additions/kupala-entrance.js'
 import { cutStairs } from './underpassTerrain.js'
 import { installUnderpasses } from './underpassModel.js'
 import { promenade, spill, deckSpill } from './leafLight.js'
@@ -43,6 +44,9 @@ function terrain(scene, image, planted, night, wash) {
   uniform vec2 focus;
   uniform sampler2D nearby,lampMap; uniform float nightGlow;
   float grain(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+  // Same classified lawn as the map painter. This shades the existing edge;
+  // it neither invents lawn patches nor moves the pavement.
+  float kupalaLawn(vec3 c){return smoothstep(0.,.035,min(c.g-c.r*1.15,c.g-c.b*1.32));}
   float patches(vec2 p){
    vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
    return mix(mix(grain(i),grain(i+vec2(1,0)),f.x),mix(grain(i+vec2(0,1)),grain(i+1.),f.x),f.y);
@@ -67,7 +71,20 @@ function terrain(scene, image, planted, night, wash) {
     bool avenue=abs(av.y+632.)<53. && m.x>-710. && m.x<550.;
     bool town=abs(m.x)<235. && abs(m.y+145.)<290.;
     vec2 road=avenue ? av : town ? mat2(.953,.303,-.303,.953)*m : m;
+    // In #75 align sidewalk joints with the mapped avenue rather than the world axes.
+    // World coordinates in the texture have north-positive Y, unlike scene +Z south.
+    vec2 kc=vec2(m.x-638.74854,-m.y-302.13498);
+    bool kupala=abs(kc.x)<58. && abs(kc.y)<68.;
+    if(kupala) road=vec2(dot(kc,vec2(.741,-.671)),dot(kc,vec2(-.671,-.741)));
     vec2 pixel=max(fwidth(road),vec2(.0001));
+    if(kupala && road.y>24. && road.y<63. && abs(road.x)<32. && rad<.375 && nearFactor>.001){
+      vec2 q=uv+.5,dx=vec2(.20/256.,0.),dy=dx.yx;
+      float grass=kupalaLawn(col);
+      float nextGrass=max(max(kupalaLawn(texture2D(nearby,q+dx).rgb),kupalaLawn(texture2D(nearby,q-dx).rgb)),
+                          max(kupalaLawn(texture2D(nearby,q+dy).rgb),kupalaLawn(texture2D(nearby,q-dy).rgb)));
+      float joint=(1.-grass)*nextGrass*nearFactor*(1.-smoothstep(.06,.24,max(pixel.x,pixel.y)));
+      diffuseColor.rgb*=mix(vec3(1.),vec3(.84,.83,.78),joint);
+    }
     float grit=(grain(floor(m*85.))-.5)*(1.-smoothstep(.01,.058,max(pixel.x,pixel.y)));
     float speck=patches(m*2.)-.5,wear=patches(m*.26)-.5;
     diffuseColor.rgb*=1.+.095*wear+.05*speck+nearFactor*.15*grit;
@@ -75,7 +92,7 @@ function terrain(scene, image, planted, night, wash) {
       float blades=grain(floor(m*vec2(72.,31.)))-.5;
       diffuseColor.rgb*=vec3(.84,.94,1.08)*(1.+.36*wear+.17*speck+nearFactor*.51*blades);
     }else if(col.r>.29&&col.r>col.b*1.14){
-      vec2 size=avenue ? vec2(.30,.20) : town ? vec2(.215,.125) : vec2(.54,.27);
+      vec2 size=kupala ? vec2(.48,.24) : avenue ? vec2(.30,.20) : town ? vec2(.215,.125) : vec2(.54,.27);
       vec2 tile=road/size;
       tile.x+=mod(floor(tile.y),2.)*.5;
       vec2 gap=abs(fract(tile+.5)-.5)*size;
@@ -96,6 +113,14 @@ function terrain(scene, image, planted, night, wash) {
       diffuseColor.rgb*=mix(vec3(1.),stone,nearFactor);
     }else{
       if(col.r<.295)diffuseColor.rgb*=.94+.12*wear+nearFactor*(.34*grit+.12*speck);
+      if(kupala && col.r<.265){
+        // Irregular aggregate at millimetres and metres; no repeating road photograph.
+        float aggregate=patches(road*17.4)-.5;
+        float resolved=1.-smoothstep(.013,.061,max(pixel.x,pixel.y));
+        float chips=smoothstep(.68,.95,grain(floor(road*56.)))-.12;
+        float chipFade=1.-smoothstep(.005,.026,max(pixel.x,pixel.y));
+        diffuseColor.rgb*=1.+nearFactor*(.16*aggregate*resolved+.10*chips*chipFade+.07*patches(road*vec2(.31,.83))-.035);
+      }
       // Recover the thin paint edge from the filtered local map. Let the
       // mipmaps take over at grazing angles and at the edge of the patch.
       if((avenue||town)&&col.r>.155){
@@ -105,6 +130,7 @@ function terrain(scene, image, planted, night, wash) {
         diffuseColor.rgb=mix(diffuseColor.rgb,line*(1.+.15*grit+.09*speck),coverage*nearFactor*.87);
       }
     }
+    ${entranceBandShader}
   `,
       )
   }

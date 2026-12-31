@@ -1,5 +1,5 @@
 import { PerspectiveCamera, Vector3 } from 'three'
-import { ground } from './geo.js'
+import { ground, surface } from './geo.js'
 
 // View numbers match the public ?angle= links. By default the pin sits on
 // the destination's sightline target. A door can also lead to a room behind it.
@@ -45,13 +45,15 @@ export const locations = {
     ],
   },
 }
-const point = ([x, z, h]) => new Vector3(x, ground(x, z) + h, z)
-export function stillLens(pose) {
-  // Match the postcards rendered by world.js, including the ground height
-  // under each end of the sightline.
+const point = ([x, z, h], heightAt = ground) => new Vector3(x, heightAt(x, z) + h, z)
+export function stillLens(pose, visitId) {
+  // The crossing postcards use world.js's walking surface (including the
+  // step). Only the sightline's endpoints change datum: the explicit marker
+  // anchor remains measured from raw ground in projectSpot.
+  const heightAt = visitId === 'kupala-crossing' ? surface : ground
   const c = new PerspectiveCamera(55, 1.6, 0.18, 1370)
-  c.position.copy(point(pose))
-  c.lookAt(point(pose.slice(3)))
+  c.position.copy(point(pose, heightAt))
+  c.lookAt(point(pose.slice(3), heightAt))
   c.updateMatrixWorld()
   return c
 }
@@ -59,14 +61,19 @@ export function projectSpot(v, spot, camera) {
   return point(spot.at ?? v.views[(spot.via ?? spot.to) - 1].pose.slice(3)).project(camera)
 }
 
-export function placeSpots(host, v, index, camera, choose) {
+export function placeSpots(host, v, index, camera, choose, compare) {
   host.replaceChildren()
-  const spots = locations[v.id]?.[index + 1]
+  const own=v.views[index].spot
+  const spots = own ? [{ ...own, to: index+1, compare:true }] : locations[v.id]?.[index + 1]
   if (!spots) return
-  const lens = camera ?? stillLens(v.views[index].pose)
+  const lens = camera ?? stillLens(v.views[index].pose, v.id)
   lens.updateMatrixWorld()
-  const width = host.clientWidth,
-    height = host.clientHeight
+  // The static image's contained rectangle can have fractional CSS height.
+  // Keep the crossing postcard projection aligned with that actual rectangle,
+  // not the rounded clientHeight (362.90625 → 363 at 390×844).
+  const bounds = !camera && v.id === 'kupala-crossing' ? host.getBoundingClientRect() : null
+  const width = bounds?.width ?? host.clientWidth,
+    height = bounds?.height ?? host.clientHeight
   const w = camera ? width : Math.min(width, height * 1.6)
   const h = camera ? height : w / 1.6
   const used = []
@@ -83,11 +90,13 @@ export function placeSpots(host, v, index, camera, choose) {
     b.style.left = x + 'px'
     b.style.top = y + 'px'
     b.dataset.spot = s.to
-    b.setAttribute('aria-label', s.label + ' · ' + v.views[s.to - 1].title)
+    if(s.compare)b.dataset.spotAction='compare'
+    if (s.labelSide === 'above') b.dataset.labelSide = 'above'
+    b.setAttribute('aria-label', s.label + ' · ' + (s.compare ? 'показать деталь и фото' : v.views[s.to - 1].title))
     const label = document.createElement('span')
     label.textContent = s.label
     b.append(label)
-    b.onclick = () => choose(s.to - 1)
+    b.onclick = () => s.compare ? compare(s.label) : choose(s.to - 1)
     host.append(b)
     used.push({ x, y })
   }

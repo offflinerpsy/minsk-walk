@@ -1,0 +1,65 @@
+{
+  "scope": "Displayed sRGB, not a physical light meter. Two lateral strips exclude the standing avatars and the marking. Same eye pose, real 6 s night render.",
+  "checks": [
+    {
+      "view": 2,
+      "samples": {
+        "apron": {
+          "n": 112,
+          "screenBounds": [
+            362,
+            436,
+            914,
+            506
+          ],
+          "p10": 55.98,
+          "median": 57.11,
+          "p90": 57.4
+        },
+        "road": {
+          "n": 112,
+          "screenBounds": [
+            491,
+            317,
+            787,
+            348
+          ],
+          "p10": 31.67,
+          "median": 35.95,
+          "p90": 41.7
+        }
+      },
+      "apronMinusRoadMedian": 21.16
+    },
+    {
+      "view": 3,
+      "samples": {
+        "apron": {
+          "n": 112,
+          "screenBounds": [
+            304,
+            455,
+            982,
+            549
+          ],
+          "p10": 55.96,
+          "median": 56.11,
+          "p90": 56.87
+        },
+        "road": {
+          "n": 112,
+          "screenBounds": [
+            474,
+            295,
+            806,
+            330
+          ],
+          "p10": 41.58,
+          "median": 42.58,
+          "p90": 46.15
+        }
+      },
+      "apronMinusRoadMedian": 13.53
+    }
+  ]
+}

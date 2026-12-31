@@ -1,0 +1,158 @@
+{
+  "baseline": "62e7749b0887bf4d008e8c3520f96878db1c4c8f",
+  "buildSHA256": "73e1304be467d20d56ba682095eb90f2281933619798a87dab668b2dce55a3c9",
+  "anchorWorld": [
+    628.8124072,
+    6.738988838366849,
+    262.5756812
+  ],
+  "cameraPose": [
+    626,
+    258.27,
+    1.77,
+    629.491,
+    262.155,
+    0.47
+  ],
+  "eyeDatumDiff": 0.00529279999999499,
+  "targetDatumDiff": 0.08676838720001001,
+  "note": "No field photo of exact riser; this certifies local geometry/optical projection only. WebGL UI not exercised.",
+  "results": [
+    {
+      "viewport": [
+        390,
+        844,
+        1
+      ],
+      "profile": "actual static browser CSS center + exact local crossing mesh raycast",
+      "stage": [
+        390,
+        362.90625
+      ],
+      "client": [
+        390,
+        363
+      ],
+      "center": [
+        229,
+        202
+      ],
+      "first": {
+        "object": "single-park-step",
+        "material": 1,
+        "faceIndex": 5,
+        "world": [
+          628.8167135676483,
+          6.750075820398781,
+          262.5719629018908
+        ],
+        "distance": 5.449408884552882,
+        "anchorOffset": 0.012461609596174471
+      },
+      "orientationReturn": true,
+      "actualPhotoSHA": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2"
+    },
+    {
+      "viewport": [
+        390,
+        844,
+        1
+      ],
+      "profile": "WebGL lens math only (not live UI)",
+      "stage": [
+        390,
+        362.90625
+      ],
+      "client": [
+        390,
+        363
+      ],
+      "center": [
+        234,
+        205
+      ],
+      "first": {
+        "object": "single-park-step",
+        "material": 1,
+        "faceIndex": 5,
+        "world": [
+          628.8093868532552,
+          6.745516337639688,
+          262.57828905176325
+        ],
+        "distance": 5.452135337072485,
+        "anchorOffset": 0.007650596841750859
+      },
+      "orientationReturn": "not run",
+      "actualPhotoSHA": null
+    },
+    {
+      "viewport": [
+        1350,
+        875,
+        1
+      ],
+      "profile": "actual static browser CSS center + exact local crossing mesh raycast",
+      "stage": [
+        918,
+        875
+      ],
+      "client": [
+        918,
+        875
+      ],
+      "center": [
+        540,
+        487
+      ],
+      "first": {
+        "object": "single-park-step",
+        "material": 1,
+        "faceIndex": 5,
+        "world": [
+          628.8092560739866,
+          6.7384337265479095,
+          262.578401971308
+        ],
+        "distance": 5.454510994920903,
+        "anchorOffset": 0.004200040570565937
+      },
+      "orientationReturn": true,
+      "actualPhotoSHA": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2"
+    },
+    {
+      "viewport": [
+        1350,
+        875,
+        1
+      ],
+      "profile": "WebGL lens math only (not live UI)",
+      "stage": [
+        918,
+        875
+      ],
+      "client": [
+        918,
+        875
+      ],
+      "center": [
+        550,
+        494
+      ],
+      "first": {
+        "object": "single-park-step",
+        "material": 1,
+        "faceIndex": 5,
+        "world": [
+          628.81428484568,
+          6.734687632102388,
+          262.57405994817174
+        ],
+        "distance": 5.454923756055743,
+        "anchorOffset": 0.004965318330153233
+      },
+      "orientationReturn": "not run",
+      "actualPhotoSHA": null
+    }
+  ]
+}

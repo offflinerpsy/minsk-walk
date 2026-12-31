@@ -1,3 +1,4 @@
+import { permittedDistance, safeSeekDistance } from './additions/kupala-crossing-logic.js'
 import { icon } from './icons.js'
 import { clamp } from './geo.js'
 import { oldTown } from './trail.js'
@@ -5,7 +6,7 @@ import { oldTown } from './trail.js'
 const $ = (id) => document.getElementById(id)
 const metres = (n) => Math.round(n).toLocaleString('ru-RU') + ' м'
 const rates = [1, 2, 4, 8]
-export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before, after }) {
+export function walkPanel({ getWorld, map, openPhoto, changePlace, night, dusk, before, after }) {
   const panel = $('trailPanel')
   let track = oldTown,
     { stops, nearest, ahead, length, sample, advance, trailView, upcoming } = track
@@ -35,6 +36,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       return active
     },
     position: () => ({ d, dir }),
+    snapshot: () => ({ d, dir, look: look && { ...look }, stopIndex: atStop ? stops.indexOf(atStop) : -1, pan }),
     start,
     leave,
     visit,
@@ -62,6 +64,10 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
   }
   play.onclick = toggle
   bar.oninput = () => seek(Number(bar.value))
+  function placeWalker(world, pose) {
+    if(track.key==='kupala-crossing')world.crossingPedestrian?.(pose)
+    world.walkAt(pose)
+  }
   function setTrack(next) {
     track = next
     ;({ stops, nearest, ahead, length, sample, advance, trailView, upcoming } = track)
@@ -77,7 +83,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
       $('trailMarks').append(mark)
     }
   }
-  function start(id, back = false, distance = null, next = oldTown) {
+  function start(id, back = false, distance = null, next = oldTown, snapshot = null) {
     if (active) leave()
     setTrack(next)
     before()
@@ -89,14 +95,24 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     speed.setAttribute('aria-label', 'Скорость · 1×')
     panel.hidden = false
     map.follow(player)
-    if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance)
-    else visit(stops.find((s) => s.id === id) ?? stops[0])
-    if (d === forwardEnd()) dir *= -1
+    if (snapshot) {
+      d = clamp(snapshot.d, 0, length)
+      atStop = stops[snapshot.stopIndex] ?? (!getWorld() ? nearest(d) : null)
+      look = snapshot.look || trailView(d, dir, null, 0, atStop)
+      pan = snapshot.pan
+      if (getWorld()) placeWalker(getWorld(),look)
+      else still()
+    } else {
+      if (getWorld() && Number.isFinite(distance) && distance >= 0 && distance <= length) seek(distance, true)
+      else visit(stops.find((s) => s.id === id) ?? stops[0])
+      if (d === forwardEnd()) dir *= -1
+    }
     refresh(true)
+    if (snapshot && getWorld()) map.update(look.x, look.z, look.heading, topic.point, true)
     last = performance.now()
     raf = requestAnimationFrame(tick)
   }
-  function leave() {
+  function leave({retainCrossing=false} = {}) {
     if (!active) return
     active = false
     playing = false
@@ -104,6 +120,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     panel.hidden = true
     document.body.classList.remove('walking')
     map.follow(null)
+    if(!retainCrossing&&track.key==='kupala-crossing')getWorld()?.crossingPedestrian?.(null)
     getWorld()?.reset()
     after(nearest(d).point)
     topic = null
@@ -120,7 +137,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     atStop = near
     const [x, z] = sample(d)
     const pose = trailView(d, dir, null, 0, near)
-    $('still').src = ASSETS[track.frame(near) + (night() ? '-night' : '') + '.webp']
+    $('still').src = ASSETS[track.frame(near) + (night() ? '-night' : dusk() && ASSETS[track.frame(near)+'-dusk.webp'] ? '-dusk' : '') + '.webp']
     $('still').alt = near.point.title
     $('softMat').hidden = false
     $('softMat').src = $('still').src
@@ -130,20 +147,24 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
   function visit(stop) {
     seek(stop.at)
   }
-  function seek(distance) {
+  function seek(distance, cold=false) {
     if (!active) return
     playing = false
     dwell = 0
     pan = false
     focused = 0
-    d = clamp(distance, 0, length)
+    const world = getWorld()
+    const requested = clamp(distance, 0, length)
+    d = track.key==='kupala-crossing'&&world ? safeSeekDistance(requested,cold?null:d,dir,track.marks) : requested
+    const held = requested!==d
     const near = nearest(d)
     atStop = Math.abs(near.at - d) < 3 || !getWorld() ? near : null
     if (atStop) d = atStop.at
     look = trailView(d, dir, null, 0, atStop)
     refresh(true)
-    if (getWorld()) {
-      getWorld().walkAt(look)
+    if (world) {
+      if(held) $('trailHint').textContent='На дороге нельзя выбрать точку ползунком. Чтобы перейти, нажмите «Идти».'
+      placeWalker(world,look)
       map.update(look.x, look.z, look.heading, topic.point, true)
     } else still()
   }
@@ -152,7 +173,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     pause()
     pan = false
     if (!atStop) look = trailView(d, dir, null, 0, null)
-    if (getWorld()) getWorld().walkAt(look)
+    if (getWorld()) placeWalker(getWorld(),look)
     map.update(look.x, look.z, look.heading, topic.point, true)
   }
   function step(n) {
@@ -184,7 +205,7 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
     }
     look.heading -= dx * 0.004
     look.pitch = clamp(look.pitch - dy * 0.004, -1.41, 1.41)
-    getWorld().walkAt(look)
+    placeWalker(getWorld(),look)
   }
   function tunnelHint(d, dir) {
     const enter = track.marks[dir === 1 ? track.from : track.to],
@@ -265,7 +286,9 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
         }
       } else if (playing) {
         const move = advance(d, dir, dt, rates[rate])
-        d = move.d
+        const allowed=track.key==='kupala-crossing'?permittedDistance(d,move.d,dir,track.marks,world.crossingClock?.() ?? now/1000):move.d
+        if(allowed!==move.d)move.arrived=null
+        d = allowed
         if (move.arrived) {
           atStop = move.arrived
           if (d === forwardEnd()) {
@@ -274,10 +297,11 @@ export function walkPanel({ getWorld, map, openPhoto, changePlace, night, before
           } else dwell = 7
         }
         refresh(!!move.arrived)
+        if (allowed !== move.d) $('trailHint').textContent = 'Ждём разрешающий сигнал перед краем проезжей части.'
       }
       if (!pan) {
         look = trailView(d, dir, look, dt, atStop)
-        world.walkAt(look)
+        placeWalker(world,look)
       }
       if (focused) focused = Math.max(0, focused - dt)
     }

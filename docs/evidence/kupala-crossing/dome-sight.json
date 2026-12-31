@@ -1,0 +1,56 @@
+{
+  "view": 5,
+  "eye": [
+    620.24742,
+    8.472453805384848,
+    238.14861
+  ],
+  "aim": [
+    710.51,
+    21.27376,
+    326.26
+  ],
+  "measuredSet": "All 2111 meshes of the actual arena replica accepted in PR #64, including the portico and street-side wings. Threshold 0.11 m from dome excludes attached ribs. Not an urban-occlusion or seasonal proof.",
+  "profiles": {
+    "390x844": {
+      "verticalFovDegrees": 97,
+      "assumedCanvasPixels": [
+        390,
+        844
+      ],
+      "grid": [
+        160,
+        160
+      ],
+      "rays": 25600,
+      "projectedSamples": 240,
+      "clearOfCircusForeground": 79,
+      "normalisedBounds": [
+        0.346875,
+        0.496875,
+        0.646875,
+        0.521875
+      ]
+    },
+    "1350x875": {
+      "verticalFovDegrees": 55,
+      "assumedCanvasPixels": [
+        1350,
+        875
+      ],
+      "grid": [
+        160,
+        160
+      ],
+      "rays": 25600,
+      "projectedSamples": 348,
+      "clearOfCircusForeground": 118,
+      "normalisedBounds": [
+        0.403125,
+        0.484375,
+        0.596875,
+        0.546875
+      ]
+    }
+  }
+}

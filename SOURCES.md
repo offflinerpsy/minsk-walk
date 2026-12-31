@@ -86,3 +86,7 @@
 **Видео**
 
 - [Ворота Минска · белорусские башни-близнецы](<https://www.youtube.com/watch?v=IyZkAa9t_qk>) · Андрей Захаренко · 2025
+
+## Переход от цирка к парку Янки Купалы
+
+[Карта, датированные фото и лицензии, свидетельства и ограничения](docs/kupala-crossing.md). Границы участка и рёбра с версиями: [OSM](data/kupala-crossing-osm.json), © OpenStreetMap contributors (ODbL).

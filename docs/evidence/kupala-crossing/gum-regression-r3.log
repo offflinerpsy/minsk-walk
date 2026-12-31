@@ -1,0 +1,26 @@
+2ae23cf9914f35428341ff453c0f3ad5879f58fe
+✔ Matrix SAT and stair exclusion with speed ×0.62 (2169.593325ms)
+ℹ {"factor":0.62,"frames":451,"comparisons":26010,"stairProbes":27180,"heldConflict":63,"greenFrames":[176,145]}
+✔ Matrix SAT and stair exclusion with speed ×1 (1852.038954ms)
+ℹ {"factor":1,"frames":451,"comparisons":47491,"stairProbes":38154,"heldConflict":24,"greenFrames":[177,174]}
+✔ Matrix SAT and stair exclusion with speed ×1.24 (1504.646622ms)
+ℹ {"factor":1.24,"frames":451,"comparisons":53763,"stairProbes":41418,"heldConflict":45,"greenFrames":[174,164]}
+✔ Recommendations take actual speed, follower gap and conflict occupancy (0.387968ms)
+✔ A slow admitted vehicle postpones conflicting green; deterministic multi-cycle replay (44.660459ms)
+ℹ {"fixture":"three vehicles","stepSeconds":0.1,"frames":4321,"starts":[{"axis":0,"seconds":0},{"axis":1,"seconds":19.8},{"axis":0,"seconds":37.800000000000004},{"axis":1,"seconds":62.400000000000006},{"axis":0,"seconds":80.4},{"axis":1,"seconds":105.10000000000001},{"axis":0,"seconds":123.10000000000001},{"axis":1,"seconds":147.70000000000002},{"axis":0,"seconds":165.70000000000002},{"axis":1,"seconds":190.4},{"axis":0,"seconds":208.4},{"axis":1,"seconds":233},{"axis":0,"seconds":251},{"axis":1,"seconds":275.7},{"axis":0,"seconds":293.7},{"axis":1,"seconds":318.3},{"axis":0,"seconds":336.3},{"axis":1,"seconds":361},{"axis":0,"seconds":379},{"axis":1,"seconds":403.6},{"axis":0,"seconds":421.6}],"conflictingOccupations":0,"unclearedAxisHeld":18,"permissiveAxis1":1400}
+✔ Slow walker really descends and climbs, never uses a surface crossing, and refuses either closed mouth (39.113794ms)
+ℹ [{"timeFactor":0.63,"completeSeconds":155.9499138408751,"samples":3669,"stairs":1760,"hall":1636,"offstage":142,"minFloor_m":11.12,"maxFloor_m":15.641920490287674},{"timeFactor":1,"completeSeconds":98.24844571975132,"samples":2312,"stairs":1108,"hall":1031,"offstage":141,"minFloor_m":11.12,"maxFloor_m":15.641558451998552},{"timeFactor":1.42,"completeSeconds":69.18904628151502,"samples":1628,"stairs":780,"hall":727,"offstage":142,"minFloor_m":11.12,"maxFloor_m":15.641093761613483}]
+✔ The slow walker body has support and headroom on actual stair instances (942.435434ms)
+ℹ {"rays":1875,"peakSupportResidual_mm":0,"headTests":908,"minFromHead_m":0.7830000345706942}
+✔ PR66: the visible upper tread still supports the walker across every sub-mm overlap (2602.957323ms)
+ℹ {"timed":9036,"edgeCases":3912,"joints":48,"maxClearanceError_mm":4.547473508864641e-13,"beforeMeshUnchanged":"d4d59e61f8d741216002b9e3f6eaf389bdbf4d4ea8ddc249c993523756d80b72"}
+✔ Both actual Shoes clear the GUM treads during stance and swing in both directions (3264.645479ms)
+ℹ {"vertices":86480,"edges":94000,"swing":{"supportFrames":940,"transferFeet":471,"minObservedCarryMm":61.99954492956472,"maxPlantedSlideMm":0}}
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12972.224495

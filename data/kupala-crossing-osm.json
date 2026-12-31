@@ -1,0 +1,543 @@
+{
+  "date": "2026-12-29",
+  "url": "https://api.openstreetmap.org/api/0.6/map?bbox=27.5645,53.9036,27.5681,53.9054",
+  "license": "ODbL-1.0 · © OpenStreetMap contributors",
+  "routeNodeIDs": [
+    13395050950,
+    1595007575,
+    3213448946,
+    2405704678,
+    12670255301,
+    1541942235,
+    1541942236,
+    12670255302,
+    378828526,
+    6472549563,
+    6472549564,
+    6472549565,
+    6472549562,
+    378828710
+  ],
+  "nodes": {
+    "13395050950": {
+      "wgs84": [
+        53.9046204,
+        27.5675423
+      ],
+      "xz": [
+        692.62911,
+        264.84948
+      ],
+      "version": 1,
+      "timestamp": "2025-12-22T12:40:37Z",
+      "tags": {}
+    },
+    "1595007575": {
+      "wgs84": [
+        53.9045125,
+        27.5673279
+      ],
+      "xz": [
+        678.54303,
+        276.85875
+      ],
+      "version": 2,
+      "timestamp": "2025-08-24T17:28:51Z",
+      "tags": {}
+    },
+    "3213448946": {
+      "wgs84": [
+        53.90444,
+        27.567151
+      ],
+      "xz": [
+        666.9207,
+        284.928
+      ],
+      "version": 18,
+      "timestamp": "2025-01-16T07:00:53Z",
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Янкі Купалы",
+        "name:be": "Янкі Купалы",
+        "name:ru": "Янки Купалы",
+        "operator": "ГП \"Столичный транспорт и связь\"",
+        "public_transport": "platform",
+        "ref:minsktrans": "15865",
+        "shelter": "yes",
+        "trolleybus": "yes"
+      }
+    },
+    "2405704678": {
+      "wgs84": [
+        53.9042487,
+        27.5667785
+      ],
+      "xz": [
+        642.44745,
+        306.21969
+      ],
+      "version": 3,
+      "timestamp": "2025-12-22T12:40:37Z",
+      "tags": {}
+    },
+    "12670255301": {
+      "wgs84": [
+        53.9042854,
+        27.5667222
+      ],
+      "xz": [
+        638.74854,
+        302.13498
+      ],
+      "version": 5,
+      "timestamp": "2026-01-24T10:14:56Z",
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "lowered"
+      }
+    },
+    "1541942235": {
+      "wgs84": [
+        53.9043089,
+        27.5666861
+      ],
+      "xz": [
+        636.37677,
+        299.51943
+      ],
+      "version": 15,
+      "timestamp": "2026-01-24T10:14:56Z",
+      "tags": {
+        "button_operated": "no",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "highway": "crossing",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "no"
+      }
+    },
+    "1541942236": {
+      "wgs84": [
+        53.9043931,
+        27.5665567
+      ],
+      "xz": [
+        627.87519,
+        290.14797
+      ],
+      "version": 15,
+      "timestamp": "2026-01-24T10:14:56Z",
+      "tags": {
+        "button_operated": "no",
+        "crossing": "traffic_signals",
+        "crossing:island": "no",
+        "highway": "crossing",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "no"
+      }
+    },
+    "12670255302": {
+      "wgs84": [
+        53.904448,
+        27.5664724
+      ],
+      "xz": [
+        622.33668,
+        284.0376
+      ],
+      "version": 5,
+      "timestamp": "2026-01-24T10:14:56Z",
+      "tags": {
+        "barrier": "kerb",
+        "kerb": "flush"
+      }
+    },
+    "378828526": {
+      "wgs84": [
+        53.9044783,
+        27.5664259
+      ],
+      "xz": [
+        619.28163,
+        280.66521
+      ],
+      "version": 5,
+      "timestamp": "2025-12-22T12:40:37Z",
+      "tags": {}
+    },
+    "6472549563": {
+      "wgs84": [
+        53.9046051,
+        27.566635
+      ],
+      "xz": [
+        633.0195,
+        266.55237
+      ],
+      "version": 2,
+      "timestamp": "2022-05-21T16:08:32Z",
+      "tags": {}
+    },
+    "6472549564": {
+      "wgs84": [
+        53.9046406,
+        27.5665852
+      ],
+      "xz": [
+        629.74764,
+        262.60122
+      ],
+      "version": 1,
+      "timestamp": "2019-05-14T12:13:44Z",
+      "tags": {}
+    },
+    "6472549565": {
+      "wgs84": [
+        53.9046473,
+        27.5665754
+      ],
+      "xz": [
+        629.10378,
+        261.85551
+      ],
+      "version": 1,
+      "timestamp": "2019-05-14T12:13:44Z",
+      "tags": {}
+    },
+    "6472549562": {
+      "wgs84": [
+        53.9047485,
+        27.566427
+      ],
+      "xz": [
+        619.3539,
+        250.59195
+      ],
+      "version": 1,
+      "timestamp": "2019-05-14T12:13:44Z",
+      "tags": {}
+    },
+    "378828710": {
+      "wgs84": [
+        53.9048603,
+        27.5664406
+      ],
+      "xz": [
+        620.24742,
+        238.14861
+      ],
+      "version": 3,
+      "timestamp": "2019-05-14T12:13:44Z",
+      "tags": {}
+    },
+    "13094863775": {
+      "wgs84": [
+        53.9047162,
+        27.5669635
+      ],
+      "xz": [
+        654.60195,
+        254.18694
+      ],
+      "version": 1,
+      "timestamp": "2025-08-24T17:28:51Z",
+      "tags": {
+        "highway": "street_lamp"
+      }
+    },
+    "13094863776": {
+      "wgs84": [
+        53.9045186,
+        27.5672388
+      ],
+      "xz": [
+        672.68916,
+        276.17982
+      ],
+      "version": 1,
+      "timestamp": "2025-08-24T17:28:51Z",
+      "tags": {
+        "highway": "street_lamp"
+      }
+    },
+    "13094863777": {
+      "wgs84": [
+        53.904476,
+        27.5664717
+      ],
+      "xz": [
+        622.29069,
+        280.9212
+      ],
+      "version": 1,
+      "timestamp": "2025-08-24T17:28:51Z",
+      "tags": {
+        "highway": "street_lamp"
+      }
+    },
+    "13094863778": {
+      "wgs84": [
+        53.9042969,
+        27.5667873
+      ],
+      "xz": [
+        643.02561,
+        300.85503
+      ],
+      "version": 1,
+      "timestamp": "2025-08-24T17:28:51Z",
+      "tags": {
+        "highway": "street_lamp"
+      }
+    },
+    "1179370613": {
+      "wgs84": [
+        53.9047037,
+        27.5667094
+      ],
+      "xz": [
+        637.90758,
+        255.57819
+      ],
+      "version": 7,
+      "timestamp": "2019-05-14T12:52:47Z",
+      "tags": {
+        "highway": "street_lamp"
+      }
+    },
+    "1597491543": {
+      "wgs84": [
+        53.9045779,
+        27.5662907
+      ],
+      "xz": [
+        610.39899,
+        269.57973
+      ],
+      "version": 5,
+      "timestamp": "2019-05-14T12:13:44Z",
+      "tags": {
+        "highway": "street_lamp"
+      }
+    },
+    "13481525319": {
+      "wgs84": [
+        53.9044316,
+        27.566631
+      ],
+      "xz": [
+        632.7567,
+        285.86292
+      ],
+      "version": 1,
+      "timestamp": "2026-01-24T10:14:56Z",
+      "tags": {
+        "highway": "traffic_signals",
+        "traffic_signals": "signal"
+      }
+    },
+    "13481525317": {
+      "wgs84": [
+        53.9040826,
+        27.5666628
+      ],
+      "xz": [
+        634.84596,
+        324.70662
+      ],
+      "version": 1,
+      "timestamp": "2026-01-24T10:14:56Z",
+      "tags": {
+        "highway": "traffic_signals",
+        "traffic_signals": "signal",
+        "traffic_signals:direction": "backward"
+      }
+    }
+  },
+  "ways": {
+    "1460497222": {
+      "version": 1,
+      "timestamp": "2025-12-22T12:40:37Z",
+      "tags": {
+        "check_date:surface": "2025-10-23",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "yes",
+        "smoothness": "good",
+        "surface": "paving_stones"
+      },
+      "nodes": [
+        13395050950,
+        1595007575,
+        3213448946,
+        2405704678,
+        1541942234
+      ]
+    },
+    "25484008": {
+      "version": 27,
+      "timestamp": "2026-01-24T10:14:56Z",
+      "tags": {
+        "footway": "crossing",
+        "highway": "footway",
+        "lit": "yes",
+        "smoothness": "good",
+        "surface": "asphalt"
+      },
+      "nodes": [
+        378828526,
+        12670255302,
+        1541942236,
+        1541942235,
+        12670255301,
+        2405704678
+      ]
+    },
+    "1460497230": {
+      "version": 1,
+      "timestamp": "2025-12-22T12:40:37Z",
+      "tags": {
+        "check_date:surface": "2025-10-23",
+        "footway": "sidewalk",
+        "highway": "footway",
+        "lit": "yes",
+        "surface": "paving_stones"
+      },
+      "nodes": [
+        378828526,
+        6472549563,
+        6472549561,
+        9759748159,
+        9759748161,
+        9759748156
+      ]
+    },
+    "689916467": {
+      "version": 2,
+      "timestamp": "2024-05-18T22:23:39Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "nodes": [
+        6472549564,
+        6472549563
+      ]
+    },
+    "689916468": {
+      "version": 6,
+      "timestamp": "2024-05-18T22:23:42Z",
+      "tags": {
+        "handrail": "no",
+        "highway": "steps",
+        "incline": "up",
+        "ramp": "no",
+        "step_count": "1",
+        "surface": "paving_stones"
+      },
+      "nodes": [
+        6472549565,
+        6472549564
+      ]
+    },
+    "689916466": {
+      "version": 2,
+      "timestamp": "2024-05-18T22:23:32Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "nodes": [
+        6472549562,
+        6472549565
+      ]
+    },
+    "689916464": {
+      "version": 3,
+      "timestamp": "2025-10-11T19:28:38Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "nodes": [
+        6472549560,
+        6472549562,
+        378828710,
+        6472549555
+      ]
+    },
+    "33337316": {
+      "version": 44,
+      "timestamp": "2026-07-14T06:11:09Z",
+      "tags": {
+        "bicycle": "use_sidepath",
+        "foot": "no",
+        "hgv": "no",
+        "highway": "primary",
+        "int_name": "praspiekt Niezaliežnasci",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "праспект Незалежнасці",
+        "name:be": "праспект Незалежнасці",
+        "name:be-tarask": "праспэкт Незалежнасьці",
+        "name:be-tarask:word_stress": "праспэ́кт Незале́жнасьці",
+        "name:ru": "проспект Независимости",
+        "oneway": "no",
+        "psv:lanes": "no|no|no|yes",
+        "ref": "М2",
+        "restriction:bicycle": "no_left_turn",
+        "shoulder": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "trolley_wire": "no"
+      },
+      "nodes": [
+        275066711,
+        1541942235,
+        6285804375,
+        275066701,
+        9132752737
+      ]
+    },
+    "691600812": {
+      "version": 18,
+      "timestamp": "2026-06-20T07:04:43Z",
+      "tags": {
+        "bicycle": "use_sidepath",
+        "foot": "no",
+        "hgv": "no",
+        "highway": "primary",
+        "int_name": "praspiekt Niezaliežnasci",
+        "lanes": "4",
+        "lit": "yes",
+        "maxspeed": "60",
+        "name": "праспект Незалежнасці",
+        "name:be": "праспект Незалежнасці",
+        "name:be-tarask": "праспэкт Незалежнасьці",
+        "name:be-tarask:word_stress": "праспэ́кт Незале́жнасьці",
+        "name:ru": "проспект Независимости",
+        "oneway": "yes",
+        "psv:lanes": "no|no|no|yes",
+        "ref": "М2",
+        "restriction:bicycle": "no_left_turn",
+        "shoulder": "no",
+        "smoothness": "good",
+        "surface": "asphalt",
+        "trolley_wire": "no",
+        "turn:lanes": "through|through|through|through;right"
+      },
+      "nodes": [
+        6490061093,
+        6285804894,
+        13481525319,
+        1541942236,
+        275066712
+      ]
+    }
+  }
+}

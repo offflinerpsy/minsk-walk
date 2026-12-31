@@ -1,0 +1,85 @@
+[
+  {
+    "id": "avenue",
+    "photo": "photos/kupala-crossing.jpg",
+    "author": "Unomano",
+    "date": "14 April 2018 (according to Exif data)",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Circus_in_Minsk.jpg",
+    "sourceSHA256": "ce57494bb98af38ac90d46f9b17db139680bb869d72deaa229711a80498d7147",
+    "originalDimensions": [
+      4048,
+      3036
+    ],
+    "processing": "resize; JPEG Q85; metadata omitted",
+    "result": [
+      1333,
+      1000
+    ],
+    "resultSHA256": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+    "source": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg"
+  },
+  {
+    "id": "kupala1",
+    "photo": "gallery/kupala-crossing-kupala1.jpg",
+    "author": "Дмитрий Ванькевич",
+    "date": "Taken on 29 June 2011",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B%2C_Minsk%2C_Belarus_-_panoramio_%281%29.jpg",
+    "sourceSHA256": "11f942e63a0698db3d7ea561b386c96b9f1060f85c54b36da7e35bdc569ea536",
+    "originalDimensions": [
+      1600,
+      900
+    ],
+    "processing": "resize; JPEG Q85; metadata omitted",
+    "result": [
+      1350,
+      759
+    ],
+    "resultSHA256": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg"
+  },
+  {
+    "id": "oblique",
+    "photo": "gallery/kupala-crossing-oblique.jpg",
+    "author": "Herbert wie",
+    "date": "2019-08-18",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+    "sourceSHA256": "a5a936564d45cc732406ef21a4feb3caf76cb791f606498ebd2e90230579994a",
+    "originalDimensions": [
+      2592,
+      1944
+    ],
+    "processing": "resize; JPEG Q85; metadata omitted",
+    "result": [
+      1333,
+      1000
+    ],
+    "resultSHA256": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
+    "source": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG"
+  },
+  {
+    "id": "park-path",
+    "photo": "gallery/kupala-crossing-park-path.jpg",
+    "author": "Gruszecki",
+    "date": "June 2010",
+    "license": "CC0 1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Kupala%2C_path.JPG",
+    "processing": "Масштабирование, JPEG, без кадрирования и ретуши.",
+    "result": [
+      640,
+      480
+    ],
+    "resultSHA256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb"
+  }
+]

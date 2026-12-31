@@ -1,0 +1,10 @@
+{
+  "sourceBuildSHA256": "4af79a30e00ce5150818333548a43c4c6585c3ef9cc657137d6b82356148552b",
+  "originalWideRunExitCode": 1,
+  "originalApplicationChecksCompleted": true,
+  "originalAfterChecksException": "AttributeError(\"'dict' object has no attribute 'close'\")",
+  "fixedBrowserClosed": true,
+  "fixtureType": "replayed exact fixed checkpoint loop with a real Chromium process; no WebGL re-render",
+  "engine": "159.0.8154.112",
+  "forwardAndReversePairs": 9
+}

@@ -1,0 +1,375 @@
+{
+  "base": "62e7749b0887bf4d008e8c3520f96878db1c4c8f",
+  "archiveSHA256": "7d069ab537e891aba8773877a0390e2ad7d3bf82baa7634af709e4c2a588f3f0",
+  "method": "Independent native Node and actual Three meshes; read numeric review intervals, no archive scripts executed. Baseline exact source and in-memory candidate.",
+  "results": [
+    {
+      "variant": "before",
+      "exact": [
+        {
+          "h": 0.7,
+          "a": 0.38,
+          "b": 0.43,
+          "total": 50,
+          "air": 50
+        },
+        {
+          "h": 0.7,
+          "a": 3.02,
+          "b": 3.075,
+          "total": 55,
+          "air": 55
+        },
+        {
+          "h": 0.7,
+          "a": 3.525,
+          "b": 3.73,
+          "total": 205,
+          "air": 205
+        },
+        {
+          "h": 0.7,
+          "a": 6.32,
+          "b": 6.375,
+          "total": 55,
+          "air": 55
+        },
+        {
+          "h": 0.7,
+          "a": 6.825,
+          "b": 7.03,
+          "total": 205,
+          "air": 205
+        },
+        {
+          "h": 0.7,
+          "a": 9.62,
+          "b": 9.675,
+          "total": 55,
+          "air": 55
+        },
+        {
+          "h": 0.06,
+          "a": 3.02,
+          "b": 3.025,
+          "total": 5,
+          "air": 5
+        },
+        {
+          "h": 0.06,
+          "a": 3.575,
+          "b": 3.73,
+          "total": 155,
+          "air": 155
+        },
+        {
+          "h": 0.06,
+          "a": 6.32,
+          "b": 6.325,
+          "total": 5,
+          "air": 5
+        },
+        {
+          "h": 0.06,
+          "a": 6.875,
+          "b": 7.03,
+          "total": 155,
+          "air": 155
+        },
+        {
+          "h": 0.06,
+          "a": 9.62,
+          "b": 9.625,
+          "total": 5,
+          "air": 5
+        }
+      ],
+      "full": [
+        {
+          "h": 0.06,
+          "total": 4950,
+          "air": 161,
+          "longestGapEstimateM": 0.154
+        },
+        {
+          "h": 0.13,
+          "total": 4950,
+          "air": 339,
+          "longestGapEstimateM": 0.20600000000000002
+        },
+        {
+          "h": 0.66,
+          "total": 4950,
+          "air": 312,
+          "longestGapEstimateM": 0.20600000000000002
+        },
+        {
+          "h": 0.7,
+          "total": 4950,
+          "air": 312,
+          "longestGapEstimateM": 0.20600000000000002
+        },
+        {
+          "h": 0.73,
+          "total": 4950,
+          "air": 312,
+          "longestGapEstimateM": 0.20600000000000002
+        }
+      ],
+      "postEnd": 10.184992215704114,
+      "postHalf": 0.28501128083835603,
+      "terminal": [
+        {
+          "s": 10.18,
+          "n": 0,
+          "pass": false,
+          "railBlocked": true
+        },
+        {
+          "s": 10.2,
+          "n": 0,
+          "pass": true,
+          "railBlocked": false
+        },
+        {
+          "s": 10.474,
+          "n": 0,
+          "pass": true,
+          "railBlocked": false
+        },
+        {
+          "s": 10.476,
+          "n": 0,
+          "pass": true,
+          "railBlocked": false
+        },
+        {
+          "s": 10.49,
+          "n": 0,
+          "pass": true,
+          "railBlocked": false
+        },
+        {
+          "s": 9.9,
+          "n": -0.574,
+          "pass": true,
+          "railBlocked": false
+        },
+        {
+          "s": 9.9,
+          "n": -0.576,
+          "pass": true,
+          "railBlocked": false
+        },
+        {
+          "s": 9.9,
+          "n": 0.574,
+          "pass": true,
+          "railBlocked": false
+        },
+        {
+          "s": 9.9,
+          "n": 0.576,
+          "pass": true,
+          "railBlocked": false
+        }
+      ],
+      "lastPass": 10.194999999999999,
+      "clearance": 0.010007784295885003,
+      "route": [
+        {
+          "count": 594,
+          "fail": 0
+        },
+        {
+          "count": 594,
+          "fail": 0
+        }
+      ]
+    },
+    {
+      "variant": "after",
+      "exact": [
+        {
+          "h": 0.7,
+          "a": 0.38,
+          "b": 0.43,
+          "total": 50,
+          "air": 0
+        },
+        {
+          "h": 0.7,
+          "a": 3.02,
+          "b": 3.075,
+          "total": 55,
+          "air": 0
+        },
+        {
+          "h": 0.7,
+          "a": 3.525,
+          "b": 3.73,
+          "total": 205,
+          "air": 0
+        },
+        {
+          "h": 0.7,
+          "a": 6.32,
+          "b": 6.375,
+          "total": 55,
+          "air": 0
+        },
+        {
+          "h": 0.7,
+          "a": 6.825,
+          "b": 7.03,
+          "total": 205,
+          "air": 0
+        },
+        {
+          "h": 0.7,
+          "a": 9.62,
+          "b": 9.675,
+          "total": 55,
+          "air": 0
+        },
+        {
+          "h": 0.06,
+          "a": 3.02,
+          "b": 3.025,
+          "total": 5,
+          "air": 0
+        },
+        {
+          "h": 0.06,
+          "a": 3.575,
+          "b": 3.73,
+          "total": 155,
+          "air": 0
+        },
+        {
+          "h": 0.06,
+          "a": 6.32,
+          "b": 6.325,
+          "total": 5,
+          "air": 0
+        },
+        {
+          "h": 0.06,
+          "a": 6.875,
+          "b": 7.03,
+          "total": 155,
+          "air": 0
+        },
+        {
+          "h": 0.06,
+          "a": 9.62,
+          "b": 9.625,
+          "total": 5,
+          "air": 0
+        }
+      ],
+      "full": [
+        {
+          "h": 0.06,
+          "total": 4950,
+          "air": 0,
+          "longestGapEstimateM": 0
+        },
+        {
+          "h": 0.13,
+          "total": 4950,
+          "air": 0,
+          "longestGapEstimateM": 0
+        },
+        {
+          "h": 0.66,
+          "total": 4950,
+          "air": 0,
+          "longestGapEstimateM": 0
+        },
+        {
+          "h": 0.7,
+          "total": 4950,
+          "air": 0,
+          "longestGapEstimateM": 0
+        },
+        {
+          "h": 0.73,
+          "total": 4950,
+          "air": 0,
+          "longestGapEstimateM": 0
+        }
+      ],
+      "postEnd": 10.184992215704114,
+      "postHalf": 0.28501128083835603,
+      "terminal": [
+        {
+          "s": 10.18,
+          "n": 0,
+          "pass": false,
+          "railBlocked": true
+        },
+        {
+          "s": 10.2,
+          "n": 0,
+          "pass": false,
+          "railBlocked": true
+        },
+        {
+          "s": 10.474,
+          "n": 0,
+          "pass": false,
+          "railBlocked": true
+        },
+        {
+          "s": 10.476,
+          "n": 0,
+          "pass": true,
+          "railBlocked": false
+        },
+        {
+          "s": 10.49,
+          "n": 0,
+          "pass": true,
+          "railBlocked": false
+        },
+        {
+          "s": 9.9,
+          "n": -0.574,
+          "pass": false,
+          "railBlocked": true
+        },
+        {
+          "s": 9.9,
+          "n": -0.576,
+          "pass": true,
+          "railBlocked": false
+        },
+        {
+          "s": 9.9,
+          "n": 0.574,
+          "pass": false,
+          "railBlocked": true
+        },
+        {
+          "s": 9.9,
+          "n": 0.576,
+          "pass": true,
+          "railBlocked": false
+        }
+      ],
+      "lastPass": 10.479999999999999,
+      "clearance": 0.29500778429588514,
+      "route": [
+        {
+          "count": 594,
+          "fail": 0
+        },
+        {
+          "count": 594,
+          "fail": 0
+        }
+      ]
+    }
+  ]
+}

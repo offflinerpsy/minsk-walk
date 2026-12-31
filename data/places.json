@@ -465,5 +465,29 @@
     "photoCollection": "https://commons.wikimedia.org/wiki/Category:Opera_and_Ballet_Theatre,_Minsk",
     "photoTitle": "Minsk ParizhskoyKommuny1 001 4213.jpg",
     "photoAlt": "Центральный вход, широкая лестница и ступенчатый силуэт Большого театра."
+  },
+  {
+    "id": "kupala-crossing",
+    "title": "Улица Янки Купалы: переход к парку",
+    "lat": 53.9043931,
+    "lon": 27.5665567,
+    "address": "Проспект Независимости, у пересечения с улицей Янки Купалы",
+    "district": "Центр Минска",
+    "aliases": [
+      "купала переход",
+      "переход у цирка",
+      "купаловский парк"
+    ],
+    "text": "Короткая прогулка от цирка через проспект к аллеям парка: два разных края перехода, две проезжие части и одна ступень уже на парковой стороне.",
+    "photo": "photos/kupala-crossing.jpg",
+    "photoAlt": "Цирк со стороны проспекта. Архивный общий вид, не фотография современного бордюра.",
+    "photoCredit": "Unomano · CC BY-SA 4.0",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sources": [
+      "https://www.openstreetmap.org/way/25484008",
+      "https://www.openstreetmap.org/way/689916468"
+    ],
+    "photoTitle": "Circus in Minsk"
   }
 ]

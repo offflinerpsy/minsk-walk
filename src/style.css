@@ -367,6 +367,16 @@ button.on,
   padding: 3px;
   border-radius: 33px;
 }
+/* On narrow repeated-stop route maps the rightmost numbered stop may
+   sit under the zoom controls. Leave the map transform unchanged. */
+@media (max-width: 600px) {
+  #atlas.repeatedStops #mapControls {
+    top: auto;
+    bottom: calc(var(--margin) + 20px);
+    translate: none;
+    flex-direction: row;
+  }
+}
 #zoom button,
 #mapControls button {
   height: 43px;
