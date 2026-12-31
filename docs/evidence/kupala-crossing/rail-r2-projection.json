@@ -1,0 +1,183 @@
+{
+  "method": "Actual model cameras in offline 1280×800 mode FOV55, 12 changed geometry AABBs, 5m shadow halo by max sun and local terrain, conservative reflection NDC halo, independent production addLife native matrix/colour/reveal hash comparisons.",
+  "projection": [
+    {
+      "changeBoxes": 12,
+      "localTerrainRange": [
+        5.4919482963345105,
+        6.436833377064034
+      ],
+      "maxCapHeight": 6.90111310713839,
+      "duskMaxProjectedLength": 4.145975056946035
+    },
+    {
+      "projection": [
+        {
+          "name": "visit-1",
+          "direct": false,
+          "shadow": false,
+          "reflection": false,
+          "reflectedShadow": false,
+          "minWaterM": 167.73115678834034
+        },
+        {
+          "name": "visit-2",
+          "direct": true,
+          "shadow": true,
+          "reflection": true,
+          "reflectedShadow": true,
+          "minWaterM": 174.7271780382383
+        },
+        {
+          "name": "visit-3",
+          "direct": false,
+          "shadow": false,
+          "reflection": false,
+          "reflectedShadow": false,
+          "minWaterM": 187.99214084444287
+        },
+        {
+          "name": "visit-4",
+          "direct": false,
+          "shadow": true,
+          "reflection": false,
+          "reflectedShadow": false,
+          "minWaterM": 192.52556822736466
+        },
+        {
+          "name": "visit-5",
+          "direct": true,
+          "shadow": true,
+          "reflection": false,
+          "reflectedShadow": true,
+          "minWaterM": 198.42909016274228
+        },
+        {
+          "name": "visit-6",
+          "direct": false,
+          "shadow": false,
+          "reflection": false,
+          "reflectedShadow": false,
+          "minWaterM": 198.42909016274228
+        },
+        {
+          "name": "trail/kupala-crossing-walk-1",
+          "direct": false,
+          "shadow": false,
+          "reflection": false,
+          "reflectedShadow": false,
+          "minWaterM": 167.73115678834034
+        },
+        {
+          "name": "trail/kupala-crossing-walk-2",
+          "direct": true,
+          "shadow": true,
+          "reflection": true,
+          "reflectedShadow": true,
+          "minWaterM": 174.7271780382383
+        },
+        {
+          "name": "trail/kupala-crossing-walk-3",
+          "direct": false,
+          "shadow": false,
+          "reflection": false,
+          "reflectedShadow": false,
+          "minWaterM": 187.99214084444287
+        },
+        {
+          "name": "trail/kupala-crossing-walk-4",
+          "direct": false,
+          "shadow": true,
+          "reflection": false,
+          "reflectedShadow": false,
+          "minWaterM": 188.6086746934587
+        },
+        {
+          "name": "trail/kupala-crossing-walk-5",
+          "direct": true,
+          "shadow": true,
+          "reflection": false,
+          "reflectedShadow": true,
+          "minWaterM": 198.42909016274228
+        },
+        {
+          "name": "main-air",
+          "direct": true,
+          "shadow": true,
+          "reflection": true,
+          "reflectedShadow": true,
+          "minWaterM": 192.9918888196417
+        },
+        {
+          "name": "main-street",
+          "direct": true,
+          "shadow": true,
+          "reflection": true,
+          "reflectedShadow": true,
+          "minWaterM": 174.72723901594074
+        },
+        {
+          "name": "qa-pano",
+          "direct": true,
+          "shadow": true,
+          "reflection": true,
+          "reflectedShadow": true,
+          "minWaterM": 182.8820406569718
+        },
+        {
+          "name": "qa-approach",
+          "direct": false,
+          "shadow": true,
+          "reflection": false,
+          "reflectedShadow": false,
+          "minWaterM": 188.6086746934587
+        },
+        {
+          "name": "qa-rail",
+          "direct": true,
+          "shadow": true,
+          "reflection": false,
+          "reflectedShadow": true,
+          "minWaterM": 188.65072298571747
+        },
+        {
+          "name": "qa-side-neg",
+          "direct": false,
+          "shadow": true,
+          "reflection": false,
+          "reflectedShadow": true,
+          "minWaterM": 190.8402598451013
+        },
+        {
+          "name": "qa-side-pos",
+          "direct": false,
+          "shadow": false,
+          "reflection": true,
+          "reflectedShadow": true,
+          "minWaterM": 190.824015775576
+        },
+        {
+          "name": "qa-joint-0",
+          "direct": true,
+          "shadow": true,
+          "reflection": false,
+          "reflectedShadow": false,
+          "minWaterM": 188.6392584549153
+        },
+        {
+          "name": "qa-joint-1",
+          "direct": true,
+          "shadow": true,
+          "reflection": false,
+          "reflectedShadow": false,
+          "minWaterM": 188.64924556377272
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "actorPosePhasePairs": 60,
+    "identicalActorMatrices": 60,
+    "changes": []
+  }
+}

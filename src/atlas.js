@@ -19,6 +19,8 @@ export function atlas(select, jump) {
     current,
     trail,
     drag,
+    pendingTap,
+    routeLabels = [],
     last = 0
   const labels = points.map((p, i) => {
     let b = document.createElement('button')
@@ -32,6 +34,29 @@ export function atlas(select, jump) {
     }
     return b
   })
+  // A route can revisit the same place with a different stop/camera number.
+  // Point labels alone cannot represent such a route.
+  function placeRouteLabels() {
+    routeLabels.forEach(b => b.remove())
+    routeLabels = []
+    const repeated = !!trail && new Set(stops.map(t => t.id)).size !== stops.length
+    modal.classList.toggle('repeatedStops', repeated)
+    if (!repeated) return
+    routeLabels = stops.map((stop, i) => {
+      const b = document.createElement('button')
+      b.textContent = String(i + 1)
+      b.title = 'Остановка ' + (i + 1) + ' · ' + stop.point.title
+      b.setAttribute('aria-label', b.title)
+      b.dataset.trailStop = String(i + 1)
+      b.onclick = () => {
+        const run = trail
+        hide()
+        run.visit(stop)
+      }
+      buttons.append(b)
+      return b
+    })
+  }
   function place(c, a, b, scale, w, h) {
     c.fillStyle = '#dbe4dd'
     c.fillRect(0, 0, w, h)
@@ -156,7 +181,7 @@ export function atlas(select, jump) {
       const p = points[i],
         button = labels[i],
         anchor = stops.find((t) => t.id === p.id)
-      if (trail && !anchor) {
+      if (trail && (!anchor || routeLabels.length)) {
         button.hidden = true
         continue
       }
@@ -181,8 +206,26 @@ export function atlas(select, jump) {
       button.style.left = X + 'px'
       button.style.top = Y + 'px'
     }
+    if (routeLabels.length) {
+      const nearest = trail.track.nearest(trail.position().d)
+      routeLabels.forEach((button, i) => {
+        const [ax, az] = path[stops[i].index]
+        const X = w / 2 + (ax - x) * s, Y = h / 2 + (az - z) * s - 6
+        button.hidden = X < 0 || X > w || Y < 0 || Y > h
+        button.classList.toggle('active', stops[i] === nearest)
+        button.style.left = X + 'px'
+        button.style.top = Y + 'px'
+      })
+    }
+  }
+  function resetGesture() {
+    const press = drag
+    drag = null
+    pendingTap = null
+    if (press && canvas.hasPointerCapture(press.id)) canvas.releasePointerCapture(press.id)
   }
   function show() {
+    resetGesture()
     el('atlasTop').querySelector('span').textContent = 'Выберите место'
     modal.hidden = false
     s = clamp(Math.min((innerWidth - 48) / 2150, (innerHeight - 148) / 2350), 0.15, 1.1)
@@ -211,6 +254,7 @@ export function atlas(select, jump) {
     draw()
   }
   function hide() {
+    resetGesture()
     modal.hidden = true
   }
   function zoom(q, X = innerWidth / 2, Y = innerHeight / 2) {
@@ -231,42 +275,69 @@ export function atlas(select, jump) {
     draw()
   }
   canvas.onpointerdown = (e) => {
+    if (modal.hidden || e.button !== 0 || !e.isPrimary || drag) return
+    pendingTap = null
     canvas.setPointerCapture(e.pointerId)
-    drag = { x, z, u: e.clientX, v: e.clientY }
+    drag = { id: e.pointerId, x, z, u: e.clientX, v: e.clientY, moved: false }
   }
   canvas.onpointermove = (e) => {
-    if (drag) {
+    if (!drag || drag.id !== e.pointerId) return
+    if (e.pointerType === 'mouse' && !e.buttons) {
+      resetGesture()
+      return
+    }
+    if (Math.hypot(e.clientX - drag.u, e.clientY - drag.v) >= 6) drag.moved = true
+    if (drag.moved) {
       x = drag.x + (drag.u - e.clientX) / s
       z = drag.z + (drag.v - e.clientY) / s
       draw()
     }
   }
   canvas.onpointerup = (e) => {
-    if (drag && Math.hypot(e.clientX - drag.u, e.clientY - drag.v) < 6) {
-      let xx = x + (e.clientX - innerWidth / 2) / s,
-        zz = z + (e.clientY - innerHeight / 2) / s
-      if (Math.abs(xx) > edge || Math.abs(zz) > edge) {
-        el('atlasTop').querySelector('span').textContent = 'За границами прогулки'
-      } else {
-        if (trail) {
-          const found = stops.find(
-            (t) => Math.hypot(path[t.index][0] - xx, path[t.index][1] - zz) * s < 18,
-          )
-          if (found) {
-            hide()
-            trail.visit(found)
-          }
-          return
-        }
-        const target = points.find((p) => Math.hypot(p.x - xx, p.z - zz) * s < 13)
-        hide()
-        if (target) select(target)
-        else jump(xx, zz)
-      }
-    }
+    if (!drag || drag.id !== e.pointerId) return
+    const press = drag
+    // Clear the gesture on every release, including a trail tap. Do not
+    // close the modal until click: the browser may dispatch a compatibility
+    // click after pointerup, especially on touch devices.
     drag = null
+    pendingTap = !press.moved && Math.hypot(e.clientX - press.u, e.clientY - press.v) < 6
+      ? { u: e.clientX, v: e.clientY } : null
   }
-  canvas.onpointercancel = () => (drag = null)
+  canvas.onclick = (e) => {
+    const tap = pendingTap
+    pendingTap = null
+    if (modal.hidden || !tap || Math.hypot(e.clientX - tap.u, e.clientY - tap.v) >= 2) return
+    const xx = x + (tap.u - innerWidth / 2) / s,
+      zz = z + (tap.v - innerHeight / 2) / s
+    if (Math.abs(xx) > edge || Math.abs(zz) > edge) {
+      el('atlasTop').querySelector('span').textContent = 'За границами прогулки'
+      return
+    }
+    if (trail) {
+      const distance = t => Math.hypot(path[t.index][0] - xx, path[t.index][1] - zz)
+      const d = trail.position().d
+      const found = [...stops].filter(t => distance(t) * s < 18).sort(
+        (a, b) => distance(a) - distance(b) || Math.abs(a.at - d) - Math.abs(b.at - d)
+      )[0]
+      if (found) {
+        const run = trail
+        hide()
+        run.visit(found)
+      }
+      return
+    }
+    const target = points.find((p) => Math.hypot(p.x - xx, p.z - zz) * s < 13)
+    hide()
+    if (target) select(target)
+    else jump(xx, zz)
+  }
+  canvas.onpointercancel = (e) => {
+    if (drag?.id === e.pointerId) resetGesture()
+    else pendingTap = null
+  }
+  canvas.onlostpointercapture = (e) => {
+    if (drag?.id === e.pointerId) resetGesture()
+  }
   canvas.onwheel = (e) => {
     e.preventDefault()
     zoom(e.deltaY > 0 ? 0.8 : 1.25, e.clientX, e.clientY)
@@ -277,6 +348,7 @@ export function atlas(select, jump) {
   function follow(run) {
     trail = run
     if (run) ({ path, stops, marks, length } = run.track)
+    placeRouteLabels()
     update(px, pz, heading, current, true)
   }
   return { follow, update, show, hide, toggle: () => (modal.hidden ? show() : hide()) }

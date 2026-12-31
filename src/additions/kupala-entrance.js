@@ -37,14 +37,18 @@ export const lampAnchor=map.nodes[1179370613].xz
 // Existing edge of the park's mapped lawn, parallel to the avenue. This is a
 // deliberately short model segment; the full extent and post spacing are unknown.
 export const entranceRail=frame(lampAnchor,[858.5-637.9,64.8-255.6]), railLength=9.9
-const person=.29,railHalf=.25,lampHalf=.43
+const person=.29,railHalf=.25,lampHalf=.43,postHalf=.28505 // 0.285 m pier half-width plus Float32 tolerance
+const postStations=[3.3,6.6,9.9]
 const contains=(d,n,a,b,c,e,m=0)=>d>=a-m&&d<=b+m&&n>=c-m&&n<=e+m
 export function parkEntranceBlocked(x,z){
  if(x<620||x>650||z<245||z>275)return false
  const [d,n]=entranceFrame.local(x,z)
  if(entranceBeds.some(B=>contains(d,n,...B,person)))return true
  const [s,v]=entranceRail.local(x,z)
+ // Every pier has a projecting cap and footing. The last pier extends
+ // beyond the last span, so reserve the same body clearance around it.
  return contains(s,v,0,railLength,-railHalf,railHalf,person)||
+        postStations.some(p=>contains(s,v,p-postHalf,p+postHalf,-postHalf,postHalf,person))||
         contains(s,v,-lampHalf,lampHalf,-lampHalf,lampHalf,person)
 }
 
@@ -100,10 +104,15 @@ export function installParkEntrance(root,base){
  const baluster=[[.075,.15],[.075,.19],[.045,.23],[.062,.30],[.09,.40],[.055,.51],[.047,.57],[.073,.62],[.073,.65]]
  for(let i=0;i<3;i++){
   const a=i*3.3+.43,b=(i+1)*3.3-.28
-  strip('entrance-rail-lower-'+i,along,a,b,-.24,.24,-.02,.16,rail)
-  strip('entrance-rail-cap-'+i,along,a,b,-.25,.25,.65,.76,rail)
+  // Fit the connecting stone into the adjacent shaft (12 mm overlap);
+  // the lamp's plinth has different widths at low and top elevations.
+  // Keep the original baluster rhythm: only close the material joints.
+  const left=i*3.3,right=postStations[i],overlap=.012
+  const baseA=left+(i===0?.325:.225)-overlap,capA=left+(i===0?.38:.225)-overlap,end=right-.225+overlap
+  strip('entrance-rail-lower-'+i,along,baseA,end,-.24,.24,-.02,.16,rail)
+  strip('entrance-rail-cap-'+i,along,capA,end,-.25,.25,.65,.76,rail)
   for(let j=0;j<9;j++)spindleStations.push(a+(b-a)*(j+.5)/9)
-  const p=(i+1)*3.3
+  const p=postStations[i]
   for(const [j,[w,h0,h1]]of [[.55,-.03,.1],[.45,.1,.83],[.57,.83,.95]].entries())
    strip('entrance-rail-post-'+i+'-'+j,along,p-w/2,p+w/2,-w/2,w/2,h0,h1,rail)
   // Small classical urn silhouettes, following the published architectural

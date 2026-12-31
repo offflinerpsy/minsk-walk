@@ -2,7 +2,7 @@ import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import * as T from 'three'
 import {city,pass,surface,walkStep,crossingBase} from '../src/geo.js'
-import {path,crossingBlocked} from '../src/additions/kupala-crossing-logic.js'
+import {path,crossingBlocked,crossingStep} from '../src/additions/kupala-crossing-logic.js'
 import {entranceFrame,entranceBeds,entranceRail,railLength,lampAnchor,parkEntranceBlocked,installParkEntrance,entranceBands,entranceBandAt,entranceBandShader} from '../src/additions/kupala-entrance.js'
 test('the estimated entrance furniture leaves the mapped footpaths and both crossing directions unobstructed',()=>{
  function clear(A,B,width){
@@ -57,5 +57,53 @@ test('both terracotta bands are a tint in the same pavement, with no physical st
    assert.ok(entranceBandAt(...p));assert.ok(pass(...p));assert.ok(!crossingBlocked(...p));
    assert.ok(Math.abs(surface(...p)-crossingBase(...p))<=.002);
   }
+ }
+});
+
+test('all eleven measured rail-post joints are continuous through the cap and the plinth',()=>{
+ const scene=new T.Scene(),g=installParkEntrance(scene,crossingBase);scene.updateMatrixWorld(true)
+ const along=entranceRail.at;
+ function point(s,n,h){const [x,z]=along(s,n);return new T.Vector3(x,crossingBase(x,z)+h,z)}
+ const structural=g.children.filter(o=>o.name.startsWith('entrance-rail-')||o.name.startsWith('entrance-lamp-plinth-'));
+ function solidAt(s,h,objects){const A=point(s,-1,h),D=point(s,1,h).sub(A);return new T.Raycaster(A,D.clone().normalize(),0,D.length()).intersectObjects(objects,true).length>0}
+ // Exact previously empty intervals identified by the independent model review.
+ const joins=[[.70,.38,.43],[.70,3.02,3.075],[.70,3.525,3.73],[.70,6.32,6.375],[.70,6.825,7.03],[.70,9.62,9.675],
+              [.06,3.02,3.025],[.06,3.575,3.73],[.06,6.32,6.325],[.06,6.875,7.03],[.06,9.62,9.625]];
+ let samples=0
+ for(const [h,a,b]of joins)for(let j=0;j<Math.round((b-a)*1000);j++){const s=a+(j+.5)/1000;assert.ok(solidAt(s,h,g.children),`air in reviewed joint at ${s}, ${h}`);samples++}
+ assert.equal(samples,950)
+ // Check the entire run, not just the eleven reported intervals.
+ let full=0
+ for(const h of [.06,.13,.66,.70,.73])for(let s=.001;s<railLength;s+=.002){assert.ok(solidAt(s,h,structural),`air at ${s}, ${h}`);full++}
+ assert.equal(full,24750)
+});
+test('a visitor retains 290 mm clearance from the projecting last pillar and can walk both confirmed approaches',()=>{
+ const scene=new T.Scene(),g=installParkEntrance(scene,crossingBase);scene.updateMatrixWorld(true)
+ const end=railLength,along=entranceRail.at
+ let outer=-Infinity
+ for(const mesh of g.children.filter(o=>o.name.startsWith('entrance-rail-post-2-'))){
+  const p=mesh.geometry.attributes.position
+  for(let i=0;i<p.count;i++)outer=Math.max(outer,entranceRail.local(p.getX(i),p.getZ(i))[0])
+ }
+ assert.ok(Math.abs(outer-(end+.285))<.0001);
+ assert.ok(!pass(...along(10.20,0)));assert.ok(!pass(...along(10.474,0)));assert.ok(pass(...along(10.476,0)))
+ for(const dir of [-1,1]){assert.ok(!pass(...along(end,dir*.574)));assert.ok(pass(...along(end,dir*.576)))}
+ let p=along(11.2,0),floor=surface(...p),last=11.2
+ for(let i=1;i<=250;i++){
+  const d=11.2-i*.005,q=along(d,0),f=walkStep(...p,floor,...q);
+  if(f===null||!crossingStep(...p,...q,8.8))break
+  p=q;floor=f;last=d
+ }
+ assert.ok(last-outer>=.29&&last-outer<.296,`terminal body clearance ${last-outer}`)
+ const seq=[path[9],along(-5,5),along(3.6275,5),along(6.9275,5)]
+ for(const P of [seq,[...seq].reverse()]){
+  let p=P[0],floor=surface(...p),count=0
+  for(let j=1;j<P.length;j++){const a=P[j-1],b=P[j],N=Math.ceil(Math.hypot(a[0]-b[0],a[1]-b[1])/.03);
+   for(let i=1;i<=N;i++){
+    const q=[a[0]+(b[0]-a[0])*i/N,a[1]+(b[1]-a[1])*i/N],f=walkStep(...p,floor,...q)
+    assert.notEqual(f,null);assert.ok(crossingStep(...p,...q,8.8));p=q;floor=f;count++
+   }
+  }
+  assert.equal(count,594)
  }
 });
