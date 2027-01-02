@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto'
 import assert from 'node:assert/strict'
 import sharp from 'sharp'
 const version=process.argv[2]||'13'
-assert.ok(['13','15','16'].includes(version))
+assert.ok(['13','15','16','17'].includes(version))
 const root='evidence/r'+version+'/'
 const hash=buf=>createHash('sha256').update(buf).digest('hex')
 const {['frames'+version]:frames}=await import('../../network/tools/network/stops'+version+'.js')

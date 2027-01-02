@@ -1,3 +1,4 @@
+import {frames17} from './stops17.js'
 import {districtCars16} from './districtCars16.js'
 import {displayWalk} from './stops16.js'
 import {facades15,traffic15} from './stops15.js'
@@ -26,5 +27,5 @@ export function sightChoices(){
   const [x,z]=landing(views[id][6],views[id][7])
   return [id,title,[x,z,1.77,a,b,k],1]
  })
- return [['Ратуша · круговой тур',circuit],['Улицы и дворы',neighbourhood],['Крупный план',details],['Город с уровня глаз',landmarks],['Парки Минска',parkWalk],['Свет и переходы',avenues],['Фасады районов',frontWalk],['Часы на ратуше',clockWalk],['Вокзал · у главного входа',station13],['Памятник Янке Купале',kupala13],['Кромка перехода',curbs13],['Входы и витрины',facades15],['Автомобили у цирка',traffic15],['Товары за стеклом',displayWalk],['Машины на улицах города',districtCars16]]
+ return [['Ратуша · круговой тур',circuit],['Сквер у ратуши',frames17],['Улицы и дворы',neighbourhood],['Крупный план',details],['Город с уровня глаз',landmarks],['Парки Минска',parkWalk],['Свет и переходы',avenues],['Фасады районов',frontWalk],['Часы на ратуше',clockWalk],['Вокзал · у главного входа',station13],['Памятник Янке Купале',kupala13],['Кромка перехода',curbs13],['Входы и витрины',facades15],['Автомобили у цирка',traffic15],['Товары за стеклом',displayWalk],['Машины на улицах города',districtCars16]]
 }

@@ -1,3 +1,4 @@
+import {createHallSkylight} from "./hallSkylight17.js"
 import { installGateHands } from './gateHands12.js'
 import { installHallHands } from './hallHands12.js'
 import { masonryGLSL, mineralField, landmarkFinish, finishDetail, detailAttribute } from './masonry.js'
@@ -953,6 +954,11 @@ export function blocks(scene, skies, clock = { value: 0 }) {
     studies = new T.Group()
   for (const b of city.buildings) {
     if (replaced.has(b[0])) continue
+    // The whole three-metre structure is a glazed roof. No habitable storey.
+    if (b[0]===33506454) {
+      scene.add(createHallSkylight(b))
+      continue
+    }
     const id = b[0],
       cx = b.cx,
       cz = b.cz

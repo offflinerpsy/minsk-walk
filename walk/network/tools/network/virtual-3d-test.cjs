@@ -37,7 +37,7 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('url'),assert=req
   await shot('walking','walk')
   const choose=id=>page.evaluate(id=>{
    const el=document.querySelector('#sightLens')
-   if(el.options.length!==110) throw Error('Missing places')
+   if(el.options.length!==115) throw Error('Missing places')
    el.value=id;el.dispatchEvent(new Event('change'))
   },id)
   await click('play');await choose('clock')

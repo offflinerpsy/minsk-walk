@@ -42,7 +42,7 @@ test('R10 stripes require tagged linework, outside the central model and excludi
 import {frames12,parkWalk,frontWalk,clockWalk} from '../tools/network/stops12.js'
 test('The original 53 presets keep their heights and all added R12 cameras have a unique name',()=>{
  const rows=sightChoices().flatMap(x=>x[1])
- assert.equal(rows.length,109)
+ assert.equal(rows.length,114)
  assert.equal(frames12.length,27)
  assert.deepEqual([parkWalk.length,frontWalk.length,clockWalk.length],[9,5,3])
  assert.equal(new Set(rows.map(q=>q[0])).size,rows.length)
@@ -56,6 +56,6 @@ test('The original 53 presets keep their heights and all added R12 cameras have 
     assert.ok(shot[3]>=1&&[0,1,2,3].includes(shot[4])&&shot[5].length>10)
   }else if(key.startsWith('portal-'))assert.equal(pose[2],1.68)
   else if(key.startsWith('auto-'))assert.ok(pose[2]>=1.5&&pose[2]<=1.8)
-  else assert.equal(pose[2],({'store-lamps':1.64,'store-vases':1.64,'store-books':1.64,'district-estate':1.68,'district-sedan':1.67,'district-tail':1.54,'kerb-west':1.68,'kerb-island':1.68,'kupala-03':1.5604,'kupala-04':1.682,'kupala-summer':1.66})[key]??(key==='west-flight'?42:key==='canopy-flight'?85:1.77))
+  else assert.equal(pose[2],({'sq-garden':1.67,'sq-near':1.67,'sq-axis':1.67,'sq-plate':1.62,'sq-west':1.69,'store-lamps':1.64,'store-vases':1.64,'store-books':1.64,'district-estate':1.68,'district-sedan':1.67,'district-tail':1.54,'kerb-west':1.68,'kerb-island':1.68,'kupala-03':1.5604,'kupala-04':1.682,'kupala-summer':1.66})[key]??(key==='west-flight'?42:key==='canopy-flight'?85:1.77))
  }
 })

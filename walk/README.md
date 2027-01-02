@@ -1,4 +1,6 @@
-# Minsk Walk R16
+# Minsk Walk R17
+
+[Пирамида у ратуши · пять пар кадров](docs/R17-review.md) · [OSM и фотографии](docs/skylight17.md)
 
 [10 сравнений R15 и R16](docs/R16-review.md) · [Подробности районных машин](network/docs/districtCars16.md) · [Товары в витринах](network/docs/display16.md) · [Парки](docs/parkLife16.md)
 
@@ -19,7 +21,7 @@ npm run compare
 
 ## Проверка
 
-С установленным Chromium для Playwright или с MW_CHROMIUM выполните `npm run circuit`, `npm run smoke` и `node tools/review/compare16-smoke.cjs`. Для повторной съёмки в отдельной копии перейдите в network и запустите `node tools/network/qa16.cjs`. Для исходной версии задайте MW_R15 с путём к Minsk-Walk-R15.html. Проверяется SHA-256. В ветке хранятся исходники карты, кадры и подмножество тестов. Исходный снимок OSM, отдельная галерея, общий реестр доказательств и полный набор тестов находятся в архиве проекта.
+С установленным Chromium для Playwright или с MW_CHROMIUM выполните `npm run circuit`, `npm run smoke` и `node tools/review/compare17-smoke.cjs`. Для повторной съёмки в отдельной копии перейдите в network и запустите `node tools/network/qa17.cjs`. Для исходной версии задайте MW_R16 с путём к Minsk-Walk-R16.html. Проверяется SHA-256. В ветке хранятся исходники карты, кадры и подмножество тестов. Исходный снимок OSM, отдельная галерея, общий реестр доказательств и полный набор тестов находятся в архиве проекта.
 
 ## Детализация
 
