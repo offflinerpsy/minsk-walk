@@ -1,6 +1,6 @@
 # Мінск · Minsk Walk
 
-[**Открыть прогулку**](https://offflinerpsy.github.io/minsk-walk/) · [Предложить место](https://github.com/offflinerpsy/minsk-walk/issues/new?template=place.yml) · [Как помочь проекту](CONTRIBUTING.md)
+[**Открыть прогулку**](https://offflinerpsy.github.io/minsk-walk/) · [**Сайт проекта**](https://ovezeniya.by/minsk-walk/) ([зеркало на GitHub Pages](https://offflinerpsy.github.io/minsk-walk/site/)) · [Предложить место](https://github.com/offflinerpsy/minsk-walk/issues/new?template=place.yml) · [Как помочь проекту](CONTRIBUTING.md)
 
 ![Ворота Минска в сцене Minsk Walk](public/views/gates.jpg)
 
