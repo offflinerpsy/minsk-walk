@@ -18,7 +18,7 @@ test('No numeric gallery dependency on city, hall, buses and park shortcuts',()=
  const groups=sightChoices()
  for(const menu of [groups,[...groups].reverse(),[['New',[['extra']]],...groups]]){
   const index=tourIndex(menu)
-  for(const [key,id,count] of [['hall','hall-front',7],['city','station',25],['parks','loshitsa',9],['buses','bus-grekova',6]]){
+  for(const [key,id,count] of [['hall','hall-front',7],['city','station',25],['parks','loshitsa',9],['buses','bus-grekova',8]]){
    assert.equal(index.first(key),id)
    assert.equal(index.entries.get(id).rows.length,count)
   }

@@ -1,0 +1,59 @@
+{
+  "definition": "max absolute sRGB channel delta (0–255) between decoded WebP pixels, including compression effects. Not a quality score.",
+  "rows": [
+    {
+      "id": "station-portal",
+      "meanPeakChannel": 3.147,
+      "max": 155,
+      "pixelsAtLeast18": 27129
+    },
+    {
+      "id": "station-match",
+      "meanPeakChannel": 3.2303,
+      "max": 154,
+      "pixelsAtLeast18": 29207
+    },
+    {
+      "id": "station-relief",
+      "meanPeakChannel": 5.8178,
+      "max": 232,
+      "pixelsAtLeast18": 32277
+    },
+    {
+      "id": "grekova-eight",
+      "meanPeakChannel": 24.447,
+      "max": 206,
+      "pixelsAtLeast18": 286580
+    },
+    {
+      "id": "grekova-five",
+      "meanPeakChannel": 39.9672,
+      "max": 182,
+      "pixelsAtLeast18": 446363
+    },
+    {
+      "id": "bus-grekova",
+      "meanPeakChannel": 4.0369,
+      "max": 179,
+      "pixelsAtLeast18": 37025
+    },
+    {
+      "id": "bus-platform",
+      "meanPeakChannel": 7.1515,
+      "max": 232,
+      "pixelsAtLeast18": 77565
+    },
+    {
+      "id": "bus-rail95",
+      "meanPeakChannel": 3.3996,
+      "max": 207,
+      "pixelsAtLeast18": 32358
+    },
+    {
+      "id": "rail-detail",
+      "meanPeakChannel": 25.8625,
+      "max": 238,
+      "pixelsAtLeast18": 161392
+    }
+  ]
+}

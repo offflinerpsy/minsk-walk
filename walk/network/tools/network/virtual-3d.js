@@ -1,4 +1,4 @@
-import {createBusService} from './busService18.js'
+import {createBusService,playsArrival} from './busService18.js'
 import {createUnderstory} from './understory14.js'
 import {createPark} from './park12.js'
 import {createDistrictCars} from './districtCars11.js'
@@ -98,7 +98,7 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
   roam.stop();explore.textContent='Гулять'
   hold()
   lens=lenses.get(selection)
-  arrival.hidden=!lens.stop
+  arrival.hidden=!playsArrival(lens.stop)
   if(lens.phase!==undefined)setSun(lens.phase)
   choices.value=selection
   pan=tilt=0
@@ -160,7 +160,9 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
   canvas.dataset.cars=cars(cx,cz,now*.001)
   const line=service.update(cx,cz,now*.001,sun)
   canvas.dataset.walkers=walkers(cx,cz,now*.001,line.people)
-  if(line.stop){
+  if(line.stop)canvas.dataset.platform=line.stop.id
+  else if(canvas.dataset.platform)delete canvas.dataset.platform
+  if(line.bus){
     canvas.dataset.bus=line.stop.ref
     canvas.dataset.busState=line.bus.state
     canvas.dataset.busDoors=line.bus.doors.toFixed(3)

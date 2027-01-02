@@ -1,3 +1,4 @@
+import { squareLight } from './stationReflections19.js'
 import { ground } from './geo.js'
 
 // Station-local metres. +Z points towards the square. The reference is
@@ -114,6 +115,16 @@ function fascia(g,glyph){
       g.cylinder(0x61433e,s*7.06,y,26.931,.509,.012,.509,24)
     }
     g.box(recess,s*6.57,2.399,26.92,.085,2.982,.53)
+    // Both blue nameplates are visible in the 2020 view. Their small
+    // inscriptions cannot be read reliably at the reference resolution.
+    const plate=g.child(s*7.06,3.063,27.44)
+    plate.box(steel,0,0,0,.709,.273,.047)
+    plate.front(0x30558d,0,0,.025,.688,.252)
+    plate.front(0x7493b7,0,.1,.026,.658,.009)
+    plate.front(0x7493b7,0,-.1,.026,.658,.009)
+    // The round column returns into a narrow stone cheek at the jamb.
+    g.box(stone,s*6.666,2.4,27.047,.167,2.962,.323)
+    g.box(0x4a322d,s*6.565,2.406,27.174,.038,2.958,.13)
   }
   // Two lines from the 2020 photo. Each letter follows the tangent
   // at its own centre, leaving a shadow gap behind the strokes.
@@ -125,8 +136,13 @@ function fascia(g,glyph){
     for(const [k,ch] of [...text].entries()){
       const p=section((k-(text.length-1)*.5)*pitch)
       for(const [a,b,c,d] of alphabet[ch]??[]){
+        // The visible letter face stands clear of its darker return.
+        // An offset silhouette on the curved stone keeps contact even
+        // when the shared shadow map is out of range at the station.
+        p.bar(0x523b39,(a-1.57)*unit,y+(2.16-b)*unit,(c-1.57)*unit,y+(2.16-d)*unit,
+          .007,unit*1.16)
         p.bar(paint,(a-2)*unit,y+(3-b)*unit,(c-2)*unit,y+(3-d)*unit,
-          unit*.65,unit*1.035,unit*1.37)
+          unit*.85,unit*1.13,unit*1.52)
       }
     }
   }
@@ -210,6 +226,7 @@ export const portalLight = `
         if(y13>37. && length(vec2(offset13,y13-39.13))<2.)block13=vec3(.043,.055,.058);
         reflected13=mix(reflected13,block13,max(wall13,wing13)*smoothstep(-.4,.4,y13));
       }
+      ${squareLight}
       // Secondary lights sit behind the pane and stay still as the eye
       // moves. Separate the ceiling rows and the deeper vertical piers.
       vec3 hallRay13=vec3(dot(eye13.xz,vec2(-.954445,-.298385)),eye13.y,
@@ -225,12 +242,23 @@ export const portalLight = `
       behind13*=1.-.57*column13;
       vec3 reflection13=mix(behind13,reflected13,clamp((door13?.34:.64)+rim13*.35-night13*.16,.14,.97));
       if(door13){
+        // Dark gaskets inside the transom and a shallow return below the
+        // stone apron. The depth decreases towards both outside jambs.
+        float head19=3.89-height13;
+        float projection19=max(.04,27.61-.0115*local13.x*local13.x-local13.y);
+        reflection13*=.41+.59*smoothstep(.015,.085+projection19*.78,head19);
+        reflection13*=.69+.31*smoothstep(0.,.085,abs(height13-3.215));
         // White diamond safety band running across the red-framed glazing.
         vec2 motif=vec2(local13.x,height13-2.535);
         float strip=1.-smoothstep(.081,.09,abs(motif.y));
         float diamond=abs(fract(motif.x/.118)-.5)+abs(motif.y/.116);
         float decal=max(1.-smoothstep(.38,.47,diamond),smoothstep(.067,.075,abs(motif.y)));
         reflection13=mix(reflection13,vec3(.63,.695,.76)*(1.-.55*night13),strip*decal);
+      }
+      if(!door13){
+        float ledge19=(1.-smoothstep(7.5,8.05,abs(local13.x))) *
+          (1.-smoothstep(.0,.73,max(height13-5.21,0.)));
+        reflection13*=1.-.61*ledge19;
       }
       diffuseColor.rgb*=.23;
       totalEmissiveRadiance=reflection13;
@@ -244,8 +272,19 @@ export const portalLight = `
       float grit13=grain(floor(stone13*113.));
       float bleed13=smoothstep(3.82,4.25,height13)*(1.-smoothstep(4.56,5.15,height13));
       diffuseColor.rgb*=1.+.17*(grit13-.5)+.074*(grain(floor(stone13*23.))-.5);
-      totalEmissiveRadiance+=diffuseColor.rgb*(.18+.24*rim13)+warm13*night13*bleed13*.065;
+      float edge19=smoothstep(0.,.18,abs(height13-5.17));
+      float foot19=smoothstep(.91,1.21,height13);
+      float arch19=smoothstep(3.93,4.035,height13);
+      float outside19=smoothstep(6.43,6.72,abs(local13.x));
+      float shadow19=(.54+.46*edge19)*(.46+.54*foot19)*(.59+.41*max(arch19,outside19));
+      diffuseColor.rgb*=shadow19;
+      vec3 gloss19=mix(warm13,cool13,smoothstep(-.3,.3,ray13.y));
+      float sheen19=pow(max(0.,dot(ray13,vec3(.48,.15,-.864))),24.);
+      totalEmissiveRadiance+=diffuseColor.rgb*(.26+.24*rim13)+warm13*night13*bleed13*.048;
+      totalEmissiveRadiance+=gloss19*(.008+.066*sheen19)*shadow19*(1.-.84*night13);
     }else if(material13==230.){
+      diffuseColor.rgb*=.49+.51*smoothstep(.92,1.13,height13);
+      diffuseColor.rgb*=.49+.51*smoothstep(.02,.4,3.89-height13);
       float catch13=smoothstep(.43,.94,abs(ray13.x));
       totalEmissiveRadiance=diffuseColor.rgb*(.27+night13*.28)+vec3(.035,.017,.011)*catch13;
     }else if(material13==232.){
@@ -255,11 +294,19 @@ export const portalLight = `
       float coarse13=grain(floor(slab13));
       float seam13=.95+.105*coarse13-.29*visible13*smoothstep(.481,.497,joint13);
       float haze13=exp(-.74*max(0.,local13.y-27.))*(1.-smoothstep(5.,8.,abs(local13.x)));
-      diffuseColor.rgb*=seam13;
+      float column19=length(vec2(abs(local13.x)-7.06,local13.y-26.931))-.505;
+      float wall19=max(abs(local13.x)-6.57,local13.y-27.047);
+      float base19=smoothstep(-.01,.34,min(column19,wall19));
+      diffuseColor.rgb*=seam13*(.51+.49*base19);
       totalEmissiveRadiance=warm13*haze13*(.018+.135*night13)*seam13;
     }else{
-      float strength13=material13==233.?.62:.32;
-      totalEmissiveRadiance=diffuseColor.rgb*(strength13+.92*night13);
+      if(material13==233.){
+        totalEmissiveRadiance=diffuseColor.rgb*(.23+1.15*night13);
+      }else{
+        float face19=smoothstep(.81,.96,dot(n.xz,vec2(.298385,-.954445)));
+        diffuseColor.rgb*=.19+.81*face19;
+        totalEmissiveRadiance=diffuseColor.rgb*(.09+face19*(.25+.53*night13));
+      }
     }
   }
 `

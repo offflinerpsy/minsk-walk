@@ -5,7 +5,7 @@ import {sightChoices} from '../tools/network/virtual-sights.js'
 import {createSignalClock} from '../../src/additions/kupala-crossing-logic.js'
 test('15 inspection views select the same poses and sun as the live map',()=>{
  const rows=sightChoices().flatMap(group=>group[1])
- assert.equal(rows.length,123)
+ assert.equal(rows.length,130)
  assert.equal(facades15.length,7)
  assert.equal(traffic15.length,4)
  assert.equal(new Set(frames15.map(q=>q[0])).size,15)

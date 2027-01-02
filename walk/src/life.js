@@ -1,3 +1,4 @@
+import { stationWalkers } from './stationReflections19.js'
 import {paintNormals,housings,runningLamps,stopLamps} from './carFinish15.js'
 import { carShell } from './carShell.js'
 import { carCabin, carGlass } from './carCabin.js'
@@ -153,6 +154,7 @@ export function addLife(scene, city, ground) {
     batches = [],
     dummy = new T.Object3D(),
     tmp = new T.Color()
+  const station = city === map ? stationWalkers(scene) : null
   group.name = 'Minsk • street life'
   scene.add(group)
   let seed = 819
@@ -508,6 +510,7 @@ export function addLife(scene, city, ground) {
     camera.updateWorldMatrix(true, false)
     clip.setFromProjectionMatrix(m.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse))
     const { x: cx, y: cy, z: cz } = pos.setFromMatrixPosition(camera.matrixWorld)
+    const nearStation = station?.begin(cx,cz)
     reveal = 1
     for (const { axis, x, z, yaw } of signals) {
       if ((x - cx) ** 2 + (z - cz) ** 2 > 165 ** 2) continue
@@ -599,6 +602,8 @@ export function addLife(scene, city, ground) {
         const y = ground(x, z) + 0.025
         const dist = flat + (y + 0.8 - cy) ** 2
         if (dist > radius * radius) continue
+        if (nearStation && !car && flat>1 && Math.abs(x+395)<29 && Math.abs(z-1782)<29 &&
+            pass(x,z) && !blockedSurface(x,z)) station.record(x,y,z,a,d,len)
         pos.set(x, y + 0.8, z)
         if (clip.planes.some((p) => p.distanceToPoint(pos) < (a.bus ? -6 : car ? -3 : -1.1))) continue
         if (!car && neighborhood?.reserved(x,z,park)) continue

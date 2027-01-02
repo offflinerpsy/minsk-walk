@@ -7,6 +7,7 @@ import { bindWalls } from './minskMaterials.js'
 import { kupalaMuseum } from './additions/kupala-museum.js'
 import { architecturalLight } from './lighting.js'
 import { independenceLight } from './independenceLight.js'
+import { stationWalkers, squareUniforms } from './stationReflections19.js'
 import { stationHallLight } from './stationHall.js'
 import { shopBay } from './circusShops.js'
 import { shopGlassMesh } from './avenueGlass.js'
@@ -737,7 +738,7 @@ const glazing = new Set([
   0x405360, 0x34424a, 0x465263, 0x566778, 0x617987, 0x71909f, 0x80a1b4, 0x8ab1c8, 0x786252,
   0x79594a, 0x90756a, 0xae9590, 0xb3b7c8, 0xc6d3d9, 0xa9b5c5, 0x868899,
 ])
-function landmarkMaterial(sky, phase, clock) {
+function landmarkMaterial(sky, phase, clock, scene) {
   const material = new T.MeshLambertMaterial({
     vertexColors: true,
     side: T.DoubleSide,
@@ -748,6 +749,7 @@ function landmarkMaterial(sky, phase, clock) {
     s.uniforms.museumBase = { value: ground(museumX, museumZ) }
     s.uniforms.churchBase = { value: ground(-619.6, 1168.4) }
     s.uniforms.postBase = { value: ground(-371.3, 1166.8) }
+    Object.assign(s.uniforms, stationWalkers(scene).uniforms)
     s.uniforms.gateBase = { value: ground(-360.68, 1672.8) }
     s.uniforms.panorama = sky
     s.uniforms.phase = phase
@@ -768,6 +770,7 @@ function landmarkMaterial(sky, phase, clock) {
       `
   ${masonryGLSL}
   varying vec4 detailUV;
+  ${squareUniforms}
   uniform float museumBase;
   varying float surfaceType; varying float liteSeed;varying vec3 metre;
   uniform float phase,basinTime;
@@ -932,7 +935,7 @@ function bake(scene, g, stonework, panes) {
 export function blocks(scene, skies, clock = { value: 0 }) {
   const sky = { value: skies[0] },
     phase = { value: 0 },
-    stonework = landmarkMaterial(sky, phase, clock)
+    stonework = landmarkMaterial(sky, phase, clock, scene)
   const replaced = new Set(prospect.flatMap((m) => m.skip))
   // The shared #76/#78 junction must show the actual two-storey building even
   // in this park-only branch. If the museum visit is installed, it owns this OSM

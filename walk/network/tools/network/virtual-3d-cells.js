@@ -1,3 +1,5 @@
+import {entrances19} from './facadeEntrances19.js'
+import {roof19,streamRelief19,reliefPaint19,style19} from './facade19.js'
 import {entry15} from './entry15.js'
 import {frontage,baySize,cladding,baseFinish,fenestration12} from './fronts12.js'
 import {bindStreetLight} from './light12.js'
@@ -110,8 +112,8 @@ export function shellGeometry(rows) {
     pos.push(x,y,z);uv.push(u,v);rgb.push(color.r,color.g,color.b)
     detail.push(family,level,doorA,doorB)
   }
-  const accents=cladding
-  for(const [id,h,,kind,outline] of rows??[]) {
+  const accents=cladding,fronts19=[]
+  for(const [id,h,source,kind,outline] of rows??[]) {
     if(detailedIDs.has(id))continue
     const ring=[]
     let low=Infinity,high=-Infinity
@@ -134,6 +136,9 @@ export function shellGeometry(rows) {
     const floors=kind===2 ? 0 : Math.max(1,Math.round(h/3.15))
     const widths=ring.map((a,i)=>a.distanceTo(ring[(i+1)%ring.length]))
     const longest=Math.max(...widths)
+    const residential=family>0&&family<=5
+    const surveyed=residential?entrances19[id]:undefined
+    if(residential)roof19({id,h,source,ring,widths,top,add,idx,color,vertex:()=>pos.length/3})
     const fronts=family?widths.map((w,i)=>i).filter(i=>widths[i]>=16&&widths[i]>=longest*.76)
       .sort((a,b)=>widths[b]-widths[a]).slice(0,2):[]
     for(let n=0;n<ring.length;n++){
@@ -141,20 +146,52 @@ export function shellGeometry(rows) {
       const w=widths[n], cols=w<2.5?0:Math.max(1,Math.round(w/baySize[family]))
       const v=floors*(top-bottom)/h
       const doors=[]
-      if(fronts.includes(n)){
+      if(!surveyed&&fronts.includes(n)){
         if(w>52&&fronts.length===1)doors.push(Math.floor(cols*.26),Math.floor(cols*.74))
         else doors.push(Math.floor(cols*.5))
       }
-      color.set(kind===2 ? 0xb9bab4 : family>5 ? baseFinish[family-6] : facade[id%facade.length])
+      color.set(kind===2 ? 0xb9bab4 : family>5 ? baseFinish[family-6] : residential ? style19(id,floors).tint : facade[id%facade.length])
       const left=ground(a.x,a.y),right=ground(b.x,b.y)
       add(a.x,top,a.y,0,0,family,top-left,...doors)
       add(b.x,top,b.y,cols,0,family,top-right,...doors)
       add(b.x,bottom,b.y,cols,v,family,bottom-right,...doors)
       add(a.x,bottom,a.y,0,v,family,bottom-left,...doors)
+      const wallStart=idx.length
       idx.push(k,k+2,k+1,k,k+3,k+2)
+      // Use actual shared OSM entrance nodes on low-rise apartment blocks.
+      // Hide the old window in the affected bay, including at distant LOD.
+      const reserved=[]
+      const ux=w?(b.x-a.x)/w:0,uz=w?(b.y-a.y)/w:0,bay=cols?w/cols:0
+      if(surveyed?.length&&cols&&w>=2.5){
+        const put=(l,r,y,Y,d,tint)=>{
+          const i=pos.length/3
+          color.set(tint)
+          for(const [u,v] of [[l,y],[r,y],[r,Y],[l,Y]])add(a.x+ux*u-uz*d,v,a.y+uz*u+ux*d,0,0,-3)
+          idx.push(i,i+1,i+2,i,i+2,i+3)
+        }
+        for(const [,X,Z] of surveyed){
+          const dx=X/100-a.x,dz=Z/100-a.y,at=dx*ux+dz*uz
+          if(Math.abs(dx*uz-dz*ux)>.22||at<.94||at>w-.94)continue
+          const grade=ground(X/100,Z/100)
+          for(let col=0;col<cols;col++){
+            if(Math.abs((col+.5)*bay-at)>1.05+bay*.29||reserved.includes(col))continue
+            reserved.push(col)
+            put(col*bay,(col+1)*bay,bottom,top-h+h/floors,.023,cladding[family-1])
+          }
+          put(at-.805,at+.805,grade,grade+2.41,.047,0xd4d3c6)
+          put(at-.731,at+.731,grade,grade+2.329,.059,0x233139)
+          put(at-.672,at+.672,grade+.07,grade+2.257,.073,cladding[family-1])
+          put(at-.603,at+.603,grade+1.762,grade+2.192,.081,0x323e44)
+          put(at+.278,at+.319,grade+.071,grade+2.251,.092,0x30353a)
+          put(at+.16,at+.192,grade+.927,grade+1.212,.11,0xe4ddc9)
+          projection(at,grade+2.521,Math.min(1.21,at,w-at),.814,.129,true)
+        }
+      }
+      if(residential&&w>=4.4&&cols&&h/floors>=2.6&&cols*floors<=720){
+        fronts19.push({id,x:a.x,z:a.y,ux:(b.x-a.x)/w,uz:(b.y-a.y)/w,w,top,bottom,left,right,h,floors,cols,
+          doors,family,reserved,start:wallStart,indices:idx.slice(wallStart,wallStart+6)})
+      }
       if(!family||w<14)continue
-      const ux=(b.x-a.x)/w,uz=(b.y-a.y)/w
-      const bay=w/cols
       // Side-on and overhead silhouettes need real depth. Each projection shares
       // the tile mesh, including its front trim and the two balcony end screens.
       function projection(at,y,r,depth,height,canopy){
@@ -215,6 +252,7 @@ export function shellGeometry(rows) {
   g.setAttribute('color',new T.Float32BufferAttribute(rgb,3))
   g.setAttribute('uv',new T.Float32BufferAttribute(uv,2))
   g.setAttribute('districtDetail',new T.Float32BufferAttribute(detail,4))
+  g.userData.fronts19=fronts19
   g.setIndex(idx);g.computeVertexNormals()
   return g
 }
@@ -427,6 +465,7 @@ export function walls() {
         }
       }
       ${fenestration12}
+      ${reliefPaint19}
       if(entry && series<=5. && floorHeight<2.96){
         float dx=q.x,y=floorHeight;
         float outer=(1.-smoothstep(.317,.327+fw.x,dx))*(1.-smoothstep(2.57,2.61,y));
@@ -449,6 +488,7 @@ export function walls() {
 export function coverageLayer(scene,shell,{map,graphData}) {
   let bins=null,previous=null
   const active=new Map(),wall=walls(),tree=treeTemplate()
+  const relief19=streamRelief19(wall)
   const stripes=districtZebras(map.marked?.zebra??[])
   const paint=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1})
   function release(group) {
@@ -465,7 +505,7 @@ export function coverageLayer(scene,shell,{map,graphData}) {
   }
   function update(x,z) {
     const a=tile(x),b=tile(z),current=key(a,b)
-    if(current===previous)return active.size
+    if(current===previous){relief19(active,x,z,false);return active.size}
     for(const [id,g] of active)if(Math.max(Math.abs(g.userData.i-a),Math.abs(g.userData.j-b))>3){
       release(g);active.delete(id)
     }
@@ -485,7 +525,7 @@ export function coverageLayer(scene,shell,{map,graphData}) {
       if(g){
         const buildings=new T.Mesh(g,wall)
         buildings.castShadow=buildings.receiveShadow=true
-        group.add(buildings)
+        group.add(buildings);group.shell19=buildings
       }
       const bands=stripes.get(id)
       if(bands){
@@ -502,6 +542,7 @@ export function coverageLayer(scene,shell,{map,graphData}) {
       scene.add(group)
       active.set(id,group)
     }
+    relief19(active,x,z,true)
     previous=current
     return active.size
   }

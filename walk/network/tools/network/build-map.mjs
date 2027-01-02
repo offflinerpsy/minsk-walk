@@ -1,4 +1,5 @@
 import {parkWalk} from './stops12.js'
+import {accessTargets19} from './access19.mjs'
 import {walkingTargets} from './busRoute18.mjs'
 import {createFootGraph,linkLandmarks} from './virtual-route.mjs'
 import fs from 'node:fs'
@@ -12,6 +13,7 @@ const stripes=load('crossing-stripes')
 data.map.marked=Object.fromEntries(['zebra','unmarked','bikeCrossings','bikePaths','bikeLanes','bikeDesignatedCrossings'].map(k=>[k,stripes[k].map(({id,points,tags})=>({id,points,tags:k==='bikeLanes'?undefined:tags}))]))
 const graph=createFootGraph(Buffer.from(data.graphData,'base64'))
 data.parkStops=walkingTargets(graph,parkWalk,load('bus18').runs)
+data.parkStops=accessTargets19(graph,data.parkStops)
 data.landmarks=linkLandmarks(graph,load('city-shell').places)
 console.log('Landmarks linked within 60 m:',data.landmarks.length)
 // The central scene already contains measured building contours, parks and

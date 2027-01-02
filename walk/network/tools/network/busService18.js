@@ -1,3 +1,4 @@
+import access from '../../data/access19.json' with {type:'json'}
 import services from '../../data/bus18.json' with {type:'json'}
 import {createShelter} from './busStation18.js'
 import {createCityBus} from './cityBus18.js'
@@ -5,6 +6,8 @@ import {local,travellers,vehicleState,checkRun} from './stopMotion18.js'
 
 const runs=services.runs
 for(const r of runs)checkRun(r)
+const places=[...runs,access.site]
+export const playsArrival=key=>runs.some(r=>'bus-'+r.id===key)
 const stages={hold:'На остановке',open:'Посадка',approach:'Подъезжает',depart:'Отъезжает',gap:'До прибытия'}
 const footprint=(r,a,l,margin)=>{
  const [u,v]=local(r,r.sx,r.sz)
@@ -47,17 +50,26 @@ export function createBusService(scene){
  }
  function update(x,z,time,phase){
    last=time
-   const r=runs.find(site=>Math.hypot(x-site.sx,z-site.sz)<site.length+161)
+   const r=places.find(site=>Math.hypot(x-site.sx,z-site.sz)<(site.length||0)+161)
    if(active!==r){
      if(active)reset()
      if(r){
       active=r
-      model=createCityBus({line:r.ref});cover=clipEnds(model.group)
       shelter=createShelter(r)
-      scene.add(shelter.group,model.group)
+      scene.add(shelter.group)
+      // A confirmed walking destination need not have an animated run.
+      if(r.length){
+        model=createCityBus({line:r.ref});cover=clipEnds(model.group)
+        scene.add(model.group)
+      }
      }
    }
    if(!r)return state
+   if(!model){
+     state.stop=r
+     state.label='№'+r.ref+' · '+r.name+' · подход к остановке'
+     return state
+   }
    vehicle=vehicleState(r,time+offset)
    const {pitch,x:X,y:Y,z:Z,yaw,alpha}=vehicle
    model.group.position.set(X,Y,Z)
@@ -72,7 +84,7 @@ export function createBusService(scene){
    return state
  }
  function replay(key){
-   if(!active||key!=='bus-'+active.id)return
+   if(!active||!model||key!=='bus-'+active.id)return
    offset=-4.5-last
  }
  return {update,replay,dispose:reset,
