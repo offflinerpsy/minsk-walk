@@ -1,0 +1,2360 @@
+{
+  "version": 1,
+  "scope": "data/places.json + data/*-gallery.json + data/visit-*.json photos",
+  "catalogHash": "e46ed9157db7c33f79aa272ea39e9aa6b0bc2dd47881a934f2b5e25a10591cbf",
+  "places": [
+    {
+      "id": "station",
+      "title": "Вокзал Минск-Пассажирский",
+      "status": "partial",
+      "evidence": [
+        "cover-station",
+        "station-evening",
+        "station-entrance",
+        "station-hall",
+        "station-waiting",
+        "station-stairs",
+        "station-platforms"
+      ],
+      "context": [
+        "vilenski-station",
+        "square-winter"
+      ],
+      "observed": "Со стороны площади видны стеклянный центр, оба крыла и вход. Есть кадры зала, лестницы и платформ.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Два углублённых тамбура, остекление, фурнитура, двуязычная надпись, облицовка фриза. Пропорции по снимку 2020 года оценочные.",
+        "files": [
+          "src/station.js",
+          "src/stationHall.js",
+          "src/stationPortal13.js"
+        ],
+        "camera": [
+          -413,
+          1698,
+          44,
+          -400,
+          1798,
+          11,
+          -386,
+          1754,
+          14
+        ]
+      },
+      "missing": "Снять тыльную сторону над путями по секциям и оба торца.",
+      "issues": []
+    },
+    {
+      "id": "gates",
+      "title": "Ворота Минска",
+      "status": "partial",
+      "evidence": [
+        "cover-gates",
+        "tower-clock",
+        "gates-emblem",
+        "gates-sculptures",
+        "square-gates",
+        "gates-square",
+        "kirava-view",
+        "gates-through-glass"
+      ],
+      "context": [],
+      "observed": "Обе лицевые стороны, циферблат снизу, герб, пьедесталы и обратный вид с Кирова.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Объём башен, четыре типа фигур, стрелки с минским временем и рельеф с фототекстурой.",
+        "files": [
+          "src/station.js",
+          "src/gateClock.js",
+          "src/gateDetails.js",
+          "src/gateRelief.js",
+          "src/gateMedallion.js",
+          "src/gateHands12.js",
+          "src/minskTime.js"
+        ],
+        "camera": [
+          -395,
+          1750,
+          30,
+          -361,
+          1673,
+          21,
+          -393,
+          1766,
+          20
+        ]
+      },
+      "missing": "Нужны фронтальный обмер циферблата, боковой профиль медальона, тыльные фигуры и дворы.",
+      "issues": [
+        "clock-size",
+        "clock-pose",
+        "relief-depth"
+      ]
+    },
+    {
+      "id": "independence",
+      "title": "Площадь Независимости",
+      "status": "partial",
+      "evidence": [
+        "cover-independence",
+        "government-facade",
+        "square-skylights",
+        "square-storks"
+      ],
+      "context": [
+        "hotel-minsk"
+      ],
+      "observed": "Панорама площади, главный фасад Дома правительства, фонари подземного уровня и скульптура аистов.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Центральная часть и крылья здания, памятник, световые купола.",
+        "files": [
+          "src/avenue.js"
+        ],
+        "camera": [
+          -593,
+          1418,
+          109,
+          -749,
+          1257,
+          11,
+          -690,
+          1358,
+          14
+        ]
+      },
+      "missing": "Снять флаг и герб крупно, двор, боковые входы и тыльную часть здания.",
+      "issues": [
+        "flag-ratio",
+        "flag-pattern",
+        "state-emblem"
+      ]
+    },
+    {
+      "id": "red-church",
+      "title": "Красный костёл",
+      "status": "partial",
+      "evidence": [
+        "cover-red-church",
+        "red-belfry",
+        "red-portal",
+        "red-nave",
+        "red-altar"
+      ],
+      "context": [
+        "red-1910"
+      ],
+      "observed": "Боковая стена, башня, входной портал, неф и алтарная часть.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Башни, щипцы, кирпичные объёмы и оконные проёмы.",
+        "files": [
+          "src/avenue.js"
+        ],
+        "camera": [
+          -649,
+          1233,
+          44,
+          -618,
+          1172,
+          17,
+          -593,
+          1237,
+          16
+        ]
+      },
+      "missing": "Сверить апсиду по прямому виду снаружи и снять сопряжения крыш.",
+      "issues": []
+    },
+    {
+      "id": "post-office",
+      "title": "Главпочтамт",
+      "status": "partial",
+      "evidence": [
+        "cover-post-office"
+      ],
+      "context": [],
+      "observed": "Парадная сторона с проспекта, арка и колонны, короткая торцевая стена под углом.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Портик, арка и основная масса здания.",
+        "files": [
+          "src/additions/post-office.js"
+        ],
+        "camera": [
+          -409.67,
+          1149.28,
+          30,
+          -371.3,
+          1166.8,
+          11.7,
+          -396.75,
+          1135.45,
+          11.15
+        ]
+      },
+      "missing": "Нужны прямые снимки торцов, тыльного фасада и надписи крупно.",
+      "issues": []
+    },
+    {
+      "id": "gum",
+      "title": "ГУМ",
+      "status": "partial",
+      "evidence": [
+        "cover-gum",
+        "gum-detail"
+      ],
+      "context": [],
+      "observed": "Угол у улицы Ленина, две уличные стороны в перспективе, витрины крупно.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Угол, ряды витрин, простенки и входы.",
+        "files": [
+          "src/avenue.js"
+        ],
+        "camera": [
+          84,
+          794,
+          36,
+          67,
+          727,
+          11,
+          73,
+          781,
+          11
+        ]
+      },
+      "missing": "Снять дворовые стены, второй конец каждого крыла и вывески в один день.",
+      "issues": []
+    },
+    {
+      "id": "october",
+      "title": "Октябрьская площадь",
+      "status": "partial",
+      "evidence": [
+        "cover-october"
+      ],
+      "context": [],
+      "observed": "Зимний вид Дворца Республики с главной и боковой сторонами.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Колоннада, ступени, объём дворца.",
+        "files": [
+          "src/squares.js"
+        ],
+        "camera": [
+          266,
+          575,
+          52,
+          248,
+          442,
+          13,
+          306,
+          512,
+          14
+        ]
+      },
+      "missing": "Нужны входные двери крупно, тыльный фасад и летнее мощение.",
+      "issues": []
+    },
+    {
+      "id": "victory",
+      "title": "Площадь Победы",
+      "status": "partial",
+      "evidence": [
+        "cover-victory"
+      ],
+      "context": [],
+      "observed": "Ночной вид обелиска, дуги домов и световых линий.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Стела, рельефные панели, навершие и буквы на домах.",
+        "files": [
+          "src/squares.js"
+        ],
+        "camera": [
+          1085,
+          -145,
+          50,
+          1188,
+          -186,
+          14,
+          1140,
+          -145,
+          16
+        ]
+      },
+      "missing": "Снять каждую из четырёх граней и орден при дневном свете.",
+      "issues": []
+    },
+    {
+      "id": "town-hall",
+      "title": "Минская ратуша",
+      "status": "partial",
+      "evidence": [
+        "cover-town-hall",
+        "hall-columns",
+        "hall-right",
+        "hall-facade",
+        "hall-clock"
+      ],
+      "context": [
+        "hall-kramer"
+      ],
+      "observed": "Главный фасад, боковые портики, башня и часы. Есть исторический чертёж.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "R12. 29 проёмов, пять порталов, капители, кровля и четыре циферблата с минским временем. Над главным портиком упрощённый городской щит, под задними часами окно.",
+        "files": [
+          "src/landmarks.js",
+          "src/hallHands12.js",
+          "src/minskTime.js"
+        ],
+        "camera": [
+          -108,
+          342,
+          35,
+          -58,
+          383,
+          13,
+          -98,
+          365,
+          11
+        ]
+      },
+      "missing": "Требуются отдельные прямые снимки каждого циферблата, городского щита, заднего крыла и кровли. Точные размеры требуют обмера.",
+      "issues": [
+        "city-shield"
+      ]
+    },
+    {
+      "id": "freedom",
+      "title": "Площадь Свободы",
+      "status": "partial",
+      "evidence": [
+        "cover-freedom"
+      ],
+      "context": [
+        "hall-facade"
+      ],
+      "observed": "Отдельная перспектива площади с аркадой и собором.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Ансамбль из отдельных моделей и фоновых зданий.",
+        "files": [
+          "src/blocks.js",
+          "src/landmarks.js",
+          "src/fronts.js"
+        ],
+        "camera": [
+          -74,
+          464,
+          75,
+          -46,
+          352,
+          10,
+          -9,
+          363,
+          8
+        ]
+      },
+      "missing": "Снять непрерывную развёртку периметра с уровня глаз.",
+      "issues": []
+    },
+    {
+      "id": "mary",
+      "title": "Костёл Девы Марии",
+      "status": "partial",
+      "evidence": [
+        "cover-mary"
+      ],
+      "context": [],
+      "observed": "Площадной фасад, обе башни и силуэт центрального фронтона.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Две башни и ступенчатая передняя часть храма.",
+        "files": [
+          "src/landmarks.js"
+        ],
+        "camera": [
+          -92,
+          385,
+          40,
+          -154,
+          432,
+          14,
+          -104,
+          395,
+          15
+        ]
+      },
+      "missing": "Снять апсиду, боковые стены и скульптуры ниш крупно.",
+      "issues": []
+    },
+    {
+      "id": "gostiny-dvor",
+      "title": "Гостиный двор",
+      "status": "partial",
+      "evidence": [
+        "cover-gostiny-dvor"
+      ],
+      "context": [],
+      "observed": "Длинная сторона с площади, два угловых завершения, центральный вход.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Фасадная вставка на здании 25387321.",
+        "files": [
+          "src/fronts.js",
+          "src/blocks.js"
+        ],
+        "camera": [
+          -144,
+          363,
+          47,
+          -110,
+          312,
+          6,
+          -146,
+          338,
+          6
+        ]
+      },
+      "missing": "Нужны торцы, арки со стороны двора и точные профили куполов.",
+      "issues": []
+    },
+    {
+      "id": "holy-spirit",
+      "title": "Свято-Духов собор",
+      "status": "partial",
+      "evidence": [
+        "cover-holy-spirit"
+      ],
+      "context": [],
+      "observed": "Парадная стена и часть боковой стороны, главы и примыкающий корпус.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Парные башни, фронтон и боковые объёмы.",
+        "files": [
+          "src/landmarks.js"
+        ],
+        "camera": [
+          -115,
+          186,
+          32,
+          -54,
+          220,
+          13,
+          -106,
+          206,
+          11
+        ]
+      },
+      "missing": "Нужны фотографии задней стороны, противоположной стены и верхнего яруса.",
+      "issues": []
+    },
+    {
+      "id": "joseph",
+      "title": "Костёл Святого Иосифа",
+      "status": "partial",
+      "evidence": [
+        "cover-joseph"
+      ],
+      "context": [],
+      "observed": "Фронтальный вид бывшего костёла с фигурным фронтоном.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Фасадная вставка 25327537 с упрощённым завершением.",
+        "files": [
+          "src/fronts.js",
+          "src/blocks.js"
+        ],
+        "camera": [
+          -72,
+          280,
+          44,
+          -16,
+          249,
+          9,
+          -47,
+          238,
+          10
+        ]
+      },
+      "missing": "Снять торцы, монастырский двор и профиль фронтона.",
+      "issues": []
+    },
+    {
+      "id": "vankovich",
+      "title": "Дом Ваньковичей",
+      "status": "partial",
+      "evidence": [
+        "cover-vankovich"
+      ],
+      "context": [],
+      "observed": "Одноэтажный фасад с колоннами и полукруглым окном.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Колонный портик и фасадная вставка 25327517.",
+        "files": [
+          "src/fronts.js",
+          "src/blocks.js"
+        ],
+        "camera": [
+          241,
+          262,
+          34,
+          201,
+          217,
+          6,
+          217,
+          234,
+          4
+        ]
+      },
+      "missing": "Нужна серия боковых и садовых ракурсов дома.",
+      "issues": []
+    },
+    {
+      "id": "music",
+      "title": "Музыкальный переулок",
+      "status": "partial",
+      "evidence": [
+        "cover-music"
+      ],
+      "context": [],
+      "observed": "Две видимые стены углового дома на склоне.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Фасадная вставка 25327511 и обобщённая окружающая застройка.",
+        "files": [
+          "src/fronts.js",
+          "src/blocks.js"
+        ],
+        "camera": [
+          190,
+          238,
+          38,
+          160,
+          200,
+          7,
+          163,
+          220,
+          7
+        ]
+      },
+      "missing": "Снять задний двор, перепад цоколя и противоположную сторону переулка.",
+      "issues": []
+    },
+    {
+      "id": "zybitskaya",
+      "title": "Зыбицкая улица",
+      "status": "partial",
+      "evidence": [
+        "cover-zybitskaya"
+      ],
+      "context": [],
+      "observed": "Вид вдоль улицы с фрагментами двух рядов домов.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Выделенная стена дома № 4 и повторяемые фасадные секции соседей.",
+        "files": [
+          "src/oldfront.js",
+          "src/blocks.js"
+        ],
+        "camera": [
+          133,
+          58,
+          54,
+          161,
+          146,
+          5,
+          87,
+          113,
+          3
+        ]
+      },
+      "missing": "Снять каждый дом фронтально, уточнить ритм арок и действующие витрины.",
+      "issues": []
+    },
+    {
+      "id": "bogdanovich",
+      "title": "Музей Максима Богдановича",
+      "status": "partial",
+      "evidence": [
+        "cover-bogdanovich"
+      ],
+      "context": [],
+      "observed": "Дворовый вход с парой балконов и круглым окном.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Семь осей, лестницы и центрированный вход здания 25387223.",
+        "files": [
+          "src/oldfront.js",
+          "src/blocks.js"
+        ],
+        "camera": [
+          -40,
+          -93,
+          26,
+          -52.8,
+          -119.1,
+          5.2,
+          -37.5,
+          -111.9,
+          5.25
+        ]
+      },
+      "missing": "Проверить смещение двери и цоколь с обмерами, снять остальные три стороны.",
+      "issues": []
+    },
+    {
+      "id": "trinity",
+      "title": "Троицкое предместье",
+      "status": "partial",
+      "evidence": [
+        "cover-trinity",
+        "trinity-house"
+      ],
+      "context": [
+        "trinity-sky"
+      ],
+      "observed": "Панорама сверху и отдельный угловой дом изнутри квартала.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Уточнены две стены дома 25387268, остальной квартал моделируется выборочно.",
+        "files": [
+          "src/oldfront.js",
+          "src/blocks.js"
+        ],
+        "camera": [
+          -214,
+          -28,
+          47,
+          -95,
+          -136,
+          6,
+          -147,
+          -74,
+          5
+        ]
+      },
+      "missing": "Снять береговую линию домов фронтально и дворы. Панорама не даёт высот по фасадам.",
+      "issues": []
+    },
+    {
+      "id": "bridge",
+      "title": "Горбатый мост",
+      "status": "partial",
+      "evidence": [
+        "cover-bridge",
+        "cover-island"
+      ],
+      "context": [],
+      "observed": "Боковой вид арочного пролёта и перспектива вдоль настила со стороны острова.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Арка, путь по настилу, ограждение.",
+        "files": [
+          "src/bridge.js",
+          "src/landscape.js"
+        ],
+        "camera": [
+          -99,
+          -332,
+          8,
+          -96,
+          -305,
+          1.25,
+          -73,
+          -297.3,
+          1.55
+        ]
+      },
+      "missing": "Нужны нижние узлы пролёта, обе опоры и крупный план узора секции.",
+      "issues": []
+    },
+    {
+      "id": "island",
+      "title": "Остров слёз",
+      "status": "partial",
+      "evidence": [
+        "cover-island",
+        "cover-bridge"
+      ],
+      "context": [],
+      "observed": "На основной фотографии мост и дальний берег. Часовня видна отдельно на снимке моста.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Часовня, верхний барабан и крест.",
+        "files": [
+          "src/extra.js",
+          "src/bridge.js"
+        ],
+        "camera": [
+          -58,
+          -257,
+          48,
+          -152,
+          -322,
+          6,
+          -126,
+          -313,
+          6
+        ]
+      },
+      "missing": "Снять часовню по кругу и скульптурные группы вблизи.",
+      "issues": []
+    },
+    {
+      "id": "opera",
+      "title": "Большой театр Беларуси",
+      "status": "partial",
+      "evidence": [
+        "cover-opera",
+        "opera-portico",
+        "opera-apollo",
+        "opera-foyer",
+        "opera-seats",
+        "opera-chandelier"
+      ],
+      "context": [],
+      "observed": "Лестница, главный вход, группа Аполлона, фойе, кресла и люстра.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Объёмы театра, портик и пластика над входом.",
+        "files": [
+          "src/extra.js"
+        ],
+        "camera": [
+          202,
+          -219,
+          55,
+          303,
+          -381,
+          14,
+          234,
+          -270,
+          20
+        ]
+      },
+      "missing": "Нужны сценическая коробка сзади, служебные входы и виды скульптур сбоку.",
+      "issues": []
+    },
+    {
+      "id": "kupala-park",
+      "title": "Парк Янки Купалы",
+      "status": "partial",
+      "evidence": [
+        "cover-kupala-park",
+        "kupala-portrait",
+        "kupala-reverse",
+        "kupala-canopy",
+        "kupala-lamps",
+        "kupala-riverwalk",
+        "kupala-fountain-junction",
+        "kupala-profile-edge",
+        "kupala-bench"
+      ],
+      "context": [
+        "kupala-flowerbed",
+        "kupala-water"
+      ],
+      "observed": "Дорожки, светильники, гранит постамента, борт фонтана и струи. На двух фрагментах камня фигура поэта не видна.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Памятник, чаша, струи и озеленение. Геометрия фигур и деревьев оценочная. В R13 плащ, руки и трость сверены с видами 03 и 04. См. docs/kupala13-photos.md.",
+        "files": [
+          "src/additions/kupala-park.js",
+          "src/additions/kupala-casting.js",
+          "src/additions/kupala-fountain.js",
+          "src/fountain.js",
+          "src/additions/kupala-sleeves.js"
+        ],
+        "camera": [
+          598,
+          186,
+          24,
+          628.3,
+          139.94,
+          3.5,
+          638.25,
+          154.66,
+          3.1
+        ]
+      },
+      "missing": "Добавить лицензированные полнофигурные снимки по кругу, скульптуры фонтана, профиль борта и рисунок форсунок.",
+      "issues": [
+        "figure-coverage"
+      ]
+    },
+    {
+      "id": "kupala-crossing",
+      "title": "Улица Янки Купалы: переход к парку",
+      "status": "partial",
+      "evidence": [
+        "cover-kupala-crossing",
+        "kupala-crossing-kupala1",
+        "kupala-crossing-oblique"
+      ],
+      "context": [
+        "kupala-crossing-park-path"
+      ],
+      "observed": "На архивных фото видны цирк со стороны проспекта и его колоннада, дорожка в парке отдельно.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Переход и собранный по секциям фасад цирка.",
+        "files": [
+          "src/additions/kupala-crossing.js",
+          "src/additions/circus.js"
+        ],
+        "camera": [
+          579,
+          225,
+          47,
+          632,
+          295,
+          1,
+          642.447,
+          306.22,
+          0.38
+        ]
+      },
+      "missing": "Снять оба конца перехода в одну дату, разметку и понижения бордюра с масштабом.",
+      "issues": []
+    },
+    {
+      "id": "kupala-museum",
+      "title": "Литературный музей Янки Купалы",
+      "status": "partial",
+      "evidence": [
+        "cover-kupala-museum",
+        "kupala-museum-2",
+        "kupala-museum-3",
+        "kupala-museum-5",
+        "kupala-museum-6",
+        "kupala-museum-7",
+        "kupala-museum-8",
+        "kupala-museum-10"
+      ],
+      "context": [
+        "kupala-museum-junction"
+      ],
+      "observed": "Вход, боковые ракурсы сквозь деревья, барельеф, табличка и цоколь.",
+      "scene": {
+        "accuracy": "approximate",
+        "model": "Передняя стена, рельефы и крыльцо. Датировка основной карточки расходится с EXIF.",
+        "files": [
+          "src/additions/kupala-museum.js",
+          "src/additions/kupala-museum-front.js",
+          "src/additions/kupala-museum-stone.js"
+        ],
+        "camera": [
+          581,
+          140,
+          32,
+          548.15,
+          101.53,
+          4.8,
+          564.1,
+          118.5,
+          4.9
+        ]
+      },
+      "missing": "Установить дату спорного снимка, снять тыльный фасад и крайние пролёты без листвы.",
+      "issues": [
+        "date-conflict"
+      ]
+    }
+  ],
+  "photos": {
+    "cover-station": {
+      "kind": "photograph",
+      "path": "public/photos/station.jpg",
+      "width": 960,
+      "height": 640,
+      "sha256": "55782de35dabbe1a85ecc496599802b9d82213b4c595e18671ab8ccf3b36753d",
+      "metadata": "data/places.json",
+      "index": 0,
+      "title": "Minsk railroad station 2.jpg",
+      "credit": "Redline",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Minsk_railroad_station_2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_railroad_station_2.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-gates": {
+      "kind": "photograph",
+      "path": "public/photos/gates.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "db5277a79725e36ba0dcdc456cb10673e3d2236182a3418b20bab668857a1857",
+      "metadata": "data/places.json",
+      "index": 1,
+      "title": "Babrujskaja, Minsk.jpg",
+      "credit": "Viktar Palstsiuk",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Babrujskaja%2C_Minsk.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-independence": {
+      "kind": "photograph",
+      "path": "public/photos/independence.jpg",
+      "width": 960,
+      "height": 540,
+      "sha256": "1879184068153843184637af18f76268c1d7586ccec99e9e2be5ef39163ea417",
+      "metadata": "data/places.json",
+      "index": 2,
+      "title": "Miensk - Plac Niezaležnaści.jpg",
+      "credit": "Zedlik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Miensk_-_Plac_Niezale%C5%BEna%C5%9Bci.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-red-church": {
+      "kind": "photograph",
+      "path": "public/photos/red-church.jpg",
+      "width": 960,
+      "height": 671,
+      "sha256": "849115d3e4eeca8a68850f976333f8f881eb59f07a0bb37e8ab5973574d8c918",
+      "metadata": "data/places.json",
+      "index": 3,
+      "title": "Church of Saints Simon and Helena (Aug 2019).jpg",
+      "credit": "KpokeJlJla",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saints_Simon_and_Helena_%28Aug_2019%29.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-post-office": {
+      "kind": "photograph",
+      "path": "public/photos/post-office.jpg",
+      "width": 960,
+      "height": 618,
+      "sha256": "944918f778aa5a91f39f486c84b9621c4ded782902f19a5b72b43c1941584f80",
+      "metadata": "data/places.json",
+      "index": 4,
+      "title": "Minsk Nezavisimosti10 001 1781.jpg",
+      "credit": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti10_001_1781.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-gum": {
+      "kind": "photograph",
+      "path": "public/photos/gum.jpg",
+      "width": 960,
+      "height": 585,
+      "sha256": "a0506260b742e8bf8d96fbf9274c721bf777ba4f46eb06f12672b40486b864f2",
+      "metadata": "data/places.json",
+      "index": 5,
+      "title": "Independence-Lenin Minsk 2.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Independence-Lenin_Minsk_2.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-october": {
+      "kind": "photograph",
+      "path": "public/photos/october.jpg",
+      "width": 960,
+      "height": 699,
+      "sha256": "0acde40492a486b724b2beaf6a887bfdf74ced6a01bc59d3ab8473ee821aa9b0",
+      "metadata": "data/places.json",
+      "index": 6,
+      "title": "Eislauffläche vor dem Palast der Republik (52756673317).jpg",
+      "credit": "Thomas Vogt",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Eislauffl%C3%A4che_vor_dem_Palast_der_Republik_%2852756673317%29.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-victory": {
+      "kind": "photograph",
+      "path": "public/photos/victory.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "b37320b2fde043729fdbb59106bc11ede24267902bf7db4393e15ce063793cff",
+      "metadata": "data/places.json",
+      "index": 7,
+      "title": "Victory-square.jpg",
+      "credit": "mikkalai",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Victory-square.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Victory-square.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-town-hall": {
+      "kind": "photograph",
+      "path": "public/photos/town-hall.jpg",
+      "width": 960,
+      "height": 670,
+      "sha256": "bd7831caa004761c801b92ba58debef190d14343ad978b01e8b4e55e4daaf573",
+      "metadata": "data/places.json",
+      "index": 8,
+      "title": "Miensk - Ratuša.jpg",
+      "credit": "Zedlik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Miensk_-_Ratu%C5%A1a.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-freedom": {
+      "kind": "photograph",
+      "path": "public/photos/freedom.jpg",
+      "width": 960,
+      "height": 765,
+      "sha256": "638714ba7a87ca8b4a0870f8393e657826f6f1fcac336033dd132fe5f5ba60f8",
+      "metadata": "data/places.json",
+      "index": 9,
+      "title": "Minsk Freedom square.jpg",
+      "credit": "Maks Karochkin",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Freedom_square.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-mary": {
+      "kind": "photograph",
+      "path": "public/photos/mary.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "efca02310c3a4bfb2e9e31798478c77780b71da66062367908ace06652e041eb",
+      "metadata": "data/places.json",
+      "index": 10,
+      "title": "Archcathedral of Name of the Blessed Virgin Mary in Minsk.jpg",
+      "credit": "DBatura",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Archcathedral_of_Name_of_the_Blessed_Virgin_Mary_in_Minsk.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-gostiny-dvor": {
+      "kind": "photograph",
+      "path": "public/photos/gostiny-dvor.jpg",
+      "width": 960,
+      "height": 574,
+      "sha256": "f17f7552bb0df97d78a99e0aba5a810379e1851bd849786b17ed3bb098dd137b",
+      "metadata": "data/places.json",
+      "index": 11,
+      "title": "Minsk SvobodySquare4 001 1603.jpg",
+      "credit": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_SvobodySquare4_001_1603.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-holy-spirit": {
+      "kind": "photograph",
+      "path": "public/photos/holy-spirit.jpg",
+      "width": 960,
+      "height": 697,
+      "sha256": "17c799f8e144eea5098d2b6a36e7f6048c757163c425e287ef4318ddabab7028",
+      "metadata": "data/places.json",
+      "index": 12,
+      "title": "Holy Spirit Cathedral in Minsk.jpg",
+      "credit": "Insider",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Holy_Spirit_Cathedral_in_Minsk.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-joseph": {
+      "kind": "photograph",
+      "path": "public/photos/joseph.jpg",
+      "width": 960,
+      "height": 964,
+      "sha256": "00c5edc9f4c84b240f520e302767d8e50781afeed6f92601ae330aabe317750a",
+      "metadata": "data/places.json",
+      "index": 13,
+      "title": "Minsk SaintJosephChurch 001 1642.jpg",
+      "credit": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_SaintJosephChurch_001_1642.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-vankovich": {
+      "kind": "photograph",
+      "path": "public/photos/vankovich.jpg",
+      "width": 960,
+      "height": 718,
+      "sha256": "23c80f7e7c5746a36bd90acf4ae11561d27bd93dea429495449ebcadb033cd54",
+      "metadata": "data/places.json",
+      "index": 14,
+      "title": "Belarus-Minsk-Manor of Vankovich Family in Upper Town-1.jpg",
+      "credit": "Hanna Zelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Manor_of_Vankovich_Family_in_Upper_Town-1.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-music": {
+      "kind": "photograph",
+      "path": "public/photos/music.jpg",
+      "width": 960,
+      "height": 644,
+      "sha256": "ccbfb6db75addfc630361c2195ec69fe60e536f4a4724d6c260b3611cadd117b",
+      "metadata": "data/places.json",
+      "index": 15,
+      "title": "Masons house (Minsk) p02.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Masons_house_(Minsk)_p02.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-zybitskaya": {
+      "kind": "photograph",
+      "path": "public/photos/zybitskaya.jpg",
+      "width": 960,
+      "height": 640,
+      "sha256": "7d0f4149800cd5e2fffc42ce53f5812e18bc62fd6379d65fb93cb021e029a302",
+      "metadata": "data/places.json",
+      "index": 16,
+      "title": "Zybickaja street (Minsk) October 2019.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_October_2019.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-bogdanovich": {
+      "kind": "photograph",
+      "path": "public/photos/bogdanovich.jpg",
+      "width": 960,
+      "height": 640,
+      "sha256": "bec344a4afbf5fda8b3150e47038214f0d914832a9780d907a9c5f316601fee9",
+      "metadata": "data/places.json",
+      "index": 17,
+      "title": "Trajeckaje pradmiescie (Minsk, February 2020) p36.jpg",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p36.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-trinity": {
+      "kind": "photograph",
+      "path": "public/photos/trinity.jpg",
+      "width": 960,
+      "height": 312,
+      "sha256": "9efc15d5c83f93a2354835116b7aadde82909097c24f00c3190029841f5a8edb",
+      "metadata": "data/places.json",
+      "index": 18,
+      "title": "Траецкае прадмесце з вышыні.jpg",
+      "credit": "Vadim Sazanovich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%B0%D0%B5%D1%86%D0%BA%D0%B0%D0%B5_%D0%BF%D1%80%D0%B0%D0%B4%D0%BC%D0%B5%D1%81%D1%86%D0%B5_%D0%B7_%D0%B2%D1%8B%D1%88%D1%8B%D0%BD%D1%96.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-bridge": {
+      "kind": "photograph",
+      "path": "public/photos/bridge.jpg",
+      "width": 960,
+      "height": 638,
+      "sha256": "c5a498efcd2e6333c8b40714b306ad76527b50922f134e4a9e498367c4e3d3c5",
+      "metadata": "data/places.json",
+      "index": 19,
+      "title": "Belarus 3970 - Island of Tears (4188614863).jpg",
+      "credit": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus_3970_-_Island_of_Tears_%284188614863%29.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-island": {
+      "kind": "photograph",
+      "path": "public/photos/island.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "fe0233ad6fb89ea0d9b05b856bf41a15f1db04f44549ebe606d1cb111de5564b",
+      "metadata": "data/places.json",
+      "index": 20,
+      "title": "Bridge Island of Tears Ulitsa Storozhovskaya Minsk.JPG",
+      "credit": "Herbert wie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bridge_Island_of_Tears_Ulitsa_Storozhovskaya_Minsk.JPG",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-opera": {
+      "kind": "photograph",
+      "path": "public/photos/opera.jpg",
+      "width": 960,
+      "height": 640,
+      "sha256": "5f8e20433be72e95b66443035df921d0072243b088785beb4153b209070e9311",
+      "metadata": "data/places.json",
+      "index": 21,
+      "title": "Minsk ParizhskoyKommuny1 001 4213.jpg",
+      "credit": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_ParizhskoyKommuny1_001_4213.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-kupala-park": {
+      "kind": "photograph",
+      "path": "public/photos/kupala-park.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+      "metadata": "data/places.json",
+      "index": 22,
+      "title": "Свет и тень в аллее",
+      "credit": "Gruszecki",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-kupala-crossing": {
+      "kind": "photograph",
+      "path": "public/photos/kupala-crossing.jpg",
+      "width": 1333,
+      "height": 1000,
+      "sha256": "837ef4d07a73d7f2fa62fffd9fcc227c9bc1bd4d406e03d9556fa8c590827f4b",
+      "metadata": "data/places.json",
+      "index": 23,
+      "title": "Circus in Minsk",
+      "credit": "Unomano",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "cover-kupala-museum": {
+      "kind": "photograph",
+      "path": "public/photos/kupala-museum.jpg",
+      "width": 900,
+      "height": 675,
+      "sha256": "0913a22154c324493bca0c5284382ee20367185236e22aa45fb5a04de8a0cdf9",
+      "metadata": "data/places.json",
+      "index": 24,
+      "title": "Главный фасад между стволами",
+      "credit": "Mi1ancy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_State_Literature_Museum.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "red-belfry": {
+      "kind": "photograph",
+      "path": "public/gallery/red-belfry.jpg",
+      "width": 960,
+      "height": 1509,
+      "sha256": "ce88dde9d9acd004968d372b065081a0bde96711656abd2c822b2a46b339b18d",
+      "metadata": "data/independence-gallery.json",
+      "index": 0,
+      "title": "Белый узор на красном кирпиче",
+      "credit": "Mila Chibireva",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:2026.10.30_Church_of_Saints_Simon_and_Helena_Minsk_Belarus.jpg",
+      "year": 2026,
+      "sourceChecked": false
+    },
+    "red-portal": {
+      "kind": "photograph",
+      "path": "public/gallery/red-portal.jpg",
+      "width": 960,
+      "height": 640,
+      "sha256": "8f858014222e1a0735327a5b88b78aa0a3fcf6ab10eb73b32e9625b04cdef91d",
+      "metadata": "data/independence-gallery.json",
+      "index": 1,
+      "title": "Главный вход в костёл",
+      "credit": "Wowan1978",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_the_Church_of_Saints_Simon_and_Helena,_Minsk.jpg",
+      "year": 2022,
+      "sourceChecked": false
+    },
+    "square-skylights": {
+      "kind": "photograph",
+      "path": "public/gallery/square-skylights.jpg",
+      "width": 960,
+      "height": 640,
+      "sha256": "7886e4d9cc3915fe9d12296c14c9acbbf4ef4646134a0055c15dcba716f8c603",
+      "metadata": "data/independence-gallery.json",
+      "index": 2,
+      "title": "Купола перед костёлом",
+      "credit": "Wowan1978",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saints_Simon_and_Helena_on_Independence_Square,_Minsk.jpg",
+      "year": 2022,
+      "sourceChecked": false
+    },
+    "square-storks": {
+      "kind": "photograph",
+      "path": "public/gallery/square-storks.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "5b73cfbf3227ddc35da252f9c960c959dda72703c51a7e640455f0bf5d3082f9",
+      "metadata": "data/independence-gallery.json",
+      "index": 3,
+      "title": "Аисты над фонтаном",
+      "credit": "Herbert wie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Fountain_Niezalie%C5%BEnasci_Square_Minsk.JPG",
+      "year": 2019,
+      "sourceChecked": false
+    },
+    "government-facade": {
+      "kind": "photograph",
+      "path": "public/gallery/government-facade.jpg",
+      "width": 960,
+      "height": 640,
+      "sha256": "f5a03ffdf2e03c03262d69a741d74c9dec57c7f14daf48b56c9de1af8911167f",
+      "metadata": "data/independence-gallery.json",
+      "index": 4,
+      "title": "Фасад Дома правительства",
+      "credit": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:House_of_Government_%28Minsk%29_20190502.jpg",
+      "year": 2019,
+      "sourceChecked": false
+    },
+    "hotel-minsk": {
+      "kind": "photograph",
+      "path": "public/gallery/hotel-minsk.jpg",
+      "width": 960,
+      "height": 500,
+      "sha256": "c8374d74cd9f5511fb6bdd216597b4b296568e6c5c3c6611d97ec77b27285f66",
+      "metadata": "data/prospect-gallery.json",
+      "index": 0,
+      "title": "Две вывески гостиницы «Минск»",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hotel_Minsk_(Minsk,_Belarus).jpg",
+      "year": 2019,
+      "sourceChecked": false
+    },
+    "central-cinema": {
+      "kind": "photograph",
+      "path": "public/gallery/central-cinema.jpg",
+      "width": 960,
+      "height": 614,
+      "sha256": "e35d09aa1fb034b9b21cab37fc0db26dccea0a247b791bf16e80363406bc48f2",
+      "metadata": "data/prospect-gallery.json",
+      "index": 1,
+      "title": "Арки кинотеатра «Центральный»",
+      "credit": "IKS",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%BF%D0%B0_%D0%BF%D1%80%D0%B0%D1%81%D0%BF%D0%B5%D0%BA%D1%86%D0%B5_%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%B0%D1%81%D1%86%D1%96,_13.jpg",
+      "year": 2015,
+      "sourceChecked": false
+    },
+    "gum-detail": {
+      "kind": "photograph",
+      "path": "public/gallery/gum-detail.jpg",
+      "width": 960,
+      "height": 640,
+      "sha256": "1e7bf7fd2a49f4508ad3d33c2cf0418cffbead464efbc29d97c5f288660369c1",
+      "metadata": "data/prospect-gallery.json",
+      "index": 2,
+      "title": "У витрин ГУМа",
+      "credit": "Svetlov Artem",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk,_Belarus_-_panoramio_(504).jpg",
+      "year": 2014,
+      "sourceChecked": false
+    },
+    "vilenski-station": {
+      "kind": "postcard",
+      "path": "public/gallery/vilenski-station.jpg",
+      "width": 960,
+      "height": 619,
+      "sha256": "d65a06423eddbb1a63bc2a2545c818a67d513be5e1f2b905b26f34654b986436",
+      "metadata": "data/station-gallery.json",
+      "index": 0,
+      "title": "Виленский вокзал на открытке",
+      "credit": "Автор неизвестен",
+      "license": "Общественное достояние",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Vilenski_vakza%C5%82,_Miensk,_Bie%C5%82aru%C5%9B.jpg",
+      "year": null,
+      "sourceChecked": false
+    },
+    "station-hall": {
+      "kind": "photograph",
+      "path": "public/gallery/station-hall.jpg",
+      "width": 960,
+      "height": 643,
+      "sha256": "b709ba96d57a7c7aa1e83eea9e664964592f2bfea0610aeb230abc4050555052",
+      "metadata": "data/station-gallery.json",
+      "index": 1,
+      "title": "Под стеклянной крышей",
+      "credit": "George Groutas from Idalion, Cyprus",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Central_Train_Station.jpg",
+      "year": 2007,
+      "sourceChecked": false
+    },
+    "square-gates": {
+      "kind": "photograph",
+      "path": "public/gallery/square-gates.jpg",
+      "width": 960,
+      "height": 555,
+      "sha256": "3eff827a8fcb83d800aa0ac9085c62559b017a760f8af5f94851e0f79ad651d5",
+      "metadata": "data/station-gallery.json",
+      "index": 2,
+      "title": "Утро у Ворот Минска",
+      "credit": "Dina Panayotis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:2026.03.22_Minsk_Gate_Towers,_Belarus.jpg",
+      "year": 2026,
+      "sourceChecked": true
+    },
+    "tower-clock": {
+      "kind": "photograph",
+      "path": "public/gallery/tower-clock.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "d8c22f789dbfd27099a53d93117fc6617a60a76a1295827fad6ddd197d5ef3df",
+      "metadata": "data/station-gallery.json",
+      "index": 3,
+      "title": "Часы на левой башне",
+      "credit": "Kotjara kamenskaja",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%92%D0%B0%D1%80%D0%BE%D1%82%D1%8B_%D0%9C%D1%96%D0%BD%D1%81%D0%BA%D0%B0_%D0%B3%D0%B0%D0%B4%D0%B7%D1%96%D0%BD%D0%BD%D1%96%D0%BA.jpg",
+      "year": 2007,
+      "sourceChecked": true
+    },
+    "kirava-view": {
+      "kind": "photograph",
+      "path": "public/gallery/kirava-view.jpg",
+      "width": 960,
+      "height": 539,
+      "sha256": "777b165dc7f63605f57ee7fcab1234b174fd0c8d4b8c273f925cb1ad33ed1301",
+      "metadata": "data/station-gallery.json",
+      "index": 4,
+      "title": "Обратный вид с улицы Кирова",
+      "credit": "texx1978",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Perspective_Kira%C5%AD_Street_to_side_railway_station.jpg",
+      "year": 2013,
+      "sourceChecked": false
+    },
+    "station-evening": {
+      "kind": "photograph",
+      "path": "public/gallery/station-evening.jpg",
+      "width": 960,
+      "height": 657,
+      "sha256": "383e41333a0819d8225e24482531c99fcfe048d319c93dc5cf204ab4f153e76a",
+      "metadata": "data/station-gallery.json",
+      "index": 5,
+      "title": "Вокзал после заката",
+      "credit": "Дмитрий ЛАСЬКО, 360pano.by",
+      "license": "Общественное достояние",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Minsk-Privokzalniaja-ploscad.jpg#Licensing",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk-Privokzalniaja-ploscad.jpg",
+      "year": 2013,
+      "sourceChecked": false
+    },
+    "square-winter": {
+      "kind": "photograph",
+      "path": "public/gallery/square-winter.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "76060883a72515b800d87ac865dabca0b138646a2ef6bc1aa5bac43187c2d795",
+      "metadata": "data/station-gallery.json",
+      "index": 6,
+      "title": "Декабрь на площади",
+      "credit": "DBatura",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%81%D0%BB%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%9F%D1%80%D1%8B%D0%B2%D0%B0%D0%BA%D0%B7%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D0%B9_%D0%9F%D0%BB%D0%BE%D1%88%D1%87%D1%8B_%D1%9E_%D0%9C%D1%96%D0%BD%D1%81%D0%BA%D1%83.jpg",
+      "year": 2026,
+      "sourceChecked": false
+    },
+    "central-counter": {
+      "kind": "photograph",
+      "path": "public/gallery/central-counter.jpg",
+      "width": 1440,
+      "height": 810,
+      "sha256": "c304f815360c4bd844b9263035fa88aecf3c094f64702b3b93b87d97613db444",
+      "metadata": "data/street-gallery.json",
+      "index": 0,
+      "title": "За прилавком «Центрального»",
+      "credit": "Rakoon",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:20190526_190159_%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BC_%22%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%22_Minsk_2019.jpg",
+      "year": 2019,
+      "sourceChecked": false
+    },
+    "hall-right": {
+      "kind": "photograph",
+      "path": "public/gallery/hall-right.jpg",
+      "width": 651,
+      "height": 869,
+      "sha256": "e2659b3ebab5315a3738d91a8fff35ee7050dbbe7535f7e58b286a465072bed4",
+      "metadata": "data/street-gallery.json",
+      "index": 1,
+      "title": "Портик Ратуши",
+      "credit": "DBatura",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:City_Hall,_Minsk2024.jpg",
+      "year": 2024,
+      "sourceChecked": false
+    },
+    "hall-columns": {
+      "kind": "photograph",
+      "path": "public/gallery/hall-columns.jpg",
+      "width": 522,
+      "height": 456,
+      "sha256": "7768aa46c668575a19dda867a8308ad416d1735c3e16eb85d2774eda5bbea725",
+      "metadata": "data/street-gallery.json",
+      "index": 2,
+      "title": "Боковая галерея Ратуши",
+      "credit": "Gruszecki",
+      "license": "Общественное достояние",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Minsk_Town_Hall1.JPG#Licensing",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Town_Hall1.JPG",
+      "year": null,
+      "sourceChecked": false
+    },
+    "trinity-sky": {
+      "kind": "photograph",
+      "path": "public/gallery/trinity-sky.jpg",
+      "width": 1440,
+      "height": 810,
+      "sha256": "b306eac26a87a535d0c63af78fa904a8786e5777218e8313674794aa0166f5ff",
+      "metadata": "data/street-gallery.json",
+      "index": 3,
+      "title": "Излучина Свислочи",
+      "credit": "Vadim Sazanovich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk._A_view_of_Svislach_river.jpg",
+      "year": 2015,
+      "sourceChecked": false
+    },
+    "trinity-house": {
+      "kind": "photograph",
+      "path": "public/gallery/trinity-house.jpg",
+      "width": 1440,
+      "height": 960,
+      "sha256": "55827ddcf1164c40d8f6b40440838a6cdc55afeb3a0917e2c633d88660bd1703",
+      "metadata": "data/street-gallery.json",
+      "index": 4,
+      "title": "Внутри Троицкого предместья",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_%28Minsk%2C_February_2020%29_p25.jpg",
+      "year": 2020,
+      "sourceChecked": false
+    },
+    "gates-emblem": {
+      "kind": "photograph",
+      "path": "public/gallery/gates-emblem.jpg",
+      "width": 1280,
+      "height": 1671,
+      "sha256": "4c2e2aed9cb2a38918c9683f623d85286d4c19ab42e3afffebcc0d5ee55fdf6f",
+      "metadata": "data/visit-gates.json",
+      "index": 0,
+      "title": "Герб в утреннем свете",
+      "credit": "Argon by",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%91%D1%83%D0%B4%D1%8B%D0%BD%D0%B0%D0%BA_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2_PICT1141.jpg",
+      "year": 2004,
+      "sourceChecked": true
+    },
+    "gates-sculptures": {
+      "kind": "photograph",
+      "path": "public/gallery/gates-sculptures.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "730e90e572a4e6c45c0306effaf6c5e848fef8ff3189c0564ee8e3eb55a406eb",
+      "metadata": "data/visit-gates.json",
+      "index": 1,
+      "title": "Если встать под карнизом",
+      "credit": "Kotjara kamenskaja",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2.jpg",
+      "year": 2007,
+      "sourceChecked": false
+    },
+    "gates-through-glass": {
+      "kind": "photograph",
+      "path": "public/gallery/gates-through-glass.jpg",
+      "width": 1280,
+      "height": 989,
+      "sha256": "5cb4fd5d0c63dfe8f23aac5a98e1bdae32aeaf711c4cbd4f40398e0e4012cc86",
+      "metadata": "data/visit-gates.json",
+      "index": 2,
+      "title": "Из зала вокзала",
+      "credit": "Kotjara kamenskaja",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA,_%D0%B2%D1%83%D0%BB._%D0%9A%D1%96%D1%80%D0%B0%D0%B2%D0%B0,_2_%D0%B2%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4_%D0%B7_%D0%B2%D0%B0%D0%BA%D0%B7%D0%B0%D0%BB%D0%B0.jpg",
+      "year": 2007,
+      "sourceChecked": false
+    },
+    "gates-square": {
+      "kind": "photograph",
+      "path": "public/gallery/gates-square.jpg",
+      "width": 960,
+      "height": 640,
+      "sha256": "0da2b7608db5b519649669aac1d140b67abd05625449d2c0b6ab1ebd6d018773",
+      "metadata": "data/visit-gates.json",
+      "index": 3,
+      "title": "Улица перед башнями",
+      "credit": "Wowan1978",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Gate_of_Minsk_architectural_ensemble_at_Pryvakzalnaya_Square.jpg",
+      "year": 2022,
+      "sourceChecked": false
+    },
+    "kupala-crossing-kupala1": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-crossing-kupala1.jpg",
+      "width": 1350,
+      "height": 759,
+      "sha256": "f8ba204fba9d9ff38c0f40376284c6bf16a6e8b6997e2457bd80349cd6c46ac2",
+      "metadata": "data/visit-kupala-crossing.json",
+      "index": 0,
+      "title": "Площадка у цирка",
+      "credit": "Дмитрий Ванькевич",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B,_Minsk,_Belarus_-_panoramio_(1).jpg",
+      "year": "Taken on 29 June 2011",
+      "sourceChecked": false
+    },
+    "kupala-crossing-oblique": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-crossing-oblique.jpg",
+      "width": 1333,
+      "height": 1000,
+      "sha256": "0e99a4d992b30f1bc31445b1414c66935e10c0e3819099a56901b889f5be29fd",
+      "metadata": "data/visit-kupala-crossing.json",
+      "index": 1,
+      "title": "Купол под углом",
+      "credit": "Herbert wie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Belarusian_State_Circus_praspiekt_Niezalie%C5%BEnasci_Minsk.JPG",
+      "year": "2019-08-18",
+      "sourceChecked": false
+    },
+    "kupala-crossing-park-path": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-crossing-park-path.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "4bd8b3832f69c61ab3b8b89d3979b02ee635632f1a07c62bea11d82cdd46e6eb",
+      "metadata": "data/visit-kupala-crossing.json",
+      "index": 2,
+      "title": "Свет и тень в аллее",
+      "credit": "Gruszecki",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+      "year": 2010,
+      "sourceChecked": false
+    },
+    "kupala-museum-2": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-museum-2.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "00f24c12e139f88491c9aada1a7d07daf90f7aef132266760ccf1bbcb608964f",
+      "metadata": "data/visit-kupala-museum.json",
+      "index": 0,
+      "title": "Прямо перед лестницей",
+      "credit": "Gruszecki",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Kupala.JPG",
+      "year": 2010,
+      "sourceChecked": false
+    },
+    "kupala-museum-3": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-museum-3.jpg",
+      "width": 900,
+      "height": 683,
+      "sha256": "1a12bad33be83493e1950c1269510f34ad8c030b7d59cc9b92b89b58a47641c4",
+      "metadata": "data/visit-kupala-museum.json",
+      "index": 1,
+      "title": "Торец и длинная стена с дорожки",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Yanka_Kupala_Minsk.jpg",
+      "year": 2012,
+      "sourceChecked": false
+    },
+    "kupala-museum-5": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-museum-5.jpg",
+      "width": 900,
+      "height": 411,
+      "sha256": "a151ea38b715e5f67d9352957396b81136f6a2a3a36079692d5c150f387c10ec",
+      "metadata": "data/visit-kupala-museum.json",
+      "index": 2,
+      "title": "Фасад с аллеи в октябре",
+      "credit": "Argon by",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%93._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA_-_%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_PICT7366.jpg",
+      "year": 2011,
+      "sourceChecked": false
+    },
+    "kupala-museum-6": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-museum-6.jpg",
+      "width": 900,
+      "height": 603,
+      "sha256": "9406049be5c36ae694710170912977eca9d6eb7698153a278b848a0b02be171c",
+      "metadata": "data/visit-kupala-museum.json",
+      "index": 3,
+      "title": "Два ряда боковых окон",
+      "credit": "Хомелка",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_01.JPG",
+      "year": 2013,
+      "sourceChecked": false
+    },
+    "kupala-museum-7": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-museum-7.jpg",
+      "width": 900,
+      "height": 603,
+      "sha256": "1234d770b2208d01e397946e56f220ee8b5369117c1a90ec5c594c79e3a72f83",
+      "metadata": "data/visit-kupala-museum.json",
+      "index": 4,
+      "title": "Портал с косого подхода",
+      "credit": "Хомелка",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_02.JPG",
+      "year": 2013,
+      "sourceChecked": false
+    },
+    "kupala-museum-8": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-museum-8.jpg",
+      "width": 462,
+      "height": 690,
+      "sha256": "9e3f816bbd1e08146d3ac89bf11478730f0845191acac0d7984b2be53256e030",
+      "metadata": "data/visit-kupala-museum.json",
+      "index": 5,
+      "title": "Щит на стене",
+      "credit": "Хомелка",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D1%8F%D1%80%D0%B6%D0%B0%D1%9E%D0%BD%D1%8B_%D0%BB%D1%96%D1%82%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_03.JPG",
+      "year": 2013,
+      "sourceChecked": false
+    },
+    "kupala-museum-10": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-museum-10.jpg",
+      "width": 900,
+      "height": 432,
+      "sha256": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+      "metadata": "data/visit-kupala-museum.json",
+      "index": 6,
+      "title": "Вход с парковой оси",
+      "credit": "Вікэнцыкляпэдыст",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+      "year": 2013,
+      "sourceChecked": false
+    },
+    "kupala-portrait": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-granite.jpg",
+      "width": 880,
+      "height": 99,
+      "sha256": "88ba73ee34bc16807cb19ffdb2f7e4ff623874ad1f4943b2801127e86bfd31f4",
+      "metadata": "data/visit-kupala-park.json",
+      "index": 0,
+      "title": "Гранит и мощение у памятника",
+      "credit": "DBatura",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BD%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%B0_%28%D0%BF%D0%BE%D0%BC%D0%BDi%D0%BA%29.jpg",
+      "year": 2022,
+      "sourceChecked": false
+    },
+    "kupala-reverse": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-reverse.jpg",
+      "width": 299,
+      "height": 587,
+      "sha256": "1f06758e3ddd85eff09edc2d7194ba7d11b32a0624a753794bed709a3c0b3c92",
+      "metadata": "data/visit-kupala-park.json",
+      "index": 1,
+      "title": "С парковой стороны на проспект",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_%28Minsk%29_p05.jpg",
+      "year": 2019,
+      "sourceChecked": false
+    },
+    "kupala-flowerbed": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-flowerbed.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "485a12ee4e98d26b531194b6ed75df6e561d7b0233924c2eda57abf6c9281d84",
+      "metadata": "data/visit-kupala-park.json",
+      "index": 2,
+      "title": "Клумба у памятника · архив",
+      "credit": "Gruszecki",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kupala%2C_flowerbed.JPG",
+      "year": 2010,
+      "sourceChecked": false
+    },
+    "kupala-water": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-water.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "28ecb069e17a1451f6aa52023882711e8aaa5d4f89df4f052f6ce074407607fc",
+      "metadata": "data/visit-kupala-park.json",
+      "index": 3,
+      "title": "Набережная и лодочная · архив",
+      "credit": "Gruszecki",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kupala%2C_boats.JPG",
+      "year": 2010,
+      "sourceChecked": false
+    },
+    "kupala-canopy": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-canopy.jpg",
+      "width": 880,
+      "height": 589,
+      "sha256": "e9c86fed1da9a89548170770c597fdf2a780df382f60861f547b26d672cf242f",
+      "metadata": "data/visit-kupala-park.json",
+      "index": 4,
+      "title": "Ярусы зелени",
+      "credit": "Хомелка",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kupala_park_01.JPG",
+      "year": 2013,
+      "sourceChecked": false
+    },
+    "kupala-lamps": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-lamps.jpg",
+      "width": 500,
+      "height": 668,
+      "sha256": "37ceb3220ca3cfe9fefba3faf41ea1414cbe03c3053dd3994b95a33ed6b9a6ea",
+      "metadata": "data/visit-kupala-park.json",
+      "index": 5,
+      "title": "Фонарь у аллеи",
+      "credit": "Чаховіч Уладзіслаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%80%D0%BA_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B%2C_%D1%87%D1%8D%D1%80%D0%B2%D0%B5%D0%BD%D1%8C_2020_%2802%29.jpg",
+      "year": 2020,
+      "sourceChecked": false
+    },
+    "kupala-riverwalk": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-riverwalk.jpg",
+      "width": 880,
+      "height": 660,
+      "sha256": "efe94b76f5f6299c7bdd6724c760d6d9adcbb35130c441868fb452da6d9cdeff",
+      "metadata": "data/visit-kupala-park.json",
+      "index": 6,
+      "title": "Открытая набережная",
+      "credit": "Чаховіч Уладзіслаў",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BD%D1%81%D0%BA._%D0%9F%D0%B0%D1%80%D0%BA_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_%D1%9E_%D0%BB%D1%96%D0%BF%D0%B5%D0%BD%D1%96_2020_%2804%29.jpg",
+      "year": 2020,
+      "sourceChecked": false
+    },
+    "kupala-fountain-junction": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-fountain-junction.jpg",
+      "width": 711,
+      "height": 772,
+      "sha256": "3ac0a115da5aa9164674e839d47701ce4e932dba94b16117eb2bd10c3c4e5adb",
+      "metadata": "data/visit-kupala-park.json",
+      "index": 7,
+      "title": "Обод чаши со стороны оси",
+      "credit": "Natalia Semenova",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%AF%D0%BD%D0%BA%D0%B8_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_-_panoramio.jpg",
+      "year": 2014,
+      "sourceChecked": false
+    },
+    "kupala-museum-junction": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-museum-junction.jpg",
+      "width": 900,
+      "height": 432,
+      "sha256": "9f618082d922a8e14dd76840dac8df8c226ce7fb34588aa3ca8bebdb0d2a701e",
+      "metadata": "data/visit-kupala-park.json",
+      "index": 8,
+      "title": "Вход с парковой оси",
+      "credit": "Вікэнцыкляпэдыст",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D1%8D%D0%B9_%D0%AF%D0%BD%D0%BA%D1%96_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D1%8B_(%D0%9C%D0%B5%D0%BD%D1%81%D0%BA)_2013_%D0%B3..JPG",
+      "year": 2013,
+      "sourceChecked": false
+    },
+    "kupala-profile-edge": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-profile-edge.jpg",
+      "width": 220,
+      "height": 154,
+      "sha256": "308a7a171412129db145da704b9c1e86816e9b17c2dc6db06d5d318b2e77e040",
+      "metadata": "data/visit-kupala-park.json",
+      "index": 9,
+      "title": "Боковой край камня · юго-восток",
+      "credit": "Thomas Vogt",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_(52757991153).jpg",
+      "year": 2006,
+      "sourceChecked": false
+    },
+    "kupala-bench": {
+      "kind": "photograph",
+      "path": "public/gallery/kupala-bench.jpg",
+      "width": 1400,
+      "height": 933,
+      "sha256": "51f71ad4a560b6edde8322886d73db7b6268333c4b0b5cde16e1f17fbddd5c67",
+      "metadata": "data/visit-kupala-park.json",
+      "index": 10,
+      "title": "Деревянная скамья в парке: вид спереди слева",
+      "credit": "Homoatrox",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Park_Janki_Kupaly_(Minsk)_p04.jpg",
+      "year": 2019,
+      "sourceChecked": false
+    },
+    "opera-portico": {
+      "kind": "photograph",
+      "path": "public/gallery/opera-portico.jpg",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "d1707488788889cfe48112585e35fee737c78ceb427b8391712c7cc1bac88051",
+      "metadata": "data/visit-opera.json",
+      "index": 0,
+      "title": "Парадная лестница",
+      "credit": "DBatura",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%86%D1%8B%D1%8F%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B_%D0%B0%D0%BA%D0%B0%D0%B4%D1%8D%D0%BC%D1%96%D1%87%D0%BD%D1%8B_%D0%92%D1%8F%D0%BB%D1%96%D0%BA%D1%96_%D1%82%D1%8D%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D1%96_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0.jpg",
+      "year": 2024,
+      "sourceChecked": false
+    },
+    "opera-apollo": {
+      "kind": "photograph",
+      "path": "public/gallery/opera-apollo.jpg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "b6e4cc82c468282a54f3da5531a1dde51e2c40596d88afea7b906b1c1827ba03",
+      "metadata": "data/visit-opera.json",
+      "index": 1,
+      "title": "Аполлон и вестницы",
+      "credit": "АндрейАпрельский",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%B8._%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D1%81%D0%BE_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D1%8B_%D1%81%D0%BA%D0%B2%D0%B5%D1%80%D0%B0_%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%BA%D0%B0%D1%8F_%D0%B3%D0%BE%D1%80%D0%B0..jpg",
+      "year": 2020,
+      "sourceChecked": false
+    },
+    "opera-foyer": {
+      "kind": "photograph",
+      "path": "public/gallery/opera-foyer.jpg",
+      "width": 1071,
+      "height": 1600,
+      "sha256": "0389ca4c6091c63e2354ce03a91e659341ca8eddeba757c1043dbcd980270c16",
+      "metadata": "data/visit-opera.json",
+      "index": 2,
+      "title": "Свет в фойе",
+      "credit": "Хомелка",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Opera_and_Ballet_Theatre_Minsk_01.JPG",
+      "year": 2013,
+      "sourceChecked": false
+    },
+    "opera-seats": {
+      "kind": "photograph",
+      "path": "public/gallery/opera-seats.jpg",
+      "width": 1600,
+      "height": 1071,
+      "sha256": "da846f4980de1ec2a0753406d396d29b19f03e9411ca66df01948503bf8fbd1e",
+      "metadata": "data/visit-opera.json",
+      "index": 3,
+      "title": "С уровня кресел",
+      "credit": "Хомелка",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Opera_and_Ballet_Theatre_Minsk_08.JPG",
+      "year": 2013,
+      "sourceChecked": false
+    },
+    "opera-chandelier": {
+      "kind": "photograph",
+      "path": "public/gallery/opera-chandelier.jpg",
+      "width": 1600,
+      "height": 1071,
+      "sha256": "d5bb8412baa26a817436d7b45825f9170a9dd3a02c3366cdae7727b8a8ab2f38",
+      "metadata": "data/visit-opera.json",
+      "index": 4,
+      "title": "Под люстрой",
+      "credit": "Хомелка",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Opera_and_Ballet_Theatre_Minsk_21.JPG",
+      "year": 2013,
+      "sourceChecked": false
+    },
+    "red-nave": {
+      "kind": "photograph",
+      "path": "public/gallery/red-nave.jpg",
+      "width": 1067,
+      "height": 1600,
+      "sha256": "a2b7b1ad6cfab5c6481811d03a599eee4c2732972ddd7fa5d3a7ebf13ede744a",
+      "metadata": "data/visit-red-church.json",
+      "index": 0,
+      "title": "Роза изнутри",
+      "credit": "Wowan1978",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Church_of_Saints_Simon_and_Helena_in_Minsk_with_a_rose_window_and_stained_glass.jpg",
+      "year": 2022,
+      "sourceChecked": false
+    },
+    "red-altar": {
+      "kind": "photograph",
+      "path": "public/gallery/red-altar.jpg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "d0542c4f8701027b9c08b77b14b9ef78da1b969d9a1bd1ab17028585af549748",
+      "metadata": "data/visit-red-church.json",
+      "index": 1,
+      "title": "Под сводом у алтаря",
+      "credit": "Adam Jones",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Church_of_St._Simeon_and_St._Helena_-_Independence_Square_-_Minsk_-_Belarus_(27512468536).jpg",
+      "year": 2016,
+      "sourceChecked": false
+    },
+    "red-1910": {
+      "kind": "historical-photo",
+      "path": "public/gallery/red-1910.jpg",
+      "width": 771,
+      "height": 347,
+      "sha256": "9a75a93b6adbd84b2c71301d76eb32c17928a30d69d75c2c4392aa8f61d9a5f9",
+      "metadata": "data/visit-red-church.json",
+      "index": 2,
+      "title": "На освящении костёла",
+      "credit": "Неизвестный фотограф · Tygodnik Wileński, № 2",
+      "license": "Общественное достояние",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kosciol_Sw_Szymona_i_Sw_Heleny_Minsk_1910_1.jpg",
+      "year": 1910,
+      "sourceChecked": false
+    },
+    "station-entrance": {
+      "kind": "photograph",
+      "path": "public/gallery/station-entrance.jpg",
+      "width": 720,
+      "height": 436,
+      "sha256": "6ef621885f2363fed4e7cc8debc897c30543a0573a35ba22813ad05474d3dd6e",
+      "metadata": "data/visit-station.json",
+      "index": 0,
+      "title": "У красных дверей",
+      "credit": "Artekimus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:UvahodNaVakzal_MienskPasajirski.jpg",
+      "year": 2020,
+      "sourceChecked": false
+    },
+    "station-waiting": {
+      "kind": "photograph",
+      "path": "public/gallery/station-waiting.jpg",
+      "width": 960,
+      "height": 540,
+      "sha256": "883304c7226a26ba08765df5cd284b4891e1b7af9c096295cd7810d45896d242",
+      "metadata": "data/visit-station.json",
+      "index": 1,
+      "title": "Перед отправлением",
+      "credit": "Joergsam",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:MinskHauptbahnhof_PassaschyrskiWarteraum.jpg",
+      "year": 2016,
+      "sourceChecked": false
+    },
+    "station-stairs": {
+      "kind": "photograph",
+      "path": "public/gallery/station-stairs.jpg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "cd4d0d68c6077aa13cd5c9d261137ca1d54d43df014ba6561b8bf4aa2e641647",
+      "metadata": "data/visit-station.json",
+      "index": 2,
+      "title": "По пути к первой платформе",
+      "credit": "Tess Mattew",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:2025.01.26_Interior_of_Minsk_Passenger_Railway_Station.jpg",
+      "year": 2025,
+      "sourceChecked": false
+    },
+    "station-platforms": {
+      "kind": "photograph",
+      "path": "public/gallery/station-platforms.jpg",
+      "width": 960,
+      "height": 540,
+      "sha256": "fa76aaf743c0c9938225da6a1f5731a5024c60ca56406c86d4a5b1453e0d3d7b",
+      "metadata": "data/visit-station.json",
+      "index": 3,
+      "title": "Над путями",
+      "credit": "Mmkay",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_Train_Station_-_platforms_view.JPG",
+      "year": 2016,
+      "sourceChecked": false
+    },
+    "hall-kramer": {
+      "kind": "drawing",
+      "path": "public/gallery/hall-kramer.jpg",
+      "width": 1213,
+      "height": 879,
+      "sha256": "aa8a3f04a0684c9b67cbec3e5f8f2741ca8afb052e97bbd0ceba0cde9dc984fd",
+      "metadata": "data/visit-town-hall.json",
+      "index": 0,
+      "title": "Фасад городского магистрата",
+      "credit": "Тэадор Крамэр",
+      "license": "Общественное достояние",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mienskaja_ratu%C5%A1a._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D1%82%D1%83%D1%88%D0%B0_%28T._Kramer,_1800%29_%284%29.jpg#Licensing",
+      "source": "https://commons.wikimedia.org/wiki/File:Mienskaja_ratu%C5%A1a._%D0%9C%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D1%82%D1%83%D1%88%D0%B0_%28T._Kramer,_1800%29_%284%29.jpg",
+      "year": 1800,
+      "sourceChecked": false
+    },
+    "hall-facade": {
+      "kind": "photograph",
+      "path": "public/gallery/hall-facade.jpg",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "f43ba58d2d7626958d35cebe6f08cca17bff9199b0efba9e3d10a964992ccfa4",
+      "metadata": "data/visit-town-hall.json",
+      "index": 1,
+      "title": "Фасад с площади Свободы",
+      "credit": "Mi1ancy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_City_Hall_%2802%29.jpg",
+      "year": 2026,
+      "sourceChecked": false
+    },
+    "hall-clock": {
+      "kind": "photograph",
+      "path": "public/gallery/hall-clock.jpg",
+      "width": 1392,
+      "height": 1600,
+      "sha256": "a139edff1b2c596e36ca09f9f1fe3a796ab1f3de1d55a13e75161add21867654",
+      "metadata": "data/visit-town-hall.json",
+      "index": 2,
+      "title": "На высоте циферблатов",
+      "credit": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Minsk_CityHall_001_6538.jpg",
+      "year": 2018,
+      "sourceChecked": false
+    }
+  },
+  "notAssigned": [
+    "central-cinema",
+    "central-counter"
+  ],
+  "issues": {
+    "clock-size": {
+      "place": "gates",
+      "file": "src/gateClock.js",
+      "line": 52,
+      "anchor": "1.905",
+      "finding": "Диаметр тёмного диска 3,81 м, публикация приводит 3,50 м. Уточнить границу измерения с ободом и без него.",
+      "status": "open-at-review"
+    },
+    "clock-pose": {
+      "place": "gates",
+      "file": "src/gateClock.js",
+      "line": 60,
+      "anchor": "-11/72",
+      "finding": "В сцене стрелки показывают минское время. У отдельной модели без сцены сохранена поза 10:10. Требуется точный фронтальный снимок профиля стрелок.",
+      "status": "open-at-review"
+    },
+    "relief-depth": {
+      "place": "gates",
+      "file": "src/gateMedallion.js",
+      "line": 10,
+      "anchor": "CircleGeometry",
+      "finding": "Поверхность фото плоская, яркость задаёт возмущение нормали. Резервный рельеф в gateRelief.js схематичен.",
+      "status": "open-at-review"
+    },
+    "flag-ratio": {
+      "place": "independence",
+      "file": "src/stateFlag.js",
+      "line": 7,
+      "anchor": "length: 3, height: 1.5",
+      "finding": "R10. Исправлены габариты 3 × 1,5 м и доли полос. В предыдущей модели полотнище было высотой 1,935 м.",
+      "status": "verified-in-model"
+    },
+    "flag-pattern": {
+      "place": "independence",
+      "file": "src/stateFlag.js",
+      "line": 8,
+      "anchor": "sourceHoistPx: 116",
+      "finding": "Восемь ромбов заменены орнаментом из растрового воспроизведения изображения на Commons, масштаб у древка 1/9. Сверка с эталоном и фактическим полотнищем на крыше ещё требуется.",
+      "status": "reference-pending"
+    },
+    "state-emblem": {
+      "place": "independence",
+      "file": "src/avenue.js",
+      "line": 598,
+      "anchor": "30.61",
+      "finding": "Набор кругов и овалов. Золотой контур, надпись и детали венка не воспроизведены.",
+      "status": "open-at-review"
+    },
+    "city-shield": {
+      "place": "town-hall",
+      "file": "src/landmarks.js",
+      "line": 251,
+      "anchor": "function cityShield",
+      "finding": "Отдельная городская геральдика, упрощены фигуры на щите.",
+      "status": "open-at-review"
+    },
+    "date-conflict": {
+      "place": "kupala-museum",
+      "file": "data/places.json",
+      "line": 541,
+      "anchor": "EXIF",
+      "finding": "Дата в карточке и метаданных расходится.",
+      "status": "open-at-review"
+    },
+    "figure-coverage": {
+      "place": "kupala-park",
+      "file": "data/visit-kupala-park.json",
+      "line": 219,
+      "anchor": "\"id\": \"kupala-profile-edge\"",
+      "finding": "Обрезки постамента не подтверждают форму лица, рук и складок одежды.",
+      "status": "open-at-review"
+    }
+  },
+  "references": {
+    "flag": "https://president.gov.by/ru/gosudarstvo/simvolika/flag",
+    "emblem": "https://president.gov.by/ru/gosudarstvo/simvolika/gerb",
+    "mfa": "https://mfa.gov.by/en/sgp/state_symbols/",
+    "clockAndRelief": "https://k-ng.ru/chasy-na-bashne-vorot-minska/",
+    "archive": "https://commons.wikimedia.org/wiki/Category:Minsk_Gate",
+    "flagArtwork": {
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flag_of_Belarus.svg/1280px-Flag_of_Belarus.svg.png",
+      "creator": "Nikolai Gusev / Wikimedia Commons",
+      "license": "Public domain per Commons (copyright only)",
+      "file": "public/gallery/belarus-flag.png",
+      "sha256": "ea3aa15263532af160b0cff4cbf7ee71e13625e4c1bb1fb4a8eaa5ed04e020cd",
+      "receivedPixels": [
+        1000,
+        500
+      ]
+    }
+  },
+  "archive": [
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Г._Менск_-_Будынак_вул._Кірава,_1_PICT1119.jpg",
+      "credit": "Argon by",
+      "date": "2004-10-15",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "status": "metadata-only"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Г._Менск_-_Будынак_вул._Кірава,_1_PICT1131.jpg",
+      "credit": "Argon by",
+      "date": "2004-10-15",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "status": "metadata-only"
+    }
+  ],
+  "externalModels": {
+    "accepted": [],
+    "searched": [
+      "Sketchfab",
+      "3D Warehouse",
+      "CGTrader"
+    ],
+    "rejected": [
+      {
+        "url": "https://www.cgtrader.com/3d-models/exterior/cityscape/minsk-city-and-suburbs",
+        "reason": "Общегородская модель. Не подтверждены детализация часов и право распространять исходную сетку."
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "outputs": {
+    "Minsk-Walk-R18.html": {
+      "size": 38379849,
+      "sha256": "58d0a999eb1eddb813d7387819165109d25c907980dbe04e1e639216116baa95"
+    },
+    "Minsk-Walk-R18-Visits.html": {
+      "size": 82443117,
+      "sha256": "025200759788044fcba36e49fcf6421c800113de9ddf2ea797b9565a69250013"
+    },
+    "Minsk-Walk-R18-Compare.html": {
+      "size": 5425270,
+      "sha256": "223939fabf122acc2a034e19ec7c848a6a1dfe2939ac9afe16464180535a9ccd"
+    }
+  },
+  "networkR8": {
+    "source": {
+      "sha256": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d"
+    }
+  }
+}

@@ -1,0 +1,951 @@
+{
+  "space": "https://chatgpt.com/space/page_a8f8b21a78188191acba2cf48b8a8ef2",
+  "sequence": 506,
+  "repository": "https://github.com/offflinerpsy/minsk-walk",
+  "main": "e9c43e75ee9b2eb7f4756a231c21072d0e93bb36",
+  "remaining_before_archive": [
+    16,
+    17,
+    72,
+    73,
+    75
+  ],
+  "priorOpenEvidence": [
+    "16 fresh photos of six exits",
+    "17 physical iOS and Android device series, five logs each",
+    "72 five dated views, stops 2 4 6 7 9",
+    "73 current entrance and threshold unobstructed",
+    "75 dated side view of the riser",
+    "R4 museum rear and full facade calibration"
+  ],
+  "date_minsk": "2027-01-02",
+  "build": "Minsk Walk R20 · Пять прогулок, «Венок», Свислочь и Радиальная",
+  "sourceBase": {
+    "archive": "Minsk-Walk-R19-source.zip",
+    "sha256": "33e0bae607e45cfedd4903773e5b6f6e14ae8c5972f01e654b5952964be076c1",
+    "verifiedFiles": 2112,
+    "verifiedPriorOutputs": 3,
+    "githubAncestor": "ec3c85ee6c0ed38a026be93882b45b920cd5c088"
+  },
+  "reviewScope": "Pages sequence 506 read. Draft PR #111. A parallel Library R14 snapshot and the tested draft R13 share the same underlying map. No changes to main, deployment, Actions, automation, permissions, prior reviews, or Space.",
+  "next": "data/visual-queue.json · #110, зазор камеры у стен, кромка тротуара на Радиальной и густота зелени у фонтана. Вокзал и Ратуша требуют дальнейшей сверки.",
+  "checks": {
+    "gameTests": 347,
+    "networkTests": 161,
+    "networkRuns": [
+      {
+        "pass": 157,
+        "skip": 4
+      },
+      {
+        "pass": 4,
+        "skip": 0,
+        "names": [
+          "Offline metro entrance viewer exposes 277 paths and draws the selected geometry",
+          "Bridge and ramp colours in a real offline canvas, independent route and layer toggle",
+          "Entrance ↔ metro keeps exact IDs, separate drawings and shared station choices",
+          "Offline trip UI on desktop and small mobile screens"
+        ]
+      }
+    ],
+    "fail": 0,
+    "skipped": 0,
+    "webgl2": "Chromium 143.0.7499.0 SwiftShader, WebGL 2 offline, emulated phone, not a physical device",
+    "glErrors": [],
+    "browserScenarios": "split runs, see evidence/r20/runtime.md",
+    "singleSessionVerified": false,
+    "pairedFrames": 9,
+    "cameraCount": 9,
+    "pairsWithChanges": 9,
+    "referencePhotos": 1,
+    "heightsM": [
+      1.68,
+      1.77,
+      3.3,
+      24
+    ],
+    "evidence": "evidence/r20/",
+    "registry": {
+      "paths": 153,
+      "frames": 132,
+      "distinct": 132,
+      "phases": [
+        46,
+        43,
+        40,
+        3
+      ]
+    },
+    "direct": "Minsk-Walk-R20.html#virtual",
+    "comparisonWidths": [
+      1366,
+      390,
+      320
+    ]
+  },
+  "outputs": {
+    "Minsk-Walk-R20.html": {
+      "size": 38884645,
+      "sha256": "0b6f75d28e1d46abecb5d7f2315babc83a44fda1d81e6c1374fac3444e9c1514"
+    },
+    "Minsk-Walk-R20-Visits.html": {
+      "size": 82459964,
+      "sha256": "0b8b30c2691c41e84ddc1ed9e9fd947b5db2fefe95c80704e05f37040d511e34"
+    },
+    "Minsk-Walk-R20-Compare.html": {
+      "size": 7163985,
+      "sha256": "f2be34105ef5bd59d6d35f401f815cc8483d61595d8f4048ef992a1322fa8708"
+    }
+  },
+  "deployment": {
+    "url": "https://offflinerpsy.github.io/minsk-walk/",
+    "id": 8885767527,
+    "created_at": "2026-12-27T18:02:24Z",
+    "sha": "e9c43e75ee9b2eb7f4756a231c21072d0e93bb36",
+    "package": "0.9.0"
+  },
+  "issues": [
+    {
+      "number": 103,
+      "url": "https://github.com/offflinerpsy/minsk-walk/issues/103",
+      "state": "open",
+      "title": "Весь Минск до МКАД · непрерывная 3D-сцена во всех девяти районах"
+    },
+    {
+      "number": 104,
+      "url": "https://github.com/offflinerpsy/minsk-walk/issues/104",
+      "state": "open",
+      "title": "Велодорожки Минска · полоса, отдельная дорожка и проезд через перекрёсток"
+    },
+    {
+      "number": 105,
+      "url": "https://github.com/offflinerpsy/minsk-walk/issues/105",
+      "state": "open",
+      "title": "Пешеходные переходы до МКАД · привязка к тротуарам, островкам и уровням"
+    },
+    {
+      "number": 106,
+      "url": "https://github.com/offflinerpsy/minsk-walk/issues/106",
+      "state": "open",
+      "title": "Светофоры Минска · расстановка опор, направления и взаимодействие с переходами"
+    },
+    {
+      "number": 107,
+      "url": "https://github.com/offflinerpsy/minsk-walk/issues/107",
+      "state": "open",
+      "title": "Метро Минска · станции, выходы, направления и пересадки"
+    },
+    {
+      "number": 108,
+      "url": "https://github.com/offflinerpsy/minsk-walk/issues/108",
+      "state": "open",
+      "title": "Остановки и наземный транспорт · автобусы, троллейбусы и трамваи Минска"
+    },
+    {
+      "number": 109,
+      "url": "https://github.com/offflinerpsy/minsk-walk/issues/109",
+      "state": "open",
+      "title": "Как добраться · маршрут от достопримечательности до достопримечательности"
+    }
+  ],
+  "networkR8": {
+    "source": {
+      "file": "Minsk.osm.pbf",
+      "sha256": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d",
+      "replicationTimestamp": "2026-12-26T00:00:00Z",
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    "audit": {
+      "footNodes": 292541,
+      "footEdges": 324674,
+      "surfaceRelations": 421,
+      "metroAreas": 36,
+      "surfaceStops": 2132,
+      "metroStops": 58,
+      "subwayEntrances": 244,
+      "areaEntrances": 243,
+      "pairedPlatformNodes": 2124,
+      "omittedPlatformWays": 2,
+      "surfaceStopNodesJoined": 1912,
+      "metroStopNodesJoined": 3,
+      "platformNodesJoined": 1984,
+      "entranceNodesJoined": 243,
+      "candidates": 277,
+      "areasReached": 35,
+      "withSteps": 36,
+      "withCrossingTags": 108
+    },
+    "ui": [
+      "metro",
+      "foot",
+      "lines",
+      "trip",
+      "entrances"
+    ],
+    "notes": "The 277 OSM walks end at entrances. No surface to train connection assumed. Scheduled times, actual service and step-free access not verified."
+  },
+  "detailIssue": {
+    "number": 110,
+    "url": "https://github.com/offflinerpsy/minsk-walk/issues/110",
+    "title": "Детализация всех достопримечательностей Минска · фотореализм с уровня глаз",
+    "state": "open"
+  },
+  "r10": {
+    "graphSHA256": "773508919341117276d87d25ea6b58c044a7e28c0ff7da9d4384c6367af2eab4",
+    "stripesSHA256": "630850162360f24770f030871e0a6222cacb68a97fc3a2fc064183ede8c91027",
+    "graph": {
+      "nodes": 190702,
+      "segments": 220378,
+      "footprints": 47267,
+      "buildingEdges": 3954,
+      "meshEdges": 15,
+      "disconnected": 1419,
+      "rejected": 3989,
+      "checks": 3581794,
+      "reasons": {
+        "obstacle": 4,
+        "park": 1,
+        "underpass": 4,
+        "water": 10,
+        "floor": 1
+      }
+    },
+    "types": {
+      "zebra": 397,
+      "unmarked": 26,
+      "bikeCrossings": 41,
+      "bikePaths": 1272,
+      "bikeLanes": 6,
+      "bikeTracks": 0,
+      "zebraNodes": 409,
+      "unmarkedNodes": 830,
+      "bikeDesignatedCrossings": 245
+    },
+    "interchanges": {
+      "link": 821,
+      "bridge": 171,
+      "tunnel": 11,
+      "special": 997
+    },
+    "buildingSource": {
+      "source": "© OpenStreetMap contributors · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "sha256": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d",
+      "date": "2026-12-26",
+      "cell": 300,
+      "heights": {
+        "tagged": 917,
+        "levels": 17084,
+        "estimated": 29231
+      },
+      "buildings": 47232,
+      "cells": 2368,
+      "candidates": 3077
+    },
+    "treePositions": 4290,
+    "placesLinked": 2806,
+    "corePairs": 300,
+    "uniqueRouteSegments": 1382,
+    "stepChecks": 218712,
+    "triangleAudit": {
+      "hits": [],
+      "triangles": 1750340,
+      "checks": 387711,
+      "meshIndex": 465
+    },
+    "sights": 39,
+    "gateWarning": {
+      "entrance": 248521117,
+      "lockedNode": 14063256136,
+      "approaches": 7
+    },
+    "captures": {
+      "ascending.webp": "12539f3a548e07f287533eeecd31f4c29ddf2eacf25a6c0deaea2cf58fad7315",
+      "cruising.webp": "797e4c963146a02d51694ba0350516e4f5b61aac635a1f597417e8d29fcbf805",
+      "district-night.webp": "c2578559e37a8106b5f0b1b16ef96c38f59932427e86e67615fb2751909eada5",
+      "helicopter-390.png": "a150951921d3630c0133032968f0e7aa71eca985dda29cc01b1dcb966da22368",
+      "landed.webp": "dba76b0094a2de6c7c6f8982fb11b8ce0d7c6e10a841ecb0cdd86013132cde6a",
+      "lens-clock.webp": "25b8cbf40c1820b14b36a69cbaba0fe3d6d9c59605b584c69398205534e8401e",
+      "lens-flag.webp": "7fe6d76d4f5d222db0825441d77bed06604e59b644fdf017fd3eebc0f7de78ed",
+      "lens-hall.webp": "20e174c021d07cd7d93f9fc1f164060e363c656116de4090a12ae06e537bdac1",
+      "metro-link-1350.png": "761dbf7ec6f15aa92862b7ddb90c59611e8752d25fb42cdcc63a501145e168bc",
+      "metro-link-320.png": "462907b355f5de53404af42c61244e948d5003bf6172def45c74e208d77975db",
+      "over-city.webp": "5839202b3c1647b0c5b0561a0810ae27cc09ed30ea1e4379ae06c4fceb8b058e",
+      "over-district.webp": "add5d7a13ccd3904580f626aded6b5fecdb60fe6821c9e4d33a02858075e30ac",
+      "picker-390.png": "003ab09a31206dde9f6ad73aa649e73a5f0d980b307c8bbbb32c72d021367a48",
+      "roads-1350.png": "6367b29cdabf8b87cb18752ba02785d283e06fcc245900c86b6f28a0c14c36fb",
+      "route-center.png": "d159aff0231bb74bd123e396bfb666d08acb6baf457d13f6351799c222fe6486",
+      "route-outer.png": "55149a863c0fec3c81f60fff7b9569a11861911fc23a2ad71bf7438f52675024",
+      "stripes-1350.png": "65db0a2ac43072464a4e2ced8098a0e85ca951a152d942b3712f4acc0bb60fc2",
+      "stripes-320.png": "ffcb0947430d36a579372e59db71071111271f8bcc13aba84a93647980d81d8c",
+      "trip-390.png": "925f2e15aad290d05015a989a6aba53555f828d87259190b956b80290a85c7c6",
+      "virtual-1350.png": "3c1996ef1f0c3735230e4124af8f7bf29de7ed7d4f62613c25e0d00f8f5ac87c",
+      "virtual-320.png": "70700947e30baccb7587337d740d9465a9c1e293b486ea05b4b811a230d2f3d2",
+      "virtual-390.png": "c5b8fa072c783216a66145513b3b4704b8891239403502e78021a97055dbe197",
+      "walking-district.webp": "55913f4d8d01cb51cc2d7c164c5989ebce07010ae196f7f8862e218ac030a5c4",
+      "walking.webp": "74066e659a632dcd64fc3001e4038047a52717428ff071e07fbed678fe0289f2",
+      "zebra-west.webp": "2eb5eda8e10a7ef4a52c8b6d4dfcab4009a14f46bc0a49ffe9e4008c7ba6c35f"
+    },
+    "motion": "evidence/r10/motion.log",
+    "limitations": "Facade depths and elevations in outer districts are approximate. No complete accessibility, dynamic collision, heraldic compliance or photographic match certification. Metro approach is separate from boarding.",
+    "districtRegister": [
+      {
+        "area": "Октябрьский район",
+        "records": 187,
+        "inSearch": 171,
+        "unlinked": 16
+      },
+      {
+        "area": "Ленинский район",
+        "records": 520,
+        "inSearch": 498,
+        "unlinked": 22
+      },
+      {
+        "area": "Московский район",
+        "records": 293,
+        "inSearch": 281,
+        "unlinked": 12
+      },
+      {
+        "area": "Заводской район",
+        "records": 280,
+        "inSearch": 213,
+        "unlinked": 67
+      },
+      {
+        "area": "Фрунзенский район",
+        "records": 197,
+        "inSearch": 173,
+        "unlinked": 24
+      },
+      {
+        "area": "Центральный район",
+        "records": 659,
+        "inSearch": 621,
+        "unlinked": 38
+      },
+      {
+        "area": "Советский район",
+        "records": 337,
+        "inSearch": 298,
+        "unlinked": 39
+      },
+      {
+        "area": "Первомайский район",
+        "records": 316,
+        "inSearch": 291,
+        "unlinked": 25
+      },
+      {
+        "area": "Партизанский район",
+        "records": 288,
+        "inSearch": 260,
+        "unlinked": 28
+      },
+      {
+        "area": "Уточнить границу",
+        "records": 0,
+        "inSearch": 0,
+        "unlinked": 0
+      }
+    ],
+    "unlinked": 271,
+    "defaultMetres": 1803.97,
+    "rotorFlight": "Full lift, approach via manual seek near end, final movement, full descent. No continuous 1.8 km real-time flight measurement.",
+    "photoRegistry": "data/landmark-detail.json"
+  },
+  "r11": {
+    "pr": "https://github.com/offflinerpsy/minsk-walk/pull/111",
+    "head": "codex/r11-minsk-streets-and-hall",
+    "commit": "a2e22da77a56f45046383e62828af786ced45ad8",
+    "draft": true,
+    "merged": false,
+    "branchTestsSubset": 33,
+    "archive": "full source + visits + PBF + evidence",
+    "comparison": "evidence/r11/comparison.json",
+    "beforeSHA256": "cb55764bd9120ec4eb7294a9ae29a2e0ca31c2e32e02bb100f3cf91ffbe1310c",
+    "evidence": [
+      "docs/R11-review.md",
+      "docs/hall11.md",
+      "network/docs/streets11.md",
+      "evidence/r11/queue-r10.json",
+      "evidence/r11/base.json"
+    ],
+    "street": {
+      "pavedOSMAreas": 61,
+      "dressedSites": 2,
+      "districtWalkers": 8,
+      "realism": "procedural facades, planting, traffic and signal phases. No claim of complete coverage or legal accuracy."
+    },
+    "hall": {
+      "views": 7,
+      "openings": 29,
+      "depthM": 0.18,
+      "status": "partial"
+    },
+    "cityTour": 25,
+    "captures": {
+      "district-night.webp": "bbbce58a7330aefed4e06bc1460331079ff5b428acb697f5b2317145ccaa6e41",
+      "free-hall.webp": "9b034bccb0e7b222c9a925cbfbba212d5b322bb8dd2c78ecd047e695edb273a2",
+      "hall-photo.png": "4415b1f8689b356bfac63845720da0d9c8c0b676351912611704049230a79140",
+      "lens-clock.webp": "25b8cbf40c1820b14b36a69cbaba0fe3d6d9c59605b584c69398205534e8401e",
+      "lens-flag.webp": "7fe6d76d4f5d222db0825441d77bed06604e59b644fdf017fd3eebc0f7de78ed",
+      "lens-hall.webp": "3278fe7c6f650129a96dd5eba855202ed389e15dc7f7deb3735d554528fbf93a",
+      "mobile-stick.png": "43157520b99c79bc5f93ed8ccd70fa918640166176f0b16af831801237e98985",
+      "mobile-tour.png": "27b4f5d7790cf97f7165d524c2ef4ca3e10ccdd1914c7e93d39f7e77d2c5cff2",
+      "over-city.webp": "9d335e341c783dda4b61d3632676b67b3afdc6e0b0369ce4915aedca8b3b71ef",
+      "over-district.webp": "4c4c1605b440de505dbed10e2ab96360e28228fa6a1fa11553e3811e79e762dc",
+      "rejoined.webp": "237da18b68fd24369cdd456db3c542117f0cb545f71984cbe7c9c22464a5f26c",
+      "route-center.png": "b16e9c1a18bdb781a39c38218fa840a27bdb461ca0633b25d1538e15db8db039",
+      "route-outer.png": "5037a7621af25791aa2e75c81a12c37a6a8c46a8cce838bc80aacc5711d41d69",
+      "tour-portico.webp": "dcef7da58ee087855f6cfea9f190ecebe789f5142c9476814e514f86ae129e66",
+      "virtual-390.png": "b14700a4cfe509048280f211e77adc940174517b7ed871080bfc382c64ba0c07",
+      "walking-district.webp": "8b7ec983f2e29fbf6b120f6371e896097376f1c444442a8a2522c865fb17cc98",
+      "walking.webp": "74066e659a632dcd64fc3001e4038047a52717428ff071e07fbed678fe0289f2",
+      "zebra-west.webp": "2ed2886a3ca683eb7205d3a8bd279e0cdb484fcf4302b6463c09dc1a1ef53f4d"
+    }
+  },
+  "r12": {
+    "pr": "https://github.com/offflinerpsy/minsk-walk/pull/111",
+    "head": "codex/r11-minsk-streets-and-hall",
+    "commit": "d9edf33db19b565ce6838995a0088058e5f83d6a",
+    "draft": true,
+    "merged": false,
+    "branchTestsSubset": 62,
+    "archive": "full source + visits + PBF + evidence",
+    "comparison": "evidence/r12/comparison.json",
+    "beforeSHA256": "151f587fbab4d9bdf3375f6220340dd580246eac0c701f543196dc1808ebe3b5",
+    "evidence": [
+      "docs/R12-review.md",
+      "docs/hall12.md",
+      "docs/gates12.md",
+      "network/docs/streets12.md",
+      "network/docs/park12.md",
+      "network/docs/bike12.md",
+      "network/docs/parkWalkers12.md",
+      "network/docs/light12.md",
+      "evidence/r12/queue-r11.json",
+      "evidence/r12/base.json"
+    ],
+    "parks": {
+      "tourStops": 9,
+      "routePairs": 72,
+      "amenities": 16070,
+      "exactOSM": 2358,
+      "adjustedOSM": 1162,
+      "procedural": 12550,
+      "walkingSegments": 1058,
+      "status": "partial"
+    },
+    "streets": {
+      "footwayConnections": 46,
+      "islands": 11,
+      "taggedFacades": 1738,
+      "status": "partial"
+    },
+    "clocks": {
+      "zone": "Europe/Minsk",
+      "faces": 5,
+      "reviewTime": "14:37",
+      "dimensions": "partial"
+    },
+    "cityTour": 25,
+    "captures": {
+      "district-night.webp": "283eb9d44f6f814079672b9fda851e3ced3d5a5f6106f0f82fb30431e0e1e032",
+      "free-hall.webp": "1dd8f99424aabc6be8779d5600e751403b12e58197842f44d357ef31b262ab73",
+      "hall-photo.png": "284c73f3dbf1a647168094f86f04eebc4d26d3eed8fbd54345512da8c1e9d1cf",
+      "mobile-stick.png": "297cdb07ca46cfebce3011b7c544bc55727857cfe8ac2de836306bd2340c229a",
+      "mobile-tour.png": "cd23d8d52bee3d92d18b2108b0d2318595c3e608883c502829b4d4b1479f9a2e",
+      "over-city.webp": "44fd65a6ca349783168af1f5bf2f14143377372316e9852ee9a109b3146c9643",
+      "over-district.webp": "c0c222767df13a0b2f0fcf849063e67c97d5c8bbd7ee194cdd0e48a3b9dd3978",
+      "park-bench.webp": "3e5c4e1e971d967db30dcec7260f87e96017e973f5d44f20f7e24a0d7d3407be",
+      "park-return.webp": "1e7395f59dbb89b4757d12775dfa34a470f50750edee6155312eed21ad055956",
+      "park-route.png": "9be240f9cf9e366f7bf1e67876ba6ecd65e800df03bbddf9b83c58732c766854",
+      "park-tour.webp": "6ee93f338eb567fd3619ec98aa189f2c7315892c5e60e19f8f4f8c9a8187e8b9",
+      "pools.webp": "e65ea8b4e44e392cd2078b2afba0ab20fffc718e6c16dfa085aba780c62ec452",
+      "rejoined.webp": "ca0bfa6c549110d82e2c808a0c5476af21d13f1472644e897b3e9ff9474cd822",
+      "route-center.png": "3ba7c6c96d1538f986aa5dbf3eb3814f9684e27acbe4bbfec5a39a18b4795412",
+      "route-outer.png": "92a7188eae444796979775df10b05ba9cc52e102a01201e91cf2e7bdfd93303b",
+      "virtual-390.png": "1e167ddd56e7f166754a989ef3b71489733a806f7180efdb0568e847f6800eee",
+      "walking-district.webp": "7cf6cb1ce3bc21422f95f3db48b7c72cdce6b932ace033b2d3f21a33eed02315",
+      "walking.webp": "18c26bfbb4b86b5075099bd6d435bc03527630c35bfe5a07d9802ad5d31b6306",
+      "zebra-west.webp": "4c61f947c97ff92ea4dae68fc092852f67e0bdf55f9ece3baf845bfce1b928b3"
+    }
+  },
+  "r14": {
+    "task": "district-life",
+    "date": "2027-01-02",
+    "source": "network/tools/network/understory14.js",
+    "comparison": {
+      "file": "dist/Minsk-Walk-R14-Compare.html",
+      "pairs": 10,
+      "verifiedFrames": 20,
+      "resolution": [
+        960,
+        640
+      ],
+      "changedPixelsAt12": {
+        "loshitsa": 18516,
+        "south-park": 13836,
+        "october-park": 16545,
+        "writers": 13020,
+        "pavlov": 16210,
+        "vilkov": 8732,
+        "botanical": 11861,
+        "tivali": 9573,
+        "medvezhino": 16113,
+        "station-door": 0
+      },
+      "identicalPairs": [
+        "station-door"
+      ],
+      "webpBytes": 3769338,
+      "htmlBytes": 7718829,
+      "sha256": "6fdd42845065f06f0fa3230c83c0669aeb337c5d5fc1e302783f1acd51d714f3"
+    },
+    "captureSHA256": "957ecee697bac9e911f42406d80e65d25e625d876801acc9e96fd02498924be4",
+    "releaseDiff": "Map header only, verified by reverse substitution.",
+    "photo": {
+      "path": "public/gallery/station-entrance.jpg",
+      "sha256": "6ef621885f2363fed4e7cc8debc897c30543a0573a35ba22813ad05474d3dd6e",
+      "source": "https://commons.wikimedia.org/wiki/File:UvahodNaVakzal_MienskPasajirski.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Artekimus"
+    }
+  },
+  "r13": {
+    "pr": "https://github.com/offflinerpsy/minsk-walk/pull/111",
+    "head": "codex/r11-minsk-streets-and-hall",
+    "commit": "7d4d0b8f624869e2fed824415a688a1a7c88ea0a",
+    "draft": true,
+    "merged": false,
+    "branchTestsSubset": 83,
+    "archive": "full source + visits + PBF + evidence",
+    "comparison": "evidence/r13/comparison.json",
+    "beforeSHA256": "771b3ddbe1cc75d966a21e36457c48f5cd0640876f26376f569e90a3eab36517",
+    "evidence": [
+      "docs/R13-review.md",
+      "docs/station13.md",
+      "docs/kupala13.md",
+      "docs/kupala13-photos.md",
+      "network/docs/hallWalk13.md",
+      "network/docs/park13.md",
+      "network/docs/kerbs13.md",
+      "evidence/r13/queue-r12.json",
+      "evidence/r13/base.json"
+    ],
+    "hallWalk": {
+      "stops": 7,
+      "lengthM": 212.404,
+      "osmEdges": 8,
+      "plazaSegments": 6,
+      "status": "partial",
+      "test": "guide.log exercises initial R13 controller. flight.log and all compared frames use the final file. Early guide test predates the map badge and station material fix."
+    },
+    "kerbs": {
+      "crossings": 164,
+      "banks": 336,
+      "tactileAprons": 310,
+      "status": "simulated"
+    },
+    "cityTour": 25,
+    "captures": {
+      "circuit-side.webp": "72f2c0cd7dfafa2087ad319f20748c14c983cb482a71110872287c4e6a25c1d1",
+      "district-night.webp": "103339f67eef51b13c1546cb199bccefcef3a922f7e72915db643742b377eb56",
+      "free-hall.webp": "42c3143fc3187aa0a4fa66b11cc6af473794ccc0e640e082fc277c04b3e7fa23",
+      "guide-320.png": "6fde50f5a495265b4b0dab205f22c1ad9785911a975b3f7dfc86096ab2acfba0",
+      "guide-390.png": "9a7f1c09f45c13456e6d984bcbc527a42286b9750f4407bfa171025f6c48382e",
+      "guide-hall-east.webp": "cc00e6d74ddc00be77365e11e0aa77d11afd0acb7e07f88bfbf0ba99f9df082d",
+      "guide-hall-end.webp": "ac73f807566a4b97c7adf9a3c575d813798870eb26db0d5ef210f5bb19dd7b1e",
+      "guide-hall-entry.webp": "e892029051b8761eb5cab5ed8d0de1d0605b47e27c3ef974dcc62e9104ad6840",
+      "guide-hall-front.webp": "c91fd7b0dc3032fc354d7695fa9103eb2b7c277844d452ab37b46637aa0c8d79",
+      "guide-hall-rear.webp": "72018a4636061a3403fef668ef7517fbeac5da16034d32a3520a18dd978ae5d5",
+      "guide-hall-side.webp": "e697b7ecb15d98f78718ad5ecbe08a25326f100c65b2bbca9b441e4117e09159",
+      "guide-hall-spire.webp": "afcf20021216243f86a5137e082c3ae59378a8b5261b8dbbe426aa87fbc25060",
+      "guide-rejoin.webp": "f19b367d335f2b6fb39780a649ff5d1165d9af37b0a4c239f3ecf0b76a2e6c75",
+      "guide-side.png": "4195f2e729a996c6478485a0c7c74e072414360d53749d5686eb01dd5508517e",
+      "guide-step.webp": "3f5ff169ac08b3ed07d28aad32573e640d52c4e4552cc1fa177d6d00290ef947",
+      "hall-photo.png": "3b885cf335c9ee26eadd737a392ba1ee533932329a79f706b998462f874a7b61",
+      "over-city.webp": "74db8dd508f39c7363dff7191d2ff24d7b61a6ba31cdeb5b7a2bc2f66653c40a",
+      "over-district.webp": "df01ac08f4885bae8fbb6d18f3a481aa56eb4411195cd2089991f20c1931b290",
+      "park-bench.webp": "b0ef06b01c7c558246ede0b39c27c221579a29f835b4ab3677a27798b9620e8b",
+      "park-return.webp": "9325ac606ee3ce64d0404a5f9724d8beb33ac517006b2fae915362eba6539f72",
+      "park-route.png": "0ff34ae423c4709e3dcd709d317e3bc64713f79f0ea0079eaed5d50b28854c40",
+      "park-tour.webp": "9323fb4dd5c3a215eccef036f013153e99d234fcb9adbd0b43d61dc9e991e679",
+      "pools.webp": "53b553f43f421ae5f762ec7a76a9ff6ace9f2ce10e3b9fc254d655ffe034f14d",
+      "rejoined.webp": "2d342f6c48f34f88135ddfab3107862c5c6e57c2c76df50ec218c18acd66b3a5",
+      "route-center.png": "372b941ac58faa26e681ef8d987b3d555726e7018f8c9a0d3680de320957a2b2",
+      "route-outer.png": "94d4779b85ceb4b0cfc4aefcb2dd2a077c9f2908c4874f776627fb9c442cc24d",
+      "walking-district.webp": "16cf3e94910b524d0a79705a9c60df6ab75f1c049c5b614f7579186693863973",
+      "walking.webp": "ad00eb109267572b5eeda43b50cf6de81b75fbd51f77dc0e8bef666b265d908d",
+      "zebra-west.webp": "4e88dc923e65ddb7ec007982a329dadeb5ffa4a0a6d4cca9cf75b2a9d93a7fc0"
+    }
+  },
+  "r15": {
+    "pr": "https://github.com/offflinerpsy/minsk-walk/pull/111",
+    "head": "codex/r11-minsk-streets-and-hall",
+    "commit": "0b1fa3f9eb9aa29236f2fbd20c5ecbf603ee0d63",
+    "draft": true,
+    "merged": false,
+    "branchTestsSubset": 101,
+    "archive": "full source + visits + PBF + evidence",
+    "comparison": "evidence/r15/comparison.json",
+    "beforeSHA256": "6f0a8797571e1bc6e4ae2eb66359e46b19b9826705433ad421b83d7b66a596ed",
+    "retained": {
+      "network/tools/network/understory14.js": "f41e6c138d3c3cb900ecffb2d854510361b7ecd4f2dd0853736c6e8d7dfbb946",
+      "network/tools/network/timber13.js": "203f83e154d37b988e241bab293921f80f87a00dec051ed5fc0d0fe18070483a",
+      "network/tools/network/park12.js": "b34d6bcb239aca55ea2f4476f20277ccfd612d3c4618d1aba2c9f2d9476e79dc",
+      "network/tools/network/garden11.js": "59c780a6d317d493f9a0b868975cb622afe381e8c8cecc8b9921f3e7442558d9"
+    },
+    "evidence": [
+      "docs/R15-review.md",
+      "docs/gates15.md",
+      "docs/traffic15.md",
+      "docs/ground-cover15.md",
+      "network/docs/fronts15.md",
+      "evidence/r15/queue-r14.json",
+      "evidence/r15/base.json",
+      "evidence/r15/github-r13.json",
+      "evidence/r15/delta.json"
+    ],
+    "traffic": {
+      "views": 4,
+      "sceneMs": [
+        4200,
+        15000
+      ],
+      "status": "partial"
+    },
+    "facades": {
+      "views": 7,
+      "portals": 2902,
+      "status": "procedural"
+    },
+    "cityTour": 25,
+    "captures": {
+      "circuit-side.webp": "c67053fe956e52b17a4b23f9eca12860755f1d7c8876233a212e4d8a2accb9af",
+      "district-night.webp": "98f0a80cc220da69edb43fc779522d8659711b604240f5c6e421cc173e94d204",
+      "free-hall.webp": "7a12511c458a629019f8a502d4d48d694a538288d78692b4645297684810dff9",
+      "guide-side.png": "f5c51618df9a2e92c58d651e6d73b80cb17f2e419ac584379bdd48c3bf68df57",
+      "hall-photo.png": "ff4b7c378ed01d51bc778f8225283c77dc548dafdf57cf8c5e20d49b4907c6a3",
+      "lens-clock.webp": "e043d528a5dd141d999b24ee95674c54098b8b9be8f3064eb93a166a49611e4e",
+      "lens-flag.webp": "7fe6d76d4f5d222db0825441d77bed06604e59b644fdf017fd3eebc0f7de78ed",
+      "lens-hall.webp": "54051dd26fc2f3944803681dc5d87428ff29e8fb16db5bbc2c60c7c1c2b4cdae",
+      "over-city.webp": "912e8d6b931764bf679a49ad9a9310612349eeb0e93a79e9b983ccf44440a066",
+      "over-district.webp": "0b193045b08ba1117c2e380e7d2a0e46d7adde5beb471d491fc1efb35e2d5a30",
+      "park-bench.webp": "744926b1ecc35ff5b550beea82b7774e1b0ccc746ba7e3535fbebf1dfce5efd8",
+      "park-return.webp": "7fae1f7f1e513af7c5a46d8702a75722615dcf3d028016a20a638972b627c4c9",
+      "park-route.png": "88724ddc4131bd16d34db576bdc6bc8145407d93d5ea452d6e9360a5cf0906d5",
+      "park-tour.webp": "a7c816e4dc4f17db3b123f929671de567418b128fef64ee5f118aae8541dc2be",
+      "pools.webp": "a60dedb0f607b415da3c8b43c07920de5bce5ac329b4cb20773cde37e5e530e2",
+      "rejoined.webp": "40ac769a947314a01140a03a782ce8f6cc35178c8a7698cbbded008af45cbcdd",
+      "route-center.png": "b3f6e87b3269b033eb1ee1d8c55ba1c8b0ae80a1c758b1351e46659e67444af5",
+      "route-outer.png": "041f7ed13274be9b047b4f70449c1ba189e4b272eb6dead18298f14dece81166",
+      "tour-portico.webp": "671d26da1933812786fa8acf7c8e5ebe05e8b340ea7248a439e1e16367347f8b",
+      "walking-district.webp": "9bb0274cfd803161fa79a92d6fd3e17c1a93aacaef9226cccfa0a9639b142ebb",
+      "walking.webp": "4d3d818e3080ef37ae7957ee86162acf34d26703c6c12c0afa8b419fb3327aaf",
+      "zebra-west.webp": "d8d43a0f73cf289f450cdc8fc9a217cb5b8c780f5c2b082a704a89742886c6b2"
+    }
+  },
+  "r16": {
+    "pr": "https://github.com/offflinerpsy/minsk-walk/pull/111",
+    "head": "codex/r11-minsk-streets-and-hall",
+    "commit": "dd1694ab9d1ef831b62d5c201195c5e3bfc4b431",
+    "draft": true,
+    "merged": false,
+    "branchTestsSubset": 12,
+    "comparison": "evidence/r16/comparison.json",
+    "beforeSHA256": "a4ab550bd38b3e16998de20268b5e202487b9f3273d645a5f017223dafd6d02e",
+    "movement": "0909c923a2815ca759a6624cc29eb3cdf4601d4396a7056cc9f6c89383203d04",
+    "unchanged": {
+      "network/data/outdoor.bin": "773508919341117276d87d25ea6b58c044a7e28c0ff7da9d4384c6367af2eab4",
+      "network/data/crossing-stripes.json": "630850162360f24770f030871e0a6222cacb68a97fc3a2fc064183ede8c91027",
+      "network/Minsk.osm.pbf": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d",
+      "network/tools/network/virtual-route.mjs": "8bd104a319f39fb7864bc56125aabecb275db02f9a4d57b5588bcba4c7fd8350",
+      "network/tools/network/virtual-3d.js": "a24ddcb6c829a49817630bc9512037100fa400542bf270ce2e7f769bd565e51f",
+      "data/landmark-detail.json": "dabd6759119af8d7cb87cd5bc86b4630ae06d12df65b143530283bc30095fe0a"
+    },
+    "visits": {
+      "build": "Minsk-Walk-R15-Visits.html",
+      "size": 82435325,
+      "sha256": "29355e62f07c9b27d202fd9fa61ce3edf2916afb0977a18c99ab3be2b6f8214b"
+    },
+    "captures": {
+      "helicopter-1350.png": "04d14a7f5807f88c98936857a3b18f095edbb727363e81fab72c4fce1fe4d2be",
+      "helicopter-320.png": "6e2fd3237c8208f2970fa2a0fc21633afde315fd5b0b4460c64901c33c5a3819",
+      "helicopter-390.png": "7517aa8a21759959a5847ccb97f4b0ac3130223360b3a8d2408dd145f5c3e249",
+      "stripes-1350.png": "05f315fd7fa52ff1947ef33ec7463c4dfe6fece1bf07122b57de285d356b69b9",
+      "stripes-320.png": "4bd336a715cc4bf787bd0912fb33a505e31a31e008209200654efa96b9524f35",
+      "stripes-390.png": "1588727ccd694c21c0e6ed808913f4de3c5134ecef6fad9be73fe15bbd9d2185",
+      "virtual-1350.png": "70d4332f497eb4692ef2be30da34f6b28cd21c5686fa960ca8e4bddf0404d509",
+      "virtual-320.png": "48cc6e960e1b3dac0a0d5c198a8e32e52e50ddd3f9fc074c90a8aed7ffd4b5d4",
+      "virtual-390.png": "90cc4956c008afa07013e522332640ed3a73829d24cbe52f8216ec5100bb83bc"
+    }
+  },
+  "r17": {
+    "pr": "https://github.com/offflinerpsy/minsk-walk/pull/111",
+    "head": "codex/r11-minsk-streets-and-hall",
+    "commit": "a0bb29c13e2c56f6b0ff052d156a540e94998633",
+    "draft": true,
+    "merged": false,
+    "branchTestsSubset": 7,
+    "comparison": "evidence/r17/comparison.json",
+    "beforeSHA256": "000841a9fdf71e94147a24f006b73d16563620e33bab591c0f1f994dd6b77f8c",
+    "unchanged": {
+      "network/data/outdoor.bin": "773508919341117276d87d25ea6b58c044a7e28c0ff7da9d4384c6367af2eab4",
+      "network/data/crossing-stripes.json": "630850162360f24770f030871e0a6222cacb68a97fc3a2fc064183ede8c91027",
+      "network/Minsk.osm.pbf": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d",
+      "network/tools/network/virtual-route.mjs": "8bd104a319f39fb7864bc56125aabecb275db02f9a4d57b5588bcba4c7fd8350",
+      "network/tools/network/virtual-3d.js": "a24ddcb6c829a49817630bc9512037100fa400542bf270ce2e7f769bd565e51f",
+      "data/landmark-detail.json": "dabd6759119af8d7cb87cd5bc86b4630ae06d12df65b143530283bc30095fe0a",
+      "data/city.json": "a082febbaad2bcedd1a7952cf49f973cd37de7b084a90b32e0c8dfb4b8958d6d",
+      "network/data/hallWalk13.json": "f90fb828350a937688804118e797ab863b48e8d00cb8e5b94f52bb44b266c516"
+    },
+    "osm": {
+      "sha256": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d",
+      "way": {
+        "id": 33506454,
+        "version": 7,
+        "tags": {
+          "building": "yes",
+          "height": "3",
+          "roof:height": "3",
+          "roof:material": "glass",
+          "roof:shape": "pyramidal"
+        },
+        "nodes": [
+          381941177,
+          381941178,
+          381941179,
+          381941180,
+          381941177
+        ]
+      },
+      "nodes": {
+        "381941177": [
+          53.9033667,
+          27.5562075
+        ],
+        "381941178": [
+          53.9033971,
+          27.5563084
+        ],
+        "381941179": [
+          53.9033297,
+          27.5563669
+        ],
+        "381941180": [
+          53.9032993,
+          27.556266
+        ]
+      }
+    },
+    "photo": "29e6e8a3cfe47986fa8b8f1242baa30908c96e1080168370f2a100c4f5840c0f",
+    "details": [
+      "docs/R17-review.md",
+      "docs/skylight17.md",
+      "docs/hall-references16.md",
+      "docs/detail17.md"
+    ]
+  },
+  "r18": {
+    "pr": "https://github.com/offflinerpsy/minsk-walk/pull/111",
+    "head": "codex/r11-minsk-streets-and-hall",
+    "commit": "0747f2bc00c9f0f2fdce48f4178c72f7b07480c2",
+    "draft": true,
+    "merged": false,
+    "branchTestsSubset": 18,
+    "comparison": "evidence/r18/comparison.json",
+    "beforeSHA256": "1178a4ac9510815a98f64bcddc7e16e5bf2be3e836ea0c771b8a436efacd9a59",
+    "unchanged": {
+      "network/data/outdoor.bin": "773508919341117276d87d25ea6b58c044a7e28c0ff7da9d4384c6367af2eab4",
+      "network/data/crossing-stripes.json": "630850162360f24770f030871e0a6222cacb68a97fc3a2fc064183ede8c91027",
+      "network/Minsk.osm.pbf": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d",
+      "network/tools/network/virtual-route.mjs": "8bd104a319f39fb7864bc56125aabecb275db02f9a4d57b5588bcba4c7fd8350",
+      "data/landmark-detail.json": "dabd6759119af8d7cb87cd5bc86b4630ae06d12df65b143530283bc30095fe0a",
+      "data/city.json": "a082febbaad2bcedd1a7952cf49f973cd37de7b084a90b32e0c8dfb4b8958d6d",
+      "network/data/hallWalk13.json": "f90fb828350a937688804118e797ab863b48e8d00cb8e5b94f52bb44b266c516"
+    },
+    "motion": {
+      "open": {
+        "ref": "79",
+        "metres": 33,
+        "doors": 1,
+        "state": "open",
+        "gl": 0,
+        "lens": "bus-grekova",
+        "ms": 4200,
+        "sha256": "412daf1c312eefcb9a1ff300d8214d3e95781bf499e73a562e99b85a7ac026c4"
+      },
+      "closed": {
+        "ref": "79",
+        "metres": 33,
+        "doors": 0,
+        "state": "hold",
+        "gl": 0,
+        "lens": "bus-grekova",
+        "ms": 9800,
+        "sha256": "f5ba0a8cb3cedcbc6599e47f62c30f80c909796ffa8f4cc899fde1aa0d6643fd"
+      },
+      "moving": {
+        "ref": "79",
+        "metres": 41.641,
+        "doors": 0,
+        "state": "depart",
+        "gl": 0,
+        "lens": "bus-grekova",
+        "ms": 14300,
+        "sha256": "b5b79db69c278727f043ae5ad450148d05b1cd07a99d5c78a734c6b1e9ca55e6"
+      },
+      "incoming": {
+        "ref": "79",
+        "metres": 22.706,
+        "doors": 0,
+        "state": "approach",
+        "gl": 0,
+        "lens": "bus-grekova",
+        "ms": 14400,
+        "sha256": "4636078f32e5906eb807d600c13d1c75d20f62cee2e869e8dd8a481a4a8ce1f4"
+      },
+      "again": {
+        "ref": "79",
+        "metres": 33,
+        "doors": 0,
+        "state": "hold",
+        "gl": 0,
+        "lens": "bus-grekova",
+        "ms": 19000,
+        "sha256": "6c15439b947b9460ad0737e1cffdc3d4b5f732e6be8102a9f6b498b34e7fb6a9"
+      },
+      "route": "6 496 м пешком · ≈ 78 мин\nА · Вокзал Минск-Пассажирский\nБ · Грекова · автобус №79 · тротуар"
+    },
+    "photos": {
+      "evidence/r18/annex-east.jpg": "253aef6cc0447c8d3050f2f8f186b5ec33d88c9d2179db9dba35f62b47e0122b",
+      "evidence/r18/annex-west.jpg": "9600191d59ca62edb017a1bdff9075ae8a633b05a4584ece13468a6fc4e444a9",
+      "evidence/r16/hall-vedenei.jpg": "29e6e8a3cfe47986fa8b8f1242baa30908c96e1080168370f2a100c4f5840c0f"
+    },
+    "details": [
+      "docs/R18-review.md",
+      "docs/hallDetails18.md",
+      "network/docs/bus18.md",
+      "network/docs/cityBus18.md",
+      "docs/detail18.md"
+    ]
+  },
+  "r19": {
+    "pr": "https://github.com/offflinerpsy/minsk-walk/pull/111",
+    "head": "codex/r11-minsk-streets-and-hall",
+    "commit": "ec3c85ee6c0ed38a026be93882b45b920cd5c088",
+    "draft": true,
+    "merged": false,
+    "branchTestsSubset": 21,
+    "comparison": "evidence/r19/comparison.json",
+    "beforeSHA256": "58d0a999eb1eddb813d7387819165109d25c907980dbe04e1e639216116baa95",
+    "unchanged": {
+      "network/data/outdoor.bin": "773508919341117276d87d25ea6b58c044a7e28c0ff7da9d4384c6367af2eab4",
+      "network/data/foot-graph.bin": "5e6960ccafbcad1fddec2505fefca0a1e1831ce03b1f29cf3da59b64c469b66a",
+      "network/data/bus18.json": "ec78b151bf011beda2616c22805a20b1e579a6fcc9d10ec6aed47ccf161fa7fc",
+      "network/data/city-shell.json": "90a5fef98bab37537c06840f25a058d96ee3e5540631a2c1ea70e98a301682d7",
+      "network/data/crossing-stripes.json": "630850162360f24770f030871e0a6222cacb68a97fc3a2fc064183ede8c91027",
+      "network/Minsk.osm.pbf": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d",
+      "network/tools/network/virtual-route.mjs": "8bd104a319f39fb7864bc56125aabecb275db02f9a4d57b5588bcba4c7fd8350",
+      "data/landmark-detail.json": "dabd6759119af8d7cb87cd5bc86b4630ae06d12df65b143530283bc30095fe0a",
+      "data/city.json": "a082febbaad2bcedd1a7952cf49f973cd37de7b084a90b32e0c8dfb4b8958d6d",
+      "network/data/hallWalk13.json": "f90fb828350a937688804118e797ab863b48e8d00cb8e5b94f52bb44b266c516"
+    },
+    "access": {
+      "route": "11 157 м пешком · ≈ 133 мин\nА · Вокзал Минск-Пассажирский\nБ · Железнодорожный переход · автобус №95 · тротуар",
+      "notice": "Финиш на тротуаре · 3.6 м от павильона «Железнодорожный переход · автобус №95»"
+    },
+    "facades": {
+      "sha256": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d",
+      "materials": 104,
+      "colours": 213,
+      "roofs": 700,
+      "outlines": 953,
+      "empty": 315,
+      "entrances": 1294,
+      "grekova": {
+        "25428140": [
+          [
+            9782114065,
+            456867,
+            448649
+          ]
+        ],
+        "25428177": [
+          [
+            9782114059,
+            462569,
+            447117
+          ],
+          [
+            9782114060,
+            461996,
+            448894
+          ]
+        ]
+      }
+    },
+    "reference": {
+      "id": "station-match",
+      "width": 720,
+      "height": 436,
+      "gl": 0,
+      "pose": [
+        -385.1209,
+        1772.7281,
+        3.6,
+        -394.6233,
+        1782.2777,
+        2.6641
+      ],
+      "zoom": 1.16,
+      "ms": 4200,
+      "photoSHA256": "6ef621885f2363fed4e7cc8debc897c30543a0573a35ba22813ad05474d3dd6e",
+      "sha256": "e863c443cd079fd44d36cdbc73f31ad05265eec1e3156052fa9a15a705b6ab4a"
+    },
+    "details": [
+      "docs/R19-review.md",
+      "docs/station19.md",
+      "network/docs/access19.md",
+      "network/docs/facade19.md",
+      "docs/detail19.md"
+    ]
+  },
+  "r20": {
+    "pr": "https://github.com/offflinerpsy/minsk-walk/pull/111",
+    "head": "codex/r11-minsk-streets-and-hall",
+    "commit": "cd089528237561c32cbefefc94c33df4be082b08",
+    "draft": true,
+    "merged": false,
+    "branchTestsSubset": 18,
+    "comparison": "evidence/r20/comparison.json",
+    "beforeSHA256": "178561dea3d1527b2c87dde7c9ea692e7a931c0f3006cd24ca064ef3ed42d7a1",
+    "unchanged": {
+      "network/data/outdoor.bin": "773508919341117276d87d25ea6b58c044a7e28c0ff7da9d4384c6367af2eab4",
+      "network/data/foot-graph.bin": "5e6960ccafbcad1fddec2505fefca0a1e1831ce03b1f29cf3da59b64c469b66a",
+      "network/data/bus18.json": "ec78b151bf011beda2616c22805a20b1e579a6fcc9d10ec6aed47ccf161fa7fc",
+      "network/data/city-shell.json": "90a5fef98bab37537c06840f25a058d96ee3e5540631a2c1ea70e98a301682d7",
+      "network/data/crossing-stripes.json": "630850162360f24770f030871e0a6222cacb68a97fc3a2fc064183ede8c91027",
+      "network/Minsk.osm.pbf": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d",
+      "network/tools/network/virtual-route.mjs": "8bd104a319f39fb7864bc56125aabecb275db02f9a4d57b5588bcba4c7fd8350",
+      "data/landmark-detail.json": "dabd6759119af8d7cb87cd5bc86b4630ae06d12df65b143530283bc30095fe0a",
+      "data/city.json": "a082febbaad2bcedd1a7952cf49f973cd37de7b084a90b32e0c8dfb4b8958d6d",
+      "network/data/hallWalk13.json": "f90fb828350a937688804118e797ab863b48e8d00cb8e5b94f52bb44b266c516"
+    },
+    "itineraries": "evidence/r20/itineraries.json",
+    "reference": "8b13a490ab8a5c7397e01e815ff0b2308c38541824eb6427b7d1952f91606ad5",
+    "details": [
+      "docs/R20-review.md",
+      "docs/detail20.md",
+      "docs/fountain20.md",
+      "docs/bank20.md",
+      "network/docs/cityWalk20.md",
+      "network/docs/crossing20.md"
+    ]
+  }
+}

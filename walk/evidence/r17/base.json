@@ -1,0 +1,17 @@
+{
+  "outputs": {
+    "Minsk-Walk-R16.html": {
+      "size": 38341811,
+      "sha256": "000841a9fdf71e94147a24f006b73d16563620e33bab591c0f1f994dd6b77f8c"
+    },
+    "Minsk-Walk-R16-Compare.html": {
+      "size": 3771691,
+      "sha256": "f5314fbda4ecdef16fc39a28f7c992592470e89322e56d25ec0721ff935e0983"
+    }
+  },
+  "networkR8": {
+    "source": {
+      "sha256": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d"
+    }
+  }
+}

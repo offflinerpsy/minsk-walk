@@ -1,0 +1,173 @@
+{
+  "fountain-view": {
+    "label": "С развилки",
+    "pose": [
+      629.6,
+      52.3,
+      1.77,
+      639.94,
+      39.806,
+      1.72
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "fountain-view",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "3e55534f31bbdc0edf038c925e34f3c2c195652deec84e95831df45b267c1051"
+  },
+  "fountain-wreath": {
+    "label": "Два венка",
+    "pose": [
+      627.92,
+      40.32,
+      1.77,
+      634.97,
+      43.12,
+      2.04
+    ],
+    "zoom": 1.64,
+    "sun": 0,
+    "ms": 4200,
+    "id": "fountain-wreath",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "97ab5a2c28b57e65b45d9eb75194a6db04b9715f82960bcab574ec81c794734e"
+  },
+  "fountain-south": {
+    "label": "Фонтан с юга",
+    "pose": [
+      639.1,
+      55.5,
+      1.77,
+      639.94,
+      39.806,
+      1.8
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "fountain-south",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "679970f8db35eb24b5f171fd10a600854b05dcdc5a22cde7e27609961d7f3cdd"
+  },
+  "bank-pier": {
+    "label": "У настила моста",
+    "pose": [
+      441.2,
+      55.66,
+      1.68,
+      443.305,
+      55.471,
+      0.03
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "bank-pier",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "480719d54f02fdf5435ebe01bebe20f49bdf7b1ba8d7544da2d0a8b44c87f3c6"
+  },
+  "bank-turn": {
+    "label": "Изгиб берега",
+    "pose": [
+      466.8,
+      37.65,
+      1.68,
+      463.685,
+      37.925,
+      0.078
+    ],
+    "zoom": 1.24,
+    "sun": 0,
+    "ms": 4200,
+    "id": "bank-turn",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "1e7f643e8abd7d40efac42416e4e43e0a77c6f845a7c2c832fd0be515aa3ab42"
+  },
+  "bank-end": {
+    "label": "Берег у газона",
+    "pose": [
+      516.5,
+      -32.2,
+      1.68,
+      517.762,
+      -36.423,
+      0.085
+    ],
+    "zoom": 1.18,
+    "sun": 0,
+    "ms": 4200,
+    "id": "bank-end",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "87b58da5f1e0f3bc0e5a970163240e675a65210cc5a18dd69d0ddb284f80bac1"
+  },
+  "radial-west": {
+    "label": "Знак с тротуара",
+    "pose": [
+      6077.6,
+      2159.65,
+      1.68,
+      6081.9,
+      2165.85,
+      1.46
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "radial-west",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "2db7b060fb9a0aa673ecfba364020b5632a9fc72bb1f45d726455cf0a61acc92"
+  },
+  "radial-east": {
+    "label": "Подъезд к островку",
+    "pose": [
+      6111.4,
+      2173.7,
+      3.3,
+      6104.88,
+      2160.75,
+      1.1
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "radial-east",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "f3264321b4a89bbdc429937d2a267ea9908a3f83f4ae13f22220477cf4e45269"
+  },
+  "radial-lanes": {
+    "label": "Радиальная сверху",
+    "pose": [
+      6114.4,
+      2196,
+      24,
+      6096,
+      2161.5,
+      0.3
+    ],
+    "zoom": 1.32,
+    "sun": 0,
+    "ms": 4200,
+    "id": "radial-lanes",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "984ff079a5f0c6e43b8fcfae830bde1b15df01ab00e8f750816a59461de42596"
+  }
+}

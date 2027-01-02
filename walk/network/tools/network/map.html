@@ -1,0 +1,199 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1"><title>Minsk Walk · До МКАД</title>
+<style>
+*{box-sizing:border-box}body{height:100dvh;margin:0;color:#153d40;font:15px/1.45 system-ui,sans-serif;background:#fafaf5;display:grid;grid-template-columns:358px minmax(0,1fr)}
+aside{overflow:auto;padding:24px;background:#fffef9;z-index:1;box-shadow:2px 0 18px #27483b12}
+header,.float{display:flex;align-items:center;gap:6px}header{justify-content:space-between;color:#0b5e53;font-weight:800;font-size:13px;letter-spacing:2px}
+header small{border:1px solid #b5c9c4;border-radius:18px;font-size:10px;letter-spacing:.7px;padding:4px 9px}
+h1{margin:14px 0 2px;font-size:30px;line-height:1.15;letter-spacing:-1px}
+p,summary{margin:5px 0 12px}p{color:#526f6c;font-size:12px;line-height:1.55}
+button,select{font:inherit;color:inherit;background:#fff;border:1px solid #cddbd6;padding:10px;border-radius:9px;cursor:pointer;min-height:41px;max-width:100%}
+button:hover,select:hover{border-color:#398676}button:focus-visible,select:focus-visible{outline:3px solid #e8ac50}
+nav{display:flex;background:#edf3ef;padding:4px;border-radius:11px;margin:19px 0 14px}nav button{font-size:14px;font-weight:600;border:0;background:transparent;flex:1;padding:6px}button[aria-pressed=true]{background:#165e56;color:#fff}
+label{display:block;font-size:12px;font-weight:600;margin:7px 0}select{display:block;width:100%;font-size:14px;font-weight:500;margin-top:4px}
+#flip{font-size:13px;border:0;min-height:32px;padding:3px 0;background:transparent;color:#147162}
+#route{font-size:14px;padding:12px 13px;background:#e9f2ed;border-radius:11px;margin-top:6px}
+#route b{display:block;font-size:17px;letter-spacing:-.3px}#route div{margin-top:7px}#route ol{margin:5px 0 0;padding-left:22px}
+details{margin-top:14px;border-top:1px solid #dfe5de;padding-top:6px}summary{font-weight:650;cursor:pointer}
+#layers label{display:flex;align-items:center;gap:8px;font-size:13px;margin:9px 0;font-weight:500}
+i{width:9px;height:9px;border-radius:50%}input{accent-color:#16685f;width:17px;height:17px;margin:0}
+#layers span{margin-left:auto;font-variant-numeric:tabular-nums}a{color:#175c54}
+main{position:relative;background:#e4ece8;min-height:0;overflow:hidden}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.float{position:absolute}.float button,.float select{box-shadow:0 2px 10px #193a3212;border:1px solid #d8e0db;margin:0;background:#fffef9;font-size:13px}
+#toolbar{top:16px;left:16px;right:16px}#toolbar select{width:166px}#zoom{right:14px;bottom:44px;flex-direction:column}#zoom button{width:42px;font:600 19px system-ui}
+#credit{bottom:0;right:0;font-size:11px;background:#ffffffe6;padding:5px 8px}
+#scale{bottom:30px;left:16px;font-size:12px;display:block;border-bottom:2px solid #164541;text-shadow:0 0 5px white;background:#ffffffc4;text-align:center}
+nav button{font-size:13px;padding:4px;min-width:0;flex:auto}
+#endpoints button,:is(#results,#matches) button,.segment{display:block;width:100%;text-align:left;margin:4px 0;overflow-wrap:anywhere;line-height:1.35}
+#endpoints small,:is(#results,#matches) small,.segment small{display:block;color:#486560;font-size:12px;margin:2px 0}
+#endpoints button{background:#fafcf9}
+#endpoints button:after{content:'Изменить';float:right;font-size:12px;color:#14675c}
+#endpoints small:last-child{display:inline}
+#endpoints strong,:is(#results,#matches) strong{display:block;font-size:15px}
+:is(#picker,#landmarkPicker){width:min(450px,95vw);height:min(650px,90dvh);max-height:95dvh;padding:16px;border:none;border-radius:15px;background:#fffef9;color:inherit}
+:is(#picker,#landmarkPicker)[open]{display:flex;flex-direction:column}
+:is(#picker,#landmarkPicker)::backdrop{background:#102e32a6}
+.pickerHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+:is(#query,#placeQuery){width:100%;font:16px system-ui;height:44px;flex-shrink:0;padding:8px 10px;color:inherit;border:1px solid #a5bfba;border-radius:8px}
+:is(#query,#placeQuery):focus{outline:2px solid #168573}
+:is(#results,#matches){overflow:auto;overscroll-behavior:contain;padding:3px}
+#hits{margin:7px 0 2px}
+:is(#results,#matches) button:hover,.segment:hover{background:#f1f9f5}
+.segment{border-left:5px solid;font-size:13px}
+#route .change{font-size:13px;font-weight:650;margin:7px 0}
+@media(max-width:380px){nav button{font-size:12px;padding:3px}aside{min-width:0}}
+[hidden]{display:none!important}
+@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:46dvh minmax(0,1fr)}main{grid-row:1}aside{padding:14px 18px 36px}header small{padding:2px 7px}h1{font-size:25px;margin:8px 0 0}nav{margin:10px 0}#toolbar{top:7px;left:7px;right:7px}#toolbar select{width:140px}.float button,.float select{padding:6px;font-size:12px}#zoom{right:7px;bottom:29px}#credit{font-size:10px}}
+@media(max-width:380px){#toolbar select{width:auto;flex:1;min-width:0}#toolbar button{white-space:nowrap}}
+nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px}
+nav button{grid-column:span 2;min-height:38px}
+
+#virtual[aria-pressed=false]{color:#a74b1b;background:#fae9d8}
+#player{margin:10px 0;padding:12px;background:#153d40;color:#f9fcfa;border-radius:14px}
+#player button,#player select{color:#effefa;background:#254f51;border:1px solid #57807e;font-weight:600;padding:7px;font-size:13px;margin:0}
+#player [aria-pressed=true],#player #play{background:#acf2ce;color:#103734;border-color:#acf2ce}
+#player button:hover{border-color:white}
+#player .row,#pinControls{display:flex;align-items:center;gap:6px}
+#player .row>*{flex:1;min-width:0}
+#player #play{flex:1.6}
+#player #speed{flex:.85}
+#player #view3d{flex:.72}
+#pins .cityWalk{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:9px;margin-top:7px}
+#pins .cityWalk label{margin:0;color:#38524e;font:600 13px system-ui}
+#cityWalk{font-size:13px;padding:6px 4px;min-width:0}
+#cityStops{display:grid;grid-template-columns:32px minmax(0,1fr) 32px;align-items:center;gap:6px;margin-top:8px}
+#cityStops button{font-size:24px;line-height:20px;padding:5px 0}
+#guideStops{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:7px;padding:6px 10px;font:600 13px system-ui;background:#134848;color:#fff;border:1px solid #6c9391;border-radius:9px}
+#guideStops[aria-pressed=true]{background:#b2f3cf;color:#163e36;border-color:#b2f3cf}
+#guideStops:before{content:'○'}
+#guideStops[aria-pressed=true]:before{content:'✓'}
+#cityStops button:disabled{opacity:.44;cursor:default}
+#cityStops select{font-size:12px;color:#acf2ce;min-width:0;text-overflow:ellipsis}
+#player .meter{display:flex;justify-content:space-between;font-size:12px;font-variant-numeric:tabular-nums;margin-top:10px}
+#seek{width:100%;display:block;height:28px;accent-color:#acf2ce;margin:0 0 5px;cursor:pointer}
+#pinControls button{flex:1;padding:6px;font:600 13px system-ui}
+#pinNotice{font-size:13px;color:#954315;line-height:1.4;margin:6px 0}
+#scene3d{position:absolute;inset:0;z-index:2;background:#cde6eb}
+#exit3d{position:absolute;top:10px;right:10px;z-index:3;box-shadow:0 3px 8px #1234}
+#sceneError{color:#a54b1d;font-size:13px}
+#mapCanvas.picking{cursor:crosshair}
+#credit{z-index:3}
+#scene3d:not([hidden])~#credit{top:0;left:0;bottom:auto;right:auto;max-width:calc(100% - 116px);flex-wrap:wrap;gap:0 5px;border-bottom-right-radius:8px}
+@media(max-width:380px){#player{padding:8px}#player button,#player select{padding:4px;font-size:12px}}
+@media(max-width:760px){body.exploring aside{padding:8px 12px 30px}body.exploring aside>header,body.exploring h1,body.exploring h1+p{display:none}body.exploring nav{margin:0 0 7px}body.exploring nav button{min-height:32px}}
+
+#route .warning{color:#744415;font-weight:650}
+#route .source{display:block;font-size:11px;color:#486560;margin-top:7px;overflow-wrap:anywhere}
+#matches article{display:grid;grid-template-columns:1fr 1fr;gap:5px;border-top:1px solid #ddd;padding:12px 0}
+#matches strong,#matches small{grid-column:1/-1;overflow-wrap:anywhere}
+#matches button{text-align:center;background:#edf4ef;font-size:13px}
+#matches small{line-height:1.35}
+#pinControls button{white-space:nowrap}
+#player #play{white-space:nowrap}
+#roadExplorer{background:#f0f4ef;border-radius:11px;padding:6px 10px;margin:10px 0}
+#junction{font-size:13px;min-width:0}
+#structureLegend{margin-top:8px;font-size:12px}
+#structureLegend div{display:flex;align-items:center;gap:8px;margin:4px 0}
+#structureLegend i{display:block;width:24px;height:0;border-radius:0;border-top:4px solid}
+#structureLegend div:last-child i{border-top-style:dashed}
+#structureInfo{overflow-wrap:anywhere}
+#route .metroLink,#returnApproach{display:block;width:100%;margin-top:7px;font-size:13px;font-weight:650}
+#route .metroLink{background:#165e56;color:#fff;border-color:#165e56}
+#approachContext{font-size:13px;overflow-wrap:anywhere}
+#route #gateWarning{background:#fff1d9;border-left:3px solid #c78024;padding:8px 10px;font-size:13px}
+#route .separateTrip{border-top:1px solid #bdcec6;padding:8px 0 4px;font-size:13px}
+#boarding{font-weight:650}
+
+#player .tours{margin-bottom:8px;flex-wrap:wrap}
+#player .tours button{padding:7px 5px;line-height:1.25;min-height:48px;font-size:13px}
+#player .tours button{color:#ffdea3;background:transparent;border-color:#ae9460}
+#scene3d .hallGuide{position:absolute;z-index:1;top:54px;right:10px;display:grid;align-items:center;grid-template-columns:84px minmax(0,1fr);gap:4px 10px;background:#092e34ed;padding:11px;border-radius:14px;color:#fff;width:min(307px,calc(100% - 20px));box-sizing:border-box;font:600 12px system-ui}
+#scene3d .hallGuide svg{width:100%;grid-row:span 4}
+#scene3d .hallGuide input{width:100%;min-width:0;accent-color:#f6b45d;margin:0;cursor:pointer}
+#scene3d .hallGuide span{color:#efcc9e;font-variant-numeric:tabular-nums}
+#scene3d .hallGuide .hallButtons{display:flex;gap:4px}
+#scene3d .hallGuide button{font-size:12px!important;padding-inline:8px!important}
+#scene3d .hallGuide[hidden]{display:none}
+#scene3d .stopNav{flex-wrap:wrap;max-width:100%;display:flex;align-items:center;gap:4px;pointer-events:auto;background:#0b3337e8;color:white;font:600 12px system-ui;border-radius:12px;padding:3px}
+#scene3d .stopNav[hidden],#scene3d .refPhoto[hidden]{display:none}
+#scene3d .refPhoto{position:absolute;top:52px;right:10px;width:min(38%,340px);border-radius:12px;overflow:hidden;background:#102e31;color:#fff;padding:6px;box-shadow:0 8px 20px #0003}
+#scene3d .refPhoto img{display:block;width:100%;max-height:44vh;object-fit:contain;border-radius:7px}
+#scene3d .refPhoto a{display:inline-block;margin:4px;color:#fff;font:11px system-ui}
+@media(max-width:780px){#scene3d .stopNav~span{display:none}#scene3d .refPhoto{width:min(54%,250px)}#scene3d .refPhoto img{max-height:26vh}}
+#walkPad{position:absolute;left:18px;bottom:84px;width:92px;height:92px;z-index:1;border:1px solid #ffffffa3;background:#143e435e;border-radius:50%;touch-action:none;display:grid;place-items:center;cursor:move}
+#walkPad div{background:#fff9;border:1px solid white;border-radius:50%;width:30px;height:30px;box-shadow:0 1px 8px #173e4359}
+#scene3d canvas:focus{outline:none}
+@media(max-width:760px){body:has(#scene3d:not([hidden])){grid-template-rows:69dvh minmax(0,1fr)}#walkPad{bottom:116px}#scene3d button{padding-inline:8px!important}#sightLens{width:150px!important}}
+#scene3d .stepReview{position:absolute;top:54px;right:10px;z-index:2;display:flex;align-items:center;gap:9px;background:#0c302fed;color:white;padding:7px 10px;border-radius:13px;width:min(332px,calc(100% - 20px));box-sizing:border-box;font:600 12px system-ui}
+#scene3d .stepReview[hidden]{display:none}
+#stepPlay{flex:none;background:#ffe0a2;color:#152f30;border:0;min-height:34px;padding:6px 10px;min-width:100px}
+#stepRange{flex:1;min-width:30px;accent-color:#ffcd70;cursor:pointer;margin:0;height:30px;touch-action:pan-y}
+.stepReview output{min-width:43px;color:#ffe2a9;font-variant-numeric:tabular-nums}
+</style>
+<aside>
+<header>MINSK WALK <small>R21P · КАРТА</small></header>
+<h1>Минск до МКАД</h1>
+<p>9 районов · Срез от 26 декабря 2026 года</p>
+<nav><button id=metro>Метро</button><button id=foot>Пешком</button><button id=lines>Наземный</button><button id=trip>Поездка</button><button id=entrances>К входу метро</button><button id=virtual>Прогулка</button></nav>
+<section id=pins hidden>
+<div id=pinControls><button id=pinA>А · Откуда</button><button id=pinB>Б · Куда</button><button id=catalog aria-haspopup=dialog>Поиск</button></div>
+<div id=pinNotice role=status></div>
+<div class=cityWalk>
+<label for=cityWalk>Маршрут</label>
+<select id=cityWalk aria-label="Маршрут по Минску"><option value="">От А до Б</option></select>
+</div>
+</section>
+<dialog id=landmarkPicker aria-label="Поиск ориентиров">
+<div class=pickerHead><strong>Ориентиры Минска</strong><button id=closeCatalog aria-label="Закрыть">✕</button></div>
+<input id=placeQuery type=search autocomplete=off placeholder="Музей, памятник или ID OSM" aria-label="Название ориентира" autofocus>
+<p id=placeCount role=status></p>
+<div id=matches></div>
+</dialog>
+<section id=player hidden>
+<div class="row tours"><button id=hallTour>Тур по ратуше</button><button id=cityTour>25 мест Минска</button><button id=parkTour>Парки Минска</button><button id=busTour>Автобусы</button></div>
+<div class=row><button id=walk>Пешком</button><button id=fly>Вертолёт</button><button id=view3d>Вид 3D</button></div>
+<div id=cityStops hidden>
+<button id=lastStop aria-label="Предыдущее место" title="Предыдущее место">‹</button>
+<select id=cityStop aria-label="Перейти к месту на маршруте"></select>
+<button id=nextStop aria-label="Следующее место" title="Следующее место">›</button>
+<button id=guideStops aria-pressed=false title="Открывать трёхмерный вид в каждой точке прогулки">Осмотр на остановках</button>
+</div>
+<div class=meter><span id=distance></span><span id=eta></span></div>
+<input type=range id=seek min=0 max=1000 value=0 aria-label="Прогресс маршрута">
+<div class=row><button id=play>▶ Старт</button><select id=speed aria-label="Ускорение"><option value=1>1×</option><option value=4>4×</option><option value=16 selected>16×</option><option value=64>64×</option></select><button id=follow>Следить</button></div>
+</section>
+<div id=sceneError role=status></div>
+<section id=endpoints hidden>
+<button id=from aria-haspopup=dialog></button>
+<button id=to aria-haspopup=dialog></button>
+</section>
+<dialog id=picker aria-labelledby=pickerTitle>
+<div class=pickerHead><strong id=pickerTitle></strong><button id=closePicker aria-label="Закрыть">✕</button></div>
+<input type=search id=query autocomplete=off placeholder="Название, № маршрута или ID" aria-label="Найти остановку" autofocus>
+<select id=vehicle aria-label="Вид транспорта на остановке">
+<option value="">Все виды транспорта</option><option value=bus>Автобус</option><option value=trolleybus>Троллейбус</option><option value=tram>Трамвай</option><option value=metro>Метро</option></select>
+<p id=hits role=status></p>
+<div id=results></div>
+</dialog>
+<label id=la><span>Откуда</span><select id=a></select></label>
+<label id=lb><span>Куда</span><select id=b></select></label>
+<button id=flip>⇅ &nbsp; Поменять местами</button>
+<div id=route aria-live=polite></div>
+<p id=hint></p>
+<details open><summary>Слои карты</summary><div id=layers></div>
+<section id=roadExplorer>
+<label for=junction>Разноуровневые пересечения</label>
+<select id=junction><option value="">Показать участок карты…</option></select>
+<div id=structureKey hidden>
+<div id=structureLegend></div>
+<p id=structureInfo role=status></p>
+</div>
+</section></details>
+<p>Числа относятся к объектам OSM внутри кольца. Одному переходу могут соответствовать несколько узлов. Узлы регулирования не определяют число физических опор.</p>
+<p>Схема для исследования города. Проходимость и работа транспорта на месте не проверены. Полноценная 3D-прогулка пока доступна в центре.</p>
+</aside>
+<main><canvas id=mapCanvas tabindex=0 aria-label="Карта. Стрелки для перемещения, плюс и минус для масштаба"></canvas><div id=scene3d hidden></div><button id=exit3d hidden>← На карту</button>
+<div class=float id=toolbar><select id=district aria-label="Район"><option value="">Все районы</option></select><button id=home>Весь город</button><button id=fit>К маршруту</button></div>
+<div class=float id=zoom><button id=plus aria-label="Приблизить">+</button><button id=minus aria-label="Отдалить">−</button></div>
+<div class=float id=scale></div><div class=float id=credit><a href="https://www.openstreetmap.org/copyright" target=_blank rel=noopener>© OpenStreetMap contributors · ODbL 1.0</a> · BBBike</div></main>
+<script>/*3D*/</script><script>/*BUNDLE*/</script></html>

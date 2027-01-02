@@ -1,0 +1,53 @@
+{
+  "open": {
+    "ref": "79",
+    "metres": 33,
+    "doors": 1,
+    "state": "open",
+    "gl": 0,
+    "lens": "bus-grekova",
+    "ms": 4200,
+    "sha256": "412daf1c312eefcb9a1ff300d8214d3e95781bf499e73a562e99b85a7ac026c4"
+  },
+  "closed": {
+    "ref": "79",
+    "metres": 33,
+    "doors": 0,
+    "state": "hold",
+    "gl": 0,
+    "lens": "bus-grekova",
+    "ms": 9800,
+    "sha256": "f5ba0a8cb3cedcbc6599e47f62c30f80c909796ffa8f4cc899fde1aa0d6643fd"
+  },
+  "moving": {
+    "ref": "79",
+    "metres": 41.641,
+    "doors": 0,
+    "state": "depart",
+    "gl": 0,
+    "lens": "bus-grekova",
+    "ms": 14300,
+    "sha256": "b5b79db69c278727f043ae5ad450148d05b1cd07a99d5c78a734c6b1e9ca55e6"
+  },
+  "incoming": {
+    "ref": "79",
+    "metres": 22.706,
+    "doors": 0,
+    "state": "approach",
+    "gl": 0,
+    "lens": "bus-grekova",
+    "ms": 14400,
+    "sha256": "4636078f32e5906eb807d600c13d1c75d20f62cee2e869e8dd8a481a4a8ce1f4"
+  },
+  "again": {
+    "ref": "79",
+    "metres": 33,
+    "doors": 0,
+    "state": "hold",
+    "gl": 0,
+    "lens": "bus-grekova",
+    "ms": 19000,
+    "sha256": "6c15439b947b9460ad0737e1cffdc3d4b5f732e6be8102a9f6b498b34e7fb6a9"
+  },
+  "route": "6 496 м пешком · ≈ 78 мин\nА · Вокзал Минск-Пассажирский\nБ · Грекова · автобус №79 · тротуар"
+}

@@ -1,0 +1,183 @@
+✔ Town hall landing preserves every previously audited triangle-test edge (11548.796556ms)
+ℹ Identical sets of 1382 undirected edges for 300 pairs
+✔ Dedicated cycle strips exclude shared walks, zebra IDs and explicitly unmarked crossings (31.431153ms)
+✔ OSM 1356596412 joins the east path, respects the road mask and follows the lowered kerb (3375.595766ms)
+✔ Recovered facilities have real shared nodes and remain separate from bike paint (18.460382ms)
+✔ West connector has continuous asphalt over the 4.33 m gap. Sub-metre paving survives (6382.179349ms)
+✔ Square cells at 1356596412 stay whole. A blocked corner rejects both marks (350.946084ms)
+✔ Two verified carriageways per island. No paint on the median or raised paving (14998.764566ms)
+✔ Canopy flight altitude and depth precision at the path and plaza triangle centres (691.611085ms)
+ℹ {"base":[{"n":12,"ties":8},{"n":1525,"ties":473}],"flight":[{"n":12,"ties":0},{"n":1525,"ties":0}]}
+✔ R10 stripes require tagged linework, outside the central model and excluding islands (8673.470733ms)
+ℹ 309 eligible outer ways, road clip fixture passed
+✔ The original 53 presets keep their heights and all added R12 cameras have a unique name (6.621699ms)
+{ x: -5072.7, z: -3427.8, count: 11 }
+{ x: -7803.85, z: 2489.8, count: 12 }
+{ x: -5091, z: -3389, count: 12 }
+✔ District vehicles brake continuously, wait on red, and roll out on green (30.35802ms)
+✔ Cars on R11 district lenses stay on asphalt, off crossings, and outside camera clearance (9488.579581ms)
+✔ A separate cycle track cuts off the car animation before the cycle crossing (28.522156ms)
+✔ district shoes stay on their path, outside the road and clear of pedestrian fixtures (8373.21917ms)
+✔ each district view frames walkers at both QA times and reduced motion is deterministic (23.942137ms)
+✔ West crossing 204146145 lowers both edges and adjoining paving without losing asphalt (2244.626353ms)
+✔ No raised paving through a four-way OSM junction (136.211417ms)
+✔ Terrain follows the clamped DEM, including cells next to the core (97.433952ms)
+✔ Museum of the Book walking arrival has sharp graph paving outside road corridors (365.390156ms)
+✔ R11 terrain stamps omit the coloured underpainting but retain the road mask for zebra bars (157.499753ms)
+✔ Street surfaces use the existing material catalogue and track sky changes without reloading textures (67.336462ms)
+✔ procedural residential families have bounded entries, elevated canopies and dimensional balconies (20.572122ms)
+✔ R10 district street and west crossing buildings receive a sparse set of entrances (508.097927ms)
+✔ District OSM usage, source digest, no unrelated reassignment and no inferred use of untyped blocks (339.014858ms)
+ℹ 1738 tagged buildings with class-specific rendering outside the core
+✔ Five district camera targets have valid shell meshes with projecting trim and no residential balcony fallback (15.355366ms)
+✔ The tower views never substitute front photos for the rear (1.058184ms)
+✔ garden furniture stays off all routed walks and clear of the paved square roads (1240.830621ms)
+✔ garden batches project into the walk views and release their resources (1554.11214ms)
+walking-district {
+  X: 5749.497462451127,
+  Z: -2889.947421363084,
+  trees: 4909,
+  shrubs: 248,
+  local: 44,
+  shadow: 1325,
+  triangles: 94722,
+  batches: 168
+}
+over-district {
+  X: 5764.989549415643,
+  Z: -2892.4940350919196,
+  trees: 4901,
+  shrubs: 245,
+  local: 41,
+  shadow: 1299,
+  triangles: 94250,
+  batches: 168
+}
+zebra-west {
+  X: -7809.45,
+  Z: 2498.15,
+  trees: 4241,
+  shrubs: 120,
+  local: 47,
+  shadow: 798,
+  triangles: 79092,
+  batches: 174
+}
+✔ all green11 placements clear the outdoor graph, drawn roads and surveyed trees (19805.130517ms)
+✔ green11 follows R10 route and western crossing with reusable, disposable batches (546.448294ms)
+✔ Source legs are either consecutive outdoor vertices or passages inside pedestrian relation 190920 (938.913305ms)
+✔ Seven views keep the original targets. Only lawn positions move. Distance controls direction without jumps (21.091445ms)
+✔ 20 cm cuts across the 64 cm corridor stay on stone. Actual movement succeeds in both directions (3395.428241ms)
+ℹ {"sections":1070,"samples":9630,"minRoad":9.145313840939258,"maxRise":0.0035196940000030708}
+✔ Town Hall meshes, steps and planters stay clear of the walking volume, including the reverse leg (4579.005941ms)
+ℹ {"boxes":651,"closest":1.609803613667168}
+✔ Street lamps, benches, garden beds, tree stems and mapped sculptures have room at every section (703.254614ms)
+ℹ {"lamp":6.449888058766344,"bench":3.5452876768750126,"stem":3.765495225949107,"bin":4.295609317598743,"bed":3.5990303206603254,"sculpture":0.6590175287441342}
+✔ Seeded trees outside the 26 m exclusion zone cannot start on the route (346.177162ms)
+✔ Kerb faces require an OSM way, opposing banks and room outside the carriageway (30.38376ms)
+✔ Bike-grade wings are visible on both sides and keep the two-metre opening clear (2042.304228ms)
+✔ Island crossing has four low thresholds with setback tactile pavers and relief (1703.958031ms)
+✔ night field is aligned with the road, fades to zero and follows the lamp across cell boundaries (11.920763ms)
+✔ adjacent district windows retain all shared lights and keep mast and signal clearances (515.412698ms)
+✔ western crossing uses instanced fittings, the lens and pavement share coordinates and phases reuse geometry (113.656161ms)
+✔ duplicate ways at a seam cannot create a second pole or override a mapped obstruction (4.789864ms)
+✔ Terrain vertices match the detailed core along all 192 boundary segments per side (886.618649ms)
+✔ Both outline orientations yield upward concave roofs, exposed walls and real metre heights (23.252158ms)
+✔ Stream actual OSM districts, reuse active tiles, and dispose GPU resources on crossing or closing (7962.652418ms)
+✔ All 25 virtual stops have existing outdoor anchors, station route starts clear of the facade (931.922534ms)
+✔ Polygon and MultiPolygon holes, disjoint islands, exterior limits and unknown content (53.7437ms)
+✔ District clipping, gaps, overlaps and verified footprint union (11.578628ms)
+✔ Oblique intersections, hole subtraction and tile-size invariance (39.717996ms)
+✔ No inference of city boundaries from invalid, missing, empty or linear features (39.976376ms)
+✔ CLI reads WGS84 files, verifies identity and emits parseable JSON without a report file (480.502872ms)
+﹣ Offline metro entrance viewer exposes 277 paths and draws the selected geometry (17.956542ms) # SKIP
+✔ Entrance export reproduces the checked-in geometry from the pinned PBF (11862.548715ms)
+✔ All 277 platform paths preserve endpoints, vertex order, lengths and potential hazards (57.786323ms)
+✔ Road overlay references distinct OSM ways and verifiable stacked crossings (93.883971ms)
+﹣ Bridge and ramp colours in a real offline canvas, independent route and layer toggle (0.278239ms) # SKIP
+✔ Interchange audit rejects restricted, indoor and directional links, retains stairs as flagged candidates (1.791378ms)
+✔ Multi-source network distance cannot bridge unconnected IDs or exceed the audit limit (4.050299ms)
+✔ PBF evidence has continuous platform-to-entrance paths and traceable route calls (62.003658ms)
+✔ Input digests bind the two GeoJSON files and coverage ledger to the same OSM snapshot (8.850849ms)
+✔ MKAD relation 176497 has two full opposite circuits and a single city envelope (5.481465ms)
+✔ Nine level-9 districts retain holes and identify incomplete relation 59199 (6.338676ms)
+✔ Every tile is clipped to MKAD and its district areas sum to the footprint (151.089813ms)
+✔ Replaying the actual files reproduces the ledger; district labels can lie outside MKAD (116.306939ms)
+✔ Object to object, four modes, consecutive hops and walking between platforms (27.974896ms)
+✔ Transfer allowance changes the optimum, direct service wins ties, modes are filterable (1.378997ms)
+✔ A second boarding after a walk still costs time, but walking to the first vehicle does not (0.379902ms)
+✔ Opposite patterns sharing a number are directed, branches require reboarding (3.176824ms)
+✔ Loop occurrences remain distinct on board, with no free shortcut across a repeated stop (0.502537ms)
+✔ One-way footpaths, zero-length connectors, disconnected objects and stationary journeys (2.201996ms)
+✔ Invalid costs, references, duplicates and incomplete patterns fail before routing (1.071333ms)
+✔ OSM entry-only and exit-only stops prohibit the wrong side of a ride (0.579383ms)
+✔ Kirova access terminates before locked gate, metro starts in the audited stop area (36.637797ms)
+﹣ Entrance ↔ metro keeps exact IDs, separate drawings and shared station choices (0.309246ms) # SKIP
+✔ Real Kupala extract: exact node order, no guessed poles, cycle tracks, timing or coverage (184.856125ms)
+✔ Real overlapping inputs via CLI collapse to five unique entities with both sources (593.474125ms)
+✔ Synthetic cycle classification distinguishes paths from road tags and access permissions (9.523363ms)
+✔ Synthetic incomplete way: no bridges across gaps and no phantom points at the origin (0.62405ms)
+✔ Synthetic tiles retain distinct node/way identities, explicit signal controls and newest revisions (45.423233ms)
+✔ Synthetic Overpass inline geometry supports clipped data; bbox alone is never a road (20.316672ms)
+✔ Synthetic mixed tags distinguish vehicle signals from an explicitly uncontrolled crossing (13.288753ms)
+✔ Minsk extract records complete and rejected relations separately (91.411694ms)
+✔ Named metro trip changes at the documented October–Kupala station complex (18.000219ms)
+✔ Metro line 3 uses the ordered final stop and preserves a warning about the source tag (22.858973ms)
+✔ All 1,260 distinct directed metro station pairs follow consecutive source members (2505.532653ms)
+✔ Search covers 2190 distinct positions with directional boarding and alighting restrictions (158.748732ms)
+✔ A mixed surface trip reverses on exact positions, without inventing metro access (11.009321ms)
+﹣ Offline trip UI on desktop and small mobile screens (0.15919ms) # SKIP
+✔ R10 shared OSM graph · all 25 anchors, no long snaps or gaps (2478.264911ms)
+✔ R10 landmark catalogue · unique references and traceable offsets (8835.675018ms)
+✔ R10 interpolation follows corners, caps progress and reports heading (0.761287ms)
+✔ Walking anchors use distinct real OSM IDs and report the catalogue offset (1.827591ms)
+✔ All directed pairs in the connected subset have exact reverse geometry and evidence (98.640794ms)
+✔ Distances exclude offsets and every segment has node and way evidence (389.046408ms)
+✔ WASD sweeps oriented benches, bins and beds, permits escape and ignores flocks (16.18282ms)
+✔ all fixtures clear graph segments, roads, greenery and R11 furniture (8566.479771ms)
+✔ local batches project into walk views, follow the terrain and release resources (778.525199ms)
+✔ groundcover stays in the verified path clearance and off the seat, connector and flower bed (85.047185ms)
+✔ planting geometry, tapered contact shade and staggered chipped blocks are finite (89.87065ms)
+✔ the nine walk cameras reuse bounded batches on real paths and release the aggregate texture (2325.262652ms)
+ℹ loshitsa 33491 triangles
+ℹ south-park 22233 triangles
+ℹ october-park 53542 triangles
+ℹ writers 27091 triangles
+ℹ pavlov 50614 triangles
+ℹ vilkov 22983 triangles
+ℹ botanical 22864 triangles
+ℹ tivali 20183 triangles
+ℹ medvezhino 15400 triangles
+ℹ peak 53542
+✔ park surface records match unique outdoor segments and exclude cycle ways and crossings (1283.097562ms)
+✔ Tivali changes finish at park edge, Loshitsa uses compacted earth, other walk views retain paving (2439.356768ms)
+✔ Nine route endpoints split existing park paths only and preserve node numbers (494.741219ms)
+✔ All 36 park pairs route in both directions with the same length (4388.890863ms)
+ℹ 72 directional walks on the OSM graph
+✔ Park visitors use disjoint sections of verified outdoor edges with space beside the carriageway (1023.995168ms)
+ℹ {"groups":1058,"paired":421,"runners":199}
+✔ River or lake over a featured path removes that whole group (108.906698ms)
+✔ Nine park views, visible torsos, actual pavement contact and deterministic reduced motion (3674.789057ms)
+ℹ {"loshitsa":[2,2,2],"south-park":[1,1,1],"october-park":[2,2,2],"writers":[1,1,1],"pavlov":[2,2,2],"vilkov":[1,1,1],"botanical":[2,2,2],"tivali":[3,1,3],"medvezhino":[3,3,3]}
+✔ Steady running and walking advance the torso while each supporting sole holds position (110.097131ms)
+✔ Real scene uses base64 graph and a lazy signal inventory for all nine parks (651.225785ms)
+✔ both low camera views hit asphalt pools and reflect the mapped shell facade (387.870946ms)
+✔ district ring collisions use the same decimetre grid as shellGeometry (2.667787ms)
+✔ a visitor can step forward from the portico and district cameras (7.726565ms)
+✔ mapped paving is present between the graph segments in OSM plaza 55582268 (721.758419ms)
+✔ district signals stay off carriageways on both sides of two mapped crossings (2062.373652ms)
+✔ showcase signal transitions are exclusive across conflicts and include amber (0.476348ms)
+✔ instanced lights change in place between phases and unload on return to centre (2448.84454ms)
+✔ Woodland anchors stay on screened park/wood trees and fit the terrain (286.542709ms)
+✔ Metal samples a clean texel, UVs and mipmaps survive the offline build (522.617012ms)
+✔ All 300 itineraries stay in the core and follow a continuous walkable floor in both directions (7117.635476ms)
+ℹ {"pairs":300,"segments":1382,"checks":218712}
+✔ No artificial links, all exclusions accounted for, and links survive across all 4 core boundaries (3626.247053ms)
+ℹ tests 121
+ℹ suites 0
+ℹ pass 117
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 4
+ℹ todo 0
+ℹ duration_ms 165403.530266

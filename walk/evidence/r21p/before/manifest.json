@@ -1,0 +1,182 @@
+{
+  "walk-gum": {
+    "source": "0b6f75d28e1d46abecb5d7f2315babc83a44fda1d81e6c1374fac3444e9c1514",
+    "label": "Пара у ГУМа",
+    "pose": [
+      54.44,
+      752.6,
+      1.77,
+      56,
+      750.95,
+      0.97
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "walk-gum",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "80b3b27356a7b4a22d9feffff4833c7521f53bdf6308e1665db29905f9945cd8"
+  },
+  "walk-portrait": {
+    "source": "0b6f75d28e1d46abecb5d7f2315babc83a44fda1d81e6c1374fac3444e9c1514",
+    "label": "У витрины",
+    "pose": [
+      54.84,
+      752.18,
+      1.77,
+      56,
+      750.95,
+      1.4
+    ],
+    "zoom": 1.65,
+    "sun": 0,
+    "ms": 4200,
+    "id": "walk-portrait",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "a8a0605e0cc16131da8176ee09af2129e39d347b559a4531379e145be985029d"
+  },
+  "walk-hand": {
+    "source": "0b6f75d28e1d46abecb5d7f2315babc83a44fda1d81e6c1374fac3444e9c1514",
+    "label": "На шаг ближе",
+    "pose": [
+      55.07,
+      752.28,
+      1.59,
+      56.27,
+      751.49,
+      0.78
+    ],
+    "zoom": 4.85,
+    "sun": 0,
+    "ms": 4200,
+    "id": "walk-hand",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "ae995aa961fdbb82c298221bf153d51244bb65fc4e5ee5c9f55644f9ba3ad3c7"
+  },
+  "walk-stride": {
+    "source": "0b6f75d28e1d46abecb5d7f2315babc83a44fda1d81e6c1374fac3444e9c1514",
+    "label": "Шаг на плитке",
+    "pose": [
+      54.54,
+      752.18,
+      1.53,
+      55.74,
+      750.88,
+      0.19
+    ],
+    "zoom": 3.05,
+    "sun": 0,
+    "ms": 4200,
+    "id": "walk-stride",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "67891f205e611cb34dbb9b28df0446793c02ee43729be05ccb99feefbcd86868"
+  },
+  "walk-cross": {
+    "source": "0b6f75d28e1d46abecb5d7f2315babc83a44fda1d81e6c1374fac3444e9c1514",
+    "label": "Напротив цирка",
+    "pose": [
+      638.218,
+      301.199,
+      1.77,
+      639.951,
+      302.664,
+      1.16
+    ],
+    "zoom": 1.42,
+    "sun": 0,
+    "ms": 4200,
+    "id": "walk-cross",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "11e461ab7d6e93609a2d956d4b08b66abce7726ffdefad2019c4921a13a686a9"
+  },
+  "walk-bridge": {
+    "source": "0b6f75d28e1d46abecb5d7f2315babc83a44fda1d81e6c1374fac3444e9c1514",
+    "label": "У моста",
+    "pose": [
+      445.95,
+      62.21,
+      1.68,
+      444.159,
+      59.981,
+      1.01
+    ],
+    "zoom": 1.38,
+    "sun": 0,
+    "ms": 4200,
+    "id": "walk-bridge",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "805db30d38d4b42390eedd8e22fd54e8e6e8e6af6992a5d0fb030ebd83af1930"
+  },
+  "walk-phone": {
+    "source": "0b6f75d28e1d46abecb5d7f2315babc83a44fda1d81e6c1374fac3444e9c1514",
+    "label": "Взгляд на экран",
+    "pose": [
+      46.83,
+      768.96,
+      1.63,
+      45.63,
+      769.78,
+      1.34
+    ],
+    "zoom": 2.52,
+    "sun": 0,
+    "ms": 4200,
+    "id": "walk-phone",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "2fe32eb03193f4c3793dbe7c74760269f49816270591587fd74e884003bcc70e"
+  },
+  "walk-sunset": {
+    "source": "0b6f75d28e1d46abecb5d7f2315babc83a44fda1d81e6c1374fac3444e9c1514",
+    "label": "У ГУМа на закате",
+    "pose": [
+      54.44,
+      752.6,
+      1.77,
+      56,
+      750.95,
+      0.97
+    ],
+    "zoom": 1,
+    "sun": 1,
+    "ms": 4200,
+    "id": "walk-sunset",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "943414c2228c1a14e220672c2db28f877c58e98e0882d9d3d8f7077524f1c0e4"
+  },
+  "station-match": {
+    "source": "0b6f75d28e1d46abecb5d7f2315babc83a44fda1d81e6c1374fac3444e9c1514",
+    "label": "Вход на фото Artekimus",
+    "pose": [
+      -385.1209,
+      1772.7281,
+      3.6,
+      -394.6233,
+      1782.2777,
+      2.6641
+    ],
+    "zoom": 1.06,
+    "sun": 0,
+    "ms": 4200,
+    "id": "station-match",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "4ff782a4b0e257932183c4eb0ca3e588e65a0d0e92ef0dfcf03ddc6bd2757ccf"
+  }
+}

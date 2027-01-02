@@ -1,0 +1,27 @@
+{
+  "file": "dist/Minsk-Walk-R14-Compare.html",
+  "pairs": 10,
+  "verifiedFrames": 20,
+  "resolution": [
+    960,
+    640
+  ],
+  "changedPixelsAt12": {
+    "loshitsa": 18516,
+    "south-park": 13836,
+    "october-park": 16545,
+    "writers": 13020,
+    "pavlov": 16210,
+    "vilkov": 8732,
+    "botanical": 11861,
+    "tivali": 9573,
+    "medvezhino": 16113,
+    "station-door": 0
+  },
+  "identicalPairs": [
+    "station-door"
+  ],
+  "webpBytes": 3769338,
+  "htmlBytes": 7718829,
+  "sha256": "6fdd42845065f06f0fa3230c83c0669aeb337c5d5fc1e302783f1acd51d714f3"
+}

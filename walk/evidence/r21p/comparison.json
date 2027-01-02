@@ -1,0 +1,53 @@
+{
+  "sources": [
+    "0b6f75d28e1d46abecb5d7f2315babc83a44fda1d81e6c1374fac3444e9c1514",
+    "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605"
+  ],
+  "metrics": [
+    {
+      "id": "walk-gum",
+      "changedPixelsAtMaxChannel12": 6056,
+      "meanAbsoluteRGB": 0.9806580946180555
+    },
+    {
+      "id": "walk-portrait",
+      "changedPixelsAtMaxChannel12": 12447,
+      "meanAbsoluteRGB": 1.0522504340277778
+    },
+    {
+      "id": "walk-hand",
+      "changedPixelsAtMaxChannel12": 28820,
+      "meanAbsoluteRGB": 2.0351551649305555
+    },
+    {
+      "id": "walk-stride",
+      "changedPixelsAtMaxChannel12": 24839,
+      "meanAbsoluteRGB": 2.6828569878472224
+    },
+    {
+      "id": "walk-cross",
+      "changedPixelsAtMaxChannel12": 6055,
+      "meanAbsoluteRGB": 1.0453483072916667
+    },
+    {
+      "id": "walk-bridge",
+      "changedPixelsAtMaxChannel12": 4036,
+      "meanAbsoluteRGB": 1.0597791883680556
+    },
+    {
+      "id": "walk-phone",
+      "changedPixelsAtMaxChannel12": 10433,
+      "meanAbsoluteRGB": 1.0792160373263888
+    },
+    {
+      "id": "walk-sunset",
+      "changedPixelsAtMaxChannel12": 5179,
+      "meanAbsoluteRGB": 0.8818570963541666
+    },
+    {
+      "id": "station-match",
+      "changedPixelsAtMaxChannel12": 0,
+      "meanAbsoluteRGB": 0
+    }
+  ]
+}

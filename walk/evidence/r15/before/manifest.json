@@ -1,0 +1,287 @@
+{
+  "portal-storefront": {
+    "label": "Магазин · у витрин",
+    "pose": [
+      -8991.76,
+      -1263.05,
+      1.68,
+      -8987.93,
+      -1268.56,
+      1.6
+    ],
+    "zoom": 1.42,
+    "sun": 0,
+    "ms": 4200,
+    "id": "portal-storefront",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "669ea515fec2fa8e7ddf4809805e58e23604c024bec01515b5f9a16bc1cb4dae"
+  },
+  "portal-education": {
+    "label": "Учебный корпус · вход",
+    "pose": [
+      6723.85,
+      4392.65,
+      1.68,
+      6729.59,
+      4388.54,
+      1.6
+    ],
+    "zoom": 1.57,
+    "sun": 0,
+    "ms": 4200,
+    "id": "portal-education",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "5e03b2ab2ecc10e06b09eeee375e6fe6c7ff5ceedb01e56d91ad43583f3912cc"
+  },
+  "portal-workplace": {
+    "label": "Деловой центр · тамбур",
+    "pose": [
+      3277.49,
+      1065.05,
+      1.68,
+      3281.55,
+      1060.32,
+      1.59
+    ],
+    "zoom": 1.63,
+    "sun": 1,
+    "ms": 4200,
+    "id": "portal-workplace",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "076a871ab767ee43c55133b14f7d31b6b6742b02748314640ad94cb66630da4f"
+  },
+  "portal-hotel": {
+    "label": "Гостиница · вечерний вход",
+    "pose": [
+      -6778.61,
+      -4790.63,
+      1.68,
+      -6779.56,
+      -4796.8,
+      1.6
+    ],
+    "zoom": 1.3,
+    "sun": 2,
+    "ms": 4200,
+    "id": "portal-hotel",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "1a6d494b094c7820969508c6769558587b25d52d0bba50e919d58cd514adb91a"
+  },
+  "portal-campus": {
+    "label": "Общежитие · у двери",
+    "pose": [
+      5217.95,
+      -1855.82,
+      1.68,
+      5221.49,
+      -1861.35,
+      1.6
+    ],
+    "zoom": 1.55,
+    "sun": 0,
+    "ms": 4200,
+    "id": "portal-campus",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "24aeb2db0c754f9a4fabe985a3434c37447565ca561e26dc3bfd2e7de2313b80"
+  },
+  "portal-display": {
+    "label": "Вдоль витрин",
+    "pose": [
+      -9003.25,
+      -1262.73,
+      1.68,
+      -8996.17,
+      -1269.79,
+      1.56
+    ],
+    "zoom": 1.44,
+    "sun": 1,
+    "ms": 4200,
+    "id": "portal-display",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "bc78c2063285f5dc69b6c2a4ffa6caec0bce84c1f1384e691eebafb1f3f9c6a3"
+  },
+  "portal-offices": {
+    "label": "Деловой центр · за окнами",
+    "pose": [
+      3285.59,
+      1081.72,
+      1.68,
+      3289.58,
+      1072.36,
+      5.32
+    ],
+    "zoom": 1.19,
+    "sun": 1,
+    "ms": 4200,
+    "id": "portal-offices",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "0bca85dd9a077b9bbce7b51aec4c3d2f2fa81d812e8d4c97ca1162b324772838"
+  },
+  "station-time": {
+    "label": "Часы на Воротах Минска",
+    "pose": [
+      -417.6,
+      1750.95,
+      1.77,
+      -391.3956,
+      1673.5518,
+      38.982
+    ],
+    "zoom": 14,
+    "sun": 0,
+    "ms": 4200,
+    "id": "station-time",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "fa32e7dd88cf0cbbb19094e618522a7deedad88c7c210ed847649615c08d1b70"
+  },
+  "botanical": {
+    "label": "Ботанический сад",
+    "pose": [
+      3774.2,
+      -772.6,
+      1.68,
+      3778.05,
+      -777.4,
+      0.63
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "botanical",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "cb87f93d5ad6de8729c15261e8caf1e31f5154f7e8397cd8023c06b41d6ade46"
+  },
+  "tivali": {
+    "label": "Тивали",
+    "pose": [
+      -5855.02,
+      -592.44,
+      1.68,
+      -5854.91,
+      -598.52,
+      0.63
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "tivali",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "e70158ed70bbd5ba790c7f449d826eb86f3bfcecdbc302554e5735731b68a41c"
+  },
+  "puddle-west": {
+    "label": "У кромки лужи",
+    "pose": [
+      -2831.158,
+      -96.663,
+      0.59,
+      -2830.637,
+      -99.617,
+      0.04
+    ],
+    "zoom": 1.66,
+    "sun": 0,
+    "ms": 4200,
+    "id": "puddle-west",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "bd822b14c7db8772f683f3b1eed52f18679e7efa9b8f914fff6a63874c0f2a2a"
+  },
+  "auto-wagon": {
+    "label": "Универсал у цирка",
+    "pose": [
+      632.4,
+      314.9,
+      1.77,
+      619.5,
+      310.437,
+      0.79
+    ],
+    "zoom": 3.85,
+    "sun": 0,
+    "ms": 4200,
+    "id": "auto-wagon",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "8c70a7aca72e08ca15d227757f87ebfd256eaa05989a1e1dd9d223e8521171ba"
+  },
+  "auto-traffic": {
+    "label": "Две полосы у стоп-линии",
+    "pose": [
+      637.8008,
+      307.0443,
+      1.77,
+      631.1173,
+      304.2891,
+      0.75
+    ],
+    "zoom": 1.72,
+    "sun": 1,
+    "ms": 15000,
+    "id": "auto-traffic",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "2bcd13d29942de9a9cb7c535d6dbbb9c595ea36f6626d37daed9f624f524256a"
+  },
+  "auto-driver": {
+    "label": "Водитель за рулём",
+    "pose": [
+      635.613376,
+      302.101658,
+      1.56,
+      631.24,
+      303.78,
+      0.98
+    ],
+    "zoom": 2.14,
+    "sun": 0,
+    "ms": 15000,
+    "id": "auto-driver",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "c88061539cffb2a34124eaf5fadd82580aee2f3883981528e8832b42fbfe7339"
+  },
+  "auto-tail": {
+    "label": "Задние фонари",
+    "pose": [
+      630.18,
+      309.19,
+      1.57,
+      630.13,
+      305.25,
+      0.79
+    ],
+    "zoom": 1.95,
+    "sun": 1,
+    "ms": 15000,
+    "id": "auto-tail",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "1a977127de0ad06bb7948652ebe0e69ba376f03e17b35fb6cb53a9c73ad46663"
+  }
+}

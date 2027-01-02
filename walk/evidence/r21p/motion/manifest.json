@@ -1,0 +1,31 @@
+{
+  "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+  "shots": [
+    {
+      "time": 3700,
+      "sha256": "46eaa0aed976d4e184958cf014bd64305eeaf7725ae5a4d685cf7affaf4604bd",
+      "gl": 0,
+      "distance": "0.00"
+    },
+    {
+      "time": 4200,
+      "sha256": "f87753f8397df93f5b29af3cb5f6ab1a862e3a9affa0690645adcc3a469c2bf8",
+      "gl": 0,
+      "distance": "0.00"
+    },
+    {
+      "time": 4650,
+      "sha256": "d1269a44d394a37b03601b5601fd342360b59001574c170de675cc2fa8fc7268",
+      "gl": 0,
+      "distance": "0.00"
+    }
+  ],
+  "playback": {
+    "run": "4.690",
+    "pause": "4.690",
+    "distance": "0.00",
+    "hidden": true,
+    "reset": true,
+    "gl": 0
+  }
+}

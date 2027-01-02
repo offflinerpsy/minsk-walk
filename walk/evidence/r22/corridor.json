@@ -1,0 +1,47 @@
+[
+  {
+    "id": "station-quarter",
+    "meters": 2126.016,
+    "before": 0,
+    "changed": 0,
+    "total": 10809,
+    "tight": 0,
+    "problems": []
+  },
+  {
+    "id": "old-town",
+    "meters": 2085.648,
+    "before": 4,
+    "changed": 357,
+    "total": 10733,
+    "tight": 0,
+    "problems": []
+  },
+  {
+    "id": "river",
+    "meters": 1724.658,
+    "before": 0,
+    "changed": 0,
+    "total": 8898,
+    "tight": 0,
+    "problems": []
+  },
+  {
+    "id": "poet",
+    "meters": 1129.433,
+    "before": 0,
+    "changed": 0,
+    "total": 5758,
+    "tight": 0,
+    "problems": []
+  },
+  {
+    "id": "whole",
+    "meters": 8724.314,
+    "before": 5,
+    "changed": 416,
+    "total": 44653,
+    "tight": 0,
+    "problems": []
+  }
+]

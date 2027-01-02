@@ -1,0 +1,35 @@
+{
+  "definition": "max absolute sRGB channel delta (0–255) between decoded WebP pixels, including compression effects. Not a quality score.",
+  "rows": [
+    {
+      "id": "sq-garden",
+      "meanPeakChannel": 10.3526,
+      "max": 229,
+      "pixelsAtLeast18": 97020
+    },
+    {
+      "id": "sq-near",
+      "meanPeakChannel": 57.8673,
+      "max": 211,
+      "pixelsAtLeast18": 537046
+    },
+    {
+      "id": "sq-axis",
+      "meanPeakChannel": 10.2576,
+      "max": 198,
+      "pixelsAtLeast18": 99231
+    },
+    {
+      "id": "sq-plate",
+      "meanPeakChannel": 57.3126,
+      "max": 196,
+      "pixelsAtLeast18": 593966
+    },
+    {
+      "id": "sq-west",
+      "meanPeakChannel": 50.863,
+      "max": 218,
+      "pixelsAtLeast18": 483017
+    }
+  ]
+}
