@@ -1,0 +1,94 @@
+{
+  "sha256": "dee3e2a9a807107de687ad6da082e864aae2726a03d56f060822fa058cfd443d",
+  "credit": "© OpenStreetMap contributors · ODbL 1.0",
+  "runs": [
+    {
+      "id": "grekova",
+      "ref": "79",
+      "name": "Грекова",
+      "to": "Вокзал",
+      "street": "улица Грекова",
+      "relation": 9322214,
+      "stop": 6276155809,
+      "platform": "n767184469",
+      "way": 1494619241,
+      "width": 7.2,
+      "ox": 4592.239,
+      "oz": 4488.696,
+      "px": 4598.356,
+      "pz": 4491.645,
+      "x": 4583.7623,
+      "z": 4520.6577,
+      "u": 0.317175975,
+      "v": -0.948366702,
+      "length": 119,
+      "at": 33,
+      "curb": 1.55,
+      "sx": 4596.9794,
+      "sz": 4490.2814,
+      "gaps": {
+        "walk": 1.89,
+        "trees": 12.45,
+        "buildings": 6.94,
+        "crossings": 5.55
+      },
+      "shelterGaps": {
+        "walk": 2.15,
+        "trees": 32.54,
+        "buildings": 6.29
+      },
+      "walk": {
+        "segment": 201567,
+        "x": 4599.777,
+        "z": 4491.215,
+        "distance": 2.95,
+        "behindShelter": true
+      },
+      "shelter": true
+    },
+    {
+      "id": "parnikovaya",
+      "ref": "95",
+      "name": "Парниковая",
+      "to": "Степянка",
+      "street": "Парниковая улица",
+      "relation": 3779572,
+      "stop": 2870368653,
+      "platform": "n767183616",
+      "way": 534648652,
+      "width": 7.2,
+      "ox": 6524.752,
+      "oz": -1182.028,
+      "px": 6523.872,
+      "pz": -1176.708,
+      "x": 6466.4958,
+      "z": -1191.4441,
+      "u": 0.983736312,
+      "v": 0.179618677,
+      "length": 175,
+      "at": 59,
+      "curb": 1.55,
+      "sx": 6524.0154,
+      "sz": -1177.9937,
+      "gaps": {
+        "walk": 2.97,
+        "trees": 2.79,
+        "buildings": 103.19,
+        "crossings": 604.48
+      },
+      "shelterGaps": {
+        "walk": 55.55,
+        "trees": 5.91,
+        "buildings": 109.64
+      },
+      "walk": {
+        "segment": 187594,
+        "x": 6466.73,
+        "z": -1186.84,
+        "distance": 57.96,
+        "behindShelter": true
+      },
+      "shelter": true
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import {parkWalk} from './stops12.js'
-import {parkAnchors} from './parkRoute12.mjs'
+import {walkingTargets} from './busRoute18.mjs'
 import {createFootGraph,linkLandmarks} from './virtual-route.mjs'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
@@ -11,7 +11,7 @@ data.map.structures=load('interchanges-r10')
 const stripes=load('crossing-stripes')
 data.map.marked=Object.fromEntries(['zebra','unmarked','bikeCrossings','bikePaths','bikeLanes','bikeDesignatedCrossings'].map(k=>[k,stripes[k].map(({id,points,tags})=>({id,points,tags:k==='bikeLanes'?undefined:tags}))]))
 const graph=createFootGraph(Buffer.from(data.graphData,'base64'))
-data.parkStops=parkAnchors(graph,parkWalk)
+data.parkStops=walkingTargets(graph,parkWalk,load('bus18').runs)
 data.landmarks=linkLandmarks(graph,load('city-shell').places)
 console.log('Landmarks linked within 60 m:',data.landmarks.length)
 // The central scene already contains measured building contours, parks and

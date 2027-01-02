@@ -1,5 +1,5 @@
 import * as T from 'three'
-
+import {gardenWing18} from './hallDetails18.js'
 // Metres, ground at y=0, front elevation facing +Z. See architecture.md for survey sources.
 // Geometry is shared. Clone before baking a mesh transform into its geometry.
 const sides = [-1, 1],
@@ -613,42 +613,7 @@ function cityHall(g) {
     }
   }
 
-  // Low garden wing. Blind recesses and urn reliefs, with entries at its ends.
-  function urn(face, x) {
-    const niche = part(face, x, 0)
-    niche.name = 'hall-urn'
-    arch(niche, 0xbdb4a7, 0, 0.89, 0.056, 1.29, 2.33, 0.645)
-    arch(niche, 0xded9ce, 0, 0.89, 0.103, 1.22, 2.16, 0.61)
-    box(niche, chalk, 0, 1, 0.175, 0.91, 0.21, 0.19)
-    const profile = [[0.35,0],[0.19,0.16],[0.21,0.34],[0.4,0.58],[0.43,0.86],
-      [0.26,0.99],[0.44,1.05],[0.24,1.23],[0,1.27]]
-    mesh(niche, new T.LatheGeometry(profile.map(p => new T.Vector2(...p)), 8, -pi/2, pi),
-      chalk, 0, 1.1, 0.146, 1, 1, 0.55)
-  }
-  function pilaster(face, x) {
-    box(face, bone, x, 2, 0.083, 0.42, 2.72, 0.21).name = 'pilaster'
-    for (const y of [0.81, 3.29]) box(face, chalk, x, y, 0.123, 0.53, 0.17, 0.28)
-  }
-  box(rear, bone, 0, 1.99, 3.12, 20.24, 3.98, 6.53)
-  box(rear, stone, 0, 0.33, 3.15, 20.48, 0.66, 6.67)
-  cornice(rear, 0, 4.11, 3.15, 20.42, 6.51)
-  box(rear, chalk, 0, 3.51, 3.15, 20.64, 0.14, 6.79)
-  box(rear, 0x3c5346, 0, 4.33, 3.24, 21.09, 0.14, 6.92).rotation.x = 0.05
-  const garden = part(rear, 0, 6.385)
-  for (const s of sides) {
-    urn(garden, s*8.58)
-    for (const x of [2.3, 6.42, 7.26, 9.83]) pilaster(garden, s*x)
-    const annex = part(rear, 10.12*s, 3.2, s*pi/2)
-    for (const x of [-2.89, -1.08, 1.08, 2.89]) pilaster(annex, x)
-    urn(annex, s*-1.94)
-    arch(annex, shadow, s*1.94, 1.24, 0.057, 1.24, 2.01, 0.62)
-    box(annex, pane, s*1.94, 1.96, 0.128, 0.88, 1.14, 0.078)
-    arch(annex, shadow, 0, 0.53, 0.077, 1.78, 2.77, 0.89)
-    arch(annex, oak, 0, 0.53, 0.131, 1.52, 2.63, 0.76)
-    portal(annex, 0, 0.53, 0.186, 1.34, 1.89)
-    for (let i = 0; i < 3; i++)
-      box(annex, stone, 0, 0.088 + i*0.176, 0.67 - i*0.13, 2.32-i*0.19, 0.176, 1.34-i*0.26)
-  }
+  gardenWing18(rear, {part,box,mesh,mark,cornice,bone,chalk,stone,pane})
 
   // Ionic portico, arched recess, tympanum and balcony.
   box(g, bone, 0, 5.4, 6.745, 12.16, 10.8, 3.91)

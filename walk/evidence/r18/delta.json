@@ -1,0 +1,59 @@
+{
+  "definition": "max absolute sRGB channel delta (0–255) between decoded WebP pixels, including compression effects. Not a quality score.",
+  "rows": [
+    {
+      "id": "bus-grekova",
+      "meanPeakChannel": 16.1829,
+      "max": 215,
+      "pixelsAtLeast18": 142061
+    },
+    {
+      "id": "bus-enter",
+      "meanPeakChannel": 60.6629,
+      "max": 250,
+      "pixelsAtLeast18": 480680
+    },
+    {
+      "id": "bus-platform",
+      "meanPeakChannel": 44.2221,
+      "max": 254,
+      "pixelsAtLeast18": 335736
+    },
+    {
+      "id": "bus-parnikovaya",
+      "meanPeakChannel": 12.787,
+      "max": 249,
+      "pixelsAtLeast18": 135668
+    },
+    {
+      "id": "bus-exit",
+      "meanPeakChannel": 34.8445,
+      "max": 250,
+      "pixelsAtLeast18": 306681
+    },
+    {
+      "id": "bus-night",
+      "meanPeakChannel": 7.594,
+      "max": 238,
+      "pixelsAtLeast18": 89519
+    },
+    {
+      "id": "annex-east",
+      "meanPeakChannel": 24.0049,
+      "max": 153,
+      "pixelsAtLeast18": 242549
+    },
+    {
+      "id": "annex-west",
+      "meanPeakChannel": 41.8129,
+      "max": 228,
+      "pixelsAtLeast18": 290431
+    },
+    {
+      "id": "annex-corner",
+      "meanPeakChannel": 35.2974,
+      "max": 228,
+      "pixelsAtLeast18": 255860
+    }
+  ]
+}

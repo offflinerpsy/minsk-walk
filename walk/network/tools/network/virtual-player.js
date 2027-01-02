@@ -81,7 +81,7 @@ function createPlayer($,center,paint,updateMarker,onStart,routeToPark){
     $('follow').disabled=true
     try{scene=window.createVirtual3D($('scene3d'),close,()=>{pause();render()},routeToPark);render()}catch(err){failed(err)}
   }
-  for(const [id,city] of [['hallTour',false],['cityTour',true],['parkTour','parks']])$(id).onclick=()=>{
+  for(const [id,city] of [['hallTour','hall'],['cityTour','city'],['parkTour','parks'],['busTour','buses']])$(id).onclick=()=>{
     if(!scene)$('view3d').click()
     scene?.startTour(city)
   }

@@ -1,12 +1,12 @@
 {
   "name": "minsk-walk",
   "version": "0.9.0",
-  "description": "Minsk Walk R17 · glazed skylight in the square by City Hall",
+  "description": "Minsk Walk R18 · bus stops and passengers, tour shortcuts and City Hall annex",
   "scripts": {
     "build": "cd network && node tools/network/build-map.mjs",
     "test": "node --test tests/*.test.mjs && cd network && node --test tests/*.test.mjs",
     "smoke": "cd network && node tools/network/virtual-smoke.cjs && node tools/network/virtual-3d-test.cjs",
-    "compare": "node tools/review/seventeen-compare.mjs",
+    "compare": "node tools/review/eighteen-compare.mjs",
     "circuit": "cd network && node tools/network/guide13-test.cjs"
   },
   "keywords": [],

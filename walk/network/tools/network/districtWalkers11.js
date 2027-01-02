@@ -206,8 +206,8 @@ export function createDistrictWalkers(scene,edges,map,graphData,inventory){
   const batches=[],dummy=new T.Object3D(),col=new T.Color(),pose={},leg={}
   let disposed=false,rig
   function part(name,make,segments=10){
-    // Twelve park actors plus at most three existing district actors.
-    const mesh=new T.InstancedMesh(tailored(make,segments),material,30)
+    // Twelve park actors, three district actors and two transit users.
+    const mesh=new T.InstancedMesh(tailored(make,segments),material,34)
     mesh.name='District walker '+name
     mesh.castShadow=mesh.receiveShadow=true
     mesh.frustumCulled=false
@@ -232,10 +232,11 @@ export function createDistrictWalkers(scene,edges,map,graphData,inventory){
     mesh.setMatrixAt(mesh.count,dummy.matrix)
     mesh.setColorAt(mesh.count++,col.setHex(tint))
   }
-  const floor=(x,z)=>ground(x,z)+(edges?.height(x,z)??0)
+  const pavement=(x,z)=>ground(x,z)+(edges?.height(x,z)??0)
   function actor(route,t,cx,cz){
+    const floor=route.support??pavement
     const {style,size:s,coat,pants,offset,runner=false}=route
-    const {x,z,angle,cycle,motion,turn,facing}=position(route,t,pose)
+    const {x,z,angle,cycle,motion,turn,facing}=route.pose??position(route,t,pose)
     // A first-person camera can move independently along the same pavement.
     // Suppress the near body before the eye clips through a head or backpack.
     const dist=(x-cx)**2+(z-cz)**2
@@ -288,7 +289,7 @@ export function createDistrictWalkers(scene,edges,map,graphData,inventory){
     }
     return 1
   }
-  function update(x,z,t=0){
+  function update(x,z,t=0,boarding=[]){
     if(disposed)return 0
     for(const m of batches)m.count=0
     let n=0
@@ -305,6 +306,10 @@ export function createDistrictWalkers(scene,edges,map,graphData,inventory){
       for(const route of group.actors)extra+=actor(route,t,x,z)
     }
     n+=extra
+    for(const rider of boarding.slice(0,2)){
+      rig??=build()
+      n+=actor(rider,t,x,z)
+    }
     for(const m of batches){
       m.visible=m.count>0
       if(!m.visible)continue

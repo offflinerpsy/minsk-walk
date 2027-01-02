@@ -1,3 +1,4 @@
+import {tourIndex} from './tourIndex18.js'
 import {guided13} from './guided13.js'
 import monument from '../../../data/kupala13.json' with {type:'json'}
 import terminal from '../../../data/visit-station.json' with {type:'json'}
@@ -8,6 +9,7 @@ import street from '../../../data/street-gallery.json' with {type:'json'}
 const byStop={'station-door':'station-entrance','station-handles':'station-entrance','station-name':'station-entrance','kupala-03':'kupala-03','kupala-04':'kupala-04','station-time':'tower-clock','dial-square':'hall-clock','dial-side':'hall-clock','hall-front':'hall-facade','hall-entry':'hall-right','hall-side':'hall-columns','hall-end':'hall-columns','hall-spire':'hall-clock'}
 export const referenceFor=id=>[...hall.photos,...street,...station,...terminal.photos,...monument].find(p=>p.id===byStop[id])
 export function createTours(container,hud,button,groups,choices,select,routeToPark){
+ const catalog=tourIndex(groups)
  const reference=document.createElement('div'),photo=document.createElement('img'),source=document.createElement('a'),rights=document.createElement('a')
  reference.className='refPhoto';reference.hidden=true
  for(const link of [source,rights]){link.target='_blank';link.rel='noopener noreferrer'}
@@ -27,12 +29,16 @@ export function createTours(container,hud,button,groups,choices,select,routeToPa
   guide.clear()
   select(id)
   if(!id)return
-  rows=groups.find(g=>g[1].some(v=>v[0]===id))[1]
-  index=rows.findIndex(v=>v[0]===id)
+  const view=catalog.entries.get(id)
+  rows=view.rows;index=view.index
   nav.hidden=false
-  walk.hidden=rows!==groups[0][1]
+  walk.hidden=view.key!=='hall'
   toggle.hidden=!referenceFor(id)
-  route.hidden=rows!==groups[4][1]||!routeToPark
+  const bus=view.key==='buses'
+  const key=bus?view.rows[index][7]:id
+  route.hidden=!routeToPark||!(view.key==='parks'||bus&&key&&window.minskLayers.busDestinations.has(key))
+  route.title=bus?'Показать путь к тротуару у остановки':'Поставить финиш на аллее парка и показать маршрут на карте'
+  route.dataset.destination=key??''
   reference.hidden=true
   toggle.textContent='Фото'
   progress.textContent=(index+1)+' / '+rows.length
@@ -52,7 +58,7 @@ export function createTours(container,hud,button,groups,choices,select,routeToPa
  }
  const prev=button('‹',()=>advance(-1)),next=button('›',()=>advance(1)),run=button('Автотур',()=>{reference.hidden=true;toggle.textContent='Фото';setAuto(!auto)}),toggle=button('Фото',togglePhoto)
  prev.setAttribute('aria-label','Предыдущая остановка');next.setAttribute('aria-label','Следующая остановка')
- const route=button('Идти сюда',()=>routeToPark(choices.value))
+ const route=button('Идти сюда',()=>routeToPark(route.dataset.destination))
  route.id='routeToPark'
  route.title='Поставить финиш на аллее парка и показать маршрут на карте'
  route.hidden=true
@@ -67,7 +73,7 @@ export function createTours(container,hud,button,groups,choices,select,routeToPa
  container.append(reference)
  choices.onchange=()=>{setAuto(false);show(choices.value)}
  return {
-  start(city){setAuto(false);show(groups[city==='parks'?4:city?3:0][1][0][0])},
+  start(key){setAuto(false);show(catalog.first(key))},
   clear(){guide.clear();nav.hidden=reference.hidden=true;setAuto(false)},
   pause(){setAuto(false);guide.pause()},
   step:guide.step,

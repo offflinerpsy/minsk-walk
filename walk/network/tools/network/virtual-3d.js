@@ -1,3 +1,4 @@
+import {createBusService} from './busService18.js'
 import {createUnderstory} from './understory14.js'
 import {createPark} from './park12.js'
 import {createDistrictCars} from './districtCars11.js'
@@ -35,9 +36,10 @@ function createEngine(){
  const garden=createGarden(world.scene,map,graphData,edges)
  const park=createPark(world.scene,edges)
  const furniture=createFurniture(world.scene,signals.inventory,SHELL,map)
+ const service=createBusService(world.scene)
  const cars=createDistrictCars(world.scene,signals.inventory,map)
  const walkers=createDistrictWalkers(world.scene,edges,map,graphData,signals.inventory)
- return {canvas,world,helicopter,cells,greenery,woods,edges,signals,bike,garden,park,furniture,cars,walkers}
+ return {canvas,world,helicopter,cells,greenery,woods,edges,signals,bike,garden,park,furniture,cars,walkers,service}
 }
 const short=a=>Math.atan2(Math.sin(a),Math.cos(a))
 function bearing(track,d,span){
@@ -46,7 +48,7 @@ function bearing(track,d,span){
  return Math.atan2(x-a,z-b)
 }
 window.createVirtual3D=function(container,exit,hold,routeToPark){
- const {canvas,world,helicopter,cells,greenery,woods,edges,signals,bike,garden,park,furniture,cars,walkers}=engine??=createEngine()
+ const {canvas,world,helicopter,cells,greenery,woods,edges,signals,bike,garden,park,furniture,cars,walkers,service}=engine??=createEngine()
  const camera=world.camera,plane=helicopter.body
  // Keep millimetres of relief distinguishable in the 24-bit depth buffer.
  // Return to the street near plane before moving past scenery or landing.
@@ -79,16 +81,16 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
  for(const [name,rows] of groups){
   const group=document.createElement('optgroup')
   group.label=name
-  for(const [id,title,pose,zoom=1,phase] of rows){
+  for(const [id,title,pose,zoom=1,phase,,,stop] of rows){
    group.append(new Option(title,id))
-   lenses.set(id,{pose,zoom,phase})
+   lenses.set(id,{pose,zoom,phase,stop})
   }
   choices.append(group)
  }
  let lens=null
  function resetView(){
   roam.stop();explore.textContent='Гулять'
-  tours.clear();lens=null;choices.value='';pan=tilt=0;camera.zoom=1;camera.updateProjectionMatrix()
+  tours.clear();arrival.hidden=true;lens=null;choices.value='';pan=tilt=0;camera.zoom=1;camera.updateProjectionMatrix()
   reset.textContent='По ходу'
  }
  function select(selection){
@@ -96,6 +98,7 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
   roam.stop();explore.textContent='Гулять'
   hold()
   lens=lenses.get(selection)
+  arrival.hidden=!lens.stop
   if(lens.phase!==undefined)setSun(lens.phase)
   choices.value=selection
   pan=tilt=0
@@ -117,7 +120,9 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
  const explore=button('Гулять',exploreAtCamera)
  explore.id='explore11'
  explore.title='Свободная прогулка · WASD или экранный джойстик'
- const roam=roamControl(container,canvas,SHELL,window.minskLayers.map,exploreAtCamera)
+ const arrival=button('К прибытию',()=>{tours.pause();service.replay(lens?.stop)})
+ arrival.id='repeatBus';arrival.title='Повторить подъезд автобуса к остановке';arrival.hidden=true
+ const roam=roamControl(container,canvas,SHELL,window.minskLayers.map,exploreAtCamera,service.blocked)
  const tours=createTours(container,hud,button,groups,choices,select,routeToPark)
  hud.append(label)
  container.append(canvas,hud)
@@ -153,7 +158,17 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
   canvas.dataset.park=park(cx,cz,reduced?0:now*.001)
   canvas.dataset.lamps=furniture(cx,cz,sun)
   canvas.dataset.cars=cars(cx,cz,now*.001)
-  canvas.dataset.walkers=walkers(cx,cz,now*.001)
+  const line=service.update(cx,cz,now*.001,sun)
+  canvas.dataset.walkers=walkers(cx,cz,now*.001,line.people)
+  if(line.stop){
+    canvas.dataset.bus=line.stop.ref
+    canvas.dataset.busState=line.bus.state
+    canvas.dataset.busDoors=line.bus.doors.toFixed(3)
+    canvas.dataset.busMetres=line.bus.d.toFixed(3)
+    canvas.dataset.transitActors=line.people.length
+  }else if(canvas.dataset.bus){
+    for(const k of ['bus','busState','busDoors','busMetres','transitActors'])delete canvas.dataset[k]
+  }
   if(free||lens)depthRange(free?0:lens.pose[2])
   if(free){
    plane.visible=false
@@ -178,7 +193,7 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
    }
    camera.rotation.y+=pan
    camera.rotation.x=clamp(camera.rotation.x+tilt,-1.49,1.49)
-   label.textContent=circuitFrame?'Обход ратуши':'Осмотр · маршрут на паузе'
+   label.textContent=lens.stop?line.label:circuitFrame?'Обход ратуши':'Осмотр · маршрут на паузе'
    canvas.dataset.mode='detail'
    canvas.dataset.lens=choices.value
    canvas.dataset.distance=d.toFixed(2)

@@ -1,5 +1,5 @@
 function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
- window.minskLayers={map,graphData}
+ window.minskLayers={map,graphData,busDestinations:new Set(parkStops.filter(r=>r.bus).map(r=>r.key))}
  const $=id=>document.getElementById(id),canvas=$('mapCanvas'),ctx=canvas.getContext('2d')
  const xy=([x,y])=>[(x-27.557)*65700,(53.907-y)*111300]
  const nodes=new Map(transit.nodes.map(n=>[n.id,{...n,xy:xy([n.lon,n.lat])}]))
@@ -30,7 +30,7 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
    if(focus)zoom=focus==='walk'?1.5:.36
    paint()
  },paint,updateMarker,()=>arm(''),id=>{
-   const key='park-'+id
+   const key=id.startsWith('bus-')?id:'park-'+id
    if(!linked.has(key))return
    if(mode!=='virtual')switchMode('virtual',false)
    const idOf=el=>linked.get(el.value)?.node??
@@ -38,7 +38,8 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
    const node=linked.get(key).node
    if(idOf(a)===node)a.value=idOf(b)===node?'station':b.value
    b.value=key;arm('');show()
-   $('pinNotice').textContent='Финиш на аллее · '+linked.get(key).title
+   const place=linked.get(key)
+   $('pinNotice').textContent=place.bus?'Финиш на тротуаре · '+place.offset+' м от павильона «'+place.title+'»':'Финиш на аллее · '+place.title
    $('play').focus({preventScroll:true})
  })
  function arm(side){
@@ -80,7 +81,7 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
  }
  const clean=s=>s.toLowerCase().replace(/ё/g,'е').replace(/[^а-яa-z0-9іў]+/g,' ').trim()
  const categories={memorial:'Мемориал',monument:'Памятник',artwork:'Арт-объект',viewpoint:'Смотровая площадка',museum:'Музей',theatre:'Театр',attraction:'Достопримечательность',place_of_worship:'Храм',gallery:'Галерея'}
- const catalogRows=[...parkStops.map(r=>({...r,park:true,type:'парк прогулка'})),...landmarks].map(r=>({...r,q:clean(r.title+' '+r.key+' '+(categories[r.type]||r.type))}))
+ const catalogRows=[...parkStops.map(r=>({...r,park:true,type:r.bus?'автобус остановка маршрут':'парк прогулка'})),...landmarks].map(r=>({...r,q:clean(r.title+' '+r.key+' '+(categories[r.type]||r.type))}))
  const modal=$('landmarkPicker'),placeQuery=$('placeQuery'),matches=$('matches')
  function findPlaces(){
    const tokens=clean(placeQuery.value).split(' ')
@@ -91,11 +92,11 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
      for(const r of rows.slice(start,start+20)){
        const article=addText(matches,'article','')
        addText(article,'strong',r.title)
-       addText(article,'small',r.park?'Парк · остановка на аллее':(categories[r.type]||r.type)+' · OSM '+r.key+' · '+r.offset+' м')
+       addText(article,'small',r.bus?'Тротуар · '+r.offset+' м от павильона':r.park?'Парк · остановка на аллее':(categories[r.type]||r.type)+' · OSM '+r.key+' · '+r.offset+' м')
        for(const el of [a,b]){
          const button=addText(article,'button',el===a?'А · Отсюда':'Б · Сюда')
          button.onclick=()=>{
-           modal.close();choose(el,r.key,r.park?r.title+' · прогулка':r.title+' · '+r.offset+' м до метки · '+r.key)
+           modal.close();choose(el,r.key,r.bus?r.title+' · тротуар':r.park?r.title+' · прогулка':r.title+' · '+r.offset+' м до метки · '+r.key)
            arm('');show()
          }
        }
@@ -651,7 +652,7 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
    }else{
      const isMetro=id==='metro'
      const choices=isMetro?stations.map(([n])=>[n,n]):places.map(p=>[p.id,p.title])
-     if(id==='virtual')for(const stop of parkStops)choices.push([stop.key,stop.title+' · прогулка'])
+     if(id==='virtual')for(const stop of parkStops)choices.push([stop.key,stop.title+(stop.bus?' · тротуар':' · прогулка')])
      choices.sort((x,y)=>x[1].localeCompare(y[1],'ru'))
      if(isMetro&&handoff){
        const origin=stationAreas.get(handoff.area)

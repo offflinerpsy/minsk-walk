@@ -1,3 +1,5 @@
+import services from '../../data/bus18.json' with {type:'json'}
+import {shareLane} from './stopMotion18.js'
 import {carShell} from '../../../src/carShell.js'
 import {carCabin,carGlass} from '../../../src/carCabin.js'
 import {wheel,halfTrack,radius,axleOffsets,fittings} from '../../../src/carRunningGear.js'
@@ -204,7 +206,7 @@ export function createDistrictCars(scene,getInventory,map=globalThis.minskLayers
     for(let i=-3;i<=3;i++)for(let j=-3;j<=3;j++)
       for(const s of inv.near(cx+i*100,cz+j*100))local.add(s)
     for(const s of local){
-      if(!cache.has(s))cache.set(s,laneRuns(inv,obstacles,s))
+      if(!cache.has(s))cache.set(s,laneRuns(inv,obstacles,s).filter(car=>!services.runs.some(bus=>shareLane(car,bus))))
       runs.push(...cache.get(s))
     }
   }
