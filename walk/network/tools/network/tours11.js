@@ -1,3 +1,4 @@
+import {annexPhotos22,annexCameras22} from './annexPhotos22.js'
 import {tourIndex} from './tourIndex18.js'
 import {guided13} from './guided13.js'
 import monument from '../../../data/kupala13.json' with {type:'json'}
@@ -12,8 +13,8 @@ const fountainPhoto={
  source:'https://commons.wikimedia.org/wiki/File:Фонтан_в_парке_Янки_Купалы_-_panoramio.jpg',
  license:'CC BY 3.0',licenseUrl:'https://creativecommons.org/licenses/by/3.0/'
 }
-const byStop={'fountain-south':'wreath20','station-portal':'station-entrance','station-match':'station-entrance','station-door':'station-entrance','station-handles':'station-entrance','station-name':'station-entrance','kupala-03':'kupala-03','kupala-04':'kupala-04','station-time':'tower-clock','dial-square':'hall-clock','dial-side':'hall-clock','hall-front':'hall-facade','hall-entry':'hall-right','hall-side':'hall-columns','hall-end':'hall-columns','hall-spire':'hall-clock'}
-export const referenceFor=id=>[...hall.photos,...street,...station,...terminal.photos,...monument,fountainPhoto].find(p=>p.id===byStop[id])
+const byStop={...annexCameras22,'fountain-south':'wreath20','station-portal':'station-entrance','station-match':'station-entrance','station-door':'station-entrance','station-handles':'station-entrance','station-name':'station-entrance','kupala-03':'kupala-03','kupala-04':'kupala-04','station-time':'tower-clock','dial-square':'hall-clock','dial-side':'hall-clock','hall-front':'hall-facade','hall-entry':'hall-right','hall-side':'hall-columns','hall-end':'hall-columns','hall-spire':'hall-clock'}
+export const referenceFor=id=>[...hall.photos,...street,...station,...terminal.photos,...monument,fountainPhoto,...annexPhotos22].find(p=>p.id===byStop[id])
 export function createTours(container,hud,button,groups,choices,select,routeToPark){
  const catalog=tourIndex(groups)
  const reference=document.createElement('div'),photo=document.createElement('img'),source=document.createElement('a'),rights=document.createElement('a')

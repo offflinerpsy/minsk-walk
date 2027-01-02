@@ -7,6 +7,9 @@ export async function bundle3D(){
   const mime=k.endsWith('.png')?'png':k.endsWith('.jpg')?'jpeg':'webp'
   assets[k]='data:image/'+mime+';base64,'+readFileSync('../public/'+k).toString('base64')
  }
+ for(const [dir,name] of [['r18','annex-east.jpg'],['r18','annex-west.jpg'],['r16','hall-vedenei.jpg']]){
+  assets[name]='data:image/jpeg;base64,'+readFileSync('../evidence/'+dir+'/'+name).toString('base64')
+ }
  const shell=JSON.parse(readFileSync('data/city-shell.json'))
  if(existsSync("data/outer-trees.json"))shell.trees=JSON.parse(readFileSync("data/outer-trees.json"))
  // Retain named features

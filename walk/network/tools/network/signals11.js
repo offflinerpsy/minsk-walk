@@ -1,3 +1,4 @@
+import {controls22,hasCycle22,legs22,lanes22,stencil22} from './cycle22.js'
 import {laneSection20,laneMarks20} from './crossing20.js'
 import * as T from 'three'
 import {ground,R} from '../../../src/geo.js'
@@ -40,8 +41,11 @@ export function inventory(map){
    }
   }
  }
+ const site=hasCycle22(map.marked)&&controls22(near,project,paved)
+ if(site){markers.push(...site.markers);crossings.push(...site.crossings)}
  for(const layer of ['zebra','bikeCrossings','bikeDesignatedCrossings','unmarked']){
-  for(const {points,tags={}} of map.marked?.[layer]||[]){
+  for(const {id,points,tags={}} of map.marked?.[layer]||[]){
+   if(site&&legs22.includes(id))continue
    if(tags.bridge==='yes'||tags.tunnel==='yes')continue
    const [x,z]=points[0],[a,b]=points.at(-1)
    const d=Math.hypot(a-x,b-z)
@@ -97,11 +101,20 @@ function roadPaint(inv,cx,cz){
     })
     continue
    }
+   if(lanes22(s)){
+    for(const t of [-w/6,w/6])paint(x-t*v,z+t*u,u,v,1.35,.07)
+    continue
+   }
    paint(x,z,u,v,1.35,.08)
    if(w===13)for(const t of [-3.24,3.24])paint(x-t*v,z+t*u,u,v,1.35,.07)
   }
  }
  for(const q of local){
+  if(q.control22){
+   const {u,v,w}=q.s
+   paint(q.x-4.3*u,q.z-4.3*v,u,v,.17,w/2-.31)
+   continue
+  }
   if(!inv.markers.some(m=>m.ped&&Math.hypot(m.x-q.x,m.z-q.z)<9))continue
   const {u,v,w}=q.s
   for(const i of [-1,1]){
@@ -118,6 +131,7 @@ const bright=[0xff3325,0xffb811,0x35ff96],unlit=[0x471a16,0x45331a,0x103129]
 export function createSignals(scene,map){
  const base=new T.MeshStandardMaterial({roughness:.75,metalness:.18})
  const led=new T.MeshBasicMaterial({toneMapped:false})
+ led.onBeforeCompile=stencil22
  const white=new T.MeshLambertMaterial({color:0xeeeae1,side:T.DoubleSide})
  const box=new T.BoxGeometry(),pole=new T.CylinderGeometry(.5,.5,1,10),disc=new T.CircleGeometry(.5,18)
  const group=new T.Group(),pose=new T.Object3D(),color=new T.Color()
@@ -158,12 +172,24 @@ export function createSignals(scene,map){
     for(let j=0;j<n;j++){
      const index=ped?j*2:j,hh=h+step*((n-1)/2-j)
      part(box,hh+step*.415,w*.78,.027,.20,0x202629,a,b,.31)
-     part(disc,hh,step*.73,step*.73,1,0xffffff,a,b,.237)
+     if(m.control22&&ped){
+      part(box,hh,.213,.207,.015,0x0d1114,a,b,.237)
+      part(disc,hh,.196,.196,j+2,0xffffff,a,b,.249)
+     }else part(disc,hh,step*.73,step*.73,1,0xffffff,a,b,.237)
      lamps.push([m.phase,ped,index])
     }
    }
    head(-m.u,-m.v,3.11,false)
-   if(m.ped){
+   if(m.control22){
+    head(...m.across,2.05,true)
+    const [a,b]=m.button
+    part(pole,.19,.226,.4,.226,0x41494c)
+    part(pole,.411,.193,.039,.193,0xb5b5a6)
+    part(box,1.06,.176,.265,.155,0xfeb522,a,b,.118)
+    part(box,1.055,.124,.147,.022,0x20292b,a,b,.203)
+    part(box,1.054,.081,.083,.019,0xc6cfc5,a,b,.222)
+    part(box,1.157,.091,.014,.012,0x242421,a,b,.20)
+   }else if(m.ped){
     head(m.v,-m.u,2.07,true)
     part(box,1.08,.14,.22,.15,0xffb515,m.v,-m.u,.09)
     part(box,1.09,.078,.08,.02,0x172526,m.v,-m.u,.17)

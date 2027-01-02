@@ -86,7 +86,7 @@ export function startWorld(canvas, frame, ready, offline = false, resumeClock = 
     move = addLife(scene, city, ground),
     birds = birdLife(scene),
     crossingLife=installKupala(scene,crossingBase,offline,resumeClock)
-  let crossingSeconds=0, crossingPedestrian=null
+  let lastReview=null, crossingSeconds=0, crossingPedestrian=null
   let flying = true,
     trip = null,
     keys = {},
@@ -300,7 +300,7 @@ export function startWorld(canvas, frame, ready, offline = false, resumeClock = 
   // Hold the backdrop once the modal covers it. Keep rAF responsive to closing,
   // a resize or the arrival of a sky texture without drawing the whole city.
   const modal = document.getElementById('dialog')
-  function update(now) {
+  function update(now, reviewTime = null) {
     if (!offline) {
       const hold =
         (modal?.open || document.body.classList.contains('photoVisit')) &&
@@ -356,8 +356,11 @@ export function startWorld(canvas, frame, ready, offline = false, resumeClock = 
     if(!offline && !still.matches)
       scene.backgroundRotation.y += dt * .00092
     haze.position.copy(cp)
-    crossingSeconds=crossingLife(now/1000,cp,crossingPedestrian ?? (!flying&&!trip&&shotId!=='visit'?cp:null))
-    move(now / 1000, camera, crossingSeconds)
+    crossingSeconds=crossingLife(now/1000,cp,crossingPedestrian ?? (!flying&&!trip&&shotId!=='visit'?cp:null),reviewTime)
+    move(reviewTime ?? now / 1000, camera, crossingSeconds)
+    if(reviewTime!==null && reviewTime!==lastReview)renderer.shadowMap.needsUpdate=true
+    if(reviewTime===null && lastReview!==null)renderer.shadowMap.needsUpdate=true
+    lastReview=reviewTime
     birds(now/1000,cp,solarMode)
     groundLayer.tick(now / 1000, cp, !!trip)
     if (

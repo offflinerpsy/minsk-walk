@@ -53,10 +53,10 @@ export function installKupala(scene,base,offline=false,resume=null){
  });
  // life.js uses this clock for the shared instanced walkers and vehicles.
  const clock=createSignalClock(resume);
- return (t,camera,visitor=camera)=>{root.visible=Math.abs(camera.x-631)<245&&Math.abs(camera.z-296)<245;
+ return (t,camera,visitor=camera,reviewTime=null)=>{root.visible=Math.abs(camera.x-631)<245&&Math.abs(camera.z-296)<245;
    // The excursion can reserve its last actual pedestrian pose while a photo or visit is open.
    // A museum lens is not a person in a lane.
-   t=clock(t,!!visitor&&crossingOccupancy(visitor.x,visitor.z),offline);
+   t=reviewTime ?? clock(t,!!visitor&&crossingOccupancy(visitor.x,visitor.z),offline);
    if(!root.visible)return t;
    const light=signals(t), green=light.car,amber=light.amber;
    for(const lamps of heads)lamps.forEach((l,i)=>l.material.emissiveIntensity=(i===(green?2:amber?1:0))?1.5:.025);

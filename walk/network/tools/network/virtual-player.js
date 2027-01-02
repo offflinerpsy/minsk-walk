@@ -1,5 +1,26 @@
 function createPlayer($,center,paint,updateMarker,onStart,routeToPark,progress=()=>{}){
   let track,playing=false,distance=0,vehicle='walk',scene,follow=false,last=0,raf=0
+  let stations,guide=false
+  const guideButton=$('guideStops')
+  function guided(on){
+    guide=!!on
+    guideButton.setAttribute('aria-pressed',String(guide))
+  }
+  function inspect(stop){
+    if(!stop||!scene||!guide)return
+    pause()
+    distance=Math.min(track.total,stop.at)
+    render()
+    scene?.visitStop(stop.key)
+  }
+  guideButton.onclick=()=>{
+    if(!stations?.length)return
+    if(guide){guided(false);scene?.followRoute();render();return}
+    if(!scene)$('view3d').click()
+    if(!scene)return
+    guided(true)
+    inspect(currentGuidedStop(stations,distance))
+  }
   const marker=document.createElement('div')
   marker.style.cssText='position:absolute;top:0;left:0;pointer-events:none;width:48px;height:48px;filter:drop-shadow(0 2px 3px #1236)'
   $('mapCanvas').after(marker)
@@ -19,6 +40,7 @@ function createPlayer($,center,paint,updateMarker,onStart,routeToPark,progress=(
   }
   function release(){follow=false;$('follow').setAttribute('aria-pressed',false)}
   function close(){
+    guided(false)
     const old=scene;scene=null
     $('scene3d').hidden=$('exit3d').hidden=true
     $('view3d').setAttribute('aria-pressed',false)
@@ -48,7 +70,12 @@ function createPlayer($,center,paint,updateMarker,onStart,routeToPark,progress=(
   }
   function tick(now){
     if(!playing)return
-    if(last&&(!scene||scene.readyForTravel()))distance=Math.min(track.total,distance+Math.min(.25,(now-last)/1000)*rate())
+    if(last&&(!scene||scene.readyForTravel())){
+      const next=Math.min(track.total,distance+Math.min(.25,(now-last)/1000)*rate())
+      const target=guide&&scene&&nextGuidedStop(stations,distance,next)
+      if(target){inspect(target);return}
+      distance=next
+    }
     last=now
     if(distance>=track.total)playing=false
     render()
@@ -84,11 +111,14 @@ function createPlayer($,center,paint,updateMarker,onStart,routeToPark,progress=(
   }
   for(const [id,city] of [['hallTour','hall'],['cityTour','city'],['parkTour','parks'],['busTour','buses']])$(id).onclick=()=>{
     if(!scene)$('view3d').click()
+    guided(false)
     scene?.startTour(city)
   }
   $('hallTour').parentElement.hidden=$('view3d').hidden=typeof window.createVirtual3D!=='function'
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&scene)$('exit3d').click()})
-  function load(path){
+  function load(path,stops){
+    stations=stops
+    guideButton.hidden=typeof window.createVirtual3D!=='function'||!stops?.length
     pause();close();release();distance=0
     $('sceneError').textContent=''
     track=path?.length>1?measureWalk(path):null
@@ -102,6 +132,7 @@ function createPlayer($,center,paint,updateMarker,onStart,routeToPark,progress=(
     if(scene)scene.followRoute?.()
     follow=true
     render(true)
+    if(guide)inspect(currentGuidedStop(stations,distance))
   }
   return {load,jump,release,locate,pause:()=>{pause();render()}}
 }

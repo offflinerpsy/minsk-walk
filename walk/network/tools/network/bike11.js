@@ -1,3 +1,4 @@
+import {cycleAlignment22,cyclePaint22,legs22,appendCycle22} from './cycle22.js'
 import bike12 from '../../data/bike12.json' with {type:'json'}
 import {bindGround} from '../../../src/minskMaterials.js'
 import {asphaltFunctions} from '../../../src/roadSurface.js'
@@ -77,6 +78,10 @@ function index(marked){
       }
     }
   }
+  if([237555760,...legs22,280059043].every(id=>ways.some(w=>w.id===id))){
+    const batch=bins.get('1,12')
+    if(batch)batch.cycle22=cycleAlignment22(ways)
+  }
   return bins
 }
 
@@ -102,7 +107,10 @@ function wholePair({segs,width,length},center,edges){
 
 function build(rows,edges){
   const positions=[],paint=[],indices=[],ids=new Set()
+  const site=rows.cycle22&&appendCycle22(rows.cycle22,edges,positions,paint,indices)
+  if(site)for(const id of legs22)ids.add(id)
   for(const row of rows){
+    if(site&&legs22.includes(row.id))continue
     const {s,l,r,id,length,width,crossing,start,stop}=row
     const pitch=length/Math.max(1,Math.round(length/36))
     const begin=s.start+start*s.len,end=s.start+stop*s.len
@@ -142,6 +150,7 @@ function build(rows,edges){
   g.setIndex(indices)
   g.computeVertexNormals()
   g.userData.ids=[...ids]
+  if(site)g.userData.cycle22=site
   return g
 }
 
@@ -186,6 +195,7 @@ function finish(){
       vec3 baseM=ride?vec3(.057,.253,.196):vec3(.269,.135,.102);
       float rimM=1.-smoothstep(.015,.095,distM);
       baseM*=mix(vec3(1.),chips,.79)*(1.-.125*rimM);
+      ${cyclePaint22}
       vec3 enamelM=vec3(.93,.92,.85)*mix(vec3(1.),chips,.13);
       float fadeM=1.-smoothstep(.055,.26,pixelM);
       diffuseColor.rgb=mix(baseM,enamelM,max(borderM,signM)*fadeM);

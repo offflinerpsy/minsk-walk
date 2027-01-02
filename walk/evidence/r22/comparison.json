@@ -1,0 +1,83 @@
+{
+  "sources": [
+    "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "0a8188e09c7d58f4773437596388caef1a9543e90b9cf1866f965c5f106a2567"
+  ],
+  "metrics": [
+    {
+      "id": "hall22-east",
+      "changedPixelsAtMaxChannel12": 111189,
+      "meanAbsoluteRGB": 6.416728515625
+    },
+    {
+      "id": "hall22-inset",
+      "changedPixelsAtMaxChannel12": 110869,
+      "meanAbsoluteRGB": 9.493006727430556
+    },
+    {
+      "id": "hall22-angle",
+      "changedPixelsAtMaxChannel12": 146753,
+      "meanAbsoluteRGB": 9.750151909722222
+    },
+    {
+      "id": "gate22-path",
+      "changedPixelsAtMaxChannel12": 101070,
+      "meanAbsoluteRGB": 7.983427191840278
+    },
+    {
+      "id": "gate22-hinge",
+      "changedPixelsAtMaxChannel12": 179237,
+      "meanAbsoluteRGB": 13.127975802951388
+    },
+    {
+      "id": "gate22-sill",
+      "changedPixelsAtMaxChannel12": 238408,
+      "meanAbsoluteRGB": 19.155092230902778
+    },
+    {
+      "id": "verge-wide",
+      "changedPixelsAtMaxChannel12": 29527,
+      "meanAbsoluteRGB": 1.8011241319444444
+    },
+    {
+      "id": "verge-gutter",
+      "changedPixelsAtMaxChannel12": 122004,
+      "meanAbsoluteRGB": 6.447490234375
+    },
+    {
+      "id": "verge-grass",
+      "changedPixelsAtMaxChannel12": 11331,
+      "meanAbsoluteRGB": 0.8777604166666667
+    },
+    {
+      "id": "grove-south",
+      "changedPixelsAtMaxChannel12": 207572,
+      "meanAbsoluteRGB": 38.33412272135417
+    },
+    {
+      "id": "grove-branches",
+      "changedPixelsAtMaxChannel12": 379925,
+      "meanAbsoluteRGB": 42.33941134982639
+    },
+    {
+      "id": "grove-flowers",
+      "changedPixelsAtMaxChannel12": 441247,
+      "meanAbsoluteRGB": 21.701541883680555
+    },
+    {
+      "id": "denis-flight",
+      "changedPixelsAtMaxChannel12": 22759,
+      "meanAbsoluteRGB": 2.4351622178819445
+    },
+    {
+      "id": "denis-south",
+      "changedPixelsAtMaxChannel12": 60138,
+      "meanAbsoluteRGB": 7.900304904513889
+    },
+    {
+      "id": "denis-island",
+      "changedPixelsAtMaxChannel12": 44657,
+      "meanAbsoluteRGB": 5.1884559461805555
+    }
+  ]
+}

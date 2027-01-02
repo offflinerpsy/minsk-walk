@@ -1,5 +1,6 @@
 import {createHallSkylight} from "./hallSkylight17.js"
 import { installGateHands } from './gateHands12.js'
+import { seatHall22 } from './additions/hall22.js'
 import { installHallHands } from './hallHands12.js'
 import { masonryGLSL, mineralField, landmarkFinish, finishDetail, detailAttribute } from './masonry.js'
 import { cx as museumX, cz as museumZ } from './kupalaThreshold.js'
@@ -976,7 +977,10 @@ export function blocks(scene, skies, clock = { value: 0 }) {
         g = extra(type)
         g.position.y = ground(g.position.x, g.position.z)
       }
-      if(type==='hall')installHallHands(scene,g)
+      if(type==='hall'){
+        seatHall22(g,ground)
+        installHallHands(scene,g)
+      }
       bake(scene, g, stonework)
       continue
     }

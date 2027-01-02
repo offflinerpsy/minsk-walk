@@ -139,22 +139,26 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
  }
  const clean=s=>s.toLowerCase().replace(/ё/g,'е').replace(/[^а-яa-z0-9іў]+/g,' ').trim()
  const categories={memorial:'Мемориал',monument:'Памятник',artwork:'Арт-объект',viewpoint:'Смотровая площадка',museum:'Музей',theatre:'Театр',attraction:'Достопримечательность',place_of_worship:'Храм',gallery:'Галерея'}
- const catalogRows=[...parkStops.map(r=>({...r,park:true,type:r.bus?'автобус остановка маршрут':'парк прогулка'})),...landmarks].map(r=>({...r,q:clean(r.title+' '+r.key+' '+(categories[r.type]||r.type))}))
+ function approachNote(r){
+   const gap=r.offset?'До входа по OSM ещё ≈ '+r.offset+' м'+(r.track?', часть по проезду':''):'У входа по OSM'
+   return gap+' · без маршрута внутри'+(r.fee?' · платный вход':'')
+ }
+ const catalogRows=[...parkStops.map(r=>({...r,park:true,type:r.bus?'автобус остановка маршрут':'парк прогулка'})),...landmarks].map(r=>({...r,q:clean([r.title,r.key,categories[r.type]||r.type,r.site,r.gate,...(r.aliases||[])].join(' '))}))
  const modal=$('landmarkPicker'),placeQuery=$('placeQuery'),matches=$('matches')
  function findPlaces(){
    const tokens=clean(placeQuery.value).split(' ')
    const rows=catalogRows.filter(r=>tokens.every(t=>r.q.includes(t)))
-   $('placeCount').textContent=rows.length?'Найдено '+rows.length+' из '+catalogRows.length+'. Указан сдвиг до ближайшего узла сети.':'Нет совпадений среди ориентиров в пределах 60 м от сети.'
+   $('placeCount').textContent=rows.length?'Найдено '+rows.length+' из '+catalogRows.length+'. Для территорий показан подход ко входу.':'Нет совпадений среди ориентиров и подходов.'
    matches.replaceChildren();matches.scrollTop=0
    function more(start){
      for(const r of rows.slice(start,start+20)){
        const article=addText(matches,'article','')
        addText(article,'strong',r.title)
-       addText(article,'small',r.bus?'Тротуар · '+r.offset+' м от павильона':r.park?'Парк · остановка на аллее':(categories[r.type]||r.type)+' · OSM '+r.key+' · '+r.offset+' м')
+       addText(article,'small',r.site?approachNote(r)+' · OSM '+r.aliases.join(', '):r.bus?'Тротуар · '+r.offset+' м от павильона':r.park?'Парк · остановка на аллее':(categories[r.type]||r.type)+' · OSM '+r.key+' · '+r.offset+' м')
        for(const el of [a,b]){
          const button=addText(article,'button',el===a?'А · Отсюда':'Б · Сюда')
          button.onclick=()=>{
-           modal.close();choose(el,r.key,r.bus?r.title+' · тротуар':r.park?r.title+' · прогулка':r.title+' · '+r.offset+' м до метки · '+r.key)
+           modal.close();choose(el,r.key,r.site?r.title:r.bus?r.title+' · тротуар':r.park?r.title+' · прогулка':r.title+' · '+r.offset+' м до метки · '+r.key)
            arm('');show()
          }
        }
@@ -172,9 +176,10 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
  function showVirtual(){
    const g=footGraph()
    const [u,v]=[a,b].map(el=>linked.has(el.value)?{id:linked.get(el.value).node}:el.value.startsWith('custom')?custom[+(el.value==='customB')]:g.nearest(approachXY(places.find(p=>p.id===el.value))))
+   const approaches=tour?[]:[a,b].map(el=>linked.get(el.value)).filter(r=>r?.site)
    const path=tour||(u&&v&&g.route(u.id,v.id))
    if(!path)output('b','Путь не найден. Измените точку.')
-   else if(!path.meters){output('b','Вы уже на месте');lines.push([path.path,'#bc4e1e'])}
+   else if(!path.meters){output('b',approaches.length?'Один и тот же подход к территории':'Вы уже на месте');lines.push([path.path,'#bc4e1e'])}
    else{
      lines.push([path.path,'#bc4e1e'])
      output('b',Math.round(path.meters).toLocaleString('ru-RU')+' м пешком · ≈ '+Math.ceil(path.meters/84)+' мин')
@@ -184,6 +189,10 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
        output('div',tour.stops.length+' мест по пешеходной сети')
        $('pinNotice').textContent='Стрелки под выбором режима ведут к остановкам прогулки.'
      }
+   }
+   if(approaches.length){
+     for(const row of approaches)output('div',approachNote(row))
+     return 'Маршрут ограничен внешними подходами. Доступ на территорию и часы работы не проверены.'
    }
    return 'Ближайшие узлы связной сети OSM внутри МКАД, до 100 м от метки. Возможны ступени и закрытые участки. Вертолёт летит над тем же путём.'
  }
@@ -687,7 +696,7 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
    }
    $('hint').textContent=hint
    itinerary=lines.flatMap(l=>l[0])
-   player.load(['virtual','foot','entrances'].includes(mode)?itinerary:null)
+   player.load(['virtual','foot','entrances'].includes(mode)?itinerary:null,mode==='virtual'?tour?.stops:null)
    if(auto)toFit();else paint()
  }
  function list(el,items,def){

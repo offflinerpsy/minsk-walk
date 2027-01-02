@@ -37,7 +37,7 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('url'),assert=req
   await shot('walking','walk')
   const choose=id=>page.evaluate(id=>{
    const el=document.querySelector('#sightLens')
-   if(el.options.length!==140) throw Error('Missing places')
+   if(el.options.length!==163) throw Error('Missing places')
    el.value=id;el.dispatchEvent(new Event('change'))
   },id)
   await click('play');await choose('clock')
@@ -115,7 +115,7 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('url'),assert=req
   await click('walk');await shot('walking-district','walk',true)
   await choose('zebra-west');await shot('zebra-west','detail',true)
   await choose('')
-  await page.evaluate(()=>{const btn=document.querySelector('#scene3d button');btn.click();btn.click()})
+  await page.evaluate(()=>{const btn=[...document.querySelectorAll('#scene3d button')].find(b=>b.textContent.startsWith('Свет ·'));btn.click();btn.click()})
   await shot('district-night','walk',true)
   await click('parkTour');await shot('park-return','detail')
   await click('routeToPark')

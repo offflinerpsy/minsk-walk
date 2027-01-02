@@ -1,13 +1,14 @@
 {
   "name": "minsk-walk",
   "version": "0.9.0",
-  "description": "Minsk Walk R20 · 25-stop walking route, fountain, riverbank and Radialnaya",
+  "description": "Minsk Walk R22 · Guided walks, City Hall, park, crossings and approaches",
   "scripts": {
     "build": "cd network && node tools/network/build-map.mjs",
     "test": "node --test tests/*.test.mjs && cd network && node --test tests/*.test.mjs",
     "smoke": "cd network && node tools/network/virtual-smoke.cjs && node tools/network/virtual-3d-test.cjs",
-    "compare": "node tools/review/twenty-compare.mjs",
-    "circuit": "cd network && node tools/network/guide13-test.cjs"
+    "compare": "node tools/review/twenty-two-compare.mjs",
+    "circuit": "cd network && node tools/network/guide13-test.cjs",
+    "corridor": "node network/tools/network/itineraries22.mjs"
   },
   "keywords": [],
   "author": "",

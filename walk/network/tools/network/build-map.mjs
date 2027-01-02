@@ -1,3 +1,4 @@
+import {reach22} from './reach22.mjs'
 import {parkWalk} from './stops12.js'
 import {accessTargets19} from './access19.mjs'
 import {walkingTargets} from './busRoute18.mjs'
@@ -16,6 +17,9 @@ data.parkStops=walkingTargets(graph,parkWalk,load('bus18').runs)
 data.parkStops=accessTargets19(graph,data.parkStops)
 data.landmarks=linkLandmarks(graph,load('city-shell').places)
 console.log('Landmarks linked within 60 m:',data.landmarks.length)
+const approaches22=reach22(graph,load('reach22'),data.landmarks)
+data.landmarks.push(...approaches22)
+console.log('Gate search groups:',approaches22.length,'OSM records:',approaches22.flatMap(r=>r.aliases).length)
 // The central scene already contains measured building contours, parks and
 // secondary paths. Carry their world coordinates through unchanged at high zoom.
 const city=JSON.parse(fs.readFileSync('../data/city.json','utf8'))
@@ -34,7 +38,7 @@ const planner=read('transit-demo.mjs').split('export function createMetroPlanner
 const router=read('route.mjs').replace('export function createRouter','function createRouter')
 const search=read('trip.mjs').replace('export function createStopSearch','function createStopSearch')
 const bundle=process.env.MW_FLAT==='1'?'window.minskShell='+JSON.stringify({tiles:load('city-shell').tiles})+';':await (await import('./virtual-3d-build.mjs')).bundle3D()
-const virtual=read('cityWalk20.mjs').replaceAll('export function','function')+'\n'+read('parkRoute12.mjs').replaceAll('export function','function')+'\n'+read('virtual-route.mjs').replaceAll('export function','function')+'\n'+read('virtual-player.js')
+const virtual=read('guidedStops22.mjs').replaceAll('export function','function')+'\n'+read('cityWalk20.mjs').replaceAll('export function','function')+'\n'+read('parkRoute12.mjs').replaceAll('export function','function')+'\n'+read('virtual-route.mjs').replaceAll('export function','function')+'\n'+read('virtual-player.js')
 const script='(function(){\n'+virtual+'\n'+router+'\n'+search+'\nfunction createMetroPlanner'+planner+'\n('+read('map-ui.js')+')('+JSON.stringify(data)+')\n})();'
 new Function(script)
 fs.mkdirSync('dist',{recursive:true})

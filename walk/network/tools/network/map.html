@@ -63,6 +63,10 @@ nav button{grid-column:span 2;min-height:38px}
 #cityWalk{font-size:13px;padding:6px 4px;min-width:0}
 #cityStops{display:grid;grid-template-columns:32px minmax(0,1fr) 32px;align-items:center;gap:6px;margin-top:8px}
 #cityStops button{font-size:24px;line-height:20px;padding:5px 0}
+#guideStops{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:7px;padding:6px 10px;font:600 13px system-ui;background:#134848;color:#fff;border:1px solid #6c9391;border-radius:9px}
+#guideStops[aria-pressed=true]{background:#b2f3cf;color:#163e36;border-color:#b2f3cf}
+#guideStops:before{content:'○'}
+#guideStops[aria-pressed=true]:before{content:'✓'}
 #cityStops button:disabled{opacity:.44;cursor:default}
 #cityStops select{font-size:12px;color:#acf2ce;min-width:0;text-overflow:ellipsis}
 #player .meter{display:flex;justify-content:space-between;font-size:12px;font-variant-numeric:tabular-nums;margin-top:10px}
@@ -120,9 +124,14 @@ nav button{grid-column:span 2;min-height:38px}
 #walkPad div{background:#fff9;border:1px solid white;border-radius:50%;width:30px;height:30px;box-shadow:0 1px 8px #173e4359}
 #scene3d canvas:focus{outline:none}
 @media(max-width:760px){body:has(#scene3d:not([hidden])){grid-template-rows:69dvh minmax(0,1fr)}#walkPad{bottom:116px}#scene3d button{padding-inline:8px!important}#sightLens{width:150px!important}}
+#scene3d .stepReview{position:absolute;top:54px;right:10px;z-index:2;display:flex;align-items:center;gap:9px;background:#0c302fed;color:white;padding:7px 10px;border-radius:13px;width:min(332px,calc(100% - 20px));box-sizing:border-box;font:600 12px system-ui}
+#scene3d .stepReview[hidden]{display:none}
+#stepPlay{flex:none;background:#ffe0a2;color:#152f30;border:0;min-height:34px;padding:6px 10px;min-width:100px}
+#stepRange{flex:1;min-width:30px;accent-color:#ffcd70;cursor:pointer;margin:0;height:30px;touch-action:pan-y}
+.stepReview output{min-width:43px;color:#ffe2a9;font-variant-numeric:tabular-nums}
 </style>
 <aside>
-<header>MINSK WALK <small>R20 · КАРТА</small></header>
+<header>MINSK WALK <small>R21P · КАРТА</small></header>
 <h1>Минск до МКАД</h1>
 <p>9 районов · Срез от 26 декабря 2026 года</p>
 <nav><button id=metro>Метро</button><button id=foot>Пешком</button><button id=lines>Наземный</button><button id=trip>Поездка</button><button id=entrances>К входу метро</button><button id=virtual>Прогулка</button></nav>
@@ -147,6 +156,7 @@ nav button{grid-column:span 2;min-height:38px}
 <button id=lastStop aria-label="Предыдущее место" title="Предыдущее место">‹</button>
 <select id=cityStop aria-label="Перейти к месту на маршруте"></select>
 <button id=nextStop aria-label="Следующее место" title="Следующее место">›</button>
+<button id=guideStops aria-pressed=false title="Открывать трёхмерный вид в каждой точке прогулки">Осмотр на остановках</button>
 </div>
 <div class=meter><span id=distance></span><span id=eta></span></div>
 <input type=range id=seek min=0 max=1000 value=0 aria-label="Прогресс маршрута">

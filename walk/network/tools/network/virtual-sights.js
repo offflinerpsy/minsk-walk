@@ -1,3 +1,5 @@
+import {hall22,gate22,cycle22,trees22,verge22} from './stops22.js'
+import {pedestrians21} from './peopleViews21.js'
 import {fountain20,bank20,radial20} from './stops20.js'
 import {platform19,homes19,terminal19} from './stops19.js'
 import {annex18,busViews} from './stops18.js'
@@ -30,5 +32,5 @@ export function sightChoices(){
   const [x,z]=landing(views[id][6],views[id][7])
   return [id,title,[x,z,1.77,a,b,k],1]
  })
- return [['Ратуша · круговой тур',circuit,'hall'],['Сквер у ратуши',frames17],['Пристройка ратуши',annex18],['Фонтан «Венок»',fountain20],['Берег Свислочи',bank20],['Радиальная улица',radial20],['Вход в вокзал',terminal19],['Дома на улице Грекова',homes19],['Автобусы и остановки',[...busViews,...platform19],'buses'],['Улицы и дворы',neighbourhood],['Крупный план',details],['Город с уровня глаз',landmarks,'city'],['Парки Минска',parkWalk,'parks'],['Свет и переходы',avenues],['Фасады районов',frontWalk],['Часы на ратуше',clockWalk],['Вокзал · у главного входа',station13],['Памятник Янке Купале',kupala13],['Кромка перехода',curbs13],['Входы и витрины',facades15],['Автомобили у цирка',traffic15],['Товары за стеклом',displayWalk],['Машины на улицах города',districtCars16]]
+ return [['Ратуша · круговой тур',circuit,'hall'],['Детали ратуши',hall22],['Денисовская',cycle22],['Вход в зоопарк',gate22],['Бордюры и газон',verge22],['Деревья у фонтана',trees22],['Люди на улицах',pedestrians21],['Сквер у ратуши',frames17],['Пристройка ратуши',annex18],['Фонтан «Венок»',fountain20],['Берег Свислочи',bank20],['Радиальная улица',radial20],['Вход в вокзал',terminal19],['Дома на улице Грекова',homes19],['Автобусы и остановки',[...busViews,...platform19],'buses'],['Улицы и дворы',neighbourhood],['Крупный план',details],['Город с уровня глаз',landmarks,'city'],['Парки Минска',parkWalk,'parks'],['Свет и переходы',avenues],['Фасады районов',frontWalk],['Часы на ратуше',clockWalk],['Вокзал · у главного входа',station13],['Памятник Янке Купале',kupala13],['Кромка перехода',curbs13],['Входы и витрины',facades15],['Автомобили у цирка',traffic15],['Товары за стеклом',displayWalk],['Машины на улицах города',districtCars16]]
 }

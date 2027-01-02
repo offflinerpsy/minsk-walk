@@ -1,3 +1,4 @@
+import {seatFoot} from './stride21.js'
 import { stationWalkers } from './stationReflections19.js'
 import {paintNormals,housings,runningLamps,stopLamps} from './carFinish15.js'
 import { carShell } from './carShell.js'
@@ -320,6 +321,8 @@ export function addLife(scene, city, ground) {
   const sleeve = garment(models.sleeve, nearPeople * 2)
   const cuff = garment(models.cuff, nearPeople * 2)
   const phone = batch(shape(models.phone), nearPeople)
+  const grip = batch(tailored(models.phoneGrip),nearPeople)
+  grip.name = "Phone grips"
   const hand = batch(tailored(models.hand), nearPeople * 2)
   const thigh = garment(models.thigh, nearPeople * 2)
   const calf = garment(models.calf, nearPeople * 2)
@@ -820,6 +823,8 @@ export function addLife(scene, city, ground) {
           const leg = stepPose(cycle + (sign === 1 ? 0 : 0.5), grade, pose, runner, motion)
           const kx = x + dx * .083 * width / s,
             kz = z + dz * .083 * width / s
+          const fx=kx+u*leg.z*s, fz=kz+v*leg.z*s
+          const seated=dist<18**2 && seatFoot(leg,ground,hip,fx,fz,u,v,s,grade)
           const knee = -leg.length * Math.sin(leg.upper) * s
           const limbLength = (s * leg.length) / 0.394
           draw(thigh, kx, hip, kz, angle, leg.upper, width, limbLength, s, actor.trousers)
@@ -835,12 +840,13 @@ export function addLife(scene, city, ground) {
             s,
             actor.trousers,
           )
-          const lift = leg.h - .083 - leg.z * grade
+          const lift = seated ? leg.lift : leg.h - .083 - leg.z * grade
           if (dist < 18 ** 2 && lift < .115) {
             const f = (leg.z + .04) * s
             const opacity = reveal
             reveal *= (1 - lift/.115) * Math.min(1, (18 - Math.sqrt(dist)) / 4)
-            draw(shadow, kx + u*f, y + .004 + grade*f, kz + v*f, angle, pitch, .15*s, 1, .24*s)
+            const plane=seated?leg.support+leg.slope*.04*s:y+grade*f
+            draw(shadow,kx+u*f,plane+.004,kz+v*f,angle,seated?-Math.atan(leg.slope):pitch,.122*s,1,.202*s)
             reveal = opacity
           }
           draw(shoe, kx + u * leg.z * s, y + leg.h * s, kz + v * leg.z * s, angle, leg.foot, s, s, s, runner ? 0xffac75 : actor.style === 2 ? 0xc2d4ee : 0xffffff)
@@ -864,11 +870,18 @@ export function addLife(scene, city, ground) {
           const wristY = elbowY - 0.241 * s * Math.cos(lower)
           if (reading) {
             const f = wristZ + 0.084 * s
-            draw(phone, bX + u * f, wristY + 0.087 * s, bZ + v * f, angle + 0.27, 0.56, s)
+            const px=bX+u*f, py=wristY+.087*s, pz=bZ+v*f
+            draw(phone,px,py,pz,angle+.27,.56,s)
+            draw(grip,px,py,pz,angle+.27,.56,s,s,s,actor.skin)
           }
           draw(sleeve, aX + u * shoulderZ, shoulderY, aZ + v * shoulderZ, angle, upper, width, s, s, color, roll)
           draw(cuff, bX + u * elbowZ, elbowY, bZ + v * elbowZ, angle, lower, width, s, s, color)
-          draw(hand, bX + u * wristZ, wristY, bZ + v * wristZ, angle, lower, s, s, s, actor.skin)
+          // A relaxed wrist trails the swinging forearm. Keep its proximal
+          // joint at the sleeve end. The phone hand retains the grip angle.
+          if(!reading){
+            const flex=.095*Math.sin(tau*cycle)*sign*motion
+            draw(hand,bX+u*wristZ,wristY,bZ+v*wristZ,angle+sign*.46,lower+flex,s,s,s,actor.skin,-sign*.112)
+          }
         }
       }
     }

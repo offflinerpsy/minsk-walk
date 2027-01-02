@@ -1,0 +1,302 @@
+{
+  "hall22-east": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Двери и арки",
+    "pose": [
+      -40.7549,
+      385.4357,
+      1.67,
+      -45.3631,
+      386.3057,
+      1.6695
+    ],
+    "zoom": 1.05,
+    "sun": 0,
+    "ms": 4200,
+    "id": "hall22-east",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "c8e9c598ed62c0dae353e40f7d7a752283e2f37dc783e7c850238bed75e8cdf4"
+  },
+  "hall22-inset": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "У кареты",
+    "pose": [
+      -67.7568,
+      395.3556,
+      1.67,
+      -63.927,
+      394.4562,
+      1.7309
+    ],
+    "zoom": 1.49,
+    "sun": 0,
+    "ms": 4200,
+    "id": "hall22-inset",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "b685efeaae59311e5f284bac609d558cc3f0b1a424ede2ae34ecc9d39c3cfddb"
+  },
+  "hall22-angle": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Угол пристройки",
+    "pose": [
+      -63.4465,
+      401.7107,
+      1.67,
+      -62.0388,
+      397.8037,
+      2.009
+    ],
+    "zoom": 1.29,
+    "sun": 0,
+    "ms": 4200,
+    "id": "hall22-angle",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "5432645c9ae57e1b41c607e9af4f5113fa45d515de5d96cfd07821f531aa9c30"
+  },
+  "gate22-path": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Аллея перед зоопарком",
+    "pose": [
+      5429.435,
+      6297.042,
+      1.77,
+      5420.217,
+      6301.572,
+      0.99
+    ],
+    "zoom": 1.12,
+    "sun": 0,
+    "ms": 4200,
+    "id": "gate22-path",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "4de045cc2a7e9c1444ae4f420a9ce372509a5e26d7aaab763caaefb3ae66abe9"
+  },
+  "gate22-hinge": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Со стороны ограды",
+    "pose": [
+      5424.82,
+      6303.774,
+      1.77,
+      5420.217,
+      6301.572,
+      0.94
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "gate22-hinge",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "b290c7a7c4736dae72b61907ae0e07ac1f4cdbf99f09d0670eaf24d0643786c1"
+  },
+  "gate22-sill": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Покрытие у ворот",
+    "pose": [
+      5423.58,
+      6299.07,
+      1.77,
+      5420.217,
+      6301.572,
+      0.94
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "gate22-sill",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "a56ab4aa3a1d3d196270649dec312a910add1dc8113a9682574a37b521cc2ac1"
+  },
+  "denis-flight": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Денисовская сверху",
+    "pose": [
+      344,
+      3890,
+      33,
+      370.6,
+      3880,
+      0.1
+    ],
+    "zoom": 1.13,
+    "sun": 0,
+    "ms": 4200,
+    "id": "denis-flight",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "6458e81eb4bf55bc537f903f319b368be7e88502576273b449470d931fadfce7"
+  },
+  "denis-south": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Кнопка у перехода",
+    "pose": [
+      371.55,
+      3899.28,
+      1.68,
+      374.2,
+      3895.33,
+      1.1
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "denis-south",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "a1861cc7394423a77193482093b9b279771aaa4dabc617a58c380b8dbb079131"
+  },
+  "denis-island": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "С островка",
+    "pose": [
+      369.4,
+      3882.67,
+      1.68,
+      373.85,
+      3886.72,
+      1.32
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 19400,
+    "id": "denis-island",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "0d0c8ef1f34ccca706ddf9a019800ced16586be2e1f616f0826fbf7bcaca9943"
+  },
+  "verge-wide": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Примыкание к переходу",
+    "pose": [
+      6077.6,
+      2159.65,
+      1.68,
+      6079.91,
+      2164.67,
+      0.48
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "verge-wide",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "bed27d2bb3ea1b03d724f03614fb0e3cc145efc4ca3cebfa95d1c68adcb05a61"
+  },
+  "verge-gutter": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Лоток и шов",
+    "pose": [
+      6079.47,
+      2159.13,
+      0.62,
+      6079.02,
+      2160.9,
+      0.126
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "verge-gutter",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "70ef1d0caf4ecdf69c3218f4ea373336095763d49670752b82abcaf8a5907498"
+  },
+  "verge-grass": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "У газона",
+    "pose": [
+      6075.51,
+      2161.77,
+      0.75,
+      6077.64,
+      2163.86,
+      0.19
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "verge-grass",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "1db8485a918fd0a57d38c880e3aac09251d916af38ca6c05b7f1f3cb7773f379"
+  },
+  "grove-south": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Со стороны струй",
+    "pose": [
+      639.1,
+      55.5,
+      1.77,
+      639.94,
+      39.806,
+      1.8
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "grove-south",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "261026146aedc4896459e20e4a4759eb7609428305c2a14c1534e9a178e3113a"
+  },
+  "grove-branches": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Северная дорожка",
+    "pose": [
+      644,
+      26,
+      1.77,
+      629,
+      16.8,
+      4.9
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "grove-branches",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "208623ed3ad99dfa380837ae81290a11b684104a2d5b21cfb7404b6e6b858ce7"
+  },
+  "grove-flowers": {
+    "source": "a60c0c516c6b77c570ae15b3ccf0b3494462e1196c3911d56cc4ba005a2ff605",
+    "label": "Цветы у развилки",
+    "pose": [
+      632,
+      25,
+      1.77,
+      632.03,
+      20.48,
+      0.79
+    ],
+    "zoom": 1.6,
+    "sun": 0,
+    "ms": 4200,
+    "id": "grove-flowers",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "d10df1bc19fa230b107ce7b2a81b488b9bc7dccf57a8504f87c4582bb45fd56e"
+  }
+}

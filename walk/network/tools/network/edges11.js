@@ -1,4 +1,6 @@
+import {createGate22,gateRise22} from './gate22.js'
 import {asphalt20} from './crossing20.js'
+import {boundary21} from './verges21.js'
 import {createKerbs} from './kerbs13.js'
 import {bindPuddles} from './puddle12.js'
 import {bindStreetLight} from './light12.js'
@@ -69,7 +71,7 @@ function split(parts,u,v,d){
   }
 }
 function buildTile(i,j,encoded,ramps){
-  const bin=atob(encoded),pos=[],attr=[]
+  const bin=atob(encoded),pos=[],attr=[],outlines=[]
   let cursor=0
   function read(){cursor+=2;return bin.charCodeAt(cursor-2)+256*bin.charCodeAt(cursor-1)}
   function elevation(p,type){
@@ -132,6 +134,7 @@ function buildTile(i,j,encoded,ramps){
       for(let r=0;r<count;r++){
         const n=read(),ring=[]
         for(let k=0;k<n;k++)ring.push(new T.Vector2(i*300+read()/100,j*300+read()/100))
+        boundary21(outlines,ring,type)
         rings.push(ring)
         if(type)for(let k=0;k<n;k++)skirt(ring[k],ring[(k+1)%n],type)
       }
@@ -153,6 +156,7 @@ function buildTile(i,j,encoded,ramps){
   const g=new T.BufferGeometry()
   g.setAttribute('position',new T.Float32BufferAttribute(pos,3))
   g.setAttribute('finish',new T.Float32BufferAttribute(attr,3))
+  g.userData.boundary21=new Float32Array(outlines)
   g.computeVertexNormals()
   return g
 }
@@ -464,11 +468,13 @@ export function createStreetEdges(scene,map,graphData){
   const islandMaterial=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1})
   const islandIds=new Set((map.marked?.zebra??[]).filter(r=>r.tags?.['crossing:island']==='yes').map(r=>r.id))
   const active=new Map(),material=materials(scene),ramps=crossings(map)
-  const kerbs=createKerbs(scene,ramps)
+  const gate=createGate22(scene)
+  const kerbs=createKerbs(scene,ramps,map.marked)
   const paths=new Map(),pavers=materials(scene)
   pavers.polygonOffset=false
   let last=null,index=null
   function update(x,z){
+    gate(x,z)
     const a=tile(x),b=tile(z),id=key(a,b)
     if(last===id){kerbs(x,z,active,update.height);return active.size}
     last=id
@@ -503,12 +509,15 @@ export function createStreetEdges(scene,map,graphData){
     return active.size
   }
   update.height=(x,z)=>{
+    const step=gateRise22(x,z)
+    if(step)return step
     const k=key(tile(x),tile(z)),m=active.get(k),path=paths.get(k)
     if(!m&&!path)return 0
     const y=(m?meshHeight(m,x,z):null)??(path?meshHeight(path,x,z):null)
     return y===null?0:T.MathUtils.clamp(y-ground(x,z),0,.137)
   }
   update.dispose=()=>{
+    gate.dispose()
     kerbs.dispose()
     for(const m of active.values()){scene.remove(m);m.geometry.dispose()}
     for(const m of paths.values()){scene.remove(m);m.geometry.dispose()}

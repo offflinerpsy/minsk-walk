@@ -1,3 +1,4 @@
+import {installGrove21} from './additions/grove21.js'
 import {barkMaps} from './minskMaterials.js'
 import * as T from 'three'
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
@@ -148,6 +149,7 @@ export function groves(scene, planted, wash) {
     false,
     wash,
   )
+  const parkGrove = installGrove21(scene, planted, detail, bark, wind)
   const cutout = { map: detail, side: T.DoubleSide, shadowSide: T.DoubleSide, alphaTest: 0.39 }
   const leaf = breeze(new T.MeshLambertMaterial({ ...cutout, vertexColors: true }), wind, true, wash)
   const shadows = [{}, cutout].map((options, i) =>
@@ -240,6 +242,7 @@ export function groves(scene, planted, wash) {
     if (Math.max(Math.abs(x - prevX), Math.abs(z - prevZ)) < 3) return
     prevX = x
     prevZ = z
+    parkGrove(x,z)
     const nearby = []
     const threshold = innerWidth < 750 ? 121 : 144
     for (const district of districts.values()) {

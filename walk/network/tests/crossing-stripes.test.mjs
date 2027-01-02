@@ -1,3 +1,4 @@
+import {frames22} from '../tools/network/stops22.js'
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import {readFileSync} from 'node:fs'
@@ -42,7 +43,11 @@ test('R10 stripes require tagged linework, outside the central model and excludi
 import {frames12,parkWalk,frontWalk,clockWalk} from '../tools/network/stops12.js'
 test('The original 53 presets keep their heights and all added R12 cameras have a unique name',()=>{
  const rows=sightChoices().flatMap(x=>x[1])
- assert.equal(rows.length,139)
+ const ids22=new Set(frames22.map(r=>r[0]))
+ assert.equal(ids22.size,15)
+ assert.equal(rows.filter(row=>!row[0].startsWith('walk-')&&!ids22.has(row[0])).length,139)
+ assert.deepEqual(rows.filter(r=>ids22.has(r[0])).sort(),[...frames22].sort())
+ assert.equal(rows.filter(row=>row[0].startsWith('walk-')).length,8)
  assert.equal(frames12.length,27)
  assert.deepEqual([parkWalk.length,frontWalk.length,clockWalk.length],[9,5,3])
  assert.equal(new Set(rows.map(q=>q[0])).size,rows.length)
@@ -54,7 +59,18 @@ test('The original 53 presets keep their heights and all added R12 cameras have 
     assert.equal(pose[2],({'bike-overhead':17,'bike-west':8,'high-blocks':85,'island-overhead':39,
       'puddle-west':.59,'puddle-east':.59,'lamps-west':1.72,'lamps-avenue':2.1,'lamps-side':2.1})[key]??(parkWalk.includes(shot)?1.68:1.77))
     assert.ok(shot[3]>=1&&[0,1,2,3].includes(shot[4])&&shot[5].length>10)
-  }else if(key.startsWith('portal-'))assert.equal(pose[2],1.68)
+  }else if(ids22.has(key))assert.equal(pose[2],{
+   'hall22-east':1.67,'hall22-inset':1.67,'hall22-angle':1.67,
+   'gate22-path':1.77,'gate22-hinge':1.77,'gate22-sill':1.77,
+   'grove-south':1.77,'grove-branches':1.77,'grove-flowers':1.77,
+   'verge-wide':1.68,'verge-gutter':.62,'verge-grass':.75,
+   'denis-flight':33,'denis-south':1.68,'denis-island':1.68
+  }[key])
+  else if(key.startsWith('walk-'))assert.equal(pose[2],{
+   'walk-gum':1.77,'walk-sunset':1.77,'walk-portrait':1.77,'walk-bridge':1.68,
+   'walk-hand':1.59,'walk-cross':1.77,'walk-stride':1.53,'walk-phone':1.63
+  }[key])
+  else if(key.startsWith('portal-'))assert.equal(pose[2],1.68)
   else if(['bank-pier','bank-turn','bank-end','radial-west'].includes(key))assert.equal(pose[2],1.68)
   else if(key==='radial-east')assert.equal(pose[2],3.3)
   else if(key==='radial-lanes')assert.equal(pose[2],24)

@@ -1,3 +1,6 @@
+import {cameraTrack22} from './clearance22.mjs'
+import {blocksGate22} from './gate22.js'
+import {stepReview21} from './stepReview21.js'
 import {createBusService,playsArrival} from './busService18.js'
 import {createUnderstory} from './understory14.js'
 import {createPark} from './park12.js'
@@ -87,8 +90,11 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
   }
   choices.append(group)
  }
+ const stepReview=stepReview21(container)
  let lens=null
  function resetView(){
+  stepReview.select(false)
+  delete canvas.dataset.pedestrianTime
   roam.stop();explore.textContent='Гулять'
   tours.clear();arrival.hidden=true;lens=null;choices.value='';pan=tilt=0;camera.zoom=1;camera.updateProjectionMatrix()
   reset.textContent='По ходу'
@@ -98,6 +104,8 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
   roam.stop();explore.textContent='Гулять'
   hold()
   lens=lenses.get(selection)
+  delete canvas.dataset.pedestrianTime
+  stepReview.select(selection.startsWith("walk-"))
   arrival.hidden=!playsArrival(lens.stop)
   if(lens.phase!==undefined)setSun(lens.phase)
   choices.value=selection
@@ -122,7 +130,7 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
  explore.title='Свободная прогулка · WASD или экранный джойстик'
  const arrival=button('К прибытию',()=>{tours.pause();service.replay(lens?.stop)})
  arrival.id='repeatBus';arrival.title='Повторить подъезд автобуса к остановке';arrival.hidden=true
- const roam=roamControl(container,canvas,SHELL,window.minskLayers.map,exploreAtCamera,service.blocked)
+ const roam=roamControl(container,canvas,SHELL,window.minskLayers.map,exploreAtCamera,(x,z)=>service.blocked(x,z)||blocksGate22(x,z))
  const tours=createTours(container,hud,button,groups,choices,select,routeToPark)
  hud.append(label)
  container.append(canvas,hud)
@@ -144,6 +152,7 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
   const dt=Math.min(.18,(now-(previous??now-16))/1000)
   previous=now
   const {position:[x,z],distance:d,vehicle,playing,total}=state
+  delete canvas.dataset.pedestrianTime
   tours.update(now)
   const circuitFrame=tours.step(dt)
   if(circuitFrame)lens=circuitFrame
@@ -200,7 +209,9 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
    canvas.dataset.lens=choices.value
    canvas.dataset.distance=d.toFixed(2)
    canvas.dataset.tiles=cells(pose[0],pose[1])
-   world.update(now)
+   const reviewTime=stepReview.sample(now)
+   if(reviewTime!==null)canvas.dataset.pedestrianTime=reviewTime.toFixed(3)
+   world.update(now,reviewTime)
    canvas.dataset.frame=world.renderer.info.render.frame
    return
   }
@@ -248,11 +259,17 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
  raf=requestAnimationFrame(draw)
  return {
   startTour:tours.start,
+  visitStop(key){
+   if(!lenses.has(key))return false
+   resetView()
+   select(key)
+   return true
+  },
   update(s){
    if((lens||roam.active)&&(s.playing||state.distance!==s.distance||state.vehicle!==s.vehicle||s.path!==state.path))resetView()
-   if(track?.path!==s.path){track=measureWalk(s.path);heading=null}
+   if(track?.path!==s.path){track=cameraTrack22(measureWalk(s.path));heading=null}
    if(state&&Math.abs(state.distance-s.distance)>70)heading=null
-   state=s
+   state={...s,position:track.sample(s.distance).position}
   },
   // Lift clear before advancing, even at 64×. Hold position on descent.
   followRoute:resetView,
@@ -261,7 +278,7 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
    resetView();closed=true;cancelAnimationFrame(raf);resizer.disconnect()
    canvas.removeEventListener('webglcontextlost',lost)
    canvas.onpointerdown=canvas.onpointermove=canvas.onpointerup=canvas.onlostpointercapture=canvas.onpointercancel=null
-   canvas.remove();tours.dispose();roam.dispose();hud.remove()
+   canvas.remove();stepReview.dispose();tours.dispose();roam.dispose();hud.remove()
   }
  }
 }

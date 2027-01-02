@@ -1,3 +1,4 @@
+import {scarfTrim} from './outerwear21.js'
 import * as T from 'three'
 
 // Indexed elliptical rings. Shared vertices smooth cloth and skin but the
@@ -113,6 +114,7 @@ export function scarf(loft, face) {
     face(color,[x,y,z],[x+.035,y,z-.002],[v+.035,b,w-.002],[v,b,w])
     face(color,[x+.035,y,z-.002],[x+.076,y+.009,z-.023],[v+.076,b+.009,w-.023],[v+.035,b,w-.002])
   }
+  scarfTrim(face)
 }
 
 export function satchel(loft,face,box) {

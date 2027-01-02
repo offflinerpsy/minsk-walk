@@ -1,3 +1,4 @@
+import {verges21} from './verges21.js'
 import {radial20,signs20} from './crossing20.js'
 import * as T from 'three'
 import {ground} from '../../../src/geo.js'
@@ -88,7 +89,7 @@ function blocks({u,v,w},banks,pad,ped,height){
   return g
 }
 
-export function createKerbs(scene,ramps){
+export function createKerbs(scene,ramps,marked){
   const active=new Map()
   const material=new T.MeshLambertMaterial({vertexColors:true,polygonOffset:true,polygonOffsetFactor:-.5,polygonOffsetUnits:-1})
   material.onBeforeCompile=s=>{
@@ -104,8 +105,10 @@ export function createKerbs(scene,ramps){
     `)
     bindStreetLight(s,scene,true)
   }
+  const verges=verges21(scene,ramps,marked)
   let lastX=Infinity,lastZ=Infinity
   function update(x,z,streets,height){
+    verges(x,z,streets,height)
     if(Math.hypot(x-lastX,z-lastZ)<20)return
     lastX=x;lastZ=z
     for(const [id,m] of active){
@@ -132,6 +135,7 @@ export function createKerbs(scene,ramps){
       }
   }
   update.dispose=()=>{
+    verges.dispose()
     for(const m of active.values()){m.removeFromParent();m.geometry.dispose()}
     active.clear();material.dispose();lastX=Infinity
   }
