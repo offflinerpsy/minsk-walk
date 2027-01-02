@@ -1,0 +1,192 @@
+{
+  "portal-display": {
+    "label": "Вдоль витрин",
+    "pose": [
+      -9003.25,
+      -1262.73,
+      1.68,
+      -8996.17,
+      -1269.79,
+      1.56
+    ],
+    "zoom": 1.44,
+    "sun": 1,
+    "ms": 4200,
+    "id": "portal-display",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "4db0385ac3e0e18a2547a1cba8205b3c75defb1b1501bad7a6b21b8d1a4c0f09"
+  },
+  "store-lamps": {
+    "label": "Светильники",
+    "pose": [
+      -9001.842,
+      -1265.816,
+      1.64,
+      -8999.592,
+      -1270.281,
+      1.53
+    ],
+    "zoom": 2.4,
+    "sun": 1,
+    "ms": 4200,
+    "id": "store-lamps",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "c97710f3ff3d6efb52de0a8016a993a2fd2e3d4aa8870e5682ce1a0d32d4fc30"
+  },
+  "store-vases": {
+    "label": "Керамика",
+    "pose": [
+      -8997.959,
+      -1265.257,
+      1.64,
+      -8995.709,
+      -1269.722,
+      1.53
+    ],
+    "zoom": 2.4,
+    "sun": 0,
+    "ms": 4200,
+    "id": "store-vases",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "620716e0430e1e7927261936f2328b5333d585ad646a79dbfe0adb10e5b7b825"
+  },
+  "store-books": {
+    "label": "Книги",
+    "pose": [
+      -8992.571,
+      -1264.481,
+      1.64,
+      -8991.826,
+      -1269.163,
+      1.53
+    ],
+    "zoom": 2.4,
+    "sun": 1,
+    "ms": 4200,
+    "id": "store-books",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "b2cba165a25827e89226b16082e0451fe820893ca7e4bd7cb6427512b08523da"
+  },
+  "medvezhino": {
+    "label": "Медвежино",
+    "pose": [
+      -7576.08,
+      1300.63,
+      1.68,
+      -7581.76,
+      1303.02,
+      0.63
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "medvezhino",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "311331d7c8a5c9c7f7232ec0ce70edc20fedb66a94ff86b0914d0c92ad4791a0"
+  },
+  "botanical": {
+    "label": "Ботанический сад",
+    "pose": [
+      3774.2,
+      -772.6,
+      1.68,
+      3778.05,
+      -777.4,
+      0.63
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "botanical",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "5996fdcfeea93958f153305f6b2f177e71c4abe5033edcee7bfda8fefddae9a6"
+  },
+  "tivali": {
+    "label": "Тивали",
+    "pose": [
+      -5855.02,
+      -592.44,
+      1.68,
+      -5854.91,
+      -598.52,
+      0.63
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "id": "tivali",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "b4252b23973ce9f8deb059e74ba63423b73ffad46fd2fbf3b4960e5caa34f8f7"
+  },
+  "district-estate": {
+    "label": "Универсал на подходе к переходу",
+    "pose": [
+      -7813.12,
+      2481.06,
+      1.68,
+      -7812.56,
+      2469.25,
+      0.87
+    ],
+    "zoom": 3.75,
+    "sun": 0,
+    "ms": 4200,
+    "id": "district-estate",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "3bd0c8f69942fc7178f148574dabd6013779a164a3bf1d17b9058a303af9d403"
+  },
+  "district-sedan": {
+    "label": "Седан на проспекте",
+    "pose": [
+      5735.47,
+      -2846.28,
+      1.67,
+      5742.82,
+      -2854.32,
+      0.82
+    ],
+    "zoom": 3.24,
+    "sun": 1,
+    "ms": 4200,
+    "id": "district-sedan",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "611ce12d7b45747a775b6eec439490bddb47f5228f45d5c7421ab34f333011e2"
+  },
+  "district-tail": {
+    "label": "Задние фонари на повороте улицы",
+    "pose": [
+      -7787.71,
+      2521.86,
+      1.54,
+      -7795.17,
+      2513.88,
+      0.77
+    ],
+    "zoom": 3.48,
+    "sun": 2,
+    "ms": 4200,
+    "id": "district-tail",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "c07d74266190cf2cc28e2ae202e5f09aff83b59705425e8c4db6b627047932fb"
+  }
+}

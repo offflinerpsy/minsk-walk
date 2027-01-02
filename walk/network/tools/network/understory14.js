@@ -2,6 +2,7 @@
 // Root-zone foliage anchored to the masked green11 atlas, no new tree locations.
 import * as T from 'three'
 import atlas from '../../data/green11.json' with {type:'json'}
+import {woodlandFade16} from './parkLife16.js'
 import {groundPlane} from './planting13.js'
 const {sin,cos,imul}=Math
 const limit=192,cell=atlas.cell
@@ -90,9 +91,15 @@ function litter(){
 export function createUnderstory(scene){
   const green=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide})
   const soil=new T.MeshLambertMaterial({map:litter(),transparent:true,depthWrite:false})
+  const fade=woodlandFade16()
+  const herbs=fade.bind(green.clone(),true)
+  const depth=fade.bind(new T.MeshDepthMaterial({depthPacking:T.RGBADepthPacking}))
+  fade.bind(soil)
+  fade.bind(green)
   const matrix=new T.Matrix4()
   const batches=[new T.PlaneGeometry(2,2).rotateX(-Math.PI/2),layer(false),layer(true)].map((g,i)=>{
-    const m=new T.InstancedMesh(g,i?green:soil,limit)
+    const m=new T.InstancedMesh(g,[soil,herbs,green][i],limit)
+    if(i===2)m.customDepthMaterial=depth
     m.name='Minsk '+['litter','herbs','saplings'][i]
     m.count=0;m.visible=false;m.receiveShadow=true;m.castShadow=i===2
     scene.add(m)
@@ -101,10 +108,16 @@ export function createUnderstory(scene){
   let lastX=Infinity,lastZ=Infinity,disposed=false
   function update(x,z){
     if(disposed)return 0
-    if((x-lastX)**2+(z-lastZ)**2<16)return batches[0].count
+    const step=Math.hypot(x-lastX,z-lastZ)
+    if(step<4){
+      fade.move(x,z,step)
+      return batches[0].count
+    }
+    const selected=grove(x,z)
+    fade.move(x,z,step,selected)
     lastX=x;lastZ=z
     for(const m of batches)m.count=0
-    for(const {u,v,d,width,height,yaw,sapling} of grove(x,z)){
+    for(const {u,v,d,width,height,yaw,sapling} of selected){
       // A single fitted plane cannot bridge a sharp break in grade.
       if(!groundPlane(matrix,u,v,yaw,width,width,height,.008))continue
       for(let i=0;i<3;i++){
@@ -124,7 +137,7 @@ export function createUnderstory(scene){
     if(disposed)return
     disposed=true
     for(const m of batches){scene.remove(m);m.geometry.dispose();m.dispose()}
-    green.dispose();soil.map.dispose();soil.dispose()
+    herbs.dispose();depth.dispose();green.dispose();soil.map.dispose();soil.dispose()
   }
   return update
 }

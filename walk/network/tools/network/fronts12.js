@@ -1,3 +1,4 @@
+import {display16} from './display16.js'
 import catalog from '../../data/fronts12.json' with {type:'json'}
 
 // Only explicit building types select the new families. Materials and entrances are illustrative.
@@ -90,43 +91,21 @@ export const fenestration12=`
          room14*=.62+.38*smoothstep(.0,.081,.5-abs(hit14.x));
          room14+=line14*(.24+.69*light14)*warm14;
          if(shop14){
-           // Offset bays of shelves and plain packages inside the window.
-           // Profiles move at two different depths and stop at the side walls.
-           vec2 rack14=rear+.98*slope;
-           if(dist14>.98 && abs(rack14.x)<.448){
-             float column14=floor((rack14.x+.5)*4.);
-             float row14=floor((rack14.y+.5)*5.);
-             float shelf14=fract((rack14.y+.5)*5.);
-             float pack14=(rack14.x+.5)*13.;
-             float lot14=fract(17.81*rng14.y+floor(pack14)*.613+row14*.419);
-             vec3 tone14=mix(vec3(.62,.247,.098),vec3(.136,.302,.269),step(.46,lot14));
-             tone14=mix(tone14,vec3(.76,.603,.339),step(.80,lot14));
-             float mask14=smoothstep(.21+.45*lot14,.28+.45*lot14,shelf14)*
-               (1.-smoothstep(.37,.475,abs(fract(pack14)-.5)));
-             float rail14=smoothstep(.907,.983,shelf14);
-             float post14=smoothstep(.445,.49,abs(fract((rack14.x+.5)*4.)-.5));
-             float strength14=1.-smoothstep(.013,.043,roomAA14);
-             vec3 display14=mix(room14*.58,tone14,mask14);
-             display14=mix(display14,vec3(.82,.55,.31),rail14);
-             display14=mix(display14,vec3(.076,.052,.037),post14);
-             if(row14>0. && mod(column14+floor(5.*rng14.y),4.)!=0.)
-               room14=mix(room14,display14,strength14);
-           }
-           vec2 plinth14=rear+.46*slope;
-           if(dist14>.46 && plinth14.y>.235){
-             room14=mix(vec3(.14,.094,.058),vec3(.73,.54,.32),
-               1.-smoothstep(.002,.018+roomAA14,abs(plinth14.y-.25)));
-           }
+           ${display16}
          }else{
            vec2 desk14=rear+.92*slope;
-           if(dist14>.92 && abs(desk14.x)<.401){
+           // Upper retail bays alternate between worktops and open rooms.
+           bool retail16=series==10.;
+           if(retail16)desk14+=slope*.34*rng14.x;
+           if(dist14>.92 && abs(desk14.x)<.401 && (!retail16||rng14.z>.43)){
              float book14=fract((desk14.x+.51)*21.);
              float screen14=abs(desk14.x+.164-.32*rng14.z);
+             if(retail16)screen14=abs(desk14.x-.194+.416*rng14.y);
              if(desk14.y>.205)room14=vec3(.094,.054,.034);
              else if(desk14.y>.19)room14=vec3(.33,.194,.091);
              else if(!quiet14&&rng14.y<.69&&desk14.y>.006&&screen14<.121)
                room14=vec3(.022,.036,.047)*(.42+.75*step(.109,screen14));
-             else if(desk14.x>.215 && desk14.y>.056+.06*fract(floor((desk14.x+.51)*21.)*.37))
+             else if((!retail16||rng14.x>.48)&&desk14.x>.215 && desk14.y>.056+.06*fract(floor((desk14.x+.51)*21.)*.37))
                room14=mix(vec3(.169,.216,.115),vec3(.41,.183,.108),book14);
            }
            vec2 cloth14=rear+.354*slope;
@@ -137,6 +116,7 @@ export const fenestration12=`
              room14=mix(room14,weave14*(.83+.14*cos(104.*cloth14.x)),fabric14*.87);
            }else{
              float blind14=1.-smoothstep(.0,.015+roomAA14,cloth14.y+.39-.576*rng14.y*rng14.y);
+             if(retail16)blind14=1.-smoothstep(.0,.018+roomAA14,cloth14.y+.45-.732*rng14.x);
              float rib14=.87+.13*cos(126.*cloth14.y)*(1.-smoothstep(.009,.03,roomAA14));
              room14=mix(room14,vec3(.29,.313,.298)*rib14,blind14*.91);
            }

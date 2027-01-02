@@ -1,0 +1,65 @@
+{
+  "definition": "max absolute sRGB channel delta (0–255) between decoded WebP pixels, including compression effects. Not a quality score.",
+  "rows": [
+    {
+      "id": "portal-display",
+      "meanPeakChannel": 8.5384,
+      "max": 153,
+      "pixelsAtLeast18": 107535
+    },
+    {
+      "id": "store-lamps",
+      "meanPeakChannel": 20.4815,
+      "max": 148,
+      "pixelsAtLeast18": 274885
+    },
+    {
+      "id": "store-vases",
+      "meanPeakChannel": 29.6059,
+      "max": 156,
+      "pixelsAtLeast18": 394018
+    },
+    {
+      "id": "store-books",
+      "meanPeakChannel": 22.8817,
+      "max": 121,
+      "pixelsAtLeast18": 243664
+    },
+    {
+      "id": "medvezhino",
+      "meanPeakChannel": 1.7352,
+      "max": 104,
+      "pixelsAtLeast18": 11593
+    },
+    {
+      "id": "botanical",
+      "meanPeakChannel": 1.4573,
+      "max": 106,
+      "pixelsAtLeast18": 11735
+    },
+    {
+      "id": "tivali",
+      "meanPeakChannel": 1.3471,
+      "max": 109,
+      "pixelsAtLeast18": 11879
+    },
+    {
+      "id": "district-estate",
+      "meanPeakChannel": 14.9161,
+      "max": 246,
+      "pixelsAtLeast18": 136382
+    },
+    {
+      "id": "district-sedan",
+      "meanPeakChannel": 12.7634,
+      "max": 243,
+      "pixelsAtLeast18": 107978
+    },
+    {
+      "id": "district-tail",
+      "meanPeakChannel": 6.577,
+      "max": 244,
+      "pixelsAtLeast18": 63288
+    }
+  ]
+}

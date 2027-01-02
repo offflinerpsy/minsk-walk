@@ -1,4 +1,6 @@
-# Minsk Walk R15
+# Minsk Walk R16
+
+[10 сравнений R15 и R16](docs/R16-review.md) · [Подробности районных машин](network/docs/districtCars16.md) · [Товары в витринах](network/docs/display16.md) · [Парки](docs/parkLife16.md)
 
 [Входы, автомобили и покрытия R15](docs/R15-review.md) · [Подлесок R14](docs/R14-review.md) · [Сравнение R12 и R13](docs/R13-review.md) · [Прежние 27 пар](docs/R12-review.md) · [История R11](docs/R11-review.md).
 
@@ -17,7 +19,7 @@ npm run compare
 
 ## Проверка
 
-С установленным Chromium для Playwright или с MW_CHROMIUM выполните `npm run circuit`, `npm run smoke` и `node tools/review/compare15-smoke.cjs`. Для повторной съёмки в отдельной копии перейдите в network и запустите `node tools/network/qa15.cjs`. Для исходной версии задайте MW_R14 с путём к Minsk-Walk-R14.html. Проверяется SHA-256. В ветке хранятся исходники карты, кадры и подмножество тестов. Исходный снимок OSM, отдельная галерея, общий реестр доказательств и полный набор тестов находятся в архиве проекта.
+С установленным Chromium для Playwright или с MW_CHROMIUM выполните `npm run circuit`, `npm run smoke` и `node tools/review/compare16-smoke.cjs`. Для повторной съёмки в отдельной копии перейдите в network и запустите `node tools/network/qa16.cjs`. Для исходной версии задайте MW_R15 с путём к Minsk-Walk-R15.html. Проверяется SHA-256. В ветке хранятся исходники карты, кадры и подмножество тестов. Исходный снимок OSM, отдельная галерея, общий реестр доказательств и полный набор тестов находятся в архиве проекта.
 
 ## Детализация
 

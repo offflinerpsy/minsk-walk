@@ -1,6 +1,10 @@
+import {carShell} from '../../../src/carShell.js'
+import {carCabin,carGlass} from '../../../src/carCabin.js'
+import {wheel,halfTrack,radius,axleOffsets,fittings} from '../../../src/carRunningGear.js'
+import {paintNormals,housings,runningLamps,stopLamps} from '../../../src/carFinish15.js'
 import * as T from 'three'
 import {ground,R} from '../../../src/geo.js'
-import {shape,carBody,carTrim,spokes,lamps,brakeLights} from '../../../src/lifeModels.js'
+import {shape,carBody,carTrim,spokes,brakeLights} from '../../../src/lifeModels.js'
 import {aspect} from './signals11.js'
 
 const {smoothstep,clamp}=T.MathUtils
@@ -118,12 +122,12 @@ export function createDistrictCars(scene,getInventory,map=globalThis.minskLayers
   group.name='District cars';scene.add(group)
   const depth=new T.MeshDepthMaterial({depthPacking:T.RGBADepthPacking,side:T.DoubleSide})
   depth.onBeforeCompile=fadeShader
-  function batch(name,model,lights=false,caster=false){
-    const g=shape(model),limit=model===spokes?capacity*2:capacity
+  function batch(name,model,lights=false,caster=false,limit=model===spokes?capacity*2:capacity,material){
+    const g=shape(model)
     g.setAttribute('reveal',new T.InstancedBufferAttribute(new Float32Array(limit),1).setUsage(T.DynamicDrawUsage))
     const common={vertexColors:true,side:T.DoubleSide}
-    const mat=lights?new T.MeshBasicMaterial({...common,toneMapped:false}):
-      new T.MeshPhongMaterial({...common,shininess:51,specular:0x686f79})
+    const mat=material??(lights?new T.MeshBasicMaterial({...common,toneMapped:false}):
+      new T.MeshPhongMaterial({...common,shininess:51,specular:0x686f79}))
     mat.onBeforeCompile=fadeShader
     const mesh=new T.InstancedMesh(g,mat,limit)
     mesh.name=name;mesh.instanceMatrix.setUsage(T.DynamicDrawUsage)
@@ -132,10 +136,29 @@ export function createDistrictCars(scene,getInventory,map=globalThis.minskLayers
     mesh.frustumCulled=false;mesh.count=0;group.add(mesh)
     return mesh
   }
+  // Only the nearest eight cars may use the city-centre body and wheels.
+  // No extra light sources, texture maps or shadow passes.
+  const budget=8
+  const close=[false,true].map(long=>{
+    const label=long?'Close estate':'Close sedan'
+    const skin=batch(label,carShell(long),false,true,budget)
+    paintNormals(skin.geometry)
+    const cabins=[false,true].map(alt=>batch(label+' cabin '+Number(alt),(...args)=>{
+      carCabin(long,alt)(...args);fittings(...args);housings(...args)
+    },false,false,budget,new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide})))
+    const glass=batch(label+' glazing',carGlass(long),false,false,budget,new T.MeshPhongMaterial({
+      vertexColors:true,transparent:true,opacity:.42,side:T.DoubleSide,depthWrite:false,
+      shininess:72,specular:0x9eb3c2
+    }))
+    glass.material.forceSinglePass=true
+    return {skin,cabins,glass}
+  })
+  const tyres=[-1,1].map(side=>batch('District tyre '+side,wheel(side),false,true,budget*2))
+  const rearLight=batch('Close stop lamps',stopLamps,true,false,budget)
   const cars=[false,true].map(long=>[
     batch(long?'Estate':'Sedan',carBody(long),false,true),
     batch(long?'Estate glass':'Sedan glass',(...args)=>carTrim(...args,long),false,true)])
-  const rims=batch('Rolling rims',spokes),led=batch('Headlamps',lamps,true),stop=batch('Stop lamps',brakeLights,true)
+  const rims=batch('Rolling rims',spokes),led=batch('Headlamps',runningLamps,true),stop=batch('Stop lamps',brakeLights,true)
   // A soft contact patch also works when the sun's shadow map is far from
   // the car. Keep the outer silhouette inside the lane, below the tyres.
   const contact=batch('Underbody contact',(_,face)=>{
@@ -150,6 +173,24 @@ export function createDistrictCars(scene,getInventory,map=globalThis.minskLayers
     s.fragmentShader='varying vec2 patch11;\n'+s.fragmentShader.replace('#include <color_fragment>',`
       vec2 margin=1.-smoothstep(vec2(.53,.64),vec2(1.),abs(patch11));
       diffuseColor=vec4(.012,.013,.014,.65*margin.x*margin.y);
+    `)
+  }
+  // Local forward is +Z. Fade both lobes before the outer edge of the
+  // lane. A single blended draw covers all night-time pools.
+  const beam=batch('District headlight pools',(_,face)=>{
+    face(0xffdea5,[-1.36,0,-3.2],[-1.36,0,3.2],[1.36,0,3.2],[1.36,0,-3.2])
+  },true,false,budget)
+  Object.assign(beam.material,{transparent:true,depthWrite:false,blending:T.AdditiveBlending,forceSinglePass:true})
+  beam.material.onBeforeCompile=s=>{
+    fadeShader(s)
+    s.vertexShader='varying vec2 pool16;\n'+s.vertexShader.replace('#include <begin_vertex>',
+      '#include <begin_vertex>\n pool16=position.xz;')
+    s.fragmentShader='varying vec2 pool16;\n'+s.fragmentShader.replace('#include <color_fragment>',`
+      #include <color_fragment>
+      float v16=pool16.y/3.2;
+      float u16=(abs(pool16.x)-.56)/(.61+.13*v16);
+      float f16=1.-smoothstep(.08,1.,u16*u16+v16*v16);
+      diffuseColor.a*=f16*(.85-.15*v16);
     `)
   }
   const cache=new WeakMap()
@@ -185,24 +226,54 @@ export function createDistrictCars(scene,getInventory,map=globalThis.minskLayers
     active.sort((a,b)=>a.r-b.r)
     for(const m of group.children)m.count=0
     count=0
-    for(const {x,z,run:{u,v,seed},d,alpha,braking} of active){
+    let detailed=0
+    const dusk=scene.backgroundIntensity<.99
+    beam.material.opacity=scene.backgroundIntensity<.4?.26:.13
+    for(const {x,z,r,run:{u,v,seed,length},d,alpha,braking} of active){
       if(count>=capacity)break
       const front=ground(x+1.39*u,z+1.39*v),rear=ground(x-1.4*u,z-1.4*v)
       const pitch=Math.atan2(rear-front,2.79),yaw=Math.atan2(u,v),y=(front+rear)*.5+.017
-      const [skin,trim]=cars[seed%3===0?1:0]
+      const style=Number(seed%3===0),colour=paint[seed%paint.length]
+      const near=r<53&&detailed<budget
       pose.position.set(x,y,z);pose.rotation.set(pitch,yaw,0,'YXZ');pose.updateMatrix()
-      put(skin,alpha,paint[seed%paint.length]);put(trim,alpha);put(led,alpha);put(contact,alpha)
-      if(braking)put(stop,alpha)
-      for(const axle of [-1.4,1.39]){
-        const along=axle*Math.cos(pitch)+.33*Math.sin(pitch)
-        pose.position.set(x+along*u,y+.33*Math.cos(pitch)-axle*Math.sin(pitch),z+along*v)
-        pose.rotation.set(pitch+d/.33,yaw,0,'YXZ');pose.updateMatrix()
-        put(rims,alpha)
+      put(led,alpha);put(contact,alpha)
+      if(near){
+        detailed++
+        const {skin,cabins,glass}=close[style]
+        put(skin,alpha,colour);put(cabins[(seed>>>3)&1],alpha);put(glass,alpha)
+      }else{
+        const [skin,trim]=cars[style]
+        put(skin,alpha,colour);put(trim,alpha)
+      }
+      if(braking)put(near?rearLight:stop,alpha)
+      for(const axle of axleOffsets){
+        const along=axle*Math.cos(pitch)+radius*Math.sin(pitch)
+        const ax=x+along*u,az=z+along*v
+        pose.rotation.set(pitch+d/radius,yaw,0,'YXZ')
+        pose.position.set(ax,y+radius*Math.cos(pitch)-axle*Math.sin(pitch),az)
+        pose.updateMatrix()
+        // One shared axle stream. Suppress its flat spokes when the four
+        // independent alloy wheels occupy the same space.
+        put(rims,near?0:alpha)
+        if(near)for(let j=0;j<2;j++){
+          const side=j?halfTrack:-halfTrack
+          const a=ax+side*v,b=az-side*u
+          pose.position.set(a,ground(a,b)+.009+radius/Math.cos(pitch),b)
+          pose.updateMatrix();put(tyres[j],alpha)
+        }
+      }
+      if(near&&dusk&&length-d>2.4){
+        const a=x+u*5.5,b=z+v*5.5
+        const h=ground(a+u*3.2,b+v*3.2),l=ground(a-u*3.2,b-v*3.2)
+        pose.position.set(a,(h+l)*.5+.023,b)
+        pose.rotation.set(Math.atan2(l-h,6.4),yaw,0,'YXZ')
+        pose.updateMatrix()
+        put(beam,alpha*smoothstep(length-d,2.4,8.7))
       }
       count++
     }
     for(const m of group.children){
-      m.visible=m.count>0
+      m.visible=m.count>0&&(m!==rims||count>detailed)
       if(!m.visible)continue
       m.instanceMatrix.needsUpdate=true
       m.geometry.attributes.reveal.needsUpdate=true

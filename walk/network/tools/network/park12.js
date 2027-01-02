@@ -1,6 +1,7 @@
+import {parkBorder16,footfall16,wornSlabs16} from './parkLife16.js'
 import {timberMaterial} from './timber13.js'
 import * as T from 'three'
-import {border,paving,aggregate,shrub,tuft,shade,plantAround,groundPlane} from './planting13.js'
+import {border,paving,aggregate,shrub,tuft,shade,groundPlane} from './planting13.js'
 import {roadHeight} from '../../../src/curbs.js'
 import {fixture,createForagers,gardenSites} from './garden11.js'
 import inventory from '../../data/park12.json' with {type:'json'}
@@ -40,6 +41,7 @@ export function createPark(scene,edges){
     if(batches[k])return batches[k]
     const shape=make[k]()
     const m=new T.InstancedMesh(shape,materials[k],limits[k]*(k===3?5*16:1))
+    if(k===4)wornSlabs16(m)
     m.name='Minsk park '+names[k]
     m.castShadow=k!==4&&k<8;m.receiveShadow=k!==9
     m.count=0
@@ -78,6 +80,8 @@ export function createPark(scene,edges){
         -s*width,0,c*depth,z-s*a+c*b,
         0,0,0,1)
       if(across)matrix.multiply(turnSeat)
+      mesh.geometry.attributes.apron16.setXYZW(mesh.count,a,b,across?-width:width,depth)
+      mesh.geometry.attributes.walk16.setXY(mesh.count,length,(seedFor(x,z)%628)*.01)
       mesh.setMatrixAt(mesh.count++,matrix)
     }
     module(-.56,.045,1.12,1.15,true)
@@ -140,10 +144,18 @@ export function createPark(scene,edges){
     }
     if(birds.length)batch(3)
     garden.sort((a,b)=>a.d-b.d)
-    for(const {row,seed} of garden)plantAround(row,nearby,seed,plant)
+    for(const {row,seed,d} of garden){
+      const [k,u,v,yaw,,,length]=row
+      if(k===0&&!length&&d<21**2)footfall16(u,v,yaw,seed,edges,contact)
+      parkBorder16(row,nearby,seed,plant)
+    }
     for(const mesh of batches)if(mesh){
       mesh.visible=mesh.count>0
       if(!mesh.visible)continue
+      if(mesh===batches[4]){
+        mesh.geometry.attributes.apron16.needsUpdate=true
+        mesh.geometry.attributes.walk16.needsUpdate=true
+      }
       mesh.instanceMatrix.needsUpdate=true
       if(mesh.instanceColor)mesh.instanceColor.needsUpdate=true
       mesh.computeBoundingSphere()
