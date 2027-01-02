@@ -12,7 +12,7 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('url'),assert=req
     const callbacks=new Map();let id=0,now=0
     window.requestAnimationFrame=fn=>{callbacks.set(++id,fn);return id}
     window.cancelAnimationFrame=k=>callbacks.delete(k)
-    window.step=()=>{now+=125;const prev=[...callbacks.values()];callbacks.clear();for(const cb of prev)cb(now)}
+    window.step=(delta=125)=>{now+=delta;const prev=[...callbacks.values()];callbacks.clear();for(const cb of prev)cb(now)}
   })
   await page.goto(pathToFileURL('dist/map.html').href+'#virtual')
   const click=id=>page.evaluate(id=>document.getElementById(id).click(),id)
@@ -45,6 +45,31 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('url'),assert=req
   assert.equal(await page.locator('#scene3d canvas').getAttribute('data-distance'),'0.00')
   await choose('flag');await shot('lens-flag','detail')
   await choose('town-hall');await shot('lens-hall','detail')
+  await click('hallTour');await shot('tour-portico','detail')
+  const lens=()=>page.locator('#sightLens').inputValue()
+  const nav=title=>page.evaluate(title=>[...document.querySelectorAll('#scene3d button')].find(el=>el.textContent===title).click(),title)
+  assert.equal(await lens(),'hall-front')
+  await nav('Фото')
+  assert.ok(await page.evaluate(async()=>{
+    const el=document.querySelector('.refPhoto img')
+    await el.decode()
+    return el.naturalWidth>320&&!el.parentElement.hidden&&el.src.startsWith('data:')
+  }))
+  await page.screenshot({path:'dist/hall-photo.png'})
+  await nav('Скрыть');await nav('Автотур')
+  await page.evaluate(()=>{step();step(7700)})
+  assert.equal(await lens(),'hall-entry')
+  await nav('Пауза');await nav('‹');assert.equal(await lens(),'hall-front')
+  await click('cityTour')
+  assert.equal(await page.locator('.stopNav span').innerText(),'1 / 25')
+  await nav('›');assert.equal(await page.locator('.stopNav span').innerText(),'2 / 25')
+  await choose('hall-front');await page.evaluate(()=>step())
+  await click('explore11')
+  await page.keyboard.down('w');await shot('free-hall','roam');await page.keyboard.up('w')
+  assert.ok(Number(await page.locator('#scene3d canvas').getAttribute('data-pz'))>349)
+  await nav('К маршруту');await shot('rejoined','walk')
+  assert.equal(await page.locator('#scene3d canvas').getAttribute('data-distance'),'0.00')
+  console.log('Tours, embedded photo, manual walk and return OK')
   await click('fly');await seek(320);await shot('over-city','fly')
   await click('exit3d');await click('catalog')
   const key=await page.evaluate(()=>{

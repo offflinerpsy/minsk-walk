@@ -51,6 +51,7 @@ const url=pathToFileURL('dist/Minsk-Walk-R11-Compare.html').href
         })
         assert.ok(ok,'Invalid pair '+i+' at width '+width)
       }
+      assert.ok(await page.locator('#ref').evaluate(async img=>{await img.decode();return img.naturalWidth>200&&img.src.startsWith('data:image/jpeg')}))
       await page.click('[data-mode="0"]');assert.equal(await split(),'100%')
       await page.click('[data-mode="2"]');assert.equal(await split(),'0%')
       await page.click('[data-mode="1"]');assert.ok(Math.abs(parseFloat(await split())-75)<=1)

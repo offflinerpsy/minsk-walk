@@ -134,6 +134,13 @@ export const landmarkFinish = `
     bool facade=craft>=5. && craft<=7.;
     float spill=abs(n.y)<.65?.46:0.;
     float strength=nearFactor*(craft==0.?.52:.78);
+    // The Town Hall's lime render has much finer grain than exposed stone.
+    bool lime=distance(metre.xz,vec2(-58.54,382.75))<23. && !wood && !slab &&
+      surfaceType<.5 && min(diffuseColor.g,diffuseColor.b)>.53;
+    if(lime){
+      strength*=.23;
+      diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.96,.948,.895),.37);
+    }
     if(atMuseum && !slab && !wood){
       strength*=facade?.63:.46;
       vec3 plasterTint=vec3(1.065,1.286,1.50);
@@ -159,7 +166,7 @@ export const landmarkFinish = `
       bool chapel=surfaceType==2. && distance(metre.xz,vec2(-619.6,1168.4))<34.;
       vec3 rock=chapel?vec3(1.):surfaceType==2.?mwBrick(p):(slab || craft==4. || liteSeed>245.5)?mwStone(p):mwPlaster(p);
       float worn=atMuseum && !slab && craft!=4.?(facade?.54:.30):1.;
-      diffuseColor.rgb*=mix(vec3(1.),rock,nearFactor*worn);
+      diffuseColor.rgb*=mix(vec3(1.),rock,nearFactor*worn*(lime?.22:1.));
     }
     if(craft==4. && abs(n.y)<.65){
       diffuseColor.rgb*=coursing(vec2(p.x,h),nearFactor);

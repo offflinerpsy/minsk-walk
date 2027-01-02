@@ -1,3 +1,4 @@
+import {bindGround} from '../../../src/minskMaterials.js'
 import {districtZebras,paintGeometry,streetWidths} from './stripe-mesh.js'
 import * as T from 'three'
 import { city, ground, R } from '../../../src/geo.js'
@@ -229,11 +230,16 @@ function groundFinish(map) {
       float grit=(outerGrain(floor(p*53.))-.5)*fine;
       float patchNoise=outerNoise(p*.42)-.5;
       float fleck=outerNoise(p*vec2(4.5,6.7))-.5;
-      vec3 turf=mix(vec3(.198,.303,.080),vec3(.277,.365,.121),dry);
+      // The lawn uses the shared, metre-scaled grass scans. Blend two
+      // orientations to avoid a visible grid at walking and flight heights.
       float broad=outerNoise(p*.078)-.5;
-      float thatch=(outerNoise(p*vec2(16.,9.))-.5)*fine;
-      turf=mix(turf,vec3(.385,.301,.124),smoothstep(.21,.63,broad+.53*patchNoise)*.67);
-      turf*=1.+broad*.18+patchNoise*.34+fleck*.23+grit*.38+thatch*.32;
+      vec2 lawn=p+vec2(.17,-.11)*patchNoise;
+      vec3 leaf=mix(mwGrass(lawn),mwGrass(mat2(.78,.63,-.63,.78)*lawn*.79),
+                    .34+.24*broad);
+      vec3 turf=mix(vec3(.125,.209,.076),vec3(.215,.287,.117),dry);
+      turf*=mix(vec3(1.),leaf,.81);
+      turf*=1.+broad*.16+patchNoise*.15+fleck*.09+grit*.07;
+      turf*=vec3(1.+.11*patchNoise,1.,1.-.10*patchNoise);
       vec2 slab=p/vec2(.62,.38);
       slab.x+=.5*mod(floor(slab.y),2.);
       vec2 q=abs(fract(slab)-.5);
@@ -243,10 +249,13 @@ function groundFinish(map) {
         (outerGrain(floor(slab))-.5)*.14*(1.-smoothstep(.16,.55,pixel)));
       vec3 asphalt=vec3(.167,.17,.178)*(1.+grit*.36+patchNoise*.18+fleck*.13);
       vec3 result=mix(base,asphalt,road);
-      result=mix(result,turf,grass*dry);
+      float lawnMask=grass*smoothstep(.045,.095,base.g-base.b);
+      result=mix(result,turf,lawnMask);
       result=mix(result,stone,paved);
-      diffuseColor.rgb=mix(result,base, .19+.59*smoothstep(.34,2.8,pixel));
+      float farMix=smoothstep(.34,2.8,pixel);
+      diffuseColor.rgb=mix(result,base,mix(.19+.59*farMix,.05+.28*farMix,lawnMask));
     `)
+    bindGround(s)
   }
   return material
 }

@@ -1,3 +1,5 @@
+import {bindGround} from '../../../src/minskMaterials.js'
+import {asphaltFunctions} from '../../../src/roadSurface.js'
 import * as T from 'three'
 import {R,ground} from '../../../src/geo.js'
 
@@ -110,9 +112,11 @@ function build(rows,edges){
 function finish(){
   const mat=new T.MeshLambertMaterial({side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:-.45,polygonOffsetUnits:-1})
   mat.onBeforeCompile=s=>{
-    s.vertexShader='attribute vec4 bikeData; attribute float repeatMetres; varying vec4 lane; varying float periodM;\n'+s.vertexShader.replace('#include <begin_vertex>',
-      '#include <begin_vertex>\n lane=bikeData; periodM=repeatMetres;')
+    s.vertexShader='attribute vec4 bikeData; attribute float repeatMetres; varying vec4 lane; varying float periodM; varying vec2 cycleXZ;\n'+s.vertexShader.replace('#include <begin_vertex>',
+      '#include <begin_vertex>\n lane=bikeData; periodM=repeatMetres; cycleXZ=position.xz;')
     s.fragmentShader=`
+      ${asphaltFunctions}
+      varying vec2 cycleXZ;
       varying vec4 lane;
       varying float periodM;
       float strokeM(vec2 p,vec2 a,vec2 b){
@@ -133,24 +137,82 @@ function finish(){
       float distM=abs(lane.z)*.5-abs(lane.x);
       float pixelM=clamp(max(fwidth(lane.x),fwidth(lane.y)),.001,.3);
       bool ride=lane.z>0.;
+      vec3 chips=roadAggregate(cycleXZ,0.);
       if(!ride&&lane.w>.5)discard;
       float blockM=max(abs(distM-.225),abs(mod(lane.y,.84)-.42));
       float borderM=ride?(1.-smoothstep(.184,.184+pixelM,blockM))*smoothstep(.45,.7,lane.w):
         1.-smoothstep(.027,.027+pixelM,abs(distM-.09));
       vec2 pM=vec2(mod(lane.y,max(periodM,1.))-.5*periodM,-lane.x);
       float signM=(1.-smoothstep(.025,.025+pixelM,cycleM(pM)))*step(1.,periodM);
-      vec3 baseM=ride?vec3(.037,.292,.224):vec3(.313,.147,.103);
+      // Pigmented binder retains the same aggregate scale and sun response
+      // as the adjoining road. The applied white paint fills most pores.
+      vec3 baseM=ride?vec3(.057,.253,.196):vec3(.269,.135,.102);
+      float rimM=1.-smoothstep(.015,.095,distM);
+      baseM*=mix(vec3(1.),chips,.79)*(1.-.125*rimM);
+      vec3 enamelM=vec3(.93,.92,.85)*mix(vec3(1.),chips,.13);
       float fadeM=1.-smoothstep(.055,.26,pixelM);
-      diffuseColor.rgb=mix(baseM,vec3(.93,.92,.85),max(borderM,signM)*fadeM);
+      diffuseColor.rgb=mix(baseM,enamelM,max(borderM,signM)*fadeM);
     `)
+    bindGround(s)
   }
   return mat
 }
 
+// A few short blades break the straight ground silhouette only where a path
+// actually meets bare terrain. One nearby batch, independent of route travel.
+function verge(scene,bins,edges){
+  let previous,mesh
+  const mat=new T.MeshLambertMaterial({side:T.DoubleSide,vertexColors:true})
+  function release(){
+    if(mesh){scene.remove(mesh);mesh.geometry.dispose();mesh=null}
+  }
+  function update(x,z){
+    const cx=12*Math.round(x/12),cz=12*Math.round(z/12),id=key(cx,cz)
+    if(previous===id)return
+    previous=id;release()
+    const pos=[],colors=[]
+    for(let i=tile(cx-60);i<=tile(cx+60);i++)for(let j=tile(cz-60);j<=tile(cz+60);j++){
+      for(const {s,l,r,start,stop,id} of bins.get(key(i,j))??[]){
+        const len=(stop-start)*s.len,mid=(start+stop)*.5*s.len
+        if(Math.hypot(s.a[0]+s.u*mid-cx,s.a[1]+s.v*mid-cz)>25+len/2)continue
+        let seed=(id^Math.round((s.start+s.len*start)*100))>>>0
+        function random(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+        for(let d=random()*.36;d<len;d+=.15+random()*.36){
+          const t=start+d/s.len,side=random()<.5?-1:1
+          const u=s.a[0]+s.u*t*s.len+side*(l[0]*(1-t)+r[0]*t)
+          const v=s.a[1]+s.v*t*s.len+side*(l[1]*(1-t)+r[1]*t)
+          // Keep all random draws before visibility tests for reproducible clumps.
+          const h=.026+.047*random(),spread=.08*random(),phase=random()*6.28
+          if((u-cx)**2+(v-cz)**2>625||edges.height(u,v)>.001)continue
+          for(let k=0;k<7;k++){
+            const angle=phase+2.4*k,a=Math.sin(angle),b=Math.cos(angle)
+            const offset=(k-3)*.018,margin=side*(.012+spread+.017*b)
+            const X=u+s.u*offset-s.v*margin,Z=v+s.v*offset+s.u*margin,Y=ground(X,Z)
+            pos.push(X-.006*a,Y-.004,Z-.006*b,X+.006*a,Y-.004,Z+.006*b,
+              X+.026*b,Y+h*(.86+.24*a),Z-.026*a)
+            colors.push(.116,.158,.057,.116,.158,.057,.28+.056*b,.341+.043*b,.126)
+          }
+        }
+      }
+    }
+    if(!pos.length)return
+    const geometry=new T.BufferGeometry()
+    geometry.setAttribute('position',new T.Float32BufferAttribute(pos,3))
+    geometry.setAttribute('color',new T.Float32BufferAttribute(colors,3))
+    geometry.computeVertexNormals()
+    mesh=new T.Mesh(geometry,mat);mesh.name='Minsk cycle verge';mesh.receiveShadow=true
+    scene.add(mesh)
+  }
+  update.dispose=()=>{release();mat.dispose();previous=null}
+  return update
+}
+
 export function createBikeLanes(scene,map,graphData,edges){
   const bins=index(map.marked),active=new Map(),material=finish()
+  const grass=verge(scene,bins,edges)
   let previous
   function update(x,z){
+    grass(x,z)
     const a=tile(x),b=tile(z),id=key(a,b)
     if(previous===id)return active.size
     previous=id
@@ -169,7 +231,7 @@ export function createBikeLanes(scene,map,graphData,edges){
   }
   update.dispose=()=>{
     for(const m of active.values()){scene.remove(m);m.geometry.dispose()}
-    active.clear();material.dispose();previous=null
+    active.clear();grass.dispose();material.dispose();previous=null
   }
   return update
 }

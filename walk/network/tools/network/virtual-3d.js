@@ -1,3 +1,5 @@
+import {createDistrictCars} from './districtCars11.js'
+import {createDistrictWalkers} from './districtWalkers11.js'
 import {roamControl} from './roam11.js'
 import {createGarden} from './garden11.js'
 import {createFurniture} from './furniture11.js'
@@ -29,7 +31,9 @@ function createEngine(){
  const bike=createBikeLanes(world.scene,map,graphData,edges)
  const garden=createGarden(world.scene,map,graphData,edges)
  const furniture=createFurniture(world.scene,signals.inventory)
- return {canvas,world,helicopter,cells,greenery,edges,signals,bike,garden,furniture}
+ const cars=createDistrictCars(world.scene,signals.inventory,map)
+ const walkers=createDistrictWalkers(world.scene,edges)
+ return {canvas,world,helicopter,cells,greenery,edges,signals,bike,garden,furniture,cars,walkers}
 }
 const short=a=>Math.atan2(Math.sin(a),Math.cos(a))
 function bearing(track,d,span){
@@ -38,7 +42,7 @@ function bearing(track,d,span){
  return Math.atan2(x-a,z-b)
 }
 window.createVirtual3D=function(container,exit,hold){
- const {canvas,world,helicopter,cells,greenery,edges,signals,bike,garden,furniture}=engine??=createEngine()
+ const {canvas,world,helicopter,cells,greenery,edges,signals,bike,garden,furniture,cars,walkers}=engine??=createEngine()
  const camera=world.camera,plane=helicopter.body
  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
  let track,state,raf,previous,arc=0,heading=null,pan=0,tilt=0,drag,sun=0,closed=false
@@ -128,6 +132,8 @@ window.createVirtual3D=function(container,exit,hold){
   bike(cx,cz)
   garden(cx,cz,reduced?0:now*.001)
   canvas.dataset.lamps=furniture(cx,cz,sun)
+  canvas.dataset.cars=cars(cx,cz,now*.001)
+  canvas.dataset.walkers=walkers(cx,cz,now*.001)
   if(free){
    plane.visible=false
    delete canvas.dataset.lens

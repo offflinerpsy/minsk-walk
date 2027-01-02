@@ -817,8 +817,13 @@ function cityHall(g) {
       box(f, chalk, 0, y, 3.437, 1.23, 0.054, 0.052)
     box(f, chalk, 0, 17.55, 3.449, 0.067, 2.38, 0.052)
     for (const y of [22.01, 22.18, 25.55, 25.72]) box(f, bone, 0, y, 3.34, 6.8, 0.063, 0.24)
-    if (i % 2) light(f, 0, 19.67, 3.23, 1.04, 1.21, 0.5)
-    else cityShield(f)
+    // The shield faces the square. The garden side has an arched window.
+    if (i === 0) cityShield(f)
+    else {
+      const upper = part(f)
+      upper.name = i === 2 ? 'hall-rear-tower-window' : 'hall-side-tower-window'
+      light(upper, 0, 19.67, 3.23, 1.04, 1.21, 0.5)
+    }
     clockFace(f)
   })
   // The square roof curves inward up to the base of the spire.

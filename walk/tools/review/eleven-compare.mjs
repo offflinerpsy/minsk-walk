@@ -52,6 +52,8 @@ for(const [id,label,pose,zoom] of frames){
   }
   records.push({id,label,note:notes[id],h:pose[2],zoom,images,same:images[0]===images[1]})
 }
+const photos=Object.fromEntries([...JSON.parse(readFileSync('data/visit-town-hall.json')).photos,...JSON.parse(readFileSync('data/street-gallery.json'))]
+ .filter(p=>['hall-right','hall-facade','hall-columns','hall-clock'].includes(p.id)).map(p=>[p.id,{...p,src:'data:image/jpeg;base64,'+readFileSync('public/'+p.photo).toString('base64')}]))
 const font=file=>readFileSync(new URL('../../node_modules/@fontsource-variable/manrope/'+file,import.meta.url))
 const faces=['latin','cyrillic'].map(lang=>`@font-face{font-family:Manrope;font-weight:200 800;src:url(data:font/woff2;base64,${font('files/manrope-'+lang+'-wght-normal.woff2').toString('base64')}) format("woff2");unicode-range:${lang==='latin'?'U+0000-00FF,U+2000-206F,U+2190-21FF':'U+0400-052F'}}`).join('')
 const html=`<!doctype html>
@@ -113,6 +115,11 @@ header{padding-bottom:10px}.brand{font-size:15px;gap:7px}.brand svg{width:24px}.
 .caption{flex-direction:column-reverse;gap:10px;margin-top:12px}.nav{width:100%;justify-content:space-between}.tag{top:8px;left:8px}.tag.right{right:8px}
 #grip:after{width:35px;height:35px;line-height:33px;font-size:19px}.caption p{font-size:14px}.nav button{min-width:60px}
 }
+#sources{margin-top:16px;padding:13px 0;border-top:1px solid #ffffff25}
+#sources h2{margin:0 0 10px}
+#ref{display:block;max-height:455px;max-width:100%;margin:12px auto}
+#sources a{color:var(--mint)}
+#sources p{font-size:13px;margin:5px 0;line-height:1.6}
 </style></head>
 <body><main>
 <header><div class="brand"><svg width="34" height="32" viewBox="0 0 34 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 29h32M4 26V15l13-5 13 5v11M13 11V6l4-4 4 4v5M8 18h18M10 21v5m7-5v5m7-5v5"/></svg>Прогулка по Минску</div><span class="mono">R10 → R11</span></header>
@@ -129,19 +136,22 @@ header{padding-bottom:10px}.brand{font-size:15px;gap:7px}.brand svg{width:24px}.
 </div>
 <div class="caption"><div><p id="note"></p><div id="tech"></div></div>
 <div class="nav"><button id="prev" aria-label="Предыдущий ракурс">←</button><span class="mono" id="count"></span><button id="next" aria-label="Следующий ракурс">→</button></div></div>
-</section><aside id="gallery" aria-label="Все ракурсы"></aside></div>
+<div id="sources" hidden><h2>Фото для сверки</h2><p>Сравните детали с того же фасада. Положение фотографа и оптика отличаются от игровой камеры.</p><img id="ref" alt=""><p><a id="photographer" target="_blank" rel="noreferrer"></a> · <a id="licence" target="_blank" rel="noreferrer"></a></p></div>
+</section><aside id="gallery"  aria-label="Все ракурсы"></aside></div>
 <div class="foot"><span><kbd>←</kbd> <kbd>→</kbd> ракурсы　 <kbd>1</kbd> R10　 <kbd>2</kbd> сравнение　 <kbd>3</kbd> R11</span><span>Перемещайте разделитель по кадру</span></div>
 <details><summary>Как сняты кадры и что условно</summary>
 <p>В каждой паре совпадают положение камеры, точка обзора, увеличение и время сцены (4,2 с). Для съёмки в меню R10 добавлены ракурсы R11. Исходные кадры WebP размером 960 × 640 встроены без повторного сжатия.</p>
 <p>Это виды 3D-модели. Посадки между объектами карты, фасады жилых кварталов и архитектурные детали воспроизведены приблизительно. По кадрам нельзя судить о точных местах входов, доступности переходов или количестве реальных деревьев.</p>
 <p>Данные карты © OpenStreetMap contributors · ODbL 1.0</p></details>
+<!-- Manrope · ${readFileSync('licenses/manrope.txt','utf8').replaceAll('--','—')} -->
 </main><script>
+const photos=${JSON.stringify(photos).replaceAll('<','\\u003c')}
 const rows=${JSON.stringify(records).replaceAll('<','\\u003c')}
 const $=id=>document.getElementById(id),modes=[...document.querySelectorAll('[data-mode]')]
 let current=0,mode=1
 const fmt=n=>n.toLocaleString('ru-RU'),num=n=>String(n).padStart(2,'0')
 const buttons=rows.map((row,i)=>{
-  if(i===0||i===6){
+  if(i===0||row.id==='hall-front'){
     const h=document.createElement('h2')
     h.textContent=i?'Ратуша':'Кварталы и улицы'
     $('gallery').append(h)
@@ -168,6 +178,13 @@ function setMode(n){
 function show(i){
   current=(i+rows.length)%rows.length
   const row=rows[current]
+  const ref=photos[{'hall-front':'hall-facade','hall-entry':'hall-right','hall-side':'hall-columns','hall-end':'hall-columns','hall-spire':'hall-clock'}[row.id]]
+  $('sources').hidden=!ref
+  if(ref){
+    $('ref').src=ref.src;$('ref').alt=ref.alt
+    $('photographer').href=ref.source;$('photographer').textContent=ref.credit+(ref.year?' · '+ref.year:'')
+    $('licence').href=ref.licenseUrl;$('licence').textContent=ref.license
+  }
   $('picker').selectedIndex=current
   $('title').textContent=row.label
   $('count').textContent=num(current+1)+' / '+rows.length

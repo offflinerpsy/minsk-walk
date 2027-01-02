@@ -1,0 +1,272 @@
+{
+  "zebra-west": {
+    "label": "Бордюр и переход",
+    "pose": [
+      -7809.45,
+      2498.15,
+      1.77,
+      -7802.3,
+      2496,
+      0.45
+    ],
+    "zoom": 1,
+    "ms": 4200,
+    "id": "zebra-west",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "1f96f1a9be4f4029809ccadebbd1722d9ec7a0433cdee39ca2b78b201169198d"
+  },
+  "bike-junction": {
+    "label": "Велопереезд",
+    "pose": [
+      -5064.9,
+      -3449.3,
+      1.77,
+      -5050.4,
+      -3446.4,
+      1.27
+    ],
+    "zoom": 1,
+    "ms": 4200,
+    "id": "bike-junction",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "f02bd3e3014d6c797beb29df344853920628c9fcca975e0117b36439caed690e"
+  },
+  "street-junction": {
+    "label": "Подход к перекрёстку",
+    "pose": [
+      -5072.7,
+      -3427.8,
+      1.77,
+      -5059.2,
+      -3428.1,
+      1.29
+    ],
+    "zoom": 1,
+    "ms": 4200,
+    "id": "street-junction",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "138ca03bb7d3faf3b451e6f27de5bdeb158b2c43bd002a4ddd2b3e77d88d41e6"
+  },
+  "west-flight": {
+    "label": "Над перекрёстком",
+    "pose": [
+      -5091,
+      -3389,
+      42,
+      -5059,
+      -3430,
+      0.3
+    ],
+    "zoom": 1,
+    "ms": 4200,
+    "id": "west-flight",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "769759702b7820faaf5fb8754b023aea46be08acd408f2e145f8f2312f11dfd2"
+  },
+  "courtyard": {
+    "label": "Во дворе",
+    "pose": [
+      5749.5,
+      -2889.95,
+      1.77,
+      5736.3,
+      -2892.6,
+      1.25
+    ],
+    "zoom": 1,
+    "ms": 4200,
+    "id": "courtyard",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "559e5d90d383b4e35d5feb5579dcd88b4cfb26a46b036b772d96bda92528a080"
+  },
+  "canopy-flight": {
+    "label": "Между кварталами",
+    "pose": [
+      5807,
+      -2854,
+      85,
+      5680,
+      -2952,
+      1
+    ],
+    "zoom": 1,
+    "ms": 4200,
+    "id": "canopy-flight",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "77c0fa27f712ade202fc70ea125e7fa5603a03081c9594948a20433c6fb79bfe"
+  },
+  "hall-front": {
+    "label": "Портик со стороны площади",
+    "pose": [
+      -75.82,
+      348.9,
+      1.77,
+      -61.27,
+      377.41,
+      11.35
+    ],
+    "zoom": 1,
+    "ms": 4200,
+    "id": "hall-front",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "e3ad068f80161a1c13dcca23cd4048c9863672b1832eaa09bf54349284774324"
+  },
+  "hall-entry": {
+    "label": "Ступени и двери",
+    "pose": [
+      -67.18,
+      365.83,
+      1.77,
+      -62.63,
+      374.73,
+      3.1
+    ],
+    "zoom": 1,
+    "ms": 4200,
+    "id": "hall-entry",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "f8715323da13dfb9cf3ccb8f49b04bc6fc3a195f667237767d5c9f4c13cac11f"
+  },
+  "hall-side": {
+    "label": "Аркада и окна",
+    "pose": [
+      -84.1,
+      374.46,
+      1.77,
+      -68.83,
+      382.39,
+      5
+    ],
+    "zoom": 1.14,
+    "ms": 4200,
+    "id": "hall-side",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "4c037955aeb6bf60c66d51687699978c51463e42533483249c6b772fbcde5d93"
+  },
+  "hall-end": {
+    "label": "Торец ратуши",
+    "pose": [
+      -88.88,
+      391.5,
+      1.77,
+      -72.79,
+      390.02,
+      5.7
+    ],
+    "zoom": 1.1,
+    "ms": 4200,
+    "id": "hall-end",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "7257f624d651132121a413be386962818fad3ac2e6b488bd344dd1cbb928e604"
+  },
+  "hall-rear": {
+    "label": "С обратной стороны",
+    "pose": [
+      -54.42,
+      404.1,
+      1.77,
+      -55.36,
+      388.98,
+      6.5
+    ],
+    "zoom": 1,
+    "ms": 4200,
+    "id": "hall-rear",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "ef9b024e6cdd50280ebd070b88c794e2cb4d26ff96b4972bdcea03fb74adfde7"
+  },
+  "hall-east": {
+    "label": "Угол у сквера",
+    "pose": [
+      -31.16,
+      394.6,
+      1.77,
+      -49.58,
+      384.91,
+      6
+    ],
+    "zoom": 1.12,
+    "ms": 4200,
+    "id": "hall-east",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "8e0d619d3f84865e41428fa9fab6cef4415ddef52811fb20303b4e0a0b6f97b3"
+  },
+  "hall-spire": {
+    "label": "Башня и часы",
+    "pose": [
+      -89.05,
+      371.38,
+      1.77,
+      -61.72,
+      376.52,
+      19
+    ],
+    "zoom": 2.26,
+    "ms": 4200,
+    "id": "hall-spire",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "c1aed919dfd8a47755492b4b8379b6a2dea666e7b51b44f8cc83d2af3acb22ad"
+  },
+  "west-sign": {
+    "label": "Знак и ограждение",
+    "pose": [
+      -7803.85,
+      2489.8,
+      1.77,
+      -7805.59,
+      2499.6,
+      2.01
+    ],
+    "zoom": 1.18,
+    "ms": 4200,
+    "id": "west-sign",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "3de00abdebd053cba63237d4b940a14ea6ac992ade11b728dd8bacd022f7fd9c"
+  },
+  "flower-bed": {
+    "label": "Скамейка и голуби",
+    "pose": [
+      5745.5,
+      -2890.64,
+      1.77,
+      5742.15,
+      -2891.12,
+      0.68
+    ],
+    "zoom": 1,
+    "ms": 4200,
+    "id": "flower-bed",
+    "width": 960,
+    "height": 640,
+    "gl": 0,
+    "sha256": "c10bd632a1a8e2b37de56af6fb1896704faed0248026edda23672ee3acc92fe0"
+  }
+}
