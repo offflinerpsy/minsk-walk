@@ -217,6 +217,7 @@ function glazing(g, w, b, t, n, rows, tones = blue, phase = 0) {
 }
 
 import { stationHall } from './stationHall.js'
+import { portal, portalSurfaces, screen } from './stationPortal13.js'
 
 function entrance(g) {
   // The glazed centre line bows 5.75 m beyond its chord. The vestibule and
@@ -227,88 +228,9 @@ function entrance(g) {
       z = arc(x),
       dz = arc(x + 2.5) - z
     const p = g.child(x + 1.25, 0, z + dz / 2, -Math.atan2(dz, 2.5))
-    glazing(p, Math.hypot(2.5, dz), 0.75, 18.7, 1, 7, panes, i)
-    // A fractured skyline on the curved glass and the bright V of the atrium.
-    const w = Math.hypot(2.5, dz)
-    const edge = (x) => Math.max(6.1, 17.29 - 1.14 * Math.abs(x))
-    const top = (x) => 7.87 + 1.61 * Math.sin(x * 0.53)
-    p.face(
-      i < 0 ? 0xbdb7b2 : 0xd0c3b0,
-      [-w / 2, 5.94, 0.014],
-      [w / 2, 5.94, 0.014],
-      [w / 2, edge(x + 2.5), 0.014],
-      [-w / 2, edge(x), 0.014],
-    )
-    p.face(
-      i % 3 === 0 ? 0x745949 : 0x867368,
-      [-w / 2, 3.39, 0.023],
-      [w / 2, 3.39, 0.023],
-      [w / 2, top(x + 2.5), 0.023],
-      [-w / 2, top(x), 0.023],
-    )
-    if (i === -1 || i === 0) {
-      p.front(0x8d9295, 0, 13.46, 0.033, 2.43, 1.45)
-      p.front(0xdcd4bd, 0, 11.27, 0.033, 2.43, 1.41)
-      p.front(0x8e9190, 0, 9.15, 0.033, 2.43, 1.76)
-    }
-    for (let k = -1; k <= 1; k++) {
-      p.front(0xb99672, k * w * 0.28, 5.44, 0.035, 0.26, 0.52)
-      p.front(0xc3aba2, k * w * 0.28, 4.37, 0.035, 0.26, 0.52)
-    }
-    p.front(i % 2 ? 0xc3ad96 : 0xc4b3a7, -w * 0.42, 10.17, 0.038, w * 0.022, 13.4)
-    p.front(0x45382d, 0, 16.89, 0.047, w, 0.11)
-    p.front(0x725b47, 0, 3.63, 0.048, w, 0.092)
+    screen(p, Math.hypot(2.5, dz))
   }
-  g.box(slate, 0, -0.56, 25.2, 39, 1.16, 9)
-  for (let i = 0; i < 6; i++)
-    g.box(
-      i % 2 ? slate : 0x897d75,
-      0,
-      0.085 + 0.15 * i,
-      25.2 - 0.2 * i,
-      39 - i * 0.51,
-      0.17,
-      9 - i * 0.4,
-    )
-  g.box(0x60413d, 0, 2.84, 25.24, 15.3, 3.88, 3.46)
-  g.front(0x271f1e, 0, 2.45, 27, 13.7, 3.09)
-  for (let i = -4; i <= 4; i++) {
-    const x = i * 1.46
-    g.box(0xa62834, x, 2.43, 27.035, 1.435, 2.92, 0.125)
-    g.front(i % 3 === 0 ? 0x433a34 : 0x746459, x, 2.46, 27.12, 1.271, 2.57)
-    g.front(0x9d2534, x, 2.08, 27.13, 1.28, 0.09)
-    for (const d of [-1, 1]) {
-      g.front(0x9d2534, x + d * 0.623, 2.46, 27.132, 0.08, 2.62)
-      g.front(chalk, x + d * 0.37, 2.73, 27.145, 0.352, 0.15)
-    }
-    g.front(0xa1282d, x, 1.19, 27.135, 1.29, 0.37)
-    g.box(0xe6c992, x + 0.51, 2.19, 27.178, 0.054, 0.48, 0.055)
-    g.box(0x683a38, x, 3.87, 27.24, 1.5, 0.07, 0.26)
-    g.front(0xe2c691, x, 3.51, 27.14, 1.27, 0.07)
-  }
-  g.box(0x603e39, 0, 4.43, 26.18, 15.65, 1.11, 2.43)
-  g.box(0x352529, 0, 5.01, 26.25, 15.79, 0.09, 2.49)
-  for (let i = -7; i <= 7; i++) g.front(0x422c2e, i * 1.046, 4.43, 27.406, 0.018, 1.09)
-  g.front(0x332926, 0, 4.66, 27.407, 9.4, 0.526)
-  sign(g, 'ЧЫГУНАЧНЫ ВАКЗАЛ', 0, 4.66, 27.46, 0.412, 0xfff4df)
-  // English lettering on the lower fascia, traced separately from the Belarusian alphabet.
-  const roman = {
-    C: glyph.С,
-    E: glyph.Е,
-    N: ['0600', '0046', '4640'],
-    T: glyph.Т,
-    R: [...glyph.Р, '1246'],
-    A: glyph.А,
-    L: ['0006', '0646'],
-    S: ['4010', '1001', '0102', '0213', '1333', '3344', '4445', '4536', '3606'],
-    I: glyph.І,
-    O: glyph.О,
-  }
-  Array.from('CENTRAL STATION').forEach((letter, i) => {
-    const x = (i - 7) * 0.363 - 0.082
-    for (const [a, b, c, d] of roman[letter] || [])
-      g.bar(0xf9c772, x + a * 0.041, 4.28 - b * 0.041, x + c * 0.041, 4.28 - d * 0.041, 27.45, 0.039)
-  })
+  portal(g, glyph)
   for (const s of sides) {
     const p = g.child(s * 24, 0, 19.32)
     glazing(p, 18, -0.6, 18.62, 7, 7, panes, s)
@@ -571,7 +493,7 @@ function station() {
   entrance(g)
   stationRoof(g)
   overpass(g)
-  return g.finish().add(stationHall(model(0, 0, 0), sign))
+  return portalSurfaces(g.finish()).add(stationHall(model(0, 0, 0), sign))
 }
 
 // Gates of Minsk. The lower houses, recessed upper floors and roof ornaments

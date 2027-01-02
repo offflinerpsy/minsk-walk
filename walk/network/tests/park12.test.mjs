@@ -103,24 +103,28 @@ test('all fixtures clear graph segments, roads, greenery and R11 furniture',()=>
 test('local batches project into walk views, follow the terrain and release resources',()=>{
   const scene=new T.Scene(),update=createPark(scene,{height:()=>0})
   const camera=new T.PerspectiveCamera(55,1.5,.18,1370),matrix=new T.Matrix4()
-  let original
+  const original=new Map()
   for(const [ref,x,z,a,b] of cameras){
     assert.ok(rows.some(([k,u,v,,id])=>k===0&&ref===id&&Math.hypot(u-x,v-z)<15))
     camera.position.set(x,ground(x,z)+1.68,z)
     camera.lookAt(a,ground(a,b)+.63,b)
     camera.updateMatrixWorld(true)
     const total=update(x,z,0)
-    assert.equal(scene.children.length,5)
-    original??=[...scene.children]
+    assert.ok(scene.children.length<=10)
+    const projected=new Set()
     let triangles=0,count=0
     for(const m of scene.children){
-      const kind=['bench','bin','bed','pigeons','paving'].indexOf(m.name.split(' ').at(-1))
-      assert.ok(original.includes(m)&&m.isInstancedMesh&&m.receiveShadow)
-      assert.equal(m.castShadow,kind!==4)
-      if(kind===4&&!m.visible)continue
-      assert.ok(m.visible)
+      const name=m.name.split(' ').at(-1)
+      const kind={bench:0,bin:1,bed:2,poppy:2,salvia:2,pigeons:3,paving:4,shrub:5,tuft:6,shade:7}[name]
+      assert.ok(Number.isInteger(kind)&&m.isInstancedMesh)
+      if(!original.has(name))original.set(name,m)
+      assert.equal(original.get(name),m)
+      assert.equal(m.castShadow,kind<4||kind===5)
+      assert.equal(m.receiveShadow,kind!==7)
+      assert.equal(m.visible,m.count>0)
+      if(!m.visible)continue
       triangles+=m.geometry.index.count/3*m.count
-      count+=kind===4?0:kind===3?m.count/16:m.count
+      count+=kind>=4?0:kind===3?m.count/16:m.count
       if(kind<3){
         const p=m.geometry.attributes.position
         for(let i=0;i<p.count;i++)assert.ok(Math.hypot(p.getX(i),p.getZ(i))<=radius[kind])
@@ -138,8 +142,10 @@ test('local batches project into walk views, follow the terrain and release reso
         p.project(camera)
         if(Math.abs(p.x)<1&&Math.abs(p.y)<1&&Math.abs(p.z)<1)visible=true
       }
-      if(kind!==4||ref===cameras[0][0])assert.ok(visible,ref+' '+m.name)
+      if(visible)projected.add(kind)
     }
+    for(const kind of [0,1,2,3,5,6,7])assert.ok(projected.has(kind),ref+' '+kind)
+    if(ref===cameras[0][0])assert.ok(projected.has(4))
     assert.equal(total,count)
     assert.ok(triangles<=103848)
     const birds=scene.getObjectByName('Minsk park pigeons'),first=birds.instanceMatrix.array.slice()
@@ -155,7 +161,7 @@ test('local batches project into walk views, follow the terrain and release reso
   let disposed=0
   for(const m of scene.children)m.geometry.addEventListener('dispose',()=>disposed++)
   update.dispose();update.dispose()
-  assert.equal(disposed,5)
+  assert.equal(disposed,original.size)
   assert.equal(scene.children.length,0)
   assert.equal(update(cameras[0][1],cameras[0][2]),0)
 })

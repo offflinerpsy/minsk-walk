@@ -3,7 +3,7 @@ import {readFileSync,existsSync} from 'node:fs'
 import {materialFiles,materialCredits,reliefCredit} from '../../../tools/material-assets.mjs'
 export async function bundle3D(){
  const assets={}
- for(const k of [...materialFiles,'sky.jpg','evening.jpg','gallery/tower-clock.jpg','gallery/hall-right.jpg','gallery/hall-columns.jpg','gallery/hall-facade.jpg','gallery/hall-clock.jpg','gallery/gates-emblem.jpg','gallery/belarus-flag.png']){
+ for(const k of [...materialFiles,'sky.jpg','evening.jpg','gallery/station-entrance.jpg','gallery/kupala-03.jpg','gallery/kupala-04.jpg','gallery/tower-clock.jpg','gallery/hall-right.jpg','gallery/hall-columns.jpg','gallery/hall-facade.jpg','gallery/hall-clock.jpg','gallery/gates-emblem.jpg','gallery/belarus-flag.png']){
   const mime=k.endsWith('.png')?'png':k.endsWith('.jpg')?'jpeg':'webp'
   assets[k]='data:image/'+mime+';base64,'+readFileSync('../public/'+k).toString('base64')
  }

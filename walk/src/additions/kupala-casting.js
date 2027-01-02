@@ -71,6 +71,60 @@ function shoe(add,s,f,bronze,crease){
    return row.map(([k,t])=>point(s*c+w*(k-s*.09*t),base+(h-base)*t,v))
  })),bronze)
 }
+// A single bent sheet with closed, stitched edges. Normals follow the
+// drape even as it wraps around the back of the shoulders.
+function cloth(rows,steps,thickness,pleat){
+ const points=[],indices=[],stride=steps+1
+ for(const [j,row] of rows.entries()){
+  const spline=new T.CatmullRomCurve3(row.map(q=>new T.Vector3(...q)))
+  for(let i=0;i<=steps;i++){
+   const p=spline.getPoint(i/steps)
+   const tangent=spline.getTangent(i/steps)
+   const relief=pleat(i/steps,j/(rows.length-1))
+   p.x+=tangent.z*relief;p.z-=tangent.x*relief
+   points.push(p)
+  }
+ }
+ const n=points.length,positions=new Float32Array(n*6)
+ const stitch=(a,b)=>indices.push(a,a+n,b,b,a+n,b+n)
+ for(let k=0;k<n;k++){
+  const i=k%stride,j=Math.floor(k/stride),pt=points[k]
+  const across=points[i===steps?k:k+1].clone().sub(points[i?k-1:k])
+  const up=points[j===rows.length-1?k:k+stride].clone().sub(points[j?k-stride:k])
+  const normal=across.cross(up).normalize().multiplyScalar(thickness*.5)
+  pt.clone().add(normal).toArray(positions,3*k)
+  pt.clone().sub(normal).toArray(positions,3*(k+n))
+  if(i&&j){
+   const a=k-stride-1,b=k-stride,c=k-1
+   indices.push(a,b,c,c,b,k,n+a,n+c,n+b,n+c,n+k,n+b)
+  }
+  if(i&&!j)stitch(k-1,k)
+  if(i&&j===rows.length-1)stitch(k,k-1)
+  if(j&&!i)stitch(k,k-stride)
+  if(j&&i===steps)stitch(k-stride,k)
+ }
+ const g=new T.BufferGeometry()
+ g.setAttribute('position',new T.BufferAttribute(positions,3))
+ g.setIndex(indices);g.computeVertexNormals()
+ return g
+}
+
+// Stagger the hem across the calves. The front corners turn inward beneath
+// the elbows. Both faces of the mantle share the same curved lower edge.
+export function mantle(){
+ const rows=[
+  [[-.456,.89,.084],[-.508,.888,-.114],[-.437,.838,-.315],[-.2,.821,-.377],[.09,.808,-.395],[.363,.833,-.345],[.533,.881,-.24],[.58,.918,-.054],[.526,.95,.067]],
+  [[-.471,.974,.093],[-.527,.969,-.11],[-.451,.921,-.305],[-.205,.9,-.386],[.106,.887,-.404],[.381,.91,-.356],[.55,.953,-.242],[.597,.991,-.047],[.539,1.02,.08]],
+  [[-.535,1.33,.139],[-.585,1.285,-.084],[-.475,1.28,-.323],[-.231,1.25,-.405],[.125,1.24,-.427],[.396,1.26,-.39],[.604,1.286,-.252],[.652,1.315,-.02],[.57,1.34,.147]],
+  [[-.598,1.7,.255],[-.644,1.693,-.04],[-.501,1.684,-.346],[-.222,1.671,-.458],[.114,1.67,-.462],[.423,1.68,-.371],[.636,1.693,-.221],[.68,1.713,.02],[.552,1.742,.224]],
+  [[-.616,2.064,.275],[-.688,2.06,.004],[-.5,2.051,-.298],[-.237,2.051,-.407],[.07,2.05,-.412],[.392,2.05,-.317],[.607,2.05,-.157],[.645,2.059,.084],[.51,2.079,.278]],
+  [[-.439,2.359,.208],[-.532,2.355,.039],[-.422,2.36,-.199],[-.208,2.365,-.266],[.042,2.362,-.294],[.261,2.36,-.251],[.462,2.35,-.151],[.501,2.348,.054],[.417,2.359,.193]],
+  [[-.23,2.474,.136],[-.321,2.467,.037],[-.214,2.479,-.139],[-.117,2.49,-.197],[.02,2.494,-.196],[.166,2.48,-.184],[.292,2.473,-.081],[.306,2.469,.046],[.229,2.477,.144]]
+ ]
+ for(const row of rows.slice(0,2))for(const point of row)point[1]-=.068
+ return cloth(rows,64,.054,(t,h)=>(.033-.021*h)*(Math.sin(35*t+1.2*h)+.41*Math.sin(61*t-2*h)))
+}
+
 export function casting({part,x,Y,z,bronze,coat,crease,outline,y}){
  const light=bronze,hair=0x42473e
  const add=(g,c)=>part(g,c,x,Y,z)
@@ -91,25 +145,41 @@ export function casting({part,x,Y,z,bronze,coat,crease,outline,y}){
    (t,y)=>.043*Math.sin(t*6+s*y*2.3)+.021*Math.sin(t*9+y*5)),bronze)
   cord(light,.012,[[s*.21,.235,f+.157],[s*.214,.56,f+.144],[s*.21,.85,f+.22],[s*.19,1.24,f+.228]])
  }
- add(sections([[1.26,.438,.306,0,.027],[1.30,.45,.314,0,.027],[1.44,.431,.312,0,.03],
+ // Shallow diagonal folds on the tunic follow its surface. Detached
+ // tubular trim at the hip caused an artificial line in the grip view.
+ const waist=[[1.26,.438,.306,0,.027],[1.30,.45,.314,0,.027],[1.44,.431,.312,0,.03],
   [1.64,.398,.269,0,.031],[1.71,.387,.264,0,.04],[1.75,.388,.285,0,.04],
   [1.81,.358,.25,0,.04],[1.94,.393,.265,0,.035],[2.19,.45,.304,0,.021],
   [2.36,.505,.294,0,0],[2.425,.471,.272,0,0],[2.47,.303,.226,0,.018],
-  [2.5,.206,.182,0,.02]],40,(t,y)=>.024*Math.sin(8*t+3*y)+.021*Math.sin(14*t-7*y)),bronze)
- // The lapel turns out at the hip.
- cord(light,.025,[[-.176,2.46,.17],[-.213,2.34,.244],[-.175,2.13,.303],[-.201,1.97,.27],[-.28,1.81,.239],[-.43,1.73,.164]])
- cord(crease,.019,[[-.13,2.39,.269],[-.143,2.16,.32],[-.16,1.98,.299],[-.256,1.814,.246]])
- cord(light,.023,[[-.385,1.63,.154],[-.235,1.46,.32],[-.015,1.359,.36],[.16,1.365,.332]])
- cord(crease,.014,[[-.4,1.54,.153],[-.248,1.412,.305],[-.066,1.325,.353]])
+  [2.5,.206,.182,0,.02]]
+ const tunic=[waist[0]]
+ for(let i=1;i<waist.length;i++){
+  const steps=i<5?6:1
+  for(let k=1;k<=steps;k++)tunic.push(waist[i].map((v,j)=>T.MathUtils.lerp(waist[i-1][j],v,k/steps)))
+ }
+ add(sections(tunic,48,(t,h)=>{
+  const a=Math.atan2(Math.sin(t),Math.cos(t))
+  const q=(h-1.393+.113*a-.087*a*a)/.048
+  const drape=.083*Math.exp(-((a+.35)**2)/.63)*(Math.exp(-q*q)-.7*Math.exp(-((q-1.5)**2)))
+  return drape+.024*Math.sin(8*t+3*h)+.021*Math.sin(14*t-7*h)
+ }),bronze)
+ add(mantle(),coat)
+ // Broad lapel lying over the upper arm, rolled out near the neck.
+ add(cloth([
+  [[-.729,1.738,.406],[-.619,1.769,.466],[-.516,1.804,.402],[-.415,1.851,.289]],
+  [[-.749,1.818,.342],[-.613,1.856,.437],[-.504,1.879,.349],[-.348,1.913,.294]],
+  [[-.734,2.028,.238],[-.557,2.032,.354],[-.414,2.048,.333],[-.238,2.081,.331]],
+  [[-.649,2.25,.19],[-.471,2.253,.302],[-.304,2.26,.327],[-.144,2.277,.353]],
+  [[-.477,2.432,.052],[-.354,2.434,.236],[-.219,2.416,.31],[-.083,2.424,.329]],
+  [[-.29,2.49,.03],[-.219,2.515,.159],[-.116,2.491,.232],[-.061,2.485,.245]]
+ ],20,.044,(t,h)=>.012*Math.sin(11*t-2*h)),coat)
  cord(light,.021,[[-.182,2.426,.173],[-.037,2.38,.305],[.169,2.409,.225]])
- for(const s of [-1,1]){
-  const hem=s===1?.56:.71,rows=[]
-  for(let i=0;i<15;i++){
-   const t=i/14, tuck=Math.max(0,(t-.79)/.21)**2
-   rows.push([hem+t*(2.435-hem),.055+.078*Math.sin(t*2.78),.176+.123*t-.148*tuck,
-    s*(.50+.13*Math.sin(t*3.65)-.135*tuck)+.052*(1-tuck),-.18+.12*t])
-  }
-  add(sections(rows,26,(a,y)=>.124*Math.sin(5*a+y*1.71)),coat)
+ for(const side of [-1,1]){
+  add(cloth([
+   [[.042*side,2.433,.284],[.155*side,2.399,.319],[.338*side,2.411,.267]],
+   [[.054*side,2.478,.254],[.164*side,2.484,.293],[.295*side,2.459,.22]],
+   [[.088*side,2.52,.204],[.164*side,2.556,.204],[.24*side,2.546,.116]]
+  ],12,.028,(t,h)=>.006*Math.sin(7*t+h)),coat)
  }
  add(sections([[2.43,.19,.18,0,.029],[2.56,.154,.148,0,.016],[2.77,.15,.16,0,.023]],24),bronze)
  // Raised collar and open neck of the cloak.

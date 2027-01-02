@@ -23,10 +23,11 @@
       "observed": "Со стороны площади видны стеклянный центр, оба крыла и вход. Есть кадры зала, лестницы и платформ.",
       "scene": {
         "accuracy": "approximate",
-        "model": "Секции остекления, объём вестибюля и лестницы.",
+        "model": "Два углублённых тамбура, остекление, фурнитура, двуязычная надпись, облицовка фриза. Пропорции по снимку 2020 года оценочные.",
         "files": [
           "src/station.js",
-          "src/stationHall.js"
+          "src/stationHall.js",
+          "src/stationPortal13.js"
         ],
         "camera": [
           -413,
@@ -761,12 +762,13 @@
       "observed": "Дорожки, светильники, гранит постамента, борт фонтана и струи. На двух фрагментах камня фигура поэта не видна.",
       "scene": {
         "accuracy": "approximate",
-        "model": "Памятник, чаша, струи и озеленение. Геометрия фигур и деревьев оценочная.",
+        "model": "Памятник, чаша, струи и озеленение. Геометрия фигур и деревьев оценочная. В R13 плащ, руки и трость сверены с видами 03 и 04. См. docs/kupala13-photos.md.",
         "files": [
           "src/additions/kupala-park.js",
           "src/additions/kupala-casting.js",
           "src/additions/kupala-fountain.js",
-          "src/fountain.js"
+          "src/fountain.js",
+          "src/additions/kupala-sleeves.js"
         ],
         "camera": [
           598,

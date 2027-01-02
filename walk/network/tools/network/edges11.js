@@ -1,3 +1,4 @@
+import {createKerbs} from './kerbs13.js'
 import {bindPuddles} from './puddle12.js'
 import {bindStreetLight} from './light12.js'
 import parkPaths from '../../data/parkPaths12.json' with {type:'json'}
@@ -25,7 +26,7 @@ function crossings(map){
       const cycle=layer.startsWith('bike')?tags['cycleway:width']??bike12.widths[id]:null
       const w=T.MathUtils.clamp(parseFloat(cycle)||parseFloat(tags.width)||width,1,8)/2+.12
       const u=(a-x)/len,v=(b-z)/len
-      const ramp={u,v,w,x,z,len}
+      const ramp={id,ped:layer==='zebra',u,v,w,x,z,len}
       for(let i=tile(Math.min(x,a)-12);i<=tile(Math.max(x,a)+12);i++)
         for(let j=tile(Math.min(z,b)-12);j<=tile(Math.max(z,b)+12);j++){
           const id=key(i,j)
@@ -461,12 +462,13 @@ export function createStreetEdges(scene,map,graphData){
   const islandMaterial=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1})
   const islandIds=new Set((map.marked?.zebra??[]).filter(r=>r.tags?.['crossing:island']==='yes').map(r=>r.id))
   const active=new Map(),material=materials(scene),ramps=crossings(map)
+  const kerbs=createKerbs(scene,ramps)
   const paths=new Map(),pavers=materials(scene)
   pavers.polygonOffset=false
   let last=null,index=null
   function update(x,z){
     const a=tile(x),b=tile(z),id=key(a,b)
-    if(last===id)return active.size
+    if(last===id){kerbs(x,z,active,update.height);return active.size}
     last=id
     if(graphData&&Math.max(Math.abs(a*300+150),Math.abs(b*300+150))>R-300)index??=pathIndex(graphData)
     for(const [k,m] of paths){
@@ -495,6 +497,7 @@ export function createStreetEdges(scene,map,graphData){
       if(islands?.length)addIslandPaint(m,islands,islandMaterial)
       active.set(k,m);scene.add(m)
     }
+    kerbs(x,z,active,update.height)
     return active.size
   }
   update.height=(x,z)=>{
@@ -504,6 +507,7 @@ export function createStreetEdges(scene,map,graphData){
     return y===null?0:T.MathUtils.clamp(y-ground(x,z),0,.137)
   }
   update.dispose=()=>{
+    kerbs.dispose()
     for(const m of active.values()){scene.remove(m);m.geometry.dispose()}
     for(const m of paths.values()){scene.remove(m);m.geometry.dispose()}
     paths.clear();pavers.dispose();index=null

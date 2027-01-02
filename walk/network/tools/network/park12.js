@@ -1,73 +1,13 @@
 import * as T from 'three'
-import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js'
+import {border,paving,aggregate,shrub,tuft,shade,plantAround,groundPlane} from './planting13.js'
 import {roadHeight} from '../../../src/curbs.js'
 import {fixture,createForagers,gardenSites} from './garden11.js'
 import inventory from '../../data/park12.json' with {type:'json'}
 
-const {sin,cos,PI}=Math
-const names=['bench','bin','bed','pigeons','paving']
-const limits=[32,24,10,3,128]
+const {sin,cos}=Math
+const names=['bench','bin','bed','pigeons','paving','poppy','salvia','shrub','tuft','shade']
+const limits=[32,24,10,3,128,10,10,18,76,128]
 const radii=[78,58,64,37]
-
-// Low planted borders, rather than a duplicate of the round R11 flowerpots.
-// Staggered brick courses, drifts of greenery and lobed trumpet flowers.
-function border(){
-  const parts=[],tint=new T.Color()
-  function add(shape,color,x,y,z,tilt=0,yaw=0){
-    shape.rotateX(tilt).rotateY(yaw).translate(x,y,z)
-    const rgb=new Float32Array(shape.attributes.position.count*3)
-    tint.set(color)
-    for(let i=0;i<rgb.length;i+=3)tint.toArray(rgb,i)
-    shape.setAttribute('color',new T.BufferAttribute(rgb,3))
-    parts.push(shape)
-  }
-  add(new T.BoxGeometry(1.57,.18,.82),0x52392b,0,.02,0)
-  for(const s of [-1,1]){
-    for(let i=0;i<7;i++)
-      add(new T.BoxGeometry(.232,.183,.108),i%2?0x948e80:0xbcb4a4,.238*(i-3),.043,s*.449)
-    for(let i=0;i<4;i++)
-      add(new T.BoxGeometry(.108,.183,.193),i%2?0x948e80:0xbcb4a4,s*.777,.043,.198*(i-1.5))
-  }
-  for(let i=0;i<42;i++){
-    const a=i*2.39996,x=(i%10-4.5)*.143+.024*sin(a),z=(Math.floor(i/10)-1.5)*.173
-    const X=i<40?x:(i===40?-.27:.27),Z=i<40?z:0
-    const y=.42+.124*cos(5*Z)+.072*cos(23*a)
-    add(new T.SphereGeometry(1,5,3).scale(.168,.199,.153),i%3?0x52782d:0x8da83d,X,.239,Z,.15,a)
-    add(new T.CylinderGeometry(.006,.009,y-.24,4,1,true),0x47742e,X,(y+.24)/2,Z)
-    const petals=new T.CylinderGeometry(.105,.044,.091,10,1,false)
-    const p=petals.attributes.position
-    for(let j=0;j<p.count;j++){
-      if(p.getY(j)<0||Math.hypot(p.getX(j),p.getZ(j))<.001)continue
-      const lobe=cos(5*Math.atan2(p.getX(j),p.getZ(j)))
-      p.setXYZ(j,p.getX(j)*(1+.19*lobe),p.getY(j)+.014*lobe,p.getZ(j)*(1+.19*lobe))
-    }
-    petals.computeVertexNormals()
-    add(petals,Math.abs(Z)<.15?(X<0?0xff3f71:0xf31952):i%3?0xffdb37:0xffffec,
-      X,y,Z,.51,a)
-    add(new T.CylinderGeometry(.022,.032,.017,5),i%3?0xffe886:0xf19027,
-      X+.024*sin(a),y+.047,Z+.024*cos(a))
-  }
-  const geometry=mergeGeometries(parts)
-  for(const part of parts)part.dispose()
-  return geometry
-}
-
-// One indexed module of sixteen pavers. Reuse for both halves of the seat
-// apron and for one or two runs between the apron and the path.
-function paving(){
-  const blocks=[]
-  for(let i=0;i<4;i++)for(let j=0;j<4;j++){
-    const geo=new T.BoxGeometry(.241,.043,.241).translate((i-1.5)/4,-.0215,(j-1.5)/4)
-    const color=new T.Color([0xb1a697,0xbeb2a1,0xb9ab9b,0xc2b7aa][(i*7+j*3+i*j)%4])
-    const rgb=new Float32Array(3*geo.attributes.position.count)
-    for(let k=0;k<rgb.length;k+=3)color.toArray(rgb,k)
-    geo.setAttribute('color',new T.BufferAttribute(rgb,3))
-    blocks.push(geo)
-  }
-  const geometry=mergeGeometries(blocks)
-  for(const g of blocks)g.dispose()
-  return geometry
-}
 
 // Use the same local ground plane for furniture and pavers. Skip the paving
 // across a DEM break where a planar module could cut through the grass.
@@ -87,14 +27,20 @@ export function createPark(scene,edges){
   const floor=(x,z)=>roadHeight(x,z)+(edges?.height?.(x,z)??0)
   const animate=createForagers(floor),dummy=new T.Object3D(),tint=new T.Color()
   const paint=new T.MeshLambertMaterial({vertexColors:true}),plumage=new T.MeshLambertMaterial()
+  const leaves=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide})
+  const stone=new T.MeshLambertMaterial({vertexColors:true,map:aggregate()})
+  const ambient=new T.MeshBasicMaterial({vertexColors:true,transparent:true,depthWrite:false,fog:false})
   const batches=[],birds=[]
+  const make=[()=>fixture('bench'),()=>fixture('bin'),()=>border(0),()=>new T.SphereGeometry(1,6,4),
+    paving,()=>border(1),()=>border(2),shrub,tuft,shade]
+  const materials=[paint,paint,leaves,plumage,stone,leaves,leaves,leaves,leaves,ambient]
   let lastX=Infinity,lastZ=Infinity,statics=0,disposed=false
   function batch(k){
     if(batches[k])return batches[k]
-    const shape=k===4?paving():k===3?new T.SphereGeometry(1,6,4):k===2?border():fixture(names[k])
-    const m=new T.InstancedMesh(shape,k===3?plumage:paint,limits[k]*(k===3?5*16:1))
+    const shape=make[k]()
+    const m=new T.InstancedMesh(shape,materials[k],limits[k]*(k===3?5*16:1))
     m.name='Minsk park '+names[k]
-    m.castShadow=k!==4;m.receiveShadow=true
+    m.castShadow=k!==4&&k<8;m.receiveShadow=k!==9
     m.count=0
     if(k===3){
       m.instanceMatrix.setUsage(T.DynamicDrawUsage)
@@ -103,26 +49,44 @@ export function createPark(scene,edges){
     scene.add(m)
     return batches[k]=m
   }
-  const matrix=new T.Matrix4()
+  const matrix=new T.Matrix4(),turnSeat=new T.Matrix4().makeRotationY(Math.PI/2)
+  function contact(x,z,yaw,w,d,offset=.007,color=0x191709){
+    const m=batch(9)
+    if(m.count<limits[9]&&groundPlane(matrix,x,z,yaw,w,d,1,offset)){
+      m.setColorAt(m.count,tint.set(color))
+      m.setMatrixAt(m.count++,matrix)
+    }
+  }
+  function plant(type,x,z,yaw,w,d,h,seed){
+    const k=type==='tuft'?8:7,m=batch(k)
+    if(m.count>=limits[k]||edges?.height?.(x,z)>0)return
+    groundPlane(matrix,x,z,yaw,w,d,h)
+    m.setMatrixAt(m.count,matrix)
+    const palette=k===7?[0xf5ffd6,0xc9edd2,0xd5de9b,0xffe5b0]:[0xfbdd95,0xf1ffd6,0xcee8d2,0xf4eec4]
+    m.setColorAt(m.count++,tint.set(palette[seed&3]))
+    if(k===7)contact(x,z,yaw,w*1.19,d*1.2)
+    else contact(x,z,yaw,w*1.47,d*1.27,.007,seed%3?0x2c411b:0x796130)
+  }
   function apron(x,y,z,yaw,length){
     const slope=incline(x,z,yaw,length)
     if(!slope)return null
     const {da,db}=slope,c=cos(yaw),s=sin(yaw),mesh=batch(4)
-    function module(a,b,width,depth){
+    function module(a,b,width,depth,across=false){
       matrix.set(c*width,0,s*depth,x+c*a+s*b,
         da*width,1,db*depth,y+.019+da*a+db*b,
         -s*width,0,c*depth,z-s*a+c*b,
         0,0,0,1)
+      if(across)matrix.multiply(turnSeat)
       mesh.setMatrixAt(mesh.count++,matrix)
     }
-    module(-.56,.045,1.12,1.15)
-    module(.56,.045,1.12,1.15)
+    module(-.56,.045,1.12,1.15,true)
+    module(.56,.045,1.12,1.15,true)
     const n=length>2.15?2:1,step=(length-.62)/n
     for(let i=0;i<n;i++)module(0,.62+step*(i+.5),1.32,step)
     return slope
   }
   function refresh(x,z){
-    if(batches[4])batches[4].count=0
+    for(const m of batches)if(m)m.count=0
     lastX=x;lastZ=z;statics=birds.length=0
     const nearest=[[],[],[],[]]
     const i=Math.floor(x/inventory.cell),j=Math.floor(z/inventory.cell)
@@ -134,18 +98,13 @@ export function createPark(scene,edges){
         if(d<radii[k]**2)nearest[k].push({row,d})
       }
     }
+    const nearby=nearest.slice(0,3).flat().map(({row})=>row)
+    const garden=[]
     for(let k=0;k<4;k++){
       const list=nearest[k]
-      if(!list.length){
-        if(batches[k])batches[k].visible=false
-        continue
-      }
       if(list.length>limits[k])list.sort((a,b)=>a.d-b.d)
-      const mesh=batch(k)
-      mesh.visible=true
-      mesh.count=Math.min(list.length,limits[k])
-      for(let p=0;p<mesh.count;p++){
-        const [,u,v,yaw]=list[p].row
+      for(const {row,d} of list.slice(0,limits[k])){
+        const [,u,v,yaw,,,length]=row
         const seed=seedFor(u,v)
         if(k===3){
           for(let q=0;q<3+seed%3;q++){
@@ -154,7 +113,9 @@ export function createPark(scene,edges){
           }
           continue
         }
-        const height=floor(u,v),length=list[p].row[6]
+        const version=k===2?Math.floor(seed/7)%3:0
+        const mesh=batch(version?version+4:k),p=mesh.count++
+        const height=floor(u,v)
         const slope=length?apron(u,height,v,yaw,length):null
         dummy.position.set(u,height+(slope?.019:0),v)
         dummy.rotation.set(0,yaw,0)
@@ -165,22 +126,26 @@ export function createPark(scene,edges){
           dummy.matrix.elements[9]=slope.db
         }
         mesh.setMatrixAt(p,dummy.matrix)
-        const finish=k===2?[0xffffff,0xffcfff,0xffe0ac]:[0xffffff,0xe7dcd3,0xd9d2cb]
+        const finish=k===2?[0xffffff,0xffefd6,0xf3efff]:[0xffffff,0xe7dcd3,0xd9d2cb]
         mesh.setColorAt(p,tint.set(finish[seed%3]))
-      }
-      if(k!==3){
-        mesh.instanceMatrix.needsUpdate=mesh.instanceColor.needsUpdate=true
-        mesh.computeBoundingSphere()
-        statics+=mesh.count
+        statics++
+        if(d<32**2){
+          if(k===0)contact(u,v,yaw,1.16,.49,slope?.026:.007)
+          if(k===1)contact(u,v,yaw,.385,.385)
+          if(k===2)contact(u,v,yaw,1.052*bedScale(u,v),.656*bedScale(u,v))
+          if(k!==1)garden.push({row,d,seed})
+        }
       }
     }
-    const pads=batches[4]
-    if(pads){
-      pads.visible=pads.count>0
-      if(pads.visible){
-        pads.instanceMatrix.needsUpdate=true
-        pads.computeBoundingSphere()
-      }
+    if(birds.length)batch(3)
+    garden.sort((a,b)=>a.d-b.d)
+    for(const {row,seed} of garden)plantAround(row,nearby,seed,plant)
+    for(const mesh of batches)if(mesh){
+      mesh.visible=mesh.count>0
+      if(!mesh.visible)continue
+      mesh.instanceMatrix.needsUpdate=true
+      if(mesh.instanceColor)mesh.instanceColor.needsUpdate=true
+      mesh.computeBoundingSphere()
     }
   }
   function update(x,z,t=0){
@@ -194,7 +159,7 @@ export function createPark(scene,edges){
     for(const mesh of batches)if(mesh){
       scene.remove(mesh);mesh.geometry.dispose();mesh.dispose()
     }
-    paint.dispose();plumage.dispose()
+    paint.dispose();plumage.dispose();stone.map.dispose();stone.dispose();leaves.dispose();ambient.dispose()
   }
   return update
 }

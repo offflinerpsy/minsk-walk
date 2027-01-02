@@ -1,3 +1,4 @@
+import { portalLight } from './stationPortal13.js'
 // One shared landmark pass. These surface codes are scoped to the station,
 // south of the seeded old-town glass and below codes used on the avenue.
 const ivory = 0xdddcd6,
@@ -29,7 +30,8 @@ const halfPi = Math.PI / 2
 
 // Project the roof grid on the granite and give stainless steel a grazing highlight.
 export const stationHallLight = `
-  if (metre.z>1700. && liteSeed>234.5 && liteSeed<240.5) {
+  ${portalLight}
+  else if (metre.z>1700. && liteSeed>234.5 && liteSeed<240.5) {
     vec2 hall = mat2(-.954445,.298385,-.298385,-.954445)*(metre.xz-vec2(-403.,1808.));
     float late = min(1.,.6*phase);
     float lightWell = exp(-dot(hall*vec2(.04,.11),hall*vec2(.04,.11)));

@@ -1,9 +1,12 @@
+import {guided13} from './guided13.js'
+import monument from '../../../data/kupala13.json' with {type:'json'}
+import terminal from '../../../data/visit-station.json' with {type:'json'}
 import station from '../../../data/station-gallery.json' with {type:'json'}
 import hall from '../../../data/visit-town-hall.json' with {type:'json'}
 import street from '../../../data/street-gallery.json' with {type:'json'}
 // A front view must never be used as a proxy for the back of the tower.
-const byStop={'station-time':'tower-clock','dial-square':'hall-clock','dial-side':'hall-clock','hall-front':'hall-facade','hall-entry':'hall-right','hall-side':'hall-columns','hall-end':'hall-columns','hall-spire':'hall-clock'}
-export const referenceFor=id=>[...hall.photos,...street,...station].find(p=>p.id===byStop[id])
+const byStop={'station-door':'station-entrance','station-handles':'station-entrance','station-name':'station-entrance','kupala-03':'kupala-03','kupala-04':'kupala-04','station-time':'tower-clock','dial-square':'hall-clock','dial-side':'hall-clock','hall-front':'hall-facade','hall-entry':'hall-right','hall-side':'hall-columns','hall-end':'hall-columns','hall-spire':'hall-clock'}
+export const referenceFor=id=>[...hall.photos,...street,...station,...terminal.photos,...monument].find(p=>p.id===byStop[id])
 export function createTours(container,hud,button,groups,choices,select,routeToPark){
  const reference=document.createElement('div'),photo=document.createElement('img'),source=document.createElement('a'),rights=document.createElement('a')
  reference.className='refPhoto';reference.hidden=true
@@ -21,11 +24,13 @@ export function createTours(container,hud,button,groups,choices,select,routeToPa
   run.setAttribute('aria-pressed',auto)
  }
  function show(id){
+  guide.clear()
   select(id)
   if(!id)return
   rows=groups.find(g=>g[1].some(v=>v[0]===id))[1]
   index=rows.findIndex(v=>v[0]===id)
   nav.hidden=false
+  walk.hidden=rows!==groups[0][1]
   toggle.hidden=!referenceFor(id)
   route.hidden=rows!==groups[4][1]||!routeToPark
   reference.hidden=true
@@ -51,14 +56,21 @@ export function createTours(container,hud,button,groups,choices,select,routeToPa
  route.id='routeToPark'
  route.title='Поставить финиш на аллее парка и показать маршрут на карте'
  route.hidden=true
- nav.append(prev,progress,next,run,toggle,route)
+ const guide=guided13(container,hud,button,choices,show)
+ const walk=button('Обойти',()=>{
+   setAuto(false);reference.hidden=nav.hidden=true
+   select(choices.value);guide.start(index)
+ })
+ walk.id='hallCircuit';walk.title='Пройти 212 м вокруг ратуши'
+ nav.append(prev,progress,next,walk,run,toggle,route)
  hud.append(nav)
  container.append(reference)
  choices.onchange=()=>{setAuto(false);show(choices.value)}
  return {
   start(city){setAuto(false);show(groups[city==='parks'?4:city?3:0][1][0][0])},
-  clear(){nav.hidden=reference.hidden=true;setAuto(false)},
-  pause(){setAuto(false)},
+  clear(){guide.clear();nav.hidden=reference.hidden=true;setAuto(false)},
+  pause(){setAuto(false);guide.pause()},
+  step:guide.step,
   update(now){
    if(!auto)return
    deadline??=now+7500
@@ -67,6 +79,6 @@ export function createTours(container,hud,button,groups,choices,select,routeToPa
     else advance(1)
    }
   },
-  dispose(){reference.remove()}
+  dispose(){guide.dispose();reference.remove()}
  }
 }

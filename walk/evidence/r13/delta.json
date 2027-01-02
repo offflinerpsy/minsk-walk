@@ -1,0 +1,119 @@
+{
+  "definition": "max absolute sRGB channel delta (0–255) between decoded WebP pixels, including compression effects. Not a quality score.",
+  "rows": [
+    {
+      "id": "station-door",
+      "meanPeakChannel": 35.5144,
+      "max": 228,
+      "pixelsAtLeast18": 383882
+    },
+    {
+      "id": "station-handles",
+      "meanPeakChannel": 62.9048,
+      "max": 225,
+      "pixelsAtLeast18": 589902
+    },
+    {
+      "id": "station-lobby",
+      "meanPeakChannel": 54.6417,
+      "max": 246,
+      "pixelsAtLeast18": 532240
+    },
+    {
+      "id": "station-name",
+      "meanPeakChannel": 65.4494,
+      "max": 255,
+      "pixelsAtLeast18": 533963
+    },
+    {
+      "id": "station-glass",
+      "meanPeakChannel": 33.5792,
+      "max": 229,
+      "pixelsAtLeast18": 370850
+    },
+    {
+      "id": "kupala-03",
+      "meanPeakChannel": 2.6124,
+      "max": 220,
+      "pixelsAtLeast18": 20324
+    },
+    {
+      "id": "kupala-04",
+      "meanPeakChannel": 2.4558,
+      "max": 201,
+      "pixelsAtLeast18": 21366
+    },
+    {
+      "id": "kupala-summer",
+      "meanPeakChannel": 2.2762,
+      "max": 202,
+      "pixelsAtLeast18": 18498
+    },
+    {
+      "id": "kupala-grip",
+      "meanPeakChannel": 9.2952,
+      "max": 218,
+      "pixelsAtLeast18": 110101
+    },
+    {
+      "id": "kupala-side",
+      "meanPeakChannel": 2.6336,
+      "max": 210,
+      "pixelsAtLeast18": 20288
+    },
+    {
+      "id": "october-park",
+      "meanPeakChannel": 1.9481,
+      "max": 193,
+      "pixelsAtLeast18": 13703
+    },
+    {
+      "id": "botanical",
+      "meanPeakChannel": 3.3295,
+      "max": 151,
+      "pixelsAtLeast18": 34304
+    },
+    {
+      "id": "tivali",
+      "meanPeakChannel": 3.6551,
+      "max": 222,
+      "pixelsAtLeast18": 27934
+    },
+    {
+      "id": "medvezhino",
+      "meanPeakChannel": 3.9151,
+      "max": 220,
+      "pixelsAtLeast18": 39154
+    },
+    {
+      "id": "bike-west",
+      "meanPeakChannel": 0,
+      "max": 0,
+      "pixelsAtLeast18": 0
+    },
+    {
+      "id": "bike-overhead",
+      "meanPeakChannel": 1.1407,
+      "max": 114,
+      "pixelsAtLeast18": 8845
+    },
+    {
+      "id": "bike-grade",
+      "meanPeakChannel": 0.8317,
+      "max": 108,
+      "pixelsAtLeast18": 4281
+    },
+    {
+      "id": "kerb-west",
+      "meanPeakChannel": 4.2812,
+      "max": 127,
+      "pixelsAtLeast18": 46720
+    },
+    {
+      "id": "kerb-island",
+      "meanPeakChannel": 7.6063,
+      "max": 172,
+      "pixelsAtLeast18": 62834
+    }
+  ]
+}

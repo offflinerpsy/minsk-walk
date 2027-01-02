@@ -1,5 +1,5 @@
 import { installBasin, fountainWay } from './kupala-fountain.js'
-import {sleeves} from './kupala-sleeves.js'
+import {sleeves,sweep} from './kupala-sleeves.js'
 import {casting,finishCasting} from './kupala-casting.js'
 import * as T from 'three'
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
@@ -36,19 +36,16 @@ export function installKupalaPark(scene,clock){
  }
  const Y=y+1.04
  casting({part,x,Y,z,bronze,coat,crease,outline,y})
- const cape=new T.LatheGeometry([[.64,.48],[.62,.84],[.53,1.52],[.50,2.11],[.47,2.29],[.415,2.369],[.32,2.419],[.19,2.46]].map(([r,y])=>new T.Vector2(r,y)),12,1.28,3.62)
- cape.scale(1,1,.72);part(cape,coat,x+.08,Y,z-.09,0,.1)
- // +Z is the front, so the figure's right hand is on the viewer's left.
- const R=[x-.57,Y+1.48,z+.53]
+ // +Z faces the avenue. The upper end of the shaft sits in the right palm.
  sleeves({part,x,Y,z,coat,crease,rightSkin,leftSkin})
  // A continuous sheet is bunched directly in the left palm. The alternating
  // ridge and valley are actual triangulated surfaces, not a dark painted line.
  const fold=[
   [.034,2.225,.379, .118,2.285,.486, .153,2.28,.481, .202,2.238,.384],
-  [.024,2.007,.382, .225,2.09,.524, .317,2.115,.445, .442,2.16,.369],
-  [.044,1.73,.376, .289,1.84,.505, .415,1.845,.415, .567,1.899,.318],
-  [.112,1.47,.337, .327,1.518,.447, .476,1.574,.373, .619,1.61,.237],
-  [.181,1.28,.305, .365,1.307,.38, .504,1.35,.343, .615,1.39,.208],
+  [.092,2.072,.364, .248,2.104,.469, .317,2.115,.426, .442,2.16,.349],
+  [.24,1.864,.29, .369,1.932,.422, .457,1.945,.351, .56,1.946,.278],
+  [.364,1.716,.213, .459,1.795,.307, .515,1.818,.251, .599,1.823,.202],
+  [.439,1.52,.096, .51,1.56,.184, .567,1.593,.162, .604,1.61,.12],
  ]
  const drapery=new T.BufferGeometry(),di=[]
  // Gather the cloth towards the pinched corner. Subdivide across each
@@ -70,7 +67,7 @@ export function installKupalaPark(scene,clock){
  const stoneTarget=new T.Mesh(provedRock,new T.MeshBasicMaterial()),strike=new T.Raycaster(),down=new T.Vector3(0,-1,0)
  const cap=(a,b)=>{strike.set(new T.Vector3(a,y+2,b),down);const first=strike.intersectObject(stoneTarget,false)[0]
   if(!first)throw Error('Kupala cane no longer meets its modeled granite');return first.point.y}
- const foot=[x-.718,z+.68],handle=[R[0]-.009,R[1]+.122,R[2]+.028],sides=12,shaft=[],facets=[]
+ const foot=[x-.718,z+.68],handle=[x-.65,Y+1.589,z+.592],sides=12,shaft=[],facets=[]
  for(let k=0;k<sides;k++){
   const theta=k*Math.PI*2/sides,dx=Math.cos(theta),dz=Math.sin(theta),a=foot[0]+dx*.028,b=foot[1]+dz*.028
   shaft.push(a,cap(a,b),b,handle[0]+dx*.036,handle[1],handle[2]+dz*.036)
@@ -82,7 +79,13 @@ export function installKupalaPark(scene,clock){
  }
  const stick=new T.BufferGeometry()
  stick.setAttribute('position',new T.Float32BufferAttribute(shaft,3));stick.setIndex(facets);stick.computeVertexNormals()
- part(stick,caneColor,0,0,0);oval(caneColor,...handle,.069,.045,.045)
+ part(stick,caneColor,0,0,0)
+ // An irregular flared neck meets the hand from below. Its ridge follows
+ // the upper shaft and is fully enclosed by the fingers at the grip.
+ part(sweep([[-.659,1.39,.603,.034],[-.659,1.43,.601,.041,.91],
+   [-.657,1.481,.599,.038,.9],[-.653,1.521,.597,.048,.77],
+   [-.651,1.558,.593,.086,.59],[-.65,1.582,.592,.108,.43]],14,.034),caneColor,x,Y,z)
+ oval(caneColor,...handle,.131,.034,.042,-.07)
  stoneTarget.material.dispose()
  parkFittings({part,box,cylinder,oval,ground,iron,glass,stone,granite})
  // Each iron end has a terrain-seated foot, a continuous pedestal, a
@@ -128,7 +131,7 @@ export function installKupalaPark(scene,clock){
   box(0xa99e8e,tread.x,tread.top-.08,tread.z,tread.width,.16,tread.depth,tread.yaw)
  }
  for(const [c,gs] of batches){const m=new T.MeshStandardMaterial({color:c,roughness:.82});materials.set(c,m)
- if([stone,bronze,coat,drape,rightSkin,leftSkin,0x42473e].includes(c))finishCasting(m,c===stone)
+ if([stone,bronze,coat,drape,caneColor,rightSkin,leftSkin,0x42473e].includes(c))finishCasting(m,c===stone)
  if(c===wood)varnishedWood(m)
  if(c===iron){m.roughness=.54;m.metalness=.28;m.color.setHex(0x31393c)}
  const mesh=new T.Mesh(mergeGeometries(gs),m);mesh.name=identifiers.get(c)??'kupala-park-'+c.toString(16);mesh.castShadow=mesh.receiveShadow=true;scene.add(mesh)}

@@ -96,7 +96,14 @@ nav button{grid-column:span 2;min-height:38px}
 #player .tours{margin-bottom:8px;flex-wrap:wrap}
 #player .tours button{padding:7px 5px;line-height:1.25;min-height:48px;font-size:13px}
 #player .tours button{color:#ffdea3;background:transparent;border-color:#ae9460}
-#scene3d .stopNav{display:flex;align-items:center;gap:4px;pointer-events:auto;background:#0b3337e8;color:white;font:600 12px system-ui;border-radius:12px;padding:3px}
+#scene3d .hallGuide{position:absolute;z-index:1;top:54px;right:10px;display:grid;align-items:center;grid-template-columns:84px minmax(0,1fr);gap:4px 10px;background:#092e34ed;padding:11px;border-radius:14px;color:#fff;width:min(307px,calc(100% - 20px));box-sizing:border-box;font:600 12px system-ui}
+#scene3d .hallGuide svg{width:100%;grid-row:span 4}
+#scene3d .hallGuide input{width:100%;min-width:0;accent-color:#f6b45d;margin:0;cursor:pointer}
+#scene3d .hallGuide span{color:#efcc9e;font-variant-numeric:tabular-nums}
+#scene3d .hallGuide .hallButtons{display:flex;gap:4px}
+#scene3d .hallGuide button{font-size:12px!important;padding-inline:8px!important}
+#scene3d .hallGuide[hidden]{display:none}
+#scene3d .stopNav{flex-wrap:wrap;max-width:100%;display:flex;align-items:center;gap:4px;pointer-events:auto;background:#0b3337e8;color:white;font:600 12px system-ui;border-radius:12px;padding:3px}
 #scene3d .stopNav[hidden],#scene3d .refPhoto[hidden]{display:none}
 #scene3d .refPhoto{position:absolute;top:52px;right:10px;width:min(38%,340px);border-radius:12px;overflow:hidden;background:#102e31;color:#fff;padding:6px;box-shadow:0 8px 20px #0003}
 #scene3d .refPhoto img{display:block;width:100%;max-height:44vh;object-fit:contain;border-radius:7px}
@@ -108,7 +115,7 @@ nav button{grid-column:span 2;min-height:38px}
 @media(max-width:760px){body:has(#scene3d:not([hidden])){grid-template-rows:69dvh minmax(0,1fr)}#walkPad{bottom:116px}#scene3d button{padding-inline:8px!important}#sightLens{width:150px!important}}
 </style>
 <aside>
-<header>MINSK WALK <small>R11 · КАРТА</small></header>
+<header>MINSK WALK <small>R13 · КАРТА</small></header>
 <h1>Минск до МКАД</h1>
 <p>9 районов · Срез от 26 декабря 2026 года</p>
 <nav><button id=metro>Метро</button><button id=foot>Пешком</button><button id=lines>Наземный</button><button id=trip>Поездка</button><button id=entrances>К входу метро</button><button id=virtual>Прогулка</button></nav>

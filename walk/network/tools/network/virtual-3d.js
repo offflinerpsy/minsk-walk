@@ -138,6 +138,8 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
   previous=now
   const {position:[x,z],distance:d,vehicle,playing,total}=state
   tours.update(now)
+  const circuitFrame=tours.step(dt)
+  if(circuitFrame)lens=circuitFrame
   const free=roam.step(dt,pan)
   const [cx,cz]=free?[free.x,free.z]:lens?lens.pose:[x,z]
   edges(cx,cz)
@@ -173,7 +175,7 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
    }
    camera.rotation.y+=pan
    camera.rotation.x=clamp(camera.rotation.x+tilt,-1.49,1.49)
-   label.textContent='Осмотр · маршрут на паузе'
+   label.textContent=circuitFrame?'Обход ратуши':'Осмотр · маршрут на паузе'
    canvas.dataset.mode='detail'
    canvas.dataset.lens=choices.value
    canvas.dataset.distance=d.toFixed(2)

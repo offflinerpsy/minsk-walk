@@ -1,0 +1,35 @@
+{
+  "units": "Photo landmarks are approximate y rows in the stated preview raster. Ordered crown, hand on cane, low edge of mantle, shoe plate. Eye XYZ in model space relative to statue and local granite datum. Cameras are estimates.",
+  "before": {
+    "rightHandBoundsCenter":[-0.5646,1.5082,0.5144],
+    "lowerHem":[0.08,0.48,-0.55],
+    "shaftTip":[-0.718,0.0004,0.68],
+    "shaftTop":[-0.579,1.602,0.558]
+  },
+  "references": [
+    {
+      "id":"03","author":"Cherryyyxxx","date":"2026-10-23",
+      "page":"https://commons.wikimedia.org/wiki/File:Janka_Kupala_Monument_(03).jpg",
+      "original":"https://upload.wikimedia.org/wikipedia/commons/2/29/Janka_Kupala_Monument_%2803%29.jpg",
+      "license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/",
+      "pixels":[2448,3264],"bytes":5838331,"sha256":"761b431a88571ec405d42338672c77f830f3d9e7d97935d7aa853d20c6b258e0",
+      "preview":[750,1000],"y":[146,465,731,878],"eye":[-4,0.55,7]
+    },
+    {
+      "id":"04","author":"Cherryyyxxx","date":"2026-10-23",
+      "page":"https://commons.wikimedia.org/wiki/File:Janka_Kupala_Monument_(04).jpg",
+      "original":"https://upload.wikimedia.org/wikipedia/commons/5/55/Janka_Kupala_Monument_%2804%29.jpg",
+      "license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/",
+      "pixels":[2448,3264],"bytes":4770919,"sha256":"7ef2cf28ae71022803eb34ca3a511f75ddccfbf429cac37737aed50e9f4f4203",
+      "preview":[750,1000],"y":[218,545,766,905],"eye":[3,0.73,8]
+    },
+    {
+      "id":"summer","author":"DBatura","date":"2022-07-04",
+      "page":"https://commons.wikimedia.org/wiki/File:Янка_Купала_(помнiк).jpg",
+      "original":"https://upload.wikimedia.org/wikipedia/commons/8/80/%D0%AF%D0%BD%D0%BA%D0%B0_%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%B0_%28%D0%BF%D0%BE%D0%BC%D0%BDi%D0%BA%29.jpg",
+      "license":"CC0 1.0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/",
+      "pixels":[4000,3000],"bytes":8131179,"sha256":"9f9c7254344646538026ee03e3a315cd23439b8f36321063f395040a39ac766e",
+      "preview":[1000,750],"y":[85,298,478,573],"eye":[-3,0.66,8]
+    }
+  ]
+}
