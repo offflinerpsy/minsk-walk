@@ -1,3 +1,4 @@
+import {createUnderstory} from './understory14.js'
 import {createPark} from './park12.js'
 import {createDistrictCars} from './districtCars11.js'
 import {createDistrictWalkers} from './districtWalkers11.js'
@@ -28,6 +29,7 @@ function createEngine(){
  const {map,graphData}=window.minskLayers
  const edges=createStreetEdges(world.scene,map,graphData)
  const greenery=createGreenery(world.scene,SHELL,map,graphData)
+ const woods=createUnderstory(world.scene)
  const signals=createSignals(world.scene,map)
  const bike=createBikeLanes(world.scene,map,graphData,edges)
  const garden=createGarden(world.scene,map,graphData,edges)
@@ -35,7 +37,7 @@ function createEngine(){
  const furniture=createFurniture(world.scene,signals.inventory,SHELL,map)
  const cars=createDistrictCars(world.scene,signals.inventory,map)
  const walkers=createDistrictWalkers(world.scene,edges,map,graphData,signals.inventory)
- return {canvas,world,helicopter,cells,greenery,edges,signals,bike,garden,park,furniture,cars,walkers}
+ return {canvas,world,helicopter,cells,greenery,woods,edges,signals,bike,garden,park,furniture,cars,walkers}
 }
 const short=a=>Math.atan2(Math.sin(a),Math.cos(a))
 function bearing(track,d,span){
@@ -44,7 +46,7 @@ function bearing(track,d,span){
  return Math.atan2(x-a,z-b)
 }
 window.createVirtual3D=function(container,exit,hold,routeToPark){
- const {canvas,world,helicopter,cells,greenery,edges,signals,bike,garden,park,furniture,cars,walkers}=engine??=createEngine()
+ const {canvas,world,helicopter,cells,greenery,woods,edges,signals,bike,garden,park,furniture,cars,walkers}=engine??=createEngine()
  const camera=world.camera,plane=helicopter.body
  // Keep millimetres of relief distinguishable in the 24-bit depth buffer.
  // Return to the street near plane before moving past scenery or landing.
@@ -144,6 +146,7 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
   const [cx,cz]=free?[free.x,free.z]:lens?lens.pose:[x,z]
   edges(cx,cz)
   canvas.dataset.plants=greenery(cx,cz,reduced?0:now*.001)
+  canvas.dataset.woods=woods(cx,cz)
   canvas.dataset.signals=signals(cx,cz,now*.001)
   bike(cx,cz)
   garden(cx,cz,reduced?0:now*.001)

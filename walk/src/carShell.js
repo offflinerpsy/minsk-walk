@@ -1,7 +1,7 @@
 // Tinted skin and recessed wheel liners. The two wheel openings are cut into each quarter panel. All
 // coordinates are in metres in the same local frame as the rotating wheels.
 export const carShell = (estate = false) => (loft, face, box) => {
-  const white = 0xffffff, shade = 0xeeeeee, sill = 0xcacaca
+  const white = 0xffffff, shade = 0xf6f6f6, sill = 0xbcbcbc
   const rear = estate ? -1.98 : -1.75, roofBack = estate ? -1.74 : -1.12
   const h = estate ? 1.5 : 1.39
   loft(white,
@@ -61,12 +61,12 @@ export const carShell = (estate = false) => (loft, face, box) => {
       const at = (x, y, length) => p(x, y, d * length)
       // Roll the bumper corners back from the lamp plane to the wings.
       const corner = [
-        at(.81, .19, 2.037), at(.876, .33, 2.098), at(.851, .79, 2.094),
+        at(.81, .19, 2.037), at(.876, .33, 2.098), at(.851, .79, 2.078),
         at(.851, .818, 2.077), at(.79, .9, 1.99),
       ]
       const nose = [
-        at(.701, .19, 2.084), at(.752, .33, end), at(.732, .79, end),
-        at(.728, .818, end - .026), at(.693, .9, deck),
+        at(.701, .19, 2.084), at(.752, .33, end), at(.732, .79, end-.016),
+        at(.728, .818, end - .043), at(.693, .9, deck),
       ]
       const turn = front ? 1.94 : rearCorner
       const side = [...panel(turn).slice(0, 2), ...flank(turn)]
@@ -84,9 +84,11 @@ export const carShell = (estate = false) => (loft, face, box) => {
           at(.553 - .1 * t, .9 + lift * .35, z), at(.693, .9, z),
         ]
       }
-      const bulge = section(.41, front ? .041 : .017)
-      strip(section(0, 0), bulge, [white, shade, white])
-      strip(bulge, section(1, 0), [white, shade, white])
+      // Concentrate sections on the leading edge rather than folding
+      // the entire hood about a single transverse crease.
+      const bands = front ? [[0,0],[.41,.046],[.78,.029],[1,0]] : [[0,0],[1,0]]
+      for(let i=1;i<bands.length;i++)
+        strip(section(...bands[i-1]),section(...bands[i]),[white,shade,white])
       const inner = p(.693, .9, base)
       face(white, inner, nose[4], corner[4], side[4])
       if (turn !== base) face(white, inner, side[4], p(.85, .9, base))
@@ -101,17 +103,23 @@ export const carShell = (estate = false) => (loft, face, box) => {
         pillar(.67, h + .01, top, front ? .081 : .144), [white, white, shade])
     }
 
-    // Swept mirror stem and faceted cap with an inset dark rear face.
-    box(sill, s * .878, .969, .948, .127, .039, .061)
-    const rim = [[.904, .966], [1.049, .956], [1.082, .977], [1.074, 1.044],
-      [1.04, 1.063], [.921, 1.056], [.9, 1.036]]
-    const lip = rim.map(([x, y]) => p(x, y, .86 - (x - .9) * .13))
-    const cap = rim.map(([x, y]) => p(.984 + (x - .984) * .74, 1.014 + (y - 1.014) * .75, .965))
-    for (let i = 0; i < rim.length; i++) {
-      const j = (i + 1) % rim.length
-      face(i < 2 ? sill : white, lip[i], lip[j], cap[j], cap[i])
-      face(white, cap[i], cap[j], p(.986, 1.015, .992))
-      if (i > 0 && j) face(0x888888, lip[0], lip[j], lip[i])
+    // The pedestal flares down into the door skin. Its open ends are
+    // buried in the shoulder and the mirror housing respectively.
+    const root = [[.792,.892,1.003],[.849,.892,1.003],[.849,.892,.886],[.792,.892,.886]]
+    const tip = [[.926,.991,.944],[.961,.991,.944],[.961,.991,.909],[.926,.991,.909]]
+    for(let i=0;i<4;i++){
+      const j=(i+1)%4
+      face(0x505050,p(...root[i]),p(...root[j]),p(...tip[j]),p(...tip[i]))
+    }
+    const rim = [[.894,.969],[1.048,.957],[1.082,.979],[1.073,1.036],
+      [1.03,1.059],[.927,1.051],[.891,1.026]]
+    const lip = rim.map(([x,y]) => p(x,y,.86-(x-.9)*.13))
+    const cap = rim.map(([x,y]) => p(.984+(x-.984)*.77,1.01+(y-1.01)*.82,.967-(x-.92)*.12))
+    for(let i=0;i<rim.length;i++){
+      const j=(i+1)%rim.length
+      face(i<2?0x646464:white,lip[i],lip[j],cap[j],cap[i])
+      face(white,cap[i],cap[j],p(.981,1.018,1.004))
+      if(i>0&&j)face(0x464646,lip[0],lip[j],lip[i])
     }
   }
 }

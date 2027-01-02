@@ -1,0 +1,212 @@
+{
+  "loshitsa": {
+    "label": "Лошицкий парк",
+    "pose": [
+      1197.65,
+      5243.99,
+      1.68,
+      1202.09,
+      5246.83,
+      0.72
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "build": "e892dafc67b4b2486bb8584e1abe6e179c528fc7fdf5b944d7cf3889f0ceca6c",
+    "id": "loshitsa",
+    "width": 960,
+    "height": 640,
+    "woods": 0,
+    "gl": 0,
+    "sha256": "57602730682cf1d91e58b9d6b2a6105899e7100452df14ba9657db4727a0c388"
+  },
+  "south-park": {
+    "label": "Парк 900-летия Минска",
+    "pose": [
+      4821.33,
+      6392.99,
+      1.68,
+      4823.08,
+      6387.87,
+      0.72
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "build": "e892dafc67b4b2486bb8584e1abe6e179c528fc7fdf5b944d7cf3889f0ceca6c",
+    "id": "south-park",
+    "width": 960,
+    "height": 640,
+    "woods": 0,
+    "gl": 0,
+    "sha256": "26f1087e496fc3262798767a5317af01e9c970c57dd9aea6b562830f434b6749"
+  },
+  "october-park": {
+    "label": "Парк 60-летия Октября",
+    "pose": [
+      -4614.11,
+      -1280.39,
+      1.68,
+      -4612.35,
+      -1288.67,
+      0.63
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "build": "e892dafc67b4b2486bb8584e1abe6e179c528fc7fdf5b944d7cf3889f0ceca6c",
+    "id": "october-park",
+    "width": 960,
+    "height": 640,
+    "woods": 0,
+    "gl": 0,
+    "sha256": "c078e7d99829d3e4f5aae025b18182593f98fce02e94ac2ea839b1310d7a42d0"
+  },
+  "writers": {
+    "label": "Парк Писателей",
+    "pose": [
+      5685.09,
+      -2528.75,
+      1.68,
+      5680.09,
+      -2528.12,
+      0.72
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "build": "e892dafc67b4b2486bb8584e1abe6e179c528fc7fdf5b944d7cf3889f0ceca6c",
+    "id": "writers",
+    "width": 960,
+    "height": 640,
+    "woods": 0,
+    "gl": 0,
+    "sha256": "8ece00a15e3b17d5e0141f618f21c3b5f616e94e42706f4ee533a41373df6e71"
+  },
+  "pavlov": {
+    "label": "Парк Михаила Павлова",
+    "pose": [
+      -5486.01,
+      5477.46,
+      1.68,
+      -5484.47,
+      5468.32,
+      0.63
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "build": "e892dafc67b4b2486bb8584e1abe6e179c528fc7fdf5b944d7cf3889f0ceca6c",
+    "id": "pavlov",
+    "width": 960,
+    "height": 640,
+    "woods": 0,
+    "gl": 0,
+    "sha256": "ae2a9010be385e85ed2c51ed61a2f858499b6471d19483b74c6d857e4222e9a1"
+  },
+  "vilkov": {
+    "label": "Сквер Вилковщина",
+    "pose": [
+      411.29,
+      7382.2,
+      1.68,
+      420.87,
+      7379.59,
+      0.63
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "build": "e892dafc67b4b2486bb8584e1abe6e179c528fc7fdf5b944d7cf3889f0ceca6c",
+    "id": "vilkov",
+    "width": 960,
+    "height": 640,
+    "woods": 0,
+    "gl": 0,
+    "sha256": "bc6ade9ff73830c1b969d09f71ca84522971c8ba2fec5658869db622cee3f52d"
+  },
+  "botanical": {
+    "label": "Ботанический сад",
+    "pose": [
+      3774.2,
+      -772.6,
+      1.68,
+      3778.05,
+      -777.4,
+      0.63
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "build": "e892dafc67b4b2486bb8584e1abe6e179c528fc7fdf5b944d7cf3889f0ceca6c",
+    "id": "botanical",
+    "width": 960,
+    "height": 640,
+    "woods": 0,
+    "gl": 0,
+    "sha256": "70c18b6f0351a07c82f2a959a223f00bec0c7dd0b6ddb6e8360468a1bb60f39a"
+  },
+  "tivali": {
+    "label": "Тивали",
+    "pose": [
+      -5855.02,
+      -592.44,
+      1.68,
+      -5854.91,
+      -598.52,
+      0.63
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "build": "e892dafc67b4b2486bb8584e1abe6e179c528fc7fdf5b944d7cf3889f0ceca6c",
+    "id": "tivali",
+    "width": 960,
+    "height": 640,
+    "woods": 0,
+    "gl": 0,
+    "sha256": "c9ee3280c657f7ef925fedbdb0904e474cf71bab122646628d471485582f33bf"
+  },
+  "medvezhino": {
+    "label": "Медвежино",
+    "pose": [
+      -7576.08,
+      1300.63,
+      1.68,
+      -7581.76,
+      1303.02,
+      0.63
+    ],
+    "zoom": 1,
+    "sun": 0,
+    "ms": 4200,
+    "build": "e892dafc67b4b2486bb8584e1abe6e179c528fc7fdf5b944d7cf3889f0ceca6c",
+    "id": "medvezhino",
+    "width": 960,
+    "height": 640,
+    "woods": 0,
+    "gl": 0,
+    "sha256": "5c056dee778145323f41b2c564e2da3fe8c5aa43c9cf044c5d3cc68198e0ec56"
+  },
+  "station-door": {
+    "label": "Вход со стороны площади",
+    "pose": [
+      -388.4998,
+      1773.3481,
+      1.77,
+      -395.0987,
+      1782.0558,
+      3.3412
+    ],
+    "zoom": 0.95,
+    "sun": 0,
+    "ms": 4200,
+    "build": "e892dafc67b4b2486bb8584e1abe6e179c528fc7fdf5b944d7cf3889f0ceca6c",
+    "id": "station-door",
+    "width": 960,
+    "height": 640,
+    "woods": 0,
+    "gl": 0,
+    "sha256": "5bde0d37fdb3e59bfbfd40ab7cdfeff5ab950388d6179b4db58d50ddbca153a8"
+  }
+}

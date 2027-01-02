@@ -1,6 +1,6 @@
-# Minsk Walk R13
+# Minsk Walk R15
 
-[Сравнение R12 и R13](docs/R13-review.md) · [Прежние 27 пар](docs/R12-review.md) · [История R11](docs/R11-review.md).
+[Входы, автомобили и покрытия R15](docs/R15-review.md) · [Подлесок R14](docs/R14-review.md) · [Сравнение R12 и R13](docs/R13-review.md) · [Прежние 27 пар](docs/R12-review.md) · [История R11](docs/R11-review.md).
 
 ## Локальный запуск
 
@@ -17,9 +17,11 @@ npm run compare
 
 ## Проверка
 
-С установленным Chromium для Playwright или с MW_CHROMIUM выполните `npm run circuit`, `npm run smoke` и `node tools/review/compare13-smoke.cjs`. Для повторной съёмки в отдельной копии перейдите в network и запустите `node tools/network/qa13.cjs`. Для исходной версии задайте MW_R12 с путём к Minsk-Walk-R12.html. Проверяется SHA-256. В ветке хранятся исходники карты, кадры и подмножество тестов. Исходный снимок OSM, отдельная галерея, общий реестр доказательств и полный набор тестов находятся в архиве проекта.
+С установленным Chromium для Playwright или с MW_CHROMIUM выполните `npm run circuit`, `npm run smoke` и `node tools/review/compare15-smoke.cjs`. Для повторной съёмки в отдельной копии перейдите в network и запустите `node tools/network/qa15.cjs`. Для исходной версии задайте MW_R14 с путём к Minsk-Walk-R14.html. Проверяется SHA-256. В ветке хранятся исходники карты, кадры и подмножество тестов. Исходный снимок OSM, отдельная галерея, общий реестр доказательств и полный набор тестов находятся в архиве проекта.
 
 ## Детализация
+
+[Двери и комнаты](network/docs/fronts15.md) · [Автомобили](docs/traffic15.md) · [Часы](docs/gates15.md) · [Газон и асфальт](docs/ground-cover15.md). В «Осмотреть места…» выберите «Входы и витрины» или «Автомобили у цирка». Для повторной проверки сохранённых кадров используйте `node tools/review/frame-delta13.mjs 15` из walk.
 
 [Вокзал](docs/station13.md) · [Памятник](docs/kupala13.md) · [Фото и лицензии](docs/kupala13-photos.md) · [Обход ратуши](network/docs/hallWalk13.md) · [Остановки в парках](network/docs/park12.md) · [Клумбы и кусты](network/docs/park13.md) · [Пониженные борта](network/docs/kerbs13.md).
 

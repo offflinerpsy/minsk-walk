@@ -60,6 +60,8 @@ export function gateClock(g) {
   for (const [name,turn,length,z,width] of [['hour',-11/72,1.22,.635,.096],['minute',1/6,1.69,.709,.071]]) {
     // The station builder supplies a pivot. Other callers still receive
     // exactly the same bars in their static, pre-rotated coordinates.
+    // On the 2007 view the long hand points to IX. Its rear extends to ~38% of the tip distance.
+    const tail = name === 'minute' ? .64 : .475
     const hand = g.clockHand?.(name,turn)
     const a = hand ? 0 : tau * turn, c = Math.cos(a), s = Math.sin(a)
     const pt = (x,y) => [x*c+y*s, y*c-x*s]
@@ -70,11 +72,11 @@ export function gateClock(g) {
     }
     for (const side of [-1,1]) {
       const bend = pt(side*width, length*.72)
-      rail(pt(side*.036, -.475), bend, .045)
+      rail(pt(side*.036, -tail), bend, .045)
       rail(bend, pt(0,length), .043)
     }
     rail(pt(-width,length*.72), pt(width,length*.72), .034)
-    rail(pt(0,-.475), pt(0,-.297), .097)
+    rail(pt(0,-tail), pt(0,.178-tail), .097)
   }
   profile(g, [[.135,.495],[.135,.747,shadow],[.112,.791,brass],[.062,.792,highlight]], 14)
   g.disk(edge,0,0,.792,.062,.062,14)

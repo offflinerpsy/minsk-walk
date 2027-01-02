@@ -1,3 +1,4 @@
+import {paintNormals,housings,runningLamps,stopLamps} from './carFinish15.js'
 import { carShell } from './carShell.js'
 import { carCabin, carGlass } from './carCabin.js'
 import { wheel, axleOffsets, halfTrack, radius as tyreRadius, fittings } from './carRunningGear.js'
@@ -208,20 +209,32 @@ export function addLife(scene, city, ground) {
     gloss(),
   )
   const closeCars = [false,true].map(long=>{
-    const skin=batch(shape(carShell(long)),maxCars,gloss())
-    const cabin=batch(shape((...parts)=>{carCabin(long)(...parts);fittings(...parts)}),maxCars,gloss())
+    const skin=batch(paintNormals(shape(carShell(long))),maxCars,gloss())
+    // Matte occupants share a batch with the trim. Only the skin and the
+    // glazing receive the high-gloss highlight. Stable styles even at rest.
+    const cabins=[false,true].map(alt=>{
+      const cabin=batch(shape((...parts)=>{
+        carCabin(long,alt)(...parts)
+        fittings(...parts)
+        housings(...parts)
+      }),maxCars)
+      cabin.name=(long?'Estate interior':'Sedan interior')+(alt?' alternate':'')
+      return cabin
+    })
     const pane=batch(shape(carGlass(long)),maxCars,new T.MeshPhongMaterial({
       transparent:true,opacity:.42,depthWrite:false,side:T.DoubleSide,vertexColors:true,
       specular:0x9eb3c2,shininess:72
     }))
     pane.material.forceSinglePass=true
-    cabin.name=long?'Estate interior':'Sedan interior'
     pane.name=long?'Estate glazing':'Sedan glazing'
-    return {skin,cabin,pane}
+    return {skin,cabins,pane}
   })
   const [{skin:body},{skin:estate}]=closeCars
+  const farBrakes=batch(shape(models.brakeLights),maxCars,
+    new T.MeshBasicMaterial({vertexColors:true,side:T.DoubleSide}))
+  farBrakes.name='Distant brake lights'
   const brakes = batch(
-    shape(models.brakeLights),
+    shape(stopLamps),
     maxCars,
     new T.MeshBasicMaterial({ vertexColors: true, side: T.DoubleSide }),
   )
@@ -243,6 +256,9 @@ export function addLife(scene, city, ground) {
   const greenLivery = new T.Color(0.272, 0.809, 3.8)
   const yellowLivery = new T.Color(1, 1, 1)
   const busScale = 11.978 / 10.84
+  const closeLights=batch(shape(runningLamps),maxCars,
+    new T.MeshBasicMaterial({vertexColors:true,side:T.DoubleSide}))
+  closeLights.name='Projector lamps'
   const lights = batch(
     shape(models.lamps),
     maxCars,
@@ -671,7 +687,8 @@ export function addLife(scene, city, ground) {
           } else {
             const longRoof = dist < 110 ** 2 && actor.style === 2
             if(dist<53**2){
-              const {skin,cabin,pane}=closeCars[+longRoof]
+              const {skin,cabins,pane}=closeCars[+longRoof]
+              const cabin=cabins[((color>>>4)&1)^Number(longRoof)]
               draw(skin,x,y,z,angle,pitch,1,s,s,color)
               draw(cabin,x,y,z,angle,pitch,1,s,s)
               draw(pane,x,y,z,angle,pitch,1,s,s)
@@ -694,11 +711,11 @@ export function addLife(scene, city, ground) {
               draw(longRoof?wagon:standard,x,y,z,angle,pitch,1,s,s,color)
               draw(longRoof?estateTrim:dist<110**2?trim:farTrim,x,y,z,angle,pitch,1,s,s)
             }
-            if (actor.braking) draw(brakes, x, y, z, angle, pitch, 1, s, s)
+            if (actor.braking) draw(dist<53**2 ? brakes : farBrakes, x, y, z, angle, pitch, 1, s, s)
           }
           if (!detailedBus)
             draw(
-              lights,
+              !isBus&&dist<53**2 ? closeLights : lights,
               x,
               y,
               z,

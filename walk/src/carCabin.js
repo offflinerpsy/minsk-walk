@@ -49,10 +49,12 @@ function pad(face, color, x, ...rows) {
   face(color, ...low.reverse())
 }
 
-function driver(face, estate) {
+function driver(face, estate, alternate) {
   // Local +X is the left seat when looking towards +Z.
-  const x = .39, jacket = estate ? 0xc0713d : 0x445c71
-  const skin = estate ? 0xe5b392 : 0xd7a17c, hair = estate ? 0xa45c34 : 0x392c29
+  const x = .39
+  const [jacket,skin,hair] = estate
+    ? alternate ? [0x25615b,0xd19a74,0x2f2520] : [0xbe7142,0xe6b392,0x85462a]
+    : alternate ? [0x813c40,0xb98061,0x746859] : [0x445c71,0xd7a17c,0x392c29]
   const p = (dx, y, z) => [x + dx, y, z]
   if (estate) {
     pad(face, jacket, x, [.89,.155,-.074,.166], [1.036,.172,-.07,.136], [1.082,.076,-.026,.114])
@@ -61,7 +63,7 @@ function driver(face, estate) {
     pad(face, jacket, x, [.89,.18,-.083,.156], [1.025,.198,-.094,.111], [1.07,.09,-.06,.08])
     pad(face, 0xac7558, x, [1.045,.052,-.023,.081], [1.134,.053,-.016,.093])
   }
-  const head = estate ? (dx,y,z) => p(dx,y+.018,z+.022) : p
+  const head = (dx,y,z) => p(dx,y+(estate?.018:0)+(alternate?.021:0),z+(estate?.022:0)-(alternate?.019:0))
   // Hexagonal jaw, cheekbones and swept-back crown.
   let prev
   const profile = estate ? [
@@ -85,7 +87,7 @@ function driver(face, estate) {
     prev = ring
   }
   for (let i = 2; i < 6; i++) face(hair,prev[0],prev[i],prev[i-1])
-  if (estate) {
+  if (estate && !alternate) {
     // A gathered knot above the headrest, tapered at both sides.
     const knot = [[1.271,-.047],[1.331,-.058],[1.35,-.108],
       [1.313,-.149],[1.266,-.136],[1.244,-.088]].map(([y,z]) => head(0,y,z))
@@ -93,13 +95,21 @@ function driver(face, estate) {
       face(hair,head(s*.061,1.297,-.093),knot[i],knot[(i+1)%knot.length])
   }
   face(0x985d4d,head(-.023,1.129,.157),head(.023,1.129,.157),head(0,1.122,.159))
+  // Both grips and the wheel follow the same inclined plane.
+  const rim = (i,r,dz=0) => {
+    const a=Math.PI*i/12
+    return p(r*Math.cos(a),.956+r*Math.sin(a),.428+.39*r*Math.sin(a)+dz)
+  }
   for (const s of sides) {
     face(hair,head(s*.019,1.204,.164),head(s*.053,1.206,.164),head(s*.05,1.195,.164),head(s*.022,1.195,.164))
     face(0xc38b68,head(0,1.203,.163),head(s*.014,1.162,.165),head(0,1.164,.186))
     // Sleeve runs down to the elbow and back up to the wheel.
     let elbow
     const shoulder = estate ? [.157,1.008,.04,.055] : [.179,.994,.014,.064]
-    for (const [dx,y,z,r] of [shoulder,[.21,.936,.217,.051],[.151,1.008,.413,.036]]) {
+    const grip=alternate ? 1.89-s*.5 : 2.28+s*.36
+    const [,wy,wz]=rim(grip,.16)
+    const wx=.16*Math.cos(grip*Math.PI/12)
+    for (const [dx,y,z,r] of [shoulder,[.208,.947,.203,.052],[wx,wy-.018,wz-.033,.031]]) {
       const end = [[-1,-1],[1,-1],[1,1],[-1,1]].map(([u,v]) => p(s*dx+u*r,y+v*r,z))
       if (elbow) for (let i=0;i<4;i++) {
         const j = (i+1)%4
@@ -107,19 +117,24 @@ function driver(face, estate) {
       }
       elbow = end
     }
-    pad(face, skin, x+s*.149, [.986,.033,.398,.464], [1.057,.03,.42,.473])
+    const finger=(i,r,dz)=>rim(s>0?grip+i:12-grip-i,r,dz)
+    const ring=i=>[finger(i,.135,-.029),finger(i,.185,-.038),finger(i,.19,.012),finger(i,.146,.026)]
+    const low=ring(-.8),high=ring(.81)
+    for(let j=0;j<4;j++)face(skin,low[j],low[(j+1)%4],high[(j+1)%4],high[j])
+    face(skin,...high)
+    face(skin,high[0],high[3],finger(1.25,.121,.009),finger(.18,.115,-.026))
   }
   // The lower arc of the wheel is hidden beneath the dashboard.
-  const rim = (i, r) => {
-    const a = Math.PI * i / 12
-    return p(r*Math.cos(a), .956+r*Math.sin(a), .428+.39*r*Math.sin(a))
+  for(let i=0;i<8;i++){
+    const a=-1+i*1.75,b=a+1.75
+    face(rubber,rim(a,.178,-.009),rim(b,.178,-.009),rim(b,.15,-.009),rim(a,.15,-.009))
+    face(0x34373c,rim(a,.178,-.009),rim(b,.178,-.009),rim(b,.174,.016),rim(a,.174,.016))
   }
-  for (let i=-1;i<13;i++) face(rubber,rim(i,.177),rim(i+1,.177),rim(i+1,.15),rim(i,.15))
   face(rubber,p(-.159,.97,.433),p(.159,.97,.433),p(.036,.915,.412),p(-.036,.915,.412))
   pad(face, rubber, x, [.91,.052,.398,.625], [.978,.042,.406,.599])
 }
 
-export const carCabin = estate => (loft, face, box) => {
+export const carCabin = (estate, alternate=false) => (loft, face, box) => {
   const { height, y, w, rear, front } = windows(estate)
   face(0x242832, [-.837,.914,rear(.03)], [-.837,.914,1.165], [.837,.914,1.165], [.837,.914,rear(.03)])
   face(0x363b40, [-.671,height-.006,rear(1)], [.671,height-.006,rear(1)],
@@ -127,7 +142,7 @@ export const carCabin = estate => (loft, face, box) => {
   loft(0x30373d, [.912,.777,.555,1.146], [.973,.738,.594,.973])
   pad(face, 0x23292f, .39,[.967,.191,.558,.831],[1.035,.133,.592,.765])
   box(rubber, 0,height-.083,.465,.229,.062,.042)
-  box(rubber, 0,height-.033,.463,.026,.06,.025)
+  face(rubber,[-.013,height-.061,.465],[.013,height-.061,.465],[.013,height-.006,.465],[-.013,height-.006,.465])
   loft(0x383a3f,[.91,.691,-1.237,-.998],[1.028,.623,-1.237,-1.074])
   for (const s of sides) {
     const x = s*.39
@@ -164,5 +179,5 @@ export const carCabin = estate => (loft, face, box) => {
     face(rubber,blade(cx+.25,.012,.023),blade(cx+.282,.012,.023),
       blade(cx+.012,.1,.023),blade(cx-.021,.1,.023))
   }
-  driver(face, estate)
+  driver(face, estate, alternate)
 }

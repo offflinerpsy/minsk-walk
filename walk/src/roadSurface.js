@@ -18,10 +18,18 @@ export const asphaltFunctions = `
   // second shorter one. Crossfade just those bands into clean displaced
   // aggregate. Both UVs remain continuous for mip selection at grazing angles.
   vec3 roadAggregate(vec2 p,float warp) {
-    p+=vec2(.17,-.11)*warp;
+    // Continuous variation in aggregate density and binder colour. Distort
+    // before computing seam coverage so the repair follows the scan exactly.
+    vec2 grade14=mwField14(mat2(.96,.28,-.28,.96)*p*vec2(.21,.33));
+    p+=vec2(.17,-.11)*warp+.46*grade14;
+
     float phase=fract(p.x/${metres});
     float repair=1.-smoothstep(.034,.094,min(abs(phase-.118),abs(phase-.743)));
-    return mix(mwAsphalt(p),mwAsphalt(p+vec2(.277,.473)*${metres}),repair);
+    vec3 aggregate14=mix(mwAsphalt(p),mwAsphalt(p+vec2(.277,.473)*${metres}),repair);
+    float worn14=smoothstep(.03,.37,grade14.y+.31*warp);
+    float binder14=smoothstep(.09,.36,-grade14.y-.19*warp);
+    vec3 tone14=vec3(1.)+worn14*vec3(.154,.126,.084)-binder14*vec3(.153,.134,.105);
+    return aggregate14*mix(vec3(1.),tone14,1.-smoothstep(34.,145.,mwRange14()));
   }
   // Integrated coverage of one painted interval. Tiny lines approach their
   // area instead of pulsing as a pixel centre crosses the boundary.

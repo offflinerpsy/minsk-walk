@@ -1,3 +1,4 @@
+import {entry15} from './entry15.js'
 import {frontage,baySize,cladding,baseFinish,fenestration12} from './fronts12.js'
 import {bindStreetLight} from './light12.js'
 import {bindGround} from '../../../src/minskMaterials.js'
@@ -178,13 +179,11 @@ export function shellGeometry(rows) {
       for(const door of doors){
         const at=bay*(door+.5),grade=left+(right-left)*at/w
         if(family>5){
-          // The sill is a shallow stone landing, never an artificial routable spur.
-          const radius=Math.min(.46*w,family===8?3.64:family===10?2.8:1.81)
-          const threshold=ground(a.x+at*ux,a.y+at*uz)
-          projection(at,threshold+.037,radius,1.74,.042,true)
-          projection(at,threshold+.087,radius-.19,1.23,.047,true)
-        }
-        if(family!==10)projection(at,grade+2.64,family===8?3.8:1.45,family===8?2.38:1.06,.17,true)
+          const x=a.x+at*ux,z=a.y+at*uz
+          const roof=family===10?Math.max(left,right)+2.72:ground(x,z)+2.64
+          entry15({id,family,x,z,ux,uz,bay,roof,add,color,idx,vertex:()=>pos.length/3})
+          if(family!==10)projection(at,roof,family===8?3.8:1.45,family===8?2.38:1.06,.17,true)
+        }else projection(at,grade+2.64,1.45,1.06,.17,true)
       }
       if(family>5){
         // Reuse one indexed shell. Projecting blades and lintels cast real shadows.
@@ -325,7 +324,7 @@ function plant(template,rows) {
   return trees
 }
 
-function walls() {
+export function walls() {
   const material=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide})
   const dusk={value:0}
   material.userData.dusk=dusk
@@ -390,7 +389,8 @@ function walls() {
       vec3 wallPaint=mix(finish,finish*.72,reveal.x*reveal.y);
       // Go through a 23 cm masonry return before hitting the sash. The ray
       // then crosses a second plane behind the glass for curtains and blinds.
-      vec2 slope=eyeInBay.xy/max(.1,abs(eyeInBay.z))/vec2(3.45,3.15);
+      float pitch14=series==6.?2.46:series==7.?3.10:series==8.?3.48:series==9.?4.09:series==10.?3.94:3.45;
+      vec2 slope=eyeInBay.xy/max(.1,abs(eyeInBay.z))/vec2(pitch14,3.15);
       vec2 rear=p+.23*slope;
       vec2 clear=1.-smoothstep(halfSize-fw,halfSize+fw,abs(rear));
       float glassArea=clear.x*clear.y;
@@ -419,7 +419,7 @@ function walls() {
       diffuseColor.rgb=mix(wallPaint,mix(jamb,casing,glassArea),pane);
       if(series<-.5){
         diffuseColor.rgb=finish;
-        if(series< -1.5){
+        if(series== -2.){
           // Low parapet, panel ribs and rail cap, including short returns.
           float rib=1.-smoothstep(.02,.07+fw.x*8.,abs(fract(facade.x*8.)-.5));
           float trim=smoothstep(.92,.96,facade.y)+1.-smoothstep(.11,.15,facade.y);
@@ -427,7 +427,7 @@ function walls() {
         }
       }
       ${fenestration12}
-      if(entry && floorHeight<2.96){
+      if(entry && series<=5. && floorHeight<2.96){
         float dx=q.x,y=floorHeight;
         float outer=(1.-smoothstep(.317,.327+fw.x,dx))*(1.-smoothstep(2.57,2.61,y));
         float door=(1.-smoothstep(.236,.247+fw.x,dx))*(1.-smoothstep(2.29,2.34,y));
@@ -439,7 +439,7 @@ function walls() {
         diffuseColor.rgb=mix(diffuseColor.rgb,portal,outer);
         totalEmissiveRadiance+=dusk*lite*vec3(.16,.094,.035);
       }
-      totalEmissiveRadiance+=dusk*step(.71,unit)*pane*glassArea*frame*
+      if(series<=5.)totalEmissiveRadiance+=dusk*step(.71,unit)*pane*glassArea*frame*
         vec3(.53,.296,.098)*(.5+.47*fold)*(1.-shades*.55);
     `)
   }

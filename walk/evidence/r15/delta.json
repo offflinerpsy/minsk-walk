@@ -1,0 +1,95 @@
+{
+  "definition": "max absolute sRGB channel delta (0–255) between decoded WebP pixels, including compression effects. Not a quality score.",
+  "rows": [
+    {
+      "id": "portal-storefront",
+      "meanPeakChannel": 24.8449,
+      "max": 192,
+      "pixelsAtLeast18": 285538
+    },
+    {
+      "id": "portal-education",
+      "meanPeakChannel": 14.6963,
+      "max": 189,
+      "pixelsAtLeast18": 146266
+    },
+    {
+      "id": "portal-workplace",
+      "meanPeakChannel": 24.2636,
+      "max": 205,
+      "pixelsAtLeast18": 311573
+    },
+    {
+      "id": "portal-hotel",
+      "meanPeakChannel": 23.6195,
+      "max": 247,
+      "pixelsAtLeast18": 216910
+    },
+    {
+      "id": "portal-campus",
+      "meanPeakChannel": 15.1403,
+      "max": 191,
+      "pixelsAtLeast18": 172836
+    },
+    {
+      "id": "portal-display",
+      "meanPeakChannel": 17.1407,
+      "max": 210,
+      "pixelsAtLeast18": 211781
+    },
+    {
+      "id": "portal-offices",
+      "meanPeakChannel": 12.7067,
+      "max": 144,
+      "pixelsAtLeast18": 168562
+    },
+    {
+      "id": "station-time",
+      "meanPeakChannel": 0.5478,
+      "max": 211,
+      "pixelsAtLeast18": 993
+    },
+    {
+      "id": "botanical",
+      "meanPeakChannel": 3.3719,
+      "max": 36,
+      "pixelsAtLeast18": 4820
+    },
+    {
+      "id": "tivali",
+      "meanPeakChannel": 2.8989,
+      "max": 35,
+      "pixelsAtLeast18": 5571
+    },
+    {
+      "id": "puddle-west",
+      "meanPeakChannel": 10.9824,
+      "max": 147,
+      "pixelsAtLeast18": 123742
+    },
+    {
+      "id": "auto-wagon",
+      "meanPeakChannel": 4.354,
+      "max": 244,
+      "pixelsAtLeast18": 21741
+    },
+    {
+      "id": "auto-traffic",
+      "meanPeakChannel": 3.0566,
+      "max": 250,
+      "pixelsAtLeast18": 8380
+    },
+    {
+      "id": "auto-driver",
+      "meanPeakChannel": 12.4908,
+      "max": 246,
+      "pixelsAtLeast18": 96470
+    },
+    {
+      "id": "auto-tail",
+      "meanPeakChannel": 6.1847,
+      "max": 233,
+      "pixelsAtLeast18": 31428
+    }
+  ]
+}

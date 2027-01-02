@@ -1,0 +1,22 @@
+✔ Offline metro entrance viewer exposes 277 paths and draws the selected geometry (63490.701645ms)
+ℹ 1350×875 · 35 stations, two exact polylines, offline navigation OK
+ℹ 390×844 · 35 stations, two exact polylines, offline navigation OK
+ℹ 320×568 · 35 stations, two exact polylines, offline navigation OK
+✔ Bridge and ramp colours in a real offline canvas, independent route and layer toggle (29284.933277ms)
+ℹ {"width":1350,"bridges":369,"ramps":26313,"overflow":0}
+ℹ {"width":320,"bridges":188,"ramps":1444,"overflow":0}
+✔ Entrance ↔ metro keeps exact IDs, separate drawings and shared station choices (31211.567777ms)
+ℹ 1350 · gate, 3 exact legs, return, opposite train and shared entrance OK
+ℹ 320 · gate, 3 exact legs, return, opposite train and shared entrance OK
+✔ Offline trip UI on desktop and small mobile screens (56550.282551ms)
+ℹ 1350×875 transfer, reverse, search, metro, disconnected, same position, no overflow, offline OK
+ℹ 390×844 transfer, reverse, search, metro, disconnected, same position, no overflow, offline OK
+ℹ 320×568 transfer, reverse, search, metro, disconnected, same position, no overflow, offline OK
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 182887.857539

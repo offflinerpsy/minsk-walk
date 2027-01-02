@@ -1,3 +1,4 @@
+import {timberMaterial} from './timber13.js'
 import * as T from 'three'
 import {border,paving,aggregate,shrub,tuft,shade,plantAround,groundPlane} from './planting13.js'
 import {roadHeight} from '../../../src/curbs.js'
@@ -26,7 +27,7 @@ function incline(x,z,yaw,length){
 export function createPark(scene,edges){
   const floor=(x,z)=>roadHeight(x,z)+(edges?.height?.(x,z)??0)
   const animate=createForagers(floor),dummy=new T.Object3D(),tint=new T.Color()
-  const paint=new T.MeshLambertMaterial({vertexColors:true}),plumage=new T.MeshLambertMaterial()
+  const paint=timberMaterial(),plumage=new T.MeshLambertMaterial()
   const leaves=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide})
   const stone=new T.MeshLambertMaterial({vertexColors:true,map:aggregate()})
   const ambient=new T.MeshBasicMaterial({vertexColors:true,transparent:true,depthWrite:false,fog:false})

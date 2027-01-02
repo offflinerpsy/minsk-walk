@@ -1,3 +1,4 @@
+import {joinery,timberMaterial} from './timber13.js'
 import * as T from 'three'
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js'
 import {roadHeight} from '../../../src/curbs.js'
@@ -29,6 +30,7 @@ const {sin,cos,PI,hypot}=Math
 export function fixture(kind){
   const parts=[],tint=new T.Color()
   function add(geo,color,x,y,z,pitch=0,yaw=0){
+    if(kind!=='bed'&&!geo.userData.wood)geo.attributes.uv.array.fill(0)
     geo.rotateX(pitch).rotateY(yaw).translate(x,y,z)
     const count=geo.attributes.position.count,rgb=new Float32Array(3*count)
     tint.set(color)
@@ -38,33 +40,8 @@ export function fixture(kind){
   }
   const box=(color,x,y,z,w,h,d,pitch,yaw)=>add(new T.BoxGeometry(w,h,d),color,x,y,z,pitch,yaw)
   const drum=(color,y,r,h,base=r)=>add(new T.CylinderGeometry(r,base,h,20),color,0,y,0)
-  const iron=0x34373a,oak=0xb6723f
-  if(kind==='bench'){
-    for(let i=-2;i<=2;i++)box(i%2?oak:0x9b5534,0,.464,i*.103,1.89,.046,.091)
-    for(let i=0;i<4;i++)
-      box(i%2?0xc98149:oak,0,.6+i*.109,-.236-i*.022,1.89,.094,.047,-.2)
-    for(const s of [-1,1]){
-      const x=s*.71
-      box(iron,x,.41,0,.054,.071,.532)
-      box(iron,x,.663,-.3,.052,.618,.054,-.2)
-      box(iron,x,.047,0,.088,.094,.529)
-      box(iron,x,.553,.184,.044,.245,.044)
-      box(iron,x,.675,-.018,.067,.039,.452)
-      for(const j of [-1,1])box(iron,x,.205,.2*j,.057,.446,.062,-.094*j)
-      for(let i=0;i<4;i++)box(iron,x,.603+i*.109,-.21-i*.022,.018,.018,.012)
-    }
-    box(iron,0,.317,0,1.44,.042,.048)
-  }else if(kind==='bin'){
-    drum(iron,.05,.199,.128)
-    drum(0x242829,.376,.19,.6)
-    for(let i=0;i<16;i++){
-      const a=i*PI/8
-      box(i%3?0x915234:oak,.189*sin(a),.373,.189*cos(a),.061,.538,.024,0,a)
-    }
-    for(const y of [.144,.6,.676])drum(iron,y,.209,.034)
-    drum(0x14181c,.696,.167,.012)
-    for(const s of [-1,1])box(iron,s*.195,.758,0,.022,.2,.037)
-    drum(iron,.877,.148,.079,.244)
+  if(kind==='bench'||kind==='bin'){
+    joinery(kind,add)
   }else{
     drum(0x8f8579,.083,.752,.246,.72)
     drum(0xc6b7a3,.217,.779,.059)
@@ -153,7 +130,7 @@ export function createGarden(scene,map,graphData,edges){
   // The graph is checked offline against these fixed sites, never decoded per frame.
   const floor=(x,z)=>roadHeight(x,z)+(edges?.height?.(x,z)??0)
   const dummy=new T.Object3D(),animate=createForagers(floor)
-  const fixtures=new T.MeshLambertMaterial({vertexColors:true}),feathers=new T.MeshLambertMaterial()
+  const timber=timberMaterial(),fixtures=new T.MeshLambertMaterial({vertexColors:true}),feathers=new T.MeshLambertMaterial()
   const geometry={}
   let active=null,meshes=[],pigeons,disposed=false
   function batch(name,count,material){
@@ -170,7 +147,7 @@ export function createGarden(scene,map,graphData,edges){
     meshes=[];active=site
     if(!site)return
     for(const key of ['bench','bin','bed']){
-      const rows=site[key],m=batch(key,rows.length,fixtures)
+      const rows=site[key],m=batch(key,rows.length,key==='bed'?fixtures:timber)
       rows.forEach(([x,z,angle,size=1],i)=>{
         dummy.position.set(x,floor(x,z),z)
         dummy.rotation.set(0,angle,0)
@@ -198,7 +175,7 @@ export function createGarden(scene,map,graphData,edges){
     if(disposed)return
     change(null);disposed=true
     for(const g of Object.values(geometry))g.dispose()
-    fixtures.dispose();feathers.dispose()
+    timber.dispose();fixtures.dispose();feathers.dispose()
   }
   return update
 }
