@@ -1,3 +1,4 @@
+import {createPark} from './park12.js'
 import {createDistrictCars} from './districtCars11.js'
 import {createDistrictWalkers} from './districtWalkers11.js'
 import {roamControl} from './roam11.js'
@@ -30,10 +31,11 @@ function createEngine(){
  const signals=createSignals(world.scene,map)
  const bike=createBikeLanes(world.scene,map,graphData,edges)
  const garden=createGarden(world.scene,map,graphData,edges)
- const furniture=createFurniture(world.scene,signals.inventory)
+ const park=createPark(world.scene,edges)
+ const furniture=createFurniture(world.scene,signals.inventory,SHELL,map)
  const cars=createDistrictCars(world.scene,signals.inventory,map)
- const walkers=createDistrictWalkers(world.scene,edges)
- return {canvas,world,helicopter,cells,greenery,edges,signals,bike,garden,furniture,cars,walkers}
+ const walkers=createDistrictWalkers(world.scene,edges,map,graphData,signals.inventory)
+ return {canvas,world,helicopter,cells,greenery,edges,signals,bike,garden,park,furniture,cars,walkers}
 }
 const short=a=>Math.atan2(Math.sin(a),Math.cos(a))
 function bearing(track,d,span){
@@ -41,9 +43,15 @@ function bearing(track,d,span){
  const [a,b]=track.sample(d+span).position
  return Math.atan2(x-a,z-b)
 }
-window.createVirtual3D=function(container,exit,hold){
- const {canvas,world,helicopter,cells,greenery,edges,signals,bike,garden,furniture,cars,walkers}=engine??=createEngine()
+window.createVirtual3D=function(container,exit,hold,routeToPark){
+ const {canvas,world,helicopter,cells,greenery,edges,signals,bike,garden,park,furniture,cars,walkers}=engine??=createEngine()
  const camera=world.camera,plane=helicopter.body
+ // Keep millimetres of relief distinguishable in the 24-bit depth buffer.
+ // Return to the street near plane before moving past scenery or landing.
+ function depthRange(height){
+  const near=height>25?Math.min(4,height*.05):.18
+  if(camera.near!==near){camera.near=near;camera.updateProjectionMatrix()}
+ }
  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
  let track,state,raf,previous,arc=0,heading=null,pan=0,tilt=0,drag,sun=0,closed=false
  const hud=document.createElement('div')
@@ -55,7 +63,12 @@ window.createVirtual3D=function(container,exit,hold){
   b.style.cssText='pointer-events:auto;background:#fff;color:#194847;border:none;border-radius:10px;padding:7px 11px;font:600 12px system-ui;min-height:34px'
   b.onclick=fn;hud.append(b);return b
  }
- const light=button('Свет · день',()=>{sun=(sun+1)%4;world.light(sun);cells.light(sun);light.textContent='Свет · '+['день','закат','ночь','утро'][sun]})
+ const light=button('Свет · день',()=>setSun((sun+1)%4))
+ function setSun(phase){
+  if(sun===phase)return
+  sun=phase;world.light(sun);cells.light(sun)
+  light.textContent='Свет · '+['день','закат','ночь','утро'][sun]
+ }
  const choices=document.createElement('select'),lenses=new Map()
  choices.id='sightLens';choices.setAttribute('aria-label','Осмотр достопримечательностей')
  choices.style.cssText='pointer-events:auto;background:white;border-radius:10px;width:178px;max-width:100%;height:34px;font:600 12px system-ui;color:#194847;padding:0 8px'
@@ -64,9 +77,9 @@ window.createVirtual3D=function(container,exit,hold){
  for(const [name,rows] of groups){
   const group=document.createElement('optgroup')
   group.label=name
-  for(const [id,title,pose,zoom=1] of rows){
+  for(const [id,title,pose,zoom=1,phase] of rows){
    group.append(new Option(title,id))
-   lenses.set(id,{pose,zoom})
+   lenses.set(id,{pose,zoom,phase})
   }
   choices.append(group)
  }
@@ -81,6 +94,7 @@ window.createVirtual3D=function(container,exit,hold){
   roam.stop();explore.textContent='Гулять'
   hold()
   lens=lenses.get(selection)
+  if(lens.phase!==undefined)setSun(lens.phase)
   choices.value=selection
   pan=tilt=0
   reset.textContent='К маршруту'
@@ -102,7 +116,7 @@ window.createVirtual3D=function(container,exit,hold){
  explore.id='explore11'
  explore.title='Свободная прогулка · WASD или экранный джойстик'
  const roam=roamControl(container,canvas,SHELL,window.minskLayers.map,exploreAtCamera)
- const tours=createTours(container,hud,button,groups,choices,select)
+ const tours=createTours(container,hud,button,groups,choices,select,routeToPark)
  hud.append(label)
  container.append(canvas,hud)
  world.resize();world.light(sun);cells.light(sun)
@@ -131,9 +145,11 @@ window.createVirtual3D=function(container,exit,hold){
   canvas.dataset.signals=signals(cx,cz,now*.001)
   bike(cx,cz)
   garden(cx,cz,reduced?0:now*.001)
+  canvas.dataset.park=park(cx,cz,reduced?0:now*.001)
   canvas.dataset.lamps=furniture(cx,cz,sun)
   canvas.dataset.cars=cars(cx,cz,now*.001)
   canvas.dataset.walkers=walkers(cx,cz,now*.001)
+  if(free||lens)depthRange(free?0:lens.pose[2])
   if(free){
    plane.visible=false
    delete canvas.dataset.lens
@@ -181,6 +197,7 @@ window.createVirtual3D=function(container,exit,hold){
   heading=heading===null||reduced?yaw:heading+delta*(1-Math.exp(-dt*(8-5*lift)))
   const floor=underpassFloor(x,z)+edges.height(x,z),base=surface(x,z),angle=heading+pan
   const rise=lift*(114+Math.max(0,base-floor))
+  depthRange(rise)
   const bob=playing&&!reduced?.024*Math.sin(8.5*d):0
   plane.visible=lift>.18
   if(plane.visible){

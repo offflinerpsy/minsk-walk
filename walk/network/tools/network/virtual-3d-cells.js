@@ -1,3 +1,5 @@
+import {frontage,baySize,cladding,baseFinish,fenestration12} from './fronts12.js'
+import {bindStreetLight} from './light12.js'
 import {bindGround} from '../../../src/minskMaterials.js'
 import {districtZebras,paintGeometry,streetWidths} from './stripe-mesh.js'
 import * as T from 'three'
@@ -107,7 +109,7 @@ export function shellGeometry(rows) {
     pos.push(x,y,z);uv.push(u,v);rgb.push(color.r,color.g,color.b)
     detail.push(family,level,doorA,doorB)
   }
-  const accents=[0x77959a,0xb67458,0x718397,0xbca483,0x8f9c83]
+  const accents=cladding
   for(const [id,h,,kind,outline] of rows??[]) {
     if(detailedIDs.has(id))continue
     const ring=[]
@@ -125,9 +127,9 @@ export function shellGeometry(rows) {
     for(const p of ring)add(p.x,top,p.y,0,-1,-1)
     for(const [a,b,c] of T.ShapeUtils.triangulateShape(ring,[]))idx.push(start+a,start+c,start+b)
 
-    // Procedural detail for the residential-style shell class only. No change to
+    // Explicit classes use OSM building tags. No change to
     // building footprints, navigation, storey counts or catalogue entrances.
-    const family=kind===1&&h>=6?1+id%5:0
+    const family=frontage(id,kind,h)
     const floors=kind===2 ? 0 : Math.max(1,Math.round(h/3.15))
     const widths=ring.map((a,i)=>a.distanceTo(ring[(i+1)%ring.length]))
     const longest=Math.max(...widths)
@@ -135,14 +137,14 @@ export function shellGeometry(rows) {
       .sort((a,b)=>widths[b]-widths[a]).slice(0,2):[]
     for(let n=0;n<ring.length;n++){
       const a=ring[n],b=ring[(n+1)%ring.length],k=pos.length/3
-      const w=widths[n], cols=w<2.5?0:Math.max(1,Math.round(w/(family?[3.5,3.24,3.76,3.4,3.64][family-1]:3.45)))
+      const w=widths[n], cols=w<2.5?0:Math.max(1,Math.round(w/baySize[family]))
       const v=floors*(top-bottom)/h
       const doors=[]
       if(fronts.includes(n)){
         if(w>52&&fronts.length===1)doors.push(Math.floor(cols*.26),Math.floor(cols*.74))
         else doors.push(Math.floor(cols*.5))
       }
-      color.set(kind===2 ? 0xb9bab4 : facade[id%facade.length])
+      color.set(kind===2 ? 0xb9bab4 : family>5 ? baseFinish[family-6] : facade[id%facade.length])
       const left=ground(a.x,a.y),right=ground(b.x,b.y)
       add(a.x,top,a.y,0,0,family,top-left,...doors)
       add(b.x,top,b.y,cols,0,family,top-right,...doors)
@@ -175,7 +177,28 @@ export function shellGeometry(rows) {
       }
       for(const door of doors){
         const at=bay*(door+.5),grade=left+(right-left)*at/w
-        projection(at,grade+2.64,1.45,1.06,.17,true)
+        if(family>5){
+          // The sill is a shallow stone landing, never an artificial routable spur.
+          const radius=Math.min(.46*w,family===8?3.64:family===10?2.8:1.81)
+          const threshold=ground(a.x+at*ux,a.y+at*uz)
+          projection(at,threshold+.037,radius,1.74,.042,true)
+          projection(at,threshold+.087,radius-.19,1.23,.047,true)
+        }
+        if(family!==10)projection(at,grade+2.64,family===8?3.8:1.45,family===8?2.38:1.06,.17,true)
+      }
+      if(family>5){
+        // Reuse one indexed shell. Projecting blades and lintels cast real shadows.
+        if(family===6){
+          for(let q=1;q<cols;q++){
+            const grade=left+(right-left)*q/cols
+            projection(bay*q,grade+.34,.072,.27,top-grade-.36,true)
+          }
+        }else if(family===10){
+          projection(w*.5,Math.max(left,right)+2.72,w*.49,.94,.25,true)
+        }else if(family===8||family===9){
+          for(let f=1;f<floors;f++)projection(w*.5,top-f*h/floors+.05,w*.498,.18,.12,true)
+        }else if(family===7)projection(w*.5,top-.31,w*.499,.39,.21,true)
+        continue
       }
       if(floors<3||w<longest*.38)continue
       const step=family===3?5:6
@@ -197,7 +220,7 @@ export function shellGeometry(rows) {
   return g
 }
 
-function groundFinish(map) {
+function groundFinish(map,scene) {
   map.anisotropy=4
   const material=new T.MeshLambertMaterial({map})
   material.onBeforeCompile=s=>{
@@ -256,6 +279,7 @@ function groundFinish(map) {
       diffuseColor.rgb=mix(result,base,mix(.19+.59*farMix,.05+.28*farMix,lawnMask));
     `)
     bindGround(s)
+    bindStreetLight(s,scene,true)
   }
   return material
 }
@@ -331,8 +355,13 @@ function walls() {
         if(series==3.)halfSize=vec2(.282,.231);
         if(series==4.)halfSize=vec2(.245,.26);
         if(series==5.)halfSize=vec2(.211,.237);
-        if(mod(bayNumber+series,4.)<.5)halfSize.x*=.84;
-        if(entry && floorHeight>3.)halfSize=vec2(.143,.31);
+        if(series==6.)halfSize=vec2(.479,.369);
+        if(series==7.)halfSize=vec2(.242,.25);
+        if(series==8.)halfSize=vec2(.28,.326);
+        if(series==9.)halfSize=vec2(.372,.308);
+        if(series==10.)halfSize=vec2(.466,.394);
+        if(series<=5. && mod(bayNumber+series,4.)<.5)halfSize.x*=.84;
+        if(entry && floorHeight>3. && series!=6. && series!=10.)halfSize=vec2(.143,.31);
       }
       vec2 q=abs(p);
       vec2 hole=1.-smoothstep(halfSize-fw,halfSize+fw,q);
@@ -356,6 +385,7 @@ function walls() {
         if((entry&&floorHeight<2.96)||floorHeight<.7)pane=0.;
       }
       if(series<-.5)pane=0.;
+      if((series==6. || series==10.) && !entry && floorHeight>.32 && floorHeight<.7)pane=hole.x*hole.y;
       vec2 reveal=1.-smoothstep(halfSize+.014-fw,halfSize+.014+fw,q);
       vec3 wallPaint=mix(finish,finish*.72,reveal.x*reveal.y);
       // Go through a 23 cm masonry return before hitting the sash. The ray
@@ -368,7 +398,7 @@ function walls() {
       float frame=frameEdge.x*frameEdge.y*
         smoothstep(.004,.012+fw.x,abs(rear.x-.043))*
         smoothstep(.003,.012+fw.y,abs(rear.y+.105));
-      if(series==1. || series==3.){
+      if(series==1. || series==3. || series==9.){
         frame=frameEdge.x*frameEdge.y*
           smoothstep(.005,.013+fw.x,abs(abs(rear.x)-halfSize.x*.36))*
           smoothstep(.004,.012+fw.y,abs(rear.y+.127));
@@ -396,6 +426,7 @@ function walls() {
           diffuseColor.rgb=mix(finish*(.93-.17*rib),vec3(.34,.36,.35),trim);
         }
       }
+      ${fenestration12}
       if(entry && floorHeight<2.96){
         float dx=q.x,y=floorHeight;
         float outer=(1.-smoothstep(.317,.327+fw.x,dx))*(1.-smoothstep(2.57,2.61,y));
@@ -446,7 +477,7 @@ export function coverageLayer(scene,shell,{map,graphData}) {
       const group=new T.Group()
       group.name='Minsk '+id
       group.userData={i,j}
-      const material=groundFinish(stamp(i*side,j*side,bins.get(id)))
+      const material=groundFinish(stamp(i*side,j*side,bins.get(id)),scene)
       const terrain=new T.Mesh(terrainCell(i,j),material)
       terrain.receiveShadow=true
       group.add(terrain)

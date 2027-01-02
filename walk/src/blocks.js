@@ -1,3 +1,5 @@
+import { installGateHands } from './gateHands12.js'
+import { installHallHands } from './hallHands12.js'
 import { masonryGLSL, mineralField, landmarkFinish, finishDetail, detailAttribute } from './masonry.js'
 import { cx as museumX, cz as museumZ } from './kupalaThreshold.js'
 import { bindWalls } from './minskMaterials.js'
@@ -943,6 +945,7 @@ export function blocks(scene, skies, clock = { value: 0 }) {
   for (const model of prospect) {
     const g = model.make()
     g.position.y = ground(g.position.x, g.position.z)
+    if(model.id==='gates')installGateHands(scene,g)
     bake(scene, g, stonework)
   }
   const { material, sunset } = facadeMaterial(sky, phase)
@@ -964,6 +967,7 @@ export function blocks(scene, skies, clock = { value: 0 }) {
         g = extra(type)
         g.position.y = ground(g.position.x, g.position.z)
       }
+      if(type==='hall')installHallHands(scene,g)
       bake(scene, g, stonework)
       continue
     }

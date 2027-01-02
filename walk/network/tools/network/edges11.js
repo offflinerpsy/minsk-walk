@@ -1,3 +1,7 @@
+import {bindPuddles} from './puddle12.js'
+import {bindStreetLight} from './light12.js'
+import parkPaths from '../../data/parkPaths12.json' with {type:'json'}
+import bike12 from '../../data/bike12.json' with {type:'json'}
 import plazas from '../../data/plazas11.json' with {type:'json'}
 import {bindGround} from '../../../src/minskMaterials.js'
 import {asphaltFunctions} from '../../../src/roadSurface.js'
@@ -14,11 +18,12 @@ const rise=[.009,.137,.125]
 function crossings(map){
   const bins=new Map()
   for(const [layer,width] of [['zebra',3.6],['unmarked',3],['bikeCrossings',2.4],['bikeDesignatedCrossings',2.4]]){
-    for(const {points,tags={}} of map.marked?.[layer]??[]){
+    for(const {id,points,tags={}} of map.marked?.[layer]??[]){
       if(tags.bridge==='yes'||tags.tunnel==='yes')continue
       const [x,z]=points[0],[a,b]=points.at(-1),len=Math.hypot(a-x,b-z)
       if(len<.1)continue
-      const w=T.MathUtils.clamp(parseFloat(tags.width)||width,1,8)/2+.12
+      const cycle=layer.startsWith('bike')?tags['cycleway:width']??bike12.widths[id]:null
+      const w=T.MathUtils.clamp(parseFloat(cycle)||parseFloat(tags.width)||width,1,8)/2+.12
       const u=(a-x)/len,v=(b-z)/len
       const ramp={u,v,w,x,z,len}
       for(let i=tile(Math.min(x,a)-12);i<=tile(Math.max(x,a)+12);i++)
@@ -153,11 +158,30 @@ function buildTile(i,j,encoded,ramps){
 // Courtyard paths are graph segments, never straight chords between POIs.
 // Keep only node indices in the spatial index. Four millimetres of lift put
 // the pavers underneath the street, sidewalk and painted markings.
+// The supplement is indexed by both graph endpoints, never by a shared
+// vertex. Mixed entries hold centimetre ranges for ways crossing park edges.
+function parkFinishes(graph){
+  const lookup=new Map()
+  if(graph.n!==parkPaths.nodes||graph.m!==parkPaths.edges)return lookup
+  const types={asphalt:3,compacted:4,gravel:5,pebblestone:5,fine_gravel:6,
+    dirt:7,earth:7,ground:7,unpaved:7,sand:8}
+  for(const [surface,ways] of Object.entries(parkPaths.ways)){
+    for(const [, ...segments] of ways)for(const segment of segments){
+      if(Array.isArray(segment))lookup.set(segment[0],{type:types[surface],runs:segment.slice(1)})
+      else lookup.set(segment,types[surface])
+    }
+  }
+  return lookup
+}
 function pathIndex(graphData){
   const bytes=typeof graphData==='string'?Uint8Array.from(atob(graphData),c=>c.charCodeAt(0)):graphData
   const graph=createFootGraph(bytes),bins=new Map()
-  graph.pairs((a,b)=>{
-    const [x,z]=graph.coord(a),[u,v]=graph.coord(b)
+  // Extra OSM footways belong to the display only. Do not mutate graph.arcs
+  // or turn a shared cycleway endpoint into a pedestrian routing connection.
+  const extra=[],asphalt=new Set(),narrow=new Map()
+  const coord=id=>id<graph.n?graph.coord(id):extra[id-graph.n]
+  function add(a,b){
+    const [x,z]=coord(a),[u,v]=coord(b)
     for(let i=tile(Math.min(x,u)-1.1);i<=tile(Math.max(x,u)+1.1);i++)
       for(let j=tile(Math.min(z,v)-1.1);j<=tile(Math.max(z,v)+1.1);j++){
         if(Math.max(Math.abs(i*300+150),Math.abs(j*300+150))<=R)continue
@@ -165,10 +189,21 @@ function pathIndex(graphData){
         if(!bins.has(id))bins.set(id,[])
         bins.get(id).push(a,b)
       }
-  })
-  return {coord:graph.coord,bins}
+  }
+  graph.pairs(add)
+  for(const {points,surface,halfWidth} of bike12.footways){
+    const start=graph.n+extra.length
+    extra.push(...points)
+    for(let k=1;k<points.length;k++){
+      const a=start+k-1
+      if(surface==='asphalt')asphalt.add(a)
+      if(halfWidth)narrow.set(a,halfWidth)
+      add(a,a+1)
+    }
+  }
+  return {coord,bins,asphalt,narrow,park:parkFinishes(graph),nodes:graph.n}
 }
-function pathTile(i,j,{coord,bins}){
+function pathTile(i,j,{coord,bins,asphalt,narrow,park,nodes}){
   const ids=bins.get(key(i,j)),pos=[],attr=[]
   const x0=i*300,z0=j*300
   // Actual paved polygons, with openings. Split at the same DEM knots as paths.
@@ -187,12 +222,18 @@ function pathTile(i,j,{coord,bins}){
     }
   }
   for(let k=0;k<(ids?.length||0);k+=2){
+    const surface=ids[k]<nodes?park.get(ids[k]*nodes+ids[k+1]):null
+    const fallback=asphalt.has(ids[k])?3:2
     const [x,z]=coord(ids[k]),[a,b]=coord(ids[k+1]),len=Math.hypot(x-a,z-b)
     if(len<.01)continue
     const u=(a-x)/len,v=(b-z)/len
     const pt=(d,t)=>new T.Vector2(x+d*u-t*v,z+d*v+t*u)
-    const pieces=[[pt(0,-1.05),pt(len,-1.05),pt(len+.94,-.48),pt(len+.94,.48),
-      pt(len,1.05),pt(0,1.05),pt(-.94,.48),pt(-.94,-.48)]]
+    const w=narrow.get(ids[k])??1.05,cap=.94*w/1.05,tip=.48*w/1.05
+    const pieces=[[pt(0,-w),pt(len,-w),pt(len+cap,-tip),pt(len+cap,tip),
+      pt(len,w),pt(0,w),pt(-cap,tip),pt(-cap,-tip)]]
+    if(surface?.runs)for(const d of surface.runs){
+      if(d>0)split(pieces,u,v,u*x+v*z+d*.01)
+    }
     for(const axis of [0,1]){
       const low=axis?z0:x0
       split(pieces,1-axis,axis,low);split(pieces,1-axis,axis,low+300)
@@ -203,8 +244,17 @@ function pathTile(i,j,{coord,bins}){
     for(const p of pieces){
       const center=p.reduce((q,r)=>q.add(r),new T.Vector2()).multiplyScalar(1/p.length)
       if(tile(center.x)!==i||tile(center.y)!==j)continue
+      let finish=surface??fallback
+      if(surface?.runs){
+        const d=((center.x-x)*u+(center.y-z)*v)*100
+        finish=fallback
+        const runs=surface.runs
+        for(let h=0;h<runs.length;h+=2)
+          if((runs[h]===0||d>=runs[h])&&(runs[h+1]<0||d<=runs[h+1]))finish=surface.type
+      }
       for(let n=2;n<p.length;n++)for(const q of [p[0],p[n],p[n-1]]){
-        pos.push(q.x,ground(q.x,q.y)+.004,q.y);attr.push(2,0,1)
+        const lateral=finish>=4?((q.y-z)*u-(q.x-x)*v)/w:0
+        pos.push(q.x,ground(q.x,q.y)+.004,q.y);attr.push(finish,lateral,1)
       }
     }
   }
@@ -266,7 +316,32 @@ function materials(scene){
       float aa=clamp(fwidth(street.y),.002,.07);
       float cloud=noise11(p*.27),smudge=noise11(p*1.37),speck=noise11(p*6.8);
       float wet11=0.;
-      if(street.x<.5){
+      if(street.x>3.5){
+        // Worn centre and irregular, damp margins. Stone sizes are world
+        // metres and fade out at distance instead of shimmering on approach.
+        float shoulder=smoothstep(.61,1.07,abs(street.y)+.15*smudge+.12*speck+.05*fleck);
+        bool gravel12=street.x>4.5&&street.x<6.5;
+        vec3 soil12=street.x<4.5?vec3(.447,.344,.219):
+          (gravel12?vec3(.409,.366,.307):
+          (street.x<7.5?vec3(.273,.181,.103):vec3(.613,.477,.289)));
+        float wear12=.20*cloud+.19*smudge+.17*speck+.16*grit+.13*fleck;
+        float detail12=1.-smoothstep(.008,.062,pixel);
+        if(detail12>0.){
+          float scale12=gravel12?(street.x<5.5?19.:35.):26.;
+          vec2 rock12=mat2(.8,.6,-.6,.8)*p*scale12;
+          vec2 id12=floor(rock12);
+          float tone12=grain11(id12);
+          vec2 shift12=.39*vec2(grain11(id12+12.),grain11(id12+73.));
+          vec2 q12=fract(rock12)-.5-shift12;
+          float stone12=1.-smoothstep(.18,.34+.21*pixel*scale12,length(q12*vec2(1.,1.25))+.08*tone12);
+          float density12=gravel12?1.:.25+.28*shoulder;
+          wear12+=detail12*density12*stone12*(.10+.97*tone12-.72*q12.y);
+        }
+        diffuseColor.rgb=mix(soil12,soil12*vec3(.60,.67,.54),shoulder)*(1.+wear12);
+      }else if(street.x>2.5){
+        diffuseColor.rgb=vec3(.177,.179,.183)*roadAggregate(p,cloud+.15*smudge)*
+          (1.+.22*grit+.14*fleck+.12*cloud+.08*speck);
+      }else if(street.x<.5){
         vec3 aggregate=roadAggregate(p,cloud+.15*smudge);
         vec3 asphalt=vec3(.143,.148,.157)*(1.+.30*grit+.14*fleck+.23*cloud+.14*smudge+.10*speck);
         asphalt*=mix(vec3(1.),aggregate,.93);
@@ -326,6 +401,8 @@ function materials(scene){
       #include <opaque_fragment>
     `)
     bindGround(s)
+    bindStreetLight(s,scene)
+    bindPuddles(s,scene)
   }
   return material
 }
@@ -356,7 +433,33 @@ function meshHeight(mesh,x,z){
   }
   return high===-Infinity?null:high
 }
+// Paired island stripes are clipped offline against these exact tile polygons.
+// Keep them out of meshHeight so road users still sample the asphalt itself.
+function addIslandPaint(parent,rows,material){
+  const pos=[],rgb=[],color=new T.Color()
+  for(const {groups} of rows)for(const group of groups)for(const [yellow,...ring] of group){
+    color.set(yellow?0xe8b841:0xf5f2e6)
+    for(const k of [0,1,2,0,2,3]){
+      const [x,z]=ring[k]
+      pos.push(x,ground(x,z)+.018,z)
+      rgb.push(color.r,color.g,color.b)
+    }
+  }
+  const g=new T.BufferGeometry()
+  g.setAttribute('position',new T.Float32BufferAttribute(pos,3))
+  g.setAttribute('color',new T.Float32BufferAttribute(rgb,3))
+  g.computeVertexNormals()
+  g.userData.ids=rows.map(r=>r.id)
+  const paint=new T.Mesh(g,material)
+  paint.name='Minsk island zebra'
+  paint.receiveShadow=true
+  parent.add(paint)
+  parent.geometry.addEventListener('dispose',()=>g.dispose())
+}
+
 export function createStreetEdges(scene,map,graphData){
+  const islandMaterial=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1})
+  const islandIds=new Set((map.marked?.zebra??[]).filter(r=>r.tags?.['crossing:island']==='yes').map(r=>r.id))
   const active=new Map(),material=materials(scene),ramps=crossings(map)
   const paths=new Map(),pavers=materials(scene)
   pavers.polygonOffset=false
@@ -388,6 +491,8 @@ export function createStreetEdges(scene,map,graphData){
       if(!encoded||active.has(k)||Math.max(Math.abs(i*300+150),Math.abs(j*300+150))<=R)continue
       const m=new T.Mesh(buildTile(i,j,encoded,ramps.get(k)??[]),material)
       m.receiveShadow=true;m.name='Minsk streets '+k;m.userData={i,j}
+      const islands=bike12.islands[k]?.filter(r=>islandIds.has(r.id))
+      if(islands?.length)addIslandPaint(m,islands,islandMaterial)
       active.set(k,m);scene.add(m)
     }
     return active.size
@@ -402,7 +507,7 @@ export function createStreetEdges(scene,map,graphData){
     for(const m of active.values()){scene.remove(m);m.geometry.dispose()}
     for(const m of paths.values()){scene.remove(m);m.geometry.dispose()}
     paths.clear();pavers.dispose();index=null
-    active.clear();material.dispose();last=null
+    active.clear();material.dispose();islandMaterial.dispose();last=null
   }
   return update
 }

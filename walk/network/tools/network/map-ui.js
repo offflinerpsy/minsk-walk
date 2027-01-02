@@ -1,4 +1,4 @@
-function start({landmarks,graphData,map,transit,walks,entrances}){
+function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
  window.minskLayers={map,graphData}
  const $=id=>document.getElementById(id),canvas=$('mapCanvas'),ctx=canvas.getContext('2d')
  const xy=([x,y])=>[(x-27.557)*65700,(53.907-y)*111300]
@@ -20,7 +20,7 @@ function start({landmarks,graphData,map,transit,walks,entrances}){
  const colors={1:'#2079bc',2:'#d44452',3:'#17845d'}
  let mode,lines=[],itinerary=[],zoom=1,W,H,cx=0,cy=0,frame=0,fitTo=map.outline.flat()
  let graph,picking='',custom=[],tap
- const linked=new Map(landmarks.map(row=>[row.key,row]))
+ const linked=new Map([...landmarks,...parkStops].map(row=>[row.key,row]))
  const project=([x,y])=>[(x-cx)*zoom+W/2,(y-cy)*zoom+H/2]
  const updateMarker=()=>player.locate(project)
  const player=createPlayer($,([x,y],focus)=>{
@@ -29,7 +29,18 @@ function start({landmarks,graphData,map,transit,walks,entrances}){
    cx=x;cy=y
    if(focus)zoom=focus==='walk'?1.5:.36
    paint()
- },paint,updateMarker,()=>arm(''))
+ },paint,updateMarker,()=>arm(''),id=>{
+   const key='park-'+id
+   if(!linked.has(key))return
+   if(mode!=='virtual')switchMode('virtual',false)
+   const idOf=el=>linked.get(el.value)?.node??
+     (el.value.startsWith('custom')?custom[+(el.value==='customB')]?.id:undefined)
+   const node=linked.get(key).node
+   if(idOf(a)===node)a.value=idOf(b)===node?'station':b.value
+   b.value=key;arm('');show()
+   $('pinNotice').textContent='Финиш на аллее · '+linked.get(key).title
+   $('play').focus({preventScroll:true})
+ })
  function arm(side){
    picking=side
    for(const k of ['A','B'])$('pin'+k).setAttribute('aria-pressed',k===side)
@@ -42,7 +53,7 @@ function start({landmarks,graphData,map,transit,walks,entrances}){
  }
  function footGraph(){
    if(!graph){
-     graph=createFootGraph(Uint8Array.from(atob(graphData),c=>c.charCodeAt(0)))
+     graph=createFootGraph(splitParkSegments(Uint8Array.from(atob(graphData),c=>c.charCodeAt(0)),parkStops))
      graphData=null
    }
    return graph
@@ -69,7 +80,7 @@ function start({landmarks,graphData,map,transit,walks,entrances}){
  }
  const clean=s=>s.toLowerCase().replace(/ё/g,'е').replace(/[^а-яa-z0-9іў]+/g,' ').trim()
  const categories={memorial:'Мемориал',monument:'Памятник',artwork:'Арт-объект',viewpoint:'Смотровая площадка',museum:'Музей',theatre:'Театр',attraction:'Достопримечательность',place_of_worship:'Храм',gallery:'Галерея'}
- const catalogRows=landmarks.map(r=>({...r,q:clean(r.title+' '+r.key+' '+(categories[r.type]||r.type))}))
+ const catalogRows=[...parkStops.map(r=>({...r,park:true,type:'парк прогулка'})),...landmarks].map(r=>({...r,q:clean(r.title+' '+r.key+' '+(categories[r.type]||r.type))}))
  const modal=$('landmarkPicker'),placeQuery=$('placeQuery'),matches=$('matches')
  function findPlaces(){
    const tokens=clean(placeQuery.value).split(' ')
@@ -80,11 +91,11 @@ function start({landmarks,graphData,map,transit,walks,entrances}){
      for(const r of rows.slice(start,start+20)){
        const article=addText(matches,'article','')
        addText(article,'strong',r.title)
-       addText(article,'small',(categories[r.type]||r.type)+' · OSM '+r.key+' · '+r.offset+' м')
+       addText(article,'small',r.park?'Парк · остановка на аллее':(categories[r.type]||r.type)+' · OSM '+r.key+' · '+r.offset+' м')
        for(const el of [a,b]){
          const button=addText(article,'button',el===a?'А · Отсюда':'Б · Сюда')
          button.onclick=()=>{
-           modal.close();choose(el,r.key,r.title+' · '+r.offset+' м до метки · '+r.key)
+           modal.close();choose(el,r.key,r.park?r.title+' · прогулка':r.title+' · '+r.offset+' м до метки · '+r.key)
            arm('');show()
          }
        }
@@ -640,6 +651,7 @@ function start({landmarks,graphData,map,transit,walks,entrances}){
    }else{
      const isMetro=id==='metro'
      const choices=isMetro?stations.map(([n])=>[n,n]):places.map(p=>[p.id,p.title])
+     if(id==='virtual')for(const stop of parkStops)choices.push([stop.key,stop.title+' · прогулка'])
      choices.sort((x,y)=>x[1].localeCompare(y[1],'ru'))
      if(isMetro&&handoff){
        const origin=stationAreas.get(handoff.area)

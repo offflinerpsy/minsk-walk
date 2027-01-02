@@ -1,3 +1,4 @@
+import bike12 from '../../data/bike12.json' with {type:'json'}
 import {bindGround} from '../../../src/minskMaterials.js'
 import {asphaltFunctions} from '../../../src/roadSurface.js'
 import * as T from 'three'
@@ -21,7 +22,8 @@ export function bikeFeatures(marked={}){
         if(layer==='bikeDesignatedCrossings'&&(!separated||t['crossing:markings']!=='yes'))continue
       }else if(!separated)continue
       seen.add(id)
-      const width=T.MathUtils.clamp(parseFloat(t.width)||2.4,1.5,2.4)
+      const dedicated=parseFloat(t['cycleway:width']??bike12.widths[id])
+      const width=dedicated>0?T.MathUtils.clamp(dedicated,1,4):T.MathUtils.clamp(parseFloat(t.width)||2.4,1.5,2.4)
       rows.push({id,points,crossing,width})
     }
   }
@@ -62,47 +64,81 @@ function index(marked){
   for(const {id,segs,width,length,crossing} of ways){
     for(let k=0;k<segs.length;k++){
       const s=segs[k]
-      if(!outside(s.a)||!outside(s.b))continue
       const l=k?offset(s,segs[k-1],1,width):end(s,s.a,1,width)
       const r=k+1<segs.length?offset(s,segs[k+1],1,width):end(s,s.b,-1,width)
+      s.left=l;s.right=r
+      if(!outside(s.a)||!outside(s.b))continue
       const n=Math.ceil(s.len/60)
       for(let t=0;t<n;t++){
         const mid=s.len*(t+.5)/n
         const i=tile(s.a[0]+s.u*mid),j=tile(s.a[1]+s.v*mid),bin=key(i,j)
         if(!bins.has(bin))bins.set(bin,[])
-        bins.get(bin).push({s,l,r,id,length,width,crossing,start:t/n,stop:(t+1)/n})
+        bins.get(bin).push({s,l,r,segs,id,length,width,crossing,start:t/n,stop:(t+1)/n})
       }
     }
   }
   return bins
 }
 
+// One decision per PAIR of squares, shared by all triangles of its cell.
+// Walk the actual strip offsets through way vertices. A centre-only sample
+// or interpolating 0/1 at road edges clips oblique markings into slivers.
+const cell=.84
+function wholePair({segs,width,length},center,edges){
+  if(center<.22||center+.22>length)return false
+  for(const d of [center-.22,center,center+.22]){
+    const s=segs.find(q=>q.start+q.len>=d)
+    if(!s)return false
+    const t=(d-s.start)/s.len
+    for(const side of [-1,1])for(const inset of [.01,.225,.44]){
+      const h=side*(1-2*inset/width)
+      const x=s.a[0]+s.u*(d-s.start)+h*(s.left[0]*(1-t)+s.right[0]*t)
+      const z=s.a[1]+s.v*(d-s.start)+h*(s.left[1]*(1-t)+s.right[1]*t)
+      if(Math.abs(edges.height(x,z)-.009)>=.0003)return false
+    }
+  }
+  return true
+}
+
 function build(rows,edges){
   const positions=[],paint=[],indices=[],ids=new Set()
-  for(const {s,l,r,id,length,width,crossing,start,stop} of rows){
-    const count=Math.ceil((stop-start)*s.len/(crossing ? .28 : 1.5))
+  for(const row of rows){
+    const {s,l,r,id,length,width,crossing,start,stop}=row
     const pitch=length/Math.max(1,Math.round(length/36))
-    for(let k=0;k<=count;k++){
-      const t=start+(stop-start)*k/count,d=t*s.len
-      const x=s.a[0]+s.u*d,z=s.a[1]+s.v*d
-      for(const side of [-1,0,1]){
-        const a=x+side*(l[0]*(1-t)+r[0]*t),b=z+side*(l[1]*(1-t)+r[1]*t)
-        const h=edges.height(a,b),asphalt=Math.abs(h-.009)<.0003
-        positions.push(a,ground(a,b)+Math.max(h,.004)+.009,b)
-        paint.push(side*width*.5,s.start+d,crossing?width:-width,asphalt?1:0)
-        paint.push(length<4?0:pitch)
+    const begin=s.start+start*s.len,end=s.start+stop*s.len
+    // Centre the pattern on the way. Never restart the phase at a tile cut.
+    const origin=length/2-cell/2
+    const first=crossing?Math.floor((begin-origin)/cell):0
+    const last=crossing?Math.ceil((end-origin)/cell)-1:0
+    for(let n=first;n<=last;n++){
+      const base=origin+n*cell
+      const lo=crossing?Math.max(begin,base):begin,hi=crossing?Math.min(end,base+cell):end
+      if(hi-lo<1e-7)continue
+      const enabled=crossing&&wholePair(row,base+cell/2,edges)
+      const count=Math.ceil((hi-lo)/(crossing ? .26 : 1.5))
+      for(let k=0;k<=count;k++){
+        const m=lo+(hi-lo)*k/count,d=m-s.start,t=d/s.len
+        const x=s.a[0]+s.u*d,z=s.a[1]+s.v*d
+        for(const side of [-1,0,1]){
+          const a=x+side*(l[0]*(1-t)+r[0]*t),b=z+side*(l[1]*(1-t)+r[1]*t)
+          const h=edges.height(a,b),asphalt=Math.abs(h-.009)<.0003
+          positions.push(a,ground(a,b)+Math.max(h,.004)+.009,b)
+          paint.push(side*width*.5,m,crossing?width:-width,asphalt?1:0)
+          paint.push(length<4?0:pitch,enabled?m-base:-1)
+        }
+        if(!k||Math.max(Math.abs(x),Math.abs(z))<=R+2)continue
+        const a=positions.length/3-6
+        for(let b=a;b<a+2;b++)indices.push(b,b+1,b+3,b+1,b+4,b+3)
+        ids.add(id)
       }
-      if(!k||Math.max(Math.abs(x),Math.abs(z))<=R+2)continue
-      const a=positions.length/3-6
-      for(let b=a;b<a+2;b++)indices.push(b,b+1,b+3,b+1,b+4,b+3)
-      ids.add(id)
     }
   }
   const g=new T.BufferGeometry()
   g.setAttribute('position',new T.Float32BufferAttribute(positions,3))
-  const interleaved=new T.InterleavedBuffer(new Float32Array(paint),5)
+  const interleaved=new T.InterleavedBuffer(new Float32Array(paint),6)
   g.setAttribute('bikeData',new T.InterleavedBufferAttribute(interleaved,4,0))
   g.setAttribute('repeatMetres',new T.InterleavedBufferAttribute(interleaved,1,4))
+  g.setAttribute('squareMetres',new T.InterleavedBufferAttribute(interleaved,1,5))
   g.setIndex(indices)
   g.computeVertexNormals()
   g.userData.ids=[...ids]
@@ -112,13 +148,14 @@ function build(rows,edges){
 function finish(){
   const mat=new T.MeshLambertMaterial({side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:-.45,polygonOffsetUnits:-1})
   mat.onBeforeCompile=s=>{
-    s.vertexShader='attribute vec4 bikeData; attribute float repeatMetres; varying vec4 lane; varying float periodM; varying vec2 cycleXZ;\n'+s.vertexShader.replace('#include <begin_vertex>',
-      '#include <begin_vertex>\n lane=bikeData; periodM=repeatMetres; cycleXZ=position.xz;')
+    s.vertexShader='attribute vec4 bikeData; attribute float repeatMetres; attribute float squareMetres; varying float squareM; varying vec4 lane; varying float periodM; varying vec2 cycleXZ;\n'+s.vertexShader.replace('#include <begin_vertex>',
+      '#include <begin_vertex>\n lane=bikeData; periodM=repeatMetres; squareM=squareMetres; cycleXZ=position.xz;')
     s.fragmentShader=`
       ${asphaltFunctions}
       varying vec2 cycleXZ;
       varying vec4 lane;
       varying float periodM;
+      varying float squareM;
       float strokeM(vec2 p,vec2 a,vec2 b){
         vec2 d=b-a;
         return length(p-a-d*clamp(dot(p-a,d)/dot(d,d),0.,1.));
@@ -139,8 +176,8 @@ function finish(){
       bool ride=lane.z>0.;
       vec3 chips=roadAggregate(cycleXZ,0.);
       if(!ride&&lane.w>.5)discard;
-      float blockM=max(abs(distM-.225),abs(mod(lane.y,.84)-.42));
-      float borderM=ride?(1.-smoothstep(.184,.184+pixelM,blockM))*smoothstep(.45,.7,lane.w):
+      float blockM=max(abs(distM-.225),abs(squareM-.42));
+      float borderM=ride?(1.-smoothstep(.184,.184+min(pixelM,.036),blockM)):
         1.-smoothstep(.027,.027+pixelM,abs(distM-.09));
       vec2 pM=vec2(mod(lane.y,max(periodM,1.))-.5*periodM,-lane.x);
       float signM=(1.-smoothstep(.025,.025+pixelM,cycleM(pM)))*step(1.,periodM);

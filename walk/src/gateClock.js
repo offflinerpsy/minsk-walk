@@ -55,14 +55,18 @@ export function gateClock(g) {
     [1.897,.585,brass],[1.897,.49,edge]], 48)
   profile(g, [[1.066,.494],[1.04,.548,edge],[.991,.56,highlight],[.968,.495,brass]], 36)
   numerals(g)
-  // Static 10:10. Both hollow hands have counterweights behind the axle,
+  // Standalone pose 10:10. Both hollow hands have counterweights behind the axle,
   // two separate tapered rails and a small cross brace close to the tip.
-  for (const [turn, length, z, width] of [[-11/72,1.22,.635,.096],[1/6,1.69,.709,.071]]) {
-    const a = tau * turn, c = Math.cos(a), s = Math.sin(a)
+  for (const [name,turn,length,z,width] of [['hour',-11/72,1.22,.635,.096],['minute',1/6,1.69,.709,.071]]) {
+    // The station builder supplies a pivot. Other callers still receive
+    // exactly the same bars in their static, pre-rotated coordinates.
+    const hand = g.clockHand?.(name,turn)
+    const a = hand ? 0 : tau * turn, c = Math.cos(a), s = Math.sin(a)
     const pt = (x,y) => [x*c+y*s, y*c-x*s]
     const rail = (p,q,w) => {
-      g.bar(edge, ...p, ...q, z, w+.014, .052)
-      g.bar(highlight, ...p, ...q, z+.029, w)
+      const target = hand ?? g
+      target.bar(edge, ...p, ...q, z, w+.014, .052)
+      target.bar(highlight, ...p, ...q, z+.029, w)
     }
     for (const side of [-1,1]) {
       const bend = pt(side*width, length*.72)

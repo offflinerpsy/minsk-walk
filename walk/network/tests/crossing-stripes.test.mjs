@@ -39,12 +39,21 @@ test('R10 stripes require tagged linework, outside the central model and excludi
  assert.ok(total>100&&used>10)
  t.diagnostic(marked.length+' eligible outer ways, road clip fixture passed')
 })
-test('53 unique cameras, only two aerial views',()=>{
+import {frames12,parkWalk,frontWalk,clockWalk} from '../tools/network/stops12.js'
+test('The original 53 presets keep their heights and all added R12 cameras have a unique name',()=>{
  const rows=sightChoices().flatMap(x=>x[1])
- assert.equal(rows.length,53)
+ assert.equal(rows.length,80)
+ assert.equal(frames12.length,27)
+ assert.deepEqual([parkWalk.length,frontWalk.length,clockWalk.length],[9,5,3])
  assert.equal(new Set(rows.map(q=>q[0])).size,rows.length)
  for(const [key,title,pose] of rows){
   assert.ok(title&&pose.length===6&&pose.every(Number.isFinite))
-  assert.equal(pose[2],key==='west-flight'?42:key==='canopy-flight'?85:1.77)
+  const shot=frames12.find(p=>p[0]===key)
+  if(shot){
+    assert.deepEqual(shot[2],pose)
+    assert.equal(pose[2],({'bike-overhead':17,'bike-west':8,'high-blocks':85,'island-overhead':39,
+      'puddle-west':.59,'puddle-east':.59,'lamps-west':1.72,'lamps-avenue':2.1,'lamps-side':2.1})[key]??(parkWalk.includes(shot)?1.68:1.77))
+    assert.ok(shot[3]>=1&&[0,1,2,3].includes(shot[4])&&shot[5].length>10)
+  }else assert.equal(pose[2],key==='west-flight'?42:key==='canopy-flight'?85:1.77)
  }
 })

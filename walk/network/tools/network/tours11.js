@@ -1,5 +1,10 @@
+import station from '../../../data/station-gallery.json' with {type:'json'}
 import hall from '../../../data/visit-town-hall.json' with {type:'json'}
-export function createTours(container,hud,button,groups,choices,select){
+import street from '../../../data/street-gallery.json' with {type:'json'}
+// A front view must never be used as a proxy for the back of the tower.
+const byStop={'station-time':'tower-clock','dial-square':'hall-clock','dial-side':'hall-clock','hall-front':'hall-facade','hall-entry':'hall-right','hall-side':'hall-columns','hall-end':'hall-columns','hall-spire':'hall-clock'}
+export const referenceFor=id=>[...hall.photos,...street,...station].find(p=>p.id===byStop[id])
+export function createTours(container,hud,button,groups,choices,select,routeToPark){
  const reference=document.createElement('div'),photo=document.createElement('img'),source=document.createElement('a'),rights=document.createElement('a')
  reference.className='refPhoto';reference.hidden=true
  for(const link of [source,rights]){link.target='_blank';link.rel='noopener noreferrer'}
@@ -21,7 +26,8 @@ export function createTours(container,hud,button,groups,choices,select){
   rows=groups.find(g=>g[1].some(v=>v[0]===id))[1]
   index=rows.findIndex(v=>v[0]===id)
   nav.hidden=false
-  toggle.hidden=rows!==groups[0][1]
+  toggle.hidden=!referenceFor(id)
+  route.hidden=rows!==groups[4][1]||!routeToPark
   reference.hidden=true
   toggle.textContent='Фото'
   progress.textContent=(index+1)+' / '+rows.length
@@ -30,7 +36,8 @@ export function createTours(container,hud,button,groups,choices,select){
  function togglePhoto(){
   if(reference.hidden){
    setAuto(false)
-   const row=hall.photos.find(p=>p.id===(choices.value==='hall-spire'?'hall-clock':'hall-facade'))
+   const row=referenceFor(choices.value)
+   if(!row)return
    photo.alt=row.alt;photo.src=ASSETS[row.photo]
    source.textContent=row.credit+' · '+row.year;source.href=row.source
    rights.textContent=row.license;rights.href=row.licenseUrl
@@ -40,12 +47,16 @@ export function createTours(container,hud,button,groups,choices,select){
  }
  const prev=button('‹',()=>advance(-1)),next=button('›',()=>advance(1)),run=button('Автотур',()=>{reference.hidden=true;toggle.textContent='Фото';setAuto(!auto)}),toggle=button('Фото',togglePhoto)
  prev.setAttribute('aria-label','Предыдущая остановка');next.setAttribute('aria-label','Следующая остановка')
- nav.append(prev,progress,next,run,toggle)
+ const route=button('Идти сюда',()=>routeToPark(choices.value))
+ route.id='routeToPark'
+ route.title='Поставить финиш на аллее парка и показать маршрут на карте'
+ route.hidden=true
+ nav.append(prev,progress,next,run,toggle,route)
  hud.append(nav)
  container.append(reference)
  choices.onchange=()=>{setAuto(false);show(choices.value)}
  return {
-  start(city){setAuto(false);show(groups[city?3:0][1][0][0])},
+  start(city){setAuto(false);show(groups[city==='parks'?4:city?3:0][1][0][0])},
   clear(){nav.hidden=reference.hidden=true;setAuto(false)},
   pause(){setAuto(false)},
   update(now){

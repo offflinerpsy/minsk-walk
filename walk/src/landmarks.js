@@ -239,15 +239,10 @@ function cityHall(g) {
       }
       for (const y of [0.669, 0.891]) mark(group, slate, 0, y, 0.126, x * 2, 0.018)
     }
-    // Fixed 10:10. Both hands share the same pivot and have counterweights.
-    for (const [minutes, length, width, depth] of [[50 + 10 / 12, 0.54, 0.068, 0.16], [10, 0.78, 0.043, 0.21]]) {
-      const angle = minutes * pi / 30
-      const dx = Math.sin(angle), dy = Math.cos(angle)
-      beam(dial, iron, -dx*0.152, -dy*0.152, dx*length, dy*length, depth, width, 0.024)
-      dot(dial, iron, -dx*0.145, -dy*0.145, depth + 0.014, width)
-      mesh(dial, new T.RingGeometry(0.056, 0.082, 12), iron,
-        dx*length*0.69, dy*length*0.69, depth + 0.014)
-    }
+    // The stepped axle stays in the static mesh. Eight moving hands
+    // are installed in one draw by installHallHands before the bake.
+    mesh(dial,new T.RingGeometry(.928,.951,56),iron,0,0,.118)
+    mesh(dial,new T.RingGeometry(.535,.54,56),slate,0,0,.122)
     dot(dial, gold, 0, 0, 0.25, 0.079)
     dot(dial, iron, 0, 0, 0.26, 0.035)
   }

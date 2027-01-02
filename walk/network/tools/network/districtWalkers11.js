@@ -1,6 +1,9 @@
 import * as T from 'three'
-import {ground} from '../../../src/geo.js'
-import {pelvis,stepPose,stride} from '../../../src/life.js'
+import parks from '../../data/parkPaths12.json' with {type:'json'}
+import {bikeFeatures} from './bike11.js'
+import {insideRing} from './roam11.js'
+import {ground,R} from '../../../src/geo.js'
+import {pelvis,stepPose,stride,runStride} from '../../../src/life.js'
 import {tailored} from '../../../src/lifeTailoring.js'
 import * as models from '../../../src/lifeModels.js'
 
@@ -42,19 +45,169 @@ function position(route,seconds,out){
   out.angle=yaw+PI*(back?1-turn:turn)
   out.x=x+dx*(back?length-d:d)
   out.z=z+dz*(back?length-d:d)
-  out.cycle=d/(stride*size)+.25
+  out.cycle=d/((route.runner?runStride:stride)*size)+(route.phase??.25)
   out.motion=motion
   out.turn=turn
+  out.facing=back?-1:1
   return out
 }
 
-export function createDistrictWalkers(scene,edges){
+// Work from the same OSM references and centimetre spans as park paving.
+// No additional graph adjacency or path coordinates are shipped.
+const cell=n=>Math.floor(n/100)
+const code=(i,j)=>i*1024+j
+const palette=[0xae4342,0x638490,0x357763,0xc57236,0x424d7e,0xd4bc85,0x905976,0xb49e4b,0x446374]
+const trousers=[0x313541,0x475266,0x5f5348,0x323d59,0x414c42]
+function hash(a,b){
+  let n=Math.imul(a,73856093)^Math.imul(b,19349663)
+  n=Math.imul(n^(n>>>16),0x7feb352d)
+  return (n^(n>>>15))>>>0
+}
+
+// Staged visitors on existing outdoor.bin edges. The first two entries are
+// graph vertex IDs, followed by metres from the first vertex, cast and phase.
+// IDs are checked as a pair while visiting the original edges. No new link.
+const featured=[
+  [29436,29440,12,52,'pair',21],     // Loshitsa
+  [55328,55329,1,30,'runner',5],     // Park of the 900th anniversary
+  [19747,61657,29,66,'pair',15],     // October
+  [6962,39291,1,13.8,'walk',9],        // Writers
+  [1582,104807,3,12,'pair',4],       // Pavlov
+  [149611,151233,24,64,'runner',2],  // Vilkovshchina
+  [30359,30360,1,26,'pair',4],       // Botanical
+  [93992,93993,1,10,'walk',2],       // Tivali
+  [45800,46270,1,21,'runner',2]      // Medvezhino
+]
+export function parkRoutes(map,graphData,inventory,lazy=false){
+  if(!graphData||!inventory?.paved||!map?.base)return []
+  const cells=new Map()
+  function index(i,j){
+    const k=code(i,j)
+    if(!cells.has(k))cells.set(k,{masks:[],routes:[]})
+    return cells.get(k)
+  }
+  // Road shoulders, cycle tracks and banks all need clearance for both
+  // bodies, their swinging feet, and the interval between checks.
+  for(const [paths,r,closed] of [[map.base.lake,2,true],[map.base.river,5.5,false],[bikeFeatures(map.marked).map(r=>r.points),2.8,false]]){
+    for(const points of paths??[]){
+      let lo=Infinity,hi=-Infinity,left=Infinity,right=-Infinity
+      for(const [x,z] of points){
+        lo=Math.min(lo,z);hi=Math.max(hi,z);left=Math.min(left,x);right=Math.max(right,x)
+      }
+      const mask={points,r,closed,lo,hi,left,right}
+      for(let i=cell(left-r);i<=cell(right+r);i++)for(let j=cell(lo-r);j<=cell(hi+r);j++)
+        index(i,j).masks.push(mask)
+    }
+  }
+  function blocked(x,z){
+    if(inventory.paved(x,z,3.8))return true
+    for(const {points,r,closed,lo,hi,left,right} of cells.get(code(cell(x),cell(z)))?.masks??[]){
+      if(x<left-r||x>right+r||z<lo-r||z>hi+r)continue
+      if(closed&&insideRing(x,z,points))return true
+      for(let i=closed?0:1;i<points.length;i++){
+        const [a,b]=points[i-1]??points.at(-1),dx=points[i][0]-a,dz=points[i][1]-b
+        const t=clamp(((x-a)*dx+(z-b)*dz)/(dx*dx+dz*dz||1))
+        if((a+dx*t-x)**2+(b+dz*t-z)**2<=r*r)return true
+      }
+    }
+    return false
+  }
+  const bytes=typeof graphData==='string'?atob(graphData):graphData
+  const view=typeof bytes==='string'?null:new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength)
+  const read=view?i=>view.getInt32(i,true):i=>bytes.charCodeAt(i)|bytes.charCodeAt(i+1)<<8|
+    bytes.charCodeAt(i+2)<<16|bytes.charCodeAt(i+3)<<24
+  const n=read(0),m=read(4)
+  if(bytes.length!==8*(1+n+m))throw Error('Ошибка размера графа')
+  if(n!==parks.nodes||m!==parks.edges)return []
+  const candidates=[]
+  // The outdoor graph is stored in ascending order. Reject missing pairs,
+  // including scripted ones, before reading their endpoints.
+  function segment(id,limits,cast,phase){
+    let lo=0,hi=m
+    while(lo<hi){
+      const mid=(lo+hi)>>>1,p=8*(1+n+mid),k=read(p)*n+read(p+4)
+      if(k<id)lo=mid+1
+      else if(k>id)hi=mid
+      else{
+        const a=read(p),b=read(p+4),x=read(8+8*a)/100,z=read(12+8*a)/100
+        const u=read(8+8*b)/100-x,v=read(12+8*b)/100-z,d=Math.hypot(u,v)
+        if(d<10)return
+        const dx=u/d,dz=v/d
+        const spans=limits??[0,-1]
+        for(let j=0;j<spans.length;j+=2){
+          const start=cast?spans[j]:spans[j]/100+1
+          const end=cast?spans[j+1]:(spans[j+1]===-1?d:spans[j+1]/100)-1
+          if(start<0||end>d||end-start<8)continue
+          const count=Math.ceil((end-start)/60),pitch=(end-start)/count
+          const length=Math.min(42,pitch)
+          for(let i=0;i<count;i++){
+            const mid=start+pitch*(i+.5),cx=x+dx*mid,cz=z+dz*mid
+            const seed=hash(a^Math.round(mid),b)
+            candidates.push({a,b,cx,cz,length,dx,dz,seed,cast,phase,
+              score:cast?100:length+(seed%210)/10})
+          }
+        }
+        return
+      }
+    }
+  }
+  for(const [a,b,start,end,cast,phase] of featured)segment(a*n+b,[start,end],cast,phase)
+  for(const ways of Object.values(parks.ways))for(const row of ways)for(let i=1;i<row.length;i++){
+    const part=row[i]
+    if(Array.isArray(part))segment(part[0],part.slice(1))
+    else segment(part)
+  }
+  const groups=[]
+  for(const c of candidates.sort((a,b)=>b.score-a.score)){
+    const {a,b,cx,cz,length,dx,dz,seed,cast}=c
+    const i=cell(cx),j=cell(cz)
+    let taken=routes.some(r=>(r.x-cx)**2+(r.z-cz)**2<60**2)
+    for(let k=i-1;!taken&&k<=i+1;k++)for(let l=j-1;l<=j+1;l++)
+      if(cells.get(code(k,l))?.routes.some(q=>(q.cx-cx)**2+(q.cz-cz)**2<57**2))taken=true
+    if(taken)continue
+    const x=cx-dx*length/2,z=cz-dz*length/2,steps=Math.ceil(length)
+    const pair=cast?cast==='pair':seed%5<2
+    const runner=cast?cast==='runner':!pair&&length>=21&&seed%5===2
+    const speed=(runner?2.41:1.08)+(seed%27)*.01
+    const offset=c.phase??(seed%1409)/1409*2*(length/speed+ramp+rest)
+    const actors=[]
+    for(const side of pair?[-1,1]:[0]){
+      const id=hash(seed,side),coat=palette[(seed+(side+1)*2)%palette.length]
+      actors.push({x:x+side*.445*dz,z:z-side*.445*dx,dx,dz,length,yaw:Math.atan2(dx,dz),
+        size:.94+(id%15)*.01,style:runner?2:(seed+side+1)%3,coat,pants:trousers[id%trousers.length],
+        speed,offset,phase:(id%100)/100,side,runner,park:true})
+    }
+    // Check only once and only when a sector comes into view.
+    const group={a,b,cx,cz,length,actors,clear:null,cast,check(){
+      if(this.clear!==null)return this.clear
+      for(let s=0;s<=steps;s++)
+        if(blocked(x+dx*length*s/steps,z+dz*length*s/steps))return this.clear=false
+      return this.clear=true
+    }}
+    index(i,j).routes.push(group)
+    groups.push(group)
+  }
+  return lazy?groups:groups.filter(g=>g.check())
+}
+
+export function createDistrictWalkers(scene,edges,map,graphData,inventory){
+  let groups,nearby=[],prevX=Infinity,prevZ=Infinity
+  function refresh(x,z){
+    prevX=x;prevZ=z;nearby=[]
+    if(!graphData||Math.max(Math.abs(x),Math.abs(z))<R-110)return
+    groups??=parkRoutes(map,graphData,typeof inventory==='function'?inventory():inventory,true)
+    for(const group of groups){
+      const d=(group.cx-x)**2+(group.cz-z)**2
+      if(d<(106+group.length/2)**2&&group.check())nearby.push({d,group})
+    }
+    nearby.sort((a,b)=>a.d-b.d)
+  }
   const material=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide})
   const batches=[],dummy=new T.Object3D(),col=new T.Color(),pose={},leg={}
   let disposed=false,rig
   function part(name,make,segments=10){
-    // At most three walkers share a district.
-    const mesh=new T.InstancedMesh(tailored(make,segments),material,6)
+    // Twelve park actors plus at most three existing district actors.
+    const mesh=new T.InstancedMesh(tailored(make,segments),material,30)
     mesh.name='District walker '+name
     mesh.castShadow=mesh.receiveShadow=true
     mesh.frustumCulled=false
@@ -81,17 +234,18 @@ export function createDistrictWalkers(scene,edges){
   }
   const floor=(x,z)=>ground(x,z)+(edges?.height(x,z)??0)
   function actor(route,t,cx,cz){
-    const {style,size:s,coat,pants,offset}=route
-    const {x,z,angle,cycle,motion,turn}=position(route,t,pose)
+    const {style,size:s,coat,pants,offset,runner=false}=route
+    const {x,z,angle,cycle,motion,turn,facing}=position(route,t,pose)
     // A first-person camera can move independently along the same pavement.
     // Suppress the near body before the eye clips through a head or backpack.
-    if((x-cx)**2+(z-cz)**2<.79**2)return 0
+    const dist=(x-cx)**2+(z-cz)**2
+    if(dist<.79**2||route.park&&dist>100**2)return 0
     const u=sin(angle),v=cos(angle),swing=motion*cos(2*PI*cycle)
-    const twist=.089*swing,lean=.043+.006*sin(2.1*t+offset)
+    const twist=.089*swing,lean=.043+(runner?.141*motion:0)+.006*sin(2.1*t+offset)
     const sway=s*.022*motion*sin(2*PI*cycle)
     const tx=x+v*sway,tz=z-u*sway
-    const y=floor(x,z),hip=y+s*pelvis(cycle,false,motion)
-    const look=.162*sin(.92*t+offset)+.19*sin(PI*turn)
+    const y=floor(x,z),hip=y+s*pelvis(cycle,runner,motion)
+    const look=.162*sin(.92*t+offset)+.19*sin(PI*turn)-(route.side||0)*.29*facing*motion
     draw(rig.jacket,tx,hip,tz,angle+twist,lean,s,coat)
     draw(rig.knit,tx,hip,tz,angle+twist,lean,s,style===2?0x324766:0xefe9df)
     draw(rig.waistband,x,hip,z,angle,0,s,pants)
@@ -101,7 +255,7 @@ export function createDistrictWalkers(scene,edges){
     for(const side of [-1,1]){
       const kx=x+.083*side*s*v,kz=z-.083*side*s*u
       const phase=cycle+(side===1?0:.5)
-      stepPose(phase,0,leg,false,motion)
+      stepPose(phase,0,leg,runner,motion)
       const fx=kx+u*leg.z*s,fz=kz+v*leg.z*s
       const support=floor(fx,fz)
       const pitch=Math.atan2(floor(fx+.09*u,fz+.09*v)-floor(fx-.09*u,fz-.09*v),.18)
@@ -117,9 +271,11 @@ export function createDistrictWalkers(scene,edges){
       const knee=-length*sin(upper)
       draw(rig.thigh,kx,hip,kz,angle,upper,s,pants,0,length/.394)
       draw(rig.calf,kx+u*knee,hip-length*cos(upper),kz+v*knee,angle,lower,s,pants,0,length/.394)
-      draw(rig.shoe,fx,ankle,fz,angle,leg.foot-pitch,s)
+      draw(rig.shoe,fx,ankle,fz,angle,leg.foot-pitch,s,runner?0xffab6a:0xffffff)
       // Opposite shoulder swing, flexed elbow, wrist anchored to the cuff.
-      const shoulder=.115+side*.37*swing,elbow=shoulder-.378,roll=side*.156
+      const run=runner?motion:0
+      const shoulder=.115+.345*run+side*(.37+.29*run)*swing
+      const elbow=shoulder-.378-run*(1+.15*side*swing),roll=side*.156
       const sx=tx+.185*side*s*v,sz=tz-.185*side*s*u
       const sy=hip+.444*s,forward=s*(.444*lean-.185*side*twist)
       const ex=sx+v*.293*s*sin(roll),ez=sz-u*.293*s*sin(roll)
@@ -141,6 +297,14 @@ export function createDistrictWalkers(scene,edges){
       rig??=build()
       n+=actor(route,t,x,z)
     }
+    if((prevX-x)**2+(prevZ-z)**2>=25)refresh(x,z)
+    let extra=0
+    for(const {group} of nearby){
+      if(extra+group.actors.length>12)continue
+      rig??=build()
+      for(const route of group.actors)extra+=actor(route,t,x,z)
+    }
+    n+=extra
     for(const m of batches){
       m.visible=m.count>0
       if(!m.visible)continue
@@ -150,7 +314,7 @@ export function createDistrictWalkers(scene,edges){
   }
   update.dispose=()=>{
     if(disposed)return
-    disposed=true
+    disposed=true;groups=null;nearby=[]
     for(const m of batches){scene.remove(m);m.geometry.dispose();m.dispose()}
     material.dispose()
   }

@@ -1,3 +1,4 @@
+import {parkWalk,avenues,frontWalk,clockWalk} from './stops12.js'
 import {circuit,neighbourhood} from './stops11.js'
 // The same world-space lenses are used for the WebGL comparison and the walk.
 // A detour changes only the camera. The A* route and travelled distance are held.
@@ -21,5 +22,5 @@ export function sightChoices(){
   const [x,z]=landing(views[id][6],views[id][7])
   return [id,title,[x,z,1.77,a,b,k],1]
  })
- return [['Ратуша · круговой тур',circuit],['Улицы и дворы',neighbourhood],['Крупный план',details],['Город с уровня глаз',landmarks]]
+ return [['Ратуша · круговой тур',circuit],['Улицы и дворы',neighbourhood],['Крупный план',details],['Город с уровня глаз',landmarks],['Парки Минска',parkWalk],['Свет и переходы',avenues],['Фасады районов',frontWalk],['Часы на ратуше',clockWalk]]
 }

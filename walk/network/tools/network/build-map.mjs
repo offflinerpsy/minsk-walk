@@ -1,3 +1,5 @@
+import {parkWalk} from './stops12.js'
+import {parkAnchors} from './parkRoute12.mjs'
 import {createFootGraph,linkLandmarks} from './virtual-route.mjs'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
@@ -8,7 +10,9 @@ data.map.edges11=load('edges11')
 data.map.structures=load('interchanges-r10')
 const stripes=load('crossing-stripes')
 data.map.marked=Object.fromEntries(['zebra','unmarked','bikeCrossings','bikePaths','bikeLanes','bikeDesignatedCrossings'].map(k=>[k,stripes[k].map(({id,points,tags})=>({id,points,tags:k==='bikeLanes'?undefined:tags}))]))
-data.landmarks=linkLandmarks(createFootGraph(Buffer.from(data.graphData,'base64')),load('city-shell').places)
+const graph=createFootGraph(Buffer.from(data.graphData,'base64'))
+data.parkStops=parkAnchors(graph,parkWalk)
+data.landmarks=linkLandmarks(graph,load('city-shell').places)
 console.log('Landmarks linked within 60 m:',data.landmarks.length)
 // The central scene already contains measured building contours, parks and
 // secondary paths. Carry their world coordinates through unchanged at high zoom.
@@ -28,7 +32,7 @@ const planner=read('transit-demo.mjs').split('export function createMetroPlanner
 const router=read('route.mjs').replace('export function createRouter','function createRouter')
 const search=read('trip.mjs').replace('export function createStopSearch','function createStopSearch')
 const bundle=process.env.MW_FLAT==='1'?'window.minskShell='+JSON.stringify({tiles:load('city-shell').tiles})+';':await (await import('./virtual-3d-build.mjs')).bundle3D()
-const virtual=read('virtual-route.mjs').replaceAll('export function','function')+'\n'+read('virtual-player.js')
+const virtual=read('parkRoute12.mjs').replaceAll('export function','function')+'\n'+read('virtual-route.mjs').replaceAll('export function','function')+'\n'+read('virtual-player.js')
 const script='(function(){\n'+virtual+'\n'+router+'\n'+search+'\nfunction createMetroPlanner'+planner+'\n('+read('map-ui.js')+')('+JSON.stringify(data)+')\n})();'
 new Function(script)
 fs.mkdirSync('dist',{recursive:true})

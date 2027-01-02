@@ -1,4 +1,4 @@
-function createPlayer($,center,paint,updateMarker,onStart){
+function createPlayer($,center,paint,updateMarker,onStart,routeToPark){
   let track,playing=false,distance=0,vehicle='walk',scene,follow=false,last=0,raf=0
   const marker=document.createElement('div')
   marker.style.cssText='position:absolute;top:0;left:0;pointer-events:none;width:48px;height:48px;filter:drop-shadow(0 2px 3px #1236)'
@@ -79,9 +79,9 @@ function createPlayer($,center,paint,updateMarker,onStart){
     $('scene3d').hidden=$('exit3d').hidden=false
     $('view3d').setAttribute('aria-pressed',true)
     $('follow').disabled=true
-    try{scene=window.createVirtual3D($('scene3d'),close,()=>{pause();render()});render()}catch(err){failed(err)}
+    try{scene=window.createVirtual3D($('scene3d'),close,()=>{pause();render()},routeToPark);render()}catch(err){failed(err)}
   }
-  for(const [id,city] of [['hallTour',false],['cityTour',true]])$(id).onclick=()=>{
+  for(const [id,city] of [['hallTour',false],['cityTour',true],['parkTour','parks']])$(id).onclick=()=>{
     if(!scene)$('view3d').click()
     scene?.startTour(city)
   }

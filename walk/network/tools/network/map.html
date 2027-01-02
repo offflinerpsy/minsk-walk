@@ -93,7 +93,8 @@ nav button{grid-column:span 2;min-height:38px}
 #route .separateTrip{border-top:1px solid #bdcec6;padding:8px 0 4px;font-size:13px}
 #boarding{font-weight:650}
 
-#player .tours{margin-bottom:8px}
+#player .tours{margin-bottom:8px;flex-wrap:wrap}
+#player .tours button{padding:7px 5px;line-height:1.25;min-height:48px;font-size:13px}
 #player .tours button{color:#ffdea3;background:transparent;border-color:#ae9460}
 #scene3d .stopNav{display:flex;align-items:center;gap:4px;pointer-events:auto;background:#0b3337e8;color:white;font:600 12px system-ui;border-radius:12px;padding:3px}
 #scene3d .stopNav[hidden],#scene3d .refPhoto[hidden]{display:none}
@@ -122,7 +123,7 @@ nav button{grid-column:span 2;min-height:38px}
 <div id=matches></div>
 </dialog>
 <section id=player hidden>
-<div class="row tours"><button id=hallTour>Тур по ратуше</button><button id=cityTour>25 мест Минска</button></div>
+<div class="row tours"><button id=hallTour>Тур по ратуше</button><button id=cityTour>25 мест Минска</button><button id=parkTour>Парки Минска</button></div>
 <div class=row><button id=walk>Пешком</button><button id=fly>Вертолёт</button><button id=view3d>Вид 3D</button></div>
 <div class=meter><span id=distance></span><span id=eta></span></div>
 <input type=range id=seek min=0 max=1000 value=0 aria-label="Прогресс маршрута">

@@ -375,6 +375,8 @@ export function startWorld(canvas, frame, ready, offline = false, resumeClock = 
       !flying && !trip && !offline && !still.matches,
     )
     cp.y += lift
+    scene.userData.updateHallHands?.()
+    scene.userData.updateGateHands?.()
     disc(camera,sun,solarMode)
     optics.draw(scene,sun)
     cp.y -= lift

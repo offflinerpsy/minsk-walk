@@ -33,16 +33,26 @@ const limestone = 0xeadbc3,
 // Store short flat panels directly. A cornice or mullion need not create a temporary
 // Three.js object of its own. Every generated mesh is indexed and has one colour.
 function model(x, z, angle) {
-  const batches = new Map()
-  function frame(ox = 0, oy = 0, oz = 0, yaw = 0) {
+  const batches = new Map(), hands = []
+  function frame(ox = 0, oy = 0, oz = 0, yaw = 0, hand = null) {
     const c = Math.cos(yaw),
       s = Math.sin(yaw)
     function child(dx, dy, dz, turn = 0) {
-      return frame(ox + c * dx + s * dz, oy + dy, oz - s * dx + c * dz, yaw + turn)
+      return frame(ox + c * dx + s * dz, oy + dy, oz - s * dx + c * dz, yaw + turn, hand)
+    }
+    // Both tones belong to one indexed mesh per hand. Build it at the
+    // origin so the same bar routine can sweep the rails around local +Z.
+    function clockHand(name, turn) {
+      const buffer = { name, turn, ox, oy, oz, yaw, p: [], i: [], rgb: [] }
+      hands.push(buffer)
+      return frame(0, 0, 0, 0, buffer)
     }
     function face(color, ...points) {
-      if (!batches.has(color)) batches.set(color, { p: [], i: [] })
-      const { p, i } = batches.get(color),
+      if (hand) {
+        const tone = new T.Color(color)
+        for (let j = 0; j < points.length; j++) hand.rgb.push(tone.r, tone.g, tone.b)
+      } else if (!batches.has(color)) batches.set(color, { p: [], i: [] })
+      const { p, i } = hand ?? batches.get(color),
         k = p.length / 3
       for (const [x, y, z] of points) p.push(ox + c * x + s * z, oy + y, oz - s * x + c * z)
       for (let j = 2; j < points.length; j++) i.push(k, k + j - 1, k + j)
@@ -102,7 +112,7 @@ function model(x, z, angle) {
       face(color, ...b.reverse())
       face(color, ...t)
     }
-    return { child, face, front, bar, box, disk, cylinder }
+    return { child, face, front, bar, box, disk, cylinder, clockHand }
   }
   function finish() {
     const group = new T.Group()
@@ -114,6 +124,23 @@ function model(x, z, angle) {
       geo.setIndex(i)
       geo.computeVertexNormals()
       group.add(new T.Mesh(geo, new T.MeshLambertMaterial({ color })))
+    }
+    if (hands.length) {
+      const metal = new T.MeshLambertMaterial({ vertexColors: true })
+      for (const { name, turn, ox, oy, oz, yaw, p, i, rgb } of hands) {
+        const geo = new T.BufferGeometry()
+        geo.setAttribute('position', new T.Float32BufferAttribute(p, 3))
+        geo.setAttribute('color', new T.Float32BufferAttribute(rgb, 3))
+        geo.setIndex(i)
+        geo.computeVertexNormals()
+        const mesh = new T.Mesh(geo, metal)
+        mesh.name = 'Gate clock ' + name
+        mesh.userData.gateHand = name
+        mesh.position.set(ox, oy, oz)
+        mesh.rotation.set(0, yaw, -turn * 2 * pi, 'YXZ')
+        mesh.castShadow = mesh.receiveShadow = true
+        group.add(mesh)
+      }
     }
     return group
   }

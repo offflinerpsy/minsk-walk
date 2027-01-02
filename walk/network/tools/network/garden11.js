@@ -22,10 +22,11 @@ const square={
     [-78.96,391.09],[-78.26,390.49],[-78.56,391.92],[-79.12,392.6],
     [-39.98,390.68],[-40.25,391.39],[-39.36,391.24],[-39.07,390.54]]
 }
+export const gardenSites=[courtyard,square]
 const {sin,cos,PI,hypot}=Math
 
 // Bake the component colours into a single indexed prototype per fixture.
-function fixture(kind){
+export function fixture(kind){
   const parts=[],tint=new T.Color()
   function add(geo,color,x,y,z,pitch=0,yaw=0){
     geo.rotateX(pitch).rotateY(yaw).translate(x,y,z)
@@ -90,10 +91,68 @@ function fixture(kind){
   return geometry
 }
 
+// Share the original articulated birds across independent streaming layers.
+// Optional seed keeps a bird's gait stable when nearby flocks enter or leave.
+export function createForagers(floor){
+  const dummy=new T.Object3D(),color=new T.Color(),origin=new T.Object3D(),matrix=new T.Matrix4()
+  let pigeons
+  let count=0
+  function feather(tint,x,y,z,w,h,l,pitch=0,yaw=0){
+    dummy.position.set(x,y,z)
+    dummy.scale.set(w,h,l)
+    dummy.rotation.set(pitch,yaw,0)
+    dummy.updateMatrix()
+    pigeons.setMatrixAt(count,matrix.multiplyMatrices(origin.matrix,dummy.matrix))
+    pigeons.setColorAt(count++,color.set(tint))
+  }
+  return (mesh,birds,x,z,t)=>{
+    pigeons=mesh
+    count=0
+    let i=0
+    for(const [u,v,seed] of birds){
+      i++
+      const f=(seed??i)*2.39996
+      if((u-x)**2+(v-z)**2>42*42)continue
+      const a=t*(.68+.12*sin(f))+f
+      // Small foraging loops. A passing eye steers each bird away from the walker.
+      const near=T.MathUtils.smoothstep(hypot(u-x,v-z),.24,1.78)
+      const away=Math.atan2(u-x,v-z)
+      const dx=u+.23*sin(a)+(.9-.9*near)*sin(away)
+      const dz=v+.16*sin(2*a)+(.9-.9*near)*cos(away)
+      const gait=sin(9*t+f),peck=Math.max(0,cos(t*3.47+f))**5
+      origin.position.set(dx,floor(dx,dz)+.006,dz)
+      origin.rotation.y=Math.atan2(.23*cos(a),.32*cos(2*a))
+      origin.scale.setScalar(1.06+.09*sin(f))
+      origin.updateMatrix()
+      feather((seed??i)%3?0x949eae:0xc8c9cb,0,.128,-.004,.081,.079,.139,-.14)
+      feather(0x394453,0,.115,-.15,.061,.014,.081,-.14)
+      feather(0x55516f,0,.159,.07,.061,.066,.063,.36*peck)
+      feather(0x33675f,0,.191-.054*peck,.086+.044*peck,.047,.067,.045,.68*peck)
+      const h=.243+.01*gait-.136*peck,b=.097+.078*peck+.009*gait
+      feather(0x505b6b,0,h,b,.046,.048,.053)
+      feather(0x292831,0,h-.013-.038*peck,b+.058,.014,.012,.032,.21+peck)
+      for(const s of [-1,1]){
+        feather(0xfcaa44,s*.044,h+.004,b+.014,.005,.009,.009)
+        feather((seed??i)%3?0x788695:0xacb4bc,s*.06,.132,-.033,.035,.061,.124,-.19)
+        for(const j of [0,1])
+          feather(0x343949,s*(.089-.006*j),.14,-.067-.03*j,.006,.047,.012,-.48)
+        feather(0xb35950,s*.028,.046,.007*gait*s,.007,.049,.008,.34*gait*s)
+      }
+    }
+    pigeons.count=count
+    pigeons.visible=count>0
+    if(count){
+      pigeons.instanceMatrix.needsUpdate=true
+      pigeons.instanceColor.needsUpdate=true
+    }
+    return count/16
+  }
+}
+
 export function createGarden(scene,map,graphData,edges){
   // The graph is checked offline against these fixed sites, never decoded per frame.
   const floor=(x,z)=>roadHeight(x,z)+(edges?.height?.(x,z)??0)
-  const dummy=new T.Object3D(),color=new T.Color(),origin=new T.Object3D(),matrix=new T.Matrix4()
+  const dummy=new T.Object3D(),animate=createForagers(floor)
   const fixtures=new T.MeshLambertMaterial({vertexColors:true}),feathers=new T.MeshLambertMaterial()
   const geometry={}
   let active=null,meshes=[],pigeons,disposed=false
@@ -126,58 +185,13 @@ export function createGarden(scene,map,graphData,edges){
     pigeons.frustumCulled=false
   }
 
-  let count=0
-  function feather(tint,x,y,z,w,h,l,pitch=0,yaw=0){
-    dummy.position.set(x,y,z)
-    dummy.scale.set(w,h,l)
-    dummy.rotation.set(pitch,yaw,0)
-    dummy.updateMatrix()
-    pigeons.setMatrixAt(count,matrix.multiplyMatrices(origin.matrix,dummy.matrix))
-    pigeons.setColorAt(count++,color.set(tint))
-  }
   function update(x,z,t=0){
     if(disposed)return 0
     const site=hypot(x-courtyard.center[0],z-courtyard.center[1])<105?courtyard:
       hypot(x-square.center[0],z-square.center[1])<121?square:null
     if(site!==active)change(site)
     if(!site)return 0
-    count=0
-    let i=0
-    for(const [u,v] of site.birds){
-      const f=++i*2.39996
-      if((u-x)**2+(v-z)**2>42*42)continue
-      const a=t*(.68+.12*sin(f))+f
-      // Small foraging loops. A passing eye steers each bird away from the walker.
-      const near=T.MathUtils.smoothstep(hypot(u-x,v-z),.24,1.78)
-      const away=Math.atan2(u-x,v-z)
-      const dx=u+.23*sin(a)+(.9-.9*near)*sin(away)
-      const dz=v+.16*sin(2*a)+(.9-.9*near)*cos(away)
-      const gait=sin(9*t+f),peck=Math.max(0,cos(t*3.47+f))**5
-      origin.position.set(dx,floor(dx,dz)+.006,dz)
-      origin.rotation.y=Math.atan2(.23*cos(a),.32*cos(2*a))
-      origin.scale.setScalar(1.06+.09*sin(f))
-      origin.updateMatrix()
-      feather(i%3?0x949eae:0xc8c9cb,0,.128,-.004,.081,.079,.139,-.14)
-      feather(0x394453,0,.115,-.15,.061,.014,.081,-.14)
-      feather(0x55516f,0,.159,.07,.061,.066,.063,.36*peck)
-      feather(0x33675f,0,.191-.054*peck,.086+.044*peck,.047,.067,.045,.68*peck)
-      const h=.243+.01*gait-.136*peck,b=.097+.078*peck+.009*gait
-      feather(0x505b6b,0,h,b,.046,.048,.053)
-      feather(0x292831,0,h-.013-.038*peck,b+.058,.014,.012,.032,.21+peck)
-      for(const s of [-1,1]){
-        feather(0xfcaa44,s*.044,h+.004,b+.014,.005,.009,.009)
-        feather(i%3?0x788695:0xacb4bc,s*.06,.132,-.033,.035,.061,.124,-.19)
-        for(const j of [0,1])
-          feather(0x343949,s*(.089-.006*j),.14,-.067-.03*j,.006,.047,.012,-.48)
-        feather(0xb35950,s*.028,.046,.007*gait*s,.007,.049,.008,.34*gait*s)
-      }
-    }
-    pigeons.count=count
-    pigeons.visible=count>0
-    if(count){
-      pigeons.instanceMatrix.needsUpdate=true
-      pigeons.instanceColor.needsUpdate=true
-    }
+    animate(pigeons,site.birds,x,z,t)
     return meshes.length
   }
   update.dispose=()=>{

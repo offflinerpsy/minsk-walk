@@ -1,3 +1,4 @@
+import {blocksPark} from './park12.js'
 import {walkStep,underpassFloor,ground,edge,R,houseAt,wet} from '../../../src/geo.js'
 
 // District rings use integer decimetres. Keep manual exploration independent
@@ -89,6 +90,7 @@ export function roamControl(container,canvas,shell,map,enter){
     for(let i=0;i<n;i++){
      for(const [a,b] of [[dx,dz],[dx,0],[0,dz]]){
       if(Math.abs(a)+Math.abs(b)<1e-7)continue
+      if(blocksPark(w.x,w.z,w.x+a,w.z+b))continue
       const y=move(w.x,w.z,w.y,w.x+a,w.z+b)
       if(y===null)continue
       w.y=y;w.x+=a;w.z+=b;w.walked+=Math.hypot(a,b);break
