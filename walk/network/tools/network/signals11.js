@@ -1,3 +1,4 @@
+import {laneSection20,laneMarks20} from './crossing20.js'
 import * as T from 'three'
 import {ground,R} from '../../../src/geo.js'
 import {streetWidths} from './stripe-mesh.js'
@@ -85,10 +86,17 @@ function roadPaint(inv,cx,cz){
  for(const s of inv.segments){
   if(s.w<7||project(cx,cz,s).r>335)continue
   const {u,v,w}=s
+  const section=laneSection20(s)
   for(let d=4.4;d<s.d-3;d+=8){
    const x=s.x+d*u,z=s.z+d*v
    if(!outside(x,z)||local.some(q=>Math.hypot(x-q.x,z-q.z)<5.5))continue
    if(inv.near(x,z).some(q=>q!==s&&Math.abs(q.u*u+q.v*v)<.94&&project(x,z,q).r<q.w/2+2))continue
+   if(section&&Math.abs(d-section.at)<42){
+    laneMarks20(section,d,(offset,half,side,along=0)=>{
+     paint(x-offset*v+u*along,z+offset*u+v*along,u,v,half,side)
+    })
+    continue
+   }
    paint(x,z,u,v,1.35,.08)
    if(w===13)for(const t of [-3.24,3.24])paint(x-t*v,z+t*u,u,v,1.35,.07)
   }

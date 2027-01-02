@@ -1,3 +1,4 @@
+import {radial20,signs20} from './crossing20.js'
 import * as T from 'three'
 import {ground} from '../../../src/geo.js'
 import {bindStreetLight} from './light12.js'
@@ -121,6 +122,11 @@ export function createKerbs(scene,ramps){
           const m=new T.Mesh(blocks(ramp,banks,pad,ramp.ped,height),material)
           m.name='Minsk kerb '+id;m.receiveShadow=true
           m.userData={x:ramp.x,z:ramp.z}
+          if(id===radial20.id){
+            const boards=signs20(banks,height)
+            m.add(boards)
+            m.geometry.addEventListener('dispose',()=>boards.geometry.dispose())
+          }
           owner.add(m);active.set(id,m)
         }
       }

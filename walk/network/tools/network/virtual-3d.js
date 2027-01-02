@@ -255,6 +255,7 @@ window.createVirtual3D=function(container,exit,hold,routeToPark){
    state=s
   },
   // Lift clear before advancing, even at 64×. Hold position on descent.
+  followRoute:resetView,
   readyForTravel(){return reduced|| (state.vehicle==='fly'?arc>=1:arc<=0)},
   close(){
    resetView();closed=true;cancelAnimationFrame(raf);resizer.disconnect()

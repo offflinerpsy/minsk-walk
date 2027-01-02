@@ -6,8 +6,14 @@ import station from '../../../data/station-gallery.json' with {type:'json'}
 import hall from '../../../data/visit-town-hall.json' with {type:'json'}
 import street from '../../../data/street-gallery.json' with {type:'json'}
 // A front view must never be used as a proxy for the back of the tower.
-const byStop={'station-door':'station-entrance','station-handles':'station-entrance','station-name':'station-entrance','kupala-03':'kupala-03','kupala-04':'kupala-04','station-time':'tower-clock','dial-square':'hall-clock','dial-side':'hall-clock','hall-front':'hall-facade','hall-entry':'hall-right','hall-side':'hall-columns','hall-end':'hall-columns','hall-spire':'hall-clock'}
-export const referenceFor=id=>[...hall.photos,...street,...station,...terminal.photos,...monument].find(p=>p.id===byStop[id])
+const fountainPhoto={
+ id:'wreath20',photo:'gallery/fountain20-full.jpg',year:2014,credit:'Natalia Semenova',
+ alt:'Фонтан в парке Янки Купалы, общий вид. Полная композиция, уменьшенная копия.',
+ source:'https://commons.wikimedia.org/wiki/File:Фонтан_в_парке_Янки_Купалы_-_panoramio.jpg',
+ license:'CC BY 3.0',licenseUrl:'https://creativecommons.org/licenses/by/3.0/'
+}
+const byStop={'fountain-south':'wreath20','station-portal':'station-entrance','station-match':'station-entrance','station-door':'station-entrance','station-handles':'station-entrance','station-name':'station-entrance','kupala-03':'kupala-03','kupala-04':'kupala-04','station-time':'tower-clock','dial-square':'hall-clock','dial-side':'hall-clock','hall-front':'hall-facade','hall-entry':'hall-right','hall-side':'hall-columns','hall-end':'hall-columns','hall-spire':'hall-clock'}
+export const referenceFor=id=>[...hall.photos,...street,...station,...terminal.photos,...monument,fountainPhoto].find(p=>p.id===byStop[id])
 export function createTours(container,hud,button,groups,choices,select,routeToPark){
  const catalog=tourIndex(groups)
  const reference=document.createElement('div'),photo=document.createElement('img'),source=document.createElement('a'),rights=document.createElement('a')
@@ -34,10 +40,10 @@ export function createTours(container,hud,button,groups,choices,select,routeToPa
   nav.hidden=false
   walk.hidden=view.key!=='hall'
   toggle.hidden=!referenceFor(id)
-  const bus=view.key==='buses'
+  const bus=view.key==='buses',city=view.key==='city'
   const key=bus?view.rows[index][7]:id
-  route.hidden=!routeToPark||!(view.key==='parks'||bus&&key&&window.minskLayers.busDestinations.has(key))
-  route.title=bus?'Показать путь к тротуару у остановки':'Поставить финиш на аллее парка и показать маршрут на карте'
+  route.hidden=!routeToPark||!(city||view.key==='parks'||bus&&key&&window.minskLayers.busDestinations.has(key))
+  route.title=city?'Рассчитать пеший маршрут к ориентиру рядом с этим местом':bus?'Показать путь к тротуару у остановки':'Поставить финиш на аллее парка и показать маршрут на карте'
   route.dataset.destination=key??''
   reference.hidden=true
   toggle.textContent='Фото'

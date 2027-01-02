@@ -1,5 +1,6 @@
 // Park-side revetment. Follow the same OSM vertices as the alpha cutout.
 // Heights and stone sizes are visual estimates, not a survey of this reach.
+import {bankFrames,layBank} from './riverJoints20.js'
 import * as T from 'three'
 import {city, crossingBase, rand, inRiver} from './geo.js'
 import {treadAt} from './kupalaParkLayout.js'
@@ -18,11 +19,16 @@ const normals=points.map((_,i)=>{
   return a.map((v,j)=>(v+b[j])/(1+a[0]*b[0]+a[1]*b[1]))
 })
 export function buildEdge(){
-  const random=rand(6122), roots=[], sections=[]
+  const random=rand(6122), roots=[], courses=[]
   const stone=[], colors=[], foliage=[], hues=[]
+  const uv=new WeakMap(), local=[], anchors=[]
   const tint=(color,k)=>new T.Color(color).multiplyScalar(k).toArray()
   function tri(a,b,c,col,leaf=false){
     ;(leaf?foliage:stone).push(...a,...b,...c)
+    if(leaf){
+      const root=roots.at(-1)
+      anchors.push(...root,...root,...root)
+    }else for(const v of [a,b,c])local.push(...(uv.get(v)??[0,0,-1]))
     ;(leaf?hues:colors).push(...col,...col,...col)
   }
   function quad(a,b,c,d,col){
@@ -40,34 +46,7 @@ export function buildEdge(){
     for(let j=0;j<count;j++){
       const a=j*length/count,b=(j+1)*length/count
       const k=.79+.37*random(), depth=.155+random()*.028
-      // A continuous dark backing closes the joints all the way below water.
-      const row=s=>{
-        const h=at(s,0)[1]
-        return [at(s,-.065,-.88),at(s,-.065,h+.037),at(s,.57,h+.037)]
-      }
-      const x=row(a),y=row(b)
-      sections.push([x,y])
-      for(let l=0;l<2;l++)quad(x[l],x[l+1],y[l+1],y[l],tint(0x4d4a42,.72))
-      const profile=s=>{
-        const h=at(s,0)[1]
-        return [[-.13,-.85],[-.13,-.39],[-.11,-.366],[-.11,-.349],[-.13,-.323],
-          [-.13,h-.11],[-depth,h-.089],[-depth,h+.058],[-depth+.033,h+.093],
-          [.48,h+.093],[.515,h+.061],[.515,h-.065]].map(([u,v])=>at(s,u,v))
-      }
-      const p=profile(a+.009), q=profile(b-.009)
-      const shades=[0x5b5c4d,0x777466,0x36362e,0x666459,0xa19d90,0x6b685e,
-        0xbab5a6,0xd3cfc1,0xc1baab,0xd5cebd,0x898575]
-      for(let m=0;m<shades.length;m++){
-        quad(p[m],p[m+1],q[m+1],q[m],tint(shades[m],k))
-      }
-      for(const side of [p,q]){
-        // Close the cap and face against the recessed backing.
-        for(let l=0;l<8;l++){
-          const heel=v=>at(side===p?a+.009:b-.009,.025,v[1])
-          quad(side[l],side[l+1],heel(side[l+1]),heel(side[l]),tint(0x777366,k))
-        }
-        quad(side[8],side[9],side[10],side[7],tint(0x8b877c,k))
-      }
+      courses.push([distance+a,distance+b,depth,k])
       // Small, embedded stones in the soil on the land side. No obstacles
       // or fictitious stone beach in the navigable channel.
       const patch=.5+.31*Math.sin((distance+a)*.81)+.19*Math.cos((distance+a)*1.93)
@@ -106,31 +85,62 @@ export function buildEdge(){
     }
     distance+=length
   }
-  return {stone,colors,foliage,hues,roots,sections,distance}
+  const masonryStart=stone.length
+  const layout=bankFrames(points,normals)
+  const {sections,blocks}=layBank(layout,courses,tri,quad,tint,uv)
+  return {stone,colors,foliage,hues,roots,sections,distance,layout,blocks,masonryStart,local,anchors}
 }
 export function installEdge(scene){
-  const {stone,colors,foliage,hues}=buildEdge()
+  const {stone,colors,foliage,hues,local,anchors}=buildEdge()
   for(const [positions,tones,rock] of [[stone,colors,true],[foliage,hues,false]]){
     const geometry=new T.BufferGeometry()
     geometry.setAttribute('position',new T.Float32BufferAttribute(positions,3))
     geometry.setAttribute('color',new T.Float32BufferAttribute(tones,3))
+    geometry.setAttribute(rock?'bankUV':'bankRoot',new T.Float32BufferAttribute(rock?local:anchors,3))
     geometry.computeVertexNormals()
     const material=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide})
     if(rock)material.onBeforeCompile=s=>{
       bindBank(s)
-      s.vertexShader='varying vec3 edgePoint;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nedgePoint=position;')
-      s.fragmentShader='varying vec3 edgePoint;\n'+s.fragmentShader.replace('#include <color_fragment>',`
+      s.vertexShader='attribute vec3 bankUV; varying vec3 bankCoord,edgePoint;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
+        edgePoint=position;
+        bankCoord=bankUV;`)
+      s.fragmentShader='varying vec3 bankCoord,edgePoint;\n'+s.fragmentShader.replace('#include <color_fragment>',`
         #include <color_fragment>
-        vec2 face=vec2(.74*edgePoint.x-.67*edgePoint.z,edgePoint.y);
-        vec3 top=mwStone(edgePoint.xz);
+        // Station runs through adjacent blocks. A separate sheet of grime
+        // follows gravity, even across the rounded moulding.
+        float slab=step(-.75,bankCoord.z);
+        vec2 face=vec2(mix(.74*edgePoint.x-.67*edgePoint.z,bankCoord.x,slab),edgePoint.y);
+        vec3 top=mwStone(mix(edgePoint.xz,bankCoord.xy,slab));
         vec3 wall=mwStone(face);
-        float grain=dot(wall,vec3(.3,.5,.2))-.98;
-        float damp=1.-smoothstep(-.59,-.32,edgePoint.y+grain*.26+.04*sin(face.x*4.));
-        diffuseColor.rgb*=mix(wall,top,step(.65,abs(normalize(cross(dFdx(edgePoint),dFdy(edgePoint))).y)));
+        vec3 nEdge=normalize(cross(dFdx(edgePoint),dFdy(edgePoint)));
+        float upEdge=smoothstep(.32,.95,abs(nEdge.y));
+        vec3 stoneEdge=mix(wall,top,upEdge);
+        float grain=dot(stoneEdge,vec3(.3,.5,.2))-1.;
+        float joint=min(bankCoord.z,1.-bankCoord.z);
+        float stain=texture2D(mwsStoneColor,face*vec2(.67,.049)).g;
+        float jointShade=(1.-smoothstep(.008,.064,joint+grain*.052))*step(0.,joint);
+        float seep=1.-smoothstep(.18,.58,stain+grain*.13);
+        float damp=1.-smoothstep(-.59,-.29,edgePoint.y+grain*.20+.08*stain);
+        float rim=1.-smoothstep(.005,.087,min(bankCoord.y+.14,.50-bankCoord.y)+grain*.052);
+        diffuseColor.rgb*=stoneEdge*(1.-slab*(.31*jointShade+.16*rim*upEdge));
+        diffuseColor.rgb*=mix(vec3(1.),vec3(.55,.56,.48),slab*seep*(1.-.72*upEdge));
         diffuseColor.rgb*=mix(vec3(1.),vec3(.39,.49,.42),damp);
       `)
     }
     const mesh=new T.Mesh(geometry,material)
+    if(!rock){
+      // Shadow and colour passes use the same eye, including mirror views.
+      const eye={value:new T.Vector3()}
+      mesh.onBeforeRender=mesh.onBeforeShadow=(_renderer,_scene,camera)=>eye.value.setFromMatrixPosition(camera.matrixWorld)
+      mesh.customDepthMaterial=new T.MeshDepthMaterial({depthPacking:T.RGBADepthPacking,side:T.DoubleSide})
+      material.onBeforeCompile=mesh.customDepthMaterial.onBeforeCompile=s=>{
+        s.uniforms.bankEye=eye
+        s.vertexShader='attribute vec3 bankRoot; uniform vec3 bankEye;\n'+s.vertexShader.replace('#include <begin_vertex>',`
+          #include <begin_vertex>
+          float thinEdge=smoothstep(12.,34.,length(bankEye.xz-bankRoot.xz));
+          transformed=mix(position,bankRoot-vec3(0.,.02,0.),thinEdge);`)
+      }
+    }
     mesh.name=rock?'Kupala granite and gravel':'Kupala edge sedges'
     mesh.castShadow=mesh.receiveShadow=true
     scene.add(mesh)

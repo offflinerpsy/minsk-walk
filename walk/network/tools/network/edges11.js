@@ -1,3 +1,4 @@
+import {asphalt20} from './crossing20.js'
 import {createKerbs} from './kerbs13.js'
 import {bindPuddles} from './puddle12.js'
 import {bindStreetLight} from './light12.js'
@@ -388,6 +389,7 @@ function materials(scene){
         vec3 stone=vec3(.455,.411,.353)*(.55+.45*street.z)*
           (1.+.14*grit+.08*fleck-.49*mortar+.106*lip+.22*unit+.13*cloud+.065*smudge-.19*dirt);
         diffuseColor.rgb=stone*mix(vec3(1.),mwSlab(p),.79);
+        ${asphalt20}
       }
     `).replace('#include <opaque_fragment>',`
       if(wet11>0.&&intensity11>0.){

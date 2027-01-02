@@ -1,4 +1,4 @@
-function createPlayer($,center,paint,updateMarker,onStart,routeToPark){
+function createPlayer($,center,paint,updateMarker,onStart,routeToPark,progress=()=>{}){
   let track,playing=false,distance=0,vehicle='walk',scene,follow=false,last=0,raf=0
   const marker=document.createElement('div')
   marker.style.cssText='position:absolute;top:0;left:0;pointer-events:none;width:48px;height:48px;filter:drop-shadow(0 2px 3px #1236)'
@@ -33,6 +33,7 @@ function createPlayer($,center,paint,updateMarker,onStart,routeToPark){
   function render(focus=false){
     if(!track)return
     const {position,heading}=track.sample(distance),total=track.total
+    progress(distance)
     $('seek').value=1000*distance/total
     $('distance').textContent=Math.round(distance)+' / '+Math.round(total)+' м'
     const secs=Math.ceil((total-distance)/rate())
@@ -94,5 +95,13 @@ function createPlayer($,center,paint,updateMarker,onStart,routeToPark){
     $('player').hidden=!track
     icon();render()
   }
-  return {load,release,locate,pause:()=>{pause();render()}}
+  function jump(at){
+    if(!track||!Number.isFinite(at))return
+    pause()
+    distance=Math.min(track.total,Math.max(at,0))
+    if(scene)scene.followRoute?.()
+    follow=true
+    render(true)
+  }
+  return {load,jump,release,locate,pause:()=>{pause();render()}}
 }

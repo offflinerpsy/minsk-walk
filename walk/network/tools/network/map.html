@@ -58,6 +58,13 @@ nav button{grid-column:span 2;min-height:38px}
 #player #play{flex:1.6}
 #player #speed{flex:.85}
 #player #view3d{flex:.72}
+#pins .cityWalk{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:9px;margin-top:7px}
+#pins .cityWalk label{margin:0;color:#38524e;font:600 13px system-ui}
+#cityWalk{font-size:13px;padding:6px 4px;min-width:0}
+#cityStops{display:grid;grid-template-columns:32px minmax(0,1fr) 32px;align-items:center;gap:6px;margin-top:8px}
+#cityStops button{font-size:24px;line-height:20px;padding:5px 0}
+#cityStops button:disabled{opacity:.44;cursor:default}
+#cityStops select{font-size:12px;color:#acf2ce;min-width:0;text-overflow:ellipsis}
 #player .meter{display:flex;justify-content:space-between;font-size:12px;font-variant-numeric:tabular-nums;margin-top:10px}
 #seek{width:100%;display:block;height:28px;accent-color:#acf2ce;margin:0 0 5px;cursor:pointer}
 #pinControls button{flex:1;padding:6px;font:600 13px system-ui}
@@ -115,13 +122,17 @@ nav button{grid-column:span 2;min-height:38px}
 @media(max-width:760px){body:has(#scene3d:not([hidden])){grid-template-rows:69dvh minmax(0,1fr)}#walkPad{bottom:116px}#scene3d button{padding-inline:8px!important}#sightLens{width:150px!important}}
 </style>
 <aside>
-<header>MINSK WALK <small>R19 · КАРТА</small></header>
+<header>MINSK WALK <small>R20 · КАРТА</small></header>
 <h1>Минск до МКАД</h1>
 <p>9 районов · Срез от 26 декабря 2026 года</p>
 <nav><button id=metro>Метро</button><button id=foot>Пешком</button><button id=lines>Наземный</button><button id=trip>Поездка</button><button id=entrances>К входу метро</button><button id=virtual>Прогулка</button></nav>
 <section id=pins hidden>
 <div id=pinControls><button id=pinA>А · Откуда</button><button id=pinB>Б · Куда</button><button id=catalog aria-haspopup=dialog>Поиск</button></div>
 <div id=pinNotice role=status></div>
+<div class=cityWalk>
+<label for=cityWalk>Маршрут</label>
+<select id=cityWalk aria-label="Маршрут по Минску"><option value="">От А до Б</option></select>
+</div>
 </section>
 <dialog id=landmarkPicker aria-label="Поиск ориентиров">
 <div class=pickerHead><strong>Ориентиры Минска</strong><button id=closeCatalog aria-label="Закрыть">✕</button></div>
@@ -132,6 +143,11 @@ nav button{grid-column:span 2;min-height:38px}
 <section id=player hidden>
 <div class="row tours"><button id=hallTour>Тур по ратуше</button><button id=cityTour>25 мест Минска</button><button id=parkTour>Парки Минска</button><button id=busTour>Автобусы</button></div>
 <div class=row><button id=walk>Пешком</button><button id=fly>Вертолёт</button><button id=view3d>Вид 3D</button></div>
+<div id=cityStops hidden>
+<button id=lastStop aria-label="Предыдущее место" title="Предыдущее место">‹</button>
+<select id=cityStop aria-label="Перейти к месту на маршруте"></select>
+<button id=nextStop aria-label="Следующее место" title="Следующее место">›</button>
+</div>
 <div class=meter><span id=distance></span><span id=eta></span></div>
 <input type=range id=seek min=0 max=1000 value=0 aria-label="Прогресс маршрута">
 <div class=row><button id=play>▶ Старт</button><select id=speed aria-label="Ускорение"><option value=1>1×</option><option value=4>4×</option><option value=16 selected>16×</option><option value=64>64×</option></select><button id=follow>Следить</button></div>

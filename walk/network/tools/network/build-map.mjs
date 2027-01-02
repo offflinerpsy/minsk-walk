@@ -34,7 +34,7 @@ const planner=read('transit-demo.mjs').split('export function createMetroPlanner
 const router=read('route.mjs').replace('export function createRouter','function createRouter')
 const search=read('trip.mjs').replace('export function createStopSearch','function createStopSearch')
 const bundle=process.env.MW_FLAT==='1'?'window.minskShell='+JSON.stringify({tiles:load('city-shell').tiles})+';':await (await import('./virtual-3d-build.mjs')).bundle3D()
-const virtual=read('parkRoute12.mjs').replaceAll('export function','function')+'\n'+read('virtual-route.mjs').replaceAll('export function','function')+'\n'+read('virtual-player.js')
+const virtual=read('cityWalk20.mjs').replaceAll('export function','function')+'\n'+read('parkRoute12.mjs').replaceAll('export function','function')+'\n'+read('virtual-route.mjs').replaceAll('export function','function')+'\n'+read('virtual-player.js')
 const script='(function(){\n'+virtual+'\n'+router+'\n'+search+'\nfunction createMetroPlanner'+planner+'\n('+read('map-ui.js')+')('+JSON.stringify(data)+')\n})();'
 new Function(script)
 fs.mkdirSync('dist',{recursive:true})

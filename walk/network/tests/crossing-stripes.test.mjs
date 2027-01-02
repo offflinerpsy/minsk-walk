@@ -42,7 +42,7 @@ test('R10 stripes require tagged linework, outside the central model and excludi
 import {frames12,parkWalk,frontWalk,clockWalk} from '../tools/network/stops12.js'
 test('The original 53 presets keep their heights and all added R12 cameras have a unique name',()=>{
  const rows=sightChoices().flatMap(x=>x[1])
- assert.equal(rows.length,130)
+ assert.equal(rows.length,139)
  assert.equal(frames12.length,27)
  assert.deepEqual([parkWalk.length,frontWalk.length,clockWalk.length],[9,5,3])
  assert.equal(new Set(rows.map(q=>q[0])).size,rows.length)
@@ -55,6 +55,9 @@ test('The original 53 presets keep their heights and all added R12 cameras have 
       'puddle-west':.59,'puddle-east':.59,'lamps-west':1.72,'lamps-avenue':2.1,'lamps-side':2.1})[key]??(parkWalk.includes(shot)?1.68:1.77))
     assert.ok(shot[3]>=1&&[0,1,2,3].includes(shot[4])&&shot[5].length>10)
   }else if(key.startsWith('portal-'))assert.equal(pose[2],1.68)
+  else if(['bank-pier','bank-turn','bank-end','radial-west'].includes(key))assert.equal(pose[2],1.68)
+  else if(key==='radial-east')assert.equal(pose[2],3.3)
+  else if(key==='radial-lanes')assert.equal(pose[2],24)
   else if(key.startsWith('annex-'))assert.equal(pose[2],1.67)
   else if(['grekova-eight','grekova-five','station-match','bus-rail95','rail-detail'].includes(key))
     assert.equal(pose[2],{'grekova-eight':1.68,'grekova-five':1.65,'station-match':3.6,'bus-rail95':1.8,'rail-detail':1.73}[key])

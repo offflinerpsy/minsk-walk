@@ -1,0 +1,59 @@
+{
+  "definition": "max absolute sRGB channel delta (0–255) between decoded WebP pixels, including compression effects. Not a quality score.",
+  "rows": [
+    {
+      "id": "fountain-view",
+      "meanPeakChannel": 7.4102,
+      "max": 238,
+      "pixelsAtLeast18": 47589
+    },
+    {
+      "id": "fountain-wreath",
+      "meanPeakChannel": 23.9266,
+      "max": 241,
+      "pixelsAtLeast18": 183915
+    },
+    {
+      "id": "fountain-south",
+      "meanPeakChannel": 8.2857,
+      "max": 229,
+      "pixelsAtLeast18": 63922
+    },
+    {
+      "id": "bank-pier",
+      "meanPeakChannel": 4.9846,
+      "max": 187,
+      "pixelsAtLeast18": 52475
+    },
+    {
+      "id": "bank-turn",
+      "meanPeakChannel": 8.9106,
+      "max": 169,
+      "pixelsAtLeast18": 109601
+    },
+    {
+      "id": "bank-end",
+      "meanPeakChannel": 5.3726,
+      "max": 151,
+      "pixelsAtLeast18": 64045
+    },
+    {
+      "id": "radial-west",
+      "meanPeakChannel": 3.937,
+      "max": 220,
+      "pixelsAtLeast18": 25797
+    },
+    {
+      "id": "radial-east",
+      "meanPeakChannel": 3.5258,
+      "max": 160,
+      "pixelsAtLeast18": 19662
+    },
+    {
+      "id": "radial-lanes",
+      "meanPeakChannel": 2.0903,
+      "max": 237,
+      "pixelsAtLeast18": 11874
+    }
+  ]
+}

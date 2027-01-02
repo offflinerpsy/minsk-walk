@@ -30,6 +30,15 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
    if(focus)zoom=focus==='walk'?1.5:.36
    paint()
  },paint,updateMarker,()=>arm(''),id=>{
+   clearTour()
+   if(places.some(p=>p.id===id)){
+     if(mode!=='virtual')switchMode('virtual',false)
+     if(a.value===id)a.value=b.value!==id?b.value:id==='station'?'town-hall':'station'
+     b.value=id;arm('');show()
+     $('pinNotice').textContent='Финиш у ориентира рядом с достопримечательностью.'
+     $('play').focus({preventScroll:true})
+     return
+   }
    const key=id.startsWith('bus-')?id:'park-'+id
    if(!linked.has(key))return
    if(mode!=='virtual')switchMode('virtual',false)
@@ -41,7 +50,55 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
    const place=linked.get(key)
    $('pinNotice').textContent=place.bus?'Финиш на тротуаре · '+place.offset+' м от павильона «'+place.title+'»':'Финиш на аллее · '+place.title
    $('play').focus({preventScroll:true})
- })
+ },progress)
+ // The current tour is separate from the gallery. Leaving it does not
+ // overwrite a hand-picked A/B pair with a graphical connector.
+ const presets=cityWalkPresets(),citySelect=$('cityWalk'),stopSelect=$('cityStop')
+ for(const [id,title] of presets)citySelect.add(new Option(title,id))
+ let tour=null,current=0,travelled=0
+ function clearTour(){
+   tour=null;citySelect.value='';stopSelect.replaceChildren();$('cityStops').hidden=true
+ }
+ function progress(distance){
+   if(!tour)return
+   travelled=distance;current=0
+   while(current+1<tour.stops.length&&tour.stops[current+1].at<=distance+.001)current++
+   if(stopSelect.selectedIndex!==current)stopSelect.selectedIndex=current
+   $('lastStop').disabled=distance<.001
+   $('nextStop').disabled=current===tour.stops.length-1
+ }
+ function jump(index){
+   const stop=tour?.stops[index]
+   if(stop)player.jump(stop.at)
+ }
+ stopSelect.onchange=()=>jump(stopSelect.selectedIndex)
+ $('lastStop').onclick=()=>jump(travelled-tour.stops[current].at>.25?current:current-1)
+ $('nextStop').onclick=()=>jump(current+1)
+ function applyTour(plan){
+   tour=plan
+   stopSelect.replaceChildren()
+   tour.stops.forEach(({title},i)=>stopSelect.add(new Option((i+1)+' · '+title,String(i))))
+   $('cityStops').hidden=false
+   a.value=tour.stops[0].key;b.value=tour.stops.at(-1).key
+   arm('');show()
+ }
+ citySelect.onchange=()=>{
+   const entry=presets.find(row=>row[0]===citySelect.value)
+   if(!entry){clearTour();arm('');show();return}
+   const g=footGraph()
+   const targets=entry[2].map(key=>{
+     const p=places.find(place=>place.id===key)
+     const near=p&&g.nearest(approachXY(p))
+     return near&&{key,id:near.id,title:p.title}
+   })
+   const plan=joinCityWalk(g,targets)
+   if(!plan){
+     clearTour();show()
+     $('pinNotice').textContent='Не удалось связать все места по пешеходной сети.'
+     return
+   }
+   applyTour(plan)
+ }
  function arm(side){
    picking=side
    for(const k of ['A','B'])$('pin'+k).setAttribute('aria-pressed',k===side)
@@ -72,6 +129,7 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
    show(!first)
  }
  function choose(el,key,text){
+   clearTour()
    for(const sel of [a,b]){
      const old=Array.from(sel.options).find(o=>o.value===key)
      if(old)old.text=text
@@ -114,7 +172,7 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
  function showVirtual(){
    const g=footGraph()
    const [u,v]=[a,b].map(el=>linked.has(el.value)?{id:linked.get(el.value).node}:el.value.startsWith('custom')?custom[+(el.value==='customB')]:g.nearest(approachXY(places.find(p=>p.id===el.value))))
-   const path=u&&v&&g.route(u.id,v.id)
+   const path=tour||(u&&v&&g.route(u.id,v.id))
    if(!path)output('b','Путь не найден. Измените точку.')
    else if(!path.meters){output('b','Вы уже на месте');lines.push([path.path,'#bc4e1e'])}
    else{
@@ -122,6 +180,10 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
      output('b',Math.round(path.meters).toLocaleString('ru-RU')+' м пешком · ≈ '+Math.ceil(path.meters/84)+' мин')
      output('div','А · '+a.selectedOptions[0].text)
      output('div','Б · '+b.selectedOptions[0].text)
+     if(tour){
+       output('div',tour.stops.length+' мест по пешеходной сети')
+       $('pinNotice').textContent='Стрелки под выбором режима ведут к остановкам прогулки.'
+     }
    }
    return 'Ближайшие узлы связной сети OSM внутри МКАД, до 100 м от метки. Возможны ступени и закрытые участки. Вертолёт летит над тем же путём.'
  }
@@ -352,6 +414,18 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
    if((mode==='foot'||mode==='virtual') && itinerary.length && zoom>=.08){
      label(itinerary[0],a.selectedOptions[0].text.split(' · ')[0],12,'#7c3e22',-23)
      label(itinerary.at(-1),b.selectedOptions[0].text.split(' · ')[0],12,'#7c3e22',23)
+   }
+   if(tour&&mode==='virtual'){
+     const marks=[project(itinerary[0]),project(itinerary.at(-1))]
+     for(let i=1;i<tour.stops.length-1;i++){
+       const [x,y]=project(tour.stops[i].xy)
+       if(x<0||x>W||y<0||y>H||marks.some(([u,v])=>Math.hypot(x-u,y-v)<23))continue
+       marks.push([x,y])
+       ctx.beginPath();ctx.arc(x,y,9,0,Math.PI*2);ctx.fillStyle='#995014';ctx.fill()
+       ctx.lineWidth=1.5;ctx.strokeStyle='#fff';ctx.stroke()
+       ctx.font='bold 10px system-ui';ctx.fillStyle='white';ctx.fillText(i+1,x,y)
+       if(zoom>1)label(tour.stops[i].xy,tour.stops[i].title,11,'#733911',-20)
+     }
    }
    if(zoom<.16)for(const [n,,pt] of map.districts)label(pt,n,W<580?9:12,'#526f6b')
    if(zoom>=.085&&$('metroLines').checked)for(const [n,pt] of stations)label(pt,n,12,'#164558',-15)
@@ -626,6 +700,7 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
    list(b,rows.map(l=>[l.id,'№ '+l.ref+' · '+name(l.stops[0])+' → '+name(l.stops.at(-1))]))
  }
  function switchMode(id,auto=true,connection=null){
+   clearTour()
    handoff=connection
    mode=id
    document.body.classList.toggle('exploring',id==='virtual')
@@ -666,13 +741,14 @@ function start({parkStops,landmarks,graphData,map,transit,walks,entrances}){
  }
  for(const id of ['metro','foot','lines','trip','entrances','virtual'])$(id).onclick=()=>switchMode(id)
  $('flip').onclick=()=>{
+   if(tour){applyTour(reverseCityWalk(tour));return}
    if(mode==='metro')handoff=null
    if(mode==='virtual')arm('')
    if(mode==='trip')[ends.from,ends.to]=[ends.to,ends.from]
    else{const t=a.value;a.value=b.value;b.value=t}
    show()
  }
- a.onchange=()=>{handoff=null;if(mode==='lines')surface();if(mode==='entrances')platformOptions();show()};b.onchange=()=>show()
+ a.onchange=()=>{clearTour();handoff=null;if(mode==='lines')surface();if(mode==='entrances')platformOptions();show()};b.onchange=()=>{clearTour();show()}
  resize();if(!location.hash||location.hash==='#virtual'){
    switchMode('virtual')
    window.addEventListener('load',()=>requestAnimationFrame(()=>document.querySelector('aside').scrollTop=0),{once:true})
