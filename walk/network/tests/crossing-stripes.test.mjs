@@ -1,0 +1,50 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import {readFileSync} from 'node:fs'
+import {districtZebras,paintGeometry,roadCheck} from '../tools/network/stripe-mesh.js'
+import {sightChoices} from '../tools/network/virtual-sights.js'
+const d=JSON.parse(readFileSync(new URL('../data/crossing-stripes.json',import.meta.url)))
+test('R10 stripes require tagged linework, outside the central model and excluding islands',t=>{
+ for(const [key,n] of Object.entries(d.counts)){
+  assert.equal(d[key].length,n)
+  assert.equal(new Set(d[key].map(row=>row.id)).size,n)
+ }
+ const groups=districtZebras(d.zebra),marked=[...groups.values()].flat()
+ const ids=new Set(marked.map(o=>o.id))
+ assert.ok(ids.has(204146145)&&!ids.has(132442661))
+ for(const {id,tags} of marked){
+  assert.ok(tags.crossing==='zebra'||tags.crossing_ref==='zebra'||tags['crossing:markings']?.startsWith('zebra'),id)
+  assert.notEqual(tags['crossing:island'],'yes')
+ }
+ for(const r of d.unmarked)assert.ok(!ids.has(r.id))
+ const base=JSON.parse(readFileSync(new URL('../data/map-display.json',import.meta.url))).base
+ let total=0,used=0
+ const west=marked.find(r=>r.id===204146145)
+ const fixture={road:[[[-7806.1,2482.7],[-7749.8,2676.7]]]}
+ const pos=paintGeometry([west],fixture).attributes.position
+ const check=roadCheck(fixture)
+ assert.ok(pos.count>=24 && pos.count<=54)
+ for(let i=0;i<pos.count;i++)assert.ok(check(pos.getX(i),pos.getZ(i)))
+ assert.equal(paintGeometry([west],{}),null)
+ for(const list of groups.values()){
+  const [x,z]=list[0].points[0],cell={}
+  for(const key of ['main','road','lane'])cell[key]=base[key].filter(r=>r.some(([a,b])=>Math.max(Math.abs(a-x),Math.abs(b-z))<650))
+  const g=paintGeometry(list,cell)
+  if(!g)continue
+  used++
+  assert.ok(g.attributes.position.array.every(Number.isFinite))
+  total+=g.attributes.position.count/3
+  g.dispose()
+ }
+ assert.ok(total>100&&used>10)
+ t.diagnostic(marked.length+' eligible outer ways, road clip fixture passed')
+})
+test('53 unique cameras, only two aerial views',()=>{
+ const rows=sightChoices().flatMap(x=>x[1])
+ assert.equal(rows.length,53)
+ assert.equal(new Set(rows.map(q=>q[0])).size,rows.length)
+ for(const [key,title,pose] of rows){
+  assert.ok(title&&pose.length===6&&pose.every(Number.isFinite))
+  assert.equal(pose[2],key==='west-flight'?42:key==='canopy-flight'?85:1.77)
+ }
+})

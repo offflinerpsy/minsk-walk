@@ -1,0 +1,543 @@
+[
+  {
+    "id": "station",
+    "title": "Вокзал Минск-Пассажирский",
+    "lat": 53.890738,
+    "lon": 27.55082,
+    "address": "Привокзальная пл., 7",
+    "district": "Привокзальная площадь",
+    "text": "У главного входа посмотрите вдоль стеклянной стены. В конце 2000 года здесь открыли новое здание вокзала. Повернитесь спиной к нему, и между двумя башнями на другой стороне площади увидите начало улицы Кирова.",
+    "sources": [
+      "https://www.tury.ru/sight/belarus/minsk/minsk-passazhirskiy",
+      "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D1%81%D0%BA-%D0%9F%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9"
+    ],
+    "photo": "photos/station.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Minsk_railroad_station_2.jpg",
+    "photoCredit": "Redline · Public domain",
+    "photoLicense": "https://commons.wikimedia.org/wiki/File:Minsk_railroad_station_2.jpg",
+    "photoTitle": "Minsk railroad station 2.jpg",
+    "photoAlt": "Привокзальная площадь и стеклянный фасад железнодорожного вокзала",
+    "aliases": [
+      "Мінск-Пасажырскі",
+      "чыгуначны вакзал",
+      "железнодорожный вокзал",
+      "вокзал Минск"
+    ]
+  },
+  {
+    "id": "gates",
+    "title": "Ворота Минска",
+    "lat": 53.891969,
+    "lon": 27.551505,
+    "address": "ул. Кирова, 1 и 2",
+    "district": "Привокзальная площадь",
+    "text": "От вокзала хорошо видно, чем отличаются две башни. Высоко на левой блестит циферблат, на правой помещён герб БССР. Найдите на уступах скульптуры, а затем посмотрите, как от башен в обе стороны расходятся жилые дома.",
+    "sources": [
+      "https://hellominsk.by/attraction/minsk-gates",
+      "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%80%D0%BE%D1%82%D0%B0_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0"
+    ],
+    "photo": "photos/gates.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Babrujskaja%2C_Minsk.jpg",
+    "photoCredit": "Viktar Palstsiuk · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoTitle": "Babrujskaja, Minsk.jpg",
+    "photoAlt": "Подсвеченные башни на въезде на улицу Кирова вечером",
+    "aliases": [
+      "Вароты Мінска",
+      "башни",
+      "Привокзальная"
+    ]
+  },
+  {
+    "id": "independence",
+    "title": "Площадь Независимости",
+    "lat": 53.895706,
+    "lon": 27.5456,
+    "address": "пл. Независимости",
+    "district": "Начало проспекта",
+    "text": "Найдите на площади круглые стеклянные купола. Через них дневной свет попадает в галереи подземного торгового центра. За зелёными полосами сквера виден Дом правительства с длинными рядами окон.",
+    "sources": [
+      "https://hellominsk.by/attraction/independence-square",
+      "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8_%28%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%29"
+    ],
+    "photo": "photos/independence.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Miensk_-_Plac_Niezale%C5%BEna%C5%9Bci.jpg",
+    "photoCredit": "Zedlik · CC BY-SA 3.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoTitle": "Miensk - Plac Niezaležnaści.jpg",
+    "photoAlt": "Вид сверху на площадь, световые купола и Дом правительства",
+    "aliases": [
+      "плошча Незалежнасці",
+      "Дом правительства",
+      "Дом урада",
+      "Столица"
+    ]
+  },
+  {
+    "id": "red-church",
+    "title": "Красный костёл",
+    "lat": 53.896479,
+    "lon": 27.547609,
+    "address": "ул. Советская, 15",
+    "district": "Площадь Независимости",
+    "text": "Костёл Святых Симеона и Елены узнаётся по трём башням. Обойдите его со стороны площади, чтобы увидеть, насколько главная башня выше двух других. Храм появился здесь в 1910 году, задолго до нынешнего ансамбля площади.",
+    "sources": [
+      "https://monumental.by/ru/point/kostyel-svyatykh-simona-i-eleny/",
+      "https://en.wikipedia.org/wiki/Church_of_Saints_Simon_and_Helena"
+    ],
+    "photo": "photos/red-church.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Church_of_Saints_Simon_and_Helena_%28Aug_2019%29.jpg",
+    "photoCredit": "KpokeJlJla · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoTitle": "Church of Saints Simon and Helena (Aug 2019).jpg",
+    "photoAlt": "Красный кирпич, роза и башни костёла Святых Симеона и Елены",
+    "aliases": [
+      "Чырвоны касцёл",
+      "костёл Святых Симеона и Елены",
+      "костёл Симона и Елены"
+    ]
+  },
+  {
+    "id": "post-office",
+    "title": "Главпочтамт",
+    "lat": 53.896517,
+    "lon": 27.551349,
+    "address": "проспект Независимости, 10",
+    "district": "Проспект Независимости",
+    "aliases": [
+      "Галоўпаштамт",
+      "почта",
+      "Белпочта",
+      "Главный почтамт"
+    ],
+    "text": "Посмотрите, как глубокая арка выступает из плоскости фасада. По обе стороны от входа идут ряды колонн, а за ними прячется круглый операционный зал. Главное здание почты возвели в 1949–1953 годах, когда заново складывался ансамбль проспекта. Поднимитесь над крышей, чтобы увидеть очертания ротонды со двора.",
+    "sources": [
+      "https://bsa.by/news/BUA/dva-prospekta-vtoraya-chast",
+      "https://www.openstreetmap.org/way/25387549"
+    ],
+    "photo": "photos/post-office.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Minsk_Nezavisimosti10_001_1781.jpg",
+    "photoCredit": "Ludvig14 · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoTitle": "Minsk Nezavisimosti10 001 1781.jpg",
+    "photoAlt": "Главпочтамт со стороны проспекта Независимости. Арка над входом и светлые колонны фасада."
+  },
+  {
+    "id": "gum",
+    "title": "ГУМ",
+    "lat": 53.900531,
+    "lon": 27.557761,
+    "address": "просп. Независимости, 21",
+    "district": "Проспект Независимости",
+    "text": "От угла улицы Ленина переведите взгляд с витрин первого этажа на карниз. Ряды окон и выступающие колонны огибают угол, связывая два фасада. Минский ГУМ открылся в этом здании в 1951 году.",
+    "sources": [
+      "https://sputnik.by/20250703/unichtozhennyy-i-vosstanovlennyy-kak-izmenilsya-minsk-za-poslevoennoe-vremya-1095973067.html",
+      "https://ru.wikipedia.org/wiki/%D0%93%D0%A3%D0%9C_%28%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%29"
+    ],
+    "photo": "photos/gum.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Independence-Lenin_Minsk_2.jpg",
+    "photoCredit": "Homoatrox · CC BY-SA 3.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoTitle": "Independence-Lenin Minsk 2.jpg",
+    "photoAlt": "Угловой фасад ГУМа на пересечении проспекта и улицы Ленина",
+    "aliases": [
+      "ГУМ Мінск",
+      "праспект Незалежнасці",
+      "универмаг"
+    ]
+  },
+  {
+    "id": "october",
+    "title": "Октябрьская площадь",
+    "lat": 53.902984,
+    "lon": 27.560653,
+    "address": "Октябрьская пл., 1",
+    "district": "Проспект Независимости",
+    "text": "Встаньте на открытой части площади перед Дворцом Республики. За тяжёлыми каменными опорами видна утопленная вглубь стена из тёмного стекла. Вдоль проспекта отсюда можно спуститься к Свислочи и парку Горького.",
+    "sources": [
+      "https://blisch.by/minsk-dvorets",
+      "https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_%28%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%29"
+    ],
+    "photo": "photos/october.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Eislauffl%C3%A4che_vor_dem_Palast_der_Republik_%2852756673317%29.jpg",
+    "photoCredit": "Thomas Vogt · CC BY 2.0",
+    "photoLicense": "https://creativecommons.org/licenses/by/2.0/",
+    "photoTitle": "Eislauffläche vor dem Palast der Republik (52756673317).jpg",
+    "photoAlt": "Дворец Республики за зимним катком на Октябрьской площади",
+    "aliases": [
+      "Кастрычніцкая плошча",
+      "Дворец Республики",
+      "Палац Рэспублікі"
+    ]
+  },
+  {
+    "id": "victory",
+    "title": "Площадь Победы",
+    "lat": 53.908673,
+    "lon": 27.575088,
+    "address": "пл. Победы",
+    "district": "Проспект Независимости",
+    "text": "Обелиск возвели в 1954 году. Над серым гранитом видна звезда ордена Победы, а у основания с четырёх сторон расположены бронзовые горельефы. С высоты хорошо заметно, как полукруглые фасады обрамляют площадь.",
+    "sources": [
+      "https://monumental.by/ru/point/monument_pobedy/",
+      "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B_%28%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%29"
+    ],
+    "photo": "photos/victory.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Victory-square.jpg",
+    "photoCredit": "mikkalai · Public domain",
+    "photoLicense": "https://commons.wikimedia.org/wiki/File:Victory-square.jpg",
+    "photoTitle": "Victory-square.jpg",
+    "photoAlt": "Монумент Победы и вечерние огни площади летом 2004 года",
+    "aliases": [
+      "плошча Перамогі",
+      "монумент Победы",
+      "обелиск",
+      "Вечный огонь"
+    ]
+  },
+  {
+    "id": "town-hall",
+    "title": "Минская ратуша",
+    "lat": 53.90355,
+    "lon": 27.556119,
+    "address": "пл. Свободы, 2А",
+    "text": "Обойдите ратушу и найдите на башне под одним из циферблатов герб Минска. Когда в начале 2000-х здание воссоздавали на прежнем месте, сохранили необычный поворот главного фасада к Гостиному двору.",
+    "sources": [
+      "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=32",
+      "https://www.caparol.by/obekty/istoricheskie-i-religiozno-kultovye-sooruzhenija/minskaja-gorodskaja-ratusha-g-minsk-2010-g-i-2017-g"
+    ],
+    "photo": "photos/town-hall.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Miensk_-_Ratu%C5%A1a.jpg",
+    "photoCredit": "Zedlik · CC BY-SA 3.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:City_Hall,_Minsk",
+    "photoTitle": "Miensk - Ratuša.jpg",
+    "photoAlt": "Белая ратуша с колоннами и часовой башней, за ней видны две башни костёла."
+  },
+  {
+    "id": "freedom",
+    "title": "Площадь Свободы",
+    "lat": 53.903289,
+    "lon": 27.556542,
+    "address": "Верхний город",
+    "text": "Встаньте так, чтобы видеть ратушу и Гостиный двор. Между ними помещается ещё одна, совсем маленькая площадь. Так был устроен Высокий рынок, где торговали горожане. Позднее площадь называли Соборной.",
+    "sources": [
+      "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=77",
+      "https://hellominsk.by/attraction/upper-town"
+    ],
+    "photo": "photos/freedom.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Minsk_Freedom_square.jpg",
+    "photoCredit": "Maks Karochkin · CC BY 2.0",
+    "photoLicense": "https://creativecommons.org/licenses/by/2.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Svabody_Square,_Minsk",
+    "photoTitle": "Minsk Freedom square.jpg",
+    "photoAlt": "Белые башни Свято-Духова собора и аркады у площади Свободы."
+  },
+  {
+    "id": "mary",
+    "title": "Костёл Девы Марии",
+    "lat": 53.903131,
+    "lon": 27.554611,
+    "address": "пл. Свободы, 9",
+    "text": "Между соседними домами поднимаются две башни. Взгляните на изгиб фронтона между ними. В 1951 году костёл перестроили под спортивный зал «Спартака». В конце XX века реставраторы вернули фасаду прежний облик.",
+    "sources": [
+      "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=80",
+      "https://sauko.by/attr/minsk/185"
+    ],
+    "photo": "photos/mary.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Archcathedral_of_Name_of_the_Blessed_Virgin_Mary_in_Minsk.jpg",
+    "photoCredit": "DBatura · CC0 1.0",
+    "photoLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Exterior_of_the_Archcathedral_of_Name_of_the_Blessed_Virgin_Mary_in_Minsk",
+    "photoTitle": "Archcathedral of Name of the Blessed Virgin Mary in Minsk.jpg",
+    "photoAlt": "Две башни костёла Девы Марии со стороны площади Свободы."
+  },
+  {
+    "id": "gostiny-dvor",
+    "title": "Гостиный двор",
+    "lat": 53.904175,
+    "lon": 27.555672,
+    "address": "пл. Свободы, 4",
+    "text": "У этого длинного фасада есть две маленькие башенки по краям. В 1909 году часть торгового комплекса перестроили в стиле модерн. А через пять лет здесь выступал Владимир Маяковский.",
+    "sources": [
+      "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=79",
+      "https://www.tourister.ru/world/europe/belarus/city/minsk/placeofinterest/23022"
+    ],
+    "photo": "photos/gostiny-dvor.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Minsk_SvobodySquare4_001_1603.jpg",
+    "photoCredit": "Ludvig14 · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Hasciny_dvor_(Minsk)",
+    "photoTitle": "Minsk SvobodySquare4 001 1603.jpg",
+    "photoAlt": "Фасад Гостиного двора с тёмными куполами по углам."
+  },
+  {
+    "id": "holy-spirit",
+    "title": "Свято-Духов собор",
+    "lat": 53.905,
+    "lon": 27.556111,
+    "address": "ул. Кирилла и Мефодия, 3",
+    "text": "Посмотрите на собор сбоку. За высокими белыми башнями тянется длинная зелёная крыша. В XVII веке здесь стоял храм женского монастыря бернардинок. В XIX веке его передали православной церкви.",
+    "sources": [
+      "https://www.culture.ru/objects/2586/kafedralnyi-sobor-soshestviya-svyatogo-dukha-v-minske",
+      "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=31"
+    ],
+    "photo": "photos/holy-spirit.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Holy_Spirit_Cathedral_in_Minsk.jpg",
+    "photoCredit": "Insider · CC BY-SA 3.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Cathedral_of_Holy_Spirit_in_Minsk",
+    "photoTitle": "Holy Spirit Cathedral in Minsk.jpg",
+    "photoAlt": "Свято-Духов собор с двумя белыми башнями и зелёной крышей."
+  },
+  {
+    "id": "joseph",
+    "title": "Костёл Святого Иосифа",
+    "lat": 53.9048,
+    "lon": 27.556833,
+    "address": "ул. Кирилла и Мефодия, 4",
+    "text": "Сравните два храма по сторонам улицы. У костёла Святого Иосифа вместо пары башен над высоким окном поднимается фигурный фронтон. За ним располагался целый монастырский квартал со школой, конюшней и даже пивоварней.",
+    "sources": [
+      "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=94",
+      "https://radzima.org/ru/minsk/2983.html"
+    ],
+    "photo": "photos/joseph.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Minsk_SaintJosephChurch_001_1642.jpg",
+    "photoCredit": "Ludvig14 · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Church_of_Saint_Joseph,_Minsk",
+    "photoTitle": "Minsk SaintJosephChurch 001 1642.jpg",
+    "photoAlt": "Светлый фасад бывшего костёла бернардинцев с фигурным фронтоном."
+  },
+  {
+    "id": "vankovich",
+    "title": "Дом Ваньковичей",
+    "lat": 53.905075,
+    "lon": 27.559981,
+    "address": "ул. Интернациональная, 33А",
+    "text": "За колоннами светло-зелёной усадьбы видна дверь, а над ней полукруглое окно. В доме открыт музей культуры первой половины XIX века. Среди его героев — художник-портретист Валентий Ванькович.",
+    "sources": [
+      "https://nochmuzeev.by/museums/10342/",
+      "https://bestbelarus.by/services/all/muzey-dom-vankovichey/"
+    ],
+    "photo": "photos/vankovich.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Belarus-Minsk-Manor_of_Vankovich_Family_in_Upper_Town-1.jpg",
+    "photoCredit": "Hanna Zelenko · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:House_of_Wa%C5%84kowicz_family_in_Minsk",
+    "photoTitle": "Belarus-Minsk-Manor of Vankovich Family in Upper Town-1.jpg",
+    "photoAlt": "Светло-зелёный дом Ваньковичей с белыми колоннами и красной крышей."
+  },
+  {
+    "id": "music",
+    "title": "Музыкальный переулок",
+    "lat": 53.905219,
+    "lon": 27.559469,
+    "address": "Музыкальный пер., 5",
+    "text": "У дома № 5 найдите двойной фонарь над дверью и высокое арочное окно. Внутри — музей театра и музыки. Посмотрите, как устроена батлейка, маленький кукольный театр в деревянном ящике.",
+    "sources": [
+      "https://www.websmi.by/2024/03/muzej-istorii-muzykalnoj-i-teatralnoj-kultury/",
+      "https://minsk.kudago.com/place/muzej-istorii-teatralnoj-i-muzykalnoj-kultury/"
+    ],
+    "photo": "photos/music.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Masons_house_(Minsk)_p02.jpg",
+    "photoCredit": "Homoatrox · CC BY-SA 3.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Mason's_House",
+    "photoTitle": "Masons house (Minsk) p02.jpg",
+    "photoAlt": "Угловой дом музея театра и музыки на склоне Музыкального переулка."
+  },
+  {
+    "id": "zybitskaya",
+    "title": "Зыбицкая улица",
+    "lat": 53.905844,
+    "lon": 27.558753,
+    "address": "ул. Зыбицкая, Верхний город",
+    "text": "Здесь легко заметить, как круто Верхний город спускается к Свислочи. Сама Зыбицкая тянется вдоль реки. Линия улицы гораздо старше её фасадов. Многие дома построили заново в 2010-х годах.",
+    "sources": [
+      "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=57",
+      "https://hellominsk.by/nightlife/zybitskaya"
+    ],
+    "photo": "photos/zybitskaya.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Zybickaja_street_(Minsk)_October_2019.jpg",
+    "photoCredit": "Homoatrox · CC BY-SA 3.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Zybickaja_Street",
+    "photoTitle": "Zybickaja street (Minsk) October 2019.jpg",
+    "photoAlt": "Мощёная Зыбицкая с невысокими домами и вечерними огнями."
+  },
+  {
+    "id": "bogdanovich",
+    "title": "Музей Максима Богдановича",
+    "lat": 53.9081,
+    "lon": 27.556,
+    "address": "ул. Максима Богдановича, 7А",
+    "text": "На фасаде по обе стороны от входа симметрично расположены два балкона. Поэт родился неподалёку, его родной дом не сохранился. Для музея выбрали соседний особняк XIX века и собрали здесь документы и вещи той эпохи.",
+    "sources": [
+      "https://nochmuzeev.by/museums/10390/",
+      "https://www.inyourpocket.com/belarus/minsk-russian/venues/literaturnyy-muzey-maksima-bogdanovicha"
+    ],
+    "photo": "photos/bogdanovich.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Trajeckaje_pradmiescie_(Minsk,_February_2020)_p36.jpg",
+    "photoCredit": "Homoatrox · CC BY-SA 3.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Maksim_Bahdanovich_Museum,_Minsk",
+    "photoTitle": "Trajeckaje pradmiescie (Minsk, February 2020) p36.jpg",
+    "photoAlt": "Фасад музея с двумя балконами и круглым окном под крышей."
+  },
+  {
+    "id": "trinity",
+    "title": "Троицкое предместье",
+    "lat": 53.908533,
+    "lon": 27.555983,
+    "address": "Левый берег Свислочи, ул. Старовиленская",
+    "text": "С противоположного берега виден весь ряд домов с рыжими крышами. Зайдите с набережной в один из дворов и посмотрите, как тесно стоят дома внутри квартала. Знакомый сегодня силуэт предместья сложился после реставрации 1980-х годов.",
+    "sources": [
+      "https://bsa.by/files/%D0%92%D0%BE%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.pdf#page=15",
+      "https://hellominsk.by/attraction/trinity-suburb"
+    ],
+    "photo": "photos/trinity.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%B0%D0%B5%D1%86%D0%BA%D0%B0%D0%B5_%D0%BF%D1%80%D0%B0%D0%B4%D0%BC%D0%B5%D1%81%D1%86%D0%B5_%D0%B7_%D0%B2%D1%8B%D1%88%D1%8B%D0%BD%D1%96.jpg",
+    "photoCredit": "Vadim Sazanovich · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Trajeckaje_pradmiescie",
+    "photoTitle": "Траецкае прадмесце з вышыні.jpg",
+    "photoAlt": "Вид сверху на черепичные крыши Троицкого предместья и изгиб Свислочи."
+  },
+  {
+    "id": "bridge",
+    "title": "Горбатый мост",
+    "lat": 53.909741,
+    "lon": 27.555534,
+    "address": "Переход на остров Слёз",
+    "district": "Свислочь",
+    "aliases": [
+      "Гарбаты мост",
+      "Горбатый мостик",
+      "Остров Мужества и Скорби"
+    ],
+    "text": "Пройдите от набережной до середины моста. На подъёме за линией перил постепенно открывается остров, а впереди видна белая башня часовни. На самой высокой точке обернитесь, чтобы увидеть, как на другом берегу стоят в ряд дома Троицкого предместья.",
+    "sources": [
+      "https://www.openstreetmap.org/way/258255181",
+      "https://life-globe.com/ostrov-slez-minsk/"
+    ],
+    "photo": "photos/bridge.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Belarus_3970_-_Island_of_Tears_%284188614863%29.jpg",
+    "photoCredit": "Dennis G. Jarvis · CC BY-SA 2.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "photoTitle": "Belarus 3970 - Island of Tears (4188614863).jpg",
+    "photoAlt": "Арочный пешеходный мост и часовня на острове Слёз со стороны Свислочи."
+  },
+  {
+    "id": "island",
+    "title": "Остров слёз",
+    "lat": 53.909883,
+    "lon": 27.554589,
+    "address": "Пешеходный мост с ул. Сторожовской",
+    "text": "С набережной на Остров Мужества и Скорби ведёт небольшой арочный мост. В 1996 году здесь открыли мемориал в память о белорусах, погибших в Афганистане. Внутри часовни высечены их имена. У воды стоит фигура плачущего ангела.",
+    "sources": [
+      "https://hellominsk.by/attraction/island-of-tears",
+      "https://t-j.ru/minsk-one-day/"
+    ],
+    "photo": "photos/island.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Bridge_Island_of_Tears_Ulitsa_Storozhovskaya_Minsk.JPG",
+    "photoCredit": "Herbert wie · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Island_of_Tears,_Minsk",
+    "photoTitle": "Bridge Island of Tears Ulitsa Storozhovskaya Minsk.JPG",
+    "photoAlt": "Пешеходный мост через Свислочь и дома Троицкого предместья за ним."
+  },
+  {
+    "id": "opera",
+    "title": "Большой театр Беларуси",
+    "lat": 53.910278,
+    "lon": 27.561389,
+    "address": "пл. Парижской Коммуны, 1",
+    "text": "Отойдите от парадных ступеней к фонтану. Отсюда хорошо видно, как здание поднимается к центру широкими округлыми ярусами. Театр построили на Троицкой горе в 1930-х годах по проекту Иосифа Лангбарда.",
+    "sources": [
+      "https://hellominsk.by/attraction/bolshoi-theatre",
+      "https://www.inyourpocket.com/belarus/minsk-russian/venues/natsionalynyy-akademicheskiy-bolyshoy-teatr-opery"
+    ],
+    "photo": "photos/opera.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Minsk_ParizhskoyKommuny1_001_4213.jpg",
+    "photoCredit": "Ludvig14 · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Opera_and_Ballet_Theatre,_Minsk",
+    "photoTitle": "Minsk ParizhskoyKommuny1 001 4213.jpg",
+    "photoAlt": "Центральный вход, широкая лестница и ступенчатый силуэт Большого театра."
+  },
+  {
+    "id": "kupala-park",
+    "title": "Парк Янки Купалы",
+    "lat": 53.9057427,
+    "lon": 27.5665631,
+    "address": "Парк Янки Купалы, вход со стороны проспекта Независимости",
+    "district": "Набережная Свислочи",
+    "aliases": [
+      "Парк імя Янкі Купалы",
+      "памятник Янке Купале",
+      "Kupala Park"
+    ],
+    "text": "От проспекта аллея выводит к фигуре поэта. За ней дорожка расходится у «Венка»; к реке и обратно можно пройти разными путями.",
+    "sources": [
+      "https://bsa.by/news/BUA/park-i-praspekt-ab-parku-mya-yank-kupalyi-kryihu-ab-praspektse-nezalejnasts",
+      "https://www.openstreetmap.org/node/255410011"
+    ],
+    "photo": "photos/kupala-park.jpg",
+    "photoTitle": "Свет и тень в аллее",
+    "photoAlt": "Светильник с белым шаром стоит у мощения; кроны пересекают дорожку, расположение отдельных деревьев меняется.",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Kupala%2C_path.JPG",
+    "photoCredit": "Gruszecki · CC0 1.0",
+    "photoLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "photoCollection": "https://commons.wikimedia.org/wiki/Category:Janka_Kupala_Park"
+  },
+  {
+    "id": "kupala-crossing",
+    "title": "Улица Янки Купалы: переход к парку",
+    "lat": 53.9043931,
+    "lon": 27.5665567,
+    "address": "Проспект Независимости, у пересечения с улицей Янки Купалы",
+    "district": "Центр Минска",
+    "aliases": [
+      "купала переход",
+      "переход у цирка",
+      "купаловский парк"
+    ],
+    "text": "Короткая прогулка от цирка через проспект к аллеям парка: два разных края перехода, две проезжие части и одна ступень уже на парковой стороне.",
+    "photo": "photos/kupala-crossing.jpg",
+    "photoAlt": "Цирк со стороны проспекта. Архивный общий вид, не фотография современного бордюра.",
+    "photoCredit": "Unomano · CC BY-SA 4.0",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Circus_in_Minsk.jpg",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sources": [
+      "https://www.openstreetmap.org/way/25484008",
+      "https://www.openstreetmap.org/way/689916468"
+    ],
+    "photoTitle": "Circus in Minsk"
+  },
+  {
+    "id": "kupala-museum",
+    "title": "Литературный музей Янки Купалы",
+    "lat": 53.90613,
+    "lon": 27.56524,
+    "address": "ул. Янки Купалы, 4",
+    "district": "Парк Янки Купалы",
+    "text": "От поперечной аллеи выйдите на ось деревянной двери. Нынешнее здание стало домом музея в 1959 году. Это не сохранившийся дом поэта; тот был деревянным.",
+    "sources": [
+      "https://kupala-museum.by/muzej/gistarychnaya-davedka",
+      "https://baranovichi.by/poet-belorysskoi-zemli-k-140-letiu-so-dnia-rojdeniia-ianki-kypaly/"
+    ],
+    "aliases": [
+      "Дзяржаўны літаратурны музей Янкі Купалы",
+      "Государственный литературный музей Янки Купалы",
+      "Купалаўскі музей",
+      "музей Купалы"
+    ],
+    "photo": "photos/kupala-museum.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Janka_Kupala_State_Literature_Museum.jpg",
+    "photoCredit": "Mi1ancy · CC BY-SA 4.0",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photoTitle": "Главный фасад между стволами",
+    "photoAlt": "Главный фасад между стволами. Листва обрамляет фасад. На карточке автор указал октябрь 2026 года; EXIF показывает 2007 год, поэтому точная дата не установлена."
+  }
+]
